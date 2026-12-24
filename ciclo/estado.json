@@ -23,7 +23,8 @@
   "ciclo 10: S1 por tokenharbor:deepseek-v4.1-flash:free",
   "ciclo 11: S2 por tokenharbor:deepseek-v4-flash:free",
   "ciclo 12: S3 por orcarouter:z-ai/glm-5.3-flash-free",
-  "ciclo 13: S4 por requesty:google/gemma-4-31b-it"
+  "ciclo 13: S4 por requesty:google/gemma-4-31b-it",
+  "ciclo 14: S5 por gemini:gemini-3-flash-preview"
  ],
  "historico": [
   {
@@ -406,10 +407,24 @@
    "resultado": "candidata rejeitada na validação",
    "candidata": "rejeitada",
    "fim": "24/12 10:41"
+  },
+  {
+   "ciclo": 14,
+   "inicio": "24/12 10:51",
+   "vigente_antes": "v2",
+   "dir": "ciclo/ciclo_014",
+   "gerador": "gemini:gemini-3-flash-preview",
+   "estrategia": "S5",
+   "problemas": [
+    "gemini:gemini-3-flash-preview: truncada: nao termina com o fechamento esperado (consolidado ... lacunas); perdeu secao obrigatoria: integridade; perdeu secao obrigatoria: execucao em lotes; curta demais (1115 palavras contra 2706); numeros novos (possivelmente inventados): 35, 80"
+   ],
+   "resultado": "candidata rejeitada na validação",
+   "candidata": "rejeitada",
+   "fim": "24/12 11:03"
   }
  ],
  "ger_idx": 13,
- "est_idx": 4,
+ "est_idx": 5,
  "falhas_estrategia": {},
  "ger_falhas": {
   "groq:openai/gpt-oss-120b": "contexto pequeno: HTTP 413: {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-120b` in organization `[org]` service tier `on_demand` on tokens per minute",
@@ -420,7 +435,8 @@
   "cohere:command-a-plus-05-2026": "HTTP 429: {\"error\":{\"message\":\"You are using a Trial key, which is limited to 1000 API calls / month. You can continue to use the Trial key for free or upgrade to a Production key with higher rate lim",
   "gemini:gemini-3.8-flash": "watchdog 240s exceeded",
   "nvidia:z-ai/glm-5.3-flash": "watchdog 240s exceeded",
-  "cohere:command-a-03-2025": "HTTP 429: {\"error\":{\"message\":\"You are using a Trial key, which is limited to 1000 API calls / month. You can continue to use the Trial key for free or upgrade to a Production key with higher rate lim"
+  "cohere:command-a-03-2025": "HTTP 429: {\"error\":{\"message\":\"You are using a Trial key, which is limited to 1000 API calls / month. You can continue to use the Trial key for free or upgrade to a Production key with higher rate lim",
+  "nvidia:nvidia/nemotron-3.5-super-vl-120b-a12b": "watchdog 240s exceeded"
  },
  "avaliacoes_completas": {
   "v2": "rodada1_v2"
@@ -428,19 +444,12 @@
  "inicio": "24/12 00:36",
  "github": {
   "job_aberto": "51576466028-1-1798112095",
-  "minutos_job_parcial": 147,
-  "minutos_usados": 147,
+  "minutos_job_parcial": 152,
+  "minutos_usados": 152,
   "teto_minutos": 1700.0
  },
  "fundo": {
   "situacao": "em andamento; ultima fatia em 24/12 10:51",
   "ultimo_dia": "2026-12-24"
- },
- "em_curso": {
-  "ciclo": 14,
-  "dir": "ciclo/ciclo_014",
-  "fase": "gerando",
-  "vigente_antes": "v2",
-  "inicio": "24/12 10:51"
  }
 }
