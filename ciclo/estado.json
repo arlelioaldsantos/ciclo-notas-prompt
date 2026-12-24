@@ -27,7 +27,8 @@
   "ciclo 14: S5 por gemini:gemini-3-flash-preview",
   "ciclo 15: S6 por sealion:aisingapore/Qwen-SEA-LION-v5-397B-A17B-Plus-NVFP4",
   "ciclo 16: S7 por tokenharbor:deepseek-v4-flash:free",
-  "ciclo 17: S8 por orcarouter:z-ai/glm-5.3-flash-free"
+  "ciclo 17: S8 por orcarouter:z-ai/glm-5.3-flash-free",
+  "ciclo 18: S1 por requesty:google/gemma-4-31b-it"
  ],
  "historico": [
   {
@@ -550,10 +551,102 @@
    "resultado": "candidata rejeitada na validação",
    "candidata": "rejeitada",
    "fim": "24/12 12:53"
+  },
+  {
+   "ciclo": 18,
+   "inicio": "24/12 13:03",
+   "vigente_antes": "v2",
+   "dir": "ciclo/ciclo_018",
+   "gerador": "requesty:google/gemma-4-31b-it",
+   "estrategia": "S1",
+   "candidata": "c018_S1",
+   "comparacao": {
+    "painel": 24,
+    "validos_cand": 11,
+    "validos_vig": 11,
+    "pares": 11,
+    "invalidos_cand": {
+     "cohere:command-a-03-2025": "sem resposta",
+     "cohere:command-r7b-arabic-02-2025": "sem resposta",
+     "cohere:command-r7b-12-2024": "sem resposta",
+     "cohere:command-a-reasoning-08-2025": "sem resposta"
+    },
+    "invalidos_vig": {
+     "cohere:command-a-03-2025": "sem resposta",
+     "cohere:command-r7b-arabic-02-2025": "sem resposta",
+     "cohere:command-r7b-12-2024": "sem resposta",
+     "cohere:command-a-reasoning-08-2025": "sem resposta"
+    },
+    "media_cand": 8.052,
+    "media_vig": 8.385,
+    "ganho_pareado": -0.334,
+    "mediana_ganho": -0.1,
+    "cand_melhor_em": 3,
+    "vig_melhor_em": 8,
+    "por_area": {
+     "A1": [
+      8.96,
+      8.53
+     ],
+     "A2": [
+      8.09,
+      7.59
+     ],
+     "A3": [
+      8.71,
+      8.21
+     ],
+     "A4": [
+      8.54,
+      8.12
+     ],
+     "A5": [
+      8.66,
+      8.09
+     ],
+     "A6": [
+      7.61,
+      7.8
+     ],
+     "A7": [
+      7.26,
+      7.59
+     ],
+     "A8": [
+      8.85,
+      8.49
+     ],
+     "A9": [
+      8.34,
+      7.72
+     ],
+     "A10": [
+      8.84,
+      8.38
+     ]
+    },
+    "min_cand": 1.5,
+    "min_vig": 3.0,
+    "vence": false,
+    "encerrada_sem_cota": true,
+    "ausentes": [
+     "cloudflare:@cf/daily-co/phonellm-mini-alpha-2",
+     "cloudflare:@cf/qwen/qwen2.5-coder-32b-instruct",
+     "regolo:qwen3.5-122b",
+     "regolo:apertus-70b",
+     "meganova:Steelskull/L3.3-MS-Nevoria-70b",
+     "cloudflare:@cf/qwen/qwen3.8-27b",
+     "inferaft:deepseek-v4.1-flash",
+     "regolo:qwen3.8-27b",
+     "regolo:deepseek-v4.1-flash"
+    ]
+   },
+   "resultado": "vigente mantida (pares insuficientes) (encerrada com os pares validos; pendentes sem cota)",
+   "fim": "24/12 13:54"
   }
  ],
  "ger_idx": 21,
- "est_idx": 0,
+ "est_idx": 1,
  "falhas_estrategia": {},
  "ger_falhas": {
   "groq:openai/gpt-oss-120b": "contexto pequeno: HTTP 413: {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-120b` in organization `[org]` service tier `on_demand` on tokens per minute",
@@ -575,26 +668,16 @@
  "inicio": "24/12 00:36",
  "github": {
   "job_aberto": "51576466028-1-1798112095",
-  "minutos_job_parcial": 318,
-  "minutos_usados": 318,
+  "minutos_job_parcial": 322,
+  "minutos_usados": 322,
   "teto_minutos": 1700.0
  },
  "fundo": {
-  "situacao": "em andamento; ultima fatia em 24/12 13:03",
+  "situacao": "em andamento; ultima fatia em 24/12 13:54",
   "ultimo_dia": "2026-12-24"
  },
- "em_curso": {
-  "ciclo": 18,
-  "dir": "ciclo/ciclo_018",
-  "fase": "comparando",
-  "vigente_antes": "v2",
-  "inicio": "24/12 13:03",
-  "g": {
-   "gerador": "requesty:google/gemma-4-31b-it",
-   "estrategia": "S1",
-   "estrategia_desc": "Reescrita dirigida de A6 (empresas, familias e emprego) e A7 (politica e instituicoes): para cada uma, liste variaveis observaveis, proxies, fontes publicas com frequencia e defasagem, e strings de busca booleanas em portugues, ingles e espanhol. Mantenha o resto do texto praticamente igual.",
-   "rejeitadas": []
-  },
-  "comparacao_inicio": 1798128658.7660708
+ "ultima_saida": {
+  "motivo": "fim do tempo deste job",
+  "quando": "24/12 13:54"
  }
 }
