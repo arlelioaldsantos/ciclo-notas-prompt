@@ -24,7 +24,8 @@
   "ciclo 11: S2 por tokenharbor:deepseek-v4-flash:free",
   "ciclo 12: S3 por orcarouter:z-ai/glm-5.3-flash-free",
   "ciclo 13: S4 por requesty:google/gemma-4-31b-it",
-  "ciclo 14: S5 por gemini:gemini-3-flash-preview"
+  "ciclo 14: S5 por gemini:gemini-3-flash-preview",
+  "ciclo 15: S6 por sealion:aisingapore/Qwen-SEA-LION-v5-397B-A17B-Plus-NVFP4"
  ],
  "historico": [
   {
@@ -421,10 +422,106 @@
    "resultado": "candidata rejeitada na validação",
    "candidata": "rejeitada",
    "fim": "24/12 11:03"
+  },
+  {
+   "ciclo": 15,
+   "inicio": "24/12 11:13",
+   "vigente_antes": "v2",
+   "dir": "ciclo/ciclo_015",
+   "gerador": "sealion:aisingapore/Qwen-SEA-LION-v5-397B-A17B-Plus-NVFP4",
+   "estrategia": "S6",
+   "candidata": "c015_S6",
+   "comparacao": {
+    "painel": 24,
+    "validos_cand": 10,
+    "validos_vig": 10,
+    "pares": 8,
+    "invalidos_cand": {
+     "kilo:openrouter/free": "sem JSON final (resposta truncada ou fora do formato)",
+     "cohere:command-a-03-2025": "sem resposta",
+     "cohere:command-r7b-arabic-02-2025": "sem resposta",
+     "cohere:command-r7b-12-2024": "sem resposta",
+     "zai:glm-4.6v-flash": "sem resposta",
+     "cohere:command-a-reasoning-08-2025": "sem resposta"
+    },
+    "invalidos_vig": {
+     "cohere:command-a-03-2025": "sem resposta",
+     "cohere:command-r7b-arabic-02-2025": "sem resposta",
+     "cohere:command-r7b-12-2024": "sem resposta",
+     "kilo:stealth/glyph-cluster": "sem resposta",
+     "meganova:Steelskull/L3.3-MS-Nevoria-70b": "sem resposta",
+     "cohere:command-a-reasoning-08-2025": "sem resposta"
+    },
+    "media_cand": 8.505,
+    "media_vig": 7.911,
+    "ganho_pareado": 0.594,
+    "mediana_ganho": 0.215,
+    "cand_melhor_em": 6,
+    "vig_melhor_em": 2,
+    "por_area": {
+     "A1": [
+      8.54,
+      9.21
+     ],
+     "A2": [
+      7.59,
+      8.38
+     ],
+     "A3": [
+      8.22,
+      8.76
+     ],
+     "A4": [
+      7.95,
+      8.6
+     ],
+     "A5": [
+      8.06,
+      8.78
+     ],
+     "A6": [
+      6.97,
+      8.07
+     ],
+     "A7": [
+      6.81,
+      8.24
+     ],
+     "A8": [
+      8.5,
+      8.66
+     ],
+     "A9": [
+      7.91,
+      7.89
+     ],
+     "A10": [
+      8.55,
+      8.46
+     ]
+    },
+    "min_cand": 3.0,
+    "min_vig": 2.0,
+    "vence": false,
+    "encerrada_sem_cota": true,
+    "ausentes": [
+     "cloudflare:@cf/daily-co/phonellm-mini-alpha-2",
+     "cloudflare:@cf/qwen/qwen2.5-coder-32b-instruct",
+     "regolo:qwen3.5-122b",
+     "regolo:apertus-70b",
+     "meganova:Steelskull/L3.3-MS-Nevoria-70b",
+     "cloudflare:@cf/qwen/qwen3.8-27b",
+     "inferaft:deepseek-v4.1-flash",
+     "regolo:qwen3.8-27b",
+     "regolo:deepseek-v4.1-flash"
+    ]
+   },
+   "resultado": "vigente mantida (pares insuficientes) (encerrada com os pares validos; pendentes sem cota)",
+   "fim": "24/12 12:07"
   }
  ],
  "ger_idx": 14,
- "est_idx": 5,
+ "est_idx": 6,
  "falhas_estrategia": {},
  "ger_falhas": {
   "groq:openai/gpt-oss-120b": "contexto pequeno: HTTP 413: {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-120b` in organization `[org]` service tier `on_demand` on tokens per minute",
@@ -444,26 +541,12 @@
  "inicio": "24/12 00:36",
  "github": {
   "job_aberto": "51576466028-1-1798112095",
-  "minutos_job_parcial": 212,
-  "minutos_usados": 212,
+  "minutos_job_parcial": 217,
+  "minutos_usados": 217,
   "teto_minutos": 1700.0
  },
  "fundo": {
   "situacao": "em andamento; ultima fatia em 24/12 11:13",
   "ultimo_dia": "2026-12-24"
- },
- "em_curso": {
-  "ciclo": 15,
-  "dir": "ciclo/ciclo_015",
-  "fase": "comparando",
-  "vigente_antes": "v2",
-  "inicio": "24/12 11:13",
-  "g": {
-   "gerador": "sealion:aisingapore/Qwen-SEA-LION-v5-397B-A17B-Plus-NVFP4",
-   "estrategia": "S6",
-   "estrategia_desc": "Comparabilidade e regimes: detalhe como regimes cambiais, fiscais e institucionais diferentes mudam os antecedentes, e peca estudos que testem se indicadores de A6 e A7 funcionam em economias comparaveis ao Brasil.",
-   "rejeitadas": []
-  },
-  "comparacao_inicio": 1798122142.7427206
  }
 }
