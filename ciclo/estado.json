@@ -18,7 +18,8 @@
   "ciclo 4: S4 por gemini:gemini-3-flash-preview",
   "ciclo 5: S5 por requesty:google/gemma-4-31b-it",
   "ciclo 6: S6 por cohere:command-a-plus-05-2026",
-  "ciclo 8: S7 por requesty:google/gemma-4-31b-it"
+  "ciclo 8: S7 por requesty:google/gemma-4-31b-it",
+  "ciclo 9: S8 por mistral:ministral-14b-latest"
  ],
  "historico": [
   {
@@ -258,10 +259,26 @@
    "resultado": "candidata rejeitada na validação",
    "candidata": "rejeitada",
    "fim": "24/12 08:27"
+  },
+  {
+   "ciclo": 9,
+   "inicio": "24/12 08:34",
+   "vigente_antes": "v2",
+   "dir": "ciclo/ciclo_009",
+   "gerador": "mistral:ministral-14b-latest",
+   "estrategia": "S8",
+   "problemas": [
+    "nvidia:nvidia/nemotron-3.5-super-vl-120b-a12b: truncada: falta o marcador final FIM_PROMPT>>>; truncada: nao termina com o fechamento esperado (consolidado ... lacunas); perdeu secao obrigatoria: deduplicacao; perdeu secao obrigatoria: tabela de extracao; perdeu secao obrigatoria: integridade; perdeu secao obrigatoria: execucao em lotes; perdeu colunas da tabela: id_lote, bloco_principal, blocos_secundarios, titulo, autores, veiculo",
+    "orcarouter:deepseek/deepseek-v4.1-flash-1214-free: truncada: falta o marcador final FIM_PROMPT>>>; truncada: nao termina com o fechamento esperado (consolidado ... lacunas); numeros novos (possivelmente inventados): 8.1",
+    "mistral:ministral-14b-latest: truncada: nao termina com o fechamento esperado (consolidado ... lacunas); perdeu secao obrigatoria: busca real; perdeu secao obrigatoria: ponto de partida; perdeu secao obrigatoria: deduplicacao; perdeu secao obrigatoria: tabela de extracao; perdeu secao obrigatoria: integridade; perdeu secao obrigatoria: portugues; perdeu secao obrigatoria: ingles; perdeu secao obrigatoria: espanhol; perdeu bloco B1; perdeu bloco B5; perdeu bloco B7; perdeu bloco B8; perdeu bloco B9; perdeu bloco B11; perdeu horizonte H1; perdeu horizonte HX; perdeu colunas da tabela: id_lote, bloco_principal, blocos_secundarios, titulo, autores, veiculo; curta demais (1104 palavras contra 2706); numeros novos (possivelmente inventados): 100, 40, 50, 60, 70, 80, 90"
+   ],
+   "resultado": "candidata rejeitada na validação",
+   "candidata": "rejeitada",
+   "fim": "24/12 08:51"
   }
  ],
  "ger_idx": 22,
- "est_idx": 7,
+ "est_idx": 0,
  "falhas_estrategia": {},
  "ger_falhas": {
   "groq:openai/gpt-oss-120b": "contexto pequeno: HTTP 413: {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-120b` in organization `[org]` service tier `on_dem",
@@ -276,15 +293,9 @@
  "inicio": "24/12 00:36",
  "github": {
   "job_aberto": "51576466028-1-1798112095",
-  "minutos_job_parcial": 17,
-  "minutos_usados": 17,
+  "minutos_job_parcial": 22,
+  "minutos_usados": 22,
   "teto_minutos": 1700.0
  },
- "em_curso": {
-  "ciclo": 9,
-  "dir": "ciclo/ciclo_009",
-  "fase": "gerando",
-  "vigente_antes": "v2",
-  "inicio": "24/12 08:34"
- }
+ "fundo": {}
 }

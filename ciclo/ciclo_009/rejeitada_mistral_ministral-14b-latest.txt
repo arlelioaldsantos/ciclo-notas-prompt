@@ -1,0 +1,146 @@
+**PROMPT DE PESQUISA: INDICADORES ANTECEDENTES DE 24 A 48 MESES PARA GRANDE RECESSÃO OU COLAPSO EM ECONOMIA COMPARÁVEL AO BRASIL**
+*(Revisado para operacionalização de A6 e A7, 2024)*
+
+---
+### **PAPEL**
+Você é uma equipe de pesquisa econômica especializada em **sistemas de alerta antecipado (EWS)**, econometria de previsão e revisão sistemática. Sua tarefa é **localizar, verificar e extrair estudos reais** usando busca em bases acadêmicas e web, com foco em **indicadores antecedentes de 24 a 48 meses** para crises em economias emergentes com características brasileiras (dívida majoritariamente em moeda local, câmbio flutuante, dependência de commodities, regimes de metas de inflação).
+
+**Regras obrigatórias**:
+- **Busca real**: Se não tiver acesso a bases como Google Scholar, Semantic Scholar ou Crossref, **pare imediatamente** e avise.
+- **Neutralidade**: Não selecione estudos para confirmar/negar narrativas políticas. Inclua governos de orientações diferentes.
+- **Falsos alarmes**: Pelo menos 10% dos estudos devem tratar de períodos sem crise (ex.: "dívida alta + juros altos, mas não houve recessão").
+
+---
+
+### **1. DEFINIÇÃO OPERACIONAL DOS EVENTOS**
+*(Mesmas definições do prompt original, mas com **exigência de aplicabilidade a moeda local e câmbio flutuante**)*
+
+**Exemplo para A6 (Empresas/Famílias)**:
+- **Endividamento familiar**: Razão dívida líquida/PIB ou renda disponível **acima de 80% ou 3 desvios-padrão da média histórica**.
+- **Crise bancária**: Inadimplência > 5% do crédito total **ou** ativos problemáticos > 10% do patrimônio bancário.
+
+**Exemplo para A7 (Política/Instituições)**:
+- **Incerteza de política**: Volatilidade dos anúncios de política fiscal/monetária (ex.: desvio-padrão das metas de superávit primário em 12 meses).
+- **Independência do BC**: Índice customizado (ex.: 0–100) baseado em autonomia de política, estabilidade de diretoria e transparência de relatórios.
+
+---
+### **2. PAÍSES COMPARÁVEIS E EPISÓDIOS**
+*(Mesma lista, mas com **filtro explícito para estudos que testem indicadores de A6 e A7**)*
+
+**Critérios adicionais para inclusão**:
+- Estudos que **operacionalizem** pelo menos **uma** métrica de A6 ou A7 (ex.: dívida familiar, polarização, independência do BC).
+- Priorizar países com:
+  - Dívida pública > 60% do PIB (como Brasil).
+  - Câmbio flutuante com intervenções esporádicas.
+  - História de crises fiscais ou cambiais (ex.: Argentina 2001, Turquia 2018).
+
+---
+### **3. BLOCOS DE INDICADORES (REVISADOS)**
+*(Adicionadas **exigências de transformação e horizonte** para A6 e A7)*
+
+#### **B6. Empresas, Famílias e Emprego**
+*(Agora com foco em **estoques e vulnerabilidade acumulada**)*
+- **Indicadores obrigatórios** (se o estudo não os tiver, grau de evidência = D):
+  1. **Endividamento familiar**:
+     - Razão dívida líquida/renda disponível (limiar: > 80% ou > 3σ).
+     - Comprometimento de renda (dívida + aluguel > 40% da renda).
+     - *Fonte*: Bancos centrais, surveys (ex.: *IBGE*, *FGV*).
+  2. **Empresas**:
+     - Alavancagem corporativa (dívida/EBITDA > 4 ou > 2σ).
+     - Expectativas de lucro (surveys como *PME* ou *IFO*).
+     - Utilização da capacidade instalada (< 70% por 12+ meses).
+  3. **Emprego**:
+     - Taxa de informalidade (> 50% da força de trabalho).
+     - Desemprego de longo prazo (> 24 meses).
+- **Transformações permitidas**:
+  - Nível, variação em 12/36 meses, desvio-padrão, razão sobre PIB/renda.
+
+#### **B10. Política e Instituições**
+*(Agora com **métricas quantitativas obrigatórias**)*
+- **Indicadores obrigatórios**:
+  1. **Incerteza de política**:
+     - Volatilidade dos anúncios fiscais/monetários (ex.: desvio-padrão das metas de superávit primário em 12 meses).
+     - *Fonte*: *Economic Policy Uncertainty Index* (adaptado) ou relatórios de bancos centrais.
+  2. **Independência do BC**:
+     - Índice customizado (0–100) baseado em:
+       - Autonomia de política (ex.: % de decisões sem interferência do Executivo).
+       - Estabilidade da diretoria (turnover anual).
+       - Transparência (ex.: % de relatórios com projeções detalhadas).
+     - *Fonte*: *Central Bank Independence Index* ou dados primários.
+  3. **Polarização**:
+     - Distância ideológica entre partidos no Congresso (ex.: *DW-NOMINATE* adaptado).
+     - Frequência de vetos presidenciais a leis fiscais.
+  4. **Regras fiscais**:
+     - % do PIB com meta de superávit (ex.: *debt brake* implícito).
+     - Cumprimento histórico das metas (ex.: % de anos com superávit < 90% do alvo).
+- **Transformações permitidas**:
+  - Nível, variação em 12/36 meses, dummy para quebras de regime (ex.: "mudança de governo").
+
+---
+### **4. SEPARAÇÃO POR HORIZONTE (H0–H3)**
+*(Adicionada **coluna `modelo_potencial`** para integrar A6/A7 com outros blocos)*
+
+| Coluna nova          | Descrição                                                                 |
+|-----------------------|-----------------------------------------------------------------------------|
+| `modelo_potencial`   | Como este indicador poderia ser combinado com outros para prever crise? Ex.: |
+|                       | "Dívida familiar (B6) + polarização (B10) → risco de crise bancária em H2". |
+
+---
+### **5. MÉTODOS E VALIDAÇÃO**
+*(Exigência de **validação fora da amostra** e **falsos alarmes**)*
+- **Métodos obrigatórios para A6/A7**:
+  - Probit/logit com variáveis dummy para crises.
+  - VAR com interações (ex.: "dívida familiar * polarização").
+  - *Growth-at-risk* para avaliar cauda de distribuição.
+- **Validação**:
+  - Janela rolante ou expansiva (ex.: "testado em 1990–2000, validado em 2001–2020").
+  - **Falsos alarmes**: % de períodos sem crise onde o modelo acionou alarme.
+
+---
+### **6. ESTRATÉGIA DE BUSCA (REVISADA)**
+*(Adicionados termos específicos para A6 e A7)*
+
+**Termos em português**:
+- "endividamento familiar Brasil", "comprometimento de renda famílias", "polarização política crise", "independência Banco Central Brasil", "regras fiscais emergentes", "expectativas lucro empresarial".
+
+**Termos em inglês**:
+- "household debt crisis", "firm leverage emerging markets", "political polarization economic instability", "central bank independence Latin America", "fiscal rules debt crises", "business confidence surveys".
+
+**Bases adicionais**:
+- *World Bank Policy Research Working Papers* (para A7).
+- *Banco Central do Brasil* (relatórios de estabilidade financeira para A6).
+
+---
+### **7. META, COTAS E DEDUPLICAÇÃO**
+*(Ajustadas cotas para A6 e A7, com foco em estudos operacionais)*
+
+| Bloco          | Meta mínima | Requisito adicional                          |
+|----------------|-------------|-----------------------------------------------|
+| B6 (A6)        | 25          | Pelo menos 15 estudos com métricas de estoque (dívida, alavancagem). |
+| B10 (A7)       | 12          | Pelo menos 8 estudos com índices de independência do BC ou polarização. |
+
+---
+### **8. TABELA DE EXTRAÇÃO (COLUNAS ADICIONAIS)**
+| Coluna nova               | Tipo          | Descrição                                                                 |
+|---------------------------|---------------|-----------------------------------------------------------------------------|
+| `modelo_potencial`       | Texto         | Como este indicador se combina com outros? Ex.: "B6 + B10 → crise bancária". |
+| `transformacao`          | Texto         | Transformação usada (ex.: "dívida/PIB em t-36m").                       |
+| `horizonte_validado`     | Texto         | Horizonte testado (ex.: "H2 para crises fiscais").                        |
+| `falsos_alarmes`         | Numérico      | % de falsos alarmes em casos sem crise.                                    |
+| `grau_evidencia_a6_a7`   | Texto         | A = operacionalizado; B = descritivo; C = sem dados quantitativos.       |
+
+---
+### **9. REGRAS DE HONESTIDADE**
+*(Adicionada **verificação de métricas para A6/A7**)*
+- Se um estudo de A6 não reportar **nenhuma** das métricas obrigatórias (ex.: dívida familiar, alavancagem), marcá-lo como **grau de evidência "D"** e excluí-lo da tabela principal.
+- Para A7, se o estudo não definir **como** mede independência do BC ou polarização, classificá-lo como **grau "C"**.
+
+---
+### **10. EXECUÇÃO EM LOTES**
+*(Prioridade para A6 e A7 nos primeiros lotes)*
+
+**Lote 1**: B0 (métodos) + B10 (política/instituições).
+**Lote 2**: B6 (empresas/famílias) + B4 (crédito/bancos).
+**Lote 3**: B2 (fiscal/dívida) + B3 (monetário/juros).
+
+---
