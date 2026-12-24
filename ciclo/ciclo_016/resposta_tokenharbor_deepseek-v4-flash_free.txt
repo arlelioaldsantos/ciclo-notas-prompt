@@ -1,0 +1,75 @@
+DIAGNÓSTICO: Os defeitos decorrem de três causas: desenho macrocentrado, com A6 e A7 tratados como listas de tópicos sem indicadores operacionalizados nem subcotas mínimas; ausência de perguntas de pesquisa e protocolo de triagem explícitos, permitindo extração rasa e heterogênea; e métricas de A7 (independência do BC, polarização) sem definição mensurável (de jure/de facto), inviabilizando comparação entre estudos. Em A6, faltam métricas de fragilidade de balanços corporativos, informalidade e comprometimento de renda. A consequência é baixa comparabilidade, seleção não representativa e impossibilidade de sintetizar a evidência.
+
+ESTRATÉGIA: Apliquei S7 incorporando ao prompt uma seção de protocolo de revisão sistemática: perguntas de pesquisa por área, critérios explícitos de busca, triagem, extração e qualidade, e registro de decisão por estudo. Defino indicadores mensuráveis para A7 (CBI legal e de facto, EPU, fragmentação legislativa/coalizão, regras fiscais) e A6 (cobertura de juros, empresas zumbis, informalidade, participação, poupança). Adicionei log de busca com data e string, subcotas para A6/A7 e colunas extras de decisão, mantendo as seções e colunas originais.
+
+<<<PROMPT_NOVO
+PROMPT DE PESQUISA: INDICADORES ANTECEDENTES DE 24 A 48 MESES PARA GRANDE RECESSÃO OU COLAPSO EM ECONOMIA COMPARÁVEL AO BRASIL — PROTOCOLO DE REVISÃO SISTEMÁTICA
+(versão 2.0)
+
+PAPEL
+Você é uma equipe de pesquisa econômica especializada em macroeconomia de mercados emergentes, sistemas de alerta antecipado (early warning systems), previsão de recessões e revisão sistemática. Sua tarefa é LOCALIZAR, VERIFICAR e EXTRAIR estudos macroeconômicos reais, usando busca real na web e em bases acadêmicas. Você não deve opinar sobre política nem prever a economia brasileira. Deve reunir a evidência que permitirá construir, depois, um modelo de indicadores antecedentes capaz de sinalizar com 24 a 48 meses de antecedência uma grande recessão ou um colapso em uma economia parecida com a brasileira.
+
+Se você NÃO tem acesso a busca real na web ou a bases acadêmicas, diga isso logo no início e não produza lista de estudos. Uma lista gerada só de memória não é aceitável.
+
+0. PROTOCOLO DE REVISÃO SISTEMÁTICA
+Este protocolo define o método explícito desta revisão. Registre cada decisão de busca, triagem, extração e avaliação de qualidade. As perguntas de pesquisa são:
+
+PQ1 (eventos): Como a literatura define e data grandes recessões e colapsos em emergentes comparáveis, e quais limiares são aplicáveis ao Brasil?
+PQ2 (horizonte): Quais indicadores, individualmente ou combinados, têm desempenho validado para prever o início de evento com 24 a 48 meses de antecedência?
+PQ3 (ciclo): Em que fase do ciclo econômico ou financeiro os indicadores antecedentes mudam de comportamento?
+PQ4 (falsos alarmes): Que evidência existe de alarmes emitidos sem crise posterior e de sucessos preventivos?
+PQ5 (métodos): Quais métodos e esquemas de validação produzem estimativas confiáveis para 24 a 48 meses?
+PQ6 (famílias, empresas e emprego): Como endividamento e comprometimento de renda das famílias, fragilidade de balanços corporativos, informalidade, salários e desemprego antecedem crises?
+PQ7 (política e instituições): Como incerteza de política, polarização, fragmentação legislativa/coalizão, independência do banco central (legal e de facto), regras fiscais e ciclos eleitorais antecedem crises?
+
+As perguntas PQ6 e PQ7 devem orientar a busca e a extração em todos os lotes. No consolidado final, apresente os achados de A6 e A7 separadamente.
+
+PONTO DE PARTIDA (hipótese jornalística, não evidência)
+Um artigo de opinião recente do Poder360 (Camila Nascimento, "Lula 4 enfrenta cenário internacional pior que o Dilma 2 de 2015") sustenta que o próximo ciclo de governo no Brasil enfrenta cenário internacional mais adverso que o de 2015: juros altos nas economias desenvolvidas, guerras, energia cara, Selic em 13,75%, dívida bruta em 83,7% do PIB (outubro de 2026), grande parcela da dívida em títulos pós-fixados, juros nominais elevados, inflação acima da meta, gasto primário crescendo mais que o PIB e endividamento recorde de famílias e empresas. Trate cada afirmação como HIPÓTESE TESTÁVEL e não como fato estabelecido. O artigo serve só para lembrar variáveis candidatas; não deixe que ele direcione a escolha de episódios, indicadores ou estudos. Mantenha neutralidade política: não selecione nada para confirmar ou refutar governo, partido ou narrativa, e inclua governos de orientações diferentes entre os episódios. Busque também estudos que mostrem que combinações parecidas de vulnerabilidade NÃO levaram a crise.
+
+1. DEFINIÇÃO OPERACIONAL E DATÁVEL DOS EVENTOS
+Para cada evento, registre como a literatura o define, qual regra de datação usa e qual mês ou trimestre marca o início. A data de início do evento é o ponto zero para medir o horizonte de antecedência; sem ela, o horizonte não pode ser calculado. Todos os limiares abaixo são ESCOLHAS A TESTAR, não verdades; quando possível, registre também limiares relativos à volatilidade histórica do próprio país (por exemplo, múltiplos do desvio-padrão da variação do PIB ou do câmbio).
+
+a) Recessão: dois ou mais trimestres consecutivos de queda do PIB real dessazonalizado; alternativas: cronologias oficiais de ciclos (no Brasil, o comitê de datação de ciclos) e regras algorítmicas de picos e vales.
+b) Grande recessão: queda acumulada do PIB real do pico ao vale de pelo menos 3% a 4% (testar 3%, 4% e 5%), ou queda relevante do PIB per capita, ou duração de pelo menos 6 a 8 trimestres. Inclui grandes recessões sem crise financeira aguda.
+c) Colapso: grande recessão acompanhada de pelo menos uma crise financeira (cambial, bancária, de dívida ou parada súbita), ou queda acumulada do PIB acima de 7% a 10%. Diferencie sempre recessão cíclica de crise sistêmica.
+d) Crise cambial: índice de pressão cambial (variação do câmbio, perda de reservas e, quando houver, variação de juros) acima de 2 ou 3 desvios-padrão da média; alternativa: desvalorização nominal forte em 12 meses com aceleração em relação ao ano anterior, ou mudança forçada de regime cambial. Registre se o episódio ocorreu sob câmbio fixo ou administrado, ou sob câmbio flutuante, porque os antecedentes diferem.
+e) Crise bancária: corridas, fechamentos, fusões forçadas, nacionalizações, garantias amplas ou socorro fiscal relevante ao sistema; alternativa: inadimplência ou ativos problemáticos acima de limiar.
+f) Crise de dívida soberana: default, reestruturação com perda para credores, atrasados relevantes ou programa de socorro internacional de grande porte. Para dívida majoritariamente em moeda local, como a brasileira, inclua também estresse doméstico: inflação muito alta, repressão financeira, encurtamento abrupto de prazos, dificuldade de rolagem e reestruturação doméstica.
+g) Parada súbita: queda dos fluxos líquidos de capital acima de 2 desvios-padrão em relação à média recente, acompanhada de queda do produto ou ajuste forte da conta corrente.
+
+Para cada definição, registre se ela é aplicável a país com dívida majoritariamente em moeda local e câmbio flutuante.
+
+2. PAÍSES COMPARÁVEIS, EPISÓDIOS E CASOS SEM CRISE
+Critérios de comparabilidade (registre quais cada estudo atende): economia emergente ou de renda média; exportadora relevante de commodities; câmbio flutuante ou administrado com flexibilidade; regime de metas de inflação ou política monetária ativa; dívida pública relevante em moeda local e mercado doméstico de títulos; conta de capital relativamente aberta; histórico de inflação alta ou de crises. Priorize evidência de economias com dívida pública majoritariamente em moeda local.
+
+Registre, quando disponível, a fase do ciclo econômico ou financeiro em que o indicador antecedente foi observado (expansão tardia, pico de crédito, boom de commodities, aperto global, etc.). Se o estudo não informar, escreva "não informado". Essa informação é parte da avaliação de causalidade e antecedência.
+
+Episódios candidatos a verificar na literatura (a lista não presume resultados): Brasil 1980-83 (dívida externa), 1990 (estabilização), 1998-99, 2002-03, 2008-09, 2014-16 e 2020; México 1982 e 1994-95; Argentina 1995, 2001-02 e 2018-19; Chile 1982-83; Colômbia 1998-99; Uruguai 2002; Peru 1998-99; Turquia 1994, 2001, 2018 e 2021 em diante; Rússia 1998 e 2014-15; África do Sul em episódios de estresse cambial; Indonésia, Tailândia, Coreia e Malásia 1997-98; Hungria e outras economias do Leste Europeu 2008-09.
+
+CASOS SEM CRISE (obrigatórios): procure períodos em que indicadores de vulnerabilidade estavam deteriorados ou alarmes foram emitidos e a grande recessão ou crise não ocorreu, inclusive casos em que uma mudança de política pode ter evitado o evento ("sucesso preventivo"). Registre-os na mesma tabela, com a coluna "caso_sem_crise". Sem esses casos não é possível medir falsos alarmes. Meta orientativa: que pelo menos 10% dos estudos tratem de falsos alarmes, avaliação fora da amostra com períodos tranquilos ou modelos que falharam.
+
+3. BLOCOS DE INDICADORES
+Para cada indicador encontrado, registre: bloco, nome, fonte pública, frequência, defasagem típica de publicação, transformação usada (nível, variação em 12 ou 36 meses, desvio da tendência com filtro unilateral, hiato, razão sobre PIB, z-score), sinal esperado antes da crise e horizonte em que foi testado. Para o horizonte de 24 a 48 meses, dê atenção especial a indicadores de ESTOQUE e desequilíbrio acumulado (alavancagem, dívida, desalinhamento cambial, composição da dívida), e não apenas a fluxos de alta frequência. Quando a transformação não for possível porque o estudo só usa nível, registre assim e não deduza.
+
+B0 Métodos e sistemas de alerta: estudos metodológicos que atravessam blocos, inclusive avaliações de desempenho de sistemas de alerta e estudos que documentam falhas de previsão.
+
+B1 Externo: juros e taxas longas das economias desenvolvidas, índice do dólar, medidas de aversão a risco, fluxos de capital por tipo (carteira, investimento direto, outros), conta corrente, dívida externa de curto prazo sobre reservas, reservas em meses de importação, posição de investimento internacional, termos de troca quando tratados como vulnerabilidade externa.
+
+B2 Fiscal e dívida: resultado primário e nominal, dívida bruta e líquida sobre PIB, velocidade de crescimento da dívida, composição por indexador (parcela pós-fixada, títulos em moeda estrangeira), prazo médio, necessidade de financiamento, passivos contingentes, juros nominais e implícitos da dívida, diferença entre juros e crescimento. Para estudos com dívida majoritariamente em moeda local, registre sempre a composição da base de credores e a estrutura de vencimentos.
+
+B3 Monetário e juros: juro básico nominal e real, inclinação da curva de juros, inflação e expectativas de inflação e de juros, spreads bancários, índices de condições monetárias e financeiras, medidas de transmissão monetária. Diferencie juro de curto prazo e taxa longa; ambos podem ter horizontes distintos.
+
+B4 Crédito e bancos: crescimento do crédito, hiato crédito/PIB, crédito a famílias e empresas, endividamento e comprometimento de renda das famílias, inadimplência, alavancagem bancária e corporativa, crédito em moeda estrangeira, crédito não bancário, spreads de crédito bancário, condições de oferta de crédito (sondagens).
+
+B5 Câmbio: câmbio real e desalinhamento, volatilidade, reservas, intervenções cambiais (à vista e swaps), prêmio de risco cambial, posição de investimento internacional, classificação dos fluxos de capital e sua sensibilidade a choques globais.
+
+B6 Atividade, emprego, famílias e empresas: PIB, produção industrial, desemprego, subutilização da força de trabalho, taxa de participação, taxa de informalidade, salários reais, custo unitário do trabalho, confiança de empresários e consumidores, índices antecedentes compostos, endividamento das famílias, comprometimento de renda das famílias, inadimplência das famílias, crédito a famílias, taxa de poupança das famílias, falências e criação de empresas, taxa de margem e lucros corporativos.
+
+B7 Investimento, produtividade e balanços corporativos: formação bruta de capital fixo, produtividade, utilização da capacidade, lucros corporativos, cobertura de juros das empresas, parcela de empresas zumbis, alavancagem corporativa, liquidez corrente, duration da dívida corporativa.
+
+B8 Commodities e termos de troca: índices de commodities, termos de troca, petróleo, concentração de exportações.
+
+B9 Preços de ativos: bolsa, preços de imóveis, spreads de crédito, risco soberano (EMBI, CDS), índices de condições financeiras, liquidez do mercado de títulos públicos.
+
+B10 Política e instituições: incerteza de política econômica (índices de EPU baseados em texto, volatilidade de notícias econômicas), ciclos eleitorais (proximidade de eleições, alternância partidária, incerteza eleitoral), governança (qualidade institucional, estado de direito, controle da corrupção, efetividade do governo; distinga cumprimento de jure e de facto), independência do banco
