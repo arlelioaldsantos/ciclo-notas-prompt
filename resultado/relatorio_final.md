@@ -1,6 +1,6 @@
 # Relatório do ciclo de melhoria do prompt de coleta de estudos
 
-Atualizado em 24/12/2026 11:13 (horário de Brasília). Em andamento; o ciclo segue até a meta ou até o teto de minutos do GitHub.
+Atualizado em 24/12/2026 12:17 (horário de Brasília). Em andamento; o ciclo segue até a meta ou até o teto de minutos do GitHub.
 
 Meta pedida: nota mínima 9,5 e média 9,9 em cada área. A meta não é informada aos avaliadores.
 
@@ -47,6 +47,7 @@ Regra de troca: ganho pareado médio por avaliador acima do ruído medido (0,17)
 | 12 | S3 | orcarouter:z-ai/glm-5.3-flash-free | rejeitada | - | - | - | - | candidata rejeitada na validação |
 | 13 | S4 | requesty:google/gemma-4-31b-it | rejeitada | - | - | - | - | candidata rejeitada na validação |
 | 14 | S5 | gemini:gemini-3-flash-preview | rejeitada | - | - | - | - | candidata rejeitada na validação |
+| 15 | S6 | sealion:aisingapore/Qwen-SEA-LION-v5-397B-A17B-Plus-NVFP4 | c015_S6 | 8 | 7,91 | 8,51 | 0,59 | vigente mantida (pares insuficientes) (encerrada com os pares validos; pendentes sem cota) |
 
 Candidatas rejeitadas na validação:
 
@@ -61,7 +62,7 @@ Candidatas rejeitadas na validação:
 - ciclo 13 (requesty:google/gemma-4-31b-it, S4): gemini:gemini-3.5-flash: truncada: nao termina com o fechamento esperado (consolidado ... lacunas); numeros novos (possivelmente inventados): 33; requesty:google/gemma-4-31b-it: truncada: nao termina com o fechamento esperado (consolidado ... lacunas)
 - ciclo 14 (gemini:gemini-3-flash-preview, S5): gemini:gemini-3-flash-preview: truncada: nao termina com o fechamento esperado (consolidado ... lacunas); perdeu secao obrigatoria: integridade; perdeu secao obrigatoria: execucao em lotes; curta demais (1115 palavras contra 2706); numeros novos (possivelmente inventados): 35, 80
 
-Estratégias já tentadas: rodada anterior: revisao manual v3; rodada anterior: protocolo de decisao e fichas operacionais (inferaft deepseek); rodada anterior: criterios de regime, validacao com vintages e cotas por bloco (SEA-LION); rodada anterior: arvore de classificacao e fichas por area (tokenharbor deepseek); rodada anterior: proposta ministral-14b; rodada anterior: v4 = SEA-LION + ajustes manuais; ciclo 1: S1 por tokenharbor:deepseek-v4-flash:free; ciclo 2: S2 por cohere:command-a-03-2025; ciclo 3: S3 por zai:glm-4.7-flash; ciclo 4: S4 por gemini:gemini-3-flash-preview; ciclo 5: S5 por requesty:google/gemma-4-31b-it; ciclo 6: S6 por cohere:command-a-plus-05-2026; ciclo 8: S7 por requesty:google/gemma-4-31b-it; ciclo 9: S8 por mistral:ministral-14b-latest; ciclo 10: S1 por tokenharbor:deepseek-v4.1-flash:free; ciclo 11: S2 por tokenharbor:deepseek-v4-flash:free; ciclo 12: S3 por orcarouter:z-ai/glm-5.3-flash-free; ciclo 13: S4 por requesty:google/gemma-4-31b-it; ciclo 14: S5 por gemini:gemini-3-flash-preview
+Estratégias já tentadas: rodada anterior: revisao manual v3; rodada anterior: protocolo de decisao e fichas operacionais (inferaft deepseek); rodada anterior: criterios de regime, validacao com vintages e cotas por bloco (SEA-LION); rodada anterior: arvore de classificacao e fichas por area (tokenharbor deepseek); rodada anterior: proposta ministral-14b; rodada anterior: v4 = SEA-LION + ajustes manuais; ciclo 1: S1 por tokenharbor:deepseek-v4-flash:free; ciclo 2: S2 por cohere:command-a-03-2025; ciclo 3: S3 por zai:glm-4.7-flash; ciclo 4: S4 por gemini:gemini-3-flash-preview; ciclo 5: S5 por requesty:google/gemma-4-31b-it; ciclo 6: S6 por cohere:command-a-plus-05-2026; ciclo 8: S7 por requesty:google/gemma-4-31b-it; ciclo 9: S8 por mistral:ministral-14b-latest; ciclo 10: S1 por tokenharbor:deepseek-v4.1-flash:free; ciclo 11: S2 por tokenharbor:deepseek-v4-flash:free; ciclo 12: S3 por orcarouter:z-ai/glm-5.3-flash-free; ciclo 13: S4 por requesty:google/gemma-4-31b-it; ciclo 14: S5 por gemini:gemini-3-flash-preview; ciclo 15: S6 por sealion:aisingapore/Qwen-SEA-LION-v5-397B-A17B-Plus-NVFP4
 
 ## Participantes da vigente (101)
 
@@ -73,7 +74,7 @@ groq:openai/gpt-oss-120b, groq:qwen/qwen3.8-27b, groq:openai/gpt-oss-20b, gemini
 - groq:allam-2-7b: incapaz de ler o prompt inteiro: groq allam-2-7b: contexto de 4.096 tokens; recusa o pedido (reduce the length of the messages)
 - gemini:gemma-4-31b-it: fora do ar ou instavel
 - openrouter:google/gemma-4-26b-a4b-it:free: limite de taxa (429)
-- openrouter:recursive/flint-v1.1:free: sem JSON final (resposta truncada ou fora do formato)
+- openrouter:recursive/flint-v1.1:free: outro erro
 - openrouter:~recursive/flint-latest:free: outro erro
 - openrouter:google/gemma-4-31b-it:free: limite de taxa (429)
 - openrouter:z-ai/glm-5.3:free: limite de taxa (429)
@@ -163,8 +164,8 @@ groq:openai/gpt-oss-120b, groq:qwen/qwen3.8-27b, groq:openai/gpt-oss-20b, gemini
 
 Modelos no pool atual: 186. Capazes de ler o prompt inteiro: 149. Incapazes: 37.
 
-Rodada de fundo da versão vigente (incorporada a este processo): em andamento; ultima fatia em 24/12 11:13.
+Rodada de fundo da versão vigente (incorporada a este processo): em andamento; ultima fatia em 24/12 12:17.
 
-Minutos do GitHub usados (acumulado, com preparo, arredondado para cima): 160 de 1700.
+Minutos do GitHub usados (acumulado, com preparo, arredondado para cima): 224 de 1700.
 
-Provedores com cota diária esgotada agora: aethercomputee, bazaarlink, cloudflare, inferaft, kiosapi, plugsky, regolo, vaaya
+Provedores com cota diária esgotada agora: aethercomputee, bazaarlink, cloudflare, inferaft, kiosapi, meganova, plugsky, regolo, vaaya
