@@ -1,0 +1,850 @@
+23/12 23:51:28 inicio rodada rodada1_v2; modelos cadastrados 173; prompt versoes/prompt_v2.txt; rapidos=False
+23/12 23:51:28 ERRO cloudflare:@cf/ibm-granite/granite-4.0-h-micro [cota diaria esgotada] HTTP 429: {"errors":[{"message":"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid pl
+23/12 23:51:28 ERRO unorouter:gpt-6:free [limite de taxa (429)] HTTP 429: {"error":{"message":"Too many requests. The free tier allows 1 request(s) every 1 min per account on gpt-6:free. Nothing is used up, retry in 60s. The
+23/12 23:51:28 ERRO cloudflare:@cf/meta/llama-3.2-3b-instruct [descontinuado ou 404] HTTP 410: {"errors":[{"message":"AiError: Model has been deprecated: @cf/meta/llama-3.2-3b-instruct was deprecated on 2026-11-20. See the model catalog for alte
+23/12 23:51:29 ERRO aethercomputee:mimo-2.6-flash [cota diaria esgotada] HTTP 429: {"error":{"message":"Daily free token allowance (5,000,000 tokens / day) not claimed yet for today. Please click 'Claim 5M Tokens' on your dashboard a
+23/12 23:51:29 ERRO gemini:gemini-3.8-flash [cota diaria esgotada] HTTP 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on t
+23/12 23:51:29 OK gemini:gemini-flash-lite-latest (0.8s)
+23/12 23:51:30 OK gemini:gemini-3.5-flash-lite (1.7s)
+23/12 23:51:30 ERRO kiosapi:zai/glm-4.7-flash [cota diaria esgotada] HTTP 429: {"error":{"message":"Kuota gratis Kiosapi sedang penuh hari ini. Coba lagi nanti, atau gunakan model berbayar tanpa batas.","type":"free_quota_exhaust
+23/12 23:51:30 OK groq:qwen/qwen3.8-27b (1.8s)
+23/12 23:51:30 ERRO groq:openai/gpt-oss-safeguard-20b [contexto pequeno] HTTP 413: {"error":{"message":"Request too large for model `openai/gpt-oss-safeguard-20b` in organization `[org]` service tier `on_dema
+23/12 23:51:30 OK groq:openai/gpt-oss-20b (1.4s)
+23/12 23:51:30 ERRO groq:allam-2-7b [outro erro] HTTP 400: {"error":{"message":"Please reduce the length of the messages or completion.","type":"invalid_request_error","param":"messages"}}
+
+23/12 23:51:31 OK groq:openai/gpt-oss-120b (2.9s)
+23/12 23:51:32 OK synap:qwen3-coder-30b (4.5s)
+23/12 23:51:32 roteador synap terminou
+23/12 23:51:33 OK meganova:meganova-ai/manta-mini-1.0 (4.7s)
+23/12 23:51:33 OK vaaya:google/gemma-4-26b-a4b-it:free (5.3s)
+23/12 23:51:33 OK mistral:ministral-3b-latest (5.5s)
+23/12 23:51:34 OK plugsky:plugsky-lite (5.8s)
+23/12 23:51:34 OK kilo:upstage/solar-mini-4-5-free (5.9s)
+23/12 23:51:34 OK cohere:command-r7b-12-2024 (5.8s)
+23/12 23:51:37 JSON incompleto aihorde:koboldcpp/gemma-4-31B-it-heretic: sem JSON completo
+23/12 23:51:40 OK cohere:command-a-03-2025 (11.9s)
+23/12 23:51:41 OK typhoon:typhoon-v2.5-30b-a3b-instruct (13.3s)
+23/12 23:51:41 roteador typhoon terminou
+23/12 23:51:41 ERRO gemini:gemma-4-31b-it [fora do ar ou instavel] HTTP 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try a
+23/12 23:51:42 OK mistral:ministral-8b-latest (14.0s)
+23/12 23:51:45 OK mistral:codestral-latest (2.9s)
+23/12 23:51:46 OK regolo:deepseek-v4.1-flash (17.9s)
+23/12 23:51:47 OK mistral:voxtral-small-latest (2.2s)
+23/12 23:51:48 ERRO cloudflare:@cf/ibm-granite/granite-4.0-h-micro [cota diaria esgotada] HTTP 429: {"errors":[{"message":"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid pl
+23/12 23:51:49 ERRO cloudflare:@cf/meta/llama-3.2-3b-instruct [descontinuado ou 404] HTTP 410: {"errors":[{"message":"AiError: Model has been deprecated: @cf/meta/llama-3.2-3b-instruct was deprecated on 2026-11-20. See the model catalog for alte
+23/12 23:51:49 OK nvidia:poolside/laguna-xs-2.1 (20.2s)
+23/12 23:51:49 ERRO inferaft:deepseek-v4.1-flash [cota diaria esgotada] HTTP 429: {"error":{"message":"Free requests are at capacity right now. Retry in a few seconds, or activate a plan at inferaft.com/pricing for priority.","type"
+23/12 23:51:49 ERRO gemini:gemini-3.8-flash [cota diaria esgotada] HTTP 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on t
+23/12 23:51:50 ERRO aihorde:koboldcpp/gemma-4-E4B-it-Q4_K_M [sem worker (aihorde)] aihorde: no worker can serve koboldcpp/gemma-4-E4B-it-Q4_K_M
+23/12 23:51:50 OK mistral:mistral-code-fim-latest (2.6s)
+23/12 23:51:50 ERRO groq:openai/gpt-oss-safeguard-20b [contexto pequeno] HTTP 413: {"error":{"message":"Request too large for model `openai/gpt-oss-safeguard-20b` in organization `[org]` service tier `on_dema
+23/12 23:51:50 OK meganova:meganova-ai/manta-flash-1.0 (22.0s)
+23/12 23:51:50 ERRO groq:allam-2-7b [outro erro] HTTP 400: {"error":{"message":"Please reduce the length of the messages or completion.","type":"invalid_request_error","param":"messages"}}
+
+23/12 23:51:52 OK llmkiwi:auto (23.8s)
+23/12 23:51:52 roteador llmkiwi terminou
+23/12 23:51:59 OK meganova:mistralai/Mistral-Small-3.2-24B-Instruct-2506 (26.0s)
+23/12 23:52:04 JSON incompleto orcarouter:deepseek/deepseek-v4.1-flash-1214-free: sem JSON completo
+23/12 23:52:07 ERRO aethercomputee:mimo-2.6-flash [cota diaria esgotada] HTTP 429: {"error":{"message":"Daily free token allowance (5,000,000 tokens / day) not claimed yet for today. Please click 'Claim 5M Tokens' on your dashboard a
+23/12 23:52:07 OK tokenharbor:deepseek-v4.1-flash:free (38.8s)
+23/12 23:52:09 OK regolo:gpt-oss-20b (23.6s)
+23/12 23:52:11 ERRO kiosapi:zai/glm-4.7-flash [cota diaria esgotada] HTTP 429: {"error":{"message":"Kuota gratis Kiosapi sedang penuh hari ini. Coba lagi nanti, atau gunakan model berbayar tanpa batas.","type":"free_quota_exhaust
+23/12 23:52:12 OK mistral:ministral-14b-latest (39.1s)
+23/12 23:52:12 roteador mistral terminou
+23/12 23:52:13 ERRO aihorde:koboldcpp/gemma-4-E4B-it-Q4_K_M [sem worker (aihorde)] aihorde: no worker can serve koboldcpp/gemma-4-E4B-it-Q4_K_M
+23/12 23:52:14 OK zai:glm-4.5-flash (46.4s)
+23/12 23:52:15 OK cohere:c4ai-aya-expanse-32b (40.4s)
+23/12 23:52:15 roteador cohere terminou
+23/12 23:52:15 ERRO zai:glm-4.7-flash [limite de taxa (429)] HTTP 429: {"error":{"code":"1305","message":"The service may be temporarily overloaded, please try again later"}}
+23/12 23:52:17 JSON incompleto openrouter:nvidia/nemotron-3.5-lightning:free: sem JSON completo
+23/12 23:52:20 JSON incompleto aihorde:koboldcpp/gemma-4-31B-it-heretic: sem JSON completo
+23/12 23:52:20 OK nvidia:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning (51.5s)
+23/12 23:52:21 ERRO nvidia:nvidia/nemotron-3-ultra-550b-a55b [descontinuado ou 404] HTTP 404: {"status":404,"title":"Not Found","detail":"Function '8c5526a6-7ce6-4d65-b5d6-62c72144cf15': Not found for account 'UuWZZ8jHCzZTBL9MP6x5OYF_JYVZiWKyLU
+23/12 23:52:22 OK meganova:BruhzWater/Sapphira-L3.3-70b-0.1 (31.4s)
+23/12 23:52:22 OK meganova:Steelskull/L3.3-MS-Nevoria-70b (23.6s)
+23/12 23:52:22 ERRO meganova:Sao10K/L3-70B-Euryale-v2.1 [contexto pequeno] HTTP 400: {"error":{"message":"Context window exceeded: the request is too long for this model. Please reduce the prompt or message length.","type":"server_erro
+23/12 23:52:23 ERRO bazaarlink:nvidia/nemotron-3.5-lightning-free:free [resposta vazia] empty response
+23/12 23:52:23 OK inferaft:deepseek-v4.1-flash (14.4s)
+23/12 23:52:23 roteador inferaft terminou
+23/12 23:52:24 OK vaaya:openai/gpt-oss-120b:free (50.4s)
+23/12 23:52:28 ERRO plugsky:plugsky-micro [cota diaria esgotada] HTTP 429: {"error":{"message":"Shared capacity is saturated right now. Retry in 60 seconds, or upgrade for priority capacity. If plugsky-lite is healthy, try it
+23/12 23:52:28 OK vaaya:deepseek/deepseek-v4.1-flash:free (4.4s)
+23/12 23:52:28 ERRO cloudflare:@cf/ibm-granite/granite-4.0-h-micro [cota diaria esgotada] HTTP 429: {"errors":[{"message":"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid pl
+23/12 23:52:28 ERRO vaaya:openai/gpt-oss-20b:free [cota diaria esgotada] HTTP 429: {"error":{"type":"rate_limit_error","code":"free_daily_limit","message":"This request needs about 5,659 tokens plus room for the answer, and 1,571 of 
+23/12 23:52:29 ERRO cloudflare:@cf/meta/llama-3.2-3b-instruct [descontinuado ou 404] HTTP 410: {"errors":[{"message":"AiError: Model has been deprecated: @cf/meta/llama-3.2-3b-instruct was deprecated on 2026-11-20. See the model catalog for alte
+23/12 23:52:29 ERRO unorouter:gpt-6:free [limite de taxa (429)] HTTP 429: {"error":{"message":"Too many requests. The free tier allows 1 request(s) every 1 min per account on gpt-6:free. Nothing is used up, retry in 60s. The
+23/12 23:52:29 ERRO gemini:gemini-3.8-flash [cota diaria esgotada] HTTP 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on t
+23/12 23:52:30 ERRO groq:openai/gpt-oss-safeguard-20b [contexto pequeno] HTTP 413: {"error":{"message":"Request too large for model `openai/gpt-oss-safeguard-20b` in organization `[org]` service tier `on_dema
+23/12 23:52:31 ERRO groq:allam-2-7b [outro erro] HTTP 400: {"error":{"message":"Please reduce the length of the messages or completion.","type":"invalid_request_error","param":"messages"}}
+
+23/12 23:52:34 JSON incompleto sealion:aisingapore/Qwen-SEA-LION-v5-27B: sem JSON completo
+23/12 23:52:34 OK meganova:FallenMerick/MN-Violet-Lotus-12B (11.7s)
+23/12 23:52:34 ERRO meganova:Sao10K/L3-8B-Stheno-v3.2 [contexto pequeno] HTTP 400: {"error":{"message":"Context window exceeded: this model accepts up to 8192 tokens, but the request had 9919 tokens. Please reduce the prompt or messa
+23/12 23:52:36 ERRO gemini:gemma-4-31b-it [fora do ar ou instavel] HTTP 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try a
+23/12 23:52:37 JSON incompleto aihorde:koboldcpp/gemma-4-31B-it-heretic: sem JSON completo
+23/12 23:52:38 JSON incompleto requesty:nvidia/nemotron-3.5-lightning-30b-a3b: sem JSON completo
+23/12 23:52:39 OK gemini:gemini-3.5-flash (69.8s)
+23/12 23:52:41 ERRO nvidia:nvidia/nemotron-3-ultra-550b-a55b [descontinuado ou 404] HTTP 404: {"status":404,"title":"Not Found","detail":"Function '8c5526a6-7ce6-4d65-b5d6-62c72144cf15': Not found for account 'UuWZZ8jHCzZTBL9MP6x5OYF_JYVZiWKyLU
+23/12 23:52:41 OK gemini:gemini-3.1-flash-lite (2.0s)
+23/12 23:52:43 ERRO meganova:Sao10K/L3-70B-Euryale-v2.1 [contexto pequeno] HTTP 400: {"error":{"message":"Context window exceeded: the request is too long for this model. Please reduce the prompt or message length.","type":"server_erro
+23/12 23:52:47 ERRO aethercomputee:mimo-2.6-flash [cota diaria esgotada] HTTP 429: {"error":{"message":"Daily free token allowance (5,000,000 tokens / day) not claimed yet for today. Please click 'Claim 5M Tokens' on your dashboard a
+23/12 23:52:49 JSON incompleto orcarouter:deepseek/deepseek-v4.1-flash-1214-free: sem JSON completo
+23/12 23:52:49 ERRO vaaya:openai/gpt-oss-20b:free [cota diaria esgotada] HTTP 429: {"error":{"type":"rate_limit_error","code":"free_daily_limit","message":"This request needs about 5,659 tokens plus room for the answer, and 1,571 of 
+23/12 23:52:49 OK gemini:gemini-3-flash-preview (7.9s)
+23/12 23:52:49 ERRO gemini:gemini-flash-latest [cota diaria esgotada] HTTP 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on t
+23/12 23:52:54 ERRO kiosapi:zai/glm-4.7-flash [cota diaria esgotada] HTTP 429: {"error":{"message":"Kuota gratis Kiosapi sedang penuh hari ini. Coba lagi nanti, atau gunakan model berbayar tanpa batas.","type":"free_quota_exhaust
+23/12 23:52:54 JSON incompleto aihorde:koboldcpp/gemma-4-31B-it-heretic: sem JSON completo
+23/12 23:52:55 ERRO meganova:Sao10K/L3-8B-Stheno-v3.2 [contexto pequeno] HTTP 400: {"error":{"message":"Context window exceeded: this model accepts up to 8192 tokens, but the request had 9919 tokens. Please reduce the prompt or messa
+23/12 23:52:56 ERRO aihorde:koboldcpp/gemma-4-E4B-it-Q4_K_M [sem worker (aihorde)] aihorde: no worker can serve koboldcpp/gemma-4-E4B-it-Q4_K_M
+23/12 23:53:08 OK tokenharbor:deepseek-v4-flash:free (61.4s)
+23/12 23:53:09 ERRO gemini:gemini-flash-latest [cota diaria esgotada] HTTP 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on t
+23/12 23:53:11 JSON incompleto aihorde:koboldcpp/gemma-4-31B-it-heretic: sem JSON completo
+23/12 23:53:13 OK kilo:kilo-auto/free (99.4s)
+23/12 23:53:13 JSON incompleto nvidia:nvidia/nemotron-3.5-lightning-30b-a3b: sem JSON completo
+23/12 23:53:21 ERRO nvidia:nvidia/nemotron-3-ultra-550b-a55b [descontinuado ou 404] HTTP 404: {"status":404,"title":"Not Found","detail":"Function '8c5526a6-7ce6-4d65-b5d6-62c72144cf15': Not found for account 'UuWZZ8jHCzZTBL9MP6x5OYF_JYVZiWKyLU
+23/12 23:53:23 ERRO meganova:Sao10K/L3-70B-Euryale-v2.1 [contexto pequeno] HTTP 400: {"error":{"message":"Context window exceeded: the request is too long for this model. Please reduce the prompt or message length.","type":"server_erro
+23/12 23:53:27 OK kilo:stealth/glyph-cluster (118.9s)
+23/12 23:53:31 OK orcarouter:deepseek/deepseek-v4.1-flash-1214-free (32.2s)
+23/12 23:53:32 JSON incompleto openrouter:nvidia/nemotron-3.5-lightning:free: sem JSON completo
+23/12 23:53:32 OK sealion:aisingapore/Qwen-SEA-LION-v5-27B (48.4s)
+23/12 23:53:33 ERRO unorouter:gpt-6:free [limite de taxa (429)] HTTP 429: {"error":{"message":"Too many requests. The free tier allows 1 request(s) every 1 min per account on gpt-6:free. Nothing is used up, retry in 60s. The
+23/12 23:53:33 ERRO vaaya:openai/gpt-oss-20b:free [cota diaria esgotada] HTTP 429: {"error":{"type":"rate_limit_error","code":"free_daily_limit","message":"This request needs about 5,659 tokens plus room for the answer, and 1,571 of 
+23/12 23:53:33 ERRO cheapllm:qwen4-35b-a3b [outro erro] watchdog 240s exceeded
+23/12 23:53:35 ERRO meganova:Sao10K/L3-8B-Stheno-v3.2 [contexto pequeno] HTTP 400: {"error":{"message":"Context window exceeded: this model accepts up to 8192 tokens, but the request had 9919 tokens. Please reduce the prompt or messa
+23/12 23:53:48 ERRO cloudflare:@cf/ibm-granite/granite-4.0-h-micro [cota diaria esgotada] HTTP 429: {"errors":[{"message":"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid pl
+23/12 23:53:49 ERRO cloudflare:@cf/meta/llama-3.2-3b-instruct [descontinuado ou 404] HTTP 410: {"errors":[{"message":"AiError: Model has been deprecated: @cf/meta/llama-3.2-3b-instruct was deprecated on 2026-11-20. See the model catalog for alte
+23/12 23:53:49 ERRO gemini:gemini-flash-latest [cota diaria esgotada] HTTP 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on t
+23/12 23:53:50 ERRO groq:openai/gpt-oss-safeguard-20b [contexto pequeno] HTTP 413: {"error":{"message":"Request too large for model `openai/gpt-oss-safeguard-20b` in organization `[org]` service tier `on_dema
+23/12 23:53:51 ERRO groq:allam-2-7b [outro erro] HTTP 400: {"error":{"message":"Please reduce the length of the messages or completion.","type":"invalid_request_error","param":"messages"}}
+
+23/12 23:53:51 ERRO gemini:gemini-3.8-flash [fora do ar ou instavel] HTTP 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try a
+23/12 23:53:52 ERRO bazaarlink:nvidia/nemotron-3.5-lightning-free:free [resposta vazia] empty response
+23/12 23:53:53 JSON incompleto requesty:nvidia/nemotron-3.5-lightning-30b-a3b: sem JSON completo
+23/12 23:53:58 ERRO gemini:gemma-4-31b-it [fora do ar ou instavel] HTTP 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try a
+23/12 23:54:04 OK zai:glm-4.7-flash (49.0s)
+23/12 23:54:04 roteador zai terminou
+23/12 23:54:08 ERRO aethercomputee:mimo-2.6-flash [cota diaria esgotada] HTTP 429: {"error":{"message":"Daily free token allowance (5,000,000 tokens / day) not claimed yet for today. Please click 'Claim 5M Tokens' on your dashboard a
+23/12 23:54:12 ERRO plugsky:plugsky-micro [cota diaria esgotada] HTTP 429: {"error":{"message":"Shared capacity is saturated right now. Retry in 60 seconds, or upgrade for priority capacity. If plugsky-lite is healthy, try it
+23/12 23:54:18 ERRO aihorde:koboldcpp/gemma-4-E4B-it-Q4_K_M [sem worker (aihorde)] aihorde: no worker can serve koboldcpp/gemma-4-E4B-it-Q4_K_M
+23/12 23:54:19 ERRO kiosapi:zai/glm-4.7-flash [cota diaria esgotada] HTTP 429: {"error":{"message":"Kuota gratis Kiosapi sedang penuh hari ini. Coba lagi nanti, atau gunakan model berbayar tanpa batas.","type":"free_quota_exhaust
+23/12 23:54:34 JSON incompleto nvidia:nvidia/nemotron-3.5-lightning-30b-a3b: sem JSON completo
+23/12 23:54:42 ERRO nvidia:nvidia/nemotron-3-ultra-550b-a55b [descontinuado ou 404] HTTP 404: {"status":404,"title":"Not Found","detail":"Function '8c5526a6-7ce6-4d65-b5d6-62c72144cf15': Not found for account 'UuWZZ8jHCzZTBL9MP6x5OYF_JYVZiWKyLU
+23/12 23:54:44 ERRO meganova:Sao10K/L3-70B-Euryale-v2.1 [contexto pequeno] HTTP 400: {"error":{"message":"Context window exceeded: the request is too long for this model. Please reduce the prompt or message length.","type":"server_erro
+23/12 23:54:46 JSON incompleto orcarouter:z-ai/glm-5.3-flash-free: sem JSON completo
+23/12 23:54:53 OK openrouter:nvidia/nemotron-3.5-lightning:free (70.9s)
+23/12 23:54:53 ERRO unorouter:gpt-6:free [limite de taxa (429)] HTTP 429: {"error":{"message":"Too many requests. The free tier allows 1 request(s) every 1 min per account on gpt-6:free. Nothing is used up, retry in 60s. The
+23/12 23:54:53 ERRO vaaya:openai/gpt-oss-20b:free [cota diaria esgotada] HTTP 429: {"error":{"type":"rate_limit_error","code":"free_daily_limit","message":"This request needs about 5,659 tokens plus room for the answer, and 1,571 of 
+23/12 23:54:56 ERRO meganova:Sao10K/L3-8B-Stheno-v3.2 [contexto pequeno] HTTP 400: {"error":{"message":"Context window exceeded: this model accepts up to 8192 tokens, but the request had 9919 tokens. Please reduce the prompt or messa
+23/12 23:54:59 OK sealion:aisingapore/Qwen-SEA-LION-v5-397B-A17B-Plus-NVFP4 (87.1s)
+23/12 23:55:09 ERRO gemini:gemini-flash-latest [cota diaria esgotada] HTTP 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on t
+23/12 23:55:14 OK requesty:nvidia/nemotron-3.5-lightning-30b-a3b (70.6s)
+23/12 23:55:14 ERRO requesty:nvidia/nemotron-3-ultra-550b-a55b [descontinuado ou 404] HTTP 404: {"error":{"origin":"provider","message":"Function '8c5526a6-7ce6-4d65-b5d6-62c72144cf15': Not found for account 'E1-lfmGI06IkBizf7viTv6_Hy8azvwSNB7bgo
+23/12 23:55:28 ERRO nvidia:nvidia/nemotron-3.5-bolt-e4b [outro erro] watchdog 240s exceeded
+23/12 23:55:31 ERRO bazaarlink:nvidia/nemotron-3.5-lightning-free:free [resposta vazia] empty response
+23/12 23:55:34 ERRO requesty:nvidia/nemotron-3-ultra-550b-a55b [descontinuado ou 404] HTTP 404: {"error":{"origin":"provider","message":"Function '8c5526a6-7ce6-4d65-b5d6-62c72144cf15': Not found for account 'E1-lfmGI06IkBizf7viTv6_Hy8azvwSNB7bgo
+23/12 23:55:40 OK sealion:aisingapore/Nemotron-SEA-LION-v4.8-120B-A12B (40.2s)
+23/12 23:55:42 OK kilo:recursive/flint-v1.1:free (149.0s)
+23/12 23:55:43 ERRO kilo:nvidia/nemotron-3-ultra-550b-a55b:free [descontinuado ou 404] HTTP 404: {"error":{"message":"Provider returned error","code":404,"metadata":{"raw":"{\"status\":404,\"title\":\"Not Found\",\"detail\":\"Function '8c5526a6-7c
+23/12 23:55:48 OK openrouter:openrouter/free (55.2s)
+23/12 23:55:48 ERRO openrouter:google/gemma-4-26b-a4b-it:free [limite de taxa (429)] HTTP 429: {"error":{"message":"Provider returned error","code":429,"metadata":{"raw":"google/gemma-4-26b-a4b-it:free is temporarily rate-limited upstream. Pleas
+23/12 23:55:52 JSON incompleto nvidia:nvidia/nemotron-3.5-lightning-30b-a3b: sem JSON completo
+23/12 23:55:58 ERRO cheapllm:qwen4-35b-a3b [outro erro] watchdog 240s exceeded
+23/12 23:56:01 OK kilo:~recursive/flint-latest:free (153.8s)
+23/12 23:56:02 ERRO gemini:gemma-4-31b-it [fora do ar ou instavel] HTTP 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try a
+23/12 23:56:04 OK orcarouter:z-ai/glm-5.3-flash-free (67.3s)
+23/12 23:56:04 roteador orcarouter terminou
+23/12 23:56:06 OK plugsky:plugsky-micro (54.2s)
+23/12 23:56:06 roteador plugsky terminou
+23/12 23:56:07 OK regolo:apertus-70b (237.3s)
+23/12 23:56:13 OK tokenharbor:mimo-v2.5:free (184.7s)
+23/12 23:56:21 ERRO requesty:nvidia/nemotron-3-ultra-550b-a55b [descontinuado ou 404] HTTP 404: {"error":{"origin":"provider","message":"Function '8c5526a6-7ce6-4d65-b5d6-62c72144cf15': Not found for account 'E1-lfmGI06IkBizf7viTv6_Hy8azvwSNB7bgo
+23/12 23:56:21 ERRO kilo:nvidia/nemotron-3-ultra-550b-a55b:free [descontinuado ou 404] HTTP 404: {"error":{"message":"Provider returned error","code":404,"metadata":{"raw":"{\"status\":404,\"title\":\"Not Found\",\"detail\":\"Function '8c5526a6-7c
+23/12 23:56:22 OK kilo:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free (21.3s)
+23/12 23:56:26 OK regolo:gpt-oss-120b (19.8s)
+23/12 23:56:28 ERRO cloudflare:@cf/ibm-granite/granite-4.0-h-micro [cota diaria esgotada] HTTP 429: {"errors":[{"message":"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid pl
+23/12 23:56:29 ERRO cloudflare:@cf/meta/llama-3.2-3b-instruct [descontinuado ou 404] HTTP 410: {"errors":[{"message":"AiError: Model has been deprecated: @cf/meta/llama-3.2-3b-instruct was deprecated on 2026-11-20. See the model catalog for alte
+23/12 23:56:31 ERRO groq:openai/gpt-oss-safeguard-20b [contexto pequeno] HTTP 413: {"error":{"message":"Request too large for model `openai/gpt-oss-safeguard-20b` in organization `[org]` service tier `on_dema
+23/12 23:56:31 ERRO groq:allam-2-7b [outro erro] HTTP 400: {"error":{"message":"Please reduce the length of the messages or completion.","type":"invalid_request_error","param":"messages"}}
+
+23/12 23:56:32 ERRO gemini:gemini-3.8-flash [cota diaria esgotada] HTTP 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on t
+23/12 23:56:48 ERRO openrouter:google/gemma-4-26b-a4b-it:free [limite de taxa (429)] HTTP 429: {"error":{"message":"Provider returned error","code":429,"metadata":{"raw":"google/gemma-4-26b-a4b-it:free is temporarily rate-limited upstream. Pleas
+23/12 23:56:49 ERRO aethercomputee:mimo-2.6-flash [cota diaria esgotada] HTTP 429: {"error":{"message":"Daily free token allowance (5,000,000 tokens / day) not claimed yet for today. Please click 'Claim 5M Tokens' on your dashboard a
+23/12 23:56:50 OK regolo:mistral-small-4-119b (23.6s)
+23/12 23:57:01 ERRO kilo:nvidia/nemotron-3-ultra-550b-a55b:free [descontinuado ou 404] HTTP 404: {"error":{"message":"Provider returned error","code":404,"metadata":{"raw":"{\"status\":404,\"title\":\"Not Found\",\"detail\":\"Function '8c5526a6-7c
+23/12 23:57:01 ERRO kiosapi:zai/glm-4.7-flash [cota diaria esgotada] HTTP 429: {"error":{"message":"Kuota gratis Kiosapi sedang penuh hari ini. Coba lagi nanti, atau gunakan model berbayar tanpa batas.","type":"free_quota_exhaust
+23/12 23:57:01 ERRO aihorde:koboldcpp/gemma-4-E4B-it-Q4_K_M [sem worker (aihorde)] aihorde: no worker can serve koboldcpp/gemma-4-E4B-it-Q4_K_M
+23/12 23:57:08 JSON incompleto nvidia:nvidia/nemotron-3.5-lightning-30b-a3b: sem JSON completo
+23/12 23:57:21 OK regolo:gemma4-31b (30.9s)
+23/12 23:57:22 ERRO nvidia:nvidia/nemotron-3-ultra-550b-a55b [descontinuado ou 404] HTTP 404: {"status":404,"title":"Not Found","detail":"Function '8c5526a6-7ce6-4d65-b5d6-62c72144cf15': Not found for account 'UuWZZ8jHCzZTBL9MP6x5OYF_JYVZiWKyLU
+23/12 23:57:24 ERRO meganova:Sao10K/L3-70B-Euryale-v2.1 [contexto pequeno] HTTP 400: {"error":{"message":"Context window exceeded: the request is too long for this model. Please reduce the prompt or message length.","type":"server_erro
+23/12 23:57:33 ERRO unorouter:gpt-6:free [limite de taxa (429)] HTTP 429: {"error":{"message":"Too many requests. The free tier allows 1 request(s) every 1 min per account on gpt-6:free. Nothing is used up, retry in 60s. The
+23/12 23:57:33 ERRO vaaya:openai/gpt-oss-20b:free [cota diaria esgotada] HTTP 429: {"error":{"type":"rate_limit_error","code":"free_daily_limit","message":"This request needs about 5,659 tokens plus room for the answer, and 1,571 of 
+23/12 23:57:36 ERRO meganova:Sao10K/L3-8B-Stheno-v3.2 [contexto pequeno] HTTP 400: {"error":{"message":"Context window exceeded: this model accepts up to 8192 tokens, but the request had 9919 tokens. Please reduce the prompt or messa
+23/12 23:57:37 JSON incompleto kilo:nvidia/nemotron-3.5-super-vl:free: sem JSON completo
+23/12 23:57:41 ERRO requesty:nvidia/nemotron-3-ultra-550b-a55b [descontinuado ou 404] HTTP 404: {"error":{"origin":"provider","message":"Function '8c5526a6-7ce6-4d65-b5d6-62c72144cf15': Not found for account 'JZAlRCwoTbTdvfcSZFf2jHM5ePzJjrIFmchTN
+23/12 23:57:44 ERRO bazaarlink:nvidia/nemotron-3.5-lightning-free:free [resposta vazia] empty response
+23/12 23:57:48 ERRO openrouter:google/gemma-4-26b-a4b-it:free [limite de taxa (429)] HTTP 429: {"error":{"message":"Provider returned error","code":429,"metadata":{"raw":"google/gemma-4-26b-a4b-it:free is temporarily rate-limited upstream. Pleas
+23/12 23:57:49 OK tokenharbor:mimo-v2.6-flash:free (96.4s)
+23/12 23:57:49 roteador tokenharbor terminou
+23/12 23:57:50 ERRO gemini:gemini-flash-latest [cota diaria esgotada] HTTP 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on t
+23/12 23:58:21 OK sealion:aisingapore/Qwen-SEA-LION-v4.5-27B-IT (161.0s)
+23/12 23:58:22 ERRO kilo:nvidia/nemotron-3-ultra-550b-a55b:free [descontinuado ou 404] HTTP 404: {"error":{"message":"Provider returned error","code":404,"metadata":{"raw":"{\"status\":404,\"title\":\"Not Found\",\"detail\":\"Function '8c5526a6-7c
+23/12 23:58:26 JSON incompleto regolo:qwen3.8-27b: sem JSON completo
+23/12 23:58:42 ERRO gemini:gemma-4-31b-it [fora do ar ou instavel] HTTP 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try a
+23/12 23:58:45 ERRO cheapllm:qwen4-35b-a3b [outro erro] watchdog 240s exceeded
+23/12 23:59:08 ERRO openrouter:google/gemma-4-26b-a4b-it:free [limite de taxa (429)] HTTP 429: {"error":{"message":"Provider returned error","code":429,"metadata":{"raw":"google/gemma-4-26b-a4b-it:free is temporarily rate-limited upstream. Pleas
+23/12 23:59:17 OK sealion:aisingapore/Gemma-SEA-LION-v4-27B-IT (56.5s)
+23/12 23:59:17 roteador sealion terminou
+23/12 23:59:28 OK nvidia:nvidia/nemotron-3.5-lightning-30b-a3b (129.7s)
+23/12 23:59:28 ERRO nvidia:mistralai/mistral-large-4-1t-a52b [descontinuado ou 404] HTTP 410: {"type":"about:blank","title":"Gone","status":410,"detail":"The model 'mistralai/mistral-large-4-1t-a52b' has reached its end of life on 2026-12-15T09
+23/12 23:59:41 JSON incompleto regolo:qwen3.8-27b: sem JSON completo
+23/12 23:59:48 ERRO nvidia:nvidia/nemotron-3.5-bolt-e4b [outro erro] watchdog 240s exceeded
+23/12 23:59:49 ERRO nvidia:mistralai/mistral-large-4-1t-a52b [descontinuado ou 404] HTTP 410: {"type":"about:blank","title":"Gone","status":410,"detail":"The model 'mistralai/mistral-large-4-1t-a52b' has reached its end of life on 2026-12-15T09
+23/12 23:59:53 OK kilo:nvidia/nemotron-3.5-super-vl:free (125.6s)
+24/12 00:00:21 ERRO requesty:nvidia/nemotron-3-ultra-550b-a55b [descontinuado ou 404] HTTP 404: {"error":{"origin":"provider","message":"Function '8c5526a6-7ce6-4d65-b5d6-62c72144cf15': Not found for account 'JZAlRCwoTbTdvfcSZFf2jHM5ePzJjrIFmchTN
+24/12 00:00:30 ERRO nvidia:mistralai/mistral-large-4-1t-a52b [descontinuado ou 404] HTTP 410: {"type":"about:blank","title":"Gone","status":410,"detail":"The model 'mistralai/mistral-large-4-1t-a52b' has reached its end of life on 2026-12-15T09
+24/12 00:00:56 JSON incompleto kilo:nvidia/nemotron-3.5-lightning:free: sem JSON completo
+24/12 00:00:57 JSON incompleto regolo:qwen3.8-27b: sem JSON completo
+24/12 00:01:02 ERRO kilo:nvidia/nemotron-3-ultra-550b-a55b:free [descontinuado ou 404] HTTP 404: {"error":{"message":"Provider returned error","code":404,"metadata":{"raw":"{\"status\":404,\"title\":\"Not Found\",\"detail\":\"Function '8c5526a6-7c
+24/12 00:01:37 ERRO bazaarlink:nvidia/nemotron-3.5-lightning-free:free [resposta vazia] empty response
+24/12 00:01:49 ERRO openrouter:google/gemma-4-26b-a4b-it:free [limite de taxa (429)] HTTP 429: {"error":{"message":"Provider returned error","code":429,"metadata":{"raw":"google/gemma-4-26b-a4b-it:free is temporarily rate-limited upstream. Pleas
+24/12 00:01:51 ERRO nvidia:mistralai/mistral-large-4-1t-a52b [descontinuado ou 404] HTTP 410: {"type":"about:blank","title":"Gone","status":410,"detail":"The model 'mistralai/mistral-large-4-1t-a52b' has reached its end of life on 2026-12-15T09
+24/12 00:02:10 ERRO cheapllm:qwen4-35b-a3b [outro erro] watchdog 240s exceeded
+24/12 00:02:25 JSON incompleto kilo:nvidia/nemotron-3.5-lightning:free: sem JSON completo
+24/12 00:02:26 OK regolo:qwen3.8-27b (79.4s)
+24/12 00:02:47 OK regolo:qwen3.5-122b (20.7s)
+24/12 00:03:08 OK regolo:qwen3.5-9b (21.5s)
+24/12 00:03:49 JSON incompleto kilo:nvidia/nemotron-3.5-lightning:free: sem JSON completo
+24/12 00:04:40 inicio rodada rodada1_v2; modelos cadastrados 173; prompt versoes/prompt_v2.txt; rapidos=False
+24/12 00:04:40 roteador synap terminou
+24/12 00:04:40 roteador inferaft terminou
+24/12 00:04:40 ERRO cohere:command-r7b-12-2024 [limite de taxa (429)] HTTP 400: {"error":{"message":"too many tokens: max tokens must be less than or equal to 4096, the maximum output length for this model - received 12000.","type
+24/12 00:04:40 ERRO gemini:gemini-flash-lite-latest [fora do ar ou instavel] HTTP 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try a
+24/12 00:04:41 roteador zai terminou
+24/12 00:04:42 roteador tokenharbor terminou
+24/12 00:04:43 JSON incompleto gemini:gemini-3.5-flash-lite: R2 nota uniforme 10.0 sem comentario especifico
+24/12 00:04:43 roteador mistral terminou
+24/12 00:04:49 JSON incompleto llmkiwi:auto: R1 copiou o modelo de JSON
+24/12 00:04:50 JSON incompleto typhoon:typhoon-v2.5-30b-a3b-instruct: R2 nota uniforme 10.0 sem comentario especifico
+24/12 00:04:55 OK plugsky:plugsky-lite (14.9s)
+24/12 00:04:55 roteador plugsky terminou
+24/12 00:04:56 OK gemini:gemini-3.5-flash-lite (3.4s)
+24/12 00:05:09 JSON incompleto typhoon:typhoon-v2.5-30b-a3b-instruct: R2 nota uniforme 10.0 sem comentario especifico
+24/12 00:05:11 OK llmkiwi:auto (11.5s)
+24/12 00:05:11 roteador llmkiwi terminou
+24/12 00:05:17 OK regolo:qwen3.5-122b (33.3s)
+24/12 00:05:33 inicio rodada rodada1_v2; modelos cadastrados 173; prompt versoes/prompt_v2.txt; rapidos=False
+24/12 00:05:34 ERRO requesty:nvidia/nemotron-3.5-lightning-30b-a3b [limite de taxa (429)] HTTP 429: {"error":{"origin":"router","message":"Your organization reached its limit of concurrent requests. The limit scales with your organization's balance, 
+24/12 00:05:34 roteador synap terminou
+24/12 00:05:34 roteador inferaft terminou
+24/12 00:05:34 ERRO cohere:command-r7b-12-2024 [limite de taxa (429)] HTTP 400: {"error":{"message":"too many tokens: max tokens must be less than or equal to 4096, the maximum output length for this model - received 12000.","type
+24/12 00:05:34 roteador zai terminou
+24/12 00:05:34 roteador plugsky terminou
+24/12 00:05:35 roteador tokenharbor terminou
+24/12 00:05:36 OK gemini:gemini-flash-lite-latest (2.2s)
+24/12 00:05:36 roteador mistral terminou
+24/12 00:05:51 JSON incompleto typhoon:typhoon-v2.5-30b-a3b-instruct: R2 nota uniforme 10.0 sem comentario especifico
+24/12 00:06:17 OK regolo:qwen3.5-9b (39.4s)
+24/12 00:06:38 OK kilo:kilo-auto/free (64.0s)
+24/12 00:07:03 OK openrouter:nvidia/nemotron-3.5-lightning:free (89.9s)
+24/12 00:07:13 OK sealion:aisingapore/Qwen-SEA-LION-v5-397B-A17B-Plus-NVFP4 (99.0s)
+24/12 00:07:13 roteador sealion terminou
+24/12 00:07:38 ERRO cheapllm:qwen4-35b-a3b [outro erro] watchdog 240s exceeded
+24/12 00:08:14 ERRO cohere:command-r7b-12-2024 [limite de taxa (429)] HTTP 400: {"error":{"message":"too many tokens: max tokens must be less than or equal to 4096, the maximum output length for this model - received 12000.","type
+24/12 00:08:19 inicio rodada rodada1_v2; modelos cadastrados 173; prompt versoes/prompt_v2.txt; rapidos=False
+24/12 00:08:20 roteador synap terminou
+24/12 00:08:20 roteador inferaft terminou
+24/12 00:08:20 max_tokens de cohere:command-r7b-12-2024 ajustado para 4096
+24/12 00:08:20 roteador zai terminou
+24/12 00:08:21 roteador plugsky terminou
+24/12 00:08:22 roteador tokenharbor terminou
+24/12 00:08:22 roteador sealion terminou
+24/12 00:08:22 roteador mistral terminou
+24/12 00:08:27 OK cohere:command-r7b-12-2024 (6.5s)
+24/12 00:08:27 roteador cohere terminou
+24/12 00:11:02 OK orcarouter:z-ai/glm-5.3-flash-free (162.3s)
+24/12 00:11:02 roteador orcarouter terminou
+24/12 00:11:16 JSON incompleto regolo:glm5.3: sem JSON completo
+24/12 00:12:20 ERRO nvidia:nvidia/nemotron-3.5-bolt-e4b [outro erro] watchdog 240s exceeded
+24/12 00:12:21 ERRO kilo:recursive/flint-v1.1:free [outro erro] watchdog 240s exceeded
+24/12 00:12:40 ERRO kilo:~recursive/flint-latest:free [outro erro] watchdog 240s exceeded
+24/12 00:14:03 JSON incompleto regolo:glm5.3: sem JSON completo
+24/12 00:14:13 ERRO regolo:glm5.3 [cota diaria esgotada] HTTP 402: {"error":{"message":"Daily token limit reached. Your access resets automatically tomorrow - upgrade your plan to raise the limit.","type":"daily_limit
+24/12 00:14:28 inicio rodada rodada1_v2; modelos cadastrados 173; prompt versoes/prompt_v2.txt; rapidos=False
+24/12 00:14:28 roteador synap terminou primeira passagem
+24/12 00:14:28 roteador synap terminou
+24/12 00:14:28 roteador llmkiwi terminou primeira passagem
+24/12 00:14:28 roteador cheapllm terminou primeira passagem
+24/12 00:14:28 roteador inferaft terminou primeira passagem
+24/12 00:14:28 roteador typhoon terminou primeira passagem
+24/12 00:14:28 roteador inferaft terminou
+24/12 00:14:29 ERRO unorouter:gemini-3.1-flash-lite:free [limite de taxa (429)] HTTP 429: {"error":{"message":"Too many requests. The free tier allows 1 request(s) every 1 min per account on gemini-3.1-flash-lite:free. Nothing is used up, r
+24/12 00:14:29 ERRO bazaarlink:reflection/beam-contributor:free [cota diaria esgotada] HTTP 429: {"error":{"message":"You have reached the daily limit of 60 free-model requests for your account (it resets at 00:00 UTC). Retry after 74731 seconds, 
+24/12 00:14:29 roteador zai terminou primeira passagem
+24/12 00:14:29 roteador zai terminou
+24/12 00:14:29 roteador orcarouter terminou primeira passagem
+24/12 00:14:29 roteador orcarouter terminou
+24/12 00:14:29 roteador plugsky terminou primeira passagem
+24/12 00:14:29 roteador plugsky terminou
+24/12 00:14:29 ERRO cloudflare:@cf/meta/llama-3.1-8b-instruct-fp8-fast [cota diaria esgotada] HTTP 429: {"errors":[{"message":"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid pl
+24/12 00:14:29 ERRO aethercomputee:deepseek-v4.1-flash [cota diaria esgotada] HTTP 429: {"error":{"message":"Daily free token allowance (5,000,000 tokens / day) not claimed yet for today. Please click 'Claim 5M Tokens' on your dashboard a
+24/12 00:14:29 roteador cohere terminou primeira passagem
+24/12 00:14:29 roteador cohere terminou
+24/12 00:14:30 ERRO cloudflare:@cf/mistral/mistral-7b-instruct-v0.2-lora [cota diaria esgotada] HTTP 429: {"errors":[{"message":"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid pl
+24/12 00:14:30 roteador tokenharbor terminou primeira passagem
+24/12 00:14:30 roteador tokenharbor terminou
+24/12 00:14:30 roteador vaaya terminou primeira passagem
+24/12 00:14:30 roteador groq terminou primeira passagem
+24/12 00:14:30 roteador sealion terminou primeira passagem
+24/12 00:14:30 roteador sealion terminou
+24/12 00:14:30 ERRO kiosapi:google/gemma-4-26b [cota diaria esgotada] HTTP 429: {"error":{"message":"Kuota gratis Kiosapi sedang penuh hari ini. Coba lagi nanti, atau gunakan model berbayar tanpa batas.","type":"free_quota_exhaust
+24/12 00:14:31 roteador mistral terminou primeira passagem
+24/12 00:14:31 roteador mistral terminou
+24/12 00:14:32 roteador meganova terminou primeira passagem
+24/12 00:14:33 ERRO gemini:gemini-3.6-flash [cota diaria esgotada] HTTP 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on t
+24/12 00:14:33 ERRO gemini:gemini-3.7-flash [cota diaria esgotada] HTTP 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on t
+24/12 00:14:34 OK gemini:gemini-3.1-flash-lite-preview (2.0s)
+24/12 00:14:49 ERRO cloudflare:@cf/meta/llama-3.1-8b-instruct-fp8-fast [cota diaria esgotada] HTTP 429: {"errors":[{"message":"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid pl
+24/12 00:14:50 ERRO cloudflare:@cf/mistral/mistral-7b-instruct-v0.2-lora [cota diaria esgotada] HTTP 429: {"errors":[{"message":"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid pl
+24/12 00:14:50 ERRO nvidia:mistralai/mistral-large-4-1t-a52b [descontinuado ou 404] HTTP 410: {"type":"about:blank","title":"Gone","status":410,"detail":"The model 'mistralai/mistral-large-4-1t-a52b' has reached its end of life on 2026-12-15T09
+24/12 00:14:52 ERRO regolo:glm5.3 [cota diaria esgotada] HTTP 402: {"error":{"message":"Daily token limit reached. Your access resets automatically tomorrow - upgrade your plan to raise the limit.","type":"daily_limit
+24/12 00:14:52 ERRO aethercomputee:deepseek-v4.1-flash [cota diaria esgotada] HTTP 429: {"error":{"message":"Daily free token allowance (5,000,000 tokens / day) not claimed yet for today. Please click 'Claim 5M Tokens' on your dashboard a
+24/12 00:14:53 ERRO gemini:gemini-3.6-flash [cota diaria esgotada] HTTP 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on t
+24/12 00:14:53 ERRO gemini:gemini-3.7-flash [cota diaria esgotada] HTTP 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on t
+24/12 00:14:54 ERRO kiosapi:google/gemma-4-26b [cota diaria esgotada] HTTP 429: {"error":{"message":"Kuota gratis Kiosapi sedang penuh hari ini. Coba lagi nanti, atau gunakan model berbayar tanpa batas.","type":"free_quota_exhaust
+24/12 00:15:01 OK requesty:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning (31.9s)
+24/12 00:15:03 OK gemini:gemini-4-hydrogen (28.6s)
+24/12 00:15:03 ERRO gemini:gemma-4-26b-a4b-it [fora do ar ou instavel] HTTP 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try a
+24/12 00:15:13 OK openrouter:liquid/lfm-3-1.7b:free (43.8s)
+24/12 00:15:29 ERRO cloudflare:@cf/meta/llama-3.1-8b-instruct-fp8-fast [cota diaria esgotada] HTTP 429: {"errors":[{"message":"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid pl
+24/12 00:15:29 ERRO unorouter:gemini-3.1-flash-lite:free [limite de taxa (429)] HTTP 429: {"error":{"message":"Too many requests. The free tier allows 1 request(s) every 1 min per account on gemini-3.1-flash-lite:free. Nothing is used up, r
+24/12 00:15:30 ERRO cloudflare:@cf/mistral/mistral-7b-instruct-v0.2-lora [cota diaria esgotada] HTTP 429: {"errors":[{"message":"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid pl
+24/12 00:15:33 ERRO aethercomputee:deepseek-v4.1-flash [cota diaria esgotada] HTTP 429: {"error":{"message":"Daily free token allowance (5,000,000 tokens / day) not claimed yet for today. Please click 'Claim 5M Tokens' on your dashboard a
+24/12 00:15:33 ERRO gemini:gemini-3.6-flash [cota diaria esgotada] HTTP 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on t
+24/12 00:15:33 ERRO gemini:gemini-3.7-flash [cota diaria esgotada] HTTP 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on t
+24/12 00:15:36 ERRO kiosapi:google/gemma-4-26b [cota diaria esgotada] HTTP 429: {"error":{"message":"Kuota gratis Kiosapi sedang penuh hari ini. Coba lagi nanti, atau gunakan model berbayar tanpa batas.","type":"free_quota_exhaust
+24/12 00:15:42 JSON incompleto aihorde:koboldcpp/Gemma-4-E4B-it-Ultra-Uncensored-Heretic: sem JSON completo
+24/12 00:15:45 OK requesty:google/gemma-4-31b-it (43.7s)
+24/12 00:15:45 roteador requesty terminou primeira passagem
+24/12 00:15:50 JSON incompleto aihorde:koboldcpp/gemma-4-E4B-it: sem JSON completo
+24/12 00:16:07 OK nvidia:nvidia/nemotron-3.5-super-vl-120b-a12b (96.0s)
+24/12 00:16:09 JSON incompleto aihorde:koboldcpp/gemma-4-E4B-it: sem JSON completo
+24/12 00:16:30 ERRO unorouter:gemini-3.1-flash-lite:free [limite de taxa (429)] HTTP 429: {"error":{"message":"Too many requests. The free tier allows 1 request(s) every 1 min per account on gemini-3.1-flash-lite:free. Nothing is used up, r
+24/12 00:16:44 JSON incompleto aihorde:koboldcpp/gemma-4-E4B-it: sem JSON completo
+24/12 00:16:49 ERRO cloudflare:@cf/meta/llama-3.1-8b-instruct-fp8-fast [cota diaria esgotada] HTTP 429: {"errors":[{"message":"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid pl
+24/12 00:16:50 ERRO cloudflare:@cf/mistral/mistral-7b-instruct-v0.2-lora [cota diaria esgotada] HTTP 429: {"errors":[{"message":"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid pl
+24/12 00:16:53 ERRO gemini:gemini-3.6-flash [cota diaria esgotada] HTTP 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on t
+24/12 00:16:53 ERRO aethercomputee:deepseek-v4.1-flash [cota diaria esgotada] HTTP 429: {"error":{"message":"Daily free token allowance (5,000,000 tokens / day) not claimed yet for today. Please click 'Claim 5M Tokens' on your dashboard a
+24/12 00:16:53 ERRO gemini:gemini-3.7-flash [cota diaria esgotada] HTTP 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on t
+24/12 00:16:59 OK gemini:gemma-4-26b-a4b-it (96.4s)
+24/12 00:16:59 ERRO gemini:gemini-4-helium [cota diaria esgotada] HTTP 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on t
+24/12 00:17:01 ERRO kiosapi:google/gemma-4-26b [cota diaria esgotada] HTTP 429: {"error":{"message":"Kuota gratis Kiosapi sedang penuh hari ini. Coba lagi nanti, atau gunakan model berbayar tanpa batas.","type":"free_quota_exhaust
+24/12 00:17:19 ERRO gemini:gemini-4-helium [cota diaria esgotada] HTTP 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on t
+24/12 00:17:32 ERRO regolo:glm5.3 [cota diaria esgotada] HTTP 402: {"error":{"message":"Daily token limit reached. Your access resets automatically tomorrow - upgrade your plan to raise the limit.","type":"daily_limit
+24/12 00:17:50 ERRO unorouter:gemini-3.1-flash-lite:free [limite de taxa (429)] HTTP 429: {"error":{"message":"Too many requests. The free tier allows 1 request(s) every 1 min per account on gemini-3.1-flash-lite:free. Nothing is used up, r
+24/12 00:17:59 ERRO gemini:gemini-4-helium [cota diaria esgotada] HTTP 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on t
+24/12 00:18:06 JSON incompleto aihorde:koboldcpp/Gemma-4-E4B-it-Ultra-Uncensored-Heretic: sem JSON completo
+24/12 00:18:16 JSON incompleto aihorde:koboldcpp/gemma-4-E4B-it: sem JSON completo
+24/12 00:18:28 ERRO nvidia:nvidia/nemotron-3.5-bolt-e4b [outro erro] watchdog 240s exceeded
+24/12 00:18:31 ERRO kilo:recursive/flint-v1.1:free [outro erro] watchdog 240s exceeded
+24/12 00:18:50 ERRO kilo:~recursive/flint-latest:free [outro erro] watchdog 240s exceeded
+24/12 00:18:53 JSON incompleto aihorde:koboldcpp/gemma-4-E4B-it: sem JSON completo
+24/12 00:19:07 ERRO aihorde:koboldcpp/gemma-4-12B-it [sem worker (aihorde)] aihorde: no worker can serve koboldcpp/gemma-4-12B-it
+24/12 00:19:20 ERRO gemini:gemini-4-helium [cota diaria esgotada] HTTP 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on t
+24/12 00:19:29 ERRO cloudflare:@cf/meta/llama-3.1-8b-instruct-fp8-fast [cota diaria esgotada] HTTP 429: {"errors":[{"message":"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid pl
+24/12 00:19:30 ERRO aihorde:koboldcpp/gemma-4-12B-it [sem worker (aihorde)] aihorde: no worker can serve koboldcpp/gemma-4-12B-it
+24/12 00:19:30 ERRO cloudflare:@cf/mistral/mistral-7b-instruct-v0.2-lora [cota diaria esgotada] HTTP 429: {"errors":[{"message":"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid pl
+24/12 00:19:33 ERRO gemini:gemini-3.6-flash [cota diaria esgotada] HTTP 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on t
+24/12 00:19:33 ERRO gemini:gemini-3.7-flash [cota diaria esgotada] HTTP 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on t
+24/12 00:19:34 ERRO aethercomputee:deepseek-v4.1-flash [cota diaria esgotada] HTTP 429: {"error":{"message":"Daily free token allowance (5,000,000 tokens / day) not claimed yet for today. Please click 'Claim 5M Tokens' on your dashboard a
+24/12 00:19:46 ERRO kiosapi:google/gemma-4-26b [cota diaria esgotada] HTTP 429: {"error":{"message":"Kuota gratis Kiosapi sedang penuh hari ini. Coba lagi nanti, atau gunakan model berbayar tanpa batas.","type":"free_quota_exhaust
+24/12 00:20:07 ERRO nvidia:stepfun-ai/step-5-preview [outro erro] watchdog 240s exceeded
+24/12 00:20:13 ERRO aihorde:koboldcpp/gemma-4-12B-it [sem worker (aihorde)] aihorde: no worker can serve koboldcpp/gemma-4-12B-it
+24/12 00:20:30 ERRO unorouter:gemini-3.1-flash-lite:free [limite de taxa (429)] HTTP 429: {"error":{"message":"Too many requests. The free tier allows 1 request(s) every 1 min per account on gemini-3.1-flash-lite:free. Nothing is used up, r
+24/12 00:20:48 ERRO openrouter:recursive/flint-v1.1:free [outro erro] watchdog 240s exceeded
+24/12 00:20:54 JSON incompleto aihorde:koboldcpp/Gemma-4-E4B-it-Ultra-Uncensored-Heretic: sem JSON completo
+24/12 00:21:36 ERRO aihorde:koboldcpp/gemma-4-12B-it [sem worker (aihorde)] aihorde: no worker can serve koboldcpp/gemma-4-12B-it
+24/12 00:22:00 ERRO gemini:gemini-4-helium [cota diaria esgotada] HTTP 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on t
+24/12 00:22:32 roteador regolo terminou primeira passagem
+24/12 00:23:50 ERRO nvidia:minimaxai/minimax-m3.1-flash [outro erro] watchdog 240s exceeded
+24/12 00:23:52 JSON incompleto aihorde:koboldcpp/Gemma-4-E4B-it-Ultra-Uncensored-Heretic: sem JSON completo
+24/12 00:24:19 ERRO aihorde:koboldcpp/gemma-4-12B-it [sem worker (aihorde)] aihorde: no worker can serve koboldcpp/gemma-4-12B-it
+24/12 00:24:23 inicio rodada rodada1_v2; modelos cadastrados 186; prompt versoes/prompt_v2.txt; rapidos=False
+24/12 00:24:23 inicio rodada rodada1_v2; modelos cadastrados 19; prompt versoes/prompt_v2.txt; rapidos=False
+24/12 00:24:23 max_tokens de cohere:command-r-08-2024 ajustado para 4096
+24/12 00:24:23 roteador synap terminou primeira passagem
+24/12 00:24:23 roteador synap terminou
+24/12 00:24:23 roteador llmkiwi terminou primeira passagem
+24/12 00:24:23 roteador cheapllm terminou primeira passagem
+24/12 00:24:23 roteador inferaft terminou primeira passagem
+24/12 00:24:23 roteador inferaft terminou
+24/12 00:24:23 roteador typhoon terminou primeira passagem
+24/12 00:24:24 ERRO zai:glm-4.6v-flash [limite de taxa (429)] HTTP 429: {"error":{"code":"1305","message":"The service may be temporarily overloaded, please try again later"}}
+24/12 00:24:24 roteador orcarouter terminou primeira passagem
+24/12 00:24:24 roteador orcarouter terminou
+24/12 00:24:24 roteador plugsky terminou primeira passagem
+24/12 00:24:24 roteador plugsky terminou
+24/12 00:24:24 ERRO bazaarlink:reflection/beam-contributor:free [cota diaria esgotada] HTTP 429: {"error":{"message":"You have reached the daily limit of 60 free-model requests for your account (it resets at 00:00 UTC). Retry after 74136 seconds, 
+24/12 00:24:24 ERRO unorouter:qwen3.8-27b:free [limite de taxa (429)] HTTP 429: {"error":{"message":"Too many requests. The free tier allows 1 request(s) every 1 min per account on qwen3.8-27b:free. Nothing is used up, retry in 60
+24/12 00:24:24 roteador requesty terminou primeira passagem
+24/12 00:24:24 ERRO cloudflare:@cf/zai-org/glm-4.7-flash [cota diaria esgotada] HTTP 429: {"errors":[{"message":"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid pl
+24/12 00:24:25 ERRO zai:glm-4.6v-flash [limite de taxa (429)] HTTP 429: {"error":{"code":"1305","message":"The service may be temporarily overloaded, please try again later"}}
+24/12 00:24:25 max_tokens de cohere:command-r-08-2024 ajustado para 4096
+24/12 00:24:25 ERRO aethercomputee:glm-5.4 [cota diaria esgotada] HTTP 429: {"error":{"message":"Daily free token allowance (5,000,000 tokens / day) not claimed yet for today. Please click 'Claim 5M Tokens' on your dashboard a
+24/12 00:24:25 roteador tokenharbor terminou primeira passagem
+24/12 00:24:25 roteador tokenharbor terminou
+24/12 00:24:25 roteador vaaya terminou primeira passagem
+24/12 00:24:25 ERRO cloudflare:@cf/mistralai/mistral-small-3.1-24b-instruct [cota diaria esgotada] HTTP 429: {"errors":[{"message":"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid pl
+24/12 00:24:25 roteador groq terminou primeira passagem
+24/12 00:24:25 roteador sealion terminou primeira passagem
+24/12 00:24:25 roteador sealion terminou
+24/12 00:24:26 roteador mistral terminou primeira passagem
+24/12 00:24:26 roteador mistral terminou
+24/12 00:24:26 ERRO kiosapi:aisingapore/sea-lion-27b [cota diaria esgotada] HTTP 429: {"error":{"message":"Kuota gratis Kiosapi sedang penuh hari ini. Coba lagi nanti, atau gunakan model berbayar tanpa batas.","type":"free_quota_exhaust
+24/12 00:24:26 max_tokens de cohere:command-r-plus-08-2024 ajustado para 4096
+24/12 00:24:27 roteador meganova terminou primeira passagem
+24/12 00:24:28 roteador regolo terminou primeira passagem
+24/12 00:24:28 max_tokens de cohere:command-r-plus-08-2024 ajustado para 4096
+24/12 00:24:31 ERRO gemini:gemini-helium [cota diaria esgotada] HTTP 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on t
+24/12 00:24:31 JSON incompleto aihorde:koboldcpp/Qwen4-35B-A3B: sem JSON completo
+24/12 00:24:32 JSON incompleto aihorde:google/gemma-4-26B-A4B: sem JSON completo
+24/12 00:24:33 OK gemini:gemini-robotics-er-2-preview (9.7s)
+24/12 00:24:33 roteador gemini terminou primeira passagem
+24/12 00:24:33 roteador gemini terminou
+24/12 00:24:36 OK gemini:gemini-robotics-er-2-preview (6.3s)
+24/12 00:24:45 ERRO cloudflare:@cf/zai-org/glm-4.7-flash [cota diaria esgotada] HTTP 429: {"errors":[{"message":"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid pl
+24/12 00:24:45 ERRO cloudflare:@cf/mistralai/mistral-small-3.1-24b-instruct [cota diaria esgotada] HTTP 429: {"errors":[{"message":"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid pl
+24/12 00:24:45 ERRO aethercomputee:glm-5.4 [cota diaria esgotada] HTTP 429: {"error":{"message":"Daily free token allowance (5,000,000 tokens / day) not claimed yet for today. Please click 'Claim 5M Tokens' on your dashboard a
+24/12 00:24:48 JSON incompleto aihorde:koboldcpp/Qwen4-35B-A3B: sem JSON completo
+24/12 00:24:48 ERRO kiosapi:aisingapore/sea-lion-27b [cota diaria esgotada] HTTP 429: {"error":{"message":"Kuota gratis Kiosapi sedang penuh hari ini. Coba lagi nanti, atau gunakan model berbayar tanpa batas.","type":"free_quota_exhaust
+24/12 00:24:49 OK cohere:command-r-plus-08-2024 (25.9s)
+24/12 00:24:50 JSON incompleto aihorde:google/gemma-4-26B-A4B: sem JSON completo
+24/12 00:24:51 ERRO gemini:gemini-helium [cota diaria esgotada] HTTP 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on t
+24/12 00:25:00 OK cohere:command-r-plus-08-2024 (34.8s)
+24/12 00:25:13 OK aihorde:koboldcpp/RPBizkit-Gemma4-v2-26B-A4B (47.3s)
+24/12 00:25:14 OK cohere:command-a-plus-05-2026 (14.6s)
+24/12 00:25:16 ERRO aihorde:koboldcpp/Apertus-v1.5-8B [sem worker (aihorde)] aihorde: no worker can serve koboldcpp/Apertus-v1.5-8B
+24/12 00:25:25 ERRO unorouter:qwen3.8-27b:free [limite de taxa (429)] HTTP 429: {"error":{"message":"Too many requests. The free tier allows 1 request(s) every 1 min per account on qwen3.8-27b:free. Nothing is used up, retry in 60
+24/12 00:25:25 ERRO cloudflare:@cf/zai-org/glm-4.7-flash [cota diaria esgotada] HTTP 429: {"errors":[{"message":"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid pl
+24/12 00:25:25 ERRO cloudflare:@cf/mistralai/mistral-small-3.1-24b-instruct [cota diaria esgotada] HTTP 429: {"errors":[{"message":"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid pl
+24/12 00:25:26 ERRO aethercomputee:glm-5.4 [cota diaria esgotada] HTTP 429: {"error":{"message":"Daily free token allowance (5,000,000 tokens / day) not claimed yet for today. Please click 'Claim 5M Tokens' on your dashboard a
+24/12 00:25:27 OK cohere:command-a-reasoning-08-2025 (12.4s)
+24/12 00:25:27 max_tokens de cohere:command-r7b-arabic-02-2025 ajustado para 4096
+24/12 00:25:31 ERRO kiosapi:aisingapore/sea-lion-27b [cota diaria esgotada] HTTP 429: {"error":{"message":"Kuota gratis Kiosapi sedang penuh hari ini. Coba lagi nanti, atau gunakan model berbayar tanpa batas.","type":"free_quota_exhaust
+24/12 00:25:31 ERRO gemini:gemini-helium [cota diaria esgotada] HTTP 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on t
+24/12 00:25:31 OK cohere:command-r7b-arabic-02-2025 (4.5s)
+24/12 00:25:37 OK cohere:north-mini-code-1.0 (5.5s)
+24/12 00:25:37 max_tokens de cohere:tiny-aya-global ajustado para 8192
+24/12 00:25:38 ERRO aihorde:koboldcpp/Apertus-v1.5-8B [sem worker (aihorde)] aihorde: no worker can serve koboldcpp/Apertus-v1.5-8B
+24/12 00:25:42 OK cohere:tiny-aya-global (5.6s)
+24/12 00:25:42 max_tokens de cohere:tiny-aya-earth ajustado para 8192
+24/12 00:25:48 OK zai:glm-4.6v-flash (23.0s)
+24/12 00:25:48 roteador zai terminou primeira passagem
+24/12 00:25:48 roteador zai terminou
+24/12 00:25:49 OK cohere:tiny-aya-earth (6.2s)
+24/12 00:25:49 max_tokens de cohere:tiny-aya-fire ajustado para 8192
+24/12 00:25:55 OK cohere:tiny-aya-fire (6.2s)
+24/12 00:25:55 max_tokens de cohere:tiny-aya-water ajustado para 8192
+24/12 00:25:58 OK cohere:command-r-08-2024 (93.4s)
+24/12 00:26:01 OK cohere:tiny-aya-water (6.2s)
+24/12 00:26:01 roteador cohere terminou primeira passagem
+24/12 00:26:01 roteador cohere terminou
+24/12 00:26:21 ERRO aihorde:koboldcpp/Apertus-v1.5-8B [sem worker (aihorde)] aihorde: no worker can serve koboldcpp/Apertus-v1.5-8B
+24/12 00:26:25 ERRO unorouter:qwen3.8-27b:free [limite de taxa (429)] HTTP 429: {"error":{"message":"Too many requests. The free tier allows 1 request(s) every 1 min per account on qwen3.8-27b:free. Nothing is used up, retry in 60
+24/12 00:26:45 ERRO cloudflare:@cf/zai-org/glm-4.7-flash [cota diaria esgotada] HTTP 429: {"errors":[{"message":"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid pl
+24/12 00:26:45 ERRO cloudflare:@cf/mistralai/mistral-small-3.1-24b-instruct [cota diaria esgotada] HTTP 429: {"errors":[{"message":"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid pl
+24/12 00:26:47 ERRO aethercomputee:glm-5.4 [cota diaria esgotada] HTTP 429: {"error":{"message":"Daily free token allowance (5,000,000 tokens / day) not claimed yet for today. Please click 'Claim 5M Tokens' on your dashboard a
+24/12 00:26:51 ERRO gemini:gemini-helium [cota diaria esgotada] HTTP 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on t
+24/12 00:26:56 ERRO kiosapi:aisingapore/sea-lion-27b [cota diaria esgotada] HTTP 429: {"error":{"message":"Kuota gratis Kiosapi sedang penuh hari ini. Coba lagi nanti, atau gunakan model berbayar tanpa batas.","type":"free_quota_exhaust
+24/12 00:27:39 JSON incompleto aihorde:koboldcpp/Gemma-4-E4B-it-Ultra-Uncensored-Heretic: sem JSON completo
+24/12 00:27:44 ERRO aihorde:koboldcpp/Apertus-v1.5-8B [sem worker (aihorde)] aihorde: no worker can serve koboldcpp/Apertus-v1.5-8B
+24/12 00:27:45 ERRO unorouter:qwen3.8-27b:free [limite de taxa (429)] HTTP 429: {"error":{"message":"Too many requests. The free tier allows 1 request(s) every 1 min per account on qwen3.8-27b:free. Nothing is used up, retry in 60
+24/12 00:27:52 ERRO aihorde:koboldcpp/Mistral-Nemo-Instruct-2407 [sem worker (aihorde)] aihorde: no worker can serve koboldcpp/Mistral-Nemo-Instruct-2407
+24/12 00:28:15 ERRO aihorde:koboldcpp/Mistral-Nemo-Instruct-2407 [sem worker (aihorde)] aihorde: no worker can serve koboldcpp/Mistral-Nemo-Instruct-2407
+24/12 00:28:23 ERRO nvidia:nvidia/nemotron-3.5-bolt-e4b [outro erro] watchdog 240s exceeded
+24/12 00:28:25 ERRO kilo:recursive/flint-v1.1:free [outro erro] watchdog 240s exceeded
+24/12 00:28:44 ERRO kilo:~recursive/flint-latest:free [outro erro] watchdog 240s exceeded
+24/12 00:28:44 ERRO nvidia:stepfun-ai/step-5-preview [outro erro] watchdog 240s exceeded
+24/12 00:28:45 ERRO nvidia:minimaxai/minimax-m3.1-flash [outro erro] watchdog 240s exceeded
+24/12 00:28:58 ERRO aihorde:koboldcpp/Mistral-Nemo-Instruct-2407 [sem worker (aihorde)] aihorde: no worker can serve koboldcpp/Mistral-Nemo-Instruct-2407
+24/12 00:29:25 ERRO cloudflare:@cf/zai-org/glm-4.7-flash [cota diaria esgotada] HTTP 429: {"errors":[{"message":"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid pl
+24/12 00:29:25 ERRO cloudflare:@cf/mistralai/mistral-small-3.1-24b-instruct [cota diaria esgotada] HTTP 429: {"errors":[{"message":"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid pl
+24/12 00:29:27 ERRO aethercomputee:glm-5.4 [cota diaria esgotada] HTTP 429: {"error":{"message":"Daily free token allowance (5,000,000 tokens / day) not claimed yet for today. Please click 'Claim 5M Tokens' on your dashboard a
+24/12 00:29:31 ERRO gemini:gemini-helium [cota diaria esgotada] HTTP 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on t
+24/12 00:29:38 ERRO kiosapi:aisingapore/sea-lion-27b [cota diaria esgotada] HTTP 429: {"error":{"message":"Kuota gratis Kiosapi sedang penuh hari ini. Coba lagi nanti, atau gunakan model berbayar tanpa batas.","type":"free_quota_exhaust
+24/12 00:30:20 ERRO openrouter:recursive/flint-v1.1:free [outro erro] watchdog 240s exceeded
+24/12 00:30:21 ERRO aihorde:koboldcpp/Mistral-Nemo-Instruct-2407 [sem worker (aihorde)] aihorde: no worker can serve koboldcpp/Mistral-Nemo-Instruct-2407
+24/12 00:30:26 ERRO unorouter:qwen3.8-27b:free [limite de taxa (429)] HTTP 429: {"error":{"message":"Too many requests. The free tier allows 1 request(s) every 1 min per account on qwen3.8-27b:free. Nothing is used up, retry in 60
+24/12 00:30:27 ERRO aihorde:koboldcpp/Apertus-v1.5-8B [sem worker (aihorde)] aihorde: no worker can serve koboldcpp/Apertus-v1.5-8B
+24/12 00:33:04 ERRO aihorde:koboldcpp/Mistral-Nemo-Instruct-2407 [sem worker (aihorde)] aihorde: no worker can serve koboldcpp/Mistral-Nemo-Instruct-2407
+24/12 00:33:24 ERRO nvidia:stepfun-ai/step-5-preview [outro erro] watchdog 240s exceeded
+24/12 00:33:25 ERRO nvidia:minimaxai/minimax-m3.1-flash [outro erro] watchdog 240s exceeded
+24/12 00:34:25 ERRO cloudflare:@cf/aisingapore/gemma-sea-lion-v4-27b-it [cota diaria esgotada] HTTP 429: {"errors":[{"message":"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid pl
+24/12 00:34:25 ERRO cloudflare:@cf/google/gemma-4-26b-a4b-it [cota diaria esgotada] HTTP 429: {"errors":[{"message":"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid pl
+24/12 00:34:28 ERRO aethercomputee:claude-fable-5.2 [cota diaria esgotada] HTTP 429: {"error":{"message":"Daily free token allowance (5,000,000 tokens / day) not claimed yet for today. Please click 'Claim 5M Tokens' on your dashboard a
+24/12 00:34:31 roteador gemini terminou primeira passagem
+24/12 00:34:38 roteador kiosapi terminou primeira passagem
+24/12 00:34:45 ERRO cloudflare:@cf/aisingapore/gemma-sea-lion-v4-27b-it [cota diaria esgotada] HTTP 429: {"errors":[{"message":"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid pl
+24/12 00:34:46 ERRO cloudflare:@cf/google/gemma-4-26b-a4b-it [cota diaria esgotada] HTTP 429: {"errors":[{"message":"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid pl
+24/12 00:34:48 ERRO aethercomputee:claude-fable-5.2 [cota diaria esgotada] HTTP 429: {"error":{"message":"Daily free token allowance (5,000,000 tokens / day) not claimed yet for today. Please click 'Claim 5M Tokens' on your dashboard a
+24/12 00:35:25 ERRO cloudflare:@cf/aisingapore/gemma-sea-lion-v4-27b-it [cota diaria esgotada] HTTP 429: {"errors":[{"message":"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid pl
+24/12 00:35:26 ERRO cloudflare:@cf/google/gemma-4-26b-a4b-it [cota diaria esgotada] HTTP 429: {"errors":[{"message":"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid pl
+24/12 00:35:26 ERRO unorouter:gemini-flash-lite-latest:free [limite de taxa (429)] HTTP 503: {"error":{"code":"get_channel_failed","message":"All providers for model \"gemini-flash-lite-latest:free\" are busy right now (they hit their rate lim
+24/12 00:35:27 OK kilo:nvidia/nemotron-3.5-lightning:free (103.4s)
+24/12 00:35:29 ERRO aethercomputee:claude-fable-5.2 [cota diaria esgotada] HTTP 429: {"error":{"message":"Daily free token allowance (5,000,000 tokens / day) not claimed yet for today. Please click 'Claim 5M Tokens' on your dashboard a
+24/12 00:35:41 JSON incompleto aihorde:koboldcpp/Llama-3.2-3B-Instruct: sem JSON completo
+24/12 00:35:51 OK kilo:nvidia/nemotron-3.5-super-vl:free (146.6s)
+24/12 00:36:14 JSON incompleto aihorde:koboldcpp/Llama-3.2-3B-Instruct: sem JSON completo
+24/12 00:36:17 OK kilo:liquid/lfm-3-1.7b:free (25.7s)
+24/12 00:36:26 ERRO unorouter:gemini-flash-lite-latest:free [limite de taxa (429)] HTTP 503: {"error":{"code":"get_channel_failed","message":"All providers for model \"gemini-flash-lite-latest:free\" are busy right now (they hit their rate lim
+24/12 00:36:40 JSON incompleto aihorde:koboldcpp/Llama-3.2-3B-Instruct: sem JSON completo
+24/12 00:36:44 OK kilo:reflection/beam-contributor (27.2s)
+24/12 00:36:45 ERRO cloudflare:@cf/aisingapore/gemma-sea-lion-v4-27b-it [cota diaria esgotada] HTTP 429: {"errors":[{"message":"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid pl
+24/12 00:36:46 ERRO cloudflare:@cf/google/gemma-4-26b-a4b-it [cota diaria esgotada] HTTP 429: {"errors":[{"message":"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid pl
+24/12 00:36:47 ERRO openrouter:recursive/flint-v1.1:free [outro erro] watchdog 240s exceeded
+24/12 00:36:49 ERRO aethercomputee:claude-fable-5.2 [cota diaria esgotada] HTTP 429: {"error":{"message":"Daily free token allowance (5,000,000 tokens / day) not claimed yet for today. Please click 'Claim 5M Tokens' on your dashboard a
+24/12 00:37:04 JSON incompleto aihorde:koboldcpp/Llama-3.2-3B-Instruct: sem JSON completo
+24/12 00:37:23 ERRO nvidia:moonshotai/kimi-k3.1-pro [outro erro] watchdog 240s exceeded
+24/12 00:37:27 ERRO unorouter:gemini-flash-lite-latest:free [limite de taxa (429)] HTTP 503: {"error":{"code":"get_channel_failed","message":"All providers for model \"gemini-flash-lite-latest:free\" are busy right now (they hit their rate lim
+24/12 00:37:27 JSON incompleto aihorde:koboldcpp/Llama-3.2-3B-Instruct: sem JSON completo
+24/12 00:37:40 ERRO aihorde:koboldcpp/Qwen 3.5-4B [sem worker (aihorde)] aihorde: no worker can serve koboldcpp/Qwen 3.5-4B
+24/12 00:38:04 ERRO aihorde:koboldcpp/Qwen 3.5-4B [sem worker (aihorde)] aihorde: no worker can serve koboldcpp/Qwen 3.5-4B
+24/12 00:38:44 ERRO nvidia:stepfun-ai/step-5-preview [outro erro] watchdog 240s exceeded
+24/12 00:38:46 ERRO nvidia:minimaxai/minimax-m3.1-flash [outro erro] watchdog 240s exceeded
+24/12 00:38:47 ERRO aihorde:koboldcpp/Qwen 3.5-4B [sem worker (aihorde)] aihorde: no worker can serve koboldcpp/Qwen 3.5-4B
+24/12 00:38:47 ERRO unorouter:gemini-flash-lite-latest:free [limite de taxa (429)] HTTP 503: {"error":{"code":"get_channel_failed","message":"All providers for model \"gemini-flash-lite-latest:free\" are busy right now (they hit their rate lim
+24/12 00:39:05 JSON incompleto aihorde:koboldcpp/Qwen3-Coder-Next: sem JSON completo
+24/12 00:39:25 ERRO bazaarlink:reflection/beam-contributor:free [cota diaria esgotada] HTTP 429: {"error":{"message":"You have reached the daily limit of 60 free-model requests for your account (it resets at 00:00 UTC). Retry after 73235 seconds, 
+24/12 00:39:26 ERRO cloudflare:@cf/aisingapore/gemma-sea-lion-v4-27b-it [cota diaria esgotada] HTTP 429: {"errors":[{"message":"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid pl
+24/12 00:39:26 ERRO cloudflare:@cf/google/gemma-4-26b-a4b-it [cota diaria esgotada] HTTP 429: {"errors":[{"message":"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid pl
+24/12 00:39:27 ERRO kilo:openrouter/free [outro erro] watchdog 240s exceeded
+24/12 00:39:30 ERRO aethercomputee:claude-fable-5.2 [cota diaria esgotada] HTTP 429: {"error":{"message":"Daily free token allowance (5,000,000 tokens / day) not claimed yet for today. Please click 'Claim 5M Tokens' on your dashboard a
+24/12 00:40:10 ERRO aihorde:koboldcpp/Qwen 3.5-4B [sem worker (aihorde)] aihorde: no worker can serve koboldcpp/Qwen 3.5-4B
+24/12 00:40:19 OK kilo:openrouter/free (31.5s)
+24/12 00:40:19 roteador kilo terminou primeira passagem
+24/12 00:40:27 JSON incompleto aihorde:koboldcpp/Qwen3-Coder-Next: sem JSON completo
+24/12 00:41:27 ERRO unorouter:gemini-flash-lite-latest:free [limite de taxa (429)] HTTP 503: {"error":{"code":"get_channel_failed","message":"All providers for model \"gemini-flash-lite-latest:free\" are busy right now (they hit their rate lim
+24/12 00:41:44 ERRO nvidia:moonshotai/kimi-k3.1-pro [outro erro] watchdog 240s exceeded
+24/12 00:42:03 JSON incompleto aihorde:koboldcpp/Qwen3-Coder-Next: sem JSON completo
+24/12 00:42:33 JSON incompleto aihorde:koboldcpp/Qwen3-Coder-Next: sem JSON completo
+24/12 00:42:53 ERRO aihorde:koboldcpp/Qwen 3.5-4B [sem worker (aihorde)] aihorde: no worker can serve koboldcpp/Qwen 3.5-4B
+24/12 00:43:46 JSON incompleto aihorde:koboldcpp/Qwen3-Coder-Next: sem JSON completo
+24/12 00:44:00 ERRO openrouter:recursive/flint-v1.1:free [outro erro] watchdog 240s exceeded
+24/12 00:44:26 ERRO cloudflare:@cf/openai/gpt-oss-120b [cota diaria esgotada] HTTP 429: {"errors":[{"message":"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid pl
+24/12 00:44:26 ERRO cloudflare:@cf/openai/gpt-oss-20b [cota diaria esgotada] HTTP 429: {"errors":[{"message":"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid pl
+24/12 00:44:31 ERRO aethercomputee:glm-5.3-flash [cota diaria esgotada] HTTP 429: {"error":{"message":"Daily free token allowance (5,000,000 tokens / day) not claimed yet for today. Please click 'Claim 5M Tokens' on your dashboard a
+24/12 00:44:46 ERRO cloudflare:@cf/openai/gpt-oss-120b [cota diaria esgotada] HTTP 429: {"errors":[{"message":"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid pl
+24/12 00:44:46 ERRO cloudflare:@cf/openai/gpt-oss-20b [cota diaria esgotada] HTTP 429: {"errors":[{"message":"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid pl
+24/12 00:44:51 JSON incompleto aihorde:Qwen/Qwen3.8-Flash-Next: sem JSON completo
+24/12 00:44:51 ERRO aethercomputee:glm-5.3-flash [cota diaria esgotada] HTTP 429: {"error":{"message":"Daily free token allowance (5,000,000 tokens / day) not claimed yet for today. Please click 'Claim 5M Tokens' on your dashboard a
+24/12 00:45:24 ERRO nvidia:stepfun-ai/step-5-preview [outro erro] watchdog 240s exceeded
+24/12 00:45:26 ERRO cloudflare:@cf/openai/gpt-oss-120b [cota diaria esgotada] HTTP 429: {"errors":[{"message":"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid pl
+24/12 00:45:26 ERRO nvidia:minimaxai/minimax-m3.1-flash [outro erro] watchdog 240s exceeded
+24/12 00:45:26 ERRO cloudflare:@cf/openai/gpt-oss-20b [cota diaria esgotada] HTTP 429: {"errors":[{"message":"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid pl
+24/12 00:45:32 ERRO aethercomputee:glm-5.3-flash [cota diaria esgotada] HTTP 429: {"error":{"message":"Daily free token allowance (5,000,000 tokens / day) not claimed yet for today. Please click 'Claim 5M Tokens' on your dashboard a
+24/12 00:45:43 JSON incompleto aihorde:Qwen/Qwen3.8-Flash-Next: sem JSON completo
+24/12 00:46:24 ERRO nvidia:moonshotai/kimi-k3.1-pro [outro erro] watchdog 240s exceeded
+24/12 00:46:25 JSON incompleto aihorde:Qwen/Qwen3.8-Flash-Next: sem JSON completo
+24/12 00:46:28 ERRO unorouter:gemini-3.6-flash:free [limite de taxa (429)] HTTP 429: {"error":{"message":"Too many requests. The free tier allows 1 request(s) every 1 min per account on gemini-3.6-flash:free. Nothing is used up, retry 
+24/12 00:46:46 ERRO cloudflare:@cf/openai/gpt-oss-120b [cota diaria esgotada] HTTP 429: {"errors":[{"message":"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid pl
+24/12 00:46:46 ERRO cloudflare:@cf/openai/gpt-oss-20b [cota diaria esgotada] HTTP 429: {"errors":[{"message":"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid pl
+24/12 00:46:52 ERRO aethercomputee:glm-5.3-flash [cota diaria esgotada] HTTP 429: {"error":{"message":"Daily free token allowance (5,000,000 tokens / day) not claimed yet for today. Please click 'Claim 5M Tokens' on your dashboard a
+24/12 00:47:12 JSON incompleto aihorde:Qwen/Qwen3.8-Flash-Next: sem JSON completo
+24/12 00:47:28 ERRO unorouter:gemini-3.6-flash:free [limite de taxa (429)] HTTP 429: {"error":{"message":"Too many requests. The free tier allows 1 request(s) every 1 min per account on gemini-3.6-flash:free. Nothing is used up, retry 
+24/12 00:47:56 ERRO aihorde:koboldcpp/Rocinante-X-12B [sem worker (aihorde)] aihorde: no worker can serve koboldcpp/Rocinante-X-12B
+24/12 00:48:18 JSON incompleto aihorde:Qwen/Qwen3.8-Flash-Next: sem JSON completo
+24/12 00:48:19 ERRO aihorde:koboldcpp/Rocinante-X-12B [sem worker (aihorde)] aihorde: no worker can serve koboldcpp/Rocinante-X-12B
+24/12 00:48:28 ERRO unorouter:gemini-3.6-flash:free [limite de taxa (429)] HTTP 429: {"error":{"message":"Too many requests. The free tier allows 1 request(s) every 1 min per account on gemini-3.6-flash:free. Nothing is used up, retry 
+24/12 00:49:02 ERRO aihorde:koboldcpp/Rocinante-X-12B [sem worker (aihorde)] aihorde: no worker can serve koboldcpp/Rocinante-X-12B
+24/12 00:49:19 JSON incompleto aihorde:koboldcpp/mini-magnum-12b-v1.1: sem JSON completo
+24/12 00:49:26 ERRO cloudflare:@cf/openai/gpt-oss-120b [cota diaria esgotada] HTTP 429: {"errors":[{"message":"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid pl
+24/12 00:49:26 ERRO cloudflare:@cf/openai/gpt-oss-20b [cota diaria esgotada] HTTP 429: {"errors":[{"message":"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid pl
+24/12 00:49:33 ERRO aethercomputee:glm-5.3-flash [cota diaria esgotada] HTTP 429: {"error":{"message":"Daily free token allowance (5,000,000 tokens / day) not claimed yet for today. Please click 'Claim 5M Tokens' on your dashboard a
+24/12 00:49:49 ERRO unorouter:gemini-3.6-flash:free [limite de taxa (429)] HTTP 429: {"error":{"message":"Too many requests. The free tier allows 1 request(s) every 1 min per account on gemini-3.6-flash:free. Nothing is used up, retry 
+24/12 00:50:19 JSON incompleto aihorde:koboldcpp/mini-magnum-12b-v1.1: sem JSON completo
+24/12 00:50:25 ERRO nvidia:thinkingmachines/inkling-2-mini [fora do ar ou instavel] HTTP 503: {"error":{"message":"content safety screening is temporarily unavailable"}}
+24/12 00:50:25 ERRO aihorde:koboldcpp/Rocinante-X-12B [sem worker (aihorde)] aihorde: no worker can serve koboldcpp/Rocinante-X-12B
+24/12 00:50:47 ERRO nvidia:thinkingmachines/inkling-2-mini [fora do ar ou instavel] HTTP 503: {"error":{"message":"content safety screening is temporarily unavailable"}}
+24/12 00:51:14 JSON incompleto aihorde:koboldcpp/mini-magnum-12b-v1.1: sem JSON completo
+24/12 00:51:28 ERRO nvidia:thinkingmachines/inkling-2-mini [fora do ar ou instavel] HTTP 503: {"error":{"message":"content safety screening is temporarily unavailable"}}
+24/12 00:51:44 ERRO nvidia:moonshotai/kimi-k3.1-pro [outro erro] watchdog 240s exceeded
+24/12 00:52:29 ERRO unorouter:gemini-3.6-flash:free [limite de taxa (429)] HTTP 429: {"error":{"message":"Too many requests. The free tier allows 1 request(s) every 1 min per account on gemini-3.6-flash:free. Nothing is used up, retry 
+24/12 00:52:33 JSON incompleto aihorde:koboldcpp/mini-magnum-12b-v1.1: sem JSON completo
+24/12 00:53:03 ERRO openrouter:recursive/flint-v1.1:free [outro erro] watchdog 240s exceeded
+24/12 00:53:08 ERRO aihorde:koboldcpp/Rocinante-X-12B [sem worker (aihorde)] aihorde: no worker can serve koboldcpp/Rocinante-X-12B
+24/12 00:53:48 JSON incompleto aihorde:koboldcpp/mini-magnum-12b-v1.1: sem JSON completo
+24/12 00:54:08 JSON incompleto nvidia:thinkingmachines/inkling-2-mini: sem JSON completo
+24/12 00:54:25 JSON incompleto aihorde:koboldcpp/L3-8B-Lunaris-v1.i1-IQ4_XS: sem JSON completo
+24/12 00:54:26 ERRO bazaarlink:reflection/beam-contributor:free [cota diaria esgotada] HTTP 429: {"error":{"message":"You have reached the daily limit of 60 free-model requests for your account (it resets at 00:00 UTC). Retry after 72334 seconds, 
+24/12 00:54:26 ERRO cloudflare:@cf/meta/llama-3.3-70b-instruct-fp8-fast [descontinuado ou 404] HTTP 429: {"errors":[{"message":"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid pl
+24/12 00:54:26 ERRO nvidia:thinkingmachines/inkling-2-small [outro erro] watchdog 240s exceeded
+24/12 00:54:27 ERRO cloudflare:@cf/meta/llama-4-scout-17b-16e-instruct [cota diaria esgotada] HTTP 429: {"errors":[{"message":"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid pl
+24/12 00:54:33 roteador aethercomputee terminou primeira passagem
+24/12 00:54:46 ERRO cloudflare:@cf/meta/llama-3.3-70b-instruct-fp8-fast [cota diaria esgotada] HTTP 429: {"errors":[{"message":"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid pl
+24/12 00:54:47 ERRO cloudflare:@cf/meta/llama-4-scout-17b-16e-instruct [cota diaria esgotada] HTTP 429: {"errors":[{"message":"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid pl
+24/12 00:55:07 JSON incompleto aihorde:koboldcpp/L3-8B-Lunaris-v1.i1-IQ4_XS: sem JSON completo
+24/12 00:55:22 JSON incompleto nvidia:thinkingmachines/inkling-2-mini: sem JSON completo
+24/12 00:55:26 ERRO cloudflare:@cf/meta/llama-3.3-70b-instruct-fp8-fast [cota diaria esgotada] HTTP 429: {"errors":[{"message":"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid pl
+24/12 00:55:27 ERRO cloudflare:@cf/meta/llama-4-scout-17b-16e-instruct [cota diaria esgotada] HTTP 429: {"errors":[{"message":"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid pl
+24/12 00:55:48 JSON incompleto aihorde:koboldcpp/L3-8B-Lunaris-v1.i1-IQ4_XS: sem JSON completo
+24/12 00:56:14 JSON incompleto aihorde:koboldcpp/L3-8B-Lunaris-v1.i1-IQ4_XS: sem JSON completo
+24/12 00:56:46 ERRO cloudflare:@cf/meta/llama-3.3-70b-instruct-fp8-fast [cota diaria esgotada] HTTP 429: {"errors":[{"message":"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid pl
+24/12 00:56:47 ERRO cloudflare:@cf/meta/llama-4-scout-17b-16e-instruct [cota diaria esgotada] HTTP 429: {"errors":[{"message":"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid pl
+24/12 00:56:49 JSON incompleto aihorde:koboldcpp/L3-8B-Lunaris-v1.i1-IQ4_XS: sem JSON completo
+24/12 00:57:29 ERRO unorouter:gemini-3.5-flash-lite:free [limite de taxa (429)] HTTP 429: {"error":{"message":"Too many requests. The free tier allows 1 request(s) every 1 min per account on gemini-3.5-flash-lite:free. Nothing is used up, r
+24/12 00:57:44 JSON incompleto aihorde:koboldcpp/L3-8B-Stheno-v3.2: sem JSON completo
+24/12 00:58:11 ERRO aihorde:koboldcpp/L3-8B-Stheno-v3.2-Q8_0 [sem worker (aihorde)] aihorde: no worker can serve koboldcpp/L3-8B-Stheno-v3.2-Q8_0
+24/12 00:58:23 JSON incompleto aihorde:koboldcpp/L3-8B-Stheno-v3.2: sem JSON completo
+24/12 00:58:25 ERRO nvidia:moonshotai/kimi-k3.1-pro [outro erro] watchdog 240s exceeded
+24/12 00:58:30 ERRO unorouter:gemini-3.5-flash-lite:free [limite de taxa (429)] HTTP 429: {"error":{"message":"Too many requests. The free tier allows 1 request(s) every 1 min per account on gemini-3.5-flash-lite:free. Nothing is used up, r
+24/12 00:58:34 ERRO aihorde:koboldcpp/L3-8B-Stheno-v3.2-Q8_0 [sem worker (aihorde)] aihorde: no worker can serve koboldcpp/L3-8B-Stheno-v3.2-Q8_0
+24/12 01:00:10 ERRO nvidia:qwen/qwen4-35b-a3b [outro erro] watchdog 240s exceeded
+24/12 01:00:10 ERRO nvidia:thinkingmachines/inkling-2-small [outro erro] watchdog 240s exceeded
+24/12 01:00:10 ERRO cloudflare:@cf/meta/llama-3.3-70b-instruct-fp8-fast [cota diaria esgotada] HTTP 429: {"errors":[{"message":"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid pl
+24/12 01:00:10 ERRO cloudflare:@cf/meta/llama-4-scout-17b-16e-instruct [cota diaria esgotada] HTTP 429: {"errors":[{"message":"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid pl
+24/12 01:00:10 ERRO unorouter:gemini-3.5-flash-lite:free [descontinuado ou 404] HTTP 429: {"error":{"message":"Too many requests. The free tier allows 1 request(s) every 1 min per account on gemini-3.5-flash-lite:free. Nothing is used up, r
+24/12 01:00:13 JSON incompleto aihorde:koboldcpp/L3-8B-Stheno-v3.2: sem JSON completo
+24/12 01:00:16 ERRO aihorde:koboldcpp/L3-8B-Stheno-v3.2-Q8_0 [sem worker (aihorde)] aihorde: no worker can serve koboldcpp/L3-8B-Stheno-v3.2-Q8_0
+24/12 05:31:40 JSON incompleto aihorde:koboldcpp/L3-8B-Stheno-v3.2: sem JSON completo
+24/12 05:32:13 JSON incompleto aihorde:koboldcpp/L3-8B-Stheno-v3.2: sem JSON completo
+24/12 05:32:14 ERRO unorouter:gemini-3.5-flash-lite:free [limite de taxa (429)] HTTP 429: {"error":{"message":"Too many requests. The free tier allows 1 request(s) every 1 min per account on gemini-3.5-flash-lite:free. Nothing is used up, r
+24/12 05:32:22 ERRO aihorde:koboldcpp/L3-8B-Stheno-v3.2-Q8_0 [sem worker (aihorde)] aihorde: no worker can serve koboldcpp/L3-8B-Stheno-v3.2-Q8_0
+24/12 05:33:41 JSON incompleto aihorde:koboldcpp/L3-8B-Stheno-v3.2-SynthRP-r1_Q5_K_M-650: sem JSON completo
+24/12 05:34:29 JSON incompleto aihorde:koboldcpp/L3-8B-Stheno-v3.2-SynthRP-r1_Q5_K_M-650: sem JSON completo
+24/12 05:34:54 ERRO unorouter:gemini-3.5-flash-lite:free [limite de taxa (429)] HTTP 429: {"error":{"message":"Too many requests. The free tier allows 1 request(s) every 1 min per account on gemini-3.5-flash-lite:free. Nothing is used up, r
+24/12 05:34:58 ERRO openrouter:~recursive/flint-latest:free [outro erro] watchdog 240s exceeded
+24/12 05:35:05 ERRO aihorde:koboldcpp/L3-8B-Stheno-v3.2-Q8_0 [sem worker (aihorde)] aihorde: no worker can serve koboldcpp/L3-8B-Stheno-v3.2-Q8_0
+24/12 05:35:14 ERRO nvidia:qwen/qwen4-35b-a3b [outro erro] watchdog 240s exceeded
+24/12 05:35:17 JSON incompleto aihorde:koboldcpp/L3-8B-Stheno-v3.2-SynthRP-r1_Q5_K_M-650: sem JSON completo
+24/12 05:35:34 ERRO nvidia:thinkingmachines/inkling-2-small [outro erro] watchdog 240s exceeded
+24/12 05:36:03 OK cloudflare:@cf/qwen/qwen2.5-coder-32b-instruct (9.4s)
+24/12 05:36:05 JSON incompleto aihorde:koboldcpp/L3-8B-Stheno-v3.2-SynthRP-r1_Q5_K_M-650: sem JSON completo
+24/12 05:36:06 OK cloudflare:@cf/daily-co/phonellm-mini-alpha-2 (2.8s)
+24/12 05:36:54 JSON incompleto aihorde:koboldcpp/L3-8B-Stheno-v3.2-SynthRP-r1_Q5_K_M-650: sem JSON completo
+24/12 05:37:10 OK nvidia:qwen/qwen4-35b-a3b (76.1s)
+24/12 05:37:46 JSON incompleto aihorde:koboldcpp/Llama-3-Lumimaid-8B-v0.1: sem JSON completo
+24/12 05:37:47 OK cloudflare:@cf/qwen/qwen3.8-27b (113.9s)
+24/12 05:37:47 roteador cloudflare terminou primeira passagem
+24/12 05:38:08 ERRO nvidia:z-ai/glm-5.3-flash [outro erro] watchdog 240s exceeded
+24/12 05:39:08 JSON incompleto aihorde:koboldcpp/Llama-3-Lumimaid-8B-v0.1: sem JSON completo
+24/12 05:39:54 roteador unorouter terminou primeira passagem
+24/12 05:40:09 ERRO bazaarlink:reflection/beam-contributor:free [cota diaria esgotada] HTTP 429: {"error":{"message":"You have reached the daily limit of 60 free-model requests for your account (it resets at 00:00 UTC). Retry after 55191 seconds, 
+24/12 05:40:27 JSON incompleto aihorde:koboldcpp/Llama-3-Lumimaid-8B-v0.1: sem JSON completo
+24/12 05:40:28 JSON incompleto aihorde:aphrodite/TheDrummer/Skyfall-31B-v4.2: sem JSON completo
+24/12 05:40:50 JSON incompleto aihorde:aphrodite/TheDrummer/Skyfall-31B-v4.2: sem JSON completo
+24/12 05:40:54 ERRO nvidia:thinkingmachines/inkling-2-small [outro erro] watchdog 240s exceeded
+24/12 05:41:08 JSON incompleto aihorde:koboldcpp/Llama-3-Lumimaid-8B-v0.1: sem JSON completo
+24/12 05:41:38 JSON incompleto aihorde:aphrodite/TheDrummer/Skyfall-31B-v4.2: sem JSON completo
+24/12 05:41:55 JSON incompleto aihorde:aphrodite/TheDrummer/Skyfall-31B-v4.2: sem JSON completo
+24/12 05:42:19 JSON incompleto aihorde:koboldcpp/Llama-3-Lumimaid-8B-v0.1: sem JSON completo
+24/12 05:42:24 JSON incompleto aihorde:aphrodite/TheDrummer/Skyfall-31B-v4.2: sem JSON completo
+24/12 05:42:28 ERRO nvidia:z-ai/glm-5.3-flash [outro erro] watchdog 240s exceeded
+24/12 05:42:36 ERRO aihorde:koboldcpp/Inkling-2-Mini [sem worker (aihorde)] aihorde: no worker can serve koboldcpp/Inkling-2-Mini
+24/12 05:42:59 ERRO aihorde:koboldcpp/Inkling-2-Mini [sem worker (aihorde)] aihorde: no worker can serve koboldcpp/Inkling-2-Mini
+24/12 05:43:42 ERRO aihorde:koboldcpp/Inkling-2-Mini [sem worker (aihorde)] aihorde: no worker can serve koboldcpp/Inkling-2-Mini
+24/12 05:44:38 JSON incompleto aihorde:koboldcpp/Qwen2.5-1.5B-Instruct: sem JSON completo
+24/12 05:44:40 ERRO openrouter:~recursive/flint-latest:free [outro erro] watchdog 240s exceeded
+24/12 05:45:05 ERRO aihorde:koboldcpp/Inkling-2-Mini [sem worker (aihorde)] aihorde: no worker can serve koboldcpp/Inkling-2-Mini
+24/12 05:47:08 ERRO nvidia:z-ai/glm-5.3-flash [outro erro] watchdog 240s exceeded
+24/12 05:47:15 JSON incompleto aihorde:koboldcpp/Qwen2.5-1.5B-Instruct: sem JSON completo
+24/12 05:47:34 ERRO nvidia:thinkingmachines/inkling-2-small [outro erro] watchdog 240s exceeded
+24/12 05:47:48 ERRO aihorde:koboldcpp/Inkling-2-Mini [sem worker (aihorde)] aihorde: no worker can serve koboldcpp/Inkling-2-Mini
+24/12 05:48:21 JSON incompleto aihorde:koboldcpp/Qwen2.5-1.5B-Instruct: sem JSON completo
+24/12 05:49:23 JSON incompleto aihorde:koboldcpp/Qwen2.5-1.5B-Instruct: sem JSON completo
+24/12 05:50:29 JSON incompleto aihorde:koboldcpp/Qwen2.5-1.5B-Instruct: sem JSON completo
+24/12 05:50:43 JSON incompleto aihorde:koboldcpp/debug-Gemma-4-E2B-it-ARA-Abliterated.i1: sem JSON completo
+24/12 05:51:05 JSON incompleto aihorde:koboldcpp/debug-Gemma-4-E2B-it-ARA-Abliterated.i1: sem JSON completo
+24/12 05:51:16 ERRO openrouter:~recursive/flint-latest:free [outro erro] watchdog 240s exceeded
+24/12 05:51:48 JSON incompleto aihorde:koboldcpp/debug-Gemma-4-E2B-it-ARA-Abliterated.i1: sem JSON completo
+24/12 05:52:28 ERRO nvidia:z-ai/glm-5.3-flash [outro erro] watchdog 240s exceeded
+24/12 05:52:30 JSON incompleto aihorde:koboldcpp/debug-Gemma-4-E2B-it-ARA-Abliterated.i1: sem JSON completo
+24/12 05:52:51 ERRO aihorde:koboldcpp/Gemma-3-1B-it-GLM-4.7-Flash-Heretic-Uncensored-Thinking_Q8_0 [sem worker (aihorde)] aihorde: no worker can serve koboldcpp/Gemma-3-1B-it-GLM-4.7-Flash-Heretic-Uncensored-Thinking_Q8_0
+24/12 05:52:51 JSON incompleto aihorde:koboldcpp/debug-Gemma-4-E2B-it-ARA-Abliterated.i1: sem JSON completo
+24/12 05:53:04 ERRO aihorde:koboldcpp/gemma-3-270m-it-F16 [sem worker (aihorde)] aihorde: no worker can serve koboldcpp/gemma-3-270m-it-F16
+24/12 05:53:14 ERRO aihorde:koboldcpp/Gemma-3-1B-it-GLM-4.7-Flash-Heretic-Uncensored-Thinking_Q8_0 [sem worker (aihorde)] aihorde: no worker can serve koboldcpp/Gemma-3-1B-it-GLM-4.7-Flash-Heretic-Uncensored-Thinking_Q8_0
+24/12 05:53:27 ERRO aihorde:koboldcpp/gemma-3-270m-it-F16 [sem worker (aihorde)] aihorde: no worker can serve koboldcpp/gemma-3-270m-it-F16
+24/12 05:53:56 ERRO aihorde:koboldcpp/Gemma-3-1B-it-GLM-4.7-Flash-Heretic-Uncensored-Thinking_Q8_0 [sem worker (aihorde)] aihorde: no worker can serve koboldcpp/Gemma-3-1B-it-GLM-4.7-Flash-Heretic-Uncensored-Thinking_Q8_0
+24/12 05:54:09 ERRO aihorde:koboldcpp/gemma-3-270m-it-F16 [sem worker (aihorde)] aihorde: no worker can serve koboldcpp/gemma-3-270m-it-F16
+24/12 05:55:10 ERRO bazaarlink:qwen/qwen3.7-flash:free [cota diaria esgotada] HTTP 429: {"error":{"message":"You have reached the daily limit of 60 free-model requests for your account (it resets at 00:00 UTC). Retry after 54290 seconds, 
+24/12 05:55:19 ERRO aihorde:koboldcpp/Gemma-3-1B-it-GLM-4.7-Flash-Heretic-Uncensored-Thinking_Q8_0 [sem worker (aihorde)] aihorde: no worker can serve koboldcpp/Gemma-3-1B-it-GLM-4.7-Flash-Heretic-Uncensored-Thinking_Q8_0
+24/12 05:55:32 ERRO aihorde:koboldcpp/gemma-3-270m-it-F16 [sem worker (aihorde)] aihorde: no worker can serve koboldcpp/gemma-3-270m-it-F16
+24/12 05:58:02 ERRO aihorde:koboldcpp/Gemma-3-1B-it-GLM-4.7-Flash-Heretic-Uncensored-Thinking_Q8_0 [sem worker (aihorde)] aihorde: no worker can serve koboldcpp/Gemma-3-1B-it-GLM-4.7-Flash-Heretic-Uncensored-Thinking_Q8_0
+24/12 05:58:15 ERRO aihorde:koboldcpp/gemma-3-270m-it-F16 [sem worker (aihorde)] aihorde: no worker can serve koboldcpp/gemma-3-270m-it-F16
+24/12 05:59:09 ERRO nvidia:z-ai/glm-5.3-flash [outro erro] watchdog 240s exceeded
+24/12 06:01:53 ERRO openrouter:~recursive/flint-latest:free [outro erro] watchdog 240s exceeded
+24/12 06:03:05 ERRO aihorde:koboldcpp/Impish_LLAMA_3B [sem worker (aihorde)] aihorde: no worker can serve koboldcpp/Impish_LLAMA_3B
+24/12 06:03:18 ERRO aihorde:google/gemma-4-26B-A4B [sem worker (aihorde)] aihorde: no worker can serve google/gemma-4-26B-A4B
+24/12 06:03:28 ERRO aihorde:koboldcpp/Impish_LLAMA_3B [sem worker (aihorde)] aihorde: no worker can serve koboldcpp/Impish_LLAMA_3B
+24/12 06:04:09 roteador nvidia terminou primeira passagem
+24/12 06:04:11 ERRO aihorde:koboldcpp/Impish_LLAMA_3B [sem worker (aihorde)] aihorde: no worker can serve koboldcpp/Impish_LLAMA_3B
+24/12 06:04:41 ERRO aihorde:google/gemma-4-26B-A4B [sem worker (aihorde)] aihorde: no worker can serve google/gemma-4-26B-A4B
+24/12 06:05:34 ERRO aihorde:koboldcpp/Impish_LLAMA_3B [sem worker (aihorde)] aihorde: no worker can serve koboldcpp/Impish_LLAMA_3B
+24/12 06:07:24 ERRO aihorde:google/gemma-4-26B-A4B [sem worker (aihorde)] aihorde: no worker can serve google/gemma-4-26B-A4B
+24/12 06:08:16 ERRO aihorde:koboldcpp/Impish_LLAMA_3B [sem worker (aihorde)] aihorde: no worker can serve koboldcpp/Impish_LLAMA_3B
+24/12 06:10:11 ERRO bazaarlink:qwen/qwen3.7-flash:free [cota diaria esgotada] HTTP 429: {"error":{"message":"You have reached the daily limit of 60 free-model requests for your account (it resets at 00:00 UTC). Retry after 53389 seconds, 
+24/12 06:12:13 ERRO openrouter:~recursive/flint-latest:free [outro erro] watchdog 240s exceeded
+24/12 06:12:27 ERRO aihorde:koboldcpp/Qwen4-35B-A3B [sem worker (aihorde)] aihorde: no worker can serve koboldcpp/Qwen4-35B-A3B
+24/12 06:13:19 ERRO aihorde:koboldcpp/Qwen3.5-9B-Uncensored-HauhauCS-Aggressive-Q4_K_M [sem worker (aihorde)] aihorde: no worker can serve koboldcpp/Qwen3.5-9B-Uncensored-HauhauCS-Aggressive-Q4_K_M
+24/12 06:13:42 ERRO aihorde:koboldcpp/Qwen3.5-9B-Uncensored-HauhauCS-Aggressive-Q4_K_M [sem worker (aihorde)] aihorde: no worker can serve koboldcpp/Qwen3.5-9B-Uncensored-HauhauCS-Aggressive-Q4_K_M
+24/12 06:13:49 ERRO aihorde:koboldcpp/Qwen4-35B-A3B [sem worker (aihorde)] aihorde: no worker can serve koboldcpp/Qwen4-35B-A3B
+24/12 06:14:25 ERRO aihorde:koboldcpp/Qwen3.5-9B-Uncensored-HauhauCS-Aggressive-Q4_K_M [sem worker (aihorde)] aihorde: no worker can serve koboldcpp/Qwen3.5-9B-Uncensored-HauhauCS-Aggressive-Q4_K_M
+24/12 06:15:48 ERRO aihorde:koboldcpp/Qwen3.5-9B-Uncensored-HauhauCS-Aggressive-Q4_K_M [sem worker (aihorde)] aihorde: no worker can serve koboldcpp/Qwen3.5-9B-Uncensored-HauhauCS-Aggressive-Q4_K_M
+24/12 06:16:32 ERRO aihorde:koboldcpp/Qwen4-35B-A3B [sem worker (aihorde)] aihorde: no worker can serve koboldcpp/Qwen4-35B-A3B
+24/12 06:18:10 OK openrouter:nvidia/nemotron-3.5-super-vl:free (57.2s)
+24/12 06:18:31 ERRO aihorde:koboldcpp/Qwen3.5-9B-Uncensored-HauhauCS-Aggressive-Q4_K_M [sem worker (aihorde)] aihorde: no worker can serve koboldcpp/Qwen3.5-9B-Uncensored-HauhauCS-Aggressive-Q4_K_M
+24/12 06:18:54 OK openrouter:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free (44.3s)
+24/12 06:18:54 ERRO openrouter:google/gemma-4-31b-it:free [limite de taxa (429)] HTTP 429: {"error":{"message":"Provider returned error","code":429,"metadata":{"raw":"google/gemma-4-31b-it:free is temporarily rate-limited upstream. Please re
+24/12 06:19:54 ERRO openrouter:google/gemma-4-31b-it:free [limite de taxa (429)] HTTP 429: {"error":{"message":"Provider returned error","code":429,"metadata":{"raw":"google/gemma-4-31b-it:free is temporarily rate-limited upstream. Please re
+24/12 06:20:54 ERRO openrouter:google/gemma-4-31b-it:free [limite de taxa (429)] HTTP 429: {"error":{"message":"Provider returned error","code":429,"metadata":{"raw":"google/gemma-4-31b-it:free is temporarily rate-limited upstream. Please re
+24/12 06:21:35 ERRO aihorde:koboldcpp/Amuse-Glummer-30B-Q6K [sem worker (aihorde)] aihorde: no worker can serve koboldcpp/Amuse-Glummer-30B-Q6K
+24/12 06:21:58 ERRO aihorde:koboldcpp/Amuse-Glummer-30B-Q6K [sem worker (aihorde)] aihorde: no worker can serve koboldcpp/Amuse-Glummer-30B-Q6K
+24/12 06:22:15 ERRO openrouter:google/gemma-4-31b-it:free [limite de taxa (429)] HTTP 429: {"error":{"message":"Provider returned error","code":429,"metadata":{"raw":"google/gemma-4-31b-it:free is temporarily rate-limited upstream. Please re
+24/12 06:22:41 ERRO aihorde:koboldcpp/Amuse-Glummer-30B-Q6K [sem worker (aihorde)] aihorde: no worker can serve koboldcpp/Amuse-Glummer-30B-Q6K
+24/12 06:23:34 ERRO aihorde:koboldcpp/L3-8B-Lunaris-v1.i1-Q4_K_M [sem worker (aihorde)] aihorde: no worker can serve koboldcpp/L3-8B-Lunaris-v1.i1-Q4_K_M
+24/12 06:23:57 ERRO aihorde:koboldcpp/L3-8B-Lunaris-v1.i1-Q4_K_M [sem worker (aihorde)] aihorde: no worker can serve koboldcpp/L3-8B-Lunaris-v1.i1-Q4_K_M
+24/12 06:24:04 ERRO aihorde:koboldcpp/Amuse-Glummer-30B-Q6K [sem worker (aihorde)] aihorde: no worker can serve koboldcpp/Amuse-Glummer-30B-Q6K
+24/12 06:24:40 ERRO aihorde:koboldcpp/L3-8B-Lunaris-v1.i1-Q4_K_M [sem worker (aihorde)] aihorde: no worker can serve koboldcpp/L3-8B-Lunaris-v1.i1-Q4_K_M
+24/12 06:24:55 ERRO openrouter:google/gemma-4-31b-it:free [limite de taxa (429)] HTTP 429: {"error":{"message":"Provider returned error","code":429,"metadata":{"raw":"google/gemma-4-31b-it:free is temporarily rate-limited upstream. Please re
+24/12 06:25:12 ERRO bazaarlink:qwen/qwen3.7-flash:free [cota diaria esgotada] HTTP 429: {"error":{"message":"You have reached the daily limit of 60 free-model requests for your account (it resets at 00:00 UTC). Retry after 52488 seconds, 
+24/12 06:26:03 ERRO aihorde:koboldcpp/L3-8B-Lunaris-v1.i1-Q4_K_M [sem worker (aihorde)] aihorde: no worker can serve koboldcpp/L3-8B-Lunaris-v1.i1-Q4_K_M
+24/12 06:26:47 ERRO aihorde:koboldcpp/Amuse-Glummer-30B-Q6K [sem worker (aihorde)] aihorde: no worker can serve koboldcpp/Amuse-Glummer-30B-Q6K
+24/12 06:28:46 ERRO aihorde:koboldcpp/L3-8B-Lunaris-v1.i1-Q4_K_M [sem worker (aihorde)] aihorde: no worker can serve koboldcpp/L3-8B-Lunaris-v1.i1-Q4_K_M
+24/12 06:29:56 ERRO openrouter:z-ai/glm-5.3:free [limite de taxa (429)] HTTP 429: {"error":{"message":"Provider returned error","code":429,"metadata":{"raw":"z-ai/glm-5.3:free is temporarily rate-limited upstream. Please retry short
+24/12 06:30:58 ERRO openrouter:z-ai/glm-5.3:free [limite de taxa (429)] HTTP 429: {"error":{"message":"Provider returned error","code":429,"metadata":{"raw":"z-ai/glm-5.3:free is temporarily rate-limited upstream. Please retry short
+24/12 06:31:59 ERRO openrouter:z-ai/glm-5.3:free [limite de taxa (429)] HTTP 429: {"error":{"message":"Provider returned error","code":429,"metadata":{"raw":"z-ai/glm-5.3:free is temporarily rate-limited upstream. Please retry short
+24/12 06:33:20 ERRO openrouter:z-ai/glm-5.3:free [limite de taxa (429)] HTTP 429: {"error":{"message":"Provider returned error","code":429,"metadata":{"raw":"z-ai/glm-5.3:free is temporarily rate-limited upstream. Please retry short
+24/12 06:34:10 JSON incompleto aihorde:koboldcpp/G4-MeroMero-26B-A4B-it-uncensored-heretic-Q3_K_M.gguf: sem JSON completo
+24/12 06:34:47 JSON incompleto aihorde:koboldcpp/G4-MeroMero-26B-A4B-it-uncensored-heretic-Q3_K_M.gguf: sem JSON completo
+24/12 06:35:19 JSON incompleto aihorde:koboldcpp/G4-MeroMero-26B-A4B-it-uncensored-heretic-Q3_K_M.gguf: sem JSON completo
+24/12 06:35:28 JSON incompleto aihorde:koboldcpp/demigod-goliath-120b: sem JSON completo
+24/12 06:36:00 ERRO openrouter:z-ai/glm-5.3:free [limite de taxa (429)] HTTP 429: {"error":{"message":"Provider returned error","code":429,"metadata":{"raw":"z-ai/glm-5.3:free is temporarily rate-limited upstream. Please retry short
+24/12 06:36:18 JSON incompleto aihorde:koboldcpp/G4-MeroMero-26B-A4B-it-uncensored-heretic-Q3_K_M.gguf: sem JSON completo
+24/12 06:38:04 JSON incompleto aihorde:koboldcpp/G4-MeroMero-26B-A4B-it-uncensored-heretic-Q3_K_M.gguf: sem JSON completo
+24/12 06:39:08 JSON incompleto aihorde:koboldcpp/demigod-goliath-120b: sem JSON completo
+24/12 06:40:13 ERRO bazaarlink:qwen/qwen3.7-flash:free [cota diaria esgotada] HTTP 429: {"error":{"message":"You have reached the daily limit of 60 free-model requests for your account (it resets at 00:00 UTC). Retry after 51587 seconds, 
+24/12 06:40:34 JSON incompleto aihorde:koboldcpp/demigod-goliath-120b: sem JSON completo
+24/12 06:41:01 ERRO openrouter:~z-ai/glm-latest:free [limite de taxa (429)] HTTP 429: {"error":{"message":"Provider returned error","code":429,"metadata":{"raw":"z-ai/glm-5.3:free is temporarily rate-limited upstream. Please retry short
+24/12 06:42:01 ERRO openrouter:~z-ai/glm-latest:free [limite de taxa (429)] HTTP 429: {"error":{"message":"Provider returned error","code":429,"metadata":{"raw":"z-ai/glm-5.3:free is temporarily rate-limited upstream. Please retry short
+24/12 06:42:30 JSON incompleto aihorde:koboldcpp/demigod-goliath-120b: sem JSON completo
+24/12 06:43:02 ERRO openrouter:~z-ai/glm-latest:free [limite de taxa (429)] HTTP 429: {"error":{"message":"Provider returned error","code":429,"metadata":{"raw":"z-ai/glm-5.3:free is temporarily rate-limited upstream. Please retry short
+24/12 06:43:39 JSON incompleto aihorde:koboldcpp/demigod-goliath-120b: sem JSON completo
+24/12 06:43:49 roteador aihorde terminou primeira passagem
+24/12 06:44:22 ERRO openrouter:~z-ai/glm-latest:free [limite de taxa (429)] HTTP 429: {"error":{"message":"Provider returned error","code":429,"metadata":{"raw":"z-ai/glm-5.3:free is temporarily rate-limited upstream. Please retry short
+24/12 06:47:03 ERRO openrouter:~z-ai/glm-latest:free [limite de taxa (429)] HTTP 429: {"error":{"message":"Provider returned error","code":429,"metadata":{"raw":"z-ai/glm-5.3:free is temporarily rate-limited upstream. Please retry short
+24/12 06:52:03 roteador openrouter terminou primeira passagem
+24/12 06:55:14 ERRO bazaarlink:qwen/qwen3.7-flash:free [cota diaria esgotada] HTTP 429: {"error":{"message":"You have reached the daily limit of 60 free-model requests for your account (it resets at 00:00 UTC). Retry after 50686 seconds, 
+24/12 07:42:28 ERRO bazaarlink:deepseek/deepseek-flash-free:free [cota diaria esgotada] HTTP 429: {"error":{"message":"You have reached the daily limit of 60 free-model requests for your account (it resets at 00:00 UTC). Retry after 47852 seconds, 
+24/12 07:57:29 ERRO bazaarlink:deepseek/deepseek-flash-free:free [cota diaria esgotada] HTTP 429: {"error":{"message":"You have reached the daily limit of 60 free-model requests for your account (it resets at 00:00 UTC). Retry after 46951 seconds, 
+24/12 08:12:30 ERRO bazaarlink:deepseek/deepseek-flash-free:free [cota diaria esgotada] HTTP 429: {"error":{"message":"You have reached the daily limit of 60 free-model requests for your account (it resets at 00:00 UTC). Retry after 46050 seconds, 
+24/12 08:27:31 ERRO bazaarlink:deepseek/deepseek-flash-free:free [cota diaria esgotada] HTTP 429: {"error":{"message":"You have reached the daily limit of 60 free-model requests for your account (it resets at 00:00 UTC). Retry after 45149 seconds, 

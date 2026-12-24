@@ -1,0 +1,277 @@
+{
+ "vigente": "v2",
+ "versoes": {
+  "v2": "versoes/prompt_v2.txt"
+ },
+ "ciclo": 9,
+ "fase": "inicio",
+ "estrategias_anteriores": [
+  "rodada anterior: revisao manual v3",
+  "rodada anterior: protocolo de decisao e fichas operacionais (inferaft deepseek)",
+  "rodada anterior: criterios de regime, validacao com vintages e cotas por bloco (SEA-LION)",
+  "rodada anterior: arvore de classificacao e fichas por area (tokenharbor deepseek)",
+  "rodada anterior: proposta ministral-14b",
+  "rodada anterior: v4 = SEA-LION + ajustes manuais",
+  "ciclo 1: S1 por tokenharbor:deepseek-v4-flash:free",
+  "ciclo 2: S2 por cohere:command-a-03-2025",
+  "ciclo 3: S3 por zai:glm-4.7-flash",
+  "ciclo 4: S4 por gemini:gemini-3-flash-preview",
+  "ciclo 5: S5 por requesty:google/gemma-4-31b-it",
+  "ciclo 6: S6 por cohere:command-a-plus-05-2026",
+  "ciclo 8: S7 por requesty:google/gemma-4-31b-it"
+ ],
+ "historico": [
+  {
+   "ciclo": 1,
+   "inicio": "24/12 00:36",
+   "vigente_antes": "v2",
+   "dir": "ciclo/ciclo_001",
+   "gerador": "tokenharbor:deepseek-v4-flash:free",
+   "estrategia": "S1",
+   "problemas": [
+    "cohere:command-a-03-2025: truncada: falta o marcador final FIM_PROMPT>>>; truncada: nao termina com o fechamento esperado (consolidado ... lacunas); numeros novos (possivelmente inventados): 2024",
+    "orcarouter:z-ai/glm-5.3-flash-free: truncada: nao termina com o fechamento esperado (consolidado ... lacunas); perdeu secao obrigatoria: casos sem crise; perdeu secao obrigatoria: metodos e validacao; perdeu secao obrigatoria: meta e cotas; perdeu secao obrigatoria: deduplicacao; perdeu secao obrigatoria: tabela de extracao; perdeu secao obrigatoria: integridade; perdeu horizonte H1; perdeu horizonte H2; perdeu horizonte HX; perdeu colunas da tabela: id_lote, bloco_principal, blocos_secundarios, titulo, autores, veiculo; numeros novos (possivelmente inventados): 0.0, 100, 110, 120, 140, 150, 180, 2,700",
+    "tokenharbor:deepseek-v4-flash:free: truncada: falta o marcador final FIM_PROMPT>>>; truncada: nao termina com o fechamento esperado (consolidado ... lacunas); perdeu secao obrigatoria: separacao por horizonte; perdeu secao obrigatoria: metodos e validacao; perdeu secao obrigatoria: estrategia de busca; perdeu secao obrigatoria: meta e cotas; perdeu secao obrigatoria: deduplicacao; perdeu secao obrigatoria: tabela de extracao; perdeu secao obrigatoria: integridade; perdeu secao obrigatoria: execucao em lotes; perdeu secao obrigatoria: portugues; perdeu secao obrigatoria: ingles; perdeu secao obrigatoria: espanhol; perdeu bloco B0; perdeu bloco B7; perdeu bloco B8; perdeu bloco B9; perdeu bloco B10; perdeu bloco B11; perdeu horizonte H0; perdeu horizonte H1; perdeu horizonte H2; perdeu horizonte H3; perdeu horizonte HX; perdeu colunas da tabela: id_lote, bloco_principal, blocos_secundarios, titulo, autores, veiculo; curta demais (1277 palavras contra 2706)"
+   ],
+   "resultado": "candidata rejeitada na validação",
+   "candidata": "rejeitada",
+   "fim": "24/12 00:45"
+  },
+  {
+   "ciclo": 2,
+   "inicio": "24/12 00:53",
+   "vigente_antes": "v2",
+   "dir": "ciclo/ciclo_002",
+   "gerador": "cohere:command-a-03-2025",
+   "estrategia": "S2",
+   "problemas": [
+    "orcarouter:deepseek/deepseek-v4.1-flash-1214-free: URL nova: https://doi.org/”);",
+    "cohere:command-a-reasoning-08-2025: truncada: nao termina com o fechamento esperado (consolidado ... lacunas); perdeu secao obrigatoria: definicao dos eventos; perdeu secao obrigatoria: meta e cotas; perdeu secao obrigatoria: tabela de extracao; perdeu secao obrigatoria: integridade; perdeu secao obrigatoria: execucao em lotes; perdeu secao obrigatoria: portugues; perdeu secao obrigatoria: ingles; perdeu secao obrigatoria: espanhol; perdeu bloco B0; perdeu bloco B2; perdeu bloco B3; perdeu bloco B4; perdeu bloco B9; perdeu horizonte H0; perdeu horizonte H1; perdeu horizonte HX; perdeu colunas da tabela: id_lote, bloco_principal, blocos_secundarios, titulo, autores, veiculo; curta demais (581 palavras contra 2706); numeros novos (possivelmente inventados): 01, 2017, 2019, 40, 50, 60, 600",
+    "cohere:command-a-03-2025: truncada: nao termina com o fechamento esperado (consolidado ... lacunas); perdeu secao obrigatoria: definicao dos eventos; perdeu secao obrigatoria: metodos e validacao; perdeu secao obrigatoria: tabela de extracao; perdeu secao obrigatoria: execucao em lotes; perdeu secao obrigatoria: portugues; perdeu secao obrigatoria: ingles; perdeu secao obrigatoria: espanhol; perdeu bloco B1; perdeu bloco B2; perdeu bloco B3; perdeu bloco B4; perdeu bloco B5; perdeu bloco B6; perdeu bloco B7; perdeu bloco B8; perdeu bloco B9; perdeu bloco B10; perdeu horizonte HX; perdeu colunas da tabela: id_lote, bloco_principal, blocos_secundarios, titulo, autores, veiculo; curta demais (470 palavras contra 2706)"
+   ],
+   "resultado": "candidata rejeitada na validação",
+   "candidata": "rejeitada",
+   "fim": "24/12 00:55"
+  },
+  {
+   "ciclo": 3,
+   "inicio": "24/12 00:55",
+   "vigente_antes": "v2",
+   "dir": "ciclo/ciclo_003",
+   "gerador": "zai:glm-4.7-flash",
+   "estrategia": "S3",
+   "candidata": "c003_S3",
+   "comparacao": {
+    "painel": 24,
+    "validos_cand": 18,
+    "validos_vig": 18,
+    "pares": 18,
+    "invalidos_cand": {
+     "regolo:qwen3.5-122b": "sem resposta",
+     "kilo:stealth/glyph-cluster": "sem resposta",
+     "zai:glm-4.6v-flash": "sem resposta"
+    },
+    "invalidos_vig": {
+     "regolo:qwen3.5-122b": "sem resposta",
+     "kilo:stealth/glyph-cluster": "sem resposta",
+     "zai:glm-4.6v-flash": "sem resposta"
+    },
+    "media_cand": 7.432,
+    "media_vig": 8.024,
+    "ganho_pareado": -0.592,
+    "mediana_ganho": 0.0,
+    "cand_melhor_em": 8,
+    "vig_melhor_em": 7,
+    "por_area": {
+     "A1": [
+      8.66,
+      7.79
+     ],
+     "A2": [
+      7.91,
+      7.38
+     ],
+     "A3": [
+      8.42,
+      7.54
+     ],
+     "A4": [
+      8.23,
+      7.47
+     ],
+     "A5": [
+      8.08,
+      7.37
+     ],
+     "A6": [
+      7.34,
+      7.24
+     ],
+     "A7": [
+      7.11,
+      6.78
+     ],
+     "A8": [
+      8.26,
+      7.65
+     ],
+     "A9": [
+      7.99,
+      7.39
+     ],
+     "A10": [
+      8.25,
+      7.69
+     ]
+    },
+    "min_cand": 0.0,
+    "min_vig": 0.0,
+    "vence": false
+   },
+   "resultado": "vigente mantida (encerrada com os pares validos; regolo sem cota)",
+   "fim": "24/12 07:39"
+  },
+  {
+   "ciclo": 4,
+   "inicio": "24/12 07:39",
+   "vigente_antes": "v2",
+   "dir": "ciclo/ciclo_004",
+   "gerador": "gemini:gemini-3-flash-preview",
+   "estrategia": "S4",
+   "problemas": [
+    "gemini:gemini-3-flash-preview: truncada: nao termina com o fechamento esperado (consolidado ... lacunas); perdeu secao obrigatoria: casos sem crise; perdeu secao obrigatoria: deduplicacao; perdeu secao obrigatoria: integridade; perdeu secao obrigatoria: execucao em lotes; perdeu secao obrigatoria: portugues; perdeu secao obrigatoria: ingles; perdeu secao obrigatoria: espanhol; perdeu colunas da tabela: blocos_secundarios, veiculo, tipo, idioma, periodo_amostra, definicao_do_evento; curta demais (1021 palavras contra 2706); numeros novos (possivelmente inventados): 2003"
+   ],
+   "resultado": "candidata rejeitada na validação",
+   "candidata": "rejeitada",
+   "fim": "24/12 07:48"
+  },
+  {
+   "ciclo": 5,
+   "inicio": "24/12 07:48",
+   "vigente_antes": "v2",
+   "dir": "ciclo/ciclo_005",
+   "gerador": "requesty:google/gemma-4-31b-it",
+   "estrategia": "S5",
+   "problemas": [
+    "gemini:gemini-3.5-flash: truncada: nao termina com o fechamento esperado (consolidado ... lacunas); perdeu secao obrigatoria: integridade; URL nova: https://doi.org/\").; numeros novos (possivelmente inventados): 33",
+    "orcarouter:deepseek/deepseek-v4.1-flash-1214-free: truncada: falta o marcador final FIM_PROMPT>>>; truncada: nao termina com o fechamento esperado (consolidado ... lacunas); perdeu secao obrigatoria: metodos e validacao; perdeu secao obrigatoria: estrategia de busca; perdeu secao obrigatoria: meta e cotas; perdeu secao obrigatoria: deduplicacao; perdeu secao obrigatoria: tabela de extracao; perdeu secao obrigatoria: integridade; perdeu secao obrigatoria: execucao em lotes; perdeu secao obrigatoria: portugues; perdeu secao obrigatoria: ingles; perdeu secao obrigatoria: espanhol; perdeu colunas da tabela: id_lote, bloco_principal, blocos_secundarios, titulo, autores, veiculo",
+    "requesty:google/gemma-4-31b-it: truncada: nao termina com o fechamento esperado (consolidado ... lacunas)"
+   ],
+   "resultado": "candidata rejeitada na validação",
+   "candidata": "rejeitada",
+   "fim": "24/12 07:52"
+  },
+  {
+   "ciclo": 6,
+   "inicio": "24/12 07:52",
+   "vigente_antes": "v2",
+   "dir": "ciclo/ciclo_006",
+   "gerador": "cohere:command-a-plus-05-2026",
+   "estrategia": "S6",
+   "candidata": "c006_S6",
+   "comparacao": {
+    "painel": 24,
+    "validos_cand": 19,
+    "validos_vig": 19,
+    "pares": 18,
+    "invalidos_cand": {
+     "regolo:qwen3.5-122b": "sem resposta",
+     "kilo:stealth/glyph-cluster": "sem resposta",
+     "regolo:apertus-70b": "sem resposta",
+     "regolo:qwen3.8-27b": "sem resposta",
+     "regolo:deepseek-v4.1-flash": "sem resposta"
+    },
+    "invalidos_vig": {
+     "regolo:qwen3.5-122b": "sem resposta",
+     "regolo:apertus-70b": "sem resposta",
+     "cloudflare:@cf/qwen/qwen3.8-27b": "sem resposta",
+     "regolo:qwen3.8-27b": "sem resposta",
+     "regolo:deepseek-v4.1-flash": "sem resposta"
+    },
+    "media_cand": 7.563,
+    "media_vig": 7.889,
+    "ganho_pareado": -0.326,
+    "mediana_ganho": -0.02,
+    "cand_melhor_em": 8,
+    "vig_melhor_em": 9,
+    "por_area": {
+     "A1": [
+      8.6,
+      8.09
+     ],
+     "A2": [
+      7.92,
+      7.61
+     ],
+     "A3": [
+      7.97,
+      7.59
+     ],
+     "A4": [
+      7.84,
+      7.56
+     ],
+     "A5": [
+      7.95,
+      7.54
+     ],
+     "A6": [
+      7.27,
+      7.52
+     ],
+     "A7": [
+      6.84,
+      7.11
+     ],
+     "A8": [
+      8.1,
+      7.73
+     ],
+     "A9": [
+      8.12,
+      7.32
+     ],
+     "A10": [
+      8.28,
+      7.57
+     ]
+    },
+    "min_cand": 0.0,
+    "min_vig": 0.0,
+    "vence": false
+   },
+   "resultado": "vigente mantida",
+   "fim": "24/12 08:10"
+  },
+  {
+   "ciclo": 8,
+   "inicio": "24/12 08:21",
+   "vigente_antes": "v2",
+   "dir": "ciclo/ciclo_008",
+   "gerador": "requesty:google/gemma-4-31b-it",
+   "estrategia": "S7",
+   "problemas": [
+    "gemini:gemini-3.5-flash: truncada: nao termina com o fechamento esperado (consolidado ... lacunas); longa demais (4897 palavras); DOI novo: 10.1016/j.jinteco.2018.01.002\").; numeros novos (possivelmente inventados): 002, 01, 10.1016, 2018.01, 2022, 2024, 32, 80",
+    "orcarouter:deepseek/deepseek-v4.1-flash-1214-free: truncada: falta o marcador final FIM_PROMPT>>>; truncada: nao termina com o fechamento esperado (consolidado ... lacunas); perdeu secao obrigatoria: meta e cotas; perdeu secao obrigatoria: integridade; perdeu secao obrigatoria: execucao em lotes; perdeu secao obrigatoria: ingles; perdeu secao obrigatoria: espanhol; perdeu colunas da tabela: bloco_principal, blocos_secundarios, titulo, autores, veiculo, tipo; numeros novos (possivelmente inventados): 10.1, 10.2, 10.3, 10.4",
+    "requesty:google/gemma-4-31b-it: truncada: nao termina com o fechamento esperado (consolidado ... lacunas)"
+   ],
+   "resultado": "candidata rejeitada na validação",
+   "candidata": "rejeitada",
+   "fim": "24/12 08:27"
+  }
+ ],
+ "ger_idx": 12,
+ "est_idx": 7,
+ "falhas_estrategia": {},
+ "ger_falhas": {
+  "groq:openai/gpt-oss-120b": "contexto pequeno: HTTP 413: {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-120b` in organization `[org]` service tier `on_dem",
+  "groq:qwen/qwen3.8-27b": "contexto pequeno: HTTP 413: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `[org]` service tier `on_demand",
+  "regolo:deepseek-v4.1-flash": "cota diaria esgotada: HTTP 402: {\"error\":{\"message\":\"Daily token limit reached. Your access resets automatically tomorrow - upgrade your plan to raise the limit.\",\"type\":\"d",
+  "regolo:gpt-oss-120b": "cota diaria esgotada: HTTP 402: {\"error\":{\"message\":\"Daily token limit reached. Your access resets automatically tomorrow - upgrade your plan to raise the limit.\",\"type\":\"d",
+  "gemini:gemini-4-hydrogen": "HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE"
+ },
+ "avaliacoes_completas": {
+  "v2": "rodada1_v2"
+ },
+ "inicio": "24/12 00:36"
+}

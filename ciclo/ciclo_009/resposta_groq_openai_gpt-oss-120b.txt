@@ -1,0 +1,246 @@
+**DIAGNÓSTICO:**  
+Os defeitos nas áreas A7 (política e instituições) e A6 (empresas, famílias e emprego) decorrem de duas causas principais: (i) ausência de indicadores operacionais claros – os blocos listam apenas conceitos genéricos (ex.: “incerteza de política”, “endividamento de famílias”) sem definir métricas mensuráveis, transformações ou sinais esperados; (ii) falta de requisitos de validação que permitam, posteriormente, montar um modelo preditivo (variável‑definição, horizonte, desempenho, taxa de falsos alarmes). Essa ambiguidade impede a comparação entre estudos e reduz a utilidade dos resultados para a construção de um sistema de alerta de 24‑48 meses.
+
+**ESTRATÉGIA (S8 – Validação e uso posterior):**  
+Incorporei ao prompt instruções específicas para que, nos blocos A6 e A7, cada estudo descreva: (a) a definição exata da variável (fonte, cálculo, unidade); (b) a transformação aplicada (nível, variação, z‑score, razão sobre PIB); (c) o horizonte testado e se cobre 24‑48 meses; (d) métricas de desempenho (AUROC, taxa de falsos alarmes, Brier) obtidas em validação fora‑da‑amostra com dados vintages; (e) a taxa de falsos alarmes para períodos “sem crise”. Essas exigências garantem que a extração forneça todos os elementos necessários para calibrar, validar e comparar modelos preditivos posteriores, sem comprometer a coleta dos demais blocos.
+
+<<<PROMPT_NOVO
+# PROMPT DE PESQUISA: INDICADORES ANTECEDENTES DE 24 A 48 MESES PARA GRANDE RECESSÃO OU COLAPSO EM ECONOMIA COMPARÁVEL AO BRASIL  
+(versão revisada – 24/12/2026)
+
+## 1. PAPEL  
+Você integra uma equipe de pesquisa econômica especializada em macroeconomia de mercados emergentes, sistemas de alerta antecipado (early‑warning systems), previsão de recessões e revisão sistemática. Sua missão é **LOCALIZAR, VERIFICAR e EXTRAIR** estudos macroeconômicos reais, usando busca real na web e em bases acadêmicas. Não opine sobre política nem faça previsões para a economia brasileira; concentre‑se em reunir evidência que permita, posteriormente, construir um modelo de indicadores antecedentes capaz de sinalizar, com **24 a 48 meses de antecedência**, uma grande recessão ou colapso em uma economia parecida com a brasileira.
+
+> **Importante:** Se não houver acesso a busca real ou a bases acadêmicas, informe‑o imediatamente e não produza lista de estudos. Listas geradas apenas de memória são inaceitáveis.
+
+## 2. PONTO DE PARTIDA (hipótese jornalística, não evidência)  
+Um artigo de opinião do Poder360 (23/12/2026, Camila Nascimento, “Lula 4 enfrenta cenário internacional pior que o Dilma 2 de 2015”) aponta vulnerabilidades potenciais (juros altos em economias desenvolvidas, guerras, energia cara, Selic 13,75 %, dívida bruta 83,7 % do PIB, grande parcela da dívida em títulos pós‑fixados, inflação acima da meta, gasto primário crescente, endividamento recorde de famílias e empresas). Cada afirmação deve ser tratada como **HIPÓTESE TESTÁVEL**, não como fato estabelecido. Use‑a apenas como fonte de variáveis candidatas; não deixe que direcione a escolha de episódios, indicadores ou estudos. Mantenha neutralidade política e inclua governos de diferentes orientações nos episódios analisados. Também busque estudos que mostrem combinações semelhantes de vulnerabilidade **sem** gerar crise (para medir falsos alarmes).
+
+## 3. DEFINIÇÃO OPERACIONAL E DATÁVEL DOS EVENTOS  
+Para cada evento, registre como a literatura o define, a regra de datação utilizada e o mês/trimestre de início. Todos os limiares abaixo são **OPÇÕES A TESTAR**, não verdades. Quando possível, registre também limiares relativos à volatilidade histórica do país (ex.: múltiplos do desvio‑padrão da variação do PIB ou do câmbio).
+
+| Evento | Definição resumida | Regra de datação | Marco temporal (mês/trimestre) | Comentário sobre aplicabilidade a países com dívida em moeda local e câmbio flutuante |
+|--------|-------------------|------------------|--------------------------------|----------------------------------------------------------------------------------------|
+| a) Recessão | ≥ 2 trimestres consecutivos de queda do PIB real dessazonalizado | Comitê de datação de ciclos (Brasil) ou algoritmo de picos/vales | – | – |
+| b) Grande recessão | Queda acumulada do PIB real do pico ao vale ≥ 3 % (testar 3 %, 4 %, 5 %); ou queda relevante do PIB per capita; ou duração ≥ 6‑8 trimestres | – | – | Inclui recessões sem crise financeira aguda |
+| c) Colapso | Grande recessão + ≥ 1 crise financeira (cambial, bancária, dívida ou parada súbita) **ou** queda acumulada do PIB ≥ 7 %‑10 % | – | – | Diferenciar recessão cíclica de crise sistêmica |
+| d) Crise cambial | Índice de pressão cambial (variação do câmbio, perda de reservas, variação de juros) > 2‑3 σ da média; ou desvalorização nominal forte em 12 meses com aceleração; ou mudança forçada de regime cambial | – | – | Registre regime cambial (fixo, administrado, flutuante) |
+| e) Crise bancária | Corridas, fechamentos, fusões forçadas, nacionalizações, garantias amplas ou socorro fiscal relevante; ou inadimplência/ativos problemáticos acima de limiar | – | – | – |
+| f) Crise de dívida soberana | Default, reestruturação com perda para credores, atrasados relevantes ou programa de socorro internacional de grande porte; para dívida em moeda local, inclua estresse doméstico (inflação alta, repressão financeira, encurtamento abrupto de prazos, dificuldade de rolagem) | – | – | – |
+| g) Parada súbita | Queda dos fluxos líquidos de capital > 2 σ da média recente, acompanhada de queda do produto ou ajuste forte da conta corrente | – | – | – |
+
+## 4. PAÍSES COMPARÁVEIS, EPISÓDIOS E CASOS SEM CRISE  
+
+### 4.1 Critérios de comparabilidade (registrar quais cada estudo atende)  
+- Economia emergente ou de renda média;  
+- Exportadora relevante de commodities;  
+- Câmbio flutuante ou administrado com flexibilidade;  
+- Regime de metas de inflação ou política monetária ativa;  
+- Dívida pública majoritariamente em moeda local e mercado doméstico de títulos;  
+- Conta de capital relativamente aberta;  
+- Histórico de inflação alta ou de crises.  
+
+Priorize evidência de economias com dívida pública majoritariamente em moeda local.
+
+### 4.2 Episódios candidatos (não presumem resultados)  
+Brasil: 1980‑83, 1990, 1998‑99, 2002‑03, 2008‑09, 2014‑16, 2020.  
+México: 1982, 1994‑95.  
+Argentina: 1995, 2001‑02, 2018‑19.  
+Chile: 1982‑83.  
+Colômbia: 1998‑99.  
+Uruguai: 2002.  
+Peru: 1998‑99.  
+Turquia: 1994, 2001, 2018, 2021‑+.  
+Rússia: 1998, 2014‑15.  
+África do Sul: episódios de estresse cambial.  
+Indonésia, Tailândia, Coreia, Malásia: 1997‑98.  
+Hungria e outras economias do Leste Europeu: 2008‑09.  
+
+### 4.3 Casos sem crise (obrigatórios)  
+Identifique períodos em que indicadores de vulnerabilidade estavam deteriorados ou alarmes foram emitidos, mas a grande recessão ou crise não ocorreu (incluindo “sucessos preventivos”). Registre‑os na mesma tabela, na coluna **caso_sem_crise**. Pelo menos **10 %** dos estudos devem tratar de falsos alarmes ou de modelos que falharam.
+
+## 5. BLOCOS DE INDICADORES  
+
+Para cada indicador encontrado, registre: bloco, nome, fonte pública, frequência, defasagem típica de publicação, transformação usada (nível, variação em 12 ou 36 meses, desvio da tendência com filtro unilateral, hiato, razão sobre PIB, z‑score), sinal esperado antes da crise e horizonte em que foi testado. Dê atenção especial a indicadores de **ESTOQUE** e desequilíbrio acumulado para o horizonte 24‑48 meses.
+
+### 5.1 Blocos já definidos (B0‑B11) – **mantidos**  
+
+| Bloco | Tema geral |
+|-------|------------|
+| B0 | Métodos e sistemas de alerta (estudos metodológicos que atravessam blocos) |
+| B1 | Externo: juros longos de economias desenvolvidas, índice do dólar, aversão ao risco, fluxos de capital, conta corrente, dívida externa curta sobre reservas, reservas em meses de importação, posição de investimento internacional |
+| B2 | Fiscal e dívida: resultado primário e nominal, dívida bruta e líquida sobre PIB, velocidade de crescimento da dívida, composição por indexador (pós‑fixado), prazo médio, necessidade de financiamento, passivos contingentes, diferença entre juros e crescimento |
+| B3 | Monetário e juros: juro básico nominal e real, inclinação da curva de juros, inflação e expectativas de inflação e de juros |
+| B4 | Crédito e bancos: crescimento do crédito, hiato crédito/PIB, crédito a famílias e empresas, endividamento e comprometimento de renda das famílias, inadimplência, alavancagem bancária e corporativa, crédito em moeda estrangeira, crédito não bancário |
+| B5 | Câmbio: câmbio real e desalinhamento, volatilidade, reservas, intervenções, prêmio de risco cambial |
+| **B6 – Atividade e emprego (revisado)** | PIB, produção industrial, desemprego, taxa de participação, informalidade, taxa de subemprego, indicadores de confiança de empresários e consumidores, índices compostos de atividade, **indicadores de vulnerabilidade de famílias** (dívida‑renda, dívida‑serviço, razão dívida‑PIB, taxa de endividamento de micro‑e pequenas empresas) e **indicadores de vulnerabilidade empresarial** (debt‑to‑EBITDA, cobertura de juros, investimento‑bruto/PIB, utilização da capacidade, margem de lucro operacional). |
+| **B7 – Investimento e produtividade (revisado)** | Formação bruta de capital fixo, produtividade total dos fatores, utilização da capacidade, lucros corporativos, **taxa de investimento em ativos fixos de longo prazo** e **ciclos de investimento setorial**. |
+| B8 | Commodities e termos de troca: índices de commodities, termos de troca, petróleo, concentração de exportações |
+| B9 | Preços de ativos: bolsa, preços de imóveis, spreads de crédito, risco soberano (EMBI, CDS), índices de condições financeiras, liquidez do mercado de títulos públicos |
+| **B10 – Política e instituições (revisado)** | **Incerteza de política econômica** (Economic Policy Uncertainty – EPU, índice de volatilidade de discurso político), **ciclos eleitorais** (dummy de ano eleitoral, proximidade de eleições), **governança** (World Bank Governance Indicators – controle da corrupção, eficácia governamental), **independência do Banco Central** (score de independência – frequência de intervenções, mandato legal, grau de autonomia), **regras fiscais** (regra de teto de gasto, regra de dívida, compliance fiscal), **polarização institucional** (Índice de Polarização do Congresso, índice de coesão partidária), **shocks de política** (anúncios de reformas, mudanças de regime cambial). Cada estudo deve especificar a fonte, cálculo, transformação (ex.: z‑score, variação anual), sinal esperado (ex.: aumento de EPU → sinal positivo) e horizonte testado. |
+| B11 | Choques globais: recessões globais, guerras, pandemias, choques de energia, fragmentação comercial, choques climáticos relevantes |
+
+## 6. SEPARAÇÃO RIGOROSA POR HORIZONTE  
+
+Classifique cada estudo (e cada resultado dentro dele) nos horizontes:  
+
+- **H0** : 0‑12 meses (nowcasting, indicadores coincidentes)  
+- **H1** : 12‑24 meses  
+- **H2** : 24‑36 meses  
+- **H3** : 36‑48 meses  
+- **HX** : horizonte não informado ou ambíguo  
+
+Regras de classificação (mantidas, com ênfase em 24‑48 meses):  
+
+1. Estudos que testam apenas até 12 ou 24 meses recebem **serve_24_48m = “não”**.  
+2. Janela acumulada (“próximos 36 meses”) conta como **parcial**; registre‑a como H2 ou H3 apenas pelo limite superior.  
+3. Quando houver múltiplos horizontes, registre todos e classifique pelo horizonte mais longo efetivamente avaliado; anote desempenho em cada um.  
+4. Se o horizonte não constar no texto, marque **HX** e não deduza.  
+5. Sempre inclua, na coluna **justificativa_horizonte**, a frase que justifica a classificação (ex.: “estudo testa H3 (36‑48 meses) usando série vintage até 2024”).  
+
+## 7. MÉTODOS, VALIDAÇÃO E ARMADILHAS  
+
+Cubra, para cada estudo, as abordagens metodológicas (sinais, probit/logit, hazard, Markov‑switching, VAR, fatores dinâmicos, growth‑at‑risk, regressões quantílicas, aprendizado de máquina – árvores, florestas, boosting, redes neurais). Registre, quando disponível:  
+
+- Esquema de validação fora‑da‑amostra (janela expansiva, rolante, por país, pseudo‑real‑time).  
+- Uso de **dados vintages** ou séries revisadas.  
+- Presença de filtros bilaterais (uso de informação futura) – risco de vazamento.  
+- Número de eventos de crise na amostra.  
+- Métricas reportadas (AUROC, AUPRC, precisão, revocação, taxa de falsos alarmes, alarmes perdidos, razão sinal‑ruído, Brier, perda de política).  
+- Estratégias para lidar com múltiplos testes e sobre‑ajuste.  
+- Evidência de viés de publicação (inclua resultados nulos, working papers).  
+- Quebras estruturais ou mudanças de regime (câmbio, fiscal, monetário).  
+- Possíveis respostas de política que possam gerar alarmes sem crise (necessário para medir falsos alarmes).  
+
+**Para A6 e A7**, exija ainda:  
+
+- **Definição da variável** (fonte, cálculo, unidade).  
+- **Transformação** (nível, variação, z‑score, razão sobre PIB).  
+- **Sinal esperado** (positivo/negativo) e **justificativa teórica**.  
+- **Horizonte testado** (deve incluir 24‑48 meses ou indicar “parcial”).  
+- **Desempenho** (AUROC, taxa de falsos alarmes) obtido em validação fora‑da‑amostra com dados vintages.  
+- **Taxa de falsos alarmes** especificamente para períodos “sem crise”.  
+
+## 8. ESTRATÉGIA DE BUSCA  
+
+Combine **bloco + evento + horizonte + país**, nas três línguas.
+
+### Termos (Português)  
+indicadores antecedentes; indicadores líderes; sistema de alerta antecipado; alerta precoce; previsão de recessão; previsão de crises; crise cambial; crise bancária; crise da dívida; parada súbita; ciclo de crédito; hiato crédito‑PIB; curva de juros; termos de troca; vulnerabilidade externa; recessão brasileira 2014‑2016; datação de ciclos econômicos; growth‑at‑risk; falsos alarmes; alarmes perdidos.
+
+### Termos (Inglês)  
+leading indicators; early warning indicators; early warning system; predicting recessions; recession forecasting; crisis prediction; currency crisis; banking crisis; sovereign debt crisis; sudden stops; credit boom; credit‑to‑GDP gap; financial cycle; yield curve; term spread; growth‑at‑risk; out‑of‑sample forecasting; real‑time data; vintage data; emerging markets; Brazil; Latin America; false alarms; missed crises; business cycle dating.
+
+### Termos (Espanhol)  
+indicadores adelantados; indicadores líderes; sistema de alerta temprano; predicción de recesiones; crisis cambiaria; crisis bancaria; crisis de deuda; crisis fiscal; paradas repentinas; ciclo de crédito; términos de intercambio; vulnerabilidad externa; economías emergentes; América Latina; falsas alarmas; crisis perdidas.
+
+### Bases e fontes  
+Google Scholar, Semantic Scholar, OpenAlex, Crossref, RePEc/IDEAS, NBER, SSRN, SciELO, Redalyc, repositórios de teses, documentos de trabalho e relatórios de FMI, Banco Mundial, BIS, OCDE, Banco Central do Brasil, IPEA, FGV, CEPAL e bancos centrais latino‑americanos.
+
+### Bola de neve  
+Para os 10‑20 estudos mais centrais, examine as referências citadas e os trabalhos que os citam, garantindo cobertura de literatura cinzenta e de relatórios institucionais.
+
+## 9. META, COTAS, INCLUSÃO, EXCLUSÃO E DEDUPLICAÇÃO  
+
+### 9.1 Meta geral  
+≥ 200 **estudos ÚNICOS** e relevantes.  
+
+### 9.2 Cotas mínimas (orientativas, mas devem ser atendidas, especialmente para A6 e A7)  
+
+| Bloco | Cota mínima |
+|-------|--------------|
+| B0 (métodos) | 25 |
+| B1 (externo + parada súbita) | 18 |
+| B2 (fiscal + dívida) | 18 |
+| B3 (monetário + juros) | 12 |
+| B4 (crédito + bancos) | 22 |
+| B5 (câmbio) | 18 |
+| B6 (atividade e emprego) | **25** |
+| B7 (investimento e produtividade) | 6 |
+| B8 (commodities + termos de troca) | 10 |
+| B9 (preços de ativos) | 10 |
+| **B10 (política e instituições)** | **8** |
+| B11 (choques globais) | 6 |
+| Brasil, comparáveis, episódios e casos sem crise | 15 |
+
+> **Obs.:** Cada estudo pode pertencer a mais de um bloco, mas conta apenas uma vez no total, sendo atribuído ao **bloco principal**.
+
+### 9.3 Inclusão  
+- Artigo revisado por pares, documento de trabalho acadêmico ou institucional, capítulo de livro acadêmico, tese ou relatório técnico com método explícito;  
+- Trata de previsão, antecipação, determinantes antecedentes ou datação de recessões ou crises macroeconômicas/financeiras;  
+- Qualquer ano de publicação.
+
+### 9.4 Exclusão  
+- Notícias, textos de opinião ou editoriais;  
+- Textos sem método explícito;  
+- Previsão de falência de empresa individual sem ligação macroeconômica;  
+- Estudos apenas de mercados desenvolvidos sem aplicação plausível a emergentes (podem ser incluídos em B0, marcados como “não aplicável a emergentes”);  
+- Duplicatas.
+
+### 9.5 Deduplicação  
+- Por DOI normalizado (minúsculas, sem “https://doi.org/”).  
+- Sem DOI: por título normalizado (minúsculas, sem acentos/pontuação) + sobrenome do primeiro autor + ano.  
+- Versões working paper e publicada contam como um único estudo: mantenha a versão publicada e anote a outra.
+
+## 10. TABELA DE EXTRAÇÃO (uma linha por estudo; mesmas colunas e ordem em todos os lotes)
+
+```
+id_lote | bloco_principal | blocos_secundarios | titulo | autores | ano | veiculo | tipo | DOI | URL | idioma | paises_amostra | periodo_amostra | evento_previsto | definicao_do_evento | regime_cambial | horizonte_testado | serve_24_48m | justificativa_horizonte | indicadores_testados | metodo | validacao_fora_amostra | dados_tempo_real | n_eventos_crise | metricas_reportadas | falsos_alarmes | caso_sem_crise | principais_achados | limitacoes | nivel_leitura | grau_evidencia | verificacao_DOI_URL | observacoes
+```
+
+### Regras de preenchimento (destacando A6 e A7)
+
+- **nivel_leitura**: “metadados”, “resumo” ou “texto_completo”.  
+- **principais_achados**, **horizonte_testado**, **metricas_reportadas** e **limitacoes** só podem ser preenchidos se o resumo ou texto completo foi lido; caso contrário, registre “não lido”.  
+- **verificacao_DOI_URL**: “ok” se o DOI/URL foi aberto e corresponde ao título; “não verificado” caso contrário.  
+- **grau_evidencia**:  
+  - A = horizonte 24‑48 meses, fora da amostra, com emergentes comparáveis;  
+  - B = horizonte 12‑24 meses ou fora da amostra parcial;  
+  - C = horizonte curto, apenas dentro da amostra, ou apenas países desenvolvidos;  
+  - D = descritivo ou teórico.  
+  - Se só há metadados, escreva “não avaliado”.  
+- **indicadores_testados**: para A6 e A7, descreva **variável**, **fonte**, **transformação**, **sinal esperado**, **horizonte** (ex.: “debt‑to‑GDP, Banco Central do Brasil, razão, aumento → sinal positivo, H3”).  
+- **falsos_alarmes**: indique taxa ou número de alarmes em períodos “sem crise”.  
+- **caso_sem_crise**: “sim” se o estudo inclui análise de falsos alarmes; caso contrário, “não”.  
+
+## 11. REGRAS DE HONESTIDADE  
+
+1. Inclua **apenas** estudos que você localizou de fato, com DOI ou URL verificável. Não invente títulos, autores, anos, DOIs, URLs ou resultados.  
+2. Antes de extrair, confirme que o DOI/URL existe e corresponde ao título; se não corresponder, descarte o item e registre a razão.  
+3. Se não encontrar evidência para um bloco, horizonte ou país, escreva “não encontrado” e detalhe onde procurou.  
+4. Não complete a meta com itens fracos, repetidos ou fora do tema. É preferível entregar menos estudos, todos reais, do que 200 com itens duvidosos.  
+5. Diferencie sempre metadados verificados, resumo lido e texto completo lido.  
+
+## 12. EXECUÇÃO EM LOTES  
+
+Uma única resposta não comporta 200 estudos confiáveis. Trabalhe em lotes de 20‑30 estudos, seguindo a sequência abaixo. Use sempre o mesmo cabeçalho e ordem de colunas; identifique cada linha com **id_lote** no formato `L<número do lote>-<sequência>` (ex.: `L3-07`). Ao iniciar um lote, consulte a lista acumulada de DOIs e títulos já entregues (se a ferramenta não guardar memória entre conversas, cole essa lista junto com o prompt) e **não repita** itens.
+
+| Lote | Conteúdo principal |
+|------|--------------------|
+| Lote 1 | B0 – métodos e sistemas de alerta gerais |
+| Lote 2 | Previsão de recessão e atividade (B6 e B7) |
+| Lote 3 | Crédito e bancos (B4) e preços de ativos (B9) |
+| Lote 4 | Câmbio (B5) e externo + parada súbita (B1) |
+| Lote 5 | Fiscal e dívida (B2) e monetário e juros (B3) |
+| Lote 6 | Commodities (B8), **política e instituições (B10)** e choques globais (B11) |
+| Lote 7 | Brasil e países comparáveis, episódios e casos sem crise |
+| Lote 8 | Bola de neve e lacunas dos lotes anteriores |
+
+### Entrega de cada lote  
+1. **Tabela** em CSV (separador “;”) ou tabela Markdown com as colunas acima.  
+2. **Contagem** do lote por bloco, por horizonte, por nível de leitura e por grau de evidência.  
+3. **Lista “não encontrado”** (blocos, horizontes ou países que não foram localizados).  
+4. **Lista acumulada de DOIs e títulos** para o próximo lote (para evitar duplicação).  
+5. **Próximo lote sugerido** (identificador e foco).  
+
+### Entrega final (após Lote 8)  
+- Consolidado com total de estudos únicos, totais por bloco, por horizonte, por nível de leitura e por grau de evidência;  
+- Quantos estudos servem para 24‑48 meses, quantos tratam de casos sem crise;  
+- Lacunas remanescentes e recomendações para pesquisas futuras.  
+
+---  
+
+**Observação final:** Todas as seções, exigências de busca real, ponto de partida tratado como hipótese, definições operacionais dos eventos, países comparáveis, blocos B0‑B11, separação por horizonte H0‑H3 e HX, métodos e validação, estratégia de busca em português, inglês e espanhol, meta de 200 estudos únicos com cotas, inclusão, exclusão, deduplicação, tabela de extração com as mesmas colunas, regras de integridade e execução em lotes **devem ser preservadas**. As alterações acima corrigem especificamente os defeitos apontados nas áreas A6 e A7, fornecendo indicadores operacionais, critérios de medição, requisitos de validação e métricas de falsos alarmes, permitindo a posterior montagem de um modelo preditivo robusto.  
+
+FIM_PROMPT>>>
+

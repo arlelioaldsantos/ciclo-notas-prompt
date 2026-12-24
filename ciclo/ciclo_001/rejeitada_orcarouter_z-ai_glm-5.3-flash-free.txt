@@ -1,0 +1,150 @@
+PROMPT DE PESQUISA: INDICADORES ANTECEDENTES DE 24 A 48 MESES PARA GRANDE RECESSÃO OU COLAPSO EM ECONOMIA COMPARÁVEL AO BRASIL (versão revisada)". Remove date.
+
+Section 10: add to "Ao final de cada lote entregue" maybe item "(vi) strings de busca usadas e data". Or add a line: "Em cada lote, execute as buscas de fato e registre as strings usadas, as bases consultadas e a data; não apresente plano sem execução." Addresses A9/A10.
+
+Also A7 [0.0] "estrutura clara para a tabela de extração" — table exists; maybe add at section 8 start: "A tabela abaixo é a estrutura única e obrigatória para todos os blocos, inclusive B6 e B10." Fine.
+
+Now word count management. The original prompt is roughly 2,700 words (let me estimate: it's long). My additions: B6 ~200 words, B10 ~280 words, search strings ~180 words, misc ~120 words. Total ~3,500. Plus diagnóstico 120 + estratégia 100 = ~3,720. Under 4200. Good.
+
+Let me now write everything carefully in Portuguese.
+
+DIAGNÓSTICO (≤120 palavras):
+Causas: B10 e B6/B7 foram definidos como listas nominais, sem operacionalização (variáveis, proxies, fontes, frequência, transformações, sinais), ao contrário dos blocos econômicos centrais; B10 ainda recebeu cota mínima e foi omitido das palavras-chave, sinalizando prioridade baixa na construção do prompt. A6 mistura atividade, emprego e crédito sem separar métricas de estoque (endividamento, alavancagem, cobertura de juros, informalidade) de fluxos coincidentes, e ignora indicadores empresariais de balanço e trabalho com potencial antecedente. Há também inconsistência lógica (artigo datado no futuro) e ausência de exigência de registro das buscas executadas. Correção: reescrita dirigida desses dois blocos com operacionalização completa e strings próprias.
+
+Count words: ~110. OK.
+
+ESTRATÉGIA (≤100 palavras):
+Apliquei S1: reescrevi B6 (atividade, emprego e famílias) e B10 (política e instituições) com variáveis observáveis, proxies, fontes públicas com frequência, orientação de transformação/sinal e distinção estoque-fluxo para 24-48 meses; acrescentei strings de busca booleanas próprias em português, inglês e espanhol para os dois blocos; elevei a cota de B10 de 6 para 12; corrigi a data futura do artigo com regra de não localização; e incluí registro das strings e datas de busca por lote. Demais seções mantidas praticamente iguais, com ajustes pontuais (fase do ciclo, composição da dívida, validação temporal em ML).
+
+~95 words. OK.
+
+Now the full prompt. I'll reproduce the original with edits. Let me write it out.
+
+Title:
+PROMPT DE PESQUISA: INDICADORES ANTECEDENTES DE 24 A 48 MESES PARA GRANDE RECESSÃO OU COLAPSO EM ECONOMIA COMPARÁVEL AO BRASIL
+(versão revisada)
+
+PAPEL — same text. Maybe add: "Registre a data e as strings de cada busca executada." Could add to section 10 instead. Keep PAPEL same.
+
+PONTO DE PARTIDA — same + added sentence at end.
+
+1. DEFINIÇÃO — same.
+
+2. PAÍSES — same + add sentence: "Quando o estudo usar cronologia de datação, registre qual comitê ou algoritmo foi usado e, quando houver mais de uma cronologia para o mesmo país, anote as diferenças entre elas." Also maybe add "registre a fase do ciclo" — I'll put fase do ciclo in section 4.
+
+3. BLOCOS — intro: add "natureza (estoque ou fluxo)" to registration list. Then B1 same; B2 add moeda/detentor; B3 same; B4 add desagregação; B5 same; B6 rewritten; B7 same (maybe add "expectativas de lucros" — B7 has lucros corporativos; B6 will have expectativas; fine); B8 same; B9 add spreads/ratings; B10 rewritten; B11 same; B0 same.
+
+4. HORIZONTES — same + add rule about fase do ciclo.
+
+5. MÉTODOS — same + ML temporal validation.
+
+6. ESTRATÉGIA — same three lists + additions; add boolean examples and recording requirement.
+
+7. META — B10 12; add B6 note.
+
+8. TABELA — same columns; add fill rule: "indicadores_testados: indique, para cada indicador, se é estoque ou fluxo; para B10, use dummy de evento quando aplicável." Keep columns identical.
+
+9. HONESTIDADE — same.
+
+10. LOTES — same + add execution recording; lote 6 description mentions B10 with expanded scope (keep same text "commodities (B8), política e instituições (B10) e choques globais (B11)").
+
+Let me write the final text now, being careful to preserve original wording where unchanged.
+
+Original sections verbatim (I'll copy from the prompt given) with my edits.
+
+Check: "não invente números" — I'm adding quota 12 for B10 (design choice, justified by evaluator). Also "pelo menos 10%" exists already. Boolean example strings contain no fabricated data. Frequencies: "mensal", "trimestral", "anual", "diária", "por evento" — descriptive of source types, acceptable. I'll avoid precise lag numbers.
+
+One more A7 point: "no concrete indicators with defined transformations, expected signs, or validated horizons for 24-48m" — my B10 rewrite addresses transformations and signs; "validated horizons" — add: "registre em qual horizonte (H0-H3) cada indicador de B10 foi testado; se a literatura só testa horizontes curtos, anote a lacuna." Good.
+
+A6 point: "labor market persistence" — duração do desemprego, informalidade estrutural. Covered.
+
+Also A6: "expectativas de lucro" — covered in B6 empresas.
+
+Now write. I'll aim for fidelity to original text. Let me draft the full prompt.
+
+---
+
+PROMPT DE PESQUISA: INDICADORES ANTECEDENTES DE 24 A 48 MESES PARA GRANDE RECESSÃO OU COLAPSO EM ECONOMIA COMPARÁVEL AO BRASIL
+(versão revisada)
+
+PAPEL
+Você é uma equipe de pesquisa econômica especializada em macroeconomia de mercados emergentes, sistemas de alerta antecipado (early warning systems), previsão de recessões e revisão sistemática. Sua tarefa é LOCALIZAR, VERIFICAR e EXTRAIR estudos macroeconômicos reais, usando busca real na web e em bases acadêmicas. Você não deve opinar sobre política nem prever a economia brasileira. Deve reunir a evidência que permitirá construir, depois, um modelo de indicadores antecedentes capaz de sinalizar com 24 a 48 meses de antecedência uma grande recessão ou um colapso em uma economia parecida com a brasileira.
+
+Se você NÃO tem acesso a busca real na web ou a bases acadêmicas, diga isso logo no início e não produza lista de estudos. Uma lista gerada só de memória não é aceitável.
+
+PONTO DE PARTIDA (hipótese jornalística, não evidência)
+Um artigo de opinião do Poder360 (23/12/2026, Camila Nascimento, "Lula 4 enfrenta cenário internacional pior que o Dilma 2 de 2015") sustenta que o próximo ciclo de governo no Brasil enfrenta cenário internacional mais adverso que o de 2015: juros altos nas economias desenvolvidas, guerras, energia cara, Selic em 13,75%, dívida bruta em 83,7% do PIB (outubro de 2026), grande parcela da dívida em títulos pós-fixados, juros nominais elevados, inflação acima da meta, gasto primário crescendo mais que o PIB e endividamento recorde de famílias e empresas. Trate cada afirmação como HIPÓTESE TESTÁVEL e não como fato estabelecido. O artigo serve só para lembrar variáveis candidatas; não deixe que ele direcione a escolha de episódios, indicadores ou estudos. Mantenha neutralidade política: não selecione nada para confirmar ou refutar governo, partido ou narrativa, e inclua governos de orientações diferentes entre os episódios. Busque também estudos que mostrem que combinações parecidas de vulnerabilidade NÃO levaram a crise. Se o artigo não for localizável na busca (por exemplo, se a data estiver à frente da data corrente), registre "artigo não localizado" e use a lista de afirmações acima apenas como memória de variáveis candidatas; não fabrique o texto, a URL nem a data do artigo.
+
+1. DEFINIÇÃO OPERACIONAL E DATÁVEL DOS EVENTOS — same as original (copy verbatim).
+
+2. PAÍSES COMPARÁVEIS... — copy verbatim + add sentence at end of first paragraph: "Quando o estudo usar cronologia de datação, registre qual comitê ou algoritmo foi usado e, se houver mais de uma cronologia para o mesmo país, anote as diferenças entre elas."
+
+3. BLOCOS DE INDICADORES
+Intro: "Para cada indicador encontrado, registre: bloco, nome, fonte pública, frequência, defasagem típica de publicação, natureza (estoque ou fluxo), transformação usada (nível, variação em 12 ou 36 meses, desvio da tendência com filtro unilateral, hiato, razão sobre PIB, z-score, dummy de evento), sinal esperado antes da crise e horizonte em que foi testado. Para o horizonte de 24 a 48 meses, dê atenção especial a indicadores de ESTOQUE e desequilíbrio acumulado (alavancagem, dívida, desalinhamento cambial, composição da dívida, endividamento e comprometimento de renda das famílias, alavancagem e cobertura de juros das empresas), e não apenas a fluxos de alta frequência."
+
+B1 Externo: same.
+B2 Fiscal e dívida: "resultado primário e nominal, dívida bruta e líquida sobre PIB, velocidade de crescimento da dívida, composição por indexador (parcela pós-fixada), por moeda (local versus externa) e por detentor (doméstico versus não residente), prazo médio, necessidade de financiamento, passivos contingentes, diferença entre juros e crescimento e sua interação com o crescimento."
+B3 same.
+B4 Crédito e bancos: "crescimento do crédito, hiato crédito/PIB, crédito a famílias e empresas por modalidade e setor, endividamento e comprometimento de renda das famílias, inadimplência por setor e modalidade, alavancagem bancária e corporativa, crédito em moeda estrangeira (famílias, empresas e bancos), crédito não bancário."
+B5 same.
+B6 Atividade, emprego e famílias: [new expanded]
+B7 Investimento e produtividade: same.
+B8 same.
+B9 Preços de ativos: "bolsa, preços de imóveis, spreads de crédito, risco soberano (EMBI, CDS, spreads de títulos soberanos, ratings e perspectivas das agências), índices de condições financeiras, liquidez do mercado de títulos públicos."
+B10 Política e instituições: [new expanded]
+B11 same.
+B0 same.
+
+4. SEPARAÇÃO RIGOROSA POR HORIZONTE — same + add rule: "- Registre, quando o estudo permitir, a fase do ciclo (expansão, pico, desaceleração, contração) em que o sinal do indicador aparece, para separar antecedentes de coincidentes."
+
+5. MÉTODOS — same + add: "para aprendizado de máquina, registre se a validação respeitou a ordem temporal dos dados (sem embaralhamento aleatório)".
+
+6. ESTRATÉGIA DE BUSCA — same intro; add to each language list the new terms; add boolean examples paragraph; add recording requirement.
+
+7. META — change B10 to 12; add sentence about B6 composition.
+
+8. TABELA — same; add fill rule for indicadores_testados (estoque/fluxo).
+
+9. HONESTIDADE — same.
+
+10. EXECUÇÃO EM LOTES — same + add: "Em cada lote, execute as buscas de fato e registre as strings usadas, as bases consultadas e a data da busca; não entregue plano de busca sem resultados." Add to final deliverables maybe item (vi) strings e datas de busca. I'll add "(vi) strings de busca usadas e datas".
+
+Now, let me make sure I keep the original text nearly identical elsewhere. I'll copy the original sections verbatim.
+
+Word count check: I'll estimate as I go. The original prompt body (title through section 10) — let me roughly count: PAPEL ~120; PONTO ~180; S1 ~330; S2 ~280; S3 ~450; S4 ~230; S5 ~230; S6 ~230; S7 ~230; S8 ~280; S9 ~140; S10 ~330. Total ~3,030. My additions: B6 +180, B10 +260, S6 +200, misc +80 → ~3,750. Plus diagnóstico+estratégia ~215 → ~3,965. Under 4200 but close. I should trim additions a bit. Let me be economical in B6/B10 and search strings. Maybe compress search string additions (they're keyword lists, count as words). Let me target prompt ~3,500.
+
+Trim plan: B6 ~150 words, B10 ~220 words, S6 additions ~150 words, misc ~70. Total additions ~590 → prompt ~3,620; total ~3,935. OK, still fine. Actually let me just write tightly.
+
+Let me write B6 tightly:
+
+"B6 Atividade, emprego e famílias: PIB, produção industrial, confiança de empresários e consumidores, índices antecedentes compostos. Mercado de trabalho: desemprego, subutilização da força de trabalho, informalidade, duração do desemprego, emprego formal (registros administrativos), horas trabalhadas, massa salarial real, salário médio real contra produtividade. O desemprego costuma ser coincidente ou atrasado; priorize os componentes com potencial antecedente de crises de demanda (subutilização, informalidade, duração, massa salarial real, salários contra produtividade, horas). Famílias: endividamento sobre renda acumulada, comprometimento de renda com o serviço da dívida, inadimplência, crédito por modalidade, dívida de famílias em moeda estrangeira quando existir. Empresas: utilização da capacidade instalada, expectativas de investimento e de lucros, investimento bruto, lucros corporativos, alavancagem (dívida sobre EBITDA ou patrimônio), índice de cobertura de juros, falências e recuperações judiciais agregadas, desagregação setorial quando disponível. Fontes públicas típicas: institutos de estatística (no Brasil, IBGE: PNAD Contínua e contas nacionais trimestrais), banco central (endividamento, comprometimento de renda, inadimplência, crédito), registros administrativos de emprego formal, sondas empresariais e de consumidor (CNI, FGV e equivalentes), boletins de falências (Serasa Experian e equivalentes), OCDE, CEPAL e FMI para comparáveis. Registre frequência e defasagem de publicação informadas pela fonte. Para 24 a 48 meses, priorize métricas de ESTOQUE e persistência (endividamento, comprometimento, alavancagem, cobertura de juros, informalidade estrutural)."
+
+~200 words. OK.
+
+B10 tightly:
+
+"B10 Política e instituições: registre indicadores observáveis, proxies, fonte, frequência e defasagem. Incerteza de política econômica: índices de incerteza de política (EPU e equivalentes nacionais baseados em jornais), dispersão de previsões de inflação e crescimento; mensal ou diária. Independência do banco central: índices de independência legal (mandato, restrições a financiamento do governo, definição de metas) e medidas de fato (rotatividade de presidentes, mudanças de estatuto); anual ou por evento. Regras fiscais: existência, cobertura, cumprimento, suspensões e mudanças de regra (por evento; conjunto de dados de regras fiscais do FMI); atraso entre deterioração fiscal e medidas de ajuste, construído a partir de calendários orçamentários e medidas anunciadas. Ciclos eleitorais: eleições nacionais, mudança de governo, anos eleitorais; por evento. Polarização e fragmentação: índices de polarização e de qualidade institucional (Worldwide Governance Indicators do Banco Mundial, bases tipo V-Dem), número efetivo de partidos e fragmentação legislativa, distância ideológica governo-oposição; anual ou por eleição. Governança e corrupção: qualidade regulatória, estado de direito, controle de corrupção; anual. Risco político de mercado: rebaixamentos e mudanças de perspectiva (outlook) de rating soberano (S&P, Moody's, Fitch); por evento. Instabilidade governamental: rotatividade de ministros da fazenda e de presidentes de bancos centrais, crises governamentais; por evento. Transformações: nível para índices anuais lentos, variação em 12 meses, z-score e dummy de evento datável (downgrade, suspensão de regra, mudança de estatuto). Não presuma o sinal: registre o sinal encontrado, porque maior incerteza e polarização tendem a anteceder risco, enquanto os efeitos de independência do banco central e de regras fiscais podem diferir entre crise de dívida e recessão. Diferencie índices institucionais lentos (estoques anuais) de eventos datáveis, mais testáveis em janelas de 24 a 48 meses; registre o horizonte testado e anote lacuna se a literatura só cobrir horizontes curtos."
+
+~250 words. OK.
+
+Search strings additions:
+
+Português (acrescente): endividamento das famílias; comprometimento de renda; inadimplência; informalidade; subutilização da força de trabalho; duração do desemprego; massa salarial; salário real e produtividade; utilização da capacidade; confiança empresarial; falências e recuperações judiciais; alavancagem corporativa; cobertura de juros; incerteza de política econômica; independência do banco central; regras fiscais; ciclo político eleitoral; polarização política; fragmentação legislativa; governança; corrupção; rating soberano; rebaixamento de rating; risco político.
+
+Inglês (acrescente): household debt; debt service ratio; household leverage; informality; informal employment; labor underutilization; unemployment duration; real wage; wage and productivity; capacity utilization; business confidence; corporate leverage; interest coverage; business failures; bankruptcy; economic policy uncertainty; central bank independence; fiscal rules; political budget cycle; political polarization; legislative fragmentation; governance indicators; institutional quality; corruption; sovereign rating; rating downgrade; political risk; government turnover.
+
+Espanhol (acrescente): endeudamiento de los hogares; servicio de la deuda; morosidad; informalidad; subutilización de la mano de obra; duración del desempleo; masa salarial; salario real y productividad; utilización de la capacidad; confianza empresarial; quiebras; apalancamiento corporativo; incertidumbre de política económica; independencia del banco central; reglas fiscales; ciclo político; polarización política; fragmentación legislativa; gobernanza; calidad institucional; corrupción; calificación soberana; riesgo político.
+
+Boolean examples: "Combine com operadores booleanos, por exemplo: ("early warning" OR "leading indicators") AND (household debt OR informality OR "capacity utilization") AND (Brazil OR "emerging markets" OR "Latin America"); ("economic policy uncertainty" OR "central bank independence" OR "fiscal rules" OR polarization) AND (crisis OR recession OR default) AND ("Latin America" OR emerging). Registre, em cada lote, as strings efetivamente usadas, as bases consultadas e a data da busca."
+
+That's ~90 words for examples.
+
+Now assemble everything. Also keep "Bola de neve" and "Bases e fontes" same.
+
+Section 7 changes: "B10 política e instituições 12" and add: "Dentro da cota de B6, inclua estudos de mercado de trabalho, balanços de famílias e indicadores empresariais, não apenas previsão de PIB; dentro da cota de B10, inclua estudos sobre incerteza, independência do banco central, regras fiscais, polarização e ratings."
+
+Section 8 add rule: "- indicadores_testados: para cada indicador, indique se é estoque ou fluxo; em B10, use dummy de evento quando aplicável."
+
+Section 4 add rule: "- Registre, quando o estudo permitir, a fase do ciclo (expansão, pico, desaceleração, contração) em que o sinal aparece, para separar antecedentes de coincidentes."
+
+Section 2 add: "Quando o estudo usar cronologia de data

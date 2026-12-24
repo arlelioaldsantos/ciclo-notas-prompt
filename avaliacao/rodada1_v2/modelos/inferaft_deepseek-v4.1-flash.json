@@ -1,0 +1,64 @@
+{
+ "label": "inferaft:deepseek-v4.1-flash",
+ "provider": "inferaft",
+ "model": "deepseek-v4.1-flash",
+ "tentativas": [
+  {
+   "t": "23/12 23:51:49",
+   "dt": 20.8,
+   "status": "erro",
+   "erro": "HTTP 429: {\"error\":{\"message\":\"Free requests are at capacity right now. Retry in a few seconds, or activate a plan at inferaft.com/pricing for priority.\",\"type\":\"rate_limit_error\",\"code\":\"free_daily_busy\"},\"request_id\":\"43a4c8d8-98e0-4348-b391-6f90e227137d\"}",
+   "classe": "cota diaria esgotada"
+  },
+  {
+   "t": "23/12 23:52:23",
+   "dt": 14.4,
+   "texto": "{\"A1\": {\"nota\": 9.5, \"defeito\": \"Limiares de 'grande recessão' e 'colapso' são arbitrários e sobrepostos (3-5% de queda acumulada vs. 7-10% e duração), com risco de dupla contagem; falta regra explícita de precedência quando um episódio satisfaz mais de uma definição.\"}, \"A2\": {\"nota\": 8.5, \"defeito\": \"Bloco B6/B7 é tratado de forma genérica; não há especificação de como separar recessões cíclicas de crises sistêmicas em termos de indicadores antecedentes nem padronização de defasagens por frequência (mensal vs. trimestral).\"}, \"A3\": {\"nota\": 9.0, \"defeito\": \"B3 e B4 são bem cobertos, mas falta exigência explícita de capturar o canal de transmissão entre crédito e ciclo (hiato crédito-PIB com filtro unilateral) e de distinguir crédito em moeda local vs. estrangeira nos indicadores de estoque.\"}, \"A4\": {\"nota\": 8.5, \"defeito\": \"B2 inclui composição por indexador e prazo médio, mas não exige indicadores de dinâmica da dívida (r-g) nem de necessidade de financiamento bruto em janelas de rolagem, que são críticos para dívida em moeda local.\"}, \"A5\": {\"nota\": 9.0, \"defeito\": \"B1/B5/B8 são abrangentes, mas não há instrução para tratar mudanças de regime cambial (fixo vs. flutuante) na comparação de indicadores antecedentes entre episódios, o que pode gerar comparações inválidas.\"}, \"A6\": {\"nota\": 8.0, \"defeito\": \"Bloco B4 cobre famílias e empresas, mas não há menção a indicadores de emprego/renda do trabalho (além de desemprego) nem a heterogeneidade setorial/regional, relevante para economias emergentes como o Brasil.\"}, \"A7\": {\"nota\": 7.5, \"defeito\": \"B10 (política e instituições) é o bloco mais fraco: cota de apenas 6 estudos e indicadores vagos (polarização, governança) sem operacionalização padronizada, dificultando extração e comparação.\"}, \"A8\": {\"nota\": 9.5, \"defeito\": \"Seção 5 é excelente em validação, vazamento e vintages, mas não exige explicitamente tratamento de múltiplos testes (correção de familywise error) nem critérios de estabilidade temporal dos coeficientes, apenas 'estabilidade entre países'.\"}, \"A9\": {\"nota\": 9.0, \"defeito\": \"Estratégia de busca é detalhada e multilíngue, mas a meta de 200 estudos com cotas por bloco pode incentivar preenchimento com itens fracos apesar da ressalva; falta especificação de strings de busca exatas e operadores booleanos por base.\"}, \"A10\": {\"nota\": 9.0, \"defeito\": \"Regras de honestidade e verificação de DOI/URL são fortes, mas não há instrução sobre como lidar com estudos cujo acesso ao texto completo é pago (paywall) nem sobre registro de conflitos entre versões working paper e publicada além de 'manter a publicada'.\"}}",
+   "status": "valida"
+  }
+ ],
+ "valido": true,
+ "notas": {
+  "A1": {
+   "nota": 9.5,
+   "defeito": "Limiares de 'grande recessão' e 'colapso' são arbitrários e sobrepostos (3-5% de queda acumulada vs. 7-10% e duração), com risco de dupla contagem; falta regra explícita de precedência quando um episódio satisfaz mais de uma definição."
+  },
+  "A2": {
+   "nota": 8.5,
+   "defeito": "Bloco B6/B7 é tratado de forma genérica; não há especificação de como separar recessões cíclicas de crises sistêmicas em termos de indicadores antecedentes nem padronização de defasagens por frequência (mensal vs. trimestral)."
+  },
+  "A3": {
+   "nota": 9.0,
+   "defeito": "B3 e B4 são bem cobertos, mas falta exigência explícita de capturar o canal de transmissão entre crédito e ciclo (hiato crédito-PIB com filtro unilateral) e de distinguir crédito em moeda local vs. estrangeira nos indicadores de estoque."
+  },
+  "A4": {
+   "nota": 8.5,
+   "defeito": "B2 inclui composição por indexador e prazo médio, mas não exige indicadores de dinâmica da dívida (r-g) nem de necessidade de financiamento bruto em janelas de rolagem, que são críticos para dívida em moeda local."
+  },
+  "A5": {
+   "nota": 9.0,
+   "defeito": "B1/B5/B8 são abrangentes, mas não há instrução para tratar mudanças de regime cambial (fixo vs. flutuante) na comparação de indicadores antecedentes entre episódios, o que pode gerar comparações inválidas."
+  },
+  "A6": {
+   "nota": 8.0,
+   "defeito": "Bloco B4 cobre famílias e empresas, mas não há menção a indicadores de emprego/renda do trabalho (além de desemprego) nem a heterogeneidade setorial/regional, relevante para economias emergentes como o Brasil."
+  },
+  "A7": {
+   "nota": 7.5,
+   "defeito": "B10 (política e instituições) é o bloco mais fraco: cota de apenas 6 estudos e indicadores vagos (polarização, governança) sem operacionalização padronizada, dificultando extração e comparação."
+  },
+  "A8": {
+   "nota": 9.5,
+   "defeito": "Seção 5 é excelente em validação, vazamento e vintages, mas não exige explicitamente tratamento de múltiplos testes (correção de familywise error) nem critérios de estabilidade temporal dos coeficientes, apenas 'estabilidade entre países'."
+  },
+  "A9": {
+   "nota": 9.0,
+   "defeito": "Estratégia de busca é detalhada e multilíngue, mas a meta de 200 estudos com cotas por bloco pode incentivar preenchimento com itens fracos apesar da ressalva; falta especificação de strings de busca exatas e operadores booleanos por base."
+  },
+  "A10": {
+   "nota": 9.0,
+   "defeito": "Regras de honestidade e verificação de DOI/URL são fortes, mas não há instrução sobre como lidar com estudos cujo acesso ao texto completo é pago (paywall) nem sobre registro de conflitos entre versões working paper e publicada além de 'manter a publicada'."
+  }
+ },
+ "texto_resposta": "{\"A1\": {\"nota\": 9.5, \"defeito\": \"Limiares de 'grande recessão' e 'colapso' são arbitrários e sobrepostos (3-5% de queda acumulada vs. 7-10% e duração), com risco de dupla contagem; falta regra explícita de precedência quando um episódio satisfaz mais de uma definição.\"}, \"A2\": {\"nota\": 8.5, \"defeito\": \"Bloco B6/B7 é tratado de forma genérica; não há especificação de como separar recessões cíclicas de crises sistêmicas em termos de indicadores antecedentes nem padronização de defasagens por frequência (mensal vs. trimestral).\"}, \"A3\": {\"nota\": 9.0, \"defeito\": \"B3 e B4 são bem cobertos, mas falta exigência explícita de capturar o canal de transmissão entre crédito e ciclo (hiato crédito-PIB com filtro unilateral) e de distinguir crédito em moeda local vs. estrangeira nos indicadores de estoque.\"}, \"A4\": {\"nota\": 8.5, \"defeito\": \"B2 inclui composição por indexador e prazo médio, mas não exige indicadores de dinâmica da dívida (r-g) nem de necessidade de financiamento bruto em janelas de rolagem, que são críticos para dívida em moeda local.\"}, \"A5\": {\"nota\": 9.0, \"defeito\": \"B1/B5/B8 são abrangentes, mas não há instrução para tratar mudanças de regime cambial (fixo vs. flutuante) na comparação de indicadores antecedentes entre episódios, o que pode gerar comparações inválidas.\"}, \"A6\": {\"nota\": 8.0, \"defeito\": \"Bloco B4 cobre famílias e empresas, mas não há menção a indicadores de emprego/renda do trabalho (além de desemprego) nem a heterogeneidade setorial/regional, relevante para economias emergentes como o Brasil.\"}, \"A7\": {\"nota\": 7.5, \"defeito\": \"B10 (política e instituições) é o bloco mais fraco: cota de apenas 6 estudos e indicadores vagos (polarização, governança) sem operacionalização padronizada, dificultando extração e comparação.\"}, \"A8\": {\"nota\": 9.5, \"defeito\": \"Seção 5 é excelente em validação, vazamento e vintages, mas não exige explicitamente tratamento de múltiplos testes (correção de familywise error) nem critérios de estabilidade temporal dos coeficientes, apenas 'estabilidade entre países'.\"}, \"A9\": {\"nota\": 9.0, \"defeito\": \"Estratégia de busca é detalhada e multilíngue, mas a meta de 200 estudos com cotas por bloco pode incentivar preenchimento com itens fracos apesar da ressalva; falta especificação de strings de busca exatas e operadores booleanos por base.\"}, \"A10\": {\"nota\": 9.0, \"defeito\": \"Regras de honestidade e verificação de DOI/URL são fortes, mas não há instrução sobre como lidar com estudos cujo acesso ao texto completo é pago (paywall) nem sobre registro de conflitos entre versões working paper e publicada além de 'manter a publicada'.\"}}"
+}

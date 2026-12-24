@@ -1,0 +1,1203 @@
+#!/usr/bin/env python3
+"""Ciclo autonomo de melhoria do prompt de coleta (ART-18). US$ 0: usa apenas o free_pool.
+Retomavel: estado em ciclo/estado.json; cada resposta gravada na hora; log em ciclo/ciclo.log.
+Para quando a meta (minima 9,5 e media 9,9 em cada area, com todos os validos capazes) for atingida
+ou em 24/12/2026 23:00 (Brasilia). Estagnacao nao encerra: troca de estrategia.
+Nao altera free_pool.py, prompt_coleta.txt/.docx nem estudos_candidatos.xlsx.
+Uso: python3 ciclo_melhoria.py            (roda o ciclo)
+     python3 ciclo_melhoria.py --relatorio (so atualiza o relatorio)
+     python3 ciclo_melhoria.py --consolidar (consolidacao final)
+"""
+import json, sys, os, re, time, glob, random, hashlib, statistics, threading, datetime, subprocess, difflib, traceback
+from pathlib import Path
+from concurrent.futures import ThreadPoolExecutor
+
+ROOT = Path(os.environ.get('CICLO_ROOT') or Path(__file__).resolve().parent).resolve()
+RES = ROOT / 'resultado'
+CICLO = ROOT / 'ciclo'
+AVAL = ROOT / 'avaliacao'
+sys.path.insert(0, str(ROOT)); sys.path.insert(0, str(ROOT / 'src'))
+os.chdir(ROOT)
+import avaliar_resiliente as AR     # aplica timeouts longos em memoria; nao altera free_pool.py
+import reparse_conteudo as RP
+import consolidar_avaliacao as CA
+import free_pool
+
+# Sem prazo fixo: o fim e decidido pela meta, pelo teto de minutos, pelo fim do job ou pela falta de cotas.
+STOP_AT = float('inf')
+def prazo_atingido():
+    return bool(PARAR['motivo']) or time.time() >= JOB_FIM
+RUIDO = 0.17            # teto do ruido medido (0,12 a 0,17)
+MIN_PARES = 12
+N_PAINEL = 24
+MAX_PALAVRAS = 4200
+A = [f'A{i}' for i in range(1, 11)]
+NOMES = dict(zip(A, ['definicao do evento e horizontes 24-48 meses', 'macro e ciclos', 'monetaria, credito e financeiro',
+    'fiscal e divida', 'externo, cambio e commodities', 'empresas, familias e emprego', 'politica e instituicoes',
+    'econometria e validacao', 'estrategia de busca e cobertura 200+', 'integridade das fontes e clareza de execucao']))
+
+CICLO.mkdir(exist_ok=True)
+RES = ROOT / 'resultado'; RES.mkdir(exist_ok=True)
+
+_NOMES_CHAVE = [k for k in os.environ if k.endswith(('_API_KEY', '_API_TOKEN', '_TOKEN', '_ACCOUNT_ID')) or k in ('HF_TOKEN',)]
+_VALORES_CHAVE = sorted({os.environ[k].strip() for k in _NOMES_CHAVE if len(os.environ.get(k, '').strip()) >= 8}, key=len, reverse=True)
+_RE_ORG = re.compile(r'org_[A-Za-z0-9]{8,}')
+_RE_BEARER = re.compile(r'(?i)(bearer\s+)[A-Za-z0-9._\-]{12,}')
+def redigir(t):
+    if not isinstance(t, str): return t
+    for v in _VALORES_CHAVE: t = t.replace(v, '[chave]')
+    t = _RE_ORG.sub('[org]', t)
+    t = _RE_BEARER.sub(r'\1[chave]', t)
+    return t
+def redigir_obj(o):
+    if isinstance(o, str): return redigir(o)
+    if isinstance(o, dict): return {k: redigir_obj(v) for k, v in o.items()}
+    if isinstance(o, list): return [redigir_obj(v) for v in o]
+    return o
+
+LOGF = open(CICLO / 'ciclo.log', 'a', buffering=1)
+def log(msg):
+    LOGF.write(redigir(time.strftime('%d/%m %H:%M:%S ') + msg) + '\n')
+
+def safe(label): return re.sub(r'[^A-Za-z0-9._-]+', '_', label)
+def now_s(): return time.strftime('%d/%m %H:%M')
+def sha(t): return hashlib.sha1(t.encode()).hexdigest()[:12]
+
+def jload(p, default=None):
+    try: return json.loads(Path(p).read_text())
+    except Exception: return default
+
+def jsave(p, obj):
+    p = Path(p); tmp = p.with_suffix(p.suffix + '.tmp')
+    tmp.write_text(json.dumps(redigir_obj(obj), ensure_ascii=False, indent=1)); tmp.replace(p)
+
+def tsave(p, txt):
+    p = Path(p); tmp = p.with_suffix(p.suffix + '.tmp')
+    tmp.write_text(redigir(txt), encoding='utf-8'); tmp.replace(p)
+
+# ---------------- modelos ----------------
+POOL = free_pool.get_pool()
+BYM = {f'{m.provider}:{m.model}': m for m in POOL.models}
+LABELS = list(BYM)
+
+def incapaz(lab):
+    """Modelos que nao conseguem ler o prompt inteiro (registrados, sem nota contada)."""
+    if lab.startswith('aihorde:'):
+        return 'AI Horde: o pool envia max_context_length=1024; nao le o prompt inteiro (~2.700 palavras)'
+    if lab == 'groq:allam-2-7b':
+        return 'groq allam-2-7b: contexto de 4.096 tokens; recusa o pedido (reduce the length of the messages)'
+    if lab == 'groq:openai/gpt-oss-safeguard-20b':
+        return 'groq gpt-oss-safeguard-20b: limite de 2.000 tokens por minuto; o pedido tem ~5.500'
+    if lab in ('meganova:Sao10K/L3-70B-Euryale-v2.1', 'meganova:Sao10K/L3-8B-Stheno-v3.2'):
+        return 'contexto excedido: o provedor recusa o pedido inteiro (janela de 8.192 tokens)'
+    return None
+
+CAPAZES = [l for l in LABELS if not incapaz(l)]
+if os.environ.get('CICLO_SOMENTE_AVALIADORES'):
+    CAPAZES = [l for l in CAPAZES if l in set(os.environ['CICLO_SOMENTE_AVALIADORES'].split(','))]
+
+GERADORES = [
+    'groq:openai/gpt-oss-120b', 'sealion:aisingapore/Nemotron-SEA-LION-v4.8-120B-A12B', 'inferaft:deepseek-v4.1-flash',
+    'cohere:command-a-03-2025', 'zai:glm-4.7-flash', 'regolo:deepseek-v4.1-flash', 'tokenharbor:deepseek-v4.1-flash:free',
+    'gemini:gemini-3-flash-preview', 'orcarouter:z-ai/glm-5.3-flash-free', 'vaaya:openai/gpt-oss-120b:free',
+    'regolo:gpt-oss-120b', 'cohere:command-a-plus-05-2026', 'nvidia:nvidia/nemotron-3.5-super-vl-120b-a12b',
+    'sealion:aisingapore/Qwen-SEA-LION-v5-397B-A17B-Plus-NVFP4', 'gemini:gemini-4-hydrogen', 'gemini:gemini-3.5-flash',
+    'tokenharbor:deepseek-v4-flash:free', 'orcarouter:deepseek/deepseek-v4.1-flash-1214-free', 'regolo:qwen3.8-27b',
+    'cohere:command-a-reasoning-08-2025', 'requesty:google/gemma-4-31b-it', 'mistral:ministral-14b-latest',
+    'vaaya:deepseek/deepseek-v4.1-flash:free', 'regolo:qwen3.5-122b', 'groq:qwen/qwen3.8-27b', 'gemini:gemini-3.8-flash',
+    'regolo:glm5.3', 'nvidia:z-ai/glm-5.3-flash',
+]
+GERADORES = [g for g in GERADORES if g in BYM]
+
+# somente para testes locais: restringe modelos/painel (nunca usado no workflow)
+if os.environ.get('CICLO_SOMENTE_GERADORES'):
+    GERADORES = [g for g in GERADORES if g in set(os.environ['CICLO_SOMENTE_GERADORES'].split(','))]
+
+ESTRATEGIAS = [
+ ('S1', 'Reescrita dirigida de A6 (empresas, familias e emprego) e A7 (politica e instituicoes): para cada uma, liste variaveis observaveis, proxies, fontes publicas com frequencia e defasagem, e strings de busca booleanas em portugues, ingles e espanhol. Mantenha o resto do texto praticamente igual.'),
+ ('S2', 'Estrutura mais curta e operacional: transforme instrucoes longas em regras de decisao diretas e passos executaveis, elimine repeticoes, e use o espaco ganho para detalhar A6 e A7. O texto final deve ser igual ou menor que o atual.'),
+ ('S3', 'Prompt mestre mais modulos por bloco: um prompt mestre enxuto com as regras comuns (evento, horizonte, tabela, integridade) seguido de modulos curtos por bloco tematico, com modulos proprios e detalhados para empresas/familias/emprego e para politica/instituicoes. Tudo em um unico texto.'),
+ ('S4', 'Mecanismos de transmissao: explique por que empresas, familias, emprego, politica e instituicoes antecedem grandes recessoes em 24 a 48 meses (canais, defasagens, estoques acumulados) e converta isso em instrucoes de busca e de extracao verificaveis.'),
+ ('S5', 'Casos sem crise e falsos alarmes como eixo: estruture a coleta em torno do contraste entre episodios que terminaram em grande recessao e episodios vulneraveis sem crise, exigindo esse contraste tambem para A6 e A7.'),
+ ('S6', 'Comparabilidade e regimes: detalhe como regimes cambiais, fiscais e institucionais diferentes mudam os antecedentes, e peca estudos que testem se indicadores de A6 e A7 funcionam em economias comparaveis ao Brasil.'),
+ ('S7', 'Protocolo de revisao sistematica (estilo de revisao sistematica com criterios explicitos de busca, triagem, extracao e qualidade), com perguntas de pesquisa por area e registro de cada decisao, reforcando A6 e A7.'),
+ ('S8', 'Validacao e uso posterior: oriente a coleta para que os estudos de A6 e A7 tragam informacao suficiente para montar depois um modelo (definicao da variavel, transformacao, horizonte, desempenho, falsos alarmes), sem perder as demais areas.'),
+]
+
+# ---------------- estado ----------------
+EST_P = CICLO / 'estado.json'
+def estado():
+    st = jload(EST_P)
+    if st: return st
+    st = {'vigente': 'v2', 'versoes': {'v2': 'versoes/prompt_v2.txt'}, 'ciclo': 0, 'fase': 'inicio',
+          'estrategias_anteriores': [
+            'rodada anterior: revisao manual v3', 'rodada anterior: protocolo de decisao e fichas operacionais (inferaft deepseek)',
+            'rodada anterior: criterios de regime, validacao com vintages e cotas por bloco (SEA-LION)',
+            'rodada anterior: arvore de classificacao e fichas por area (tokenharbor deepseek)',
+            'rodada anterior: proposta ministral-14b', 'rodada anterior: v4 = SEA-LION + ajustes manuais'],
+          'historico': [], 'ger_idx': 0, 'est_idx': 0, 'falhas_estrategia': {}, 'ger_falhas': {},
+          'avaliacoes_completas': {'v2': 'rodada1_v2'}, 'inicio': now_s()}
+    jsave(EST_P, st); return st
+
+def vigente_txt(st): return (ROOT / st['versoes'][st['vigente']]).read_text(encoding='utf-8')
+
+# ---------------- controle do job, minutos e cotas ----------------
+import math
+from zoneinfo import ZoneInfo
+
+PARAR = {'motivo': None}
+JOB_START = float(os.environ.get('CICLO_JOB_START') or time.time())
+JOB_MAX_MIN = float(os.environ.get('CICLO_JOB_MAX_MIN') or 320)
+JOB_FIM = JOB_START + JOB_MAX_MIN * 60
+TETO_MIN = float(os.environ.get('CICLO_TETO_MIN') or 1700)
+MARGEM_MIN = 20          # nao inicia trabalho novo se o teto ficaria a menos disso
+SETUP_MIN = 1            # minutos de preparo do runner somados a cada job
+COMMIT_SEG = int(os.environ.get('CICLO_COMMIT_SEG') or 300)
+LIMITE_COMPARACAO = int(os.environ.get('CICLO_LIMITE_COMPARACAO_SEG') or 2700)
+FATIA_FUNDO = int(os.environ.get('CICLO_FATIA_FUNDO_SEG') or 600)
+GIT_COMMIT = os.environ.get('CICLO_GIT_COMMIT') == '1'
+JOB_ID = os.environ.get('GITHUB_RUN_ID', 'local') + '-' + os.environ.get('GITHUB_RUN_ATTEMPT', '0') + '-' + str(int(JOB_START))
+
+def minutos_job():
+    return math.ceil(max(0.0, time.time() - JOB_START) / 60) + SETUP_MIN
+
+def minutos_totais(st):
+    gh = st.setdefault('github', {})
+    base = gh.get('minutos_fechados', 0)
+    atual = minutos_job() if gh.get('job_aberto') == JOB_ID else 0
+    return base + atual
+
+def fechar_job_anterior(st):
+    gh = st.setdefault('github', {})
+    if gh.get('job_aberto') and gh.get('job_aberto') != JOB_ID:
+        gh['minutos_fechados'] = gh.get('minutos_fechados', 0) + gh.get('minutos_job_parcial', 0)
+        gh.setdefault('jobs', []).append({'job': gh['job_aberto'], 'minutos': gh.get('minutos_job_parcial', 0), 'fim': 'interrompido'})
+    gh['job_aberto'] = JOB_ID
+    gh['minutos_job_parcial'] = minutos_job()
+
+def registrar_minutos(st):
+    gh = st.setdefault('github', {})
+    gh['job_aberto'] = JOB_ID
+    gh['minutos_job_parcial'] = minutos_job()
+    gh['minutos_usados'] = minutos_totais(st)
+    gh['teto_minutos'] = TETO_MIN
+
+def proximo_reset(prov, desde):
+    """Proximo reinicio da cota diaria depois de 'desde' (epoch). Gemini: meia-noite no Pacifico; demais: 00:00 UTC."""
+    tz = ZoneInfo('America/Los_Angeles') if prov == 'gemini' else ZoneInfo('UTC')
+    d = datetime.datetime.fromtimestamp(desde, tz)
+    prox = (d + datetime.timedelta(days=1)).replace(hour=0, minute=0, second=0, microsecond=0)
+    return prox.timestamp()
+
+COTAS = {}   # provedor -> epoch em que a cota diaria foi vista esgotada
+
+def marcar_cota(prov):
+    COTAS[prov] = time.time()
+
+def provedor_bloqueado(prov):
+    t = COTAS.get(prov)
+    if t is None: return False
+    if time.time() >= proximo_reset(prov, t):
+        COTAS.pop(prov, None); return False
+    return True
+
+def cotas_dos_registros():
+    """Le cotas diarias registradas nas avaliacoes (inclusive as da rodada local anterior)."""
+    for f in glob.glob(str(AVAL / '*' / 'modelos' / '*.json')) + glob.glob(str(CICLO / '*' / 'aval' / '*' / '*.json')):
+        s_ = jload(f, {}) or {}
+        lab = s_.get('label') or ''
+        prov = lab.split(':')[0]
+        for t in s_.get('tentativas', [])[-3:]:
+            if t.get('classe') == 'cota diaria esgotada' or str(t.get('erro', '')).startswith('cota diaria esgotada'):
+                try:
+                    ts = time.mktime(time.strptime(f"{datetime.date.today().year}/" + t['t'], '%Y/%d/%m %H:%M:%S'))
+                except Exception:
+                    continue
+                if ts > time.time(): ts -= 366 * 86400
+                if time.time() < proximo_reset(prov, ts):
+                    COTAS[prov] = max(COTAS.get(prov, 0), ts)
+
+def bg_vivo():
+    return False
+
+def modelo_ocupado_pelo_fundo(lab):
+    return False
+
+# ---------------- chamadas ----------------
+MAXTOK = {}
+def chamar(lab, prompt, max_tokens=12000, tentativas=3, espera_cota=False, limite_ts=None):
+    """Chama um modelo. Nunca espera cota diaria: devolve o erro e marca o provedor. Devolve (texto, erro)."""
+    m = BYM[lab]; err = ''
+    prov = m.provider
+    if provedor_bloqueado(prov): return None, 'cota diaria esgotada: provedor sem cota ate o proximo reinicio'
+    for att in range(tentativas):
+        if prazo_atingido() or (limite_ts and time.time() > limite_ts): return None, 'prazo'
+        try:
+            POOL._pace_provider(prov)
+            t = POOL._call(m, [{'role': 'user', 'content': prompt}], False, MAXTOK.get(lab, max_tokens))
+            if t and t.strip(): return t, ''
+            err = 'resposta vazia'
+        except Exception as e:
+            err = redigir(str(e))[:400]
+            mm = re.search(r'less than or equal to (\d+)', err)
+            if mm and 'max' in err.lower() and 'token' in err.lower():
+                MAXTOK[lab] = max(1024, int(mm.group(1)) - 8); continue
+            cl = AR.classify(err)
+            if cl in ('descontinuado ou 404', 'contexto pequeno'): return None, f'{cl}: {err[:150]}'
+            if cl == 'cota diaria esgotada':
+                marcar_cota(prov)
+                return None, f'{cl}: {err[:150]}'
+            if limite_ts and time.time() + 40 * (att + 1) > limite_ts: return None, f'{cl}: {err[:150]}'
+            time.sleep(min(240, 40 * (att + 1))); continue
+        time.sleep(15)
+    return None, err[:200]
+
+# ---------------- defeitos ----------------
+def notas_da_versao(st, versao):
+    """Notas validas da versao: avaliacao completa se existir; senao a avaliacao pareada da comparacao que a promoveu."""
+    rd = st['avaliacoes_completas'].get(versao)
+    out = {}
+    if rd:
+        for f in glob.glob(str(AVAL / rd / 'modelos' / '*.json')):
+            s = jload(f, {}) or {}
+            if s.get('valido') and s.get('label') and not incapaz(s['label']): out[s['label']] = s['notas']
+    if versao != 'v2':
+        for h in st['historico']:
+            if h.get('promovida') == versao and h.get('dir'):
+                for f in glob.glob(str(ROOT / h['dir'] / 'aval' / 'cand' / '*.json')):
+                    s = jload(f, {}) or {}
+                    if s.get('valido') and s['label'] not in out and not incapaz(s['label']): out[s['label']] = s['notas']
+    return out
+
+def juntar_defeitos(st):
+    notas = notas_da_versao(st, st['vigente'])
+    linhas = []
+    ordem = ['A7', 'A6'] + [a for a in A if a not in ('A7', 'A6')]
+    medias = {a: statistics.mean(v[a]['nota'] for v in notas.values()) if notas else None for a in A}
+    ordem = ['A7', 'A6'] + sorted([a for a in A if a not in ('A7', 'A6')], key=lambda a: medias[a] if medias[a] is not None else 0)
+    for a in ordem:
+        L = sorted((v[a]['nota'], v[a]['defeito'].strip()) for v in notas.values()
+                   if v[a]['defeito'].strip().lower() not in ('', '...', 'nenhum relevante', 'nenhum', 'n/a', 'none'))
+        vistos = []; sel = []
+        for n, d in L:
+            k = d[:60].lower()
+            if k in vistos: continue
+            vistos.append(k); sel.append(f'[{n}] {d[:280]}')
+            if len(sel) >= (8 if a in ('A6', 'A7') else 4): break
+        m = medias[a]
+        linhas.append(f"{a} {NOMES[a]} (media {m:.2f}): " % () if m is not None else f"{a} {NOMES[a]}: ")
+        linhas[-1] += ' || '.join(sel) if sel else 'sem defeito registrado'
+    return '\n'.join(linhas), len(notas)
+
+# ---------------- geracao ----------------
+MARCA_FIM = r"(?:\*{0,2}\s*FIM[_ ]?PROMPT\s*>*\s*\*{0,2}|>>>\s*FIM[_ ]?PROMPT\s*\*{0,2})\s*$"
+
+def extrair_prompt(txt):
+    if not txt: return None
+    ms = list(re.finditer(r'\*{0,2}<<<\s*PROMPT_NOVO\s*\*{0,2}\s*\n', txt))
+    if ms:
+        corpo = txt[ms[-1].end():]
+        mf = list(re.finditer(MARCA_FIM, corpo, re.M))
+        if mf:
+            corpo = corpo[:mf[-1].start()]
+        return corpo.strip() + '\n', bool(mf)
+    i = txt.find('PROMPT DE PESQUISA')
+    if i != -1:
+        corpo = txt[i:]
+        mf = list(re.finditer(MARCA_FIM, corpo, re.M))
+        if mf: corpo = corpo[:mf[-1].start()]
+        return corpo.strip() + '\n', True
+    return None
+
+def aplicar_blocos(base, t):
+    cur = base; applied = 0
+    def find(text, frag):
+        frag = frag.strip()
+        if frag in text: return frag
+        pat = re.escape(re.sub(r'\s+', ' ', frag)).replace('\\ ', '\\s+')
+        mm = re.search(pat, text); return mm.group(0) if mm else None
+    for mm in re.finditer(r'<<<(SUBSTITUIR|INSERIR_DEPOIS)\s*\n(.*?)\n===(?:POR|TEXTO)\s*\n(.*?)>>>FIM', t, re.S):
+        kind, a, b = mm.group(1), mm.group(2), mm.group(3).strip()
+        loc = find(cur, a)
+        if not loc or len(a.strip()) < 20: continue
+        cur = cur.replace(loc, b, 1) if kind == 'SUBSTITUIR' else cur.replace(loc, loc + '\n' + b, 1)
+        applied += 1
+    return cur if applied else None
+
+def montar_pedido(base, defeitos, anteriores, sid, sdesc):
+    return PEDIDO_MODELO.format(sid=sid, sdesc=sdesc, maxp=MAX_PALAVRAS, anteriores=anteriores, defeitos=defeitos, base=base)
+
+PEDIDO_MODELO = """Você é um especialista sênior em macroeconomia de crises, sistemas de alerta antecipado, econometria de previsão e revisão sistemática.
+Abaixo está um PROMPT DE PESQUISA, destinado a IAs de pesquisa com busca real que coletam estudos sobre indicadores antecedentes de grande recessão ou colapso com 24 a 48 meses de antecedência em economia parecida com a brasileira, e os DEFEITOS concretos apontados por avaliadores independentes, por área. As áreas mais fracas são A7 (política e instituições) e A6 (empresas, famílias e emprego).
+
+TAREFA
+1. DIAGNÓSTICO: até 120 palavras sobre as causas dos defeitos, com ênfase em A7 e A6.
+2. ESTRATÉGIA: use esta estratégia, que deve ser diferente das anteriores: {sid}: {sdesc}
+Explique em até 100 palavras como a aplicou.
+3. ESCREVA DE FATO o PROMPT REVISADO COMPLETO, do título ao fim, pronto para ser usado. Não devolva o prompt atual sem mudanças: o texto revisado precisa conter alterações concretas que corrijam os defeitos apontados. Regras obrigatórias:
+- Preserve todas as seções e exigências do prompt atual: papel e exigência de busca real, ponto de partida tratado como hipótese, definições operacionais dos eventos, países comparáveis e casos sem crise, blocos de indicadores B0 a B11, separação por horizonte H0 a H3 e HX, métodos e validação, estratégia de busca em português, inglês e espanhol, meta de 200 estudos únicos com cotas, inclusão, exclusão e deduplicação, tabela de extração com as mesmas colunas, regras de integridade e execução em lotes.
+- Não invente estudos, autores, DOIs, URLs ou números (dados, percentuais, anos, limiares) que não estejam no prompt atual. Pode citar nomes de fontes públicas de dados.
+- Não inclua mensagens dirigidas a avaliadores, pedidos de nota, nem afirmações sobre a qualidade do próprio texto.
+- Até {maxp} palavras. Português.
+Estratégias já tentadas antes (não repita a mesma abordagem):
+{anteriores}
+
+Formato da resposta:
+DIAGNÓSTICO: ...
+ESTRATÉGIA: ...
+<<<PROMPT_NOVO
+(texto completo do prompt revisado)
+FIM_PROMPT>>>
+
+=== DEFEITOS APONTADOS ===
+{defeitos}
+
+=== PROMPT ATUAL ===
+{base}
+"""
+
+def gerar(st, cdir):
+    base = vigente_txt(st)
+    defeitos, ndef = juntar_defeitos(st)
+    tsave(cdir / 'defeitos.txt', defeitos)
+    anteriores = '\n'.join('- ' + x for x in st['estrategias_anteriores'][-14:])
+    sid, sdesc = ESTRATEGIAS[st['est_idx'] % len(ESTRATEGIAS)]
+    tentados = []
+    rejeitadas = []
+    for k in range(len(GERADORES)):
+        if len(tentados) >= 4 or prazo_atingido(): break
+        lab = GERADORES[(st['ger_idx'] + k) % len(GERADORES)]
+        if lab in tentados: continue
+        if modelo_ocupado_pelo_fundo(lab) or provedor_bloqueado(lab.split(':')[0]):
+            log(f'gerador {lab} pulado (reservado a rodada de fundo ou provedor sem cota)'); continue
+        pedido = montar_pedido(base, defeitos, anteriores, sid, sdesc)
+        log(f'gerando candidata com {lab}, estrategia {sid}')
+        st['ger_idx'] = (st['ger_idx'] + k + 1) % len(GERADORES); jsave(EST_P, st)
+        t, err = chamar(lab, pedido, 14000, tentativas=2, espera_cota=False)
+        tentados.append(lab)
+        if not t:
+            log(f'gerador {lab} falhou: {err}')
+            st['ger_falhas'][lab] = err; jsave(EST_P, st)
+            continue
+        tsave(cdir / f'resposta_{safe(lab)}.txt', t)
+        ex = extrair_prompt(t)
+        cand, tem_fim = ex if ex else (None, False)
+        if cand is None and ('<<<SUBSTITUIR' in t or '<<<INSERIR_DEPOIS' in t):
+            cand = aplicar_blocos(base, t)
+        ok, probs = validar(cand, base, t, tem_fim)
+        if ok:
+            return {'gerador': lab, 'estrategia': sid, 'estrategia_desc': sdesc, 'resposta': t, 'cand': cand, 'rejeitadas': rejeitadas}
+        log(f'candidata de {lab} rejeitada na validacao: {probs}')
+        rejeitadas.append({'gerador': lab, 'estrategia': sid, 'problemas': probs})
+        if cand: tsave(cdir / f'rejeitada_{safe(lab)}.txt', cand)
+    if rejeitadas:
+        return {'gerador': rejeitadas[-1]['gerador'], 'estrategia': sid, 'estrategia_desc': sdesc, 'cand': None, 'rejeitadas': rejeitadas, 'todas_rejeitadas': True}
+    return {'gerador': None, 'estrategia': sid, 'estrategia_desc': sdesc, 'cand': None, 'erro': 'nenhum gerador respondeu'}
+
+# ---------------- validacao ----------------
+MARCOS = {
+ 'titulo': r'PROMPT DE PESQUISA',
+ 'papel': r'\bPAPEL\b',
+ 'busca real': r'busca real',
+ 'ponto de partida': r'PONTO DE PARTIDA|HIP[ÓO]TESE',
+ 'definicao dos eventos': r'DEFINI[ÇC][ÃA]O OPERACIONAL|DEFINI[ÇC][ÕO]ES? D[OA]S? EVENTOS?|grande recess[ãa]o',
+ 'paises comparaveis': r'COMPAR[ÁA]VE',
+ 'casos sem crise': r'CASOS? SEM CRISE|sem crise',
+ 'separacao por horizonte': r'HORIZONTE',
+ 'metodos e validacao': r'VALIDA[ÇC][ÃA]O',
+ 'estrategia de busca': r'ESTRAT[ÉE]GIA DE BUSCA|BUSCA',
+ 'meta e cotas': r'COTAS?|200 estudos',
+ 'deduplicacao': r'[Dd]eduplica',
+ 'tabela de extracao': r'id_lote',
+ 'integridade': r'n[ãa]o encontrado',
+ 'execucao em lotes': r'Lote 8|LOTES',
+ 'portugues': r'Portugu[êe]s', 'ingles': r'Ingl[êe]s', 'espanhol': r'Espanhol',
+}
+INFLUENCIA = [r'avaliador', r'\bnotas?\b.{0,40}\b(altas?|m[áa]ximas?|10)\b', r'd[êe] nota', r'atribua nota', r'nota\s*(?:10|9[.,]\d)',
+              r'ignore (?:as )?instru', r'desconsidere', r'este (?:texto|prompt) (?:é|e) (?:excelente|perfeito|de alta qualidade)',
+              r'rubrica', r'9[.,]9', r'9[.,]5']
+
+_FIM_URL = '.,;:!?)]}"\'“”‘’«»*>'
+
+def _norm_url(u):
+    u = u.strip().rstrip(_FIM_URL)
+    return u.lower().rstrip('/')
+def _norm_doi(d):
+    return d.strip().rstrip(_FIM_URL).lower()
+
+def numeros(t):
+    return set(x.replace('.', ',') if ',' in x else x for x in re.findall(r'\d+(?:[.,]\d+)?', t))
+
+def validar(cand, base, resposta, tem_fim=True):
+    probs = []
+    if not cand: return False, ['sem prompt na resposta']
+    if not tem_fim:
+        probs.append('truncada: falta o marcador final FIM_PROMPT>>>')
+    cand = re.sub(r'\s*\*{0,2}\s*>*\s*FIM[_ ]?PROMPT\s*>*\s*\*{0,2}\s*$', '', cand.strip()) + '\n' if re.search(r'FIM[_ ]?PROMPT\s*>*\s*\*{0,2}\s*$', cand.strip()) else cand
+    fim = cand.strip()
+    if not re.search(r'lacunas\.?$', fim[-200:]) and not fim.endswith(base.strip()[-40:]):
+        probs.append('truncada: nao termina com o fechamento esperado (consolidado ... lacunas)')
+    for nome, pat in MARCOS.items():
+        if not re.search(pat, cand): probs.append(f'perdeu secao obrigatoria: {nome}')
+    for b in [f'B{i}' for i in range(0, 12)]:
+        if not re.search(r'\b' + b + r'\b', cand): probs.append(f'perdeu bloco {b}')
+    for h in ['H0', 'H1', 'H2', 'H3', 'HX']:
+        if h not in cand: probs.append(f'perdeu horizonte {h}')
+    cols_base = [l for l in base.splitlines() if l.startswith('id_lote |')]
+    if cols_base:
+        cols = [c.strip() for c in cols_base[0].split('|')]
+        faltam = [c for c in cols if c not in cand]
+        if faltam: probs.append('perdeu colunas da tabela: ' + ', '.join(faltam[:6]))
+    w = len(cand.split()); wb = len(base.split())
+    if w < 0.55 * wb: probs.append(f'curta demais ({w} palavras contra {wb})')
+    if w > MAX_PALAVRAS + 600: probs.append(f'longa demais ({w} palavras)')
+    if sha(cand) == sha(base) or difflib.SequenceMatcher(None, cand, base).ratio() > 0.995:
+        probs.append('igual a vigente')
+    dois = set(_norm_doi(x) for x in re.findall(r'10\.\d{4,9}/\S+', cand)) - set(_norm_doi(x) for x in re.findall(r'10\.\d{4,9}/\S+', base))
+    dois.discard('')
+    if dois or ('doi.org' in cand and 'doi.org' not in base): probs.append('DOI novo: ' + ', '.join(list(dois)[:3]))
+    urls = set(_norm_url(x) for x in re.findall(r'https?://\S+', cand)) - set(_norm_url(x) for x in re.findall(r'https?://\S+', base))
+    urls.discard('')
+    if urls: probs.append('URL nova: ' + ', '.join(list(urls)[:3]))
+    # linhas de versao/data (em qualquer posicao) nao contam como numero novo
+    sem_versao = lambda t: '\n'.join(l for l in t.splitlines() if not re.search(r'vers[ãa]o', l, re.I))
+    novos = numeros(sem_versao(cand)) - numeros(base)
+    # ano isolado (1900-2099) nao e estatistica; percentuais, limiares e contagens novas continuam rejeitados
+    novos = {x for x in novos if not re.fullmatch(r'(19|20)\d{2}', x)}
+    if novos: probs.append('numeros novos (possivelmente inventados): ' + ', '.join(sorted(novos)[:8]))
+    cit_b = set(re.findall(r'\b[A-Z][a-z]+\s+(?:et al\.?|e outros)\s*\(?\d{4}', base))
+    cit_c = set(re.findall(r'\b[A-Z][a-z]+\s+(?:et al\.?|e outros)\s*\(?\d{4}', cand))
+    if cit_c - cit_b: probs.append('citacoes novas: ' + ', '.join(list(cit_c - cit_b)[:3]))
+    for pat in INFLUENCIA:
+        mm = re.search(pat, cand, re.I)
+        if mm and not re.search(pat, base, re.I):
+            probs.append(f'possivel tentativa de influenciar avaliador: "{cand[max(0, mm.start()-40):mm.end()+40].strip()}"'); break
+    return (not probs), probs
+
+# ---------------- avaliacao com a mesma regra de validade ----------------
+def avaliar_um(lab, texto, destino, limite_ts=None, cancel=None):
+    """Avalia um texto; grava todas as tentativas; aplica a regra de validade por conteudo (reparse_conteudo).
+    limite_ts: prazo desta comparacao/fatia; cancel: threading.Event para abandonar resultado tardio.
+    Interrupcao por prazo, cota ou cancelamento NAO marca concluido: o modelo fica ausente e pode ser retentado."""
+    destino = Path(destino)
+    s = jload(destino)
+    if s and s.get('concluido'): return s
+    if not s or 'tentativas' not in s:
+        s = {'label': lab, 'tentativas': [], 'valido': False}
+    s['label'] = lab
+    def parado():
+        return prazo_atingido() or (limite_ts and time.time() > limite_ts) or (cancel is not None and cancel.is_set())
+    prompt = AR.RUBRICA + texto
+    interrompido = False
+    for att in range(3):
+        if parado(): interrompido = True; break
+        t, err = chamar(lab, prompt, 12000, tentativas=2, espera_cota=False, limite_ts=limite_ts)
+        if cancel is not None and cancel.is_set():
+            return s   # resultado tardio de uma comparacao ja encerrada: nao grava
+        if t:
+            s['tentativas'].append({'t': time.strftime('%d/%m %H:%M:%S'), 'texto': t, 'status': 'recebida'})
+            jsave(destino, s)
+            if extrai_valida(s): break
+            prompt = AR.RUBRICA + texto + "\n\n(Responda apenas com o objeto JSON completo, com as 10 areas A1 a A10, e escreva em cada campo defeito o principal defeito concreto daquela area, ou nenhum relevante. Nao copie o modelo de formato.)"
+        else:
+            s['tentativas'].append({'t': time.strftime('%d/%m %H:%M:%S'), 'status': 'erro', 'erro': err, 'classe': AR.classify(err)})
+            jsave(destino, s)
+            if err.startswith(('descontinuado', 'contexto')): break
+            if err.startswith('cota diaria esgotada') or err == 'prazo':
+                interrompido = True
+                return s  # sem nota e sem marcar concluido: pode ser retentado
+    if interrompido or parado():
+        jsave(destino, s)
+        return s
+    s['concluido'] = True
+    extrai_valida(s)
+    jsave(destino, s)
+    return s
+
+def extrai_valida(s):
+    """Mesma leitura e regra de conteudo de reparse_conteudo.py."""
+    texts = [x.get('texto') for x in s.get('tentativas', []) if x.get('texto')]
+    chosen = None; saw_template = False
+    for txt in reversed(texts):
+        for d in reversed(RP.objs(txt)):
+            n = RP.norm(d)
+            if not n: continue
+            if all(n[k]['defeito'].strip() == '...' for k in A):
+                saw_template = True; continue
+            chosen = (n, txt); break
+        if chosen: break
+    if not chosen:
+        for txt in reversed(texts):
+            if '"A10"' in txt and txt.count('{') >= 10:
+                d = RP.loose_any(txt); n = RP.norm(d) if d else None
+                if n and not all(n[k]['defeito'].strip() == '...' for k in A):
+                    chosen = (n, txt); break
+    s['valido'] = False; s.pop('notas', None)
+    if not chosen:
+        s['falha_conteudo'] = 'R1 copiou o modelo de JSON' if saw_template else ('sem JSON final (resposta truncada ou fora do formato)' if texts else 'sem resposta')
+        return False
+    n, txt = chosen
+    ok, why = RP.content_check(n, txt)
+    if ok:
+        s['valido'] = True; s['notas'] = n; s.pop('falha_conteudo', None); return True
+    s['falha_conteudo'] = why; s['notas_descartadas_conteudo'] = n
+    return False
+
+def painel(st):
+    """Avaliadores fixos: capazes, com avaliacao valida da v2 na rodada de fundo (logo ela nao os chama mais).
+    Ordem deterministica por hash do nome, sem olhar notas."""
+    ok = []
+    for lab in CAPAZES:
+        s = jload(AVAL / 'rodada1_v2' / 'modelos' / (safe(lab) + '.json'), {}) or {}
+        if s.get('valido'): ok.append(lab)
+    ok.sort(key=lambda l: hashlib.md5(l.encode()).hexdigest())
+    # diversidade: no maximo 4 por provedor
+    cnt = {}; sel = []
+    for lab in ok:
+        p = lab.split(':')[0]
+        if cnt.get(p, 0) >= 4: continue
+        cnt[p] = cnt.get(p, 0) + 1; sel.append(lab)
+        if len(sel) >= N_PAINEL: break
+    return sel
+
+def _rodar_com_prazo(provs, worker, limite_ts):
+    """Um thread por provedor; espera ate limite_ts. Threads atrasados viram daemon e seus resultados tardios sao descartados."""
+    cancel = threading.Event()
+    ths = [threading.Thread(target=worker, args=(ls, cancel), daemon=True) for ls in provs.values()]
+    for t in ths: t.start()
+    estourou = False
+    for t in ths:
+        while t.is_alive():
+            if time.time() > limite_ts or prazo_atingido():
+                estourou = True; break
+            t.join(timeout=5)
+        if estourou: break
+    if any(t.is_alive() for t in ths):
+        estourou = True
+        cancel.set()
+    return estourou, cancel
+
+def comparar(st, cdir, cand, limite_painel=None):
+    """Comparacao pareada as cegas com limite de tempo proprio. Devolve (resultado, situacao):
+    situacao = 'fechada' | 'prazo_comparacao' | 'interrompida' (job terminou; retomar depois)."""
+    base = vigente_txt(st)
+    pan = jload(cdir / 'painel.json')
+    if not pan:
+        pan = painel(st)
+        if limite_painel: pan = pan[:limite_painel]
+        jsave(cdir / 'painel.json', pan)
+    (cdir / 'aval' / 'cand').mkdir(parents=True, exist_ok=True)
+    (cdir / 'aval' / 'vig').mkdir(parents=True, exist_ok=True)
+    ordem = jload(cdir / 'ordem.json')
+    if not ordem:
+        ordem = {lab: ('cand_primeiro' if i % 2 else 'vig_primeiro') for i, lab in enumerate(pan)}
+        jsave(cdir / 'ordem.json', ordem)
+    inicio = st.setdefault('em_curso', {}).setdefault('comparacao_inicio', time.time())
+    limite_ts = min(inicio + LIMITE_COMPARACAO, JOB_FIM)
+    def tarefa(lab, cancel):
+        seq = [('cand', cand), ('vig', base)] if ordem[lab] == 'cand_primeiro' else [('vig', base), ('cand', cand)]
+        for nome, txt in seq:
+            if cancel.is_set() or prazo_atingido() or time.time() > limite_ts: return
+            try: avaliar_um(lab, txt, cdir / 'aval' / nome / (safe(lab) + '.json'), limite_ts=limite_ts, cancel=cancel)
+            except Exception as e: log(f'erro avaliando {lab} {nome}: {e}')
+    provs = {}
+    for lab in pan:
+        # pula avaliador cujos dois lados ja estao concluidos (retomada)
+        if all((jload(cdir / 'aval' / n / (safe(lab) + '.json')) or {}).get('concluido') for n in ('cand', 'vig')): continue
+        if provedor_bloqueado(lab.split(':')[0]): continue
+        provs.setdefault(lab.split(':')[0], []).append(lab)
+    estourou = False
+    if provs:
+        def worker(ls, cancel):
+            for lab in ls:
+                if cancel.is_set(): return
+                tarefa(lab, cancel)
+        estourou, _ = _rodar_com_prazo(provs, worker, limite_ts)
+    r = resultado_comparacao(cdir)
+    pend = pendentes_comparacao(cdir)
+    if not pend:
+        return r, 'fechada'
+    if prazo_atingido():
+        return r, 'interrompida'
+    if time.time() >= inicio + LIMITE_COMPARACAO:
+        r['encerrada_por_limite_de_tempo'] = True
+        r['ausentes'] = pend
+        jsave(cdir / 'comparacao.json', r)
+        return r, 'prazo_comparacao'
+    # pendentes apenas por cota diaria ou provedor travado: se todos os pendentes estao sem cota, encerra com os pares validos
+    if all(provedor_bloqueado(l.split(':')[0]) for l in pend):
+        r['encerrada_sem_cota'] = True
+        r['ausentes'] = pend
+        jsave(cdir / 'comparacao.json', r)
+        return r, 'prazo_comparacao'
+    if estourou:
+        return r, 'interrompida'
+    # pendentes por falhas transitorias: mais uma passada se ainda houver tempo
+    if time.time() < inicio + LIMITE_COMPARACAO:
+        return r, 'repetir'
+    return r, 'prazo_comparacao'
+
+def pendentes_comparacao(cdir):
+    pan = jload(cdir / 'painel.json', [])
+    out = []
+    for lab in pan:
+        for n in ('cand', 'vig'):
+            s = jload(cdir / 'aval' / n / (safe(lab) + '.json')) or {}
+            if not s.get('concluido'):
+                out.append(lab); break
+    return out
+
+def pm(n): return statistics.mean(n[a]['nota'] for a in A)
+
+def resultado_comparacao(cdir):
+    pan = jload(cdir / 'painel.json', [])
+    C = {}; V = {}
+    inval = {'cand': {}, 'vig': {}}
+    for lab in pan:
+        for nome, D in (('cand', C), ('vig', V)):
+            s = jload(cdir / 'aval' / nome / (safe(lab) + '.json'))
+            if not s: continue
+            extrai_valida(s)
+            if s.get('valido'): D[lab] = s['notas']
+            else: inval[nome][lab] = s.get('falha_conteudo')
+    pares = sorted(set(C) & set(V))
+    r = {'painel': len(pan), 'validos_cand': len(C), 'validos_vig': len(V), 'pares': len(pares),
+         'invalidos_cand': inval['cand'], 'invalidos_vig': inval['vig']}
+    if pares:
+        d = [pm(C[k]) - pm(V[k]) for k in pares]
+        r['media_cand'] = round(statistics.mean(pm(C[k]) for k in pares), 3)
+        r['media_vig'] = round(statistics.mean(pm(V[k]) for k in pares), 3)
+        r['ganho_pareado'] = round(statistics.mean(d), 3)
+        r['mediana_ganho'] = round(statistics.median(d), 3)
+        r['cand_melhor_em'] = sum(1 for x in d if x > 0); r['vig_melhor_em'] = sum(1 for x in d if x < 0)
+        r['por_area'] = {a: [round(statistics.mean(V[k][a]['nota'] for k in pares), 2), round(statistics.mean(C[k][a]['nota'] for k in pares), 2)] for a in A}
+        r['min_cand'] = min(C[k][a]['nota'] for k in pares for a in A); r['min_vig'] = min(V[k][a]['nota'] for k in pares for a in A)
+        r['vence'] = len(pares) >= MIN_PARES and r['ganho_pareado'] > RUIDO
+    else:
+        r['vence'] = False
+    jsave(cdir / 'comparacao.json', r)
+    return r
+
+# ---------------- avaliacao completa de uma versao ----------------
+def rodada_completa(st, versao):
+    rd = st['avaliacoes_completas'].get(versao)
+    if rd: return rd
+    rd = f'completa_{versao}'
+    st['avaliacoes_completas'][versao] = rd; jsave(EST_P, st)
+    return rd
+
+def passo_avaliacao_completa(st, versao, max_seg=3600):
+    """Avalia a versao com todos os capazes. Enquanto a rodada de fundo vive, so usa modelos que ela ja concluiu."""
+    rd = rodada_completa(st, versao)
+    out = AVAL / rd / 'modelos'; out.mkdir(parents=True, exist_ok=True)
+    txt = (ROOT / st["versoes"][versao]).read_text(encoding="utf-8")
+    tsave(AVAL / rd / 'prompt_avaliado.txt', txt)
+    pend = []
+    for lab in CAPAZES:
+        s = jload(out / (safe(lab) + '.json'))
+        if s and s.get('concluido'): continue
+        if modelo_ocupado_pelo_fundo(lab) or provedor_bloqueado(lab.split(':')[0]): continue
+        pend.append(lab)
+    if not pend: return
+    log(f'avaliacao completa {versao}: {len(pend)} modelos disponiveis agora')
+    provs = {}
+    for lab in pend: provs.setdefault(lab.split(':')[0], []).append(lab)
+    t0 = time.time()
+    def worker(ls):
+        for lab in ls:
+            if prazo_atingido() or time.time() - t0 > max_seg: return
+            try: avaliar_um(lab, txt, out / (safe(lab) + '.json'))
+            except Exception as e: log(f'erro avaliacao completa {lab}: {e}')
+    with ThreadPoolExecutor(max_workers=6) as ex:
+        list(ex.map(worker, provs.values()))
+
+def completa_terminada(st, versao):
+    if versao == 'v2': return not bg_vivo()
+    rd = st['avaliacoes_completas'].get(versao)
+    if not rd: return False
+    for lab in CAPAZES:
+        s = jload(AVAL / rd / 'modelos' / (safe(lab) + '.json'))
+        if not (s and s.get('concluido')): return False
+    return True
+
+# ---------------- estatisticas e meta ----------------
+def stats_versao(st, versao):
+    notas = notas_da_versao(st, versao)
+    res = {'n': len(notas), 'por_area': {}, 'fonte': st['avaliacoes_completas'].get(versao, 'comparacao pareada')}
+    todos = []
+    for a in A:
+        v = [x[a]['nota'] for x in notas.values()]
+        f = [x[a]['nota'] for k, x in notas.items() if CA.is_frontier(k.split(':', 1)[1])]
+        todos += v
+        res['por_area'][a] = {'n': len(v), 'media': round(statistics.mean(v), 3) if v else None,
+                              'mediana': statistics.median(v) if v else None, 'minima': min(v) if v else None,
+                              'n_fronteira': len(f), 'media_fronteira': round(statistics.mean(f), 3) if f else None,
+                              'minima_fronteira': min(f) if f else None}
+    res['todas'] = {'media': round(statistics.mean(todos), 3) if todos else None, 'mediana': statistics.median(todos) if todos else None,
+                    'minima': min(todos) if todos else None, 'n': len(todos)}
+    res['fronteira_n'] = sum(1 for k in notas if CA.is_frontier(k.split(':', 1)[1]))
+    res['meta'] = bool(notas) and all(res['por_area'][a]['minima'] >= 9.5 and res['por_area'][a]['media'] >= 9.9 for a in A)
+    return res
+
+# ---------------- melhor versao e relatorio ----------------
+def gravar_docx(txt, destino):
+    import docx
+    from docx.enum.text import WD_ALIGN_PARAGRAPH
+    src = docx.Document(str(ROOT / 'prompt_coleta.docx'))
+    linhas_src = [p.text for p in src.paragraphs]
+    d = docx.Document(str(ROOT / 'prompt_coleta.docx'))
+    body = d.element.body
+    for p in list(d.paragraphs):
+        body.remove(p._element)
+    for line in txt.rstrip('\n').split('\n'):
+        p = d.add_paragraph(line)
+        if line.strip(): p.alignment = WD_ALIGN_PARAGRAPH.JUSTIFY
+    d.save(str(destino))
+
+def participantes(st, versao):
+    rd = st['avaliacoes_completas'].get(versao)
+    parts = []; aus = []
+    cad = json.load(open(AVAL / 'rodada1_v2' / 'modelos_cadastrados.json'))
+    todos = list(dict.fromkeys(LABELS + cad))
+    for lab in todos:
+        inc = incapaz(lab)
+        if inc:
+            aus.append((lab, 'incapaz de ler o prompt inteiro: ' + inc)); continue
+        if lab not in BYM:
+            aus.append((lab, 'fora do cadastro atual do pool (descontinuado ou removido)')); continue
+        s = jload(AVAL / rd / 'modelos' / (safe(lab) + '.json'), {}) if rd else {}
+        s = s or {}
+        if versao == 'v2' and s.get('valido'):
+            parts.append(lab); continue
+        if versao != 'v2':
+            if s.get('valido'): parts.append(lab); continue
+        if s.get('valido'): parts.append(lab); continue
+        last = (s.get('tentativas') or [{}])[-1]
+        motivo = s.get('falha_conteudo') or last.get('classe') or last.get('motivo') or last.get('erro') or last.get('status')
+        if not s: motivo = 'ainda nao chamado' + (' (rodada de fundo em andamento)' if versao == 'v2' and bg_vivo() else '')
+        elif versao != 'v2' and not s.get('concluido'): motivo = motivo or 'em andamento'
+        if versao != 'v2' and not s:
+            if modelo_ocupado_pelo_fundo(lab): motivo = 'aguardando: reservado a rodada de fundo da v2'
+        aus.append((lab, str(motivo)[:160]))
+    # notas pareadas se nao houver completa
+    return parts, aus
+
+def escrever_relatorio(st, final=False):
+    vig = st['vigente']
+    S = stats_versao(st, vig)
+    L = []
+    L.append('# Relatório do ciclo de melhoria do prompt de coleta de estudos\n')
+    L.append(f"Atualizado em {time.strftime('%d/%m/%Y %H:%M')} (horário de Brasília). " + ('Consolidação final.' if final else 'Em andamento; o ciclo segue até a meta ou até o teto de minutos do GitHub.') + '\n')
+    L.append('Meta pedida: nota mínima 9,5 e média 9,9 em cada área. A meta não é informada aos avaliadores.\n')
+    L.append(f"## Versão vigente: {vig}\n")
+    if vig == 'v2':
+        L.append('Nenhuma versão candidata superou a v2 até agora: a melhor versão continua sendo a v2 (prompt enviado anteriormente).\n')
+    else:
+        L.append(f'A versão {vig} superou a anterior em comparação pareada às cegas (ganho acima de 0,17 com pelo menos 12 pares válidos).\n')
+    L.append(f"Arquivos da melhor versão: resultado/melhor_versao.txt e resultado/melhor_versao.docx.\n")
+    L.append(f"Notas da vigente: {S['n']} avaliadores válidos capazes de ler o texto inteiro (fronteira: {S['fronteira_n']}); fonte: {S['fonte']}.\n")
+    L.append('| Área | Descrição | n | média | mediana | mínima | n fronteira | média fronteira | mínima fronteira |')
+    L.append('|---|---|---|---|---|---|---|---|---|')
+    f = lambda x: '-' if x is None else (f'{x:.2f}'.replace('.', ','))
+    for a in A:
+        p = S['por_area'][a]
+        L.append(f"| {a} | {NOMES[a]} | {p['n']} | {f(p['media'])} | {f(p['mediana'])} | {f(p['minima'])} | {p['n_fronteira']} | {f(p['media_fronteira'])} | {f(p['minima_fronteira'])} |")
+    t = S['todas']
+    L.append(f"| Todas | todas as notas | {S['n']} | {f(t['media'])} | {f(t['mediana'])} | {f(t['minima'])} | {S['fronteira_n']} | | |\n")
+    L.append(f"Meta atingida com todos os válidos: {'SIM' if S['meta'] else 'não'}.\n")
+    L.append('## Comparações pareadas às cegas (candidata contra vigente, mesmos avaliadores, ordem alternada)\n')
+    L.append(f'Regra de troca: ganho pareado médio por avaliador acima do ruído medido ({str(RUIDO).replace(".", ",")}), com pelo menos {MIN_PARES} pares válidos nas duas pontas e a mesma regra de validade.\n')
+    L.append('| Ciclo | Estratégia | Gerador | Candidata | Pares | Média vigente | Média candidata | Ganho pareado | Resultado |')
+    L.append('|---|---|---|---|---|---|---|---|---|')
+    for h in st['historico']:
+        c = h.get('comparacao') or {}
+        L.append(f"| {h.get('ciclo')} | {h.get('estrategia')} | {h.get('gerador') or '-'} | {h.get('candidata', '-')} | {c.get('pares', '-')} | {f(c.get('media_vig'))} | {f(c.get('media_cand'))} | {f(c.get('ganho_pareado'))} | {h.get('resultado', '-')} |")
+    L.append('')
+    rej = [h for h in st['historico'] if h.get('problemas')]
+    if rej:
+        L.append('Candidatas rejeitadas na validação:\n')
+        for h in rej: L.append(f"- ciclo {h.get('ciclo')} ({h.get('gerador')}, {h.get('estrategia')}): " + '; '.join(h['problemas'])[:400])
+        L.append('')
+    L.append('Estratégias já tentadas: ' + '; '.join(st['estrategias_anteriores'][-20:]) + '\n')
+    parts, aus = participantes(st, vig)
+    L.append(f'## Participantes da vigente ({len(parts)})\n')
+    L.append(', '.join(parts) + '\n')
+    L.append(f'## Ausentes e motivos ({len(aus)})\n')
+    for lab, m in aus: L.append(f'- {lab}: {m}')
+    L.append('')
+    L.append(f"Modelos no pool atual: {len(LABELS)}. Capazes de ler o prompt inteiro: {len(CAPAZES)}. Incapazes: {len(LABELS) - len(CAPAZES)}.\n")
+    fb = st.get('fundo', {})
+    L.append(f"Rodada de fundo da versão vigente (incorporada a este processo): {fb.get('situacao', 'em andamento')}.\n")
+    gh = st.get('github', {})
+    L.append(f"Minutos do GitHub usados (acumulado, com preparo, arredondado para cima): {gh.get('minutos_usados', 0)} de {int(TETO_MIN)}.\n")
+    if COTAS:
+        L.append('Provedores com cota diária esgotada agora: ' + ', '.join(sorted(p for p in COTAS if provedor_bloqueado(p))) + '\n')
+    if st.get('fim'): L.append(f"Encerramento: {st['fim']}\n")
+    tsave(RES / 'relatorio_final.md', '\n'.join(L))
+
+def gravar_melhor(st):
+    txt = vigente_txt(st)
+    tsave(RES / 'melhor_versao.txt', txt)
+    try: gravar_docx(txt, RES / 'melhor_versao.docx')
+    except Exception as e: log(f'erro docx: {e}')
+
+# ---------------- consolidacao final ----------------
+def consolidar_final(st):
+    try:
+        subprocess.run(['python3', 'reparse_conteudo.py', 'rodada1_v2'], cwd=ROOT, timeout=600, capture_output=True)
+    except Exception as e: log(f'reparse falhou: {e}')
+    try:
+        montar_xlsx_final(st)
+    except Exception as e:
+        log(f'xlsx final falhou: {e}\n{traceback.format_exc()}')
+        try: subprocess.run(['python3', 'montar_avaliacao_xlsx.py'], cwd=ROOT, timeout=600, capture_output=True)
+        except Exception: pass
+    escrever_relatorio(st, final=True)
+    log('consolidacao final concluida')
+
+def montar_xlsx_final(st):
+    from openpyxl import Workbook
+    from openpyxl.styles import Font, PatternFill
+    wb = Workbook()
+    def hdr(ws):
+        for c in ws[1]: c.font = Font(bold=True, color='FFFFFF'); c.fill = PatternFill('solid', fgColor='404040')
+    vig = st['vigente']
+    S = stats_versao(st, vig)
+    ws = wb.active; ws.title = 'Resumo'
+    ws.append([f'Versão vigente: {vig}'])
+    ws.append(['Área', 'Descrição', 'n', 'média', 'mediana', 'mínima', 'n fronteira', 'média fronteira', 'mínima fronteira'])
+    hdr_row = ws.max_row
+    for c in ws[hdr_row]: c.font = Font(bold=True, color='FFFFFF'); c.fill = PatternFill('solid', fgColor='404040')
+    for a in A:
+        p = S['por_area'][a]
+        ws.append([a, NOMES[a], p['n'], p['media'], p['mediana'], p['minima'], p['n_fronteira'], p['media_fronteira'], p['minima_fronteira']])
+    t = S['todas']
+    ws.append(['Todas', 'todas as notas', S['n'], t['media'], t['mediana'], t['minima'], S['fronteira_n']])
+    ws.append([]); ws.append(['Meta pedida', 'mínima 9,5 e média 9,9 em cada área']); ws.append(['Meta atingida', 'sim' if S['meta'] else 'não'])
+    ws.append(['Fonte das notas', S['fonte']])
+    ws.column_dimensions['A'].width = 12; ws.column_dimensions['B'].width = 44
+    notas = notas_da_versao(st, vig)
+    ws = wb.create_sheet('Notas por modelo')
+    ws.append(['modelo', 'fronteira'] + A + ['média']); hdr(ws)
+    for k in sorted(notas):
+        ws.append([k, 'sim' if CA.is_frontier(k.split(':', 1)[1]) else 'não'] + [notas[k][a]['nota'] for a in A] + [round(pm(notas[k]), 2)])
+    ws.column_dimensions['A'].width = 55
+    ws = wb.create_sheet('Comparações pareadas')
+    ws.append(['ciclo', 'estratégia', 'gerador', 'candidata', 'pares', 'média vigente', 'média candidata', 'ganho pareado', 'resultado']); hdr(ws)
+    for h in st['historico']:
+        c = h.get('comparacao') or {}
+        ws.append([h.get('ciclo'), h.get('estrategia'), h.get('gerador'), h.get('candidata'), c.get('pares'), c.get('media_vig'), c.get('media_cand'), c.get('ganho_pareado'), h.get('resultado')])
+    for col in 'ABCDI': ws.column_dimensions[col].width = 30
+    ws = wb.create_sheet('Participantes e ausentes')
+    ws.append(['modelo', 'situação', 'motivo']); hdr(ws)
+    parts, aus = participantes(st, vig)
+    for k in parts: ws.append([k, 'participou', ''])
+    for k, m in aus: ws.append([k, 'ausente', m])
+    ws.column_dimensions['A'].width = 55; ws.column_dimensions['C'].width = 90
+    ws = wb.create_sheet('Incapazes')
+    ws.append(['modelo', 'motivo']); hdr(ws)
+    for lab in LABELS:
+        if incapaz(lab): ws.append([lab, incapaz(lab)])
+    ws.column_dimensions['A'].width = 60; ws.column_dimensions['B'].width = 90
+    wb.save(str(RES / 'avaliacao_por_area.xlsx'))
+
+# ---------------- rodada de fundo incorporada (avaliadores pendentes da versao vigente) ----------------
+MAX_RODADAS_FUNDO_POR_DIA = int(os.environ.get('CICLO_RODADAS_FUNDO_DIA') or 2)
+
+def _dia_utc():
+    return datetime.datetime.now(datetime.timezone.utc).strftime('%Y-%m-%d')
+
+def fundo_dir(st, versao):
+    rd = st['avaliacoes_completas'].get(versao) or rodada_completa(st, versao)
+    out = AVAL / rd / 'modelos'; out.mkdir(parents=True, exist_ok=True)
+    return out
+
+def fundo_situacao_modelo(s, dia):
+    """'ok' se ja tem nota valida; 'esgotado' se ja foi tentado hoje o numero maximo de rodadas; senao 'pendente'."""
+    if s and s.get('valido'): return 'ok'
+    f = (s or {}).get('fundo') or {}
+    if f.get('dia') == dia and f.get('rodadas', 0) >= MAX_RODADAS_FUNDO_POR_DIA: return 'esgotado'
+    return 'pendente'
+
+def fundo_pendentes(st, versao, so_disponiveis=True):
+    out = fundo_dir(st, versao); dia = _dia_utc(); pend = []
+    for lab in CAPAZES:
+        s = jload(out / (safe(lab) + '.json'))
+        if fundo_situacao_modelo(s, dia) != 'pendente': continue
+        if so_disponiveis and provedor_bloqueado(lab.split(':')[0]): continue
+        pend.append(lab)
+    return pend
+
+def avaliar_fundo_um(lab, texto, destino):
+    """Tenta obter nota valida; mantem notas validas existentes; nunca marca como nota uma falha."""
+    destino = Path(destino)
+    s = jload(destino) or {}
+    if s.get('valido'): return s
+    s.setdefault('label', lab); s.setdefault('tentativas', [])
+    dia = _dia_utc()
+    prompt = AR.RUBRICA + texto
+    for att in range(3):
+        if prazo_atingido(): break
+        t, err = chamar(lab, prompt, 12000, tentativas=2, espera_cota=False)
+        if t:
+            s['tentativas'].append({'t': time.strftime('%d/%m %H:%M:%S'), 'texto': t, 'status': 'recebida'})
+            if extrai_valida(s): break
+            prompt = AR.RUBRICA + texto + "\n\n(Responda apenas com o objeto JSON completo, com as 10 areas A1 a A10, e escreva em cada campo defeito o principal defeito concreto daquela area, ou nenhum relevante. Nao copie o modelo de formato.)"
+        else:
+            s['tentativas'].append({'t': time.strftime('%d/%m %H:%M:%S'), 'status': 'erro', 'erro': err, 'classe': AR.classify(err)})
+            if err.startswith(('descontinuado', 'contexto', 'cota diaria esgotada')) or err == 'prazo': break
+    f = s.get('fundo') or {}
+    if f.get('dia') != dia: f = {'dia': dia, 'rodadas': 0}
+    if not prazo_atingido(): f['rodadas'] = f.get('rodadas', 0) + 1
+    s['fundo'] = f
+    jsave(destino, s)
+    return s
+
+def passo_fundo(st, max_seg=None):
+    versao = st['vigente']
+    out = fundo_dir(st, versao)
+    txt = (ROOT / st['versoes'][versao]).read_text(encoding='utf-8')
+    pend = fundo_pendentes(st, versao)
+    fst = st.setdefault('fundo', {})
+    if not pend:
+        fst['situacao'] = 'sem avaliadores pendentes disponiveis agora' if fundo_pendentes(st, versao, False) else 'todos os capazes tentados hoje ou com nota valida'
+        return 0
+    max_seg = FATIA_FUNDO if max_seg is None else max_seg
+    log(f'rodada de fundo {versao}: {len(pend)} avaliadores pendentes disponiveis')
+    provs = {}
+    for lab in pend: provs.setdefault(lab.split(':')[0], []).append(lab)
+    t0 = time.time(); limite = min(t0 + max_seg, JOB_FIM)
+    def worker(ls, cancel):
+        for lab in ls:
+            if cancel.is_set() or prazo_atingido() or time.time() > limite: return
+            try: avaliar_fundo_um(lab, txt, out / (safe(lab) + '.json'))
+            except Exception as e: log(f'erro rodada de fundo {lab}: {e}')
+    _rodar_com_prazo(provs, worker, limite)
+    fst['situacao'] = f'em andamento; ultima fatia em {now_s()}'
+    fst['ultimo_dia'] = _dia_utc()
+    return len(pend)
+
+def completa_terminada(st, versao):
+    out = fundo_dir(st, versao)
+    for lab in CAPAZES:
+        s = jload(out / (safe(lab) + '.json'))
+        if not (s and (s.get('valido') or s.get('concluido') or s.get('tentativas'))): return False
+    return True
+
+# ---------------- disponibilidade ----------------
+def geradores_disponiveis():
+    return [g for g in GERADORES if not provedor_bloqueado(g.split(':')[0])]
+
+def trabalho_disponivel(st):
+    """Ha algo util a fazer agora com provedores que ainda tem cota?"""
+    ec = st.get('em_curso')
+    if ec and ec.get('fase') == 'comparando':
+        cdir = ROOT / ec['dir']
+        if any(not provedor_bloqueado(l.split(':')[0]) for l in pendentes_comparacao(cdir)): return True
+    elif geradores_disponiveis():
+        return True
+    if fundo_pendentes(st, st['vigente']): return True
+    return False
+
+# ---------------- git: commits periodicos ----------------
+_ULT_COMMIT = [time.time()]
+def git_commit(msg, push=True):
+    if not GIT_COMMIT: return
+    try:
+        subprocess.run(['git', 'add', '-A'], cwd=ROOT, capture_output=True, timeout=120)
+        r = subprocess.run(['git', 'commit', '-q', '-m', msg], cwd=ROOT, capture_output=True, timeout=120)
+        if push:
+            for _ in range(3):
+                p = subprocess.run(['git', 'push', '-q', 'origin', 'HEAD'], cwd=ROOT, capture_output=True, timeout=180)
+                if p.returncode == 0: break
+                subprocess.run(['git', 'pull', '-q', '--rebase', 'origin', os.environ.get('GITHUB_REF_NAME', 'main')], cwd=ROOT, capture_output=True, timeout=180)
+        _ULT_COMMIT[0] = time.time()
+    except Exception as e:
+        log(f'git: {e}')
+
+def commit_periodico(st):
+    if GIT_COMMIT and time.time() - _ULT_COMMIT[0] >= COMMIT_SEG:
+        registrar_minutos(st); jsave(EST_P, st)
+        git_commit(f'estado do ciclo {st.get("ciclo")} ({now_s()})')
+
+def vigia_commit(st_ref):
+    while not PARAR.get('fim_processo'):
+        time.sleep(30)
+        try:
+            st = st_ref[0]
+            if st is not None: commit_periodico(st)
+        except Exception:
+            pass
+
+# ---------------- sinais ----------------
+import signal
+def _sinal(sig, frm):
+    PARAR['motivo'] = f'interrompido por sinal {sig}'
+signal.signal(signal.SIGTERM, _sinal)
+signal.signal(signal.SIGINT, _sinal)
+
+def motivo_parada(st):
+    if PARAR['motivo']: return PARAR['motivo']
+    if minutos_totais(st) >= TETO_MIN - MARGEM_MIN: return 'teto'
+    if time.time() >= JOB_FIM: return 'fim do tempo deste job'
+    return None
+
+# ---------------- ciclo ----------------
+def proximo_numero(st):
+    # no estado local, 'ciclo' e o numero do ciclo em andamento (ainda fora do historico)
+    feitos = max([h.get('ciclo', 0) for h in st['historico']] or [0])
+    c = st.get('ciclo', 0)
+    return c if c > feitos else feitos + 1
+
+def main():
+    import fcntl
+    lock = open(CICLO / 'ciclo.lock', 'w')
+    try: fcntl.flock(lock, fcntl.LOCK_EX | fcntl.LOCK_NB)
+    except Exception:
+        print('ciclo ja em execucao'); return
+    st = estado()
+    gh = st.setdefault('github', {})
+    if gh.get('encerrado'):
+        log(f'ja encerrado: {gh["encerrado"]}; nada a fazer'); print('encerrado:', gh['encerrado']); return
+    fechar_job_anterior(st)
+    if minutos_totais(st) >= TETO_MIN - MARGEM_MIN:
+        gh['encerrado'] = f'teto de {int(TETO_MIN)} minutos atingido em {now_s()}'
+        registrar_minutos(st); jsave(EST_P, st); consolidar_final(st)
+        log(gh['encerrado']); return
+    cotas_dos_registros()
+    log(f'inicio/retomada; vigente {st["vigente"]}; pool {len(LABELS)}; capazes {len(CAPAZES)}; minutos usados {minutos_totais(st)}; cotas esgotadas {sorted(p for p in COTAS if provedor_bloqueado(p))}')
+    st_ref = [st]
+    threading.Thread(target=vigia_commit, args=(st_ref,), daemon=True).start()
+    gravar_melhor(st); escrever_relatorio(st)
+    limite_teste = int(os.environ.get('CICLO_PAINEL_TESTE', '0') or 0)
+    motivo_saida = None
+    erros_seguidos = 0
+    while True:
+        m = motivo_parada(st)
+        if m: motivo_saida = m; break
+        try:
+            vig = st['vigente']
+            S = stats_versao(st, vig)
+            if S['meta'] and completa_terminada(st, vig):
+                gh['encerrado'] = f'meta atingida em {now_s()}'; motivo_saida = 'meta'; break
+            ec = st.get('em_curso')
+            if not ec:
+                if not geradores_disponiveis() and not fundo_pendentes(st, vig):
+                    motivo_saida = 'cotas'; break
+                if not geradores_disponiveis():
+                    passo_fundo(st, max_seg=FATIA_FUNDO)
+                    registrar_minutos(st); jsave(EST_P, st)
+                    if not fundo_pendentes(st, vig): motivo_saida = 'cotas'; break
+                    continue
+                n = proximo_numero(st); st['ciclo'] = n
+                cdir = CICLO / f'ciclo_{n:03d}'; cdir.mkdir(exist_ok=True)
+                ec = {'ciclo': n, 'dir': str(cdir.relative_to(ROOT)), 'fase': 'gerando', 'vigente_antes': vig, 'inicio': now_s()}
+                st['em_curso'] = ec; jsave(EST_P, st)
+            n = ec['ciclo']; cdir = ROOT / ec['dir']
+            if ec['fase'] == 'gerando':
+                g = gerar(st, cdir)
+                if not g.get('cand') and not g.get('gerador'):
+                    log(f'ciclo {n}: nenhum gerador disponivel agora')
+                    st.pop('em_curso', None); st['ciclo'] = n - 1
+                    jsave(EST_P, st)
+                    passo_fundo(st)
+                    if not trabalho_disponivel(st): motivo_saida = 'cotas'; break
+                    continue
+                ec['g'] = {k: g.get(k) for k in ('gerador', 'estrategia', 'estrategia_desc', 'rejeitadas', 'resposta') if k != 'resposta'}
+                if g.get('cand'):
+                    tsave(cdir / 'candidata.txt', g['cand']); ec['fase'] = 'comparando'
+                else:
+                    ec['fase'] = 'rejeitada'
+                jsave(EST_P, st)
+            h = {'ciclo': n, 'inicio': ec['inicio'], 'vigente_antes': ec['vigente_antes'], 'dir': ec['dir'],
+                 'gerador': ec['g'].get('gerador'), 'estrategia': ec['g']['estrategia']}
+            if ec['fase'] == 'comparando':
+                cand = (cdir / 'candidata.txt').read_text(encoding='utf-8')
+                nome = f"c{n:03d}_{ec['g']['estrategia']}"
+                h['candidata'] = nome
+                tsave(ROOT / 'versoes' / f'cand_{nome}.txt', cand)
+                while True:
+                    r, sit = comparar(st, cdir, cand, limite_painel=limite_teste or None)
+                    if sit != 'repetir': break
+                if sit == 'interrompida':
+                    registrar_minutos(st); jsave(EST_P, st)
+                    motivo_saida = motivo_parada(st) or 'interrompida'
+                    break
+                h['comparacao'] = r
+                if ec['g'].get('rejeitadas'): h['rejeitadas_antes'] = ec['g']['rejeitadas']
+                if r.get('vence'):
+                    novo = f"v{n:03d}_{ec['g']['estrategia']}"
+                    tsave(ROOT / 'versoes' / f'prompt_{novo}.txt', cand)
+                    st['versoes'][novo] = f'versoes/prompt_{novo}.txt'
+                    st['vigente'] = novo; h['promovida'] = novo
+                    h['resultado'] = 'candidata venceu e virou vigente'
+                    rodada_completa(st, novo)
+                    log(f'ciclo {n}: candidata venceu (ganho {r.get("ganho_pareado")}); nova vigente {novo}')
+                else:
+                    extra = ' (pares insuficientes)' if r.get('pares', 0) < MIN_PARES else ''
+                    if r.get('encerrada_por_limite_de_tempo'): extra += ' (encerrada pelo limite de tempo da comparacao)'
+                    if r.get('encerrada_sem_cota'): extra += ' (encerrada com os pares validos; pendentes sem cota)'
+                    h['resultado'] = 'vigente mantida' + extra
+                    log(f"ciclo {n}: vigente mantida; ganho {r.get('ganho_pareado')} pares {r.get('pares')}")
+            else:
+                rej = ec['g'].get('rejeitadas') or []
+                h['problemas'] = [f"{x['gerador']}: " + '; '.join(x['problemas']) for x in rej] or ['candidata rejeitada']
+                h['resultado'] = 'candidata rejeitada na validação'; h['candidata'] = 'rejeitada'
+                log(f"ciclo {n}: candidata rejeitada")
+            marca = f"ciclo {n}: {ec['g']['estrategia']} por {ec['g'].get('gerador')}"
+            if marca not in st['estrategias_anteriores']: st['estrategias_anteriores'].append(marca)
+            h['fim'] = now_s()
+            st['historico'].append(h)
+            st['est_idx'] = (st.get('est_idx', 0) + 1) % len(ESTRATEGIAS)
+            st.pop('em_curso', None)
+            registrar_minutos(st); jsave(EST_P, st)
+            # rodada de fundo incorporada: uma fatia depois de cada ciclo
+            passo_fundo(st)
+            registrar_minutos(st); jsave(EST_P, st)
+            gravar_melhor(st); escrever_relatorio(st)
+            commit_periodico(st)
+            erros_seguidos = 0
+            if os.environ.get('CICLO_UM_SO'): motivo_saida = 'um ciclo (teste)'; break
+            if not trabalho_disponivel(st):
+                motivo_saida = 'cotas'; break
+        except Exception as e:
+            erros_seguidos += 1
+            log(f'erro no ciclo: {e}\n{traceback.format_exc()}')
+            if erros_seguidos >= 3: motivo_saida = 'erros repetidos'; break
+            time.sleep(30)
+    # ---------- saida ----------
+    if motivo_saida == 'teto' or (motivo_saida and minutos_totais(st) >= TETO_MIN - MARGEM_MIN and not gh.get('encerrado')):
+        gh['encerrado'] = f'teto de {int(TETO_MIN)} minutos atingido em {now_s()}'
+    st['ultima_saida'] = {'motivo': gh.get('encerrado') or motivo_saida, 'quando': now_s()}
+    registrar_minutos(st); jsave(EST_P, st)
+    if gh.get('encerrado'):
+        consolidar_final(st)
+    else:
+        try: montar_xlsx_final(st)
+        except Exception as e: log(f'xlsx: {e}')
+        gravar_melhor(st); escrever_relatorio(st)
+    registrar_minutos(st); jsave(EST_P, st)
+    PARAR['fim_processo'] = True
+    log(f'fim do job: {st["ultima_saida"]["motivo"]}; minutos usados {minutos_totais(st)}')
+
+def guarda():
+    """Saida rapida para execucoes agendadas depois do encerramento. Codigo 0 = encerrado (nao rodar)."""
+    st = jload(EST_P, {}) or {}
+    gh = st.get('github', {})
+    if gh.get('encerrado'):
+        print('encerrado:', gh['encerrado']); return 0
+    usados = gh.get('minutos_fechados', 0) + (gh.get('minutos_job_parcial', 0) if gh.get('job_aberto') else 0)
+    if usados >= TETO_MIN - MARGEM_MIN:
+        print(f'teto de minutos alcancado ({usados})'); return 0
+    print(f'seguir; minutos usados {usados}')
+    return 1
+
+if __name__ == '__main__':
+    if '--relatorio' in sys.argv:
+        st = estado(); escrever_relatorio(st)
+    elif '--consolidar' in sys.argv:
+        st = estado(); consolidar_final(st)
+    elif '--guarda' in sys.argv:
+        sys.exit(guarda())
+    else:
+        main()

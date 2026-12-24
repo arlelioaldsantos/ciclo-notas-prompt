@@ -1,0 +1,135 @@
+name: ciclo-notas-prompt
+
+on:
+  workflow_dispatch:
+    inputs:
+      max_minutos:
+        description: "Duracao maxima deste job em minutos (ate 320)"
+        required: false
+        default: "320"
+  schedule:
+    # UTC. 01:23 UTC = 22:23 Brasilia: depois do reinicio das cotas diarias de 00:00 UTC (21:00 Brasilia).
+    # 09:23 UTC = 06:23 Brasilia: depois do reinicio das cotas do Gemini (meia-noite no Pacifico = 08:00 UTC).
+    - cron: "23 1 * * *"
+    - cron: "23 9 * * *"
+
+concurrency:
+  group: ciclo-notas-prompt
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  ciclo:
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    env:
+      TZ: America/Sao_Paulo
+      CICLO_GIT_COMMIT: "1"
+    steps:
+      - name: Inicio do job (contagem de minutos)
+        run: echo "CICLO_JOB_START=$(date +%s)" >> "$GITHUB_ENV"
+
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.repository.default_branch }}
+          fetch-depth: 0
+
+      - name: Guarda (sai em segundos se ja encerrou ou atingiu o teto)
+        id: guarda
+        run: |
+          if python3 ciclo_melhoria.py --guarda; then
+            echo "rodar=nao" >> "$GITHUB_OUTPUT"
+          else
+            echo "rodar=sim" >> "$GITHUB_OUTPUT"
+          fi
+
+      - uses: actions/setup-python@v5
+        if: steps.guarda.outputs.rodar == 'sim'
+        with:
+          python-version: "3.12"
+
+      - name: Dependencias
+        if: steps.guarda.outputs.rodar == 'sim'
+        run: pip install --disable-pip-version-check -q -r requirements.txt
+
+      - name: Rodar o ciclo (somente IAs gratuitas)
+        if: steps.guarda.outputs.rodar == 'sim'
+        env:
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+          MISTRAL_API_KEY: ${{ secrets.MISTRAL_API_KEY }}
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          NVIDIA_API_KEY: ${{ secrets.NVIDIA_API_KEY }}
+          ZAI_API_KEY: ${{ secrets.ZAI_API_KEY }}
+          COHERE_API_KEY: ${{ secrets.COHERE_API_KEY }}
+          REQUESTY_API_KEY: ${{ secrets.REQUESTY_API_KEY }}
+          MEGANOVA_API_KEY: ${{ secrets.MEGANOVA_API_KEY }}
+          SYNAP_API_KEY: ${{ secrets.SYNAP_API_KEY }}
+          TOKENHARBOR_API_KEY: ${{ secrets.TOKENHARBOR_API_KEY }}
+          BAZAARLINK_API_KEY: ${{ secrets.BAZAARLINK_API_KEY }}
+          KIOSAPI_API_KEY: ${{ secrets.KIOSAPI_API_KEY }}
+          UNOROUTER_API_KEY: ${{ secrets.UNOROUTER_API_KEY }}
+          ORCAROUTER_API_KEY: ${{ secrets.ORCAROUTER_API_KEY }}
+          LLMKIWI_API_KEY: ${{ secrets.LLMKIWI_API_KEY }}
+          CHEAPLLM_API_KEY: ${{ secrets.CHEAPLLM_API_KEY }}
+          AETHERCOMPUTEE_API_KEY: ${{ secrets.AETHERCOMPUTEE_API_KEY }}
+          VAAYA_API_KEY: ${{ secrets.VAAYA_API_KEY }}
+          INFERAFT_API_KEY: ${{ secrets.INFERAFT_API_KEY }}
+          TYPHOON_API_KEY: ${{ secrets.TYPHOON_API_KEY }}
+          SEALION_API_KEY: ${{ secrets.SEALION_API_KEY }}
+          PLUGSKY_API_KEY: ${{ secrets.PLUGSKY_API_KEY }}
+          REGOLO_API_KEY: ${{ secrets.REGOLO_API_KEY }}
+          CICLO_JOB_MAX_MIN: ${{ github.event.inputs.max_minutos || '320' }}
+        run: |
+          for v in GROQ_API_KEY GEMINI_API_KEY OPENROUTER_API_KEY MISTRAL_API_KEY CLOUDFLARE_API_TOKEN CLOUDFLARE_ACCOUNT_ID NVIDIA_API_KEY ZAI_API_KEY COHERE_API_KEY REQUESTY_API_KEY MEGANOVA_API_KEY SYNAP_API_KEY TOKENHARBOR_API_KEY BAZAARLINK_API_KEY KIOSAPI_API_KEY UNOROUTER_API_KEY ORCAROUTER_API_KEY LLMKIWI_API_KEY CHEAPLLM_API_KEY AETHERCOMPUTEE_API_KEY VAAYA_API_KEY INFERAFT_API_KEY TYPHOON_API_KEY SEALION_API_KEY PLUGSKY_API_KEY REGOLO_API_KEY; do
+            val="${!v}"
+            if [ -n "$val" ]; then echo "::add-mask::$val"; fi
+          done
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          python3 ciclo_melhoria.py
+
+      - name: Salvar estado e resultados
+        if: always() && steps.guarda.outputs.rodar == 'sim'
+        env:
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+          MISTRAL_API_KEY: ${{ secrets.MISTRAL_API_KEY }}
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          NVIDIA_API_KEY: ${{ secrets.NVIDIA_API_KEY }}
+          ZAI_API_KEY: ${{ secrets.ZAI_API_KEY }}
+          COHERE_API_KEY: ${{ secrets.COHERE_API_KEY }}
+          REQUESTY_API_KEY: ${{ secrets.REQUESTY_API_KEY }}
+          MEGANOVA_API_KEY: ${{ secrets.MEGANOVA_API_KEY }}
+          SYNAP_API_KEY: ${{ secrets.SYNAP_API_KEY }}
+          TOKENHARBOR_API_KEY: ${{ secrets.TOKENHARBOR_API_KEY }}
+          BAZAARLINK_API_KEY: ${{ secrets.BAZAARLINK_API_KEY }}
+          KIOSAPI_API_KEY: ${{ secrets.KIOSAPI_API_KEY }}
+          UNOROUTER_API_KEY: ${{ secrets.UNOROUTER_API_KEY }}
+          ORCAROUTER_API_KEY: ${{ secrets.ORCAROUTER_API_KEY }}
+          LLMKIWI_API_KEY: ${{ secrets.LLMKIWI_API_KEY }}
+          CHEAPLLM_API_KEY: ${{ secrets.CHEAPLLM_API_KEY }}
+          AETHERCOMPUTEE_API_KEY: ${{ secrets.AETHERCOMPUTEE_API_KEY }}
+          VAAYA_API_KEY: ${{ secrets.VAAYA_API_KEY }}
+          INFERAFT_API_KEY: ${{ secrets.INFERAFT_API_KEY }}
+          TYPHOON_API_KEY: ${{ secrets.TYPHOON_API_KEY }}
+          SEALION_API_KEY: ${{ secrets.SEALION_API_KEY }}
+          PLUGSKY_API_KEY: ${{ secrets.PLUGSKY_API_KEY }}
+          REGOLO_API_KEY: ${{ secrets.REGOLO_API_KEY }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          python3 verificar_sem_chaves.py || { echo "verificacao de chaves falhou; nada sera enviado"; exit 1; }
+          git add -A
+          git diff --cached --quiet || git commit -q -m "estado do ciclo ao fim do job ${GITHUB_RUN_ID}"
+          for i in 1 2 3; do
+            git pull -q --rebase origin "${GITHUB_REF_NAME}" || true
+            git push -q origin "HEAD:${GITHUB_REF_NAME}" && break
+            sleep 10
+          done

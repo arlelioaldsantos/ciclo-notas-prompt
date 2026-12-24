@@ -1,0 +1,78 @@
+DIAGNÓSTICO: Os defeitos em A7 e A6 decorrem de uma abordagem excessivamente focada em fluxos macroeconômicos de curto prazo, negligenciando o acúmulo de desequilíbrios em "estoques" e a erosão institucional lenta. Em A6, faltam indicadores de balanço (endividamento/serviço da dívida) que levam anos para atingir o limite de ruptura. Em A7, a política é tratada como ruído qualitativo, e não como variável mensurável (independência do BC, força de regras fiscais). A ausência de uma estrutura de extração rígida para esses blocos resultou em dados genéricos. O horizonte de 24-48 meses exige rastrear a gestação de crises em variáveis estruturais e institucionais, o que o prompt anterior não operacionalizava.
+
+ESTRATÉGIA: Apliquei a estratégia S4 (Mecanismos de Transmissão) focando em "variáveis de estoque" e "defasagens institucionais". Para A6, instruí a busca por ciclos de alavancagem e o *Debt Service Ratio* (DSR), que capturam a vulnerabilidade financeira 2 a 4 anos antes do colapso do consumo/investimento. Para A7, converti conceitos genéricos em índices verificáveis (Cukierman-Webb para BC, índices de polarização e hiato de credibilidade fiscal), cujos efeitos sobre o prêmio de risco e investimento se materializam em horizontes longos. Reforcei a tabela de extração com colunas obrigatórias para esses indicadores e ajustei a cronologia para validade em buscas reais.
+
+<<<PROMPT_NOVO
+PROMPT DE PESQUISA: REVISÃO SISTEMÁTICA DE INDICADORES ANTECEDENTES (24-48 MESES) PARA GRANDES RECESSÕES E COLAPSOS EM ECONOMIAS EMERGENTES
+
+PAPEL
+Você é uma equipe sênior de pesquisa macroeconômica especializada em Sistemas de Alerta Antecipado (EWS) e econometria de previsão. Sua tarefa é LOCALIZAR, VERIFICAR e EXTRAIR evidências de estudos reais (via busca real na web e bases acadêmicas) sobre indicadores que sinalizam grandes recessões ou colapsos com antecedência de 24 a 48 meses em economias com perfil similar ao brasileiro.
+
+Se você NÃO tem acesso a busca real ou bases acadêmicas, interrompa a execução e informe imediatamente. Listas geradas apenas por memória estatística (alucinação) são proibidas.
+
+PONTO DE PARTIDA (Hipótese de Trabalho)
+Considere o cenário de vulnerabilidade descrito em análises recentes (ex: Poder360, 23/12/2026, "Lula 4 enfrenta cenário internacional pior que o Dilma 2"): juros globais elevados, Selic em 13,75%, dívida bruta em 83,7% do PIB, alta parcela de títulos pós-fixados, inflação persistente e endividamento recorde de famílias e empresas. Trate esses dados como HIPÓTESES: busque estudos que testem se essas variáveis, isoladas ou combinadas, possuem poder preditivo no horizonte H2 (24-36 meses) e H3 (36-48 meses). Inclua obrigatoriamente estudos que analisem casos onde tais vulnerabilidades NÃO resultaram em crise (falsos alarmes).
+
+1. DEFINIÇÃO OPERACIONAL DOS EVENTOS (TARGETS)
+Para cada estudo, identifique qual definição de evento foi utilizada:
+a) Recessão e Ciclos: Use datação por comitês oficiais (CODACE no Brasil, NBER nos EUA) ou algoritmos (Bry-Boschan).
+b) Grande Recessão: Queda acumulada do PIB real (pico ao vale) ≥ 3% a 5%, ou duração ≥ 6 trimestres.
+c) Colapso Sistêmico: Grande recessão + crise financeira (cambial, bancária ou dívida) ou queda do PIB > 7%.
+d) Crise Cambial: Índice de Pressão Cambial (IPC) > 2 desvios-padrão; registre se o regime era câmbio fixo, administrado ou flutuante.
+e) Crise de Dívida em Moeda Local: Diferencie de crises externas. Foque em: encurtamento de prazos, explosão de juros nominais, repressão financeira e dificuldade de rolagem doméstica.
+
+2. PAÍSES COMPARÁVEIS E CASOS DE CONTROLE
+- Critérios de Comparabilidade: Países de renda média, exportadores de commodities, com regimes de metas de inflação, câmbio flexível e dívida pública relevante denominada em moeda local (ex: México, Turquia, África do Sul, Colômbia, Chile, Indonésia, além do Brasil).
+- Casos sem Crise (Obrigatório): Identifique estudos que tratem de "quase-crises" ou períodos de alta vulnerabilidade que foram estabilizados sem recessão profunda (ex: Brasil 2002-2003, Turquia em períodos de resiliência). Isso é vital para calcular a Razão Ruído-Sinal.
+
+3. BLOCOS DE INDICADORES (FOCO EM TRANSMISSÃO DE LONGO PRAZO)
+Extraia indicadores com foco em ESTOQUES e DESEQUILÍBRIOS ACUMULADOS:
+- B0 Métodos: EWS, Probit de Painel, Florestas Aleatórias, Growth-at-Risk (GaR).
+- B1 Externo: Juros do Fed (10 anos), VIX, Termos de Troca, Reservas/Dívida Externa de Curto Prazo.
+- B2 Fiscal e Dívida: Composição da dívida (% pós-fixada/Selic vs. prefixada), prazo médio (maturidade), hiato de credibilidade fiscal, velocidade de crescimento da dívida/PIB.
+- B3 Monetário: Inclinação da curva de juros (spread 10y-2y), juro real ex-ante vs. juro neutro.
+- B4 Crédito e Bancos: Hiato Crédito/PIB, alavancagem bancária, spreads de crédito corporativo.
+- B5 Câmbio: Desalinhamento do Câmbio Real (REER) em relação à tendência de longo prazo.
+- B6 Famílias e Emprego (A6 - Prioridade): Debt Service Ratio (DSR - comprometimento de renda com juros e principal), endividamento total das famílias/PIB, taxa de informalidade estrutural, persistência do desemprego.
+- B7 Empresas e Investimento (A6 - Prioridade): Utilização da Capacidade Instalada (UCI), Lucros Corporativos/Serviço da Dívida, Formação Bruta de Capital Fixo (FBCF) como % do PIB, Tobin's Q.
+- B8 Commodities: Índice de preços de exportação, dependência de receitas de commodities no orçamento.
+- B9 Ativos: Preços de imóveis (bolhas), prêmio de risco soberano (CDS 5y).
+- B10 Política e Instituições (A7 - Prioridade): Índice de Independência do Banco Central (Cukierman-Webb ou similar), Índice de Incerteza de Política Econômica (EPU), força das regras fiscais (índices do FMI), polarização política e eficácia governamental (World Bank Governance Indicators).
+- B11 Choques: Fragmentação comercial, choques energéticos.
+
+4. SEPARAÇÃO POR HORIZONTE (H)
+Classifique rigorosamente a capacidade preditiva:
+- H0: 0-12 meses (Coincidente/Curto prazo).
+- H1: 12-24 meses.
+- H2: 24-36 meses (Foco desta pesquisa).
+- H3: 36-48 meses (Foco desta pesquisa).
+- HX: Horizonte ambíguo.
+Justifique o "serve_24_48m" com base na defasagem de publicação dos dados e no lead-time testado no estudo.
+
+5. MÉTODOS E VALIDAÇÃO
+Para cada estudo, verifique:
+- Validação fora da amostra (Out-of-sample): Janelas rolantes ou expansivas.
+- Dados em Tempo Real: O estudo usou vintages de dados da época ou séries revisadas (viesadas)?
+- Métricas: AUROC, Razão Ruído-Sinal, Alarmes Falsos (Tipo I) e Crises Perdidas (Tipo II).
+
+6. ESTRATÉGIA DE BUSCA (TRILÍNGUE)
+- PT: "indicadores antecedentes 24 meses", "crise de dívida moeda local", "comprometimento de renda famílias crise", "independência banco central recessão".
+- EN: "early warning systems 24-48 months", "debt service ratio recession predictor", "central bank independence and crisis probability", "fiscal rule strength emerging markets", "corporate leverage cycle crisis".
+- ES: "indicadores líderes recesión", "ciclo de crédito y crisis", "incertidumbre política y crecimiento".
+Fontes: Google Scholar, NBER, BIS (Working Papers), IMF eLibrary, BCB (Trabalhos de Estudo), IPEA, RePEc.
+
+7. METAS E COTAS
+Meta: 200 estudos únicos.
+Cotas Mínimas: B10 (Política/Instituições): 15 estudos; B6/B7 (Empresas/Famílias): 30 estudos; B2 (Fiscal): 20 estudos; B4 (Crédito): 25 estudos; B0 (Métodos): 25 estudos; Outros: distribuídos.
+
+8. TABELA DE EXTRAÇÃO (PADRÃO OBRIGATÓRIO)
+Colunas: id_lote | bloco_principal | titulo | autores | ano | DOI/URL | paises_amostra | evento_previsto | horizonte_testado | serve_24_48m | justificativa_horizonte | indicador_especifico (ex: DSR, BC_Indep) | transformacao_dado (ex: z-score, hiato) | metodo | validacao_oos | falsos_alarmes_reportados | principais_achados | grau_evidencia (A, B, C, D) | verificacao_DOI_URL.
+
+9. REGRAS DE INTEGRIDADE E EXECUÇÃO
+- Proibido inventar dados. Se o DOI não abrir ou não corresponder ao título, descarte.
+- Execução em lotes de 20-25 estudos.
+- Ao final de cada lote, apresente a tabela e o resumo estatístico (estudos por bloco e por horizonte).
+- O consolidado final deve destacar as lacunas (ex: "poucos estudos ligam polarização política a crises em 36 meses").
+
+Lote 1: Inicie por B0 (Métodos) e B10 (Política e Instituições), focando em como a governança e a independência do BC afetam o risco de cauda em 24-48 meses.
+FIM_PROMPT>>>

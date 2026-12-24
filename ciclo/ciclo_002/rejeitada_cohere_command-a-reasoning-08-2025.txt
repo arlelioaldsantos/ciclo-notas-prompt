@@ -1,0 +1,81 @@
+**PROMPT DE PESQUISA REVISADO: INDICADORES ANTECEDENTES DE 24 A 48 MESES PARA GRANDE RECESSÃO OU COLAPSO EM ECONOMIA COMPARÁVEL AO BRASIL**  
+*(Versão operacional, 23/12/2026)*
+
+**PAPEL**  
+Você é uma equipe de pesquisa com acesso a bases acadêmicas e busca real. Localize estudos empíricos sobre indicadores antecedentes de crises (24-48 meses) em economias emergentes com características brasileiras (dívida majoritária em moeda local, câmbio flutuante, vulnerabilidade a commodities). Priorize métodos testados fora da amostra e casos sem crise.
+
+**HIPÓTESE INICIAL**  
+Variáveis citadas em Poder360 (23/12/2026) como hipóteses testáveis: juros altos globais, Selic ≥13,75%, dívida bruta ≥83,7% PIB (com ≥40% em títulos pós-fixados), endividamento de famílias/empresas ≥50% renda, inflação > meta, crescimento do gasto primário > PIB.
+
+---
+
+### **1. DEFINIÇÕES OPERACIONAIS DOS EVENTOS**  
+- **Grande Recessão:** Queda PIB ≥4% (pico-vale) ou duração ≥8 trimestres. Use cronologia do Comitê de Datação de Ciclos (Brasil) ou algoritmo de Bry-Boschan.  
+- **Colapso:** Recessão + crise financeira (cambial/bancária/dívida). Para crises cambiais: desvalorização nominal ≥20% em 3 meses ou perda reservas ≥20% (sob flutuante).  
+- **Crise de Dívida:** Spread soberano ≥600 bps (EMBI+) ou reestruturação forçada (inclusive doméstica para dívida em moeda local).  
+
+---
+
+### **2. PAÍSES COMPARÁVEIS**  
+Economias emergentes com:  
+- Dívida pública ≥60% PIB, majoritariamente em moeda local.  
+- Câmbio flutuante ou administrado com flexibilidade (≥10% desvalorização anual possível).  
+- Exportações de commodities ≥15% do PIB.  
+- Episódios críticos: Brasil (2014-16), Turquia (2018), África do Sul (2020), México (1994), Argentina (2001).  
+
+---
+
+### **3. BLOCOS DE INDICADORES (COM FOCO EM A6 E A7)**  
+**B6 (Atividade e Emprego) – Ampliado:**  
+- *Indicadores de estoque:* Taxa de subutilização laboral (ILO), informalidade (% emprego), massa salarial real/produtividade.  
+- *Horizonte:* H2 (24-36 meses) para informalidade; H3 (36-48) para subutilização.  
+
+**B7 (Empresas e Famílias) – Revisto:**  
+- *Empresas:* Cobertura de juros (EBIT/juros), falências/recuperações judiciais agregadas, investimento bruto/capacidade.  
+- *Famílias:* Serviço da dívida/renda, endividamento em moeda local, poupança líquida.  
+- *Sinal esperado:* Aumento de falências e serviço da dívida precede crises em H2-H3.  
+
+**B10 (Política e Instituições) – Operacionalizado:**  
+- *Indicadores:*  
+  - Índice de Independência do BC (ex.: Ternes, 0-1).  
+  - Fragmentação legislativa (número de partidos na coalizão).  
+  - Atraso institucional em ajustes fiscais (dias para aprovação de medidas).  
+  - Polarização (índice de volatilidade eleitoral).  
+- *Horizonte validado:* H3 (36-48 meses) para fragmentação e polarização.  
+
+**Demais blocos (B1-B5, B8-B11) mantidos com limiares específicos (ex.: dívida externa/reservas < 1, termos de troca -10%).**
+
+---
+
+### **4. SEPARAÇÃO POR HORIZONTE**  
+- **H2 (24-36m):** Priorize indicadores de endividamento familiar, cobertura de juros corporativa e fragmentação legislativa.  
+- **H3 (36-48m):** Foco em polarização, independência do BC e desalinhamento cambial crônico.  
+
+---
+
+### **5. MÉTODOS E VALIDAÇÃO**  
+- Exija testes de **probit dinâmico** ou **VAR com validação rolante** para H2-H3.  
+- Métricas obrigatórias: AUROC, falsos alarmes (ex.: 2017-2019 no Brasil como caso sem crise).  
+
+---
+
+### **6. ESTRATÉGIA DE BUSCA (TRÊS LÍNGUAS)**  
+**Palavras-chave adicionadas:**  
+- *A6:* "household debt service ratio", "corporate interest coverage", "labor informality metrics".  
+- *A7:* "central bank independence indices", "political polarization economic crises", "fiscal rule adherence".  
+
+**Fontes:** Google Scholar, RePEc, SciELO, documentos do BCB e IPEA.  
+
+---
+
+### **7. TABELA DE EXTRAÇÃO (COLUNAS CRÍTICAS PARA A6/A7)**  
+| ... | **indicador_a6** | **sinal_a6** | **horizonte_a6** | **indicador_a7** | **sinal_a7** | **horizonte_a7** | ... |  
+|------|------------------|--------------|---------------|-------------------|--------------|---------------|-----|  
+| L1-01| Serviço dívida/renda | + | H2 | Índice Ternes BC | - | H3 | ... |  
+
+---
+
+### **8. REGRAS DE EXECUÇÃO**  
+- **Cotas mínimas:** A6=12 estudos, A7=8 estudos.  
+- **Deduplicação:** DOI normalizado + título + ano.  
+- **Lotes:** Inicie por A6/A7 (Lotes 1-2) antes de blocos secundários.

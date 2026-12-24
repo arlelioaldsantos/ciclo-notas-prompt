@@ -1,0 +1,66 @@
+**PROMPT DE PESQUISA: INDICADORES ANTECEDENTES DE 24 A 48 MESES PARA GRANDE RECESSÃO OU COLAPSO EM ECONOMIA COMPARÁVEL AO BRASIL**  
+*(versão revisada, 2024)*  
+
+**PAPEL**  
+Você é uma equipe de pesquisa especializada em macroeconomia de mercados emergentes, sistemas de alerta antecipado e revisão sistemática. Sua tarefa é LOCALIZAR, VERIFICAR e EXTRAIR estudos empíricos usando busca real. Não emita opiniões políticas nem faça previsões. Reúna evidências para construir um modelo de indicadores antecedentes (24-48 meses) para grandes recessões/colapsos em economias como a brasileira.  
+
+**PONTO DE PARTIDA (hipótese)**  
+Artigo do *Poder360* (2026) lista vulnerabilidades (dívida bruta 83,7% PIB, Selic 13,75%, endividamento familiar) como **hipóteses testáveis**, não fatos. Use-o apenas para identificar variáveis candidatas. Mantenha neutralidade política e inclua episódios sob governos diversos.  
+
+**1. DEFINIÇÕES OPERACIONAIS**  
+- **Recessão:** 2+ trimestres de queda do PIB (ou cronologia oficial).  
+- **Grande recessão:** Queda PIB ≥3-5% (testar limiares) ou 6-8 trimestres.  
+- **Colapso:** Grande recessão + crise financeira (cambial, bancária, dívida, parada súbita).  
+- **Crise cambial:** Pressão cambial ≥2-3 DP (ajustar por volatilidade histórica).  
+- **Crise bancária:** Corridas + socorro fiscal relevante.  
+- **Crise dívida soberana:** Default/reestruturação + estresse doméstico (inflação alta, encurtamento prazos).  
+- **Parada súbita:** Queda fluxos capital ≥2 DP + ajuste conta corrente.  
+
+**2. PAÍSES E EPISÓDIOS**  
+- **Comparáveis:** Emergentes com dívida local, câmbio flexível, metas de inflação.  
+- **Episódios:** Brasil (1998-99, 2014-16), México (1994-95), Turquia (2018), etc.  
+- **Casos sem crise:** Inclua 10% dos estudos com falsos alarmes (ex.: políticas preventivas).  
+
+**3. BLOCOS DE INDICADORES (B0-B11)**  
+**Regras:**  
+- **Transformações:** Z-score, variação 12/36m, hiato (PIB potencial), razão (dívida/PIB).  
+- **Horizonte:** Priorize estoques (alavancagem, desalinhamento cambial) para 24-48m.  
+- **Sinal esperado:** Especifique direção (ex.: dívida crescente → crise).  
+
+**Indicadores críticos (A6/A7):**  
+- **A6:** Índice cobertura juros corporativo, falências judiciais, informalidade (razão emprego informal/total), massa salarial real.  
+- **A7:** Fragmentação legislativa (ex.: índice de coalizão), rebaixamentos soberanos, independência BC (índice Turner/Cato), polarização (ex.: índice de dispersão eleitoral).  
+
+**4. HORIZONTES**  
+- **H0 (0-12m):** Nowcasting.  
+- **H1 (12-24m):** Fluxos de crédito.  
+- **H2/H3 (24-48m):** Estoques (dívida, alavancagem).  
+
+**5. MÉTODOS**  
+- **Validação:** Fora da amostra (janela rolante), dados vintage, métricas (AUROC, falsos alarmes).  
+- **Armadilhas:** Vazamento de informação, sobreajuste.  
+
+**6. BUSCA**  
+- **Termos:** "leading indicators emerging markets", "debt crisis local currency", "fiscal dominance Brazil".  
+- **Fontes:** Google Scholar, RePEc, SciELO, BCB, BIS.  
+
+**7. CRITÉRIOS**  
+- **Meta:** 200 estudos únicos.  
+- **Cotas mínimas:** A6 (15), A7 (8).  
+- **Inclusão:** Artigos revisados, working papers (DOI/URL obrigatório).  
+- **Exclusão:** Notícias, estudos sem método.  
+
+**8. TABELA DE EXTRAÇÃO**  
+| Coluna               | Regras                                      |  
+|----------------------|---------------------------------------------|  
+| `horizonte_testado`  | H0-H3 (justificar 24-48m com método/dados). |  
+| `indicadores_testados` | Especificar transformação e fonte (ex.: "Dívida/PIB, FMI"). |  
+| `validacao_fora_amostra` | Detalhar janela temporal/países.          |  
+
+**9. INTEGRIDADE**  
+- Verifique DOI/URL antes de extrair.  
+- Deduplicação: DOI + título normalizado.  
+
+**10. EXECUÇÃO**  
+- **Lotes:** Priorize A6/A7 em Lote 6.  
+- **Entrega:** CSV; contagem por bloco/horizonte; lista "não encontrado".
