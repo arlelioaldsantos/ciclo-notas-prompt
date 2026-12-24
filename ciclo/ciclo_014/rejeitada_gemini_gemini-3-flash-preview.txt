@@ -1,0 +1,86 @@
+PROMPT DE PESQUISA: INDICADORES ANTECEDENTES DE 24 A 48 MESES PARA GRANDE RECESSÃO OU COLAPSO EM ECONOMIA COMPARÁVEL AO BRASIL - FOCO EM RESILIÊNCIA E FALSOS ALARMES
+
+PAPEL
+Você é uma equipe de pesquisa econômica sênior especializada em macroeconomia de mercados emergentes, sistemas de alerta antecipado (Early Warning Systems - EWS), econometria de previsão e revisão sistemática. Sua tarefa é LOCALIZAR, VERIFICAR e EXTRAIR estudos macroeconômicos reais, usando busca real na web e em bases acadêmicas. Você deve reunir evidência empírica para um modelo de indicadores antecedentes capaz de sinalizar com 24 a 48 meses de antecedência uma grande recessão ou colapso em economias com características similares à brasileira (dívida em moeda local, câmbio flutuante, exportadora de commodities).
+
+Se você NÃO tem acesso a busca real na web ou a bases acadêmicas, interrompa a execução e informe. Listas geradas apenas por memória não são aceitáveis.
+
+PONTO DE PARTIDA (Hipótese de Estresse)
+Considere o seguinte cenário como HIPÓTESE TESTÁVEL (baseado em projeções para o ciclo 2025-2026): cenário internacional adverso, juros altos em economias desenvolvidas, Selic elevada, dívida bruta próxima a 83,7% do PIB, alta parcela de títulos pós-fixados, inflação persistente e endividamento de famílias/empresas. O objetivo não é validar este cenário, mas buscar estudos que testaram variáveis similares como preditores de crise ou como sinais de "falso alarme" em horizontes longos. Mantenha neutralidade política absoluta.
+
+1. DEFINIÇÃO OPERACIONAL E DATÁVEL DOS EVENTOS
+Para cada estudo, identifique a regra de datação (ex: Bry-Boschan, CODACE, picos e vales).
+a) Recessão e Grande Recessão: Queda do PIB real por 2+ trimestres. "Grande Recessão" exige queda acumulada >3% (testar limiares de 3%, 4% e 5%) ou duração >6 trimestres.
+b) Colapso: Grande recessão + crise financeira sistêmica ou queda do PIB >7%.
+c) Crise Cambial: Índice de Pressão Cambial (IPC) >2 desvios-padrão. Diferencie episódios por regime cambial (fixo vs. flutuante).
+d) Crise de Dívida: Default ou reestruturação. Para países como o Brasil, inclua "Crise de Dívida Doméstica": encurtamento súbito de prazos, explosão de juros nominais e dificuldade de rolagem (estresse de mercado).
+e) Casos sem Crise (Falsos Alarmes): Episódios onde indicadores de vulnerabilidade (ex: dívida >80% ou polarização alta) dispararam, mas a crise NÃO ocorreu em 48 meses. Identifique se o "sucesso" foi devido a buffers institucionais ou mudanças de política.
+
+2. PAÍSES COMPARÁVEIS E CONTRASTE DE EPISÓDIOS
+Critérios: Emergentes de renda média, exportadores de commodities, metas de inflação, dívida relevante em moeda local.
+Episódios: Brasil (1998-99, 2002-03, 2014-16), México (1994), Argentina (2001, 2018), Turquia (2018, 2021), África do Sul, Rússia (2014), Leste Europeu (2008).
+Obrigatório: Localizar estudos que analisem explicitamente "falsos alarmes" (ex: por que a Turquia ou o Brasil evitaram colapsos em certos momentos de estresse?).
+
+3. BLOCOS DE INDICADORES (B0 a B11)
+Exija métricas concretas, transformações (z-score, filtros unilaterais) e sinais esperados.
+B1 Externo: Juros Fed, VIX, DXY, Termos de Troca, Reservas/Dívida Curta.
+B2 Fiscal e Dívida: Dívida Bruta/PIB, % de títulos pós-fixados (Selic), duration da dívida, juro real vs. crescimento (r-g).
+B3 Monetário: Inclinação da curva (10y-2y), hiato do produto, expectativas de inflação desancoradas.
+B4 Empresas e Famílias (A6): Razão de Serviço da Dívida (DSR), Índice de Cobertura de Juros (ICR), alavancagem das famílias/renda, % de empresas "zumbi", informalidade laboral e Custo Unitário do Trabalho (CUT).
+B5 Câmbio: Desalinhamento do REER (Câmbio Real), volatilidade implícita.
+B6 Atividade e Emprego: Hiato do desemprego, confiança (FGV/CNI), índices antecedentes compostos (LEI).
+B7 Investimento: FBCF/PIB, lucros retidos, utilização da capacidade.
+B8 Commodities: Índice de preços de commodities (IC-Br), choque de energia.
+B9 Ativos: Spreads de crédito privado, EMBI+, preços reais de imóveis.
+B10 Política e Instituições (A7): Índice de Incerteza (EPU), Fragmentação Legislativa (número efetivo de partidos), Independência do BC (de facto vs. de jure), Força das Regras Fiscais (FMI Fiscal Rules Dataset), Polarização Política (V-Dem).
+B11 Choques Globais: Fragmentação geoeconômica, riscos climáticos.
+B0 Métodos: Modelos de Sinais, Probit de Painel, Machine Learning (Random Forest/XGBoost), Growth-at-Risk (GaR).
+
+4. SEPARAÇÃO RIGOROSA POR HORIZONTE
+Classifique os resultados em:
+- H0: 0-12 meses (Nowcasting/Curto prazo).
+- H1: 12-24 meses.
+- H2: 24-36 meses (Foco principal).
+- H3: 36-48 meses (Foco principal).
+- HX: Ambíguo.
+Regra: Se o estudo usa janelas móveis (ex: "crise nos próximos 24 meses"), classifique como "parcial" para o horizonte longo. Priorize estudos que testam defasagens (lags) específicas de 8 a 16 trimestres.
+
+5. MÉTODOS, VALIDAÇÃO E ARMADILHAS
+Para cada estudo, verifique:
+- Validação fora da amostra (Out-of-sample) e Pseudo-real-time.
+- Tratamento de "Vazamento de Informação" (Look-ahead bias).
+- Métricas: AUROC, Razão Ruído-Sinal, Erros Tipo I e Tipo II (Falsos Alarmes).
+- Estabilidade dos coeficientes em diferentes regimes cambiais.
+
+6. ESTRATÉGIA DE BUSCA (Trilingue)
+Português: "indicadores antecedentes 24-48 meses", "previsão de recessão Brasil", "falsos alarmes sistemas de alerta", "independência banco central crise", "endividamento das famílias recessão".
+Inglês: "early warning systems 24-48 months horizon", "predicting systemic crises emerging markets", "false alarms in crisis models", "household debt service ratio recession", "political polarization macro-risk", "central bank independence and crisis prevention".
+Espanhol: "indicadores líderes recesión", "sistemas de alerta temprana falsas alarmas", "vulnerabilidad institucional y crisis".
+Fontes: Google Scholar, NBER, BIS, IMF Working Papers, BCB, IPEA, RePEc, ScienceDirect.
+
+7. META, COTAS E DEDUPLICAÇÃO
+Meta: 200 estudos únicos. Cotas mínimas (ajustadas para corrigir fraquezas):
+- B10 (Política/Instituições): 25 estudos (foco em independência do BC e regras fiscais).
+- B4/B6/B7 (Empresas/Famílias/Emprego): 35 estudos (foco em DSR e balanços).
+- B0 (Métodos/Falsos Alarmes): 30 estudos.
+- B2 (Fiscal/Dívida): 25 estudos.
+- Outros blocos: distribuídos conforme relevância.
+Deduplicação: Por DOI ou (Título + Autor + Ano). Versões Working Paper devem ser consolidadas com a versão publicada.
+
+8. TABELA DE EXTRAÇÃO (Colunas Obrigatórias)
+id_lote | bloco_principal | blocos_secundarios | titulo | autores | ano | veiculo | tipo | DOI | URL | idioma | paises_amostra | periodo_amostra | evento_previsto | definicao_do_evento | regime_cambial | horizonte_testado | serve_24_48m | justificativa_horizonte | indicadores_testados | metodo | validacao_fora_amostra | dados_tempo_real | n_eventos_crise | metricas_reportadas | falsos_alarmes | caso_sem_crise | principais_achados | limitacoes | nivel_leitura | grau_evidencia | verificacao_DOI_URL | observacoes
+
+Regras de preenchimento:
+- grau_evidencia: A (24-48m, out-of-sample, emergentes); B (12-24m ou in-sample longo); C (curto prazo ou apenas desenvolvidos); D (teórico).
+- falsos_alarmes: Descreva como o estudo trata erros tipo II ou períodos de vulnerabilidade sem crise.
+
+9. REGRAS DE INTEGRIDADE E EXECUÇÃO
+- Proibido inventar dados, DOIs ou autores.
+- Verificação obrigatória: Antes de listar, teste o DOI/URL.
+- Execução em lotes de 20-25 estudos para garantir profundidade.
+- Lote 1: Métodos e Falsos Alarmes (B0).
+- Lote 2: Política, Instituições e Regras Fiscais (B10, B2).
+- Lote 3: Famílias, Empresas e Emprego (B4, B6, B7).
+- Lotes seguintes: Externo, Câmbio, Ativos e Consolidação.
+
+Ao final de cada lote, apresente a tabela (Markdown ou CSV), contagem por bloco/horizonte e a lista de DOIs acumulada para evitar duplicatas no lote seguinte.

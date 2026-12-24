@@ -61,3 +61,11 @@
 24/12 10:41:27 gerador nvidia:z-ai/glm-5.3-flash falhou: watchdog 240s exceeded
 24/12 10:41:27 ciclo 13: candidata rejeitada
 24/12 10:41:27 rodada de fundo v2: 12 avaliadores pendentes disponiveis
+24/12 10:51:27 gerando candidata com groq:openai/gpt-oss-120b, estrategia S5
+24/12 10:51:27 gerador groq:openai/gpt-oss-120b falhou: contexto pequeno: HTTP 413: {"error":{"message":"Request too large for model `openai/gpt-oss-120b` in organization `[org]` service tier `on_demand` on tokens per minute
+24/12 10:51:27 gerador inferaft:deepseek-v4.1-flash pulado (reservado a rodada de fundo ou provedor sem cota)
+24/12 10:51:27 gerando candidata com cohere:command-a-03-2025, estrategia S5
+24/12 10:53:28 gerador cohere:command-a-03-2025 falhou: HTTP 429: {"error":{"message":"You are using a Trial key, which is limited to 1000 API calls / month. You can continue to use the Trial key for free or upgrade to a Production key with higher rate lim
+24/12 10:53:28 gerando candidata com gemini:gemini-3-flash-preview, estrategia S5
+24/12 10:53:48 candidata de gemini:gemini-3-flash-preview rejeitada na validacao: ['truncada: nao termina com o fechamento esperado (consolidado ... lacunas)', 'perdeu secao obrigatoria: integridade', 'perdeu secao obrigatoria: execucao em lotes', 'curta demais (1115 palavras contra 2706)', 'numeros novos (possivelmente inventados): 35, 80']
+24/12 10:53:48 gerando candidata com nvidia:nvidia/nemotron-3.5-super-vl-120b-a12b, estrategia S5
