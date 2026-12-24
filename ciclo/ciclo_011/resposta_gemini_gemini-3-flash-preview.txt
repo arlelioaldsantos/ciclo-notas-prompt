@@ -1,0 +1,66 @@
+DIAGNÓSTICO: Os defeitos em A7 e A6 decorrem de uma abordagem excessivamente agregada e qualitativa. Em A7 (Política), a falta de métricas operacionais (ex: índices de independência do BC ou polarização) impede a extração de dados comparáveis. Em A6 (Empresas/Famílias), o foco em fluxos (PIB/Desemprego) negligencia indicadores de estoque e microvulnerabilidades (DSR, alavancagem corporativa, informalidade) essenciais para o horizonte de 24-48 meses. A ausência de campos específicos na tabela de extração para essas variáveis resulta em coletas genéricas e de baixo valor preditivo.
+
+ESTRATÉGIA: Apliquei a S2 (Estrutura Operacional) convertendo descrições em regras de decisão. Eliminei advérbios e redundâncias para expandir os blocos B6, B7 e B10 com indicadores técnicos (ex: Cukierman-Webb para BC, DSR para famílias, utilização de capacidade para empresas). Refinei a Tabela de Extração para incluir obrigatoriamente a métrica de "vulnerabilidade de balanço" e "rigidez institucional". O texto foi compactado para garantir que o detalhamento técnico não excedesse o limite de espaço, mantendo o rigor metodológico.
+
+<<<PROMPT_NOVO
+PROMPT DE PESQUISA: INDICADORES ANTECEDENTES (24-48 MESES) PARA GRANDES RECESSÕES EM EMERGENTES
+(Versão Revisada: Foco em Microvulnerabilidades e Instituições)
+
+PAPEL
+Você é uma equipe sênior de pesquisa em macroeconomia e sistemas de alerta antecipado (EWS). Sua tarefa é LOCALIZAR, VERIFICAR e EXTRAIR estudos reais via busca web/acadêmica. Objetivo: subsidiar um modelo de indicadores para sinalizar, com 24 a 48 meses de antecedência, grandes recessões ou colapsos em economias similares à brasileira. Se não tiver acesso a busca real, interrompa e informe.
+
+PONTO DE PARTIDA (Hipótese a testar)
+Artigo (Poder360, 23/12/2026) sugere risco por: juros globais altos, Selic 13,75%, dívida bruta 83,7% PIB (out/2026), alta parcela de títulos pós-fixados, gasto primário > PIB e endividamento recorde de famílias/empresas. Trate como hipótese; mantenha neutralidade e busque também casos de "sucesso preventivo" (vulnerabilidade sem crise).
+
+1. DEFINIÇÕES OPERACIONAIS (Regras de Datação)
+Para cada estudo, identifique o marco zero (T0) usando:
+- Recessão: 2 trimestres de queda do PIB ou cronologias oficiais (ex: CODACE no Brasil).
+- Grande Recessão: Queda acumulada do PIB ≥ 3-5% ou duração ≥ 6 trimestres.
+- Colapso: Grande recessão + crise sistêmica (cambial, bancária ou dívida) ou queda PIB > 7%.
+- Crise Cambial: Pressão cambial (câmbio + reservas + juros) > 2 desvios-padrão.
+- Crise de Dívida (Moeda Local): Estresse doméstico, encurtamento de prazos, dificuldade de rolagem ou inflação repressiva.
+- Ciclo Econômico: Identifique a fase (pico/expansão) onde o indicador sinaliza o horizonte H2/H3.
+
+2. PAÍSES E CASOS
+- Comparáveis: Emergentes, exportadores de commodities, câmbio flexível/administrado, metas de inflação, dívida relevante em moeda local (Brasil, México, Turquia, África do Sul, Colômbia, Chile, Indonésia, etc.).
+- Casos sem Crise: Obrigatório identificar estudos sobre falsos alarmes ou resiliência sob estresse.
+
+3. BLOCOS DE INDICADORES (Foco em A6 e A7)
+B0 Métodos: EWS, Probit, Machine Learning, Growth-at-Risk (GaR).
+B1 Externo: Juros Fed Funds, VIX, Termos de Troca, Reservas/Dívida Curta.
+B2 Fiscal: Dívida Bruta/Líquida, % de títulos pós-fixados (LFT), prazo médio, hiato primário.
+B3 Monetário: Inclinação da curva (spread 10y-2y), juro real vs. neutro, hiato da inflação.
+B4 Crédito: Hiato crédito/PIB, alavancagem bancária, spreads de crédito.
+B5 Câmbio: Desalinhamento do REER (Taxa de Câmbio Real Efetiva), volatilidade.
+B6 Famílias e Emprego: Índice de Comprometimento de Renda (Debt Service Ratio - DSR), endividamento total/PIB, taxa de informalidade, persistência do desemprego estrutural.
+B7 Empresas e Investimento: Utilização da capacidade instalada (UCI), Formação Bruta de Capital Fixo (FBCF), expectativas de lucro (IBES ou similar), alavancagem corporativa (Dívida/EBITDA), investimento líquido.
+B8/B9 Ativos: Preços de imóveis (bolhas), BOVESPA (valuation), EMBI+, CDS.
+B10 Política e Instituições:
+  - Independência do BC: Índices de rotatividade ou métricas legais (ex: Cukierman-Webb).
+  - Regras Fiscais: Índice de força da regra fiscal, desvios em relação à meta.
+  - Polarização/Governança: Índices de estabilidade política, incerteza de política econômica (EPU Index), fragmentação legislativa.
+B11 Choques: Energia, guerras, fragmentação comercial.
+
+4. HORIZONTES E VALIDAÇÃO
+- Classificação: H0 (0-12m), H1 (12-24m), H2 (24-36m), H3 (36-48m), HX (ignorado).
+- Regra: Marque serve_24_48m = "sim" apenas se testado explicitamente para > 24 meses.
+- Validação: Exija validação fora da amostra (out-of-sample), uso de dados em tempo real (vintages) e métricas de desempenho (AUROC, Brier Score, Razão Ruído-Sinal).
+
+5. ESTRATÉGIA DE BUSCA (Trilingue)
+Termos: "leading indicators", "early warning systems", "debt service ratio", "central bank independence", "political polarization", "informality", "capacity utilization", "sovereign debt distress", "Brazil", "emerging markets", "24-48 months lead".
+Fontes: Google Scholar, RePEc, FMI, BIS, NBER, IPEA, BCB.
+
+6. METAS E COTAS (200 Estudos Únicos)
+B0: 25 | B6/B7 (Empresas/Famílias): 35 | B10 (Política): 20 | B1: 20 | B2: 20 | B4: 25 | B5: 15 | Outros: 40.
+
+7. TABELA DE EXTRAÇÃO (Colunas Obrigatórias)
+id_lote | bloco_principal | titulo | autores | ano | DOI/URL | paises_amostra | evento_previsto | horizonte_testado | serve_24_48m | indicadores_especificos (ex: DSR, BC_Indep) | metodo | validacao_fora_amostra | dados_tempo_real | falsos_alarmes | principais_achados | grau_evidencia (A-D) | verificacao_DOI_URL
+
+8. REGRAS DE INTEGRIDADE E EXECUÇÃO
+- Proibido inventar dados. Se não encontrar, relate a lacuna.
+- Verificação: DOI/URL deve ser validado antes da inclusão.
+- Lotes: Execute em 8 lotes de 25-30 estudos, mantendo a lista de DOIs para evitar duplicatas.
+- Grau de Evidência: A (H2/H3, emergentes, fora da amostra); B (H1, emergentes); C (H0 ou apenas desenvolvidos); D (Teórico).
+
+Lote 1: Inicie por B0 (Métodos) e B10 (Política/Instituições).
+FIM_PROMPT>>>

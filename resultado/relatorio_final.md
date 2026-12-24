@@ -1,6 +1,6 @@
 # Relatório do ciclo de melhoria do prompt de coleta de estudos
 
-Atualizado em 24/12/2026 09:01 (horário de Brasília). Em andamento; o ciclo segue até a meta ou até o teto de minutos do GitHub.
+Atualizado em 24/12/2026 09:32 (horário de Brasília). Em andamento; o ciclo segue até a meta ou até o teto de minutos do GitHub.
 
 Meta pedida: nota mínima 9,5 e média 9,9 em cada área. A meta não é informada aos avaliadores.
 
@@ -42,6 +42,7 @@ Regra de troca: ganho pareado médio por avaliador acima do ruído medido (0,17)
 | 6 | S6 | cohere:command-a-plus-05-2026 | c006_S6 | 18 | 7,89 | 7,56 | -0,33 | vigente mantida |
 | 8 | S7 | requesty:google/gemma-4-31b-it | rejeitada | - | - | - | - | candidata rejeitada na validação |
 | 9 | S8 | mistral:ministral-14b-latest | rejeitada | - | - | - | - | candidata rejeitada na validação |
+| 10 | S1 | tokenharbor:deepseek-v4.1-flash:free | c010_S1 | 15 | 8,04 | 7,59 | -0,44 | vigente mantida (encerrada com os pares validos; pendentes sem cota) |
 
 Candidatas rejeitadas na validação:
 
@@ -52,7 +53,7 @@ Candidatas rejeitadas na validação:
 - ciclo 8 (requesty:google/gemma-4-31b-it, S7): gemini:gemini-3.5-flash: truncada: nao termina com o fechamento esperado (consolidado ... lacunas); longa demais (4897 palavras); DOI novo: 10.1016/j.jinteco.2018.01.002").; numeros novos (possivelmente inventados): 002, 01, 10.1016, 2018.01, 2022, 2024, 32, 80; orcarouter:deepseek/deepseek-v4.1-flash-1214-free: truncada: falta o marcador final FIM_PROMPT>>>; truncada: nao termina com o fechamento
 - ciclo 9 (mistral:ministral-14b-latest, S8): nvidia:nvidia/nemotron-3.5-super-vl-120b-a12b: truncada: falta o marcador final FIM_PROMPT>>>; truncada: nao termina com o fechamento esperado (consolidado ... lacunas); perdeu secao obrigatoria: deduplicacao; perdeu secao obrigatoria: tabela de extracao; perdeu secao obrigatoria: integridade; perdeu secao obrigatoria: execucao em lotes; perdeu colunas da tabela: id_lote, bloco_principal, blocos_s
 
-Estratégias já tentadas: rodada anterior: revisao manual v3; rodada anterior: protocolo de decisao e fichas operacionais (inferaft deepseek); rodada anterior: criterios de regime, validacao com vintages e cotas por bloco (SEA-LION); rodada anterior: arvore de classificacao e fichas por area (tokenharbor deepseek); rodada anterior: proposta ministral-14b; rodada anterior: v4 = SEA-LION + ajustes manuais; ciclo 1: S1 por tokenharbor:deepseek-v4-flash:free; ciclo 2: S2 por cohere:command-a-03-2025; ciclo 3: S3 por zai:glm-4.7-flash; ciclo 4: S4 por gemini:gemini-3-flash-preview; ciclo 5: S5 por requesty:google/gemma-4-31b-it; ciclo 6: S6 por cohere:command-a-plus-05-2026; ciclo 8: S7 por requesty:google/gemma-4-31b-it; ciclo 9: S8 por mistral:ministral-14b-latest
+Estratégias já tentadas: rodada anterior: revisao manual v3; rodada anterior: protocolo de decisao e fichas operacionais (inferaft deepseek); rodada anterior: criterios de regime, validacao com vintages e cotas por bloco (SEA-LION); rodada anterior: arvore de classificacao e fichas por area (tokenharbor deepseek); rodada anterior: proposta ministral-14b; rodada anterior: v4 = SEA-LION + ajustes manuais; ciclo 1: S1 por tokenharbor:deepseek-v4-flash:free; ciclo 2: S2 por cohere:command-a-03-2025; ciclo 3: S3 por zai:glm-4.7-flash; ciclo 4: S4 por gemini:gemini-3-flash-preview; ciclo 5: S5 por requesty:google/gemma-4-31b-it; ciclo 6: S6 por cohere:command-a-plus-05-2026; ciclo 8: S7 por requesty:google/gemma-4-31b-it; ciclo 9: S8 por mistral:ministral-14b-latest; ciclo 10: S1 por tokenharbor:deepseek-v4.1-flash:free
 
 ## Participantes da vigente (94)
 
@@ -161,8 +162,8 @@ groq:openai/gpt-oss-120b, groq:qwen/qwen3.8-27b, groq:openai/gpt-oss-20b, gemini
 
 Modelos no pool atual: 186. Capazes de ler o prompt inteiro: 149. Incapazes: 37.
 
-Rodada de fundo da versão vigente (incorporada a este processo): em andamento; ultima fatia em 24/12 09:01.
+Rodada de fundo da versão vigente (incorporada a este processo): em andamento; ultima fatia em 24/12 09:32.
 
-Minutos do GitHub usados (acumulado, com preparo, arredondado para cima): 28 de 1700.
+Minutos do GitHub usados (acumulado, com preparo, arredondado para cima): 59 de 1700.
 
 Provedores com cota diária esgotada agora: aethercomputee, bazaarlink, cloudflare, inferaft, kiosapi, plugsky, regolo, vaaya
