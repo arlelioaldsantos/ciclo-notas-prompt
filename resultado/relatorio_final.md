@@ -1,12 +1,14 @@
 # Relatório do ciclo de melhoria do prompt de coleta de estudos
 
-Atualizado em 24/12/2026 08:27 (horário de Brasília). Em andamento; o ciclo segue até a meta ou até 24/12/2026 23:00 (Brasília).
+Atualizado em 24/12/2026 08:34 (horário de Brasília). Em andamento; o ciclo segue até a meta ou até o teto de minutos do GitHub.
 
 Meta pedida: nota mínima 9,5 e média 9,9 em cada área. A meta não é informada aos avaliadores.
 
 ## Versão vigente: v2
 
-Arquivos da melhor versão: melhor_versao.txt e melhor_versao.docx. prompt_coleta.txt, prompt_coleta.docx e estudos_candidatos.xlsx não foram alterados.
+Nenhuma versão candidata superou a v2 até agora: a melhor versão continua sendo a v2 (prompt enviado anteriormente).
+
+Arquivos da melhor versão: resultado/melhor_versao.txt e resultado/melhor_versao.docx.
 
 Notas da vigente: 90 avaliadores válidos capazes de ler o texto inteiro (fronteira: 27); fonte: rodada1_v2.
 
@@ -132,7 +134,7 @@ groq:openai/gpt-oss-120b, groq:qwen/qwen3.8-27b, groq:openai/gpt-oss-20b, gemini
 - bazaarlink:reflection/beam-contributor:free: cota diaria esgotada
 - bazaarlink:qwen/qwen3.7-flash:free: cota diaria esgotada
 - bazaarlink:deepseek/deepseek-flash-free:free: cota diaria esgotada
-- bazaarlink:stealth/glyph-cluster:free: ainda nao chamado (rodada de fundo em andamento)
+- bazaarlink:stealth/glyph-cluster:free: ainda nao chamado
 - kiosapi:zai/glm-4.7-flash: cota diaria esgotada
 - kiosapi:google/gemma-4-26b: cota diaria esgotada
 - kiosapi:aisingapore/sea-lion-27b: cota diaria esgotada
@@ -161,4 +163,8 @@ groq:openai/gpt-oss-120b, groq:qwen/qwen3.8-27b, groq:openai/gpt-oss-20b, gemini
 
 Modelos no pool atual: 186. Capazes de ler o prompt inteiro: 149. Incapazes: 37.
 
-Rodada de fundo da v2 (PID 1109884): em andamento.
+Rodada de fundo da versão vigente (incorporada a este processo): em andamento.
+
+Minutos do GitHub usados (acumulado, com preparo, arredondado para cima): 0 de 1700.
+
+Provedores com cota diária esgotada agora: aethercomputee, bazaarlink, cloudflare, inferaft, kiosapi, plugsky, regolo, vaaya
