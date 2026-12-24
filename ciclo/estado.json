@@ -22,7 +22,8 @@
   "ciclo 9: S8 por mistral:ministral-14b-latest",
   "ciclo 10: S1 por tokenharbor:deepseek-v4.1-flash:free",
   "ciclo 11: S2 por tokenharbor:deepseek-v4-flash:free",
-  "ciclo 12: S3 por orcarouter:z-ai/glm-5.3-flash-free"
+  "ciclo 12: S3 por orcarouter:z-ai/glm-5.3-flash-free",
+  "ciclo 13: S4 por requesty:google/gemma-4-31b-it"
  ],
  "historico": [
   {
@@ -390,10 +391,25 @@
    "resultado": "candidata rejeitada na validação",
    "candidata": "rejeitada",
    "fim": "24/12 10:15"
+  },
+  {
+   "ciclo": 13,
+   "inicio": "24/12 10:25",
+   "vigente_antes": "v2",
+   "dir": "ciclo/ciclo_013",
+   "gerador": "requesty:google/gemma-4-31b-it",
+   "estrategia": "S4",
+   "problemas": [
+    "gemini:gemini-3.5-flash: truncada: nao termina com o fechamento esperado (consolidado ... lacunas); numeros novos (possivelmente inventados): 33",
+    "requesty:google/gemma-4-31b-it: truncada: nao termina com o fechamento esperado (consolidado ... lacunas)"
+   ],
+   "resultado": "candidata rejeitada na validação",
+   "candidata": "rejeitada",
+   "fim": "24/12 10:41"
   }
  ],
  "ger_idx": 0,
- "est_idx": 3,
+ "est_idx": 4,
  "falhas_estrategia": {},
  "ger_falhas": {
   "groq:openai/gpt-oss-120b": "contexto pequeno: HTTP 413: {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-120b` in organization `[org]` service tier `on_demand` on tokens per minute",
@@ -412,19 +428,12 @@
  "inicio": "24/12 00:36",
  "github": {
   "job_aberto": "51576466028-1-1798112095",
-  "minutos_job_parcial": 127,
-  "minutos_usados": 127,
+  "minutos_job_parcial": 132,
+  "minutos_usados": 132,
   "teto_minutos": 1700.0
  },
  "fundo": {
   "situacao": "em andamento; ultima fatia em 24/12 10:25",
   "ultimo_dia": "2026-12-24"
- },
- "em_curso": {
-  "ciclo": 13,
-  "dir": "ciclo/ciclo_013",
-  "fase": "gerando",
-  "vigente_antes": "v2",
-  "inicio": "24/12 10:25"
  }
 }
