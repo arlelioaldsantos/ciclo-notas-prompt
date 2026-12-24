@@ -1,0 +1,105 @@
+PROMPT DE PESQUISA: INDICADORES ANTECEDENTES DE 24 A 48 MESES PARA GRANDE RECESSÃO OU COLAPSO EM ECONOMIA COMPARÁVEL AO BRASIL (versão revisada)
+
+PAPEL — keep, add: "e que cada extração seja suficiente para, depois, montar um modelo de alerta (definição da variável, transformação, horizonte, desempenho, falsos alarmes)".
+
+PONTO DE PARTIDA — remove future date; keep hypotheses; add "a data do artigo não limita a busca".
+
+1. DEFINIÇÃO OPERACIONAL — keep a-g; add: registro da regra de datação e do mês/trimestre de início; "não datado" se ausente; para crise cambial, registre o índice e limiar usados pelo estudo; aplicabilidade a moeda local.
+
+2. PAÍSES COMPARÁVEIS — keep; keep 10% falsos alarmes meta.
+
+3. BLOCOS — expand B1-B11 with concrete indicators; add instruction on fase do ciclo; add "para cada indicador: definição operacional, fonte pública, frequência, defasagem, transformação, sinal esperado, horizonte" (already there) — reinforce for B10 and B4/B6/B7.
+
+B4: add household: dívida das famílias sobre renda disponível e sobre PIB; serviço da dívida/comprometimento de renda; crédito consignado; rotativo e cartão; inadimplência por tipo de crédito; dívida de famílias em moeda estrangeira; corporate: dívida corporativa sobre PIB ou EBITDA; cobertura de juros; participação de empresas zumbis; perfil de vencimentos da dívida corporativa; spread de crédito corporativo; emissões e refinanciamento; lucros e fluxo de caixa.
+
+B6: rename "Atividade, emprego e renda": PIB, produção industrial, desemprego (total e de longa duração), subutilização, taxa de participação, informalidade, horas trabalhadas, salário médio real, massa salarial, custo unitário do trabalho, confiança de empresários e consumidores, índices antecedentes compostos.
+
+B7: keep + lucros corporativos (already), utilização, FBCF, produtividade; add "investimento em máquinas e equipamentos vs construção" maybe too granular; keep.
+
+B10: expand with concrete measures and sources: índices de incerteza de política econômica (ex.: EPU); componentes políticos de índices de risco país (ex.: ICRG); indicadores de governança (ex.: Worldwide Governance Indicators do Banco Mundial); índices de independência do banco central, distinguindo de jure (texto legal) e de facto (rotação de dirigentes, conformidade com metas); existência, desenho e cumprimento de regras fiscais (de jure vs de facto, gatilhos de escape, desvios); polarização (medidas de distância ideológica, aprovação, conflito político); fragmentação legislativa e composição de coalizão (número efetivo de partidos, base de apoio do governo); ciclos eleitorais (eleições nacionais, margem, reeleição); instabilidade de governo (trocas de ministro da fazenda/chefe do BC). Exigência: para cada indicador, registre definição, fonte, transformação, sinal esperado e horizonte; registre se a medida é de jure ou de facto. Atenção a H2/H3: variáveis institucionais mudam devagar; registre estudos que testam esses indicadores com janelas longas.
+
+B2: expand composition: por indexador (pós-fixada, prefixada, indexada a preços, cambial), moeda local vs estrangeira, prazo médio e duração, perfil de vencimentos, necessidade de financiamento, estoque de juros, juros nominais vs crescimento nominal, passivos contingentes; registre como o estudo define "majoritariamente em moeda local".
+
+B3: expand: juro real ex-ante/ex-post, curva (curto vs longo), prêmio de risco, expectativas, transmissão monetária, spread bancário, papéis de crédito, funding bancário, condições financeiras.
+
+B1: expand: fluxos brutos e líquidos, termos de troca? (termos de troca in B8), aversão a risco, índice do dólar, reservas, dívida externa curto prazo/reservas, PII, conta corrente, ciclo financeiro global.
+
+B5: keep + prêmio de risco cambial, intervenções, desalinhamento.
+
+B8: keep + choques de energia, concentração.
+
+B9: keep + liquidez do mercado de títulos públicos, EMBI, CDS.
+
+B11: keep.
+
+B0: keep.
+
+Add note: "Para B4, B6, B7 e B10, a extração deve ser suficiente para montar depois um modelo: definição da variável, transformação, horizonte, desempenho e falsos alarmes (ver colunas novas da tabela e fichas de variáveis)."
+
+4. HORIZONTES — keep all rules; add: "registre também a fase do ciclo em que o indicador sinaliza, quando o estudo informar".
+
+5. MÉTODOS — expand with implementation details.
+
+6. ESTRATÉGIA DE BUSCA — add new keyword groups for A6 and A7 in three languages; add instruction to record strings and filters used per lote; keep bases; keep snowball.
+
+7. META/COTAS — updated quotas: B0 25; B6 28; B1 18; B2 18; B3 12; B4 26; B5 18; B7 12; B8 10; B9 10; B10 12; B11 8; Brasil 15. Sum 212. Sub-quotas for A6 and A7. Keep meta 200. Keep inclusion/exclusion/dedup; maybe add to exclusão: "estudos apenas sobre determinantes de crescimento de longo prazo sem ligação com crise"? Not necessary; keep as is.
+
+8. TABELA — original columns + appended: data_inicio_evento | fase_do_ciclo | definicao_variavel | transformacao | sinal_esperado | pronto_para_modelo. Filling rules for new columns:
+- data_inicio_evento: mês/trimestre de início conforme regra de datação do estudo; "não datado" se ausente.
+- fase_do_ciclo: fase em que o indicador foi medido/testado; "não informado" se ausente.
+- definicao_variavel: definição operacional do(s) indicador(es) central(is) conforme o estudo (o que mede, unidade, cobertura); "não informado" se ausente.
+- transformacao: transformação usada pelo estudo (nível, variação 12/36 meses, hiato, z-score, razão/PIB etc.); "não informado".
+- sinal_esperado: direção do sinal antes da crise conforme o estudo; "não informado".
+- pronto_para_modelo: "sim" se, com o que foi lido, é possível preencher definição, transformação, horizonte e desempenho; "parcial" se falta um campo; "não" caso contrário; "não avaliado" se só metadados.
+
+9. HONESTIDADE — strengthen verification workflow.
+
+10. LOTES — reorganized: Lote 1 B0; Lote 2 B6 e B7; Lote 3 B4 e B9; Lote 4 B5 e B1; Lote 5 B2 e B3; Lote 6 B10 e B11; Lote 7 B8, Brasil, comparáveis, episódios e casos sem crise; Lote 8 bola de neve, lacunas e fichas de variáveis. Keep joining rules and per-lote deliverables; add (vi) strings e filtros usados no lote; final consolidado: add fichas de variáveis (tabela: variável, bloco, definição, fonte, frequência, defasagem, transformação, sinal, horizonte, desempenho, falsos alarmes, estudos que a sustentam) — "uma linha por variável, priorizando as que servem a 24-48 meses, com atenção a B4, B6, B7 e B10 sem excluir as demais".
+
+Also add to per-lote deliverables: contagem por bloco etc. (keep).
+
+Also add: "registre as strings de busca efetivamente usadas e os filtros aplicados" in per-lote deliverables (addresses A9).
+
+Also the "casos sem crise" column exists. Good.
+
+Also keep "Meta orientativa: pelo menos 10% dos estudos tratem de falsos alarmes..." in section 2.
+
+Also keep "Bola de neve: 10 a 20 estudos mais centrais".
+
+Also keep "id_lote L<n>-<seq>".
+
+Also keep "nivel_leitura", "grau_evidencia" rules.
+
+Also keep "verificacao_DOI_URL" rule; strengthen: "confirme em pelo menos uma base bibliográfica (Crossref, OpenAlex, Semantic Scholar) ou no site do veículo; registre 'ok' ou 'não verificado'".
+
+Also add to section 9: "Se o DOI não resolver, procure o título normalizado em outra base; se nada confirmar, descarte e anote."
+
+Also the A1 [7.0] defect: future date. Fix by removing "(versão final, 23/12/2026)" and describing the article without date: "Um artigo de opinião do Poder360, de Camila Nascimento, intitulado 'Lula 4 enfrenta cenário internacional pior que o Dilma 2 de 2015', sustenta..." and add "A data do artigo não restringe a busca: estudos de qualquer ano entram." Also remove "outubro de 2026" from the dívida claim? The claim "dívida bruta em 83,7% do PIB (outubro de 2026)" — the evaluator flagged the future date issue. The numbers are hypotheses from the article; keeping "outubro de 2026" keeps the future-date problem. I could keep the claim but mark: "trate como hipótese a ser verificada em dados oficiais (Banco Central do Brasil, Tesouro Nacional)". The instruction says don't invent numbers not in the prompt — these are in the prompt, so keeping them is fine. But the future date issue: the evaluator said the future date makes real search inconsistent. The fix: remove the date from the version line and note that the article's date must not constrain the search. I'll keep the article's claims but phrase: "dívida bruta em 83,7% do PIB segundo o artigo" without "outubro de 2026"? Removing "(outubro de 2026)" loses info but fixes the inconsistency. Hmm — the claims are hypotheses anyway; the date reference is part of the article's claim. I'll keep "83,7% do PIB" and drop the parenthetical date, and add a note: "as datas e números citados no artigo são afirmações a verificar, não parâmetros da busca". Also Selic 13,75% keep. Also "Lula 4" and "Dilma 2 de 2015" keep as narrative references with neutrality requirement.
+
+Also add: "Se a data do artigo estiver no futuro em relação ao momento da busca, ignore a data e use o artigo apenas como lista de variáveis candidatas." That directly addresses the defect.
+
+Now, also address A2's "falta análise da fase do ciclo": add to section 3 preamble and column fase_do_ciclo; also in section 4 add rule: "quando o estudo informar em que fase do ciclo o sinal aparece (expansão inicial/tardia, desaceleração), registre em fase_do_ciclo".
+
+Also A9's "filtros por horizonte, país ou método": add to section 6: "use filtros e refinamentos (período, área, tipo de documento) e registre os que aplicou".
+
+Also A9's "não há listagem de estudos" — that's about the AI's output, not the prompt; the prompt already demands tables. Fine.
+
+Also A10's "vintages, séries revisadas" — in section 5 already ("uso de dados em tempo real (vintages) ou de séries revisadas"). Keep and emphasize in table column dados_tempo_real. Good.
+
+Now let me also double-check requirement: "blocos de indicadores B0 a B11" — keep B0-B11. "separação por horizonte H0 a H3 e HX" — keep. "estratégia de busca em português, inglês e espanhol" — keep. "meta de 200 estudos únicos com cotas" — keep. "inclusão, exclusão e deduplicação" — keep. "tabela de extração com as mesmas colunas" — keep original columns + append new ones (I'll explicitly say the original columns are preserved and new ones are appended at the end). "regras de integridade e execução em lotes" — keep.
+
+Also "ponto de partida tratado como hipótese" — keep. "definições operacionais dos eventos" — keep. "países comparáveis e casos sem crise" — keep. "papel e exigência de busca real" — keep.
+
+Now write it all in Portuguese. Watch word count: aim ~2800-3200 words for prompt. Let me draft.
+
+Draft prompt:
+
+---
+
+PROMPT DE PESQUISA: INDICADORES ANTECEDENTES DE 24 A 48 MESES PARA GRANDE RECESSÃO OU COLAPSO EM ECONOMIA COMPARÁVEL AO BRASIL
+(versão revisada)
+
+PAPEL
+Você é uma equipe de pesquisa econômica especializada em macroeconomia de mercados emergentes, sistemas de alerta antecedentes (early warning systems), previsão de recessões e revisão sistemática. Sua tarefa é LOCALIZAR, VERIFICAR e EXTRAIR estudos macroeconômicos reais, usando busca real na web e em bases acadêmicas. Você não deve opinar sobre política nem prever a economia brasileira. Deve reunir a evidência que permitirá construir, depois, um modelo de indicadores antecedentes capaz de sinalizar com 24 a 48 meses de antecedência uma grande recessão ou um colapso em uma economia parecida com a brasileira. Para isso, cada extração deve conter informação suficiente para montar o modelo depois: definição da variável, transformação, horizonte testado, desempenho reportado e falsos alarmes — com atenção especial, mas não exclusiva, aos blocos de empresas, famílias e emprego (B4, B6, B7) e de política e instituições (B10).
+
+Se você NÃO tem acesso a busca real na web ou a bases acadêmicas, diga isso logo no início e não produza lista de estudos. Uma lista gerada só de memória

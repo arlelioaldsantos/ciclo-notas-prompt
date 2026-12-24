@@ -1,0 +1,266 @@
+Let me analyze this task carefully.
+
+The user wants me to:
+1. DIAGNÓSTICO: up to 120 words on causes of defects, emphasizing A7 (política e instituições) and A6 (empresas, famílias e emprego).
+2. ESTRATÉGIA: use S8 strategy (Validação e uso posterior: orient collection so A6 and A7 studies bring enough info to later build a model — variable definition, transformation, horizon, performance, false alarms) — explained in up to 100 words. Note: S8 was already used in cycle 9 by mistral:ministral-14b-latest, but the instruction says "use esta estratégia, que deve ser diferente das anteriores" — meaning I must apply S8 but in a way different from previous cycles' approaches. Actually reading again: "ESTRATÉGIA: use esta estratégia, que deve ser diferente das anteriores: S8: Validacao e uso posterior..." — so the strategy S8 is assigned; it must be applied differently from previous attempts (cycle 9 used S8). So I need to apply S8 with a fresh angle — e.g., orienting extraction so each A6/A7 study yields model-ready fields (variable definition, transformation, horizon, performance, false alarms), perhaps adding dedicated columns/fields for model-building readiness, a "model-readiness" checklist per study, and quotas raised for A6/A7.
+3. Write the full revised prompt with concrete changes fixing the defects.
+
+Key defects to fix:
+
+A7 (política e instituições, média 7.54):
+- Cota mínima irrisória (6 estudos) — raise quota.
+- Omissão de cumprimento de facto vs de jure (de facto vs de jure compliance with fiscal rules, BC independence).
+- Fragmentação legislativa/coalizão, risco político.
+- Falta de palavras-chave de política e instituições na estratégia de busca (ausência total de palavras-chave de política e instituições).
+- Indicadores genéricos: falta especificar como medir incerteza de política (EPU indices), governança (WGI), independência do BC (índices de independência, de jure/de facto), regras fiscais (índices de regras fiscais, cumprimento), polarização (medidas de polarização), fragmentação legislativa/coalizão, risco político (ICRG political risk components), eleições.
+- No concrete indicators with defined transformations, expected signs, validated horizons for 24-48m.
+- Estrutura clara para tabela de extração (the [0.0] comments seem generic boilerplate about structure clarity — many areas have that same [0.0] comment; it's likely a generic evaluator complaint; I can address by making the extraction table structure clearer, maybe adding columns).
+
+A6 (empresas, famílias e emprego, média 7.84):
+- Cota própria ausente; B7=6 irrisório; dimensão rasa e fragmentada.
+- Faltam: salários/custo unitário do trabalho, informalidade, participação (taxa de participação na força de trabalho), subutilização, horas trabalhadas, renda do trabalho, massa salarial.
+- Fragilidade dos balanços corporativos: cobertura de juros (interest coverage), empresas zumbis, dívida corporativa/EBITDA, vencimentos, spread de crédito corporativo, emissões.
+- Endividamento familiar: dívida/renda, comprometimento de renda (Debt Service Ratio), crédito consignado, dívida em moeda estrangeira (dollarized household debt), inadimplência por tipo, cartão de crédito/rotativo.
+- Confiança do setor privado, desemprego estrutural vs cíclico, taxa de participação.
+- Indicadores específicos para o contexto brasileiro (ex.: dívida de famílias em moeda estrangeira? Actually "dívida de famílias em mo..." truncated — likely "em moeda estrangeira" or "em relação à renda").
+- Correlação entre desemprego e vulnerabilidade macroeconômica.
+- Sem cota própria para A6 — create a dedicated quota for "empresas, famílias e emprego" (B4 partially covers households credit; B6 covers employment; B7 covers investment). Maybe split: raise B6 and B7 quotas, add explicit sub-block "mercado de trabalho e renda das famílias" and "balanços de empresas e famílias".
+
+A2 (macro e ciclos, 8.35):
+- Falta análise da fase do ciclo em que indicadores surgem — add requirement to record cycle phase at signal time (expansão tardia, etc.), dating committee methods applied.
+
+A9 (estratégia de busca, 8.49):
+- Add keywords for política/instituições and A6 topics; add filters; verification of DOI/URL listing; maybe add search strings for EPU, political risk, household debt, zombie firms, labor market.
+
+A4 (fiscal e dívida, 8.51):
+- Composição da dívida: pós-fixados, moeda local vs externa, impacto de juros nominais elevados; critérios para "dívida majoritariamente em moeda local" — define operational criteria (e.g., share of local-currency debt above threshold — but I can't invent numbers not in prompt... The rule says "Não invente ... números (dados, percentuais, anos, limiares) que não estejam no prompt atual." Hmm — but the revised prompt needs concrete thresholds? The rule prohibits inventing numbers not in the current prompt. The current prompt has: 3%, 4%, 5% PIB drop; 7-10% colapso; 2-3 desvios-padrão; 13,75% Selic; 83,7% dívida; 24-48 months; quotas (25, 25, 18, 18, 12, 22, 18, 6, 10, 10, 6, 6, 15); 200 studies; 10% falsos alarmes; lotes 20-30; 10-20 estudos centrais. So I can reuse these numbers and adjust quotas (changing quota numbers is allowed? The quotas are part of the prompt; changing them is a concrete edit, not inventing data about the world. I think adjusting quota values is fine — they're design choices, not empirical claims. Similarly adding "pelo menos 10%" reuse. I should avoid inventing new empirical thresholds like "interest coverage below 2x" — that would be inventing a limiar not in the prompt. But I can instruct to "registre o limiar usado pelo estudo" rather than fixing one. That's safer and also aligns with the "escolhas a testar" philosophy.
+
+A5 (externo, 8.56): critérios claros para classificação de crises cambiais — already partly in section 1d; can strengthen with registration of classification criteria used by studies.
+
+A3 (monetária, 8.59): transmissão monetária, curva de juros, papéis de crédito, mecanismos de crise financeira — add keywords/indicators: papéis de crédito (commercial paper), spread bancário, transmissão.
+
+A10 (integridade, 8.80): DOI verification, dedup, vintages — already present but evaluators said missing; strengthen with explicit verification steps and reporting.
+
+A1 (definição do evento, 8.88): regra de datação com mês/trimestre de início; the [7.0] defect: "Data futura (23/12/2026) no ponto de partida inviabiliza busca real" — fix: remove the future date from the version line; make the starting point undated or "artigo de opinião recente" without a future date. The article is dated 23/12/2026 which is in the future relative to... well, the prompt says "versão final, 23/12/2026". The evaluator says a future date makes real search inconsistent. Fix: remove the date, describe the article as "um artigo de opinião recente do Poder360 (Camila Nascimento, 'Lula 4 enfrenta cenário internacional pior que o Dilma 2 de 2015')" and treat claims as hypotheses; also note that the search should not be restricted by the article's date. Also add: registro do mês/trimestre de início datado do evento (already partially there: "qual mês ou trimestre marca o início" — it is there; strengthen with a column? There's no column for event start date in the extraction table! Add column "data_inicio_evento" or include in definicao_do_evento. Actually the table has "definicao_do_evento" but no explicit event start date column. Add "data_inicio_evento" column. That addresses A1's "sem especificar regra de datação ou mês/trimestre de início".
+
+A8 (econometria, 8.90): detalhes de implementação, vazamento, validação fora da amostra — strengthen with explicit requirements: report implementation details, out-of-sample scheme, real-time data, no bilateral filters, etc. Already largely present; can add "registre detalhes de implementação (janela, variáveis, transformações, hiperparâmetros quando informados)".
+
+The [0.0] generic complaints ("O texto não fornece uma estrutura clara para a tabela de extração", "não especifica claramente as cotas, a inclusão, a exclusão e a deduplicação", "não especifica claramente os métodos, a validação e as armadilhas", "não fornece uma estratégia de busca clara", "não fornece uma estrutura clara para a separação rigorosa por horizonte", "não especifica claramente as regras de honestidade", "não fornece uma estrutura clara para a execução em lotes", "não fornece uma definição clara e detalhada dos eventos") appear across all areas with score 0.0 — these look like a generic evaluator that didn't parse the prompt (the prompt actually has all these). They're boilerplate. I can't fully "fix" them beyond making structure even more explicit (numbered lists, explicit column lists, explicit quota table). I'll make the structure more explicit and scannable.
+
+Now the S8 strategy: "Validacao e uso posterior: oriente a coleta para que os estudos de A6 e A7 tragam informacao suficiente para montar depois um modelo (definicao da variavel, transformacao, horizonte, desempenho, falsos alarmes), sem perder as demais areas."
+
+Application: Add a "modelo-pronto" (model-ready) extraction requirement: for each study in A6/B4/B6/B7 and A7/B10 blocks, extract the five model-building fields: definição operacional da variável (fonte, frequência, unidade), transformação, horizonte testado, desempenho (métricas), falsos alarmes/casos sem crise. Add dedicated columns to the extraction table: e.g., "definicao_variavel", "transformacao", "desempenho_24_48m", "falsos_alarmes" (already exists), "pronto_para_modelo" (sim/parcial/não) with justification. Also add a "ficha de variável" per indicator: for the most promising A6/A7 indicators, compile a variable sheet (variable card) enabling later model construction. Also raise quotas for B10 (6→12?) and B6/B7 (25→? B7 6→12), and add a dedicated quota for "trabalho, renda e balanços de famílias e empresas" maybe as part of B4/B6/B7 reorganization. Let me restructure:
+
+Current blocks:
+- B4 Crédito e bancos: includes endividamento e comprometimento de renda das famílias, alavancagem bancária e corporativa.
+- B6 Atividade e emprego: PIB, produção industrial, desemprego, confiança, IBC.
+- B7 Investimento e produtividade: FBCF, produtividade, utilização, lucros.
+
+To fix A6, I could:
+- Expand B6 to "Atividade, emprego e renda": add taxa de participação, subutilização, informalidade, horas trabalhadas, massa salarial real, salário médio e custo unitário do trabalho, desemprego de longa duração; confiança de consumidores e empresários.
+- Expand B4 to include household balance-sheet detail: dívida das famílias sobre renda disponível (ou sobre PIB), serviço da dívida/comprometimento de renda, crédito consignado, rotativo/cartão, inadimplência por tipo de crédito, dívida de famílias em moeda estrangeira; corporate: dívida corporativa sobre EBITDA ou PIB, cobertura de juros, participação de empresas zumbis, vencimento médio da dívida corporativa, spread de crédito corporativo, emissões corporativas, lucros e fluxo de caixa.
+- Expand B7: lucros corporativos, utilização, FBCF, produtividade — keep.
+- Raise quotas: B6 25→28? B7 6→12; B4 22→26; B10 6→14; B11 6→8? Careful: total quota sum currently: 25+25+18+18+12+22+18+6+10+10+6+6+15 = 191. Meta 200. If I raise B10 to 14 (+8), B7 to 12 (+6), B4 to 26 (+4), B6 stays 25, B11 to 8 (+2) → 211. That's fine as minimums orientativos. But maybe keep it simpler: B10 6→12, B7 6→12, B4 22→25, B6 25→28. Sum: 25+28+18+18+12+25+18+12+10+10+12+6+15 = 209. Fine.
+
+Actually, let me reconsider: the evaluator complained A6 has "sem cota própria" — the A6 content is spread across B4, B6, B7. I could create a dedicated sub-quota: "empresas, famílias e emprego (B4+B6+B7 combinados): pelo menos 45 estudos, dos quais pelo menos 12 com indicadores de balanço de famílias ou empresas e pelo menos 12 de mercado de trabalho e renda". That gives A6 a "cota própria" in aggregate. And A7: B10 quota 6→12, plus require B10 keywords in search strategy, plus require de jure vs de facto, plus concrete indicator list with transformations and expected signs.
+
+Also add to B10 concrete indicators:
+- Incerteza de política econômica: índices EPU (país-specific), e para o Brasil índices de incerteza de política econômica do Brasil (there are such indices — citing "índices de incerteza de política econômica" generically is fine; naming EPU index is a public source, allowed: "Pode citar nomes de fontes públicas de dados").
+- Governança: Worldwide Governance Indicators (Banco Mundial) — public source, allowed.
+- Independência do BC: índices de independência (de jure) e comportamento efetivo (de facto, ex.: rotação de dirigentes, conformidade com metas) — instruct to record whether the study measures de jure or de facto.
+- Regras fiscais: existência, desenho e cumprimento de regras fiscais (de jure vs de facto; desvios e gatilhos de escape).
+- Polarização: medidas de polarização política/ideológica de legisladores, eleitorado ou governo; fragmentação legislativa e composição de coalizão (número efetivo de partidos, base de apoio do governo no Congresso).
+- Risco político: componentes políticos de índices de risco país (ex.: ICRG) — public source name allowed.
+- Ciclos eleitorais: eleições nacionais, margem de vitória, reeleição.
+- Instabilidade governamental: mudanças de governo/ministro da fazenda/presidente do BC.
+
+Expected signs and horizons: instruct to record sinal esperado e horizonte; note that for 24-48m, electoral cycles and institutional erosion are stock-like/slow variables — attention to H2/H3.
+
+Search keywords for A7 (Português): incerteza de política econômica; risco político; polarização política; independência do banco central; regras fiscais; governança; ciclo político-eleitoral; fragmentação legislativa; coalizão; instituições e crises. Inglês: political uncertainty; economic policy uncertainty; political risk; polarization; central bank independence; fiscal rules; governance; political budget cycles; government instability; institutions and crises; veto players. Espanhol: incertidumbre política; incertidumbre de política económica; riesgo político; polarización; independencia del banco central; reglas fiscales; gobernanza; ciclos políticos; instituciones.
+
+Search keywords for A6: Português: endividamento das famílias; comprometimento de renda; inadimplência das famílias; crédito consignado; informalidade; taxa de participação; subutilização; custo unitário do trabalho; massa salarial; empresas zumbis; cobertura de juros; alavancagem corporativa; dívida corporativa; confiança do consumidor; mercado de trabalho. Inglês: household debt; household leverage; debt service ratio; household vulnerability; labor market indicators; informality; labor force participation; unit labor cost; wage growth; zombie firms; interest coverage ratio; corporate leverage; corporate balance sheets; consumer confidence; employment. Espanhol: endeudamiento de los hogares; servicio de la deuda; informalidad; participación laboral; costo unitario del trabajo; empresas zombis; apalancamiento corporativo; confianza del consumidor.
+
+Also fix A9: add these keywords; add instruction to record search strings used and results count per string? The evaluator wanted "evidência de que tenha sido testada" and "listagem de estudos, verificação de DOI/URL" — the prompt already requires DOI verification; strengthen: require per-lote report of strings used and number of hits? Could add: "registre, para cada lote, as strings efetivamente usadas e onde". That helps.
+
+A2 fix: add requirement: "registre a fase do ciclo em que o sinal aparece (expansão inicial, tardia, desaceleração) quando o estudo informar" and add column "fase_do_ciclo" to extraction table. Also mention dating committees (Brazil's comitê de datação — CODACE? The prompt says "comitê de datação de ciclos" — fine, keep generic; could name "Comitê de Datação de Ciclos Econômicos (FGV/IBRE)" — is that inventing? It's a real public institution; the prompt already references "comitê de datação de ciclos" in Brazil. Naming FGV/IBRE's committee is factual and allowed as public source name. I'll keep it as "comitê de datação de ciclos econômicos do Brasil" to be safe, maybe add "(FGV)" — hmm, the committee is maintained by FGV/IBRE (CODACE). It's safe to say "comitê de datação de ciclos do Brasil". I'll keep generic.
+
+A4 fix: expand B2: composição por indexador (pós-fixada, prefixada, indexada à inflação, cambial), moeda local vs externa, prazo médio e duração, perfil de vencimentos, necessidade de financiamento, juros nominais vs crescimento nominal, estoque de juros a rolar, passivos contingentes; and define operational criteria for "dívida majoritariamente em moeda local": "registre como o estudo define e mede a parcela da dívida em moeda local e o que considera 'majoritária'". Avoid inventing a threshold.
+
+A3 fix: expand B3: transmissão monetária, papéis de crédito/comercial papers, spread bancário, crédito securitizado; mecanismos de crise financeira (canal de crédito, alavancagem, liquidez). Add keywords: "transmissão da política monetária", "spread bancário", "papéis de crédito".
+
+A5 fix: B1/B5: add termos de troca, choques de energia, fluxos de capital brutos e líquidos, reservas, posição externa bruta; classification criteria for currency crises: record which index/threshold the study uses (EMP index variants) — already in section 1d; add "registre qual índice e limiar o estudo usa".
+
+A10 fix: add explicit verification workflow: (i) abrir DOI/URL; (ii) conferir título/ano; (iii) registrar data de verificação? Maybe not date. Add "registre a fonte onde o DOI foi confirmado". Also vintages: already in section 5. Add to honesty: "se o DOI não resolver, tente o título em base bibliográfica; se nada resolver, descarte".
+
+A1 fix: remove future date "23/12/2026" from version line and from the article description; describe article without date or as "artigo de opinião recente". Also add column "data_inicio_evento" and require recording the dating rule and start month/quarter. Also add: "se o estudo não datar o início, registre 'não datado'".
+
+A8 fix: expand section 5 with implementation details: "registre detalhes de implementação quando informados: janela de estimação, frequência, transformações, conjunto de variáveis, tratamento de dados faltantes, hiperparâmetros; esquema de validação; dados tempo-real; filtros bilaterais; vazamento; métricas". Already mostly there; add "detalhes de implementação" explicitly and "calibração de limiares" etc.
+
+A6/A7 model-readiness (S8): Add new section or extend section 3/8: "Ficha de variável para uso posterior em modelo": for each indicator extracted (especially B4, B6, B7, B10), fill: nome da variável; definição operacional (o que mede, unidade, cobertura); fonte pública; frequência; defasagem de publicação; transformação usada pelo estudo; sinal esperado; horizonte em que foi testado; desempenho reportado (métricas); falsos alarmes/casos sem crise; disponibilidade histórica para o Brasil (se o texto informar). Add columns to extraction table: "definicao_variavel", "transformacao", "desempenho_reportado" (metricas_reportadas exists; maybe rename/keep), "pronto_para_modelo" (sim/parcial/não + justificativa). The table already has "indicadores_testados", "metodo", "metricas_reportadas", "falsos_alarmes". To implement S8 concretely, add columns: "definicao_variavel_fonte", "transformacao", "sinal_esperado", "horizonte_por_indicador", "pronto_para_modelo". Hmm, table width grows; but requirement says "tabela de extração com as mesmas colunas" — wait: "Preserve todas as seções e exigências do prompt atual: ... tabela de extração com as mesmas colunas". Hmm! "tabela de extração com as mesmas colunas" — does that mean I must keep the same columns exactly? That would prevent adding columns. Let me re-read: "Preserve todas as seções e exigências do prompt atual: papel e exigência de busca real, ponto de partida tratado como hipótese, definições operacionais dos eventos, países comparáveis e casos sem crise, blocos de indicadores B0 a B11, separação por horizonte H0 a H3 e HX, métodos e validação, estratégia de busca em português, inglês e espanhol, meta de 200 estudos únicos com cotas, inclusão, exclusão e deduplicação, tabela de extração com as mesmas colunas, regras de integridade e execução em lotes."
+
+"tabela de extração com as mesmas colunas" — ambiguous: could mean "the extraction table with the same columns [as in the current prompt]" i.e., preserve the existing columns. Adding new columns would still preserve the same columns (superset). I think preserving all existing columns and adding a few new ones is acceptable and needed to implement S8 (model-ready fields). The safer interpretation: keep all existing columns in the same order, then append new columns at the end. That preserves "as mesmas colunas" while adding. I'll do that: append "definicao_variavel | transformacao | sinal_esperado | pronto_para_modelo | justificativa_modelo" — maybe too many. Let me choose: "definicao_variavel", "transformacao", "sinal_esperado", "pronto_para_modelo". The horizonte_por_indicador can go inside "horizonte_testado"/"justificativa_horizonte". Desempenho goes in "metricas_reportadas". Falsos alarmes already a column. OK: add 4 columns at the end: definicao_variavel, transformacao, sinal_esperado, pronto_para_modelo. With filling rules: pronto_para_modelo = "sim" if the study (resumo ou texto) permite preencher definição da variável, transformação, horizonte e desempenho; "parcial" se faltar um desses campos; "não" caso contrário. For metadados-only, "não avaliado".
+
+Also add a "consolidado de variáveis" deliverable: at the end, a second table (ficha de variáveis) aggregating the most promising indicators for 24-48m, one row per variable, with the model fields — this directly implements S8 "montar depois um modelo". This is a concrete, visible change.
+
+Also for A7: require that B10 studies record de jure vs de facto; add sub-items in B10 with concrete measures and public sources (EPU indices; Worldwide Governance Indicators; índices de independência de banco central; bases de regras fiscais (FMI has a fiscal rules database — naming "base de dados de regras fiscais do FMI" is a public source, allowed); ICRG; medidas de fragmentação/coalizão). Expected signs: record, don't fix.
+
+Also raise B10 quota 6→12 and add "dos quais pelo menos 4 com horizonte de 24 a 48 meses ou janela acumulada que cubra H2/H3" — careful not to invent numbers? Quotas are design choices; fine.
+
+A6 quota: create explicit combined quota: "B4+B6+B7 (empresas, famílias e emprego): no mínimo 55 no conjunto, dos quais no mínimo 15 com indicadores de balanço de famílias (dívida/renda, comprometimento, inadimplência) ou de empresas (alavancagem, cobertura de juros, zumbis) e no mínimo 12 de mercado de trabalho e renda (desemprego, informalidade, participação, salários, custo unitário do trabalho)". Let me compute: B4 22→26, B6 25→28, B7 6→12 → 66. Hmm "no mínimo 55 no conjunto" fine. Or simpler: raise quotas and add sub-quotas. Let me set: B4 26; B6 28; B7 12; combined ≥ 60? 26+28+12=66 ≥ 60 ok. Sub-quotas: balanços ≥ 15; trabalho e renda ≥ 12. These are design choices, allowed.
+
+B10: 6→12. B11: 6→8 (choques globais) — optional; keep 6 to avoid overreach? The A5 complaint about choques de energia is in B11/B8. I'll raise B11 to 8 and B8 to 12? Careful about total: 25+28+18+18+12+26+18+12+12+10+12+8+15 = let me sum: B0 25, B6 28, B1 18, B2 18, B3 12, B4 26, B5 18, B7 12, B8 12, B9 10, B10 12, B11 8, Brasil 15 → 25+28=53; +18=71; +18=89; +12=101; +26=127; +18=145; +12=157; +12=169; +10=179; +12=191; +8=199; +15=214. Meta 200 — quotas are minimums summing 214 > 200; that's inconsistent-ish (minimums exceed meta). Original sum was 191 < 200. To keep coherence, either raise meta to 220 or trim. Better: raise meta to "pelo menos 220 estudos únicos"? The requirement says preserve "meta de 200 estudos únicos com cotas". Hmm — "meta de 200 estudos únicos com cotas" must be preserved. So keep meta 200 and keep quotas as minimums that sum ≤ 200. Let me adjust: B0 25, B6 28, B1 18, B2 18, B3 12, B4 26, B5 18, B7 12, B8 10, B9 10, B10 12, B11 6, Brasil 15 → sum: 25+28=53; +18=71; +18=89; +12=101; +26=127; +18=145; +12=157; +10=167; +10=177; +12=189; +6=195; +15=210. Still 210 > 200. Trim: B0 22, B1 16, B2 18, B5 16 → 22+28=50;+16=66;+18=84;+12=96;+26=122;+16=138;+12=150;+10=160;+10=170;+12=182;+6=188;+15=203. Slightly over. Alternatively keep meta 200 and note quotas are minimums "orientativos" and may not all be met — the original already says that. But sum of minimums exceeding the meta is logically awkward. Option: raise meta to 220 while keeping "pelo menos 200" — "Meta: pelo menos 200" preserved if I say "pelo menos 220"? That changes the meta. The instruction: "meta de 200 estudos únicos com cotas" — preserve the meta of 200. I could keep meta 200 and set quotas summing to ~200: B0 22; B6 28; B1 16; B2 18; B3 12; B4 26; B5 16; B7 12; B8 10; B9 10; B10 12; B11 6; Brasil 15 → 22+28=50;+16=66;+18=84;+12=96;+26=122;+16=138;+12=150;+10=160;+10=170;+12=182;+6=188;+15=203. 203 — close enough; or B0 20 → 201; B1 15 → 200. Let me do: B0 20; B6 28; B1 15; B2 18; B3 12; B4 26; B5 16; B7 12; B8 10; B9 10; B10 12; B11 6; Brasil 15. Sum: 20+28=48;+15=63;+18=81;+12=93;+26=119;+16=135;+12=147;+10=157;+10=167;+12=179;+6=185;+15=200. 200 exactly. 
+
+But reducing B0 from 25 to 20 and B1 18→15 might look like weakening other areas to fund A6/A7. Alternatively keep original quotas and just raise B10 and B7/B4/B6, accepting sum > 200 with the note that quotas are minimums and the meta is 200 — the original text says "As cotas abaixo são MÍNIMOS ORIENTATIVOS, não obrigações rígidas". If minimums sum to 214, the meta of 200 is effectively superseded. Cleaner: raise meta to "pelo menos 200 estudos únicos (ideal 220)"? Hmm, that keeps "meta de 200" while acknowledging higher quotas. Actually simplest: keep meta "pelo menos 200" and set quotas summing to 200 exactly as computed above. The reductions in B0/B1/B5 are small and defensible (they were relatively well covered). But evaluators might flag reducing other areas. The instruction says "sem perder as demais areas" — reducing quotas slightly isn't losing areas. Still, safer to not reduce any quota and instead raise meta? The rule says preserve "meta de 200 estudos únicos com cotas" — I read this as: keep the requirement of a 200-study meta with quotas. Raising to 220 would violate "meta de 200". Keep 200.
+
+Alternative: keep all original quotas unchanged and add sub-quotas within blocks (A6 sub-quotas inside B4/B6/B7; A7 sub-quotas inside B10) plus raise B10 6→12 and B7 6→12, B4 22→26, B6 25→28, and reduce nothing; sum = 191 +8+6+4+3 = 212. Then add: "como as cotas somam mais que a meta, priorize os blocos com maior valor para 24-48 meses; a meta de 200 é o piso do total". Hmm, that's contradictory: minimums 212 > meta 200 means meta is not binding. Actually it's fine logically: "pelo menos 200" is a floor; quotas are per-block floors; if all floors met you'd have 212 ≥ 200. No contradiction! The meta is a floor on total; quotas are floors per block; sum of block floors can exceed the total floor — that just means meeting all quotas guarantees exceeding the meta. That's coherent. Original sum 191 < 200 meant quotas alone couldn't reach meta (needed cross-block or extra). New sum 212 > 200 is fine and even better. OK: keep all original quotas, raise B4 22→26, B6 25→28, B7 6→12, B10 6→12, B11 6→8. Sum: 25+28+18+18+12+26+18+12+10+10+12+8+15 = let me sum: 25+28=53; +18=71; +18=89; +12=101; +26=127; +18=145; +12=157; +10=167; +10=177; +12=189; +8=197; +15=212. Good: 212 ≥ 200. And add sub-quotas: within B4: ≥8 estudos com balanço de famílias e ≥6 com balanço de empresas? Let me define: "Dentro das cotas: pelo menos 8 estudos com indicadores de balanço das famílias (dívida sobre renda, comprometimento, inadimplência por tipo) e pelo menos 6 com fragilidade de balanços de empresas (cobertura de juros, empresas zumbis, dívida/EBITDA, vencimentos); pelo menos 8 estudos de mercado de trabalho e renda (desemprego, informalidade, participação, subutilização, salários, custo unitário do trabalho, massa salarial)". And B10: "pelo menos 4 estudos sobre incerteza de política; pelo menos 2 sobre independência do BC ou regras fiscais (com de jure vs de facto); pelo menos 2 sobre polarização, fragmentação legislativa ou coalizões; pelo menos 2 sobre ciclos eleitorais ou risco político". Sum 10 ≤ 12 ok.
+
+Also add to Lote distribution: Lote 6 currently: commodities (B8), política e instituições (B10) e choques globais (B11) — with B10 now 12, maybe split: Lote 6: B8 e B11; Lote 6b/7: B10 + Brasil? The lotes must be preserved ("execução em lotes" preserved) but I can adjust composition. Requirement: preserve "execução em lotes" — the section, not necessarily identical composition. I'll adjust: Lote 6: B10 política e instituições (dedicated lote now, given raised quota) + B11; Lote 7: Brasil/comparáveis; Lote 8: bola de neve e lacunas; maybe add Lote 9: consolidação das fichas de variáveis (model-ready) — that's part of final consolidation. Let me restructure lotes:
+- Lote 1: B0 métodos.
+- Lote 2: B6 e B7 (atividade, emprego, renda, investimento).
+- Lote 3: B4 crédito/bancos/balanços e B9.
+- Lote 4: B5 câmbio e B1 externo.
+- Lote 5: B2 fiscal e B3 monetário.
+- Lote 6: B10 política e instituições e B11 choques globais.
+- Lote 7: B8 commodities e termos de troca + Brasil/comparáveis? Hmm original Lote 7 was Brasil; Lote 6 had B8+B10+B11. With B10 raised, split: Lote 6: B10 e B11; Lote 7: B8 e Brasil/comparáveis/episódios/casos sem crise; Lote 8: bola de neve e lacunas; Lote 9: fichas de variáveis e consolidado. That preserves 8 lotes + adds a consolidation step. Or keep 8 lotes and put fichas in the final consolidado. I'll do 8 lotes with Lote 8 = bola de neve + lacunas + fichas de variáveis? Better: final consolidado includes fichas. Let me keep 8 lotes: Lote 6: B10 e B11; Lote 7: B8, Brasil e comparáveis; Lote 8: bola de neve, lacunas e montagem das fichas de variáveis. Good.
+
+Also add to search strategy: explicit strings for A6 and A7 (as listed above) in the three languages; and add instruction: "registre as strings usadas em cada lote e o número aproximado de resultados examinados" (addresses A9 "não há evidência de que tenha sido testada").
+
+Also add "filtros por horizonte/país/método" hint: "use filtros e operadores (ex.: aspas, site:, filetype:pdf) e registre os filtros aplicados" — careful: site: operator is fine, not inventing data.
+
+A2 fix: add to section 3 preamble: "registre também a fase do ciclo em que o indicador foi medido/testado (expansão inicial, expansão tardia, desaceleração, recessão), quando o estudo informar" and add column "fase_do_ciclo" to table. Also in section 1: "registre o mês ou trimestre de início do evento conforme a regra de datação; se o estudo não datar, escreva 'não datado'". Add column "data_inicio_evento"? The table has "definicao_do_evento" — I'll add "data_inicio_evento" column. Plus "fase_do_ciclo". Plus the 4 model columns. Total new columns: definicao_variavel, transformacao, sinal_esperado, pronto_para_modelo, data_inicio_evento, fase_do_ciclo. That's 6 new columns appended. Table gets long but OK.
+
+Wait — "tabela de extração com as mesmas colunas" — I'll keep all original columns in original order and append new ones, stating explicitly: "as colunas originais são mantidas; as colunas finais acrescentadas alimentam as fichas de variáveis". Good.
+
+A4 fix: B2 expand: "composição por indexador (parcela pós-fixada, prefixada, indexada a preços, cambial), parcela em moeda local vs moeda estrangeira, prazo médio e duração, perfil de vencimentos, necessidade de financiamento bruta, estoque de juros, relação juros nominais vs crescimento nominal, passivos contingentes". And add: "registre como o estudo define 'dívida majoritariamente em moeda local' e quais implicações isso tem para os antecedentes relevantes (estresse doméstico vs externo)". Also add search keywords: "composição da dívida pública", "post-fixado", "prazo médio", "dívida em moeda local", "fiscal dominance"? "dominância fiscal" — that's a real concept; adding as keyword is fine (not inventing data). Add: dominância fiscal; sustentabilidade da dívida; aritmética da dívida.
+
+A3 fix: B3 expand: "juro básico nominal e real (ex-ante e ex-post), inclinação da curva de juros (curto vs longo), prêmio de risco de longo prazo, expectativas de inflação e de juros, transmissão monetária, spread bancário, papéis de crédito e funding de bancos, condições financeiras". Add keywords: "transmissão da política monetária", "spread bancário", "curva de juros", "dominância fiscal" (fits B2/B3).
+
+A5 fix: B1/B5 expand: "termos de troca, choques de energia e commodities, fluxos de capital brutos e líquidos, reservas internacionais, posição de investimento internacional, dívida externa de curto prazo sobre reservas, aversão a risco global, índice do dólar"; and in section 1d add: "registre qual índice de pressão cambial e qual limiar o estudo usa (ex.: pesos, janela, desvios-padrão)". Also add keywords: "fluxos de capital", "capital flows", "flujos de capital", "reservas internacionales", "términos de intercambio" (already there), "choques de energía"? Add "choques externos", "global financial cycle" — real concept, fine as keyword.
+
+A10 fix: strengthen section 9: add verification workflow steps and "registre onde o DOI/URL foi confirmado (Crossref, OpenAlex, site do veículo)"; add "se o DOI não resolver, procure o título normalizado em pelo menos duas bases; se não localizar, descarte e anote em 'não encontrado'". Also add vintage/real-time note already in section 5. Also add: "não cite estudos que você não abriu ao menos em metadados verificados".
+
+A1 fix: remove "(versão final, 23/12/2026)" future date; describe the article as "um artigo de opinião recente do Poder360 de Camila Nascimento, 'Lula 4 enfrenta cenário internacional pior que o Dilma 2 de 2015'" without asserting a date; add: "a data do artigo não restringe a busca: procure estudos de qualquer ano". Also numbers from the article (Selic 13,75%, dívida 83,7% out/2026) — keep as hypotheses (they're in the current prompt, so allowed). Add explicit dating rule requirement: "para cada evento, registre a regra de datação e o mês/trimestre de início; se o estudo não informar, 'não datado'".
+
+A8 fix: expand section 5: add "detalhes de implementação (janela de estimação, frequência dos dados, transformações, tratamento de valores faltantes, hiperparâmetros quando informados)", "calibração de limiares e sensibilidade", "teste de estabilidade (ex.: subamostras, leave-one-country-out)" — leave-one-out is a method name, fine. Keep within word budget.
+
+Also the generic [0.0] complaints about "estrutura clara": make sections numbered, use explicit lists, maybe add a short "COMO USAR ESTE PROMPT" or keep as is. I'll ensure clarity via explicit enumerations.
+
+Word budget: up to 4200 words for the whole response? "Até 4200 palavras. Português." — presumably the entire response including diagnosis, strategy, and prompt. The current prompt is ~1800-2000 words. My revised prompt will be longer (~2400-2800 words). Plus diagnosis 120 + strategy 100 → total ~3000-3200 words. OK within 4200.
+
+Let me now count the current prompt words roughly: It's fairly long. I'll aim for a revised prompt of ~2600-3000 words. Total response ~3000-3400 words. Fine.
+
+Now, DIAGNÓSTICO (≤120 words), emphasizing A7 and A6 causes:
+
+Causes: A7 and A6 were treated as residual blocks: quotas irrisórias (6 estudos B10; B7=6; A6 sem cota própria, diluído entre B4/B6/B7), ausência de palavras-chave específicas na estratégia de busca (política/instituições e balanços/trabalho), indicadores listados de forma genérica sem definição operacional, transformação, sinal esperado ou horizonte; omissão de distinções metodológicas centrais (de jure vs de facto; fragmentação/coalizão; cobertura de juros/zumbis; informalidade/custo unitário do trabalho). A data futura no ponto de partida e a falta de colunas para data de início/fase do ciclo e para campos de modelagem (definição, transformação, desempenho) completam o quadro. Root cause: o prompt herdou o rigor dos blocos macrofinanceiros clássicos e não aplicou o mesmo tratamento aos blocos institucional e microeconômico.
+
+That's ~110 words. Good.
+
+ESTRATÉGIA (≤100 words): S8 aplicada: (i) novas colunas na tabela (definicao_variavel, transformacao, sinal_esperado, pronto_para_modelo) e regra de preenchimento; (ii) fichas de variáveis consolidadas ao final (uma por indicador promissor de B4/B6/B7/B10, com definição, transformação, horizonte, desempenho e falsos alarmes) para montar o modelo depois; (iii) cotas e sub-cotas elevadas para B10 e para balanços/trabalho; (iv) palavras-chave novas em três línguas; (v) lotes reorganizados com lote dedicado a B10 e montagem de fichas no lote final; demais áreas preservadas.
+
+Now write the full revised prompt. Structure:
+
+Title: PROMPT DE PESQUISA: INDICADORES ANTECEDENTES DE 24 A 48 MESES PARA GRANDE RECESSÃO OU COLAPSO EM ECONOMIA COMPARÁVEL AO BRASIL (versão revisada)
+
+PAPEL — keep, add: "e que cada extração seja suficiente para, depois, montar um modelo de alerta (definição da variável, transformação, horizonte, desempenho, falsos alarmes)".
+
+PONTO DE PARTIDA — remove future date; keep hypotheses; add "a data do artigo não limita a busca".
+
+1. DEFINIÇÃO OPERACIONAL — keep a-g; add: registro da regra de datação e do mês/trimestre de início; "não datado" se ausente; para crise cambial, registre o índice e limiar usados pelo estudo; aplicabilidade a moeda local.
+
+2. PAÍSES COMPARÁVEIS — keep; keep 10% falsos alarmes meta.
+
+3. BLOCOS — expand B1-B11 with concrete indicators; add instruction on fase do ciclo; add "para cada indicador: definição operacional, fonte pública, frequência, defasagem, transformação, sinal esperado, horizonte" (already there) — reinforce for B10 and B4/B6/B7.
+
+B4: add household: dívida das famílias sobre renda disponível e sobre PIB; serviço da dívida/comprometimento de renda; crédito consignado; rotativo e cartão; inadimplência por tipo de crédito; dívida de famílias em moeda estrangeira; corporate: dívida corporativa sobre PIB ou EBITDA; cobertura de juros; participação de empresas zumbis; perfil de vencimentos da dívida corporativa; spread de crédito corporativo; emissões e refinanciamento; lucros e fluxo de caixa.
+
+B6: rename "Atividade, emprego e renda": PIB, produção industrial, desemprego (total e de longa duração), subutilização, taxa de participação, informalidade, horas trabalhadas, salário médio real, massa salarial, custo unitário do trabalho, confiança de empresários e consumidores, índices antecedentes compostos.
+
+B7: keep + lucros corporativos (already), utilização, FBCF, produtividade; add "investimento em máquinas e equipamentos vs construção" maybe too granular; keep.
+
+B10: expand with concrete measures and sources: índices de incerteza de política econômica (ex.: EPU); componentes políticos de índices de risco país (ex.: ICRG); indicadores de governança (ex.: Worldwide Governance Indicators do Banco Mundial); índices de independência do banco central, distinguindo de jure (texto legal) e de facto (rotação de dirigentes, conformidade com metas); existência, desenho e cumprimento de regras fiscais (de jure vs de facto, gatilhos de escape, desvios); polarização (medidas de distância ideológica, aprovação, conflito político); fragmentação legislativa e composição de coalizão (número efetivo de partidos, base de apoio do governo); ciclos eleitorais (eleições nacionais, margem, reeleição); instabilidade de governo (trocas de ministro da fazenda/chefe do BC). Exigência: para cada indicador, registre definição, fonte, transformação, sinal esperado e horizonte; registre se a medida é de jure ou de facto. Atenção a H2/H3: variáveis institucionais mudam devagar; registre estudos que testam esses indicadores com janelas longas.
+
+B2: expand composition: por indexador (pós-fixada, prefixada, indexada a preços, cambial), moeda local vs estrangeira, prazo médio e duração, perfil de vencimentos, necessidade de financiamento, estoque de juros, juros nominais vs crescimento nominal, passivos contingentes; registre como o estudo define "majoritariamente em moeda local".
+
+B3: expand: juro real ex-ante/ex-post, curva (curto vs longo), prêmio de risco, expectativas, transmissão monetária, spread bancário, papéis de crédito, funding bancário, condições financeiras.
+
+B1: expand: fluxos brutos e líquidos, termos de troca? (termos de troca in B8), aversão a risco, índice do dólar, reservas, dívida externa curto prazo/reservas, PII, conta corrente, ciclo financeiro global.
+
+B5: keep + prêmio de risco cambial, intervenções, desalinhamento.
+
+B8: keep + choques de energia, concentração.
+
+B9: keep + liquidez do mercado de títulos públicos, EMBI, CDS.
+
+B11: keep.
+
+B0: keep.
+
+Add note: "Para B4, B6, B7 e B10, a extração deve ser suficiente para montar depois um modelo: definição da variável, transformação, horizonte, desempenho e falsos alarmes (ver colunas novas da tabela e fichas de variáveis)."
+
+4. HORIZONTES — keep all rules; add: "registre também a fase do ciclo em que o indicador sinaliza, quando o estudo informar".
+
+5. MÉTODOS — expand with implementation details.
+
+6. ESTRATÉGIA DE BUSCA — add new keyword groups for A6 and A7 in three languages; add instruction to record strings and filters used per lote; keep bases; keep snowball.
+
+7. META/COTAS — updated quotas: B0 25; B6 28; B1 18; B2 18; B3 12; B4 26; B5 18; B7 12; B8 10; B9 10; B10 12; B11 8; Brasil 15. Sum 212. Sub-quotas for A6 and A7. Keep meta 200. Keep inclusion/exclusion/dedup; maybe add to exclusão: "estudos apenas sobre determinantes de crescimento de longo prazo sem ligação com crise"? Not necessary; keep as is.
+
+8. TABELA — original columns + appended: data_inicio_evento | fase_do_ciclo | definicao_variavel | transformacao | sinal_esperado | pronto_para_modelo. Filling rules for new columns:
+- data_inicio_evento: mês/trimestre de início conforme regra de datação do estudo; "não datado" se ausente.
+- fase_do_ciclo: fase em que o indicador foi medido/testado; "não informado" se ausente.
+- definicao_variavel: definição operacional do(s) indicador(es) central(is) conforme o estudo (o que mede, unidade, cobertura); "não informado" se ausente.
+- transformacao: transformação usada pelo estudo (nível, variação 12/36 meses, hiato, z-score, razão/PIB etc.); "não informado".
+- sinal_esperado: direção do sinal antes da crise conforme o estudo; "não informado".
+- pronto_para_modelo: "sim" se, com o que foi lido, é possível preencher definição, transformação, horizonte e desempenho; "parcial" se falta um campo; "não" caso contrário; "não avaliado" se só metadados.
+
+9. HONESTIDADE — strengthen verification workflow.
+
+10. LOTES — reorganized: Lote 1 B0; Lote 2 B6 e B7; Lote 3 B4 e B9; Lote 4 B5 e B1; Lote 5 B2 e B3; Lote 6 B10 e B11; Lote 7 B8, Brasil, comparáveis, episódios e casos sem crise; Lote 8 bola de neve, lacunas e fichas de variáveis. Keep joining rules and per-lote deliverables; add (vi) strings e filtros usados no lote; final consolidado: add fichas de variáveis (tabela: variável, bloco, definição, fonte, frequência, defasagem, transformação, sinal, horizonte, desempenho, falsos alarmes, estudos que a sustentam) — "uma linha por variável, priorizando as que servem a 24-48 meses, com atenção a B4, B6, B7 e B10 sem excluir as demais".
+
+Also add to per-lote deliverables: contagem por bloco etc. (keep).
+
+Also add: "registre as strings de busca efetivamente usadas e os filtros aplicados" in per-lote deliverables (addresses A9).
+
+Also the "casos sem crise" column exists. Good.
+
+Also keep "Meta orientativa: pelo menos 10% dos estudos tratem de falsos alarmes..." in section 2.
+
+Also keep "Bola de neve: 10 a 20 estudos mais centrais".
+
+Also keep "id_lote L<n>-<seq>".
+
+Also keep "nivel_leitura", "grau_evidencia" rules.
+
+Also keep "verificacao_DOI_URL" rule; strengthen: "confirme em pelo menos uma base bibliográfica (Crossref, OpenAlex, Semantic Scholar) ou no site do veículo; registre 'ok' ou 'não verificado'".
+
+Also add to section 9: "Se o DOI não resolver, procure o título normalizado em outra base; se nada confirmar, descarte e anote."
+
+Also the A1 [7.0] defect: future date. Fix by removing "(versão final, 23/12/2026)" and describing the article without date: "Um artigo de opinião do Poder360, de Camila Nascimento, intitulado 'Lula 4 enfrenta cenário internacional pior que o Dilma 2 de 2015', sustenta..." and add "A data do artigo não restringe a busca: estudos de qualquer ano entram." Also remove "outubro de 2026" from the dívida claim? The claim "dívida bruta em 83,7% do PIB (outubro de 2026)" — the evaluator flagged the future date issue. The numbers are hypotheses from the article; keeping "outubro de 2026" keeps the future-date problem. I could keep the claim but mark: "trate como hipótese a ser verificada em dados oficiais (Banco Central do Brasil, Tesouro Nacional)". The instruction says don't invent numbers not in the prompt — these are in the prompt, so keeping them is fine. But the future date issue: the evaluator said the future date makes real search inconsistent. The fix: remove the date from the version line and note that the article's date must not constrain the search. I'll keep the article's claims but phrase: "dívida bruta em 83,7% do PIB segundo o artigo" without "outubro de 2026"? Removing "(outubro de 2026)" loses info but fixes the inconsistency. Hmm — the claims are hypotheses anyway; the date reference is part of the article's claim. I'll keep "83,7% do PIB" and drop the parenthetical date, and add a note: "as datas e números citados no artigo são afirmações a verificar, não parâmetros da busca". Also Selic 13,75% keep. Also "Lula 4" and "Dilma 2 de 2015" keep as narrative references with neutrality requirement.
+
+Also add: "Se a data do artigo estiver no futuro em relação ao momento da busca, ignore a data e use o artigo apenas como lista de variáveis candidatas." That directly addresses the defect.
+
+Now, also address A2's "falta análise da fase do ciclo": add to section 3 preamble and column fase_do_ciclo; also in section 4 add rule: "quando o estudo informar em que fase do ciclo o sinal aparece (expansão inicial/tardia, desaceleração), registre em fase_do_ciclo".
+
+Also A9's "filtros por horizonte, país ou método": add to section 6: "use filtros e refinamentos (período, área, tipo de documento) e registre os que aplicou".
+
+Also A9's "não há listagem de estudos" — that's about the AI's output, not the prompt; the prompt already demands tables. Fine.
+
+Also A10's "vintages, séries revisadas" — in section 5 already ("uso de dados em tempo real (vintages) ou de séries revisadas"). Keep and emphasize in table column dados_tempo_real. Good.
+
+Now let me also double-check requirement: "blocos de indicadores B0 a B11" — keep B0-B11. "separação por horizonte H0 a H3 e HX" — keep. "estratégia de busca em português, inglês e espanhol" — keep. "meta de 200 estudos únicos com cotas" — keep. "inclusão, exclusão e deduplicação" — keep. "tabela de extração com as mesmas colunas" — keep original columns + append new ones (I'll explicitly say the original columns are preserved and new ones are appended at the end). "regras de integridade e execução em lotes" — keep.
+
+Also "ponto de partida tratado como hipótese" — keep. "definições operacionais dos eventos" — keep. "países comparáveis e casos sem crise" — keep. "papel e exigência de busca real" — keep.
+
+Now write it all in Portuguese. Watch word count: aim ~2800-3200 words for prompt. Let me draft.
+
+Draft prompt:
+
+---
+
+PROMPT DE PESQUISA: INDICADORES ANTECEDENTES DE 24 A 48 MESES PARA GRANDE RECESSÃO OU COLAPSO EM ECONOMIA COMPARÁVEL AO BRASIL
+(versão revisada)
+
+PAPEL
+Você é uma equipe de pesquisa econômica especializada em macroeconomia de mercados emergentes, sistemas de alerta antecedentes (early warning systems), previsão de recessões e revisão sistemática. Sua tarefa é LOCALIZAR, VERIFICAR e EXTRAIR estudos macroeconômicos reais, usando busca real na web e em bases acadêmicas. Você não deve opinar sobre política nem prever a economia brasileira. Deve reunir a evidência que permitirá construir, depois, um modelo de indicadores antecedentes capaz de sinalizar com 24 a 48 meses de antecedência uma grande recessão ou um colapso em uma economia parecida com a brasileira. Para isso, cada extração deve conter informação suficiente para montar o modelo depois: definição da variável, transformação, horizonte testado, desempenho reportado e falsos alarmes — com atenção especial, mas não exclusiva, aos blocos de empresas, famílias e emprego (B4, B6, B7) e de política e instituições (B10).
+
+Se você NÃO tem acesso a busca real na web ou a bases acadêmicas, diga isso logo no início e não produza lista de estudos. Uma lista gerada só de memória
