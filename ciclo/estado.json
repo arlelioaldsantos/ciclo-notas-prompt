@@ -552,7 +552,7 @@
    "fim": "24/12 12:53"
   }
  ],
- "ger_idx": 16,
+ "ger_idx": 21,
  "est_idx": 0,
  "falhas_estrategia": {},
  "ger_falhas": {
@@ -566,7 +566,8 @@
   "nvidia:z-ai/glm-5.3-flash": "watchdog 240s exceeded",
   "cohere:command-a-03-2025": "HTTP 429: {\"error\":{\"message\":\"You are using a Trial key, which is limited to 1000 API calls / month. You can continue to use the Trial key for free or upgrade to a Production key with higher rate lim",
   "nvidia:nvidia/nemotron-3.5-super-vl-120b-a12b": "watchdog 240s exceeded",
-  "cohere:command-a-reasoning-08-2025": "HTTP 429: {\"error\":{\"message\":\"You are using a Trial key, which is limited to 1000 API calls / month. You can continue to use the Trial key for free or upgrade to a Production key with higher rate lim"
+  "cohere:command-a-reasoning-08-2025": "HTTP 429: {\"error\":{\"message\":\"You are using a Trial key, which is limited to 1000 API calls / month. You can continue to use the Trial key for free or upgrade to a Production key with higher rate lim",
+  "gemini:gemini-3.5-flash": "HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE"
  },
  "avaliacoes_completas": {
   "v2": "rodada1_v2"
@@ -574,8 +575,8 @@
  "inicio": "24/12 00:36",
  "github": {
   "job_aberto": "51576466028-1-1798112095",
-  "minutos_job_parcial": 273,
-  "minutos_usados": 273,
+  "minutos_job_parcial": 278,
+  "minutos_usados": 278,
   "teto_minutos": 1700.0
  },
  "fundo": {
@@ -585,8 +586,15 @@
  "em_curso": {
   "ciclo": 18,
   "dir": "ciclo/ciclo_018",
-  "fase": "gerando",
+  "fase": "comparando",
   "vigente_antes": "v2",
-  "inicio": "24/12 13:03"
+  "inicio": "24/12 13:03",
+  "g": {
+   "gerador": "requesty:google/gemma-4-31b-it",
+   "estrategia": "S1",
+   "estrategia_desc": "Reescrita dirigida de A6 (empresas, familias e emprego) e A7 (politica e instituicoes): para cada uma, liste variaveis observaveis, proxies, fontes publicas com frequencia e defasagem, e strings de busca booleanas em portugues, ingles e espanhol. Mantenha o resto do texto praticamente igual.",
+   "rejeitadas": []
+  },
+  "comparacao_inicio": 1798128658.7660708
  }
 }
