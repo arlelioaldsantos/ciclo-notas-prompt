@@ -37,8 +37,72 @@
    "status": "erro",
    "erro": "HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-helium, description: Generate content requests per day limit exceed",
    "classe": "cota diaria esgotada"
+  },
+  {
+   "t": "24/12 09:55:51",
+   "status": "erro",
+   "erro": "HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE",
+   "classe": "fora do ar ou instavel"
+  },
+  {
+   "t": "24/12 09:57:52",
+   "status": "erro",
+   "erro": "HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE",
+   "classe": "fora do ar ou instavel"
+  },
+  {
+   "t": "24/12 10:00:55",
+   "texto": "{\"A1\": {\"nota\": 8.7, \"defeito\": \"Excelente separacao de horizontes H0-H3/HX com defasagem de publicacao, alerta sobre janelas acumuladas e definicao adaptada para divida soberana em moeda local; principal defeito: nao define regra de datacao para crises compostas/gemeas (qual evento marca t=0), nao trata exclusao de periodos pos-crise ou em crise e nao distingue colapso agudo de estagnacao lenta.\"}, \"A2\": {\"nota\": 6.5, \"defeito\": \"Cobre atividade, investimento, choques globais, filtros unilaterais e diferenca entre recessao ciclica e crise sistemica; principal defeito: mistura series coincidentes/defasadas (PIB, desemprego) com antecedentes em B6 sem separa-las, omite hiato do produto, ciclo de estoques, balancos setoriais, inercia inflacionaria/indexacao e nao distingue recessoes exogenas (ex.: 2020) de ciclos endogenos.\"}, \"A3\": {\"nota\": 7.1, \"defeito\": \"Cobre bem hiato credito/PIB, credito em moeda estrangeira e nao bancario, alavancagem, risco soberano e condicoes financeiras; principal defeito: omite nexo soberano-banco (doom loop), indicadores de capital/liquidez bancaria (Basileia, LCR, LTD), indice de cobertura de juros corporativo, juro neutro (r - r*), credito direcionado/bancos publicos (crucial no Brasil), diferenca entre curva nominal e real e liquidez global.\"}, \"A4\": {\"nota\": 7.4, \"defeito\": \"Forte ao incluir indexacao (pos-fixada), prazo medio, r-g, passivos contingentes e estresse domestico de divida; principal defeito: omite resultado primario estrutural/ajustado ao ciclo, perfil de detentores da divida local (nao residentes / original sin redux), rigidez e crescimento do gasto primario (citado no proprio ponto de partida), hiato de primario estabilizador, passivos subnacionais/parafiscais, compromissadas e colchao de liquidez.\"}, \"A5\": {\"nota\": 7.6, \"defeito\": \"Boa cobertura de cotas (B1=18, B5=18, B8=10), indice EMP, parada subita e regime cambial; principal defeito: omite ciclo de parceiros comerciais/demanda da China, composicao de financiamento da conta corrente (IED vs portfolio/curto prazo), descasamento cambial por setor, metodologia de cambio de equilibrio (BEER/FEER) e desagregacao de commodities (agro, minerios e energia, nao apenas petroleo).\"}, \"A6\": {\"nota\": 5.4, \"defeito\": \"Inclui comprometimento de renda das familias, inadimplencia, alavancagem, desemprego e lucros, alem de excluir falencia isolada; principal defeito: dimensao muito rasa e fragmentada (sem cota propria; B7=6) — omite salarios/custo unitario do trabalho, informalidade, participacao/subocupacao, riqueza/poupanca e heterogeneidade de taxa nas familias, ICR/caixa/recuperacoes judiciais agregadas e concentracao setorial.\"}, \"A7\": {\"nota\": 5.1, \"defeito\": \"Cita incerteza de politica, ciclos eleitorais, governanca, independencia do BC, regras fiscais e polarizacao com exigencia de neutralidade; principal defeito: cota minima irrisoria (6 estudos) e omissao de cumprimento de facto vs de jure, fragmentacao legislativa/coalizao, risco judicial/regulatorio, conflito distributivo/agitacao social e vies de endogeneidade/revisao retroativa em indices institucionais anuais.\"}, \"A8\": {\"nota\": 7.9, \"defeito\": \"Amplo leque de metodos e rigor incomum em OOS, vintages, vazamento por filtros bilaterais, sobreajuste, multiplos testes, vies de publicacao, metricas (AUPRC, Brier, perda) e reacao de politica; principal defeito: omite vies pos-crise, autocorrelacao de horizontes sobrepostos (erros robustos/block bootstrap), previsao direta vs iterada em 24-48m, vies de eventos raros em painel logit, regularizacao/BMA, frequencia mista (MIDAS) e testes formais de comparacao (Diebold-Mariano/Clark-West/DeLong).\"}, \"A9\": {\"nota\": 6.2, \"defeito\": \"Excelente busca trilingue, diversidade de bases academicas/institucionais e bola de neve; principal defeito: as cotas orientativas somam 191 (abaixo da meta declarada de 200+), os Lotes 2 (31), 3 (32) e 4 (36) excedem o limite de 20-30 estudos por lote, e\n faltam sintaxe booleana, registro reprodutivel estilo PRISMA, termos de horizonte longo (24-48m/medium-term) e bases relevantes (Scopus, WoS, EconLit, BDTD, BID, CEMLA e BCs fora da America Latina).\"}, \"A10\": {\"nota\": 8.1, \"defeito\": \"Protocolo antialucinacao exemplar (recusa sem busca real, verificacao DOI/URL, nivel_leitura, deduplicacao normalizada e passagem de lista entre lotes); principal defeito: o bloqueio para metadados protege so 4 colunas (omitindo validacao_fora_amostra, dados_tempo_real, n_eventos_crise, falsos_alarmes e serve_24_48m), faltam regras de escape/vocabulario controlado para 33 colunas em CSV/Markdown e de extracao via working paper aberto sob paywall, alem da ancora do Poder360 datada de 23/12/2026 sem URL ou aviso de referencia hipotetica/futura.\"}}",
+   "status": "recebida"
   }
  ],
  "proxima_tentativa": "24/12 08:44",
- "proxima_ts": 1798112668.2067735
+ "proxima_ts": 1798112668.2067735,
+ "valido": true,
+ "notas": {
+  "A1": {
+   "nota": 8.7,
+   "defeito": "Excelente separacao de horizontes H0-H3/HX com defasagem de publicacao, alerta sobre janelas acumuladas e definicao adaptada para divida soberana em moeda local; principal defeito: nao define regra de datacao para crises compostas/gemeas (qual evento marca t=0), nao trata exclusao de periodos pos-crise ou em crise e nao distingue colapso agudo de estagnacao lenta."
+  },
+  "A2": {
+   "nota": 6.5,
+   "defeito": "Cobre atividade, investimento, choques globais, filtros unilaterais e diferenca entre recessao ciclica e crise sistemica; principal defeito: mistura series coincidentes/defasadas (PIB, desemprego) com antecedentes em B6 sem separa-las, omite hiato do produto, ciclo de estoques, balancos setoriais, inercia inflacionaria/indexacao e nao distingue recessoes exogenas (ex.: 2020) de ciclos endogenos."
+  },
+  "A3": {
+   "nota": 7.1,
+   "defeito": "Cobre bem hiato credito/PIB, credito em moeda estrangeira e nao bancario, alavancagem, risco soberano e condicoes financeiras; principal defeito: omite nexo soberano-banco (doom loop), indicadores de capital/liquidez bancaria (Basileia, LCR, LTD), indice de cobertura de juros corporativo, juro neutro (r - r*), credito direcionado/bancos publicos (crucial no Brasil), diferenca entre curva nominal e real e liquidez global."
+  },
+  "A4": {
+   "nota": 7.4,
+   "defeito": "Forte ao incluir indexacao (pos-fixada), prazo medio, r-g, passivos contingentes e estresse domestico de divida; principal defeito: omite resultado primario estrutural/ajustado ao ciclo, perfil de detentores da divida local (nao residentes / original sin redux), rigidez e crescimento do gasto primario (citado no proprio ponto de partida), hiato de primario estabilizador, passivos subnacionais/parafiscais, compromissadas e colchao de liquidez."
+  },
+  "A5": {
+   "nota": 7.6,
+   "defeito": "Boa cobertura de cotas (B1=18, B5=18, B8=10), indice EMP, parada subita e regime cambial; principal defeito: omite ciclo de parceiros comerciais/demanda da China, composicao de financiamento da conta corrente (IED vs portfolio/curto prazo), descasamento cambial por setor, metodologia de cambio de equilibrio (BEER/FEER) e desagregacao de commodities (agro, minerios e energia, nao apenas petroleo)."
+  },
+  "A6": {
+   "nota": 5.4,
+   "defeito": "Inclui comprometimento de renda das familias, inadimplencia, alavancagem, desemprego e lucros, alem de excluir falencia isolada; principal defeito: dimensao muito rasa e fragmentada (sem cota propria; B7=6) — omite salarios/custo unitario do trabalho, informalidade, participacao/subocupacao, riqueza/poupanca e heterogeneidade de taxa nas familias, ICR/caixa/recuperacoes judiciais agregadas e concentracao setorial."
+  },
+  "A7": {
+   "nota": 5.1,
+   "defeito": "Cita incerteza de politica, ciclos eleitorais, governanca, independencia do BC, regras fiscais e polarizacao com exigencia de neutralidade; principal defeito: cota minima irrisoria (6 estudos) e omissao de cumprimento de facto vs de jure, fragmentacao legislativa/coalizao, risco judicial/regulatorio, conflito distributivo/agitacao social e vies de endogeneidade/revisao retroativa em indices institucionais anuais."
+  },
+  "A8": {
+   "nota": 7.9,
+   "defeito": "Amplo leque de metodos e rigor incomum em OOS, vintages, vazamento por filtros bilaterais, sobreajuste, multiplos testes, vies de publicacao, metricas (AUPRC, Brier, perda) e reacao de politica; principal defeito: omite vies pos-crise, autocorrelacao de horizontes sobrepostos (erros robustos/block bootstrap), previsao direta vs iterada em 24-48m, vies de eventos raros em painel logit, regularizacao/BMA, frequencia mista (MIDAS) e testes formais de comparacao (Diebold-Mariano/Clark-West/DeLong)."
+  },
+  "A9": {
+   "nota": 6.2,
+   "defeito": "Excelente busca trilingue, diversidade de bases academicas/institucionais e bola de neve; principal defeito: as cotas orientativas somam 191 (abaixo da meta declarada de 200+), os Lotes 2 (31), 3 (32) e 4 (36) excedem o limite de 20-30 estudos por lote, e\n faltam sintaxe booleana, registro reprodutivel estilo PRISMA, termos de horizonte longo (24-48m/medium-term) e bases relevantes (Scopus, WoS, EconLit, BDTD, BID, CEMLA e BCs fora da America Latina)."
+  },
+  "A10": {
+   "nota": 8.1,
+   "defeito": "Protocolo antialucinacao exemplar (recusa sem busca real, verificacao DOI/URL, nivel_leitura, deduplicacao normalizada e passagem de lista entre lotes); principal defeito: o bloqueio para metadados protege so 4 colunas (omitindo validacao_fora_amostra, dados_tempo_real, n_eventos_crise, falsos_alarmes e serve_24_48m), faltam regras de escape/vocabulario controlado para 33 colunas em CSV/Markdown e de extracao via working paper aberto sob paywall, alem da ancora do Poder360 datada de 23/12/2026 sem URL ou aviso de referencia hipotetica/futura."
+  }
+ },
+ "fundo": {
+  "dia": "2026-12-24",
+  "rodadas": 1
+ }
 }
