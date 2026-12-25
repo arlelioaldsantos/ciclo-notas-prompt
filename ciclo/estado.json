@@ -1,8 +1,9 @@
 {
- "vigente": "v019_S2",
+ "vigente": "v021_S4",
  "versoes": {
   "v2": "versoes/prompt_v2.txt",
-  "v019_S2": "versoes/prompt_v019_S2.txt"
+  "v019_S2": "versoes/prompt_v019_S2.txt",
+  "v021_S4": "versoes/prompt_v021_S4.txt"
  },
  "ciclo": 21,
  "fase": "inicio",
@@ -31,7 +32,8 @@
   "ciclo 17: S8 por orcarouter:z-ai/glm-5.3-flash-free",
   "ciclo 18: S1 por requesty:google/gemma-4-31b-it",
   "ciclo 19: S2 por inferaft:deepseek-v4.1-flash",
-  "ciclo 20: S3 por nvidia:nvidia/nemotron-3.5-super-vl-120b-a12b"
+  "ciclo 20: S3 por nvidia:nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "ciclo 21: S4 por gemini:gemini-3.5-flash"
  ],
  "historico": [
   {
@@ -764,10 +766,118 @@
    "resultado": "candidata rejeitada na validação",
    "candidata": "rejeitada",
    "fim": "25/12 05:20"
+  },
+  {
+   "ciclo": 21,
+   "inicio": "25/12 05:30",
+   "vigente_antes": "v019_S2",
+   "dir": "ciclo/ciclo_021",
+   "gerador": "gemini:gemini-3.5-flash",
+   "estrategia": "S4",
+   "candidata": "c021_S4",
+   "comparacao": {
+    "painel": 24,
+    "validos_cand": 12,
+    "validos_vig": 12,
+    "pares": 12,
+    "invalidos_cand": {
+     "cloudflare:@cf/daily-co/phonellm-mini-alpha-2": "sem resposta",
+     "cohere:command-a-03-2025": "sem resposta",
+     "cloudflare:@cf/qwen/qwen2.5-coder-32b-instruct": "sem resposta",
+     "regolo:qwen3.5-122b": "sem resposta",
+     "cohere:command-r7b-arabic-02-2025": "sem resposta",
+     "cohere:command-r7b-12-2024": "sem resposta",
+     "regolo:apertus-70b": "sem resposta",
+     "cloudflare:@cf/qwen/qwen3.8-27b": "sem resposta",
+     "inferaft:deepseek-v4.1-flash": "sem resposta",
+     "regolo:qwen3.8-27b": "sem resposta",
+     "cohere:command-a-reasoning-08-2025": "sem resposta",
+     "regolo:deepseek-v4.1-flash": "sem resposta"
+    },
+    "invalidos_vig": {
+     "cloudflare:@cf/daily-co/phonellm-mini-alpha-2": "sem resposta",
+     "cohere:command-a-03-2025": "sem resposta",
+     "cloudflare:@cf/qwen/qwen2.5-coder-32b-instruct": "sem resposta",
+     "regolo:qwen3.5-122b": "sem resposta",
+     "cohere:command-r7b-arabic-02-2025": "sem resposta",
+     "cohere:command-r7b-12-2024": "sem resposta",
+     "regolo:apertus-70b": "sem resposta",
+     "cloudflare:@cf/qwen/qwen3.8-27b": "sem resposta",
+     "inferaft:deepseek-v4.1-flash": "sem resposta",
+     "regolo:qwen3.8-27b": "sem resposta",
+     "cohere:command-a-reasoning-08-2025": "sem resposta",
+     "regolo:deepseek-v4.1-flash": "sem resposta"
+    },
+    "media_cand": 8.724,
+    "media_vig": 8.246,
+    "ganho_pareado": 0.478,
+    "mediana_ganho": 0.32,
+    "cand_melhor_em": 10,
+    "vig_melhor_em": 2,
+    "por_area": {
+     "A1": [
+      8.65,
+      9.08
+     ],
+     "A2": [
+      7.91,
+      8.55
+     ],
+     "A3": [
+      8.29,
+      8.79
+     ],
+     "A4": [
+      8.1,
+      8.81
+     ],
+     "A5": [
+      8.13,
+      8.6
+     ],
+     "A6": [
+      8.38,
+      8.97
+     ],
+     "A7": [
+      8.07,
+      8.82
+     ],
+     "A8": [
+      8.48,
+      8.88
+     ],
+     "A9": [
+      7.95,
+      8.07
+     ],
+     "A10": [
+      8.5,
+      8.68
+     ]
+    },
+    "min_cand": 2.0,
+    "min_vig": 2.0,
+    "vence": true,
+    "encerrada_sem_cota": true,
+    "ausentes": [
+     "cloudflare:@cf/daily-co/phonellm-mini-alpha-2",
+     "cloudflare:@cf/qwen/qwen2.5-coder-32b-instruct",
+     "regolo:qwen3.5-122b",
+     "regolo:apertus-70b",
+     "cloudflare:@cf/qwen/qwen3.8-27b",
+     "inferaft:deepseek-v4.1-flash",
+     "regolo:qwen3.8-27b",
+     "regolo:deepseek-v4.1-flash"
+    ]
+   },
+   "promovida": "v021_S4",
+   "resultado": "candidata venceu e virou vigente",
+   "fim": "25/12 06:26"
   }
  ],
  "ger_idx": 16,
- "est_idx": 3,
+ "est_idx": 4,
  "falhas_estrategia": {},
  "ger_falhas": {
   "groq:openai/gpt-oss-120b": "contexto pequeno: HTTP 413: {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-120b` in organization `[org]` service tier `on_demand` on tokens per minute",
@@ -786,13 +896,14 @@
  },
  "avaliacoes_completas": {
   "v2": "rodada1_v2",
-  "v019_S2": "completa_v019_S2"
+  "v019_S2": "completa_v019_S2",
+  "v021_S4": "completa_v021_S4"
  },
  "inicio": "24/12 00:36",
  "github": {
   "job_aberto": "51749443390-1-1798184595",
-  "minutos_job_parcial": 102,
-  "minutos_usados": 424,
+  "minutos_job_parcial": 107,
+  "minutos_usados": 429,
   "teto_minutos": 1700.0,
   "minutos_fechados": 322,
   "jobs": [
@@ -810,19 +921,5 @@
  "ultima_saida": {
   "motivo": "fim do tempo deste job",
   "quando": "24/12 13:54"
- },
- "em_curso": {
-  "ciclo": 21,
-  "dir": "ciclo/ciclo_021",
-  "fase": "comparando",
-  "vigente_antes": "v019_S2",
-  "inicio": "25/12 05:30",
-  "g": {
-   "gerador": "gemini:gemini-3.5-flash",
-   "estrategia": "S4",
-   "estrategia_desc": "Mecanismos de transmissao: explique por que empresas, familias, emprego, politica e instituicoes antecedem grandes recessoes em 24 a 48 meses (canais, defasagens, estoques acumulados) e converta isso em instrucoes de busca e de extracao verificaveis.",
-   "rejeitadas": []
-  },
-  "comparacao_inicio": 1798188091.0455005
  }
 }

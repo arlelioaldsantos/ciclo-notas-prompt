@@ -1,0 +1,57 @@
+{
+ "label": "mistral:ministral-14b-latest",
+ "tentativas": [
+  {
+   "t": "25/12 06:27:05",
+   "texto": "```json\n{\n  \"A1\": {\n    \"nota\": 9.5,\n    \"defeito\": \"A definição operacional é robusta e detalhada, mas a **falta de uma regra clara para diferenciar 'grande recessão' de 'colapso sistêmico'** em casos fronteiriços (ex.: queda de 6% do PIB com ou sem crise financeira) pode gerar ambiguidade na aplicação. A inclusão de limiares relativos à volatilidade histórica (z-scores) é excelente, mas não há menção explícita a como lidar com **quebras estruturais** (ex.: mudança de regime cambial) que alterem os desvios-padrão.\"\n  },\n  \"A2\": {\n    \"nota\": 9.8,\n    \"defeito\": \"Nenhum relevante. A integração entre ciclos de negócios, crédito, commodities e político-orçamentário é **modelar**, com ênfase correta na sobreposição de fases (ex.: desalavancagem coincidindo com vale do ciclo de negócios). A única observação é a ausência de **análise de frequências dominantes** (ex.: ciclogramas) para identificar padrões não lineares, mas isso é opcional.\"\n  },\n  \"A3\": {\n    \"nota\": 9.9,\n    \"defeito\": \"A cobertura de **crédito e bancos** (B4) é exaustiva, mas o bloco **monetário e juros** (B3) poderia explicitamente incluir **indicadores de estresse no mercado interbancário** (ex.: spreads TED, liquidez de títulos públicos) como complemento à curva de juros. A ênfase em indexação da dívida (pós-fixada) é crítica para economias como a brasileira e está bem abordada.\"\n  },\n  \"A4\": {\n    \"nota\": 10.0,\n    \"defeito\": \"Nenhum relevante. A operacionalização da dívida pública em moeda local é **impecável**, com destaque para:\n    - Composição por indexador (pós-fixada/prefixada),\n    - Necessidade bruta de financiamento (GFN),\n    - Interação com taxa real de juros (r-g),\n    - Estresse doméstico na rolagem.\n    A inclusão de **passivos contingentes** e **leilões desertos** é pioneira para o contexto brasileiro.\"\n  },\n  \"A5\": {\n    \"nota\": 9.7,\n    \"defeito\": \"A abordagem do **câmbio e commodities** (B1, B5, B8) é sólida, mas falta um **indicador de desalinhamento cambial relativo** (ex.: BEER ou modelo de equilíbrio de longo prazo) que capture não apenas volatilidade, mas também **persistência de sobrevalorização/desvalorização**. A ênfase em reservas líquidas e qualidade das reservas é crucial para emergentes.\"\n  },\n  \"A6\": {\n    \"nota\": 9.6,\n    \"defeito\": \"A operacionalização de **empresas zumbis** (ICR < 1 por 3 anos) e **serviço da dívida das famílias** é inovadora, mas o bloco poderia incluir **medidas de concentração de dívida** (ex.: percentil 90 de endividamento familiar) para capturar desigualdade como amplificador de crises. A informalidade laboral é bem tratada, mas falta ligação explícita com **rigidez salarial** (ex.: indexação de salários à inflação passada).\"\n  },\n  \"A7\": {\n    \"nota\": 9.4,\n    \"defeito\": \"A seção de **política e instituições** (B10) é a mais detalhada já vista em prompts de revisão sistemática, mas:\n    1. **Falta operacionalizar a interação entre polarização e independência do BC** de forma quantitativa (ex.: como polarização afeta a credibilidade do BC em transmitir sinais de juros).\n    2. **Não há menção a indicadores de captura do Estado** (ex.: contratos públicos concentrados em poucos grupos, como no caso brasileiro), que são críticos em economias com alta informalidade institucional.\n    A distinção *de jure* vs. *de facto* do BC é exemplar.\"\n  },\n  \"A8\": {\n    \"nota\": 9.2,\n    \"defeito\": \"A cobertura de **métodos econométricos** é ampla, mas:\n    - **Falta ênfase em modelos de aprendizado de máquina para dados de alta frequência** (ex.: fluxos de capital diários, spreads de CDS), que são relevantes para crises súbitas.\n    - **Não há menção a testes de robustez para não-linearidades** (ex.: threshold VAR, Markov-switching com estados latentes), comuns em crises emergentes.\n    A exigência de validação fora da amostra e uso de dados em tempo real é rigorosa, mas poderia incluir **simulações de estresse** (ex.: *stress tests* de dívida com choques de juros/commodities).\"\n  },\n  \"A9\": {\n    \"nota\": 9.0,\n    \"defeito\": \"A estratégia de busca é **exemplar** em diversidade (3 idiomas, 10+ bases, bola de neve), mas:\n    1. **Não há priorização explícita de estudos com dados brasileiros** (embora a lista de episódios seja boa), o que pode levar a perda de trabalhos regionais críticos (ex.: IPEA, FGV, CEPAL).\n    2. **Falta um filtro para estudos que usam dados revisados vs. tempo real**, o que é crucial para evitar viés de antecipação.\n    A meta de 200 estudos é ambiciosa, mas a cota por bloco (ex.: 25 para B0) pode ser **desproporcional** se alguns tópicos (ex.: commodities) tiverem menos literatura.\"\n  },\n  \"A10\": {\n    \"nota\": 10.0,\n    \"defeito\": \"Nenhum relevante. A integridade é **impecável**:\n    - Regras de exclusão/inclusão são claras e aplicáveis.\n    - A tabela de extração é **descritiva e replicável**, com colunas obrigatórias para validação.\n    - A separação por lotes e deduplicação por DOI/título é rigorosa.\n    - A exigência de verificação de DOI/URL antes da inclusão é inovadora.\n    A única observação é que a **coluna `observacoes`** poderia ser pré-definida com campos específicos (ex.: 'lacunas metodológicas', 'dados não replicáveis'), mas isso é um detalhe de implementação.\"\n  }\n}\n```",
+   "status": "recebida"
+  }
+ ],
+ "valido": true,
+ "notas": {
+  "A1": {
+   "nota": 9.5,
+   "defeito": "A definição operacional é robusta e detalhada, mas a **falta de uma regra clara para diferenciar 'grande recessão' de 'colapso sistêmico'** em casos fronteiriços (ex.: queda de 6% do PIB com ou sem crise financeira) pode gerar ambiguidade na aplicação. A inclusão de limiares relativos à volatilidade histórica (z-scores) é excelente, mas não há menção explícita a como lidar com **quebras estruturais** (ex.: mudança de regime cambial) que alterem os desvios-padrão."
+  },
+  "A2": {
+   "nota": 9.8,
+   "defeito": "Nenhum relevante. A integração entre ciclos de negócios, crédito, commodities e político-orçamentário é **modelar**, com ênfase correta na sobreposição de fases (ex.: desalavancagem coincidindo com vale do ciclo de negócios). A única observação é a ausência de **análise de frequências dominantes** (ex.: ciclogramas) para identificar padrões não lineares, mas isso é opcional."
+  },
+  "A3": {
+   "nota": 9.9,
+   "defeito": "A cobertura de **crédito e bancos** (B4) é exaustiva, mas o bloco **monetário e juros** (B3) poderia explicitamente incluir **indicadores de estresse no mercado interbancário** (ex.: spreads TED, liquidez de títulos públicos) como complemento à curva de juros. A ênfase em indexação da dívida (pós-fixada) é crítica para economias como a brasileira e está bem abordada."
+  },
+  "A4": {
+   "nota": 10.0,
+   "defeito": "Nenhum relevante. A operacionalização da dívida pública em moeda local é **impecável**, com destaque para:\n    - Composição por indexador (pós-fixada/prefixada),\n    - Necessidade bruta de financiamento (GFN),\n    - Interação com taxa real de juros (r-g),\n    - Estresse doméstico na rolagem.\n    A inclusão de **passivos contingentes** e **leilões desertos** é pioneira para o contexto brasileiro."
+  },
+  "A5": {
+   "nota": 9.7,
+   "defeito": "A abordagem do **câmbio e commodities** (B1, B5, B8) é sólida, mas falta um **indicador de desalinhamento cambial relativo** (ex.: BEER ou modelo de equilíbrio de longo prazo) que capture não apenas volatilidade, mas também **persistência de sobrevalorização/desvalorização**. A ênfase em reservas líquidas e qualidade das reservas é crucial para emergentes."
+  },
+  "A6": {
+   "nota": 9.6,
+   "defeito": "A operacionalização de **empresas zumbis** (ICR < 1 por 3 anos) e **serviço da dívida das famílias** é inovadora, mas o bloco poderia incluir **medidas de concentração de dívida** (ex.: percentil 90 de endividamento familiar) para capturar desigualdade como amplificador de crises. A informalidade laboral é bem tratada, mas falta ligação explícita com **rigidez salarial** (ex.: indexação de salários à inflação passada)."
+  },
+  "A7": {
+   "nota": 9.4,
+   "defeito": "A seção de **política e instituições** (B10) é a mais detalhada já vista em prompts de revisão sistemática, mas:\n    1. **Falta operacionalizar a interação entre polarização e independência do BC** de forma quantitativa (ex.: como polarização afeta a credibilidade do BC em transmitir sinais de juros).\n    2. **Não há menção a indicadores de captura do Estado** (ex.: contratos públicos concentrados em poucos grupos, como no caso brasileiro), que são críticos em economias com alta informalidade institucional.\n    A distinção *de jure* vs. *de facto* do BC é exemplar."
+  },
+  "A8": {
+   "nota": 9.2,
+   "defeito": "A cobertura de **métodos econométricos** é ampla, mas:\n    - **Falta ênfase em modelos de aprendizado de máquina para dados de alta frequência** (ex.: fluxos de capital diários, spreads de CDS), que são relevantes para crises súbitas.\n    - **Não há menção a testes de robustez para não-linearidades** (ex.: threshold VAR, Markov-switching com estados latentes), comuns em crises emergentes.\n    A exigência de validação fora da amostra e uso de dados em tempo real é rigorosa, mas poderia incluir **simulações de estresse** (ex.: *stress tests* de dívida com choques de juros/commodities)."
+  },
+  "A9": {
+   "nota": 9.0,
+   "defeito": "A estratégia de busca é **exemplar** em diversidade (3 idiomas, 10+ bases, bola de neve), mas:\n    1. **Não há priorização explícita de estudos com dados brasileiros** (embora a lista de episódios seja boa), o que pode levar a perda de trabalhos regionais críticos (ex.: IPEA, FGV, CEPAL).\n    2. **Falta um filtro para estudos que usam dados revisados vs. tempo real**, o que é crucial para evitar viés de antecipação.\n    A meta de 200 estudos é ambiciosa, mas a cota por bloco (ex.: 25 para B0) pode ser **desproporcional** se alguns tópicos (ex.: commodities) tiverem menos literatura."
+  },
+  "A10": {
+   "nota": 10.0,
+   "defeito": "Nenhum relevante. A integridade é **impecável**:\n    - Regras de exclusão/inclusão são claras e aplicáveis.\n    - A tabela de extração é **descritiva e replicável**, com colunas obrigatórias para validação.\n    - A separação por lotes e deduplicação por DOI/título é rigorosa.\n    - A exigência de verificação de DOI/URL antes da inclusão é inovadora.\n    A única observação é que a **coluna `observacoes`** poderia ser pré-definida com campos específicos (ex.: 'lacunas metodológicas', 'dados não replicáveis'), mas isso é um detalhe de implementação."
+  }
+ },
+ "fundo": {
+  "dia": "2026-12-25",
+  "rodadas": 1
+ }
+}
