@@ -35,7 +35,8 @@
   "ciclo 19: S2 por inferaft:deepseek-v4.1-flash",
   "ciclo 20: S3 por nvidia:nvidia/nemotron-3.5-super-vl-120b-a12b",
   "ciclo 21: S4 por gemini:gemini-3.5-flash",
-  "ciclo 22: S5 por tokenharbor:deepseek-v4-flash:free"
+  "ciclo 22: S5 por tokenharbor:deepseek-v4-flash:free",
+  "ciclo 23: S6 por vaaya:deepseek/deepseek-v4.1-flash:free"
  ],
  "historico": [
   {
@@ -960,10 +961,26 @@
    "promovida": "v022_S5",
    "resultado": "candidata venceu e virou vigente",
    "fim": "25/12 06:55"
+  },
+  {
+   "ciclo": 23,
+   "inicio": "25/12 07:05",
+   "vigente_antes": "v022_S5",
+   "dir": "ciclo/ciclo_023",
+   "gerador": "vaaya:deepseek/deepseek-v4.1-flash:free",
+   "estrategia": "S6",
+   "problemas": [
+    "orcarouter:deepseek/deepseek-v4.1-flash-1214-free: truncada: nao termina com o fechamento esperado (consolidado ... lacunas); longa demais (4920 palavras)",
+    "cohere:command-a-reasoning-08-2025: truncada: nao termina com o fechamento esperado (consolidado ... lacunas); perdeu secao obrigatoria: metodos e validacao; perdeu secao obrigatoria: deduplicacao; perdeu secao obrigatoria: tabela de extracao; perdeu secao obrigatoria: integridade; perdeu secao obrigatoria: execucao em lotes; perdeu bloco B0; perdeu bloco B1; perdeu bloco B2; perdeu bloco B3; perdeu bloco B4; perdeu bloco B5; perdeu bloco B8; perdeu bloco B9; perdeu bloco B11; perdeu horizonte H0; perdeu horizonte H1; perdeu horizonte H3; perdeu horizonte HX; perdeu colunas da tabela: id_lote, bloco_principal, blocos_secundarios, titulo, autores, veiculo; curta demais (479 palavras contra 4573)",
+    "vaaya:deepseek/deepseek-v4.1-flash:free: truncada: falta o marcador final FIM_PROMPT>>>; truncada: nao termina com o fechamento esperado (consolidado ... lacunas); perdeu secao obrigatoria: meta e cotas; perdeu secao obrigatoria: deduplicacao; perdeu secao obrigatoria: tabela de extracao; perdeu secao obrigatoria: integridade; perdeu secao obrigatoria: execucao em lotes; perdeu secao obrigatoria: ingles; perdeu secao obrigatoria: espanhol; perdeu colunas da tabela: id_lote, bloco_principal, blocos_secundarios, titulo, autores, veiculo"
+   ],
+   "resultado": "candidata rejeitada na validação",
+   "candidata": "rejeitada",
+   "fim": "25/12 07:17"
   }
  ],
  "ger_idx": 0,
- "est_idx": 5,
+ "est_idx": 6,
  "falhas_estrategia": {},
  "ger_falhas": {
   "groq:openai/gpt-oss-120b": "contexto pequeno: HTTP 413: {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-120b` in organization `[org]` service tier `on_demand` on tokens per minute",
@@ -989,8 +1006,8 @@
  "inicio": "24/12 00:36",
  "github": {
   "job_aberto": "51749443390-1-1798184595",
-  "minutos_job_parcial": 152,
-  "minutos_usados": 474,
+  "minutos_job_parcial": 157,
+  "minutos_usados": 479,
   "teto_minutos": 1700.0,
   "minutos_fechados": 322,
   "jobs": [
@@ -1008,12 +1025,5 @@
  "ultima_saida": {
   "motivo": "fim do tempo deste job",
   "quando": "24/12 13:54"
- },
- "em_curso": {
-  "ciclo": 23,
-  "dir": "ciclo/ciclo_023",
-  "fase": "gerando",
-  "vigente_antes": "v022_S5",
-  "inicio": "25/12 07:05"
  }
 }
