@@ -310,3 +310,10 @@
 25/12 17:19:57 gerador vaaya:openai/gpt-oss-120b:free pulado (reservado a rodada de fundo ou provedor sem cota)
 25/12 17:19:57 gerador regolo:gpt-oss-120b pulado (reservado a rodada de fundo ou provedor sem cota)
 25/12 17:19:57 gerando candidata com cohere:command-a-plus-05-2026, estrategia S5
+25/12 17:21:57 gerador cohere:command-a-plus-05-2026 falhou: HTTP 429: {"error":{"message":"You are using a Trial key, which is limited to 1000 API calls / month. You can continue to use the Trial key for free or upgrade to a Production key with higher rate lim
+25/12 17:21:57 gerando candidata com orcarouter:deepseek/deepseek-v4.1-flash-1214-free, estrategia S5
+25/12 17:22:48 candidata de orcarouter:deepseek/deepseek-v4.1-flash-1214-free rejeitada na validacao: ['truncada: falta o marcador final FIM_PROMPT>>>', 'truncada: nao termina com o fechamento esperado (consolidado ... lacunas)', 'perdeu secao obrigatoria: deduplicacao', 'perdeu secao obrigatoria: tabela de extracao', 'perdeu secao obrigatoria: integridade', 'perdeu secao obrigatoria: execucao em lotes', 'perdeu colunas da tabela: id_lote, bloco_principal, blocos_secundarios, titulo, autores, veiculo']
+25/12 17:22:48 gerando candidata com groq:qwen/qwen3.8-27b, estrategia S5
+25/12 17:22:49 gerador groq:qwen/qwen3.8-27b falhou: contexto pequeno: HTTP 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `[org]` service tier `on_demand` on input tokens per min
+25/12 17:22:49 ciclo 38: candidata rejeitada
+25/12 17:22:49 rodada de fundo v022_S5: 5 avaliadores pendentes disponiveis

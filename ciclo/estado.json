@@ -50,7 +50,8 @@
   "ciclo 34: S1 por tokenharbor:deepseek-v4-flash:free",
   "ciclo 35: S2 por tokenharbor:deepseek-v4-flash:free",
   "ciclo 36: S3 por orcarouter:deepseek/deepseek-v4.1-flash-1214-free",
-  "ciclo 37: S4 por zai:glm-4.7-flash"
+  "ciclo 37: S4 por zai:glm-4.7-flash",
+  "ciclo 38: S5 por orcarouter:deepseek/deepseek-v4.1-flash-1214-free"
  ],
  "historico": [
   {
@@ -1446,10 +1447,25 @@
    },
    "resultado": "vigente mantida (pares insuficientes) (encerrada com os pares validos; pendentes sem cota)",
    "fim": "25/12 17:08"
+  },
+  {
+   "ciclo": 38,
+   "inicio": "25/12 17:18",
+   "vigente_antes": "v022_S5",
+   "dir": "ciclo/ciclo_038",
+   "gerador": "orcarouter:deepseek/deepseek-v4.1-flash-1214-free",
+   "estrategia": "S5",
+   "problemas": [
+    "tokenharbor:deepseek-v4.1-flash:free: truncada: falta o marcador final FIM_PROMPT>>>; truncada: nao termina com o fechamento esperado (consolidado ... lacunas); perdeu secao obrigatoria: integridade; perdeu secao obrigatoria: execucao em lotes",
+    "orcarouter:deepseek/deepseek-v4.1-flash-1214-free: truncada: falta o marcador final FIM_PROMPT>>>; truncada: nao termina com o fechamento esperado (consolidado ... lacunas); perdeu secao obrigatoria: deduplicacao; perdeu secao obrigatoria: tabela de extracao; perdeu secao obrigatoria: integridade; perdeu secao obrigatoria: execucao em lotes; perdeu colunas da tabela: id_lote, bloco_principal, blocos_secundarios, titulo, autores, veiculo"
+   ],
+   "resultado": "candidata rejeitada na validação",
+   "candidata": "rejeitada",
+   "fim": "25/12 17:22"
   }
  ],
- "ger_idx": 12,
- "est_idx": 4,
+ "ger_idx": 25,
+ "est_idx": 5,
  "falhas_estrategia": {},
  "ger_falhas": {
   "groq:openai/gpt-oss-120b": "contexto pequeno: HTTP 413: {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-120b` in organization `[org]` service tier `on_demand` on tokens per minute",
@@ -1477,8 +1493,8 @@
  "inicio": "24/12 00:36",
  "github": {
   "job_aberto": "51815979715-1-1798216789",
-  "minutos_job_parcial": 222,
-  "minutos_usados": 866,
+  "minutos_job_parcial": 227,
+  "minutos_usados": 871,
   "teto_minutos": 1700.0,
   "minutos_fechados": 644,
   "jobs": [
@@ -1501,12 +1517,5 @@
  "ultima_saida": {
   "motivo": "fim do tempo deste job",
   "quando": "25/12 10:03"
- },
- "em_curso": {
-  "ciclo": 38,
-  "dir": "ciclo/ciclo_038",
-  "fase": "gerando",
-  "vigente_antes": "v022_S5",
-  "inicio": "25/12 17:18"
  }
 }
