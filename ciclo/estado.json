@@ -38,7 +38,8 @@
   "ciclo 22: S5 por tokenharbor:deepseek-v4-flash:free",
   "ciclo 23: S6 por vaaya:deepseek/deepseek-v4.1-flash:free",
   "ciclo 24: S7 por tokenharbor:deepseek-v4-flash:free",
-  "ciclo 25: S8 por vaaya:deepseek/deepseek-v4.1-flash:free"
+  "ciclo 25: S8 por vaaya:deepseek/deepseek-v4.1-flash:free",
+  "ciclo 26: S1 por tokenharbor:deepseek-v4-flash:free"
  ],
  "historico": [
   {
@@ -1011,10 +1012,26 @@
    "resultado": "candidata rejeitada na validação",
    "candidata": "rejeitada",
    "fim": "25/12 07:58"
+  },
+  {
+   "ciclo": 26,
+   "inicio": "25/12 08:08",
+   "vigente_antes": "v022_S5",
+   "dir": "ciclo/ciclo_026",
+   "gerador": "tokenharbor:deepseek-v4-flash:free",
+   "estrategia": "S1",
+   "problemas": [
+    "cohere:command-a-03-2025: truncada: nao termina com o fechamento esperado (consolidado ... lacunas); perdeu secao obrigatoria: deduplicacao; perdeu secao obrigatoria: tabela de extracao; perdeu secao obrigatoria: integridade; perdeu bloco B0; perdeu bloco B1; perdeu bloco B2; perdeu bloco B3; perdeu bloco B4; perdeu bloco B5; perdeu bloco B8; perdeu bloco B9; perdeu bloco B11; perdeu colunas da tabela: id_lote, bloco_principal, blocos_secundarios, titulo, autores, veiculo; curta demais (1854 palavras contra 4573)",
+    "orcarouter:z-ai/glm-5.3-flash-free: truncada: nao termina com o fechamento esperado (consolidado ... lacunas); perdeu secao obrigatoria: deduplicacao; perdeu secao obrigatoria: tabela de extracao; perdeu secao obrigatoria: integridade; perdeu horizonte H1; perdeu horizonte H2; perdeu colunas da tabela: id_lote, bloco_principal, blocos_secundarios, titulo, autores, veiculo; numeros novos (possivelmente inventados): 100, 110, 115, 120, 3,300, 3,400, 3,900, 4,100",
+    "tokenharbor:deepseek-v4-flash:free: truncada: falta o marcador final FIM_PROMPT>>>; truncada: nao termina com o fechamento esperado (consolidado ... lacunas); perdeu secao obrigatoria: separacao por horizonte; perdeu secao obrigatoria: metodos e validacao; perdeu secao obrigatoria: estrategia de busca; perdeu secao obrigatoria: meta e cotas; perdeu secao obrigatoria: deduplicacao; perdeu secao obrigatoria: tabela de extracao; perdeu secao obrigatoria: integridade; perdeu secao obrigatoria: execucao em lotes; perdeu secao obrigatoria: portugues; perdeu secao obrigatoria: ingles; perdeu secao obrigatoria: espanhol; perdeu bloco B0; perdeu bloco B2; perdeu bloco B3; perdeu bloco B4; perdeu bloco B5; perdeu bloco B6; perdeu bloco B7; perdeu bloco B8; perdeu bloco B9; perdeu bloco B10; perdeu bloco B11; perdeu horizonte H0; perdeu horizonte H1; perdeu horizonte H2; perdeu horizonte H3; perdeu horizonte HX; perdeu colunas da tabela: id_lote, bloco_principal, blocos_secundarios, titulo, autores, veiculo; curta demais (1145 palavras contra 4573)"
+   ],
+   "resultado": "candidata rejeitada na validação",
+   "candidata": "rejeitada",
+   "fim": "25/12 08:16"
   }
  ],
  "ger_idx": 17,
- "est_idx": 0,
+ "est_idx": 1,
  "falhas_estrategia": {},
  "ger_falhas": {
   "groq:openai/gpt-oss-120b": "contexto pequeno: HTTP 413: {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-120b` in organization `[org]` service tier `on_demand` on tokens per minute",
@@ -1040,8 +1057,8 @@
  "inicio": "24/12 00:36",
  "github": {
   "job_aberto": "51749443390-1-1798184595",
-  "minutos_job_parcial": 212,
-  "minutos_usados": 534,
+  "minutos_job_parcial": 217,
+  "minutos_usados": 539,
   "teto_minutos": 1700.0,
   "minutos_fechados": 322,
   "jobs": [
@@ -1059,12 +1076,5 @@
  "ultima_saida": {
   "motivo": "fim do tempo deste job",
   "quando": "24/12 13:54"
- },
- "em_curso": {
-  "ciclo": 26,
-  "dir": "ciclo/ciclo_026",
-  "fase": "gerando",
-  "vigente_antes": "v022_S5",
-  "inicio": "25/12 08:08"
  }
 }
