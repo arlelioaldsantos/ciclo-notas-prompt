@@ -1,0 +1,104 @@
+{
+ "label": "sealion:aisingapore/Nemotron-SEA-LION-v4.8-120B-A12B",
+ "tentativas": [
+  {
+   "t": "25/12 07:01:02",
+   "texto": "{\"A1\": {\"nota\": 10.0, \"defeito\": \"nenhum relevante\"}, \"A2\": {\"nota\": 10.0, \"defeito\": \"nenhum relevante\"}, \"A3\": {\"nota\": 10.0, \"defeito\": \"nenhum relevante\"}, \"A4\": {\"nota\": 10.0, \"defeito\": \"nenhum relevante\"}, \"A5\": {\"nota\": 10.0, \"defeito\": \"nenhum relevante\"}, \"A6\": {\"nota\": 10.0, \"defeito\": \"nenhum relevante\"}, \"A7\": {\"nota\": 10.0, \"defeito\": \"nenhum relevante\"}, \"A8\": {\"nota\": 10.0, \"defeito\": \"nenhum relevante\"}, \"A9\": {\"nota\": 10.0, \"defeito\": \"nenhum relevante\"}, \"A10\": {\"nota\": 10.0, \"defeito\": \"nenhum relevante\"}}",
+   "status": "recebida"
+  },
+  {
+   "t": "25/12 07:02:13",
+   "texto": "{\"A1\": {\"nota\": 9.8, \"defeito\": \"Definições tão específicas podem excluir estudos válidos que usam padrões internacionais levemente diferentes (ex: NBER, CEPR) sem justificativa de equivalência.\"}, \"A2\": {\"nota\": 9.5, \"defeito\": \"A complexidade de operacionalizar 4 ciclos simultâneos com métricas distintas pode inviabilizar a extração em estudos que não os modelam explicitamente, gerando muitos 'não mensurável' e perda de dados.\"}, \"A3\": {\"nota\": 9.3, \"defeito\": \"A lista de indicadores é extensa, mas a priorização de 'estoque e desequilíbrio acumulado' para 24-48m é correta; o defeito é a falta de distinção clara entre indicadores de 'estoque' (alavancagem) e 'fluxo' (crescimento do crédito) na classificação de horizonte, o que pode gerar confusão na extração.\"}, \"A4\": {\"nota\": 9.7, \"defeito\": \"A complexidade de métricas de dívida local (pós-fixada, prefixada, indexada) é necessária para o Brasil, mas a maioria dos estudos internacionais não reporta essa granularidade, tornando a extração de dados comparáveis muito difícil e gerando viés de seleção para estudos brasileiros específicos.\"}, \"A5\": {\"nota\": 9.4, \"defeito\": \"A inclusão de 'erros e omissões' da balança de pagamentos como indicador principal é incomum na literatura e pode gerar ruído; a maioria dos estudos não a testa explicitamente como antecedente de 24-48m.\"}, \"A6\": {\"nota\": 9.6, \"defeito\": \"A definição estrita de 'empresas zumbis' (ICR < 1 por 3 anos consecutivos + idade > 10 anos) é rara na literatura emergente; a maioria usa proxies, e o prompt exige registro de divergência, mas não fornece critério de aceitação para proxies, gerando heterogeneidade na extração.\"}, \"A7\": {\"nota\": 9.8, \"defeito\": \"A exigência de métricas operacionais específicas para cada índice (disponibilidade, frequência, defasagem, vintage) é quase impossível de cumprir em estudos que usam índices agregados (ex: V-Dem, WGI) sem documentar a série temporal exata, tornando a extração de 'verificação' inviável para a maioria dos papers.\"}, \"A8\": {\"nota\": 9.9, \"defeito\": \"A exigência de validação fora da amostra com dados em tempo real (vintages) é extremamente rara na literatura de alerta antecipado; poucos estudos publicam vintages ou fazem OOS com dados reais, o que pode reduzir drasticamente o pool de estudos elegíveis para grau A.\"}, \"A9\": {\"nota\": 9.5, \"defeito\": \"A meta de 200 estudos únicos é ambiciosa, mas a exigência de registro obrigatório de strings, filtros, hits e triagem para *cada* combinação de bloco/evento/horizonte/país é operacionalmente inviável para um agente de IA sem acesso a APIs de busca estruturadas, gerando risco de não conformidade ou registros fabricados.\"}, \"A10\": {\"nota\": 9.7, \"defeito\": \"A exigência de 'verificação bibliográfica' para cada linha (autor, ano, veículo, DOI/URL) é redundante com a deduplicação e pode ser interpretada como exigência de acesso a bases pagas (Scopus, WoS) que o agente pode não ter, gerando falsos negativos.\"}}",
+   "status": "recebida"
+  }
+ ],
+ "valido": true,
+ "notas_descartadas_conteudo": {
+  "A1": {
+   "nota": 10.0,
+   "defeito": "nenhum relevante"
+  },
+  "A2": {
+   "nota": 10.0,
+   "defeito": "nenhum relevante"
+  },
+  "A3": {
+   "nota": 10.0,
+   "defeito": "nenhum relevante"
+  },
+  "A4": {
+   "nota": 10.0,
+   "defeito": "nenhum relevante"
+  },
+  "A5": {
+   "nota": 10.0,
+   "defeito": "nenhum relevante"
+  },
+  "A6": {
+   "nota": 10.0,
+   "defeito": "nenhum relevante"
+  },
+  "A7": {
+   "nota": 10.0,
+   "defeito": "nenhum relevante"
+  },
+  "A8": {
+   "nota": 10.0,
+   "defeito": "nenhum relevante"
+  },
+  "A9": {
+   "nota": 10.0,
+   "defeito": "nenhum relevante"
+  },
+  "A10": {
+   "nota": 10.0,
+   "defeito": "nenhum relevante"
+  }
+ },
+ "notas": {
+  "A1": {
+   "nota": 9.8,
+   "defeito": "Definições tão específicas podem excluir estudos válidos que usam padrões internacionais levemente diferentes (ex: NBER, CEPR) sem justificativa de equivalência."
+  },
+  "A2": {
+   "nota": 9.5,
+   "defeito": "A complexidade de operacionalizar 4 ciclos simultâneos com métricas distintas pode inviabilizar a extração em estudos que não os modelam explicitamente, gerando muitos 'não mensurável' e perda de dados."
+  },
+  "A3": {
+   "nota": 9.3,
+   "defeito": "A lista de indicadores é extensa, mas a priorização de 'estoque e desequilíbrio acumulado' para 24-48m é correta; o defeito é a falta de distinção clara entre indicadores de 'estoque' (alavancagem) e 'fluxo' (crescimento do crédito) na classificação de horizonte, o que pode gerar confusão na extração."
+  },
+  "A4": {
+   "nota": 9.7,
+   "defeito": "A complexidade de métricas de dívida local (pós-fixada, prefixada, indexada) é necessária para o Brasil, mas a maioria dos estudos internacionais não reporta essa granularidade, tornando a extração de dados comparáveis muito difícil e gerando viés de seleção para estudos brasileiros específicos."
+  },
+  "A5": {
+   "nota": 9.4,
+   "defeito": "A inclusão de 'erros e omissões' da balança de pagamentos como indicador principal é incomum na literatura e pode gerar ruído; a maioria dos estudos não a testa explicitamente como antecedente de 24-48m."
+  },
+  "A6": {
+   "nota": 9.6,
+   "defeito": "A definição estrita de 'empresas zumbis' (ICR < 1 por 3 anos consecutivos + idade > 10 anos) é rara na literatura emergente; a maioria usa proxies, e o prompt exige registro de divergência, mas não fornece critério de aceitação para proxies, gerando heterogeneidade na extração."
+  },
+  "A7": {
+   "nota": 9.8,
+   "defeito": "A exigência de métricas operacionais específicas para cada índice (disponibilidade, frequência, defasagem, vintage) é quase impossível de cumprir em estudos que usam índices agregados (ex: V-Dem, WGI) sem documentar a série temporal exata, tornando a extração de 'verificação' inviável para a maioria dos papers."
+  },
+  "A8": {
+   "nota": 9.9,
+   "defeito": "A exigência de validação fora da amostra com dados em tempo real (vintages) é extremamente rara na literatura de alerta antecipado; poucos estudos publicam vintages ou fazem OOS com dados reais, o que pode reduzir drasticamente o pool de estudos elegíveis para grau A."
+  },
+  "A9": {
+   "nota": 9.5,
+   "defeito": "A meta de 200 estudos únicos é ambiciosa, mas a exigência de registro obrigatório de strings, filtros, hits e triagem para *cada* combinação de bloco/evento/horizonte/país é operacionalmente inviável para um agente de IA sem acesso a APIs de busca estruturadas, gerando risco de não conformidade ou registros fabricados."
+  },
+  "A10": {
+   "nota": 9.7,
+   "defeito": "A exigência de 'verificação bibliográfica' para cada linha (autor, ano, veículo, DOI/URL) é redundante com a deduplicação e pode ser interpretada como exigência de acesso a bases pagas (Scopus, WoS) que o agente pode não ter, gerando falsos negativos."
+  }
+ },
+ "fundo": {
+  "dia": "2026-12-25",
+  "rodadas": 1
+ }
+}
