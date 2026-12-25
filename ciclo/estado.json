@@ -30,7 +30,8 @@
   "ciclo 16: S7 por tokenharbor:deepseek-v4-flash:free",
   "ciclo 17: S8 por orcarouter:z-ai/glm-5.3-flash-free",
   "ciclo 18: S1 por requesty:google/gemma-4-31b-it",
-  "ciclo 19: S2 por inferaft:deepseek-v4.1-flash"
+  "ciclo 19: S2 por inferaft:deepseek-v4.1-flash",
+  "ciclo 20: S3 por nvidia:nvidia/nemotron-3.5-super-vl-120b-a12b"
  ],
  "historico": [
   {
@@ -747,10 +748,26 @@
    "promovida": "v019_S2",
    "resultado": "candidata venceu e virou vigente",
    "fim": "25/12 04:55"
+  },
+  {
+   "ciclo": 20,
+   "inicio": "25/12 05:05",
+   "vigente_antes": "v019_S2",
+   "dir": "ciclo/ciclo_020",
+   "gerador": "nvidia:nvidia/nemotron-3.5-super-vl-120b-a12b",
+   "estrategia": "S3",
+   "problemas": [
+    "regolo:deepseek-v4.1-flash: truncada: falta o marcador final FIM_PROMPT>>>; truncada: nao termina com o fechamento esperado (consolidado ... lacunas)",
+    "orcarouter:z-ai/glm-5.3-flash-free: truncada: nao termina com o fechamento esperado (consolidado ... lacunas); perdeu secao obrigatoria: tabela de extracao; perdeu secao obrigatoria: portugues; perdeu secao obrigatoria: ingles; perdeu secao obrigatoria: espanhol; perdeu horizonte H1; perdeu horizonte H2; perdeu colunas da tabela: id_lote, bloco_principal, blocos_secundarios, titulo, autores, veiculo; longa demais (5230 palavras); numeros novos (possivelmente inventados): 1,000, 100, 105, 120, 2,600, 2,900, 3,700, 3,900",
+    "nvidia:nvidia/nemotron-3.5-super-vl-120b-a12b: truncada: falta o marcador final FIM_PROMPT>>>; truncada: nao termina com o fechamento esperado (consolidado ... lacunas); perdeu secao obrigatoria: metodos e validacao; perdeu secao obrigatoria: estrategia de busca; perdeu secao obrigatoria: meta e cotas; perdeu secao obrigatoria: deduplicacao; perdeu secao obrigatoria: tabela de extracao; perdeu secao obrigatoria: integridade; perdeu secao obrigatoria: execucao em lotes; perdeu secao obrigatoria: portugues; perdeu secao obrigatoria: ingles; perdeu secao obrigatoria: espanhol; perdeu colunas da tabela: id_lote, bloco_principal, blocos_secundarios, titulo, autores, veiculo"
+   ],
+   "resultado": "candidata rejeitada na validação",
+   "candidata": "rejeitada",
+   "fim": "25/12 05:20"
   }
  ],
  "ger_idx": 13,
- "est_idx": 2,
+ "est_idx": 3,
  "falhas_estrategia": {},
  "ger_falhas": {
   "groq:openai/gpt-oss-120b": "contexto pequeno: HTTP 413: {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-120b` in organization `[org]` service tier `on_demand` on tokens per minute",
@@ -773,8 +790,8 @@
  "inicio": "24/12 00:36",
  "github": {
   "job_aberto": "51749443390-1-1798184595",
-  "minutos_job_parcial": 37,
-  "minutos_usados": 359,
+  "minutos_job_parcial": 42,
+  "minutos_usados": 364,
   "teto_minutos": 1700.0,
   "minutos_fechados": 322,
   "jobs": [
@@ -792,12 +809,5 @@
  "ultima_saida": {
   "motivo": "fim do tempo deste job",
   "quando": "24/12 13:54"
- },
- "em_curso": {
-  "ciclo": 20,
-  "dir": "ciclo/ciclo_020",
-  "fase": "gerando",
-  "vigente_antes": "v019_S2",
-  "inicio": "25/12 05:05"
  }
 }
