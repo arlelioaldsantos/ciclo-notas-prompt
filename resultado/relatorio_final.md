@@ -1,6 +1,6 @@
 # Relatório do ciclo de melhoria do prompt de coleta de estudos
 
-Atualizado em 25/12/2026 10:03 (horário de Brasília). Em andamento; o ciclo segue até a meta ou até o teto de minutos do GitHub.
+Atualizado em 25/12/2026 13:39 (horário de Brasília). Em andamento; o ciclo segue até a meta ou até o teto de minutos do GitHub.
 
 Meta pedida: nota mínima 9,5 e média 9,9 em cada área. A meta não é informada aos avaliadores.
 
@@ -114,7 +114,7 @@ gemini:gemini-3.5-flash-lite, gemini:gemini-flash-lite-latest, gemini:gemini-3.8
 - openrouter:~recursive/flint-latest:free: outro erro
 - openrouter:google/gemma-4-31b-it:free: limite de taxa (429)
 - openrouter:z-ai/glm-5.3:free: limite de taxa (429)
-- openrouter:~z-ai/glm-latest:free: limite de taxa (429)
+- openrouter:~z-ai/glm-latest:free: outro erro
 - cloudflare:@cf/ibm-granite/granite-4.0-h-micro: ainda nao chamado
 - cloudflare:@cf/meta/llama-3.1-8b-instruct-fp8-fast: ainda nao chamado
 - cloudflare:@cf/mistral/mistral-7b-instruct-v0.2-lora: ainda nao chamado
