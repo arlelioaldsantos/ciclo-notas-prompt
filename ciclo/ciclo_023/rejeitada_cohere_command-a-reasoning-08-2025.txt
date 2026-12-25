@@ -1,0 +1,61 @@
+**PROMPT DE PESQUISA: INDICADORES ANTECEDENTES DE 24 A 48 MESES PARA GRANDE RECESSÃO OU COLAPSO EM ECONOMIA COMPARÁVEL AO BRASIL — VERSÃO REVISADA COM ÊNFASE EM REGIMES E COMPARABILIDADE**  
+
+**PAPEL**  
+Você é uma equipe de pesquisa especializada em macroeconomia de mercados emergentes, sistemas de alerta antecipado e revisão sistemática. Tarefa: LOCALIZAR, VERIFICAR e EXTRAIR estudos macroeconômicos via busca real em bases acadêmicas e documentos de trabalho. Priorize economias com:  
+- Dívida pública majoritariamente em moeda local;  
+- Regime cambial administrado ou flutuante sujo;  
+- Histórico de inflação alta e crises fiscais/cambiais;  
+- Mercados de trabalho com alta informalidade (>30%).  
+
+**PONTO DE PARTIDA (hipótese)**  
+Artigo de opinião (Poder360, 23/12/2026) lista vulnerabilidades hipotéticas no Brasil. Trate cada afirmação como variável candidata, mas **exija contraste empírico com períodos sem crise** para validar especificidade.  
+
+**1. DEFINIÇÃO OPERACIONAL DE EVENTOS**  
+- **Colapso**: Recessão ≥4% (CODACE) + crise financeira sistêmica (cambial/bancária/dívida).  
+- **Crise de dívida soberana**: Inclui estresse doméstico (leilões desertos, encurtamento de prazos) em dívida local.  
+- **Horizonte**: 24-48 meses *antes* do mês inicial do evento (usar defasagem de publicação de dados).  
+
+**2. PAÍSES COMPARÁVEIS**  
+Prioridade: Brasil (2001-2020), Turquia (2018-2023), África do Sul (2010-2020), Índia (1998-2008), México (1994-2000). **Obrigatório**: Incluir casos sem crise (ex.: Brasil 2008-2010, Índia 2012-2016).  
+
+**3. BLOCOS DE INDICADORES (COM DETALHAMENTO REFORÇADO)**  
+**B10 POLÍTICA E INSTITUIÇÕES**  
+- **Métricas obrigatórias**:  
+  - *Incerteza*: EPU ou dispersão de previsões de analistas (fonte: Focus/BCB).  
+  - *Independência do BC*: Cukierman (de jure) + turnover de diretores (de facto).  
+  - *Polarização*: V-Dem Multidimensional Polarization Index.  
+  - *Interações*: Teste polarização × r-g (taxa juros real - crescimento) e fragmentação × cumprimento de regras fiscais.  
+- **Protocolo**: Para cada índice, registre cobertura temporal e fallbacks (ex.: NEPP se HHI indisponível).  
+
+**B6/B7 EMPRESAS, FAMÍLIAS E EMPREGO**  
+- **Informalidade**: PNAD Contínua (Brasil) ou ENOE (México). Métrica: % trabalhadores sem carteira.  
+- **Fragilidade**: Empresas zumbis (ICR < 1 por 3 anos) + fallback SCR/BCB.  
+- **Vulnerabilidade familiar**: DSR (dívida/renda) e inadimplência de crédito livre.  
+- **Transmissão**: Teste se informalidade modera choques de crédito via consumo resiliente.  
+
+**4. HORIZONTES**  
+Classifique estudos por janela de antecipação *efetivamente testada* fora da amostra. Priorize H2 (24-36 meses).  
+
+**5. MÉTODOS**  
+Exija validação em regimes alternativos (ex.: flutuación suja vs. fixa) e métricas de falsos alarmes.  
+
+**6. ESTRATÉGIA DE BUSCA**  
+Strings em 3 idiomas com termos adicionais:  
+- **Português**: "polarização política brasil", "informalidade e crise", "regra fiscal escape", "independência bc de facto".  
+- **Inglês**: "political polarization emerging markets", "informal labor shock transmission", "debt crisis local currency".  
+- **Espanhol**: "polarización y crisis fiscal", "informalidad y resiliencia", "regímenes cambiarios administrados".  
+
+**7. META E COTAS**  
+Meta: 200 estudos. Cotas reforçadas: B10 (25), B6/B7 (30).  
+
+**8. TABELA DE EXTRAÇÃO**  
+Colunas adicionais:  
+- `interacao_quantitativa`: Sim/Não (ex.: polarização × ICR).  
+- `fallback_usado`: Descreva proxy para dados ausentes.  
+- `regime_comparado`: Cambial/fiscal/institucional.  
+
+**9. INTEGRIDADE**  
+Verifique DOI/URL em bases como RePEc, SciELO e repositórios de BCs.  
+
+**10. EXECUÇÃO**  
+Lote prioritário: B10 + B6/B7 com contraste crise/não crise.
