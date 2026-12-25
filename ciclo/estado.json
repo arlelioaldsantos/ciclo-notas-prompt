@@ -1186,8 +1186,8 @@
  "inicio": "24/12 00:36",
  "github": {
   "job_aberto": "51815979715-1-1798216789",
-  "minutos_job_parcial": 7,
-  "minutos_usados": 651,
+  "minutos_job_parcial": 12,
+  "minutos_usados": 656,
   "teto_minutos": 1700.0,
   "minutos_fechados": 644,
   "jobs": [
@@ -1214,8 +1214,23 @@
  "em_curso": {
   "ciclo": 30,
   "dir": "ciclo/ciclo_030",
-  "fase": "gerando",
+  "fase": "comparando",
   "vigente_antes": "v022_S5",
-  "inicio": "25/12 13:39"
+  "inicio": "25/12 13:39",
+  "g": {
+   "gerador": "requesty:google/gemma-4-31b-it",
+   "estrategia": "S5",
+   "estrategia_desc": "Casos sem crise e falsos alarmes como eixo: estruture a coleta em torno do contraste entre episodios que terminaram em grande recessao e episodios vulneraveis sem crise, exigindo esse contraste tambem para A6 e A7.",
+   "rejeitadas": [
+    {
+     "gerador": "tokenharbor:deepseek-v4-flash:free",
+     "estrategia": "S5",
+     "problemas": [
+      "longa demais (5127 palavras)"
+     ]
+    }
+   ]
+  },
+  "comparacao_inicio": 1798217182.6051064
  }
 }
