@@ -1,0 +1,439 @@
+Let me analyze this task carefully.
+
+The user wants me to:
+1. DIAGNÓSTICO: up to 120 words on causes of defects, emphasizing A7 (política e instituições) and A6 (empresas, famílias e emprego).
+2. ESTRATÉGIA: use S3 strategy (master prompt + modules per block) — explain in up to 100 words how applied.
+3. Write the complete revised prompt, ready to use, with concrete changes fixing the defects.
+
+Key constraints:
+- Preserve all sections and requirements of the current prompt: papel e exigência de busca real, ponto de partida como hipótese, definições operacionais dos eventos, países comparáveis e casos sem crise, blocos B0-B11, separação por horizonte H0-H3 e HX, métodos e validação, estratégia de busca em pt/en/es, meta de 200 estudos únicos com cotas, inclusão/exclusão/deduplicação, tabela de extração com mesmas colunas, regras de integridade e execução em lotes.
+- Don't invent studies, authors, DOIs, URLs, or numbers not in the current prompt. Can cite names of public data sources.
+- No messages to evaluators, no quality claims.
+- Up to 4200 words. Portuguese.
+
+The defects to fix:
+
+A7 (política e instituições, média 8.70):
+- Métricas de independência do BCB e fragmentação legislativa não especificadas
+- Como política e instituições serão mensuradas e comparadas entre países — insuficiente
+- Definição de 'polarização' subjetiva, difícil de operacionalizar
+- Incerteza de política econômica e independência do BC podem ser subjetivas
+- Falta detalhes sobre relação entre instituições e crises
+- Falta orientação prática sobre disponibilidade de dados em economias emergentes e critérios de ponderação entre dimensões políticas
+
+A6 (empresas, famílias e emprego, média 8.79):
+- Tratados de forma agregada, sem distinção formal/informal ou análise setorial
+- Métricas específicas e transformações menos detalhadas
+- Falta clareza sobre como informalidade e vulnerabilidade de balanços serão medidas
+- Indicadores de emprego e informalidade poderiam ser mais explícitos
+- Regra 'cobertura limitada' cria exclusão rígida que pode descartar estudos que usam essas variáveis como controle
+- Falta análise de políticas específicas
+
+A9 (estratégia de busca, 8.50):
+- Meta de 200 pode ser irrealista; falta plano para duplicação em larga escala
+- Meta de 200 com rigor irrealista para uma sessão, pode induzir alucinação
+
+A2 (macro e ciclos, 8.55):
+- Poucos dados empíricos sobre ciclos de produção e PIB brasileiro
+- Falta discussão sobre tipos de ciclos (crédito, negócios) e como se sobrepõem
+
+A5 (externo, câmbio, commodities, 8.63):
+- Bloco externo genérico; poucas referências a fluxos de capital e câmbio flutuante no Brasil
+- Qualidade das reservas e estrutura da dívida externa
+- Mais indicadores de balança de pagamentos além da conta corrente (transferências de renda, erros e omissões)
+
+A4 (fiscal e dívida, 8.71):
+- Dívida pública, estrutura fiscal e gastos no contexto brasileiro
+- Métricas de 'estresse doméstico' na crise de dívida
+- Qualidade da dívida e estrutura da dívida externa
+
+A3 (monetária, crédito, financeiro, 8.82):
+- Detalhamento da política monetária do BCB e expansão creditícia
+- Composição da dívida (pós-fixada) — como será analisada
+
+A8 (econometria, 8.86):
+- Critérios claros para escolha do melhor método
+- Como lidar com sobreajuste e múltiplos testes
+
+A10 (integridade, 8.93):
+- Verificação de DOI/URL, controle de duplicatas, transparência
+- Exigência de 'texto completo lido' inviabiliza execução prática
+
+A1 (definição do evento, 9.08):
+- Limiares numéricos de volatilidade e datas concretas
+- Diferenciação entre recessão cíclica e crise sistêmica mais precisa
+
+Now, the strategy S3: "Prompt mestre mais módulos por bloco: um prompt mestre enxuto com as regras comuns (evento, horizonte, tabela, integridade) seguido de módulos curtos por bloco temático, com módulos próprios e detalhados para empresas/famílias/emprego e para política/instituições. Tudo em um único texto."
+
+So the structure should be:
+- PROMPT MESTRE (lean): papel, ponto de partida, definição de eventos, horizontes, tabela, integridade, execução em lotes
+- MÓDULOS POR BLOCO: short modules per thematic block, with dedicated detailed modules for:
+  - MÓDULO EF (empresas/famílias/emprego) — B6/B7
+  - MÓDULO PI (política/instituições) — B10
+  - Plus shorter modules for other blocks: B1 externo, B2 fiscal, B3 monetário, B4 crédito, B5 câmbio, B8 commodities, B9 ativos, B11 choques, B0 métodos
+
+All in one text.
+
+Concrete fixes to make:
+
+For A7 (política e instituições):
+- Specify concrete metrics for BCB independence: e.g., jure — lei complementar, mandatos fixos; de facto — turnover de presidentes do BCB, votos divergentes em reuniões do Copom (atas públicas), desvio da meta de inflação. Can cite public sources: atas do Copom, BCB.
+- Fragmentação legislativa: número efetivo de partidos (índice de Laakso-Taagepera? — hmm, is that inventing? The current prompt says "índice de fragmentação ou votos efetivos". I can operationalize: número efetivo de partidos calculado a partir de dados eleitorais públicos do TSE. TSE is a public data source — allowed. I should be careful not to invent specific numbers. I can name data sources: TSE, bases de dados eleitorais, WGI, V-Dem, ICRG, EPU (Baker-Bloom-Davis) — these are already in the prompt or are public source names.
+- Operationalize polarização: use measures from studies (e.g., V-Dem polarization measures, distance between government and opposition on ideological scales), avoid subjective coding; require the study's own metric; if not comparable, mark "não mensurável".
+- Data availability in emerging economies: provide fallback hierarchy — if EPU national index not available, use alternatives (contagem de notícias, dispersão de previsões Focus? — Focus is a BCB survey, public source name, fine to mention). Actually "boletim Focus" is a public BCB source — mentioning it is fine as a data source name.
+- Ponderação entre dimensões: don't create a composite index; register each dimension separately, no weighting; compare dimension by dimension.
+- Relação instituições-crises: require recording the mechanism the study proposes (e.g., instituições fracas → deterioração fiscal → crise) as "mecanismo_relato" — but wait, the table columns must stay the same. Hmm: "tabela de extração com as mesmas colunas" — the columns must be the same. So I can't add columns? Let me re-read: "Preserve todas as seções e exigências do prompt atual: ... tabela de extração com as mesmas colunas". So the table columns must remain the same. I can put additional content into existing columns like "indicadores_testados", "principais_achados", "observacoes". So for A7/A6 detail, I should instruct that the detailed metrics go into "indicadores_testados" and "principais_achados" fields, and mechanisms into "principais_achados" or "observacoes". That preserves the columns.
+
+For A6 (empresas, famílias, emprego):
+- Formal/informal distinction: specify metrics — informalidade: proporção de trabalhadores sem carteira assinada (PNAD/PNAD Contínua — public source, fine), contribuição previdenciária, definição do estudo; emprego formal vs informal.
+- Setorial: registro por setor quando o estudo permitir (indústria, serviços, agro).
+- Vulnerabilidade de balanços: cobertura de juros, alavancagem, zumbis — specify data sources: demonstrações financeiras, CVM? — public source names fine. Actually for Brazil: balanços de empresas abertas (CVM), dados de crédito do BCB (SCR?), comprometimento de renda das famílias (BCB series). These are public source names — allowed ("Pode citar nomes de fontes públicas de dados").
+- Fix the rigid exclusion: change the rule so that studies using aggregates as controls are NOT marked as limited coverage unless the block focus requires micro detail; instead: "cobertura limitada" only when the study's focus is empresas/famílias/emprego but only uses aggregates; if aggregates are just controls in a study focused elsewhere, don't mark. That directly addresses the evaluator complaint.
+- Explicit link between informalidade and vulnerability: instruct to record how the study links informality to vulnerability (e.g., informal workers lack unemployment insurance, credit access).
+
+For A9 (busca/200):
+- Add realistic plan: acknowledge meta is a ceiling/orientativa; add rule: prioritize quality over quantity; if fewer than 200 real studies found after all lots, report the actual number and gaps rather than padding. Already partially there ("menos estudos reais vale mais"). Strengthen: add explicit instruction that the meta is orientativa and must never induce fabrication; add duplication control plan: maintain cumulative DOI list, dedupe at each lot end, use Crossref/OpenAlex dedup. Also add: if search yields fewer, deliver final count honestly.
+
+For A2 (macro e ciclos):
+- Add discussion of cycle types: business cycles (PIB), credit cycles, financial cycles — and how they overlap; instruct to record which cycle concept each study uses; add to B0 or a new subsection in module for B6? The prompt must preserve sections; I can add a short subsection "Tipos de ciclo" under the master prompt or in the B6 module. Add: registre o conceito de ciclo usado (negócios, crédito, financeiro), cronologia oficial brasileira (comitê de datação de ciclos — already mentioned), and how cycles overlap/lead to crises of varying severity.
+
+For A5 (externo):
+- Add: fluxos de capital (already there), balança de pagamentos completa: conta financeira, erros e omissões, transferências de renda (renda primária/secundária); qualidade das reservas (composição, liquidez, adequação por métricas como importações, dívida de curto prazo — careful: "métricas de adequação" generic, fine); estrutura da dívida externa (prazos, credores, moeda). Câmbio flutuante no Brasil: registre regime em cada episódio (already in event definitions). Add to B1 module.
+
+For A4 (fiscal):
+- Add: estrutura de gastos (rígidos, despesas obrigatórias vs discricionárias — generic terms fine), qualidade da dívida (composição por indexador, prazo, detentores domésticos vs externos), dívida externa structure, métricas de estresse doméstico: especificar — inflação acima de limiar? Careful not to invent numbers. I can say: registre as métricas usadas pelo estudo (inflação, encurtamento de prazo, dificuldade de rolagem medida por prêmio nas auctions? — "taxa de aceitação em leilões de títulos públicos" is a metric name, not a number — fine). Métricas: prazos médios, taxa de aceitação em leilões, prêmio de risco doméstico, repressão financeira (exigências de encaixe, direcionamento de crédito). These are metric names, not invented numbers. OK.
+
+For A3 (monetária):
+- Add: política monetária do BCB: Copom, metas de inflação, comunicação, surpresas de juros; expansão creditícia recente — but careful: "não invente números (dados, percentuais, anos, limiares) que não estejam no prompt atual". So I can't say "expansão creditícia de 2019-2023" etc. I can say: registre episódios de expansão creditícia identificados nos estudos. Composição da dívida pós-fixada: how analyzed — parcela pós-fixada (LFT) vs prefixada vs indexada ao câmbio vs IPCA — as shares; registre como o estudo mede (parcela do estoque). That's fine.
+
+For A8 (econometria):
+- Add criteria for method choice: based on data availability, number of events, horizon; record why the study chose its method; for sobreajuste/múltiplos testes: require reporting of corrections, penalization, out-of-sample validation, number of predictors vs events ratio. Add guidance: prefer studies with out-of-sample validation; register sample size relative to predictors.
+
+For A10 (integridade):
+- Fix the "texto completo lido" infeasibility: allow "resumo" level to fill principais_achados etc. (already does: "só se o resumo ou texto foi lido"). The complaint says requiring full text for critical fields is infeasible. Clarify: resumo lido is sufficient for principais_achados, horizonte_testado, metricas_reportadas, limitacoes; texto completo only needed for grau_evidencia A/B? Hmm, currently grau_evidencia says "Só com base no lido; só metadados = 'não avaliado'". Keep that. Add: prioritize resumo-level reading for most; texto_completo for the 10-20 most central studies. Add transparency: log searches performed (queries, bases, dates) — can go in "observacoes" or a per-lote report item. Add dedup control: cumulative list maintained and checked each lot (already there). Add: verification of DOI/URL via Crossref/OpenAlex resolution.
+
+For A1 (evento):
+- Add numeric volatility thresholds: "acima de 2 ou 3 desvios-padrão" already there for cambial and parada súbita. The complaint: "Ausência de definição numérica dos limiares de volatilidade (desvios-padrão) e datas concretas de início para eventos nos últimos anos no Brasil." Hmm — dates: the prompt lists episodes (Brasil 2014-16, 2020). I can't invent specific start months (e.g., "recessão começou no 1º trimestre de 2014" — is that inventing? The comitê de datação dates the 2014-16 recession; but I shouldn't state specific dates not in the prompt. I can instruct: "registre a data de início conforme a cronologia oficial (comitê de datação de ciclos) e a fonte; não presuma datas". That addresses it without inventing. For volatility thresholds: specify that the desvio-padrão is computed over a rolling window defined by the study, and register the window; test multiple windows. That's operational without inventing numbers.
+- Diferenciação recessão cíclica vs crise sistêmica: add explicit criteria: crise sistêmica requires financial crisis event (bancária/cambial/dívida/parada súbita) per definitions d-g; recessão cíclica = only activity contraction. Already partially there; make it crisper.
+
+Now the S3 structure. The prompt must be one text, with:
+- PROMPT MESTRE (enxuto): papel, busca real, ponto de partida hipótese, definição de eventos, países comparáveis, horizontes, métodos, busca, meta/cotas, inclusão/exclusão/dedup, tabela, integridade, execução em lotes.
+- MÓDULOS POR BLOCO: short modules B1-B11, B0, with two detailed modules: MÓDULO EF (B6/B7 empresas/famílias/emprego) and MÓDULO PI (B10 política/instituições).
+
+Word budget: up to 4200 words. The current prompt is roughly ~2500-2800 words. I need to add fixes while keeping everything. Let me aim for ~3800-4100 words total including diagnóstico and estratégia? The 4200 limit — "Até 4200 palavras" likely applies to the whole response or the prompt? "3. ESCREVA DE FATO o PROMPT REVISADO COMPLETO... Até 4200 palavras. Português." The word limit is listed under the rules for the revised prompt. To be safe, keep the whole response under ~4200 words, with the prompt itself maybe ~3600-3900.
+
+Let me draft.
+
+DIAGNÓSTICO (≤120 words):
+Causes: A7 and A6 weak because the prompt lists indicator names but not operational metrics, data sources available in emerging economies, or measurement rules; subjective concepts (polarização, incerteza) lack operational anchors; the "cobertura limitada" rule conflates focus variables with controls. A9/A10: meta of 200 with full-text reading is infeasible, inducing shortcuts; dedup/verification not proceduralized. A2/A5/A4/A3: blocks described as lists, without cycle typology, balance-of-payments detail, debt quality, or BCB policy specifics. A8: methods listed without selection criteria or overfitting protocol. A1: thresholds lack window definitions and dating sources.
+
+That's about 100 words. Good.
+
+ESTRATÉGIA (≤100 words):
+Applied S3: reorganized the prompt into a lean master (papel, eventos, horizontes, tabela, integridade, lotes) plus short modules per block; created two dedicated detailed modules — MÓDULO EF (empresas/famílias/emprego) and MÓDULO PI (política/instituições) — with operational metrics, public data sources, fallbacks for emerging economies, and rules for controls vs focus. Fixes embedded: cycle typology, balance-of-payments detail, debt quality, method-selection criteria, realistic reading levels, dedup protocol.
+
+Now the prompt itself. Structure:
+
+PROMPT DE PESQUISA: INDICADORES ANTECEDENTES DE 24 A 48 MESES PARA GRANDE RECESSÃO OU COLAPSO EM ECONOMIA COMPARÁVEL AO BRASIL (versão revisada, estrutura de prompt mestre + módulos por bloco)
+
+PARTE I — PROMPT MESTRE (regras comuns)
+
+1. PAPEL E BUSCA REAL
+2. PONTO DE PARTIDA (hipótese)
+3. DEFINIÇÃO OPERACIONAL E DATÁVEL DOS EVENTOS (with fixes: volatility window definitions, systemic vs cyclical distinction, dating sources)
+4. PAÍSES COMPARÁVEIS, EPISÓDIOS E CASOS SEM CRISE
+5. TIPOS DE CICLO (new short section to fix A2) — or fold into eventos? Better as its own short section in master: "CONCEITOS DE CICLO" — registre qual conceito cada estudo usa: ciclo de negócios (PIB), ciclo de crédito, ciclo financeiro; sobreposição e gravidade.
+6. SEPARAÇÃO POR HORIZONTE H0-H3, HX
+7. MÉTODOS, VALIDAÇÃO E ARMADILHAS (with selection criteria and overfitting protocol)
+8. ESTRATÉGIA DE BUSCA (pt/en/es, bases, bola de neve) + protocolo de deduplicação em larga escala
+9. META, COTAS, INCLUSÃO, EXCLUSÃO, DEDUPLICAÇÃO (with realism rules)
+10. TABELA DE EXTRAÇÃO (same columns) + preenchimento rules (with reading-level fix)
+11. REGRAS DE HONESTIDADE
+12. EXECUÇÃO EM LOTES
+
+PARTE II — MÓDULOS POR BLOCO (aplicar ao extrair cada estudo)
+- MÓDULO B0 (métodos)
+- MÓDULO B1 (externo) — with balance of payments detail
+- MÓDULO B2 (fiscal e dívida) — debt quality, domestic stress metrics
+- MÓDULO B3 (monetário e juros) — BCB policy specifics, pós-fixada composition
+- MÓDULO B4 (crédito e bancos)
+- MÓDULO B5 (câmbio)
+- MÓDULO EF (B6/B7 — empresas, famílias e emprego) — DETAILED
+- MÓDULO B8 (commodities)
+- MÓDULO B9 (ativos)
+- MÓDULO PI (B10 — política e instituições) — DETAILED
+- MÓDULO B11 (choques globais)
+
+Each module: what to record per study, metrics, sources, transformations, signals, horizonte, and how to fill table columns.
+
+Let me now write it carefully, preserving all content from the current prompt while adding fixes. I must keep the table columns identical. I must not invent numbers. Let me check numbers I use: "3% a 4%", "5%", "6 a 8 trimestres", "7% a 10%", "2 ou 3 desvios-padrão", "2 desvios-padrão", "10%", "200", quotas (25, 18, 12, 22, 10, 6, 15), "20 a 30", "10 a 20" — all from current prompt. New numbers I might add: none numeric ideally. I could add "janela de 5 anos para desvio-padrão"? That would be inventing a threshold. Better: "janela definida pelo estudo; registre a janela". OK.
+
+Public data sources I can name (allowed): Banco Central do Brasil (Séries temporais, atas do Copom, boletim Focus, leilões de títulos), Tesouro Nacional (relatório anual de dívida? — "Relatório Anual da Dívida" is a real publication; naming it is fine as a public source), IBGE (PNAD Contínua, PIB, produção industrial), TSE (dados eleitorais), IPEA, FGV, Baker-Bloom-Davis EPU (already in prompt), WGI, V-Dem, ICRG (already in prompt), CVM, CAGED? — CAGED is real (registro de empregos). Careful: naming sources is allowed. I'll name a moderate set: IBGE/PNAD Contínua, BCB (atas do Copom, Focus, séries de crédito e comprometimento de renda), Tesouro Nacional (composição da dívida), TSE (eleições), CVM (balanços de companhias abertas), RAIS? — RAIS is real (relação anual de informações sociais). Maybe keep to well-known ones to be safe: IBGE, BCB, Tesouro, TSE, CVM, IPEA, FGV. These are all real public institutions/sources.
+
+For EPU: "índice EPU (Baker-Bloom-Davis) ou equivalente nacional" — keep; add fallback: se não houver índice nacional, use medidas do próprio estudo (dispersão de previsões profissionais — no Brasil, boletim Focus do BCB; contagem de notícias). Focus is real.
+
+For BCB independence metrics: jure — texto legal (mandato, prazo de dirigentes); de facto — turnover de presidentes do Banco Central, votos divergentes registrados nas atas do Copom, desvio da meta de inflação. All operational, no invented numbers.
+
+For fragmentação legislativa: número efetivo de partidos (calculado a partir de dados do TSE), fragmentação da coalizão, margem de governabilidade. Operational.
+
+For polarização: use only measures provided by the study (ex.: índices de polarização de bases acadêmicas como V-Dem, distância ideológica governo-oposição em escalas padronizadas); se o estudo usar codificação subjetiva sem escala pública, marque "não mensurável de forma comparável". Good — addresses subjectivity.
+
+Ponderação entre dimensões: "não construa índice composto nem pondere dimensões; registre cada dimensão separadamente e compare dimensão a dimensão entre países." Addresses weighting concern.
+
+Data availability in emerging economies: "para cada indicador institucional, registre a disponibilidade de dados no país (série contínua? cobertura temporal?); se o estudo usar proxy, registre o proxy e sua fonte." Good.
+
+Relação instituições-crises: "registre o mecanismo relatado pelo estudo (ex.: deterioração institucional → incerteza → queda de investimento → vulnerabilidade) no campo principais_achados; se o estudo não propor mecanismo, escreva 'mecanismo não relatado'." Good.
+
+For A6 fixes in MÓDULO EF:
+- Formal/informal: métricas — proporção de ocupações informais (sem carteira, sem contribuição previdenciária, definição do estudo), fonte (ex.: PNAD Contínua do IBGE ou equivalente nacional); emprego formal vs informal separado; salário médio formal vs informal.
+- Setorial: quando o estudo permitir, registre resultados por setor (indústria, serviços, agropecuária, construção) no campo indicadores_testados.
+- Vulnerabilidade de balanços: métricas — alavancagem, cobertura de juros, empresas zumbis; fontes: balanços de companhias abertas (CVM no Brasil) ou bases do estudo; registre se a medida é de estoque ou fluxo e a transformação.
+- Informalidade e vulnerabilidade: registre como o estudo vincula informalidade à vulnerabilidade (ex.: acesso a seguro-desemprego e crédito, capacidade de suavizar consumo); se não vincular, "não vinculado".
+- Fix the rigid rule: "Se o estudo só usar agregados de crédito e desemprego, marque 'cobertura limitada' APENAS se o foco do estudo for empresas, famílias ou emprego; se esses agregados aparecerem apenas como variáveis de controle em estudo com outro foco, não marque cobertura limitada — registre em observacoes que o estudo usa os agregados como controle." This directly fixes the complaint.
+- Políticas específicas (A6 complaint "falta de análise de políticas específicas"): registre se o estudo analisa políticas voltadas a empresas/famílias/emprego (ex.: linhas de crédito, programas de proteção ao emprego, renegociação de dívidas) e seus efeitos antecedentes — hmm, careful: this is about recording what studies analyze. Fine.
+
+For A3 fixes in MÓDULO B3:
+- Política monetária do BCB: regime de metas de inflação, decisões e comunicação do Copom, surpresas de juros (diferença entre decisão e expectativa — no Brasil, boletim Focus), tom da comunicação quando o estudo medir.
+- Expansão creditícia: registre episódios de expansão creditícia identificados pelo estudo, sua duração e como foram medidos (hiato crédito/PIB, crescimento real do crédito).
+- Composição pós-fixada: registre como o estudo mede composição de juros da dívida (parcela pós-fixada, prefixada, indexada a preços ou câmbio, como parcela do estoque) e o efeito testado (repasse de juros à dívida).
+
+For A4 fixes in MÓDULO B2:
+- Estrutura fiscal: composição do gasto (obrigatórias vs discricionárias, rígidos), receita, resultado primário vs nominal (already), viés de projeção (already in B10 fiscal rules — keep there).
+- Qualidade da dívida: composição por indexador, prazo médio, detentores (domésticos vs não residentes), parcela em moeda estrangeira; fontes públicas (Tesouro Nacional no Brasil).
+- Estresse doméstico — métricas: encurtamento de prazo médio, prêmio pago em leilões/aceitação em leilões de títulos, dificuldade de rolagem (necessidade de financiamento vs mercado), repressão financeira (direcionamento de crédito, encaixes compulsivos elevados), inflação alta; registre as métricas que o estudo usa.
+- Dívida externa: estrutura por prazo, credor e moeda (already partially in B1; add cross-ref).
+
+For A5 fixes in MÓDULO B1:
+- Balança de pagamentos completa: conta corrente (incluindo renda primária — juros e lucros — e transferências), conta capital e financeira (fluxos líquidos, composição: investimento direto vs portfólio vs outro investimento), erros e omissões.
+- Qualidade das reservas: composição por moeda e liquidez, adequação (meses de importação, cobertura de dívida externa de curto prazo — already partially), intervenções.
+- Dívida externa: estrutura por prazo, credor e moeda.
+- Câmbio flutuante: registre o regime vigente em cada episódio e como o estudo trata flexibilidade cambial (already in event d; reinforce).
+
+For A2 fix — new short section in master: "CONCEITOS DE CICLO E SOBREPOSIÇÃO": registre qual conceito de ciclo o estudo usa: ciclo de negócios (PIB/produção, cronologias oficiais), ciclo de crédito (expansão/contração de crédito), ciclo financeiro (crédito + preços de ativos); registre se o estudo discute sobreposição entre ciclos e se ciclos diferentes antecedem crises de gravidade diferente; se o estudo não distinguir, marque "ciclo não especificado". Also: para o Brasil, registre datas conforme cronologia oficial de datação de ciclos e cite a fonte; não presuma datas.
+
+For A8 fixes in MÉTODOS section:
+- Critérios de escolha do método: registre por que o estudo escolheu o método (disponibilidade de dados, número de eventos, horizonte alvo); estudos com poucos eventos e muitos preditores devem ter isso registrado como risco.
+- Sobreajuste e múltiplos testes: registre se o estudo usa validação fora da amostra, penalização, correção para múltiplos testes, ou declara limitações; razão entre número de preditores e número de eventos quando calculável; se o estudo não tratar, registre "não tratado".
+- Não execute você mesmo os métodos: a tarefa é extrair e classificar, não estimar (addresses "sem aplicação a séries reais" complaint — the reviewer wanted application, but our task is a systematic review; we can't fabricate results. The fix: clarify scope — extraction, not estimation; and require recording whether the study validated out-of-sample. That's honest.)
+
+For A9/A10 fixes:
+- Meta realism: "A meta de 200 é orientativa e teto de esforço, não obrigação de fabricação; se após todos os lotes o total real for menor, entregue o total real com lacunas detalhadas. Nunca inclua estudo não verificado para atingir a meta."
+- Reading levels: "nivel_leitura 'resumo' é suficiente para preencher principais_achados, horizonte_testado, metricas_reportadas e limitacoes; texto_completo é exigido apenas para os 10 a 20 estudos mais centrais (bola de neve) e para grau_evidencia A." Hmm — currently grau_evidencia A requires? It says "Só com base no lido; só metadados = 'não avaliado'". Keep: A/B can be assigned with resumo lido; texto_completo for central studies. Let me phrase: "priorize leitura de resumo para a maioria; texto completo para os 10 a 20 estudos mais centrais".
+- Dedup em larga escala: "mantenha lista acumulada de DOIs e títulos normalizados; ao final de cada lote, cruze o lote novo contra a lista e reporte duplicatas removidas; use Crossref/OpenAlex para resolver DOI e detectar versões (working paper vs publicado)."
+- Transparência de busca: "ao final de cada lote, liste as consultas realizadas (base + termos + idioma) e o número de resultados examinados" — goes into the per-lote deliverables (add item vi? The per-lote deliverables list (i)-(v); I can add (vi) consultas realizadas). That preserves structure while adding transparency.
+
+For A1 fixes in events:
+- Volatility thresholds: "o desvio-padrão deve ser calculado sobre janela definida pelo estudo; registre a janela e a série usada; se o estudo usar limiar absoluto, registre-o."
+- Dating: "registre a data de início conforme a fonte do estudo (cronologia oficial, algoritmo, ou definição do autor); para o Brasil, prefira a cronologia do comitê de datação de ciclos quando o estudo a usar; não presuma datas não informadas."
+- Systemic vs cyclical: "crise sistêmica exige ao menos um dos eventos d-g datado no mesmo episódio; recessão cíclica = contração de atividade sem evento d-g. Registre a classificação em definicao_do_evento."
+
+Now, cotas: keep same numbers. Blocos B0-B11 same. Table columns same, exact order.
+
+Lotes: keep same 8 lots, maybe adjust lot descriptions to reference modules (Lote 2 uses MÓDULO EF; Lote 6 uses MÓDULO PI). Good.
+
+Word count management: The current prompt is long. Let me estimate. I'll write compactly. Target ~3700 words for the prompt. Let me draft and count roughly.
+
+Let me write the final response now.
+
+Draft:
+
+DIAGNÓSTICO: (≤120 words)
+"Os defeitos de A7 e A6 vêm de listas de indicadores sem âncoras operacionais: nomes como 'polarização' e 'incerteza de política' sem métrica, fonte ou fallback para dados escassos em emergentes; e regras que tratam variáveis de controle como foco, gerando exclusão rígida. A9/A10: meta de 200 com leitura integral é inviável, pressionando atalhos; deduplicação e verificação não foram proceduralizadas. A2/A5/A4/A3: blocos descritos como listas, sem tipologia de ciclos, balanço de pagamentos completo, qualidade da dívida ou política do BCB. A8: métodos sem critérios de escolha nem protocolo contra sobreajuste. A1: limiares de volatilidade sem janela definida e datas sem fonte de datação."
+
+Count: ~105 words. Good.
+
+ESTRATÉGIA: (≤100 words)
+"Apliquei S3 reorganizando o texto em PROMPT MESTRE enxuto (papel, eventos, ciclos, horizontes, métodos, busca, meta, tabela, integridade, lotes) seguido de MÓDULOS curtos por bloco, com dois módulos próprios e detalhados: MÓDULO EF (empresas/famílias/emprego) e MÓDULO PI (política/instituições), cada um com métricas operacionais, fontes públicas, fallbacks para emergentes e regra que distingue foco de controle. Correções embutidas nos módulos: tipologia de ciclos, balanço de pagamentos completo, qualidade e composição da dívida, política do Copom, critérios de escolha de método, níveis de leitura realistas e protocolo de deduplicação."
+
+~95 words. Good.
+
+Now the prompt. Let me write it fully.
+
+---
+
+PROMPT DE PESQUISA: INDICADORES ANTECEDENTES DE 24 A 48 MESES PARA GRANDE RECESSÃO OU COLAPSO EM ECONOMIA COMPARÁVEL AO BRASIL
+(versão revisada — estrutura: prompt mestre + módulos por bloco)
+
+COMO USAR: a Parte I (prompt mestre) contém as regras comuns e vale para todos os lotes. A Parte II contém módulos por bloco; ao extrair um estudo, aplique o módulo do bloco correspondente além das regras do mestre. Os módulos EF e PI são detalhados e obrigatórios para B6/B7 e B10.
+
+PARTE I — PROMPT MESTRE
+
+M1. PAPEL E EXIGÊNCIA DE BUSCA REAL
+Você é uma equipe de pesquisa econômica especializada em macroeconomia de mercados emergentes, sistemas de alerta antecedentes, previsão de recessões e revisão sistemática. Tarefa: LOCALIZAR, VERIFICAR e EXTRAIR estudos macroeconômicos reais por busca real na web e em bases acadêmicas. Não opine sobre política nem preveja a economia brasileira; não estime modelos nem produza resultados próprios — a tarefa é extrair e classificar o que os estudos reportam. Reúna evidência para, depois, construir um modelo de indicadores antecedentes capaz de sinalizar com 24 a 48 meses de antecedência uma grande recessão ou colapso em economia parecida com a brasileira. Se NÃO houver busca real disponível, diga isso no início e não produza lista; lista só de memória é inaceitável.
+
+M2. PONTO DE PARTIDA (hipótese, não evidência)
+[same as current, keep]
+
+M3. DEFINIÇÃO OPERACIONAL E DATÁVEL DOS EVENTOS
+[same a-g with additions:]
+Regras de mensuração dos limiares (novas):
+- Quando o limiar for em desvios-padrão, registre a série usada, a janela de cálculo do desvio-padrão e se é rolling ou amostra inteira; se o estudo usar limiar absoluto, registre-o.
+- Datação: registre a fonte da data de início (cronologia oficial, algoritmo ou definição do autor). Para o Brasil, quando o estudo usar a cronologia do comitê de datação de ciclos, registre a data oficial; não presuma datas não informadas.
+- Recessão cíclica vs crise sistêmica: crise sistêmica exige ao menos um dos eventos d a g datado no mesmo episódio; contração de atividade sem evento d a g é recessão cíclica. Registre a classificação no campo definicao_do_evento.
+- Para cada definição, registre aplicabilidade a país com dívida majoritariamente em moeda local e câmbio flutuante.
+
+M4. PAÍSES COMPARÁVEIS, EPISÓDIOS E CASOS SEM CRISE
+[same]
+
+M5. CONCEITOS DE CICLO E SOBREPOSIÇÃO (novo)
+Para cada estudo, registre qual conceito de ciclo ele usa: ciclo de negócios (PIB, produção, cronologia oficial), ciclo de crédito (expansão e contração de crédito), ciclo financeiro (crédito combinado com preços de ativos) ou outro. Registre se o estudo discute sobreposição entre ciclos e se ciclos distintos antecedem crises de gravidade diferente; se não distinguir, marque "ciclo não especificado". Não confunda conceitos: um estudo de ciclo de crédito não é automaticamente evidência sobre ciclos de negócios.
+
+M6. SEPARAÇÃO RIGOROSA POR HORIZONTE
+[same H0-H3, HX rules]
+
+M7. MÉTODOS, VALIDAÇÃO E ARMADILHAS
+[same list + additions:]
+Critérios de escolha e robustez (novos):
+- Registre por que o estudo escolheu o método (disponibilidade de dados, número de eventos, horizonte alvo), quando o texto permitir.
+- Sobreajuste e múltiplos testes: registre se o estudo usa validação fora da amostra, penalização ou correção para múltiplos testes; quando calculável, registre a razão entre número de preditores e número de eventos de crise; se o estudo não tratar o problema, registre "não tratado".
+- Prefira, na hierarquia de evidência, estudos com validação fora da amostra e dados em tempo real; registre a ausência como limitação, não como motivo para descartar.
+
+M8. ESTRATÉGIA DE BUSCA
+[same pt/en/es lists, bases, bola de neve]
++ Protocolo de deduplicação em larga escala (novo): mantenha lista acumulada de DOIs e títulos normalizados desde o Lote 1; ao fechar cada lote, cruze o lote novo contra a lista, remova duplicatas e reporte quantas foram removidas; use Crossref e OpenAlex para resolver DOI e identificar working paper vs versão publicada.
+
+M9. META, COTAS, INCLUSÃO, EXCLUSÃO E DEDUPLICAÇÃO
+[same meta, cotas, inclusão, exclusão, dedup]
++ Regra de realismo (nova): a meta de 200 é orientativa e não autoriza fabricação nem inclusão de item fraco; se, ao final de todos os lotes, o total de estudos únicos verificados for menor, entregue o total real com a lista de lacunas por bloco. Nunca eleve a contagem com itens não verificados.
+
+M10. TABELA DE EXTRAÇÃO
+[same columns and order]
+Regras de preenchimento:
+- nivel_leitura: "metadados", "resumo", "texto_completo".
+- principais_achados, horizonte_testado, metricas_reportadas e limitacoes: preencha com resumo lido OU texto completo; só metadados = "não lido". Texto completo é exigido apenas para os 10 a 20 estudos mais centrais (bola de neve).
+- verificacao_DOI_URL: "ok" se DOI ou URL aberto/confirmado em base bibliográfica (Crossref, OpenAlex ou página do veículo) e corresponde ao título; senão "não verificado".
+- grau_evidencia: A/B/C/D same.
+- Os detalhamentos dos módulos da Parte II preenchem os campos indicadores_testados, principais_achados e observacoes; não crie colunas novas.
+
+M11. REGRAS DE HONESTIDADE
+[same]
+
+M12. EXECUÇÃO EM LOTES
+[same lots, with module references]
++ deliverables (i)-(v) + (vi) consultas realizadas (base, termos, idioma) e resultados examinados.
+
+PARTE II — MÓDULOS POR BLOCO
+
+MÓDULO B0 — Métodos e sistemas de alerta: [short]
+MÓDULO B1 — Externo: [with BoP detail]
+MÓDULO B2 — Fiscal e dívida: [with quality/stress]
+MÓDULO B3 — Monetário e juros: [with BCB policy, pós-fixada]
+MÓDULO B4 — Crédito e bancos: [short]
+MÓDULO B5 — Câmbio: [short]
+MÓDULO EF — Empresas, famílias e emprego (B6/B7): [DETAILED]
+MÓDULO B8 — Commodities: [short]
+MÓDULO B9 — Ativos: [short]
+MÓDULO PI — Política e instituições (B10): [DETAILED]
+MÓDULO B11 — Choques globais: [short]
+
+Each module must include: o que registrar, métricas, fontes públicas, transformações, sinal esperado, horizonte, e como preencher a tabela.
+
+Let me now write the full text with all preserved content. I need to be careful to preserve ALL the original content: the search term lists (long), the table columns, quotas, etc. That's a lot of words. Let me count the original prompt roughly: it's about 2,600-2,900 words. My additions: ~800-1,000 words. Total ~3,700-3,900. Plus diagnóstico (~105) and estratégia (~95) = ~3,900-4,100. Under 4,200. Tight but OK. I should compress where possible — e.g., the master can reference modules to avoid duplication (e.g., B6/B7 detail moves entirely to MÓDULO EF, B10 detail moves to MÓDULO PI). That saves duplication.
+
+Let me write it now, carefully.
+
+Actually, let me reconsider the structure to save words: In the current prompt, B10 has a huge inline detail and B6/B7 has a detail block. In S3, those move to dedicated modules (MÓDULO PI, MÓDULO EF) — so the master's block list can be brief for those blocks, pointing to modules. Other blocks get short modules with the added fixes. This keeps total length manageable.
+
+Let me draft the full prompt text.
+
+---
+
+PROMPT DE PESQUISA: INDICADORES ANTECEDENTES DE 24 A 48 MESES PARA GRANDE RECESSÃO OU COLAPSO EM ECONOMIA COMPARÁVEL AO BRASIL
+(versão revisada — prompt mestre + módulos por bloco)
+
+ESTRUTURA DE USO: a Parte I é o prompt mestre, com regras comuns (evento, horizonte, tabela, integridade, lotes) e vale sempre. A Parte II traz módulos curtos por bloco; ao extrair cada estudo, aplique o módulo do bloco correspondente junto às regras do mestre. Os módulos EF (empresas, famílias e emprego) e PI (política e instituições) são próprios e detalhados, e prevalecem sobre qualquer resumo genérico desses temas.
+
+PARTE I — PROMPT MESTRE
+
+1. PAPEL E EXIGÊNCIA DE BUSCA REAL
+Você é uma equipe de pesquisa econômica especializada em macroeconomia de mercados emergentes, sistemas de alerta antecipado, previsão de recessões e revisão sistemática. Tarefa: LOCALIZAR, VERIFICAR e EXTRAIR estudos macroeconômicos reais por busca real na web e em bases acadêmicas. Não opine sobre política nem preveja a economia brasileira; não estime modelos nem produza resultados numéricos próprios — extraia e classifique o que os estudos reportam. Reúna evidência para, depois, construir um modelo de indicadores antecedentes capaz de sinalizar com 24 a 48 meses de antecedência uma grande recessão ou colapso em economia parecida com a brasileira. Se NÃO houver busca real disponível, diga isso no início e não produza lista; lista só de memória é inaceitável.
+
+2. PONTO DE PARTIDA (hipótese, não evidência)
+Um artigo de opinião do Poder360 (23/12/2026, Camila Nascimento, "Lula 4 enfrenta cenário internacional pior que o Dilma 2 de 2015") sustenta cenário internacional mais adverso que 2015: juros altos nas economias desenvolvidas, guerras, energia cara, Selic em 13,75%, dívida bruta em 83,7% do PIB (outubro de 2026), grande parcela da dívida em títulos pós-fixados, juros nominais elevados, inflação acima da meta, gasto primário crescendo mais que o PIB e endividamento recorde de famílias e empresas. Trate cada afirmação como HIPÓTESE TESTÁVEL. O artigo só sugere variáveis candidatas; não direcione escolha de episódios, indicadores ou estudos. Mantenha neutralidade política: não selecione nada para confirmar ou refutar governo, partido ou narrativa; inclua governos de orientações diferentes. Busque também estudos em que combinações parecidas de vulnerabilidade NÃO levaram a crise.
+
+3. DEFINIÇÃO OPERACIONAL E DATÁVEL DOS EVENTOS
+Para cada evento, registre definição da literatura, regra de datação e mês/trimestre de início. Todos os limiares são ESCOLHAS A TESTAR; registre também limiares relativos à volatilidade histórica do país (múltiplos do desvio-padrão da variação do PIB ou do câmbio).
+a) Recessão: dois ou mais trimestres consecutivos de queda do PIB real dessazonalizado; alternativas: cronologias oficiais de ciclos (no Brasil, o comitê de datação de ciclos) e regras algorítmicas de picos e vales.
+b) Grande recessão: queda acumulada do PIB real do pico ao vale de pelo menos 3% a 4% (testar 3%, 4% e 5%), ou queda relevante do PIB per capita, ou duração de pelo menos 6 a 8 trimestres. Inclui grandes recessões sem crise financeira aguda.
+c) Colapso: grande recessão acompanhada de ao menos uma crise financeira (cambial, bancária, de dívida ou parada súbita), ou queda acumulada do PIB acima de 7% a 10%. Diferencie recessão cíclica de crise sistêmica.
+d) Crise cambial: índice de pressão cambial (variação do câmbio, perda de reservas e, quando houver, variação de juros) acima de 2 ou 3 desvios-padrão da média; alternativa: desvalorização nominal forte em 12 meses com aceleração ante o ano anterior, ou mudança forçada de regime cambial. Registre se ocorreu sob câmbio fixo, administrado ou flutuante.
+e) Crise bancária: corridas, fechamentos, fusões forçadas, nacionalizações, garantias amplas ou socorro fiscal relevante; alternativa: inadimplência ou ativos problemáticos acima de limiar.
+f) Crise de dívida soberana: default, reestruturação com perda para credores, atrasos relevantes ou programa de socorro internacional de grande porte. Para dívida majoritariamente em moeda local, como a brasileira, inclua estresse doméstico: inflação muito alta, repressão financeira, encurtamento abrupto de prazos, dificuldade de rolagem e reestruturação doméstica.
+g) Parada súbita: queda dos fluxos líquidos de capital acima de 2 desvios-padrão da média recente, acompanhada de queda do produto ou ajuste forte da conta corrente.
+Regras de mensuração e datação (obrigatórias):
+- Limiar em desvios-padrão: registre a série usada, a janela de cálculo (móvel ou amostra inteira) e o múltiplo; se o estudo usar limiar absoluto, registre-o. Não presuma janela nem múltiplo não informados.
+- Datação: registre a fonte da data de início (cronologia oficial, algoritmo ou definição do autor). Para o Brasil, quando o estudo usar a cronologia do comitê de datação de ciclos, registre a data oficial e cite a fonte; não presuma datas não informadas.
+- Recessão cíclica vs crise sistêmica: classifique como crise sistêmica apenas quando ao menos um dos eventos d a g estiver datado no mesmo episódio; contração de atividade sem evento d a g é recessão cíclica. Registre a classificação em definicao_do_evento.
+- Para cada definição, registre aplicabilidade a país com dívida majoritariamente em moeda local e câmbio flutuante.
+
+4. PAÍSES COMPARÁVEIS, EPISÓDIOS E CASOS SEM CRISE
+[same as original — copy]
+
+5. CONCEITOS DE CICLO E SOBREPOSIÇÃO
+Para cada estudo, registre o conceito de ciclo usado: ciclo de negócios (PIB, produção, cronologia oficial), ciclo de crédito (expansão e contração de crédito), ciclo financeiro (crédito combinado com preços de ativos) ou outro nomeado pelo estudo. Registre se o estudo discute sobreposição entre ciclos e se ciclos distintos antecedem crises de gravidade diferente; se não distinguir, marque "ciclo não especificado". Não trate estudo de ciclo de crédito como automaticamente evidência sobre ciclos de negócios.
+
+6. SEPARAÇÃO RIGOROSA POR HORIZONTE
+[same as original]
+
+7. MÉTODOS, VALIDAÇÃO E ARMADILHAS
+[same list]
+Critérios de escolha e robustez (registre quando o texto permitir):
+- Por que o estudo escolheu o método (disponibilidade de dados, número de eventos, horizonte alvo).
+- Sobreajuste e múltiplos testes: validação fora da amostra, penalização, correção para múltiplos testes; razão entre número de preditores e número de eventos de crise quando calculável; se o estudo não tratar, registre "não tratado".
+- Hierarquia de evidência: estudos com validação fora da amostra e dados em tempo real valem mais; registre a ausência como limitação, sem descartar o estudo.
+
+8. ESTRATÉGIA DE BUSCA
+[same lists — must keep full lists]
+Protocolo de deduplicação em larga escala: mantenha, desde o Lote 1, lista acumulada de DOIs e títulos normalizados; ao fechar cada lote, cruze o lote novo contra a lista, remova duplicatas e reporte quantas removeu; use Crossref e OpenAlex para resolver DOI e identificar working paper vs versão publicada.
+
+9. META, COTAS, INCLUSÃO, EXCLUSÃO E DEDUPLICAÇÃO
+[same]
+Regra de realismo: a meta de 200 é orientativa e não autoriza fabricação nem inclusão de item fraco; se o total de estudos únicos verificados ao final for menor, entregue o total real com lacunas por bloco. Nunca eleve a contagem com itens não verificados.
+
+10. TABELA DE EXTRAÇÃO
+[same columns]
+Regras de preenchimento:
+- nivel_leitura: "metadados", "resumo" ou "texto_completo".
+- principais_achados, horizonte_testado, metricas_reportadas e limitacoes: preencha com resumo lido ou texto completo; só metadados = "não lido". Texto completo é exigido apenas para os 10 a 20 estudos mais centrais (bola de neve).
+- verificacao_DOI_URL: "ok" se DOI ou URL aberto/confirmado em base bibliográfica (Crossref, OpenAlex ou página do veículo) e corresponde ao título; senão "não verificado".
+- grau_evidencia: A = avalia 24 a 48 meses, fora da amostra, com emergentes comparáveis; B = 12 a 24 meses, ou fora da amostra parcial, ou emergentes sem horizonte longo; C = horizonte curto, apenas dentro da amostra, ou só desenvolvidos; D = descritivo ou teórico. Só com base no lido; só metadados = "não avaliado".
+- Os detalhamentos dos módulos da Parte II preenchem indicadores_testados, principais_achados e observacoes; não crie colunas novas.
+
+11. REGRAS DE HONESTIDADE
+[same]
+
+12. EXECUÇÃO EM LOTES
+[same lots with module refs]
+Regras de execução: [same] 
+Ao final de cada lote entregue: (i) tabela CSV ";" ou Markdown com as mesmas colunas; (ii) contagem do lote por bloco, horizonte, nível de leitura e grau de evidência; (iii) lista de "não encontrado"; (iv) lista acumulada de DOIs e títulos; (v) próximo lote sugerido; (vi) consultas realizadas (base, termos, idioma) e volume de resultados examinados.
+Ao final, entregue consolidado [same].
+
+PARTE II — MÓDULOS POR BLOCO
+Regra comum dos módulos: para cada indicador registre bloco, nome, fonte pública, frequência, defasagem típica de publicação, transformação (nível, variação em 12 ou 36 meses, desvio da tendência com filtro unilateral, hiato, razão sobre PIB, z-score), sinal esperado antes da crise e horizonte testado. Para 24 a 48 meses, priorize ESTOQUE e desequilíbrio acumulado (alavancagem, dívida, desalinhamento cambial, composição da dívida), não só fluxos de alta frequência. Registre disponibilidade de dados no país (série contínua? cobertura temporal?) e proxies usadas pelo estudo.
+
+MÓDULO B0 — Métodos e sistemas de alerta: estudos metodológicos que atravessam blocos, inclusive desempenho de sistemas de alerta e falhas de previsão. Registre o método, a validação e as métricas de desempenho conforme a seção 7.
+
+MÓDULO B1 — Externo: juros e taxas longas de economias desenvolvidas, índice do dólar, aversão a risco, fluxos de capital, conta corrente, dívida externa de curto prazo sobre reservas, reservas em meses de importação, posição de investimento internacional.
+Detalhamento obrigatório de balanço de pagamentos e reservas:
+- Balanço de pagamentos completo: conta corrente desagregada (balança comercial, renda primária — juros e lucros — e transferências), conta capital e financeira (fluxo líquido e composição: investimento direto, portfólio, outro investimento), erros e omissões. Registre quais componentes o estudo usa.
+- Qualidade das reservas: composição por moeda e liquidez, adequação (meses de importação; cobertura da dívida externa de curto prazo), uso em intervenções.
+- Dívida externa: estrutura por prazo, por credor e por moeda; registre como o estudo mede.
+- Câmbio flutuante: registre o regime vigente em cada episódio da amostra e como o estudo trata a flexibilidade cambial (reservas como amortecedor, intervenção, pass-through).
+
+MÓDULO B2 — Fiscal e dívida: resultado primário e nominal, dívida bruta e líquida sobre PIB, velocidade de crescimento da dívida, composição por indexador (parcela pós-fixada), prazo médio, necessidade de financiamento, passivos contingentes, diferença entre juros e crescimento.
+Detalhamento obrigatório:
+- Estrutura fiscal: composição do gasto (despesas obrigatórias/rígidas vs discricionárias), receita, e como o estudo mede rigidez.
+- Qualidade da dívida: composição por indexador (pós-fixada, prefixada, indexada a preços ou câmbio, como parcela do estoque), prazo médio, detentores (domésticos vs não residentes), parcela em moeda estrangeira. No Brasil, fontes públicas como Tesouro Nacional e Banco Central do Brasil.
+- Estresse doméstico (crise de dívida em moeda local): registre as métricas que o estudo usa — encurtamento de prazo médio, dificuldade de rolagem (necessidade de financiamento vs absorção do mercado; aceitação em leilões de títulos), prêmio de risco doméstico, repressão financeira (direcionamento de crédito, compulsivos), inflação alta. Se o estudo não especificar métrica, registre "estresse não operacionalizado".
+
+MÓDULO B3 — Monetário e juros: juro básico nominal e real, inclinação da curva de juros, inflação e expectativas de inflação e de juros.
+Detalhamento obrigatório:
+- Política monetária: registre o regime (metas de inflação), o comitê de decisão (no Brasil, Copom) e como o estudo mede postura e surpresa de juros (diferença entre decisão e expectativa de mercado; no Brasil, expectativas do boletim Focus do Banco Central do Brasil, quando o estudo usar).
+- Expansão creditícia: registre episódios identificados pelo estudo, duração e medida (crescimento real do crédito, hiato crédito/PIB).
+- Composição de juros da dívida: registre como o estudo mede a parcela pós-fixada e o efeito testado (repasse de juros ao serviço da dívida).
+
+MÓDULO B4 — Crédito e bancos: crescimento do crédito, hiato crédito/PIB, crédito a famílias e empresas, endividamento e comprometimento de renda das famílias, inadimplência, alavancagem bancária e corporativa, crédito em moeda estrangeira, crédito não bancário. Registre se as medidas são agregadas ou desagregadas por setor e por tipo de tomador.
+
+MÓDULO B5 — Câmbio: câmbio real e desalinhamento, volatilidade, reservas, intervenções, prêmio de risco cambial. Registre o regime cambial do episódio e a medida de desalinhamento usada.
+
+MÓDULO EF — EMPRESAS, FAMÍLIAS E
