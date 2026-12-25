@@ -1,6 +1,6 @@
 # Relatório do ciclo de melhoria do prompt de coleta de estudos
 
-Atualizado em 25/12/2026 07:05 (horário de Brasília). Em andamento; o ciclo segue até a meta ou até o teto de minutos do GitHub.
+Atualizado em 25/12/2026 07:27 (horário de Brasília). Em andamento; o ciclo segue até a meta ou até o teto de minutos do GitHub.
 
 Meta pedida: nota mínima 9,5 e média 9,9 em cada área. A meta não é informada aos avaliadores.
 
@@ -10,21 +10,21 @@ A versão v022_S5 superou a anterior em comparação pareada às cegas (ganho ac
 
 Arquivos da melhor versão: resultado/melhor_versao.txt e resultado/melhor_versao.docx.
 
-Notas da vigente: 56 avaliadores válidos capazes de ler o texto inteiro (fronteira: 17); fonte: completa_v022_S5.
+Notas da vigente: 59 avaliadores válidos capazes de ler o texto inteiro (fronteira: 17); fonte: completa_v022_S5.
 
 | Área | Descrição | n | média | mediana | mínima | n fronteira | média fronteira | mínima fronteira |
 |---|---|---|---|---|---|---|---|---|
-| A1 | definicao do evento e horizontes 24-48 meses | 56 | 9,02 | 9,40 | 0,00 | 17 | 9,22 | 8,00 |
-| A2 | macro e ciclos | 56 | 8,59 | 9,00 | 0,00 | 17 | 8,81 | 7,50 |
-| A3 | monetaria, credito e financeiro | 56 | 8,70 | 9,00 | 0,00 | 17 | 8,91 | 8,00 |
-| A4 | fiscal e divida | 56 | 8,78 | 9,00 | 0,00 | 17 | 9,01 | 8,00 |
-| A5 | externo, cambio e commodities | 56 | 8,61 | 8,95 | 0,00 | 17 | 8,99 | 8,00 |
-| A6 | empresas, familias e emprego | 56 | 8,72 | 9,00 | 0,00 | 17 | 8,94 | 8,00 |
-| A7 | politica e instituicoes | 56 | 8,75 | 9,00 | 0,00 | 17 | 9,13 | 8,00 |
-| A8 | econometria e validacao | 56 | 8,82 | 9,00 | 0,00 | 17 | 9,12 | 8,00 |
-| A9 | estrategia de busca e cobertura 200+ | 56 | 8,49 | 8,85 | 0,00 | 17 | 8,71 | 8,00 |
-| A10 | integridade das fontes e clareza de execucao | 56 | 8,93 | 9,05 | 0,00 | 17 | 9,15 | 8,00 |
-| Todas | todas as notas | 56 | 8,74 | 9,00 | 0,00 | 17 | | |
+| A1 | definicao do evento e horizontes 24-48 meses | 59 | 9,03 | 9,30 | 0,00 | 17 | 9,22 | 8,00 |
+| A2 | macro e ciclos | 59 | 8,57 | 9,00 | 0,00 | 17 | 8,81 | 7,50 |
+| A3 | monetaria, credito e financeiro | 59 | 8,65 | 9,00 | 0,00 | 17 | 8,91 | 8,00 |
+| A4 | fiscal e divida | 59 | 8,75 | 9,00 | 0,00 | 17 | 9,01 | 8,00 |
+| A5 | externo, cambio e commodities | 59 | 8,58 | 8,90 | 0,00 | 17 | 8,99 | 8,00 |
+| A6 | empresas, familias e emprego | 59 | 8,67 | 9,00 | 0,00 | 17 | 8,94 | 8,00 |
+| A7 | politica e instituicoes | 59 | 8,70 | 9,00 | 0,00 | 17 | 9,13 | 8,00 |
+| A8 | econometria e validacao | 59 | 8,74 | 9,00 | 0,00 | 17 | 9,12 | 8,00 |
+| A9 | estrategia de busca e cobertura 200+ | 59 | 8,47 | 8,80 | 0,00 | 17 | 8,71 | 8,00 |
+| A10 | integridade das fontes e clareza de execucao | 59 | 8,89 | 9,00 | 0,00 | 17 | 9,15 | 8,00 |
+| Todas | todas as notas | 59 | 8,70 | 9,00 | 0,00 | 17 | | |
 
 Meta atingida com todos os válidos: não.
 
@@ -55,6 +55,7 @@ Regra de troca: ganho pareado médio por avaliador acima do ruído medido (0,17)
 | 20 | S3 | nvidia:nvidia/nemotron-3.5-super-vl-120b-a12b | rejeitada | - | - | - | - | candidata rejeitada na validação |
 | 21 | S4 | gemini:gemini-3.5-flash | c021_S4 | 12 | 8,25 | 8,72 | 0,48 | candidata venceu e virou vigente |
 | 22 | S5 | tokenharbor:deepseek-v4-flash:free | c022_S5 | 15 | 7,40 | 8,12 | 0,72 | candidata venceu e virou vigente |
+| 23 | S6 | vaaya:deepseek/deepseek-v4.1-flash:free | rejeitada | - | - | - | - | candidata rejeitada na validação |
 
 Candidatas rejeitadas na validação:
 
@@ -71,14 +72,15 @@ Candidatas rejeitadas na validação:
 - ciclo 16 (tokenharbor:deepseek-v4-flash:free, S7): gemini:gemini-4-hydrogen: truncada: falta o marcador final FIM_PROMPT>>>; truncada: nao termina com o fechamento esperado (consolidado ... lacunas); perdeu secao obrigatoria: titulo; perdeu secao obrigatoria: casos sem crise; perdeu secao obrigatoria: separacao por horizonte; perdeu secao obrigatoria: metodos e validacao; perdeu secao obrigatoria: meta e cotas; perdeu secao obrigatoria: deduplicac
 - ciclo 17 (orcarouter:z-ai/glm-5.3-flash-free, S8): gemini:gemini-3.8-flash: truncada: nao termina com o fechamento esperado (consolidado ... lacunas); numeros novos (possivelmente inventados): 01, 14; orcarouter:z-ai/glm-5.3-flash-free: truncada: nao termina com o fechamento esperado (consolidado ... lacunas); perdeu secao obrigatoria: metodos e validacao; perdeu secao obrigatoria: integridade; perdeu secao obrigatoria: ingles; perdeu secao obriga
 - ciclo 20 (nvidia:nvidia/nemotron-3.5-super-vl-120b-a12b, S3): regolo:deepseek-v4.1-flash: truncada: falta o marcador final FIM_PROMPT>>>; truncada: nao termina com o fechamento esperado (consolidado ... lacunas); orcarouter:z-ai/glm-5.3-flash-free: truncada: nao termina com o fechamento esperado (consolidado ... lacunas); perdeu secao obrigatoria: tabela de extracao; perdeu secao obrigatoria: portugues; perdeu secao obrigatoria: ingles; perdeu secao obrigato
+- ciclo 23 (vaaya:deepseek/deepseek-v4.1-flash:free, S6): orcarouter:deepseek/deepseek-v4.1-flash-1214-free: truncada: nao termina com o fechamento esperado (consolidado ... lacunas); longa demais (4920 palavras); cohere:command-a-reasoning-08-2025: truncada: nao termina com o fechamento esperado (consolidado ... lacunas); perdeu secao obrigatoria: metodos e validacao; perdeu secao obrigatoria: deduplicacao; perdeu secao obrigatoria: tabela de extracao; 
 
-Estratégias já tentadas: ciclo 2: S2 por cohere:command-a-03-2025; ciclo 3: S3 por zai:glm-4.7-flash; ciclo 4: S4 por gemini:gemini-3-flash-preview; ciclo 5: S5 por requesty:google/gemma-4-31b-it; ciclo 6: S6 por cohere:command-a-plus-05-2026; ciclo 8: S7 por requesty:google/gemma-4-31b-it; ciclo 9: S8 por mistral:ministral-14b-latest; ciclo 10: S1 por tokenharbor:deepseek-v4.1-flash:free; ciclo 11: S2 por tokenharbor:deepseek-v4-flash:free; ciclo 12: S3 por orcarouter:z-ai/glm-5.3-flash-free; ciclo 13: S4 por requesty:google/gemma-4-31b-it; ciclo 14: S5 por gemini:gemini-3-flash-preview; ciclo 15: S6 por sealion:aisingapore/Qwen-SEA-LION-v5-397B-A17B-Plus-NVFP4; ciclo 16: S7 por tokenharbor:deepseek-v4-flash:free; ciclo 17: S8 por orcarouter:z-ai/glm-5.3-flash-free; ciclo 18: S1 por requesty:google/gemma-4-31b-it; ciclo 19: S2 por inferaft:deepseek-v4.1-flash; ciclo 20: S3 por nvidia:nvidia/nemotron-3.5-super-vl-120b-a12b; ciclo 21: S4 por gemini:gemini-3.5-flash; ciclo 22: S5 por tokenharbor:deepseek-v4-flash:free
+Estratégias já tentadas: ciclo 3: S3 por zai:glm-4.7-flash; ciclo 4: S4 por gemini:gemini-3-flash-preview; ciclo 5: S5 por requesty:google/gemma-4-31b-it; ciclo 6: S6 por cohere:command-a-plus-05-2026; ciclo 8: S7 por requesty:google/gemma-4-31b-it; ciclo 9: S8 por mistral:ministral-14b-latest; ciclo 10: S1 por tokenharbor:deepseek-v4.1-flash:free; ciclo 11: S2 por tokenharbor:deepseek-v4-flash:free; ciclo 12: S3 por orcarouter:z-ai/glm-5.3-flash-free; ciclo 13: S4 por requesty:google/gemma-4-31b-it; ciclo 14: S5 por gemini:gemini-3-flash-preview; ciclo 15: S6 por sealion:aisingapore/Qwen-SEA-LION-v5-397B-A17B-Plus-NVFP4; ciclo 16: S7 por tokenharbor:deepseek-v4-flash:free; ciclo 17: S8 por orcarouter:z-ai/glm-5.3-flash-free; ciclo 18: S1 por requesty:google/gemma-4-31b-it; ciclo 19: S2 por inferaft:deepseek-v4.1-flash; ciclo 20: S3 por nvidia:nvidia/nemotron-3.5-super-vl-120b-a12b; ciclo 21: S4 por gemini:gemini-3.5-flash; ciclo 22: S5 por tokenharbor:deepseek-v4-flash:free; ciclo 23: S6 por vaaya:deepseek/deepseek-v4.1-flash:free
 
-## Participantes da vigente (50)
+## Participantes da vigente (54)
 
-gemini:gemini-3.5-flash-lite, gemini:gemini-flash-lite-latest, gemini:gemini-3.8-flash, gemini:gemini-3.5-flash, openrouter:nvidia/nemotron-3.5-lightning:free, openrouter:openrouter/free, mistral:ministral-3b-latest, mistral:ministral-8b-latest, mistral:ministral-14b-latest, mistral:codestral-latest, mistral:voxtral-small-latest, mistral:mistral-code-fim-latest, zai:glm-4.5-flash, zai:glm-4.7-flash, zai:glm-4.6v-flash, cohere:command-a-03-2025, cohere:command-r7b-12-2024, cohere:c4ai-aya-expanse-32b, cohere:command-r-08-2024, cohere:command-r-plus-08-2024, cohere:command-a-plus-05-2026, cohere:command-a-reasoning-08-2025, cohere:command-r7b-arabic-02-2025, cohere:north-mini-code-1.0, kilo:upstage/solar-mini-4-5-free, kilo:stealth/glyph-cluster, kilo:kilo-auto/free, requesty:nvidia/nemotron-3.5-lightning-30b-a3b, requesty:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning, requesty:google/gemma-4-31b-it, meganova:meganova-ai/manta-mini-1.0, meganova:meganova-ai/manta-flash-1.0, meganova:mistralai/Mistral-Small-3.2-24B-Instruct-2506, meganova:BruhzWater/Sapphira-L3.3-70b-0.1, meganova:Steelskull/L3.3-MS-Nevoria-70b, synap:qwen3-coder-30b, tokenharbor:deepseek-v4.1-flash:free, tokenharbor:deepseek-v4-flash:free, tokenharbor:mimo-v2.5:free, tokenharbor:mimo-v2.6-flash:free, orcarouter:deepseek/deepseek-v4.1-flash-1214-free, orcarouter:z-ai/glm-5.3-flash-free, vaaya:google/gemma-4-26b-a4b-it:free, vaaya:openai/gpt-oss-120b:free, vaaya:deepseek/deepseek-v4.1-flash:free, vaaya:openai/gpt-oss-20b:free, typhoon:typhoon-v2.5-30b-a3b-instruct, sealion:aisingapore/Qwen-SEA-LION-v5-27B, sealion:aisingapore/Qwen-SEA-LION-v5-397B-A17B-Plus-NVFP4, sealion:aisingapore/Nemotron-SEA-LION-v4.8-120B-A12B
+gemini:gemini-3.5-flash-lite, gemini:gemini-flash-lite-latest, gemini:gemini-3.8-flash, gemini:gemini-3.5-flash, openrouter:nvidia/nemotron-3.5-lightning:free, openrouter:openrouter/free, openrouter:liquid/lfm-3-1.7b:free, openrouter:recursive/flint-v1.1:free, mistral:ministral-3b-latest, mistral:ministral-8b-latest, mistral:ministral-14b-latest, mistral:codestral-latest, mistral:voxtral-small-latest, mistral:mistral-code-fim-latest, zai:glm-4.5-flash, zai:glm-4.7-flash, zai:glm-4.6v-flash, cohere:command-a-03-2025, cohere:command-r7b-12-2024, cohere:c4ai-aya-expanse-32b, cohere:command-r-08-2024, cohere:command-r-plus-08-2024, cohere:command-a-plus-05-2026, cohere:command-a-reasoning-08-2025, cohere:command-r7b-arabic-02-2025, cohere:north-mini-code-1.0, kilo:upstage/solar-mini-4-5-free, kilo:stealth/glyph-cluster, kilo:kilo-auto/free, requesty:nvidia/nemotron-3.5-lightning-30b-a3b, requesty:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning, requesty:google/gemma-4-31b-it, meganova:meganova-ai/manta-mini-1.0, meganova:meganova-ai/manta-flash-1.0, meganova:mistralai/Mistral-Small-3.2-24B-Instruct-2506, meganova:BruhzWater/Sapphira-L3.3-70b-0.1, meganova:Steelskull/L3.3-MS-Nevoria-70b, synap:qwen3-coder-30b, tokenharbor:deepseek-v4.1-flash:free, tokenharbor:deepseek-v4-flash:free, tokenharbor:mimo-v2.5:free, tokenharbor:mimo-v2.6-flash:free, orcarouter:deepseek/deepseek-v4.1-flash-1214-free, orcarouter:z-ai/glm-5.3-flash-free, vaaya:google/gemma-4-26b-a4b-it:free, vaaya:openai/gpt-oss-120b:free, vaaya:deepseek/deepseek-v4.1-flash:free, vaaya:openai/gpt-oss-20b:free, typhoon:typhoon-v2.5-30b-a3b-instruct, sealion:aisingapore/Qwen-SEA-LION-v5-27B, sealion:aisingapore/Qwen-SEA-LION-v5-397B-A17B-Plus-NVFP4, sealion:aisingapore/Nemotron-SEA-LION-v4.8-120B-A12B, sealion:aisingapore/Qwen-SEA-LION-v4.5-27B-IT, sealion:aisingapore/Gemma-SEA-LION-v4-27B-IT
 
-## Ausentes e motivos (142)
+## Ausentes e motivos (138)
 
 - groq:openai/gpt-oss-120b: contexto pequeno
 - groq:qwen/qwen3.8-27b: contexto pequeno
@@ -98,8 +100,6 @@ gemini:gemini-3.5-flash-lite, gemini:gemini-flash-lite-latest, gemini:gemini-3.8
 - gemini:gemini-robotics-er-2-preview: cota diaria esgotada
 - gemini:gemini-helium: cota diaria esgotada
 - openrouter:google/gemma-4-26b-a4b-it:free: limite de taxa (429)
-- openrouter:liquid/lfm-3-1.7b:free: ainda nao chamado
-- openrouter:recursive/flint-v1.1:free: ainda nao chamado
 - openrouter:~recursive/flint-latest:free: ainda nao chamado
 - openrouter:nvidia/nemotron-3.5-super-vl:free: ainda nao chamado
 - openrouter:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free: ainda nao chamado
@@ -120,7 +120,7 @@ gemini:gemini-3.5-flash-lite, gemini:gemini-flash-lite-latest, gemini:gemini-3.8
 - cloudflare:@cf/qwen/qwen3.8-27b: ainda nao chamado
 - cloudflare:@cf/qwen/qwen2.5-coder-32b-instruct: ainda nao chamado
 - cloudflare:@cf/daily-co/phonellm-mini-alpha-2: ainda nao chamado
-- nvidia:nvidia/nemotron-3.5-bolt-e4b: ainda nao chamado
+- nvidia:nvidia/nemotron-3.5-bolt-e4b: outro erro
 - nvidia:poolside/laguna-xs-2.1: ainda nao chamado
 - nvidia:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning: ainda nao chamado
 - nvidia:nvidia/nemotron-3.5-lightning-30b-a3b: ainda nao chamado
@@ -132,7 +132,7 @@ gemini:gemini-3.5-flash-lite, gemini:gemini-flash-lite-latest, gemini:gemini-3.8
 - nvidia:thinkingmachines/inkling-2-small: ainda nao chamado
 - nvidia:qwen/qwen4-35b-a3b: ainda nao chamado
 - nvidia:z-ai/glm-5.3-flash: ainda nao chamado
-- cohere:tiny-aya-global: ainda nao chamado
+- cohere:tiny-aya-global: descontinuado ou 404
 - cohere:tiny-aya-earth: ainda nao chamado
 - cohere:tiny-aya-fire: ainda nao chamado
 - cohere:tiny-aya-water: ainda nao chamado
@@ -188,24 +188,22 @@ gemini:gemini-3.5-flash-lite, gemini:gemini-flash-lite-latest, gemini:gemini-3.8
 - kiosapi:zai/glm-4.7-flash: ainda nao chamado
 - kiosapi:google/gemma-4-26b: ainda nao chamado
 - kiosapi:aisingapore/sea-lion-27b: ainda nao chamado
-- unorouter:gpt-6:free: descontinuado ou 404
+- unorouter:gpt-6:free: limite de taxa (429)
 - unorouter:gemini-3.1-flash-lite:free: limite de taxa (429)
-- unorouter:qwen3.8-27b:free: ainda nao chamado
+- unorouter:qwen3.8-27b:free: limite de taxa (429)
 - unorouter:gemini-flash-lite-latest:free: ainda nao chamado
 - unorouter:gemini-3.6-flash:free: ainda nao chamado
 - unorouter:gemini-3.5-flash-lite:free: ainda nao chamado
 - llmkiwi:auto: outro erro
-- cheapllm:qwen4-35b-a3b: ainda nao chamado
+- cheapllm:qwen4-35b-a3b: outro erro
 - aethercomputee:mimo-2.6-flash: ainda nao chamado
 - aethercomputee:deepseek-v4.1-flash: ainda nao chamado
 - aethercomputee:glm-5.4: ainda nao chamado
 - aethercomputee:claude-fable-5.2: ainda nao chamado
 - aethercomputee:glm-5.3-flash: ainda nao chamado
 - inferaft:deepseek-v4.1-flash: ainda nao chamado
-- sealion:aisingapore/Qwen-SEA-LION-v4.5-27B-IT: ainda nao chamado
-- sealion:aisingapore/Gemma-SEA-LION-v4-27B-IT: ainda nao chamado
 - plugsky:plugsky-lite: limite de taxa (429)
-- plugsky:plugsky-micro: ainda nao chamado
+- plugsky:plugsky-micro: limite de taxa (429)
 - regolo:deepseek-v4.1-flash: ainda nao chamado
 - regolo:gpt-oss-20b: ainda nao chamado
 - regolo:apertus-70b: ainda nao chamado
@@ -225,8 +223,8 @@ gemini:gemini-3.5-flash-lite, gemini:gemini-flash-lite-latest, gemini:gemini-3.8
 
 Modelos no pool atual: 186. Capazes de ler o prompt inteiro: 149. Incapazes: 37.
 
-Rodada de fundo da versão vigente (incorporada a este processo): em andamento; ultima fatia em 25/12 07:05.
+Rodada de fundo da versão vigente (incorporada a este processo): em andamento; ultima fatia em 25/12 07:27.
 
-Minutos do GitHub usados (acumulado, com preparo, arredondado para cima): 465 de 1700.
+Minutos do GitHub usados (acumulado, com preparo, arredondado para cima): 487 de 1700.
 
 Provedores com cota diária esgotada agora: aethercomputee, bazaarlink, cloudflare, gemini, inferaft, kiosapi, regolo
