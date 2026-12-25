@@ -1,0 +1,57 @@
+{
+ "label": "gemini:gemma-4-31b-it",
+ "tentativas": [
+  {
+   "t": "25/12 06:29:24",
+   "texto": "Rigorous and independent evaluator, expert in macroeconomics, financial crises, forecasting econometrics, and systematic review.\nA research prompt designed for AI with real-time search capabilities to collect studies on leading indicators of great recessions/collapses (24-48 months lead time) for economies similar to Brazil.\nEvaluate the text across 10 specific areas (A1-A10), scoring 0-10 (one decimal place), identifying the main defect (or \"none relevant\"), and justifying the score.\nValid JSON object only, no markdown.\n\n    *   *A1: Definition of event and horizons (24-48 months).*\n        *   The prompt defines \"Recession\", \"Great Recession\", \"Collapse\", \"Currency Crisis\", \"Banking Crisis\", \"Sovereign Debt Crisis\", and \"Sudden Stop\" with specific thresholds (e.g., 3-4% GDP drop).\n        *   It explicitly defines horizons H0 to H3, with H2 (24-36m) and H3 (36-48m) as the target.\n        *   *Verdict:* Very strong. Precise operational definitions.\n\n    *   *A2: Macro and Cycles.*\n        *   Includes integration of business, credit, commodity, and political-budgetary cycles.\n        *   Mentions the decoupling of credit cycles (8-15y) vs. business cycles (3-5y).\n        *   *Verdict:* High quality. Understands the structural nature of crises.\n\n    *   *A3: Monetary, Credit, and Financial.*\n        *   B3 (Monetary/Interest), B4 (Credit/Banks), B9 (Asset Prices).\n        *   Covers term spread, credit-to-GDP gap, shadow banking, and bank leverage.\n        *   *Verdict:* Comprehensive.\n\n    *   *A4: Fiscal and Debt.*\n        *   B2 (Fiscal/Debt).\n        *   Covers primary/nominal results, debt composition (post-fixed, etc.), gross financing needs, and the $r-g$ differential.\n        *   *Verdict:* Very strong, especially for the Brazilian context (local currency debt).\n\n    *   *A5: External, Exchange Rate, and Commodities.*\n        *   B1 (External), B5 (Exchange), B8 (Commodities).\n        *   Covers current account, reserves, real exchange rate misalignment, and terms of trade.\n        *   *Verdict:* Comprehensive.\n\n    *   *A6: Companies, Families, and Employment.*\n        *   B6/B7.\n        *   Detailed metrics: Interest Coverage Ratio (ICR), Zombie firms, Household Debt Service Ratio (DSR), informality, and Unit Labor Costs (ULC).\n        *   *Verdict:* Exceptional detail. Often overlooked in macro prompts, but crucial for 24-48m horizons.\n\n    *   *A7: Politics and Institutions.*\n        *   B10.\n        *   Covers EPU index, BC independence (de jure vs. de facto), legislative fragmentation (NEPP), and polarization (V-Dem).\n        *   *Verdict:* Very sophisticated. Operationalizes \"politics\" into measurable metrics.\n\n    *   *A8: Econometrics and Validation.*\n        *   Section 5.\n        *   Covers Probit/Logit, Markov-switching, GaR, ML (XGBoost), OOS validation, vintage data (real-time), and overfitting (Lasso).\n        *   *Verdict:* Professional level. Addresses the \"look-ahead bias\" (vintage data) which is the biggest flaw in most crisis studies.\n\n    *   *A9: Search Strategy and Coverage (200+ studies).*\n        *   Section 6 & 7.\n        *   Multilingual keywords (PT, EN, ES).\n        *   Diverse databases (Scholar, RePEc, IMF, BIS).\n        *   Snowballing method.\n        *   Quotas for blocks.\n        *   *Verdict:* Extremely rigorous. The 200+ target is ambitious but the strategy is sound.\n\n    *   *A10: Source Integrity and Execution Clarity.*\n        *   Section 8, 9, 10.\n        *   Strict DOI/URL verification.\n        *   Detailed extraction table.\n        *   Batch execution (Lotes).\n        *   Honesty rules (no hallucinations).\n        *   *Verdict:* High. The structure prevents AI \"laziness\" and hallucinations.\n\n    *   *A1:* 10.0 (Perfectly operationalized).\n    *   *A2:* 9.8 (Deep understanding of cycle interaction).\n    *   *A3:* 9.5 (Covers all key financial channels).\n    *   *A4:* 9.7 (Strong focus on local currency debt dynamics).\n    *   *A5:* 9.5 (Standard but complete).\n    *   *A6:* 9.9 (Rare level of detail on micro-foundations).\n    *   *A7:* 9.8 (Excellent operationalization of institutional risk).\n    *   *A8:* 10.0 (Covers vintage data and OOS, essential for forecasting).\n    *   *A9:* 9.6 (Very broad, though 200 unique high-quality studies might be a stretch for some AI tools, the *strategy* is 10/10).\n    *   *A10:* 9.7 (Clear, structured, and integrity-focused).\n\n    *   *A1:* None relevant.\n    *   *A2:* None relevant.\n    *   *A3:* Could explicitly mention \"interbank market stress\" (TED spread equivalent for EM).\n    *   *A4:* None relevant.\n    *   *A5:* None relevant.\n    *   *A6:* None relevant.\n    *   *A7:* None relevant.\n    *   *A8:* None relevant.\n    *   *A9:* High risk of \"saturation\" or repetition given the 200+ quota.\n    *   *A10:* None relevant.\n\n    *   JSON format? Yes.\n    *   No markdown? Yes.\n    *   10 areas? Yes.\n    *   0-10 score with one decimal? Yes.\n    *   Main defect identified? Yes.\n    *   Justification based on content? Yes.\n{\"A1\": {\"nota\": 10.0, \"defeito\": \"nenhum relevante\"}, \"A2\": {\"nota\": 9.8, \"defeito\": \"nenhum relevante\"}, \"A3\": {\"nota\": 9.5, \"defeito\": \"Poderia detalhar mais indicadores de estresse no mercado interbancário local\"}, \"A4\": {\"nota\": 9.7, \"defeito\": \"nenhum relevante\"}, \"A5\": {\"nota\": 9.5, \"defeito\": \"nenhum relevante\"}, \"A6\": {\"nota\": 9.9, \"defeito\": \"nenhum relevante\"}, \"A7\": {\"nota\": 9.8, \"defeito\": \"nenhum relevante\"}, \"A8\": {\"nota\": 10.0, \"defeito\": \"nenhum relevante\"}, \"A9\": {\"nota\": 9.6, \"defeito\": \"Risco de saturação/repetição para atingir a cota de 200 estudos únicos de alta qualidade\"}, \"A10\": {\"nota\": 9.7, \"defeito\": \"nenhum relevante\"}}",
+   "status": "recebida"
+  }
+ ],
+ "valido": true,
+ "notas": {
+  "A1": {
+   "nota": 10.0,
+   "defeito": "nenhum relevante"
+  },
+  "A2": {
+   "nota": 9.8,
+   "defeito": "nenhum relevante"
+  },
+  "A3": {
+   "nota": 9.5,
+   "defeito": "Poderia detalhar mais indicadores de estresse no mercado interbancário local"
+  },
+  "A4": {
+   "nota": 9.7,
+   "defeito": "nenhum relevante"
+  },
+  "A5": {
+   "nota": 9.5,
+   "defeito": "nenhum relevante"
+  },
+  "A6": {
+   "nota": 9.9,
+   "defeito": "nenhum relevante"
+  },
+  "A7": {
+   "nota": 9.8,
+   "defeito": "nenhum relevante"
+  },
+  "A8": {
+   "nota": 10.0,
+   "defeito": "nenhum relevante"
+  },
+  "A9": {
+   "nota": 9.6,
+   "defeito": "Risco de saturação/repetição para atingir a cota de 200 estudos únicos de alta qualidade"
+  },
+  "A10": {
+   "nota": 9.7,
+   "defeito": "nenhum relevante"
+  }
+ },
+ "fundo": {
+  "dia": "2026-12-25",
+  "rodadas": 1
+ }
+}

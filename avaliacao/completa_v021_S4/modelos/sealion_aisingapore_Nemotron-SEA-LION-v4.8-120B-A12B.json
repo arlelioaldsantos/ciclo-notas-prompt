@@ -1,0 +1,57 @@
+{
+ "label": "sealion:aisingapore/Nemotron-SEA-LION-v4.8-120B-A12B",
+ "tentativas": [
+  {
+   "t": "25/12 06:31:33",
+   "texto": "{\"A1\": {\"nota\": 9.5, \"defeito\": \"Limiares de queda de PIB (3-5% para grande recessão, 7-10% para colapso) são escolhas arbitrárias não alinhadas a padrões da literatura (ex: Reinhart & Rogoff usa 10% para depressão); definição de pressão cambial não especifica janela para cálculo de média/desvio-padrão nem pesos do índice (Weiss vs Girton-Roper).\"}, \"A2\": {\"nota\": 8.5, \"defeito\": \"Falta framework metodológico para o AI avaliar a qualidade da interação entre ciclos (ex: sincronização de fases, wavelet coherence, modelos de regime-switching); definição de ciclo de crédito (8-15 anos) é hipótese específica (Borio) sem menção a alternativas (15-20 anos).\"}, \"A3\": {\"nota\": 8.0, \"defeito\": \"Tabela de extração não obriga relato dos parâmetros específicos do filtro unilateral (lambda, janela) usado no 'hiato crédito-PIB', crítico para validade em tempo real a 24-48m; não exige extração da forma funcional da curva de juros (ex: parâmetros Nelson-Siegel).\"}, \"A4\": {\"nota\": 8.5, \"defeito\": \"Não especifica janela para 'velocidade de crescimento da dívida' (YoY vs 3y CAGR); não define métrica de risco da composição da dívida (ex: share pós-fixada × volatilidade da taxa, ou mismatch de duration); 'r-g' não especifica se é ex-ante (esperado) ou ex-post, relevante para horizonte 24-48m.\"}, \"A5\": {\"nota\": 8.0, \"defeito\": \"Índice de pressão cambial não define pesos nem janela de cálculo; 'qualidade/liquidez das reservas' não operacionalizado (ex: share de ouro/SDR, reservas encumbered); índices de commodities e concentração de exportações não especificam qual índice (CRB, Bloomberg, S&P GSCI, IMF) nem índice de concentração (HHI, Theil) nem limiar de 'alta concentração'.\"}, \"A6\": {\"nota\": 9.0, \"defeito\": \"Não especifica fontes de dados para variáveis micro (RAIS, DFP, Compustat, Orbis) que variam por país e afetam comparabilidade; não define taxa de juros usada no DSR (média ponderada, novos empréstimos, estoque); não especifica pesquisa para UCI (IBGE, FGV, CNI) nem transformação (nível vs desvio da tendência).\"}, \"A7\": {\"nota\": 9.5, \"defeito\": \"Não especifica fontes/horizonte para 'dispersão de previsões de analistas' (Focus, Bloomberg, Consensus Economics, variáveis); não define critério para distinguir 'turnover planejado' (fim de mandato) vs 'não planejado' (demissão, renúncia) nos dados; não especifica métrica de 'divergência em votos' (taxa de dissenso, desvio-padrão, HHI dos votos).\"}, \"A8\": {\"nota\": 9.0, \"defeito\": \"Coluna 'validacao_fora_amostra' é texto livre; não obriga extração da janela OOS específica (ex: 2000-2005 treino, 2006-2010 teste) nem esquema de CV (leave-one-country-out); não exige relato do limiar de classificação (probabilidade 0.5) nem função de custo para utilidade de política.\"}, \"A9\": {\"nota\": 8.5, \"defeito\": \"Palavras-chave em português são excessivamente específicas ao Brasil (ex: 'recessão brasileira 2014-2016', 'turnover banco central', 'fragmentação legislativa'), viésando busca para literatura local e perdendo estudos comparativos EM que não usam esses termos; soma das cotas (207) não garante 200 únicos devido a sobreposição de blocos; 'estudos centrais' para bola de neve não definidos (citações vs metodologia).\"}, \"A10\": {\"nota\": 9.5, \"defeito\": \"Nenhum relevante. Regras de integridade (não inventar, verificar DOI/URL, diferenciar metadados/resumo/texto) e plano de lote (entregáveis, níveis de leitura, grau de evidência) são exemplares.\"}}",
+   "status": "recebida"
+  }
+ ],
+ "valido": true,
+ "notas": {
+  "A1": {
+   "nota": 9.5,
+   "defeito": "Limiares de queda de PIB (3-5% para grande recessão, 7-10% para colapso) são escolhas arbitrárias não alinhadas a padrões da literatura (ex: Reinhart & Rogoff usa 10% para depressão); definição de pressão cambial não especifica janela para cálculo de média/desvio-padrão nem pesos do índice (Weiss vs Girton-Roper)."
+  },
+  "A2": {
+   "nota": 8.5,
+   "defeito": "Falta framework metodológico para o AI avaliar a qualidade da interação entre ciclos (ex: sincronização de fases, wavelet coherence, modelos de regime-switching); definição de ciclo de crédito (8-15 anos) é hipótese específica (Borio) sem menção a alternativas (15-20 anos)."
+  },
+  "A3": {
+   "nota": 8.0,
+   "defeito": "Tabela de extração não obriga relato dos parâmetros específicos do filtro unilateral (lambda, janela) usado no 'hiato crédito-PIB', crítico para validade em tempo real a 24-48m; não exige extração da forma funcional da curva de juros (ex: parâmetros Nelson-Siegel)."
+  },
+  "A4": {
+   "nota": 8.5,
+   "defeito": "Não especifica janela para 'velocidade de crescimento da dívida' (YoY vs 3y CAGR); não define métrica de risco da composição da dívida (ex: share pós-fixada × volatilidade da taxa, ou mismatch de duration); 'r-g' não especifica se é ex-ante (esperado) ou ex-post, relevante para horizonte 24-48m."
+  },
+  "A5": {
+   "nota": 8.0,
+   "defeito": "Índice de pressão cambial não define pesos nem janela de cálculo; 'qualidade/liquidez das reservas' não operacionalizado (ex: share de ouro/SDR, reservas encumbered); índices de commodities e concentração de exportações não especificam qual índice (CRB, Bloomberg, S&P GSCI, IMF) nem índice de concentração (HHI, Theil) nem limiar de 'alta concentração'."
+  },
+  "A6": {
+   "nota": 9.0,
+   "defeito": "Não especifica fontes de dados para variáveis micro (RAIS, DFP, Compustat, Orbis) que variam por país e afetam comparabilidade; não define taxa de juros usada no DSR (média ponderada, novos empréstimos, estoque); não especifica pesquisa para UCI (IBGE, FGV, CNI) nem transformação (nível vs desvio da tendência)."
+  },
+  "A7": {
+   "nota": 9.5,
+   "defeito": "Não especifica fontes/horizonte para 'dispersão de previsões de analistas' (Focus, Bloomberg, Consensus Economics, variáveis); não define critério para distinguir 'turnover planejado' (fim de mandato) vs 'não planejado' (demissão, renúncia) nos dados; não especifica métrica de 'divergência em votos' (taxa de dissenso, desvio-padrão, HHI dos votos)."
+  },
+  "A8": {
+   "nota": 9.0,
+   "defeito": "Coluna 'validacao_fora_amostra' é texto livre; não obriga extração da janela OOS específica (ex: 2000-2005 treino, 2006-2010 teste) nem esquema de CV (leave-one-country-out); não exige relato do limiar de classificação (probabilidade 0.5) nem função de custo para utilidade de política."
+  },
+  "A9": {
+   "nota": 8.5,
+   "defeito": "Palavras-chave em português são excessivamente específicas ao Brasil (ex: 'recessão brasileira 2014-2016', 'turnover banco central', 'fragmentação legislativa'), viésando busca para literatura local e perdendo estudos comparativos EM que não usam esses termos; soma das cotas (207) não garante 200 únicos devido a sobreposição de blocos; 'estudos centrais' para bola de neve não definidos (citações vs metodologia)."
+  },
+  "A10": {
+   "nota": 9.5,
+   "defeito": "Nenhum relevante. Regras de integridade (não inventar, verificar DOI/URL, diferenciar metadados/resumo/texto) e plano de lote (entregáveis, níveis de leitura, grau de evidência) são exemplares."
+  }
+ },
+ "fundo": {
+  "dia": "2026-12-25",
+  "rodadas": 1
+ }
+}

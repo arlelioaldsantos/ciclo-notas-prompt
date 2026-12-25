@@ -1,0 +1,57 @@
+{
+ "label": "openrouter:nvidia/nemotron-3.5-lightning:free",
+ "tentativas": [
+  {
+   "t": "25/12 06:29:40",
+   "texto": "{\"A1\": {\"nota\": 8.5, \"defeito\": \"Regras de classificação de horizonte (H0-H3, HX) e o flag serve_24_48m dependem do maior resultado fora da amostra, o que pode ser parcial se a janela out-of-sample for curta; o prompt descreve a regra explicitamente, mas a aplicação prática pode exigir julgamento sobre quais janelas contam como 'efetivamente avaliadas fora da amostra'.\"}, \"A2\": {\"nota\": 8.0, \"defeito\": \"Lista de episódios candidatos, embora não-presumptiva, está concentrada em economias LATAM e emergentes, o que pode limitar a diversidade de ciclos testados, mas é justificado pelo objetivo de comparabilidade com o Brasil.\"}, \"A3\": {\"nota\": 8.5, \"defeito\": \"Ênfase em desequilíbrios acumulados (estoques) para horizonte 24-48m pode subponderar variáveis de fluxo em alguns estudos, mas o prompt registra tanto indicadores stock quanto fluxo e permite cobertura secundária.\"}, \"A4\": {\"nota\": 8.5, \"defeito\": \"Foco em dívida em moeda local e spread r-g é exaustivo para economias como o Brasil, mas estudos voltados a dívida externa dominante podem encontrar indicadores menos diretamente aplicáveis, embora o prompt registre critérios de comparabilidade por estudo.\"}, \"A5\": {\"nota\": 8.0, \"defeito\": \"Mecanismo de integração entre paradas súbitas (B1) e choques de termos de troca (B8) é descrito em nível alto; regras explícitas de interação cross-block seriam mais fortes, mas a separação com registro posterior em B10 é aceitável.\"}, \"A6\": {\"nota\": 8.5, \"defeito\": \"Definição de empresas-zumbis (ICR < 1 por 3 anos consecutivos, idade > 10) é rigorosa e pode excluir estudos com operationalizações alternativas, mas a regra de exclusão flexível preserva estudos focados em macro com cobertura secundária de balanços.\"}, \"A7\": {\"nota\": 8.5, \"defeito\": \"Operacionalização de efeitos de interação entre variáveis políticas e macro é exigida como quantificável; se não possível, 'não mensurável' é registrado, o que pode filtrar estudos predominantemente qualitativos, mas está alinhado ao escopo quantitativo da revisão.\"}, \"A8\": {\"nota\": 9.0, \"defeito\": \"Nenhum relevante; framework de validação exaustivo com validação fora da amostra, dados de tempo real, salvaguardas contra sobreajuste e métricas reportadas; menu de métodos é amplo sem prescrever um, apropriado para revisão sistemática.\"}, \"A9\": {\"nota\": 7.0, \"defeito\": \"Estratégia de busca está em nível de blocos-horizonte-país across three languages and listed bases, mas carece de strings de busca concretas, lógica booleana, filtros de triagem de registros e critérios de elegibilidade além dos blocos/horizons/paises de alto nível; a meta de 200 estudos é um alvo não garantido e a implementação exigiria desenvolvimento de palavras-chave e protocolo de triagem duplo em nível de registro, o que é uma limitação prática para execução real.\"}, \"A10\": {\"nota\": 8.5, \"defeito\": \"Execução em lotes planejados depende de retenção de memória acumulada de DOIs/títulos across lots; o prompt fornece um fallback se a ferramenta não guardar memória, mas a gestão manual pode introduzir erros de sobreposição ou omissão em escala grande, embora a estrutura seja clara.\"}",
+   "status": "recebida"
+  }
+ ],
+ "valido": true,
+ "notas": {
+  "A1": {
+   "nota": 8.5,
+   "defeito": "Regras de classificação de horizonte (H0-H3, HX) e o flag serve_24_48m dependem do maior resultado fora da amostra, o que pode ser parcial se a janela out-of-sample for curta; o prompt descreve a regra explicitamente, mas a aplicação prática pode exigir julgamento sobre quais janelas contam como 'efetivamente avaliadas fora da amostra'."
+  },
+  "A2": {
+   "nota": 8.0,
+   "defeito": "Lista de episódios candidatos, embora não-presumptiva, está concentrada em economias LATAM e emergentes, o que pode limitar a diversidade de ciclos testados, mas é justificado pelo objetivo de comparabilidade com o Brasil."
+  },
+  "A3": {
+   "nota": 8.5,
+   "defeito": "Ênfase em desequilíbrios acumulados (estoques) para horizonte 24-48m pode subponderar variáveis de fluxo em alguns estudos, mas o prompt registra tanto indicadores stock quanto fluxo e permite cobertura secundária."
+  },
+  "A4": {
+   "nota": 8.5,
+   "defeito": "Foco em dívida em moeda local e spread r-g é exaustivo para economias como o Brasil, mas estudos voltados a dívida externa dominante podem encontrar indicadores menos diretamente aplicáveis, embora o prompt registre critérios de comparabilidade por estudo."
+  },
+  "A5": {
+   "nota": 8.0,
+   "defeito": "Mecanismo de integração entre paradas súbitas (B1) e choques de termos de troca (B8) é descrito em nível alto; regras explícitas de interação cross-block seriam mais fortes, mas a separação com registro posterior em B10 é aceitável."
+  },
+  "A6": {
+   "nota": 8.5,
+   "defeito": "Definição de empresas-zumbis (ICR < 1 por 3 anos consecutivos, idade > 10) é rigorosa e pode excluir estudos com operationalizações alternativas, mas a regra de exclusão flexível preserva estudos focados em macro com cobertura secundária de balanços."
+  },
+  "A7": {
+   "nota": 8.5,
+   "defeito": "Operacionalização de efeitos de interação entre variáveis políticas e macro é exigida como quantificável; se não possível, 'não mensurável' é registrado, o que pode filtrar estudos predominantemente qualitativos, mas está alinhado ao escopo quantitativo da revisão."
+  },
+  "A8": {
+   "nota": 9.0,
+   "defeito": "Nenhum relevante; framework de validação exaustivo com validação fora da amostra, dados de tempo real, salvaguardas contra sobreajuste e métricas reportadas; menu de métodos é amplo sem prescrever um, apropriado para revisão sistemática."
+  },
+  "A9": {
+   "nota": 7.0,
+   "defeito": "Estratégia de busca está em nível de blocos-horizonte-país across three languages and listed bases, mas carece de strings de busca concretas, lógica booleana, filtros de triagem de registros e critérios de elegibilidade além dos blocos/horizons/paises de alto nível; a meta de 200 estudos é um alvo não garantido e a implementação exigiria desenvolvimento de palavras-chave e protocolo de triagem duplo em nível de registro, o que é uma limitação prática para execução real."
+  },
+  "A10": {
+   "nota": 8.5,
+   "defeito": "Execução em lotes planejados depende de retenção de memória acumulada de DOIs/títulos across lots; o prompt fornece um fallback se a ferramenta não guardar memória, mas a gestão manual pode introduzir erros de sobreposição ou omissão em escala grande, embora a estrutura seja clara."
+  }
+ },
+ "fundo": {
+  "dia": "2026-12-25",
+  "rodadas": 1
+ }
+}
