@@ -1,0 +1,63 @@
+**PROMPT DE PESQUISA REVISADO: INDICADORES ANTECEDENTES (24-48 MESES) PARA RECESSÃO/COLAPSO EM ECONOMIAS COMPARÁVEIS AO BRASIL**
+
+**PAPEL**  
+Equipe de pesquisa em macroeconomia de emergentes. **Busca real obrigatória** em bases acadêmicas e institucionais (FMI, BIS, SciELO). Não opine; reúna estudos empíricos para modelo preditivo de crises (24-48 meses). Sem busca real, declare e não liste estudos.
+
+**HIPÓTESE INICIAL** (não direcionar seleção)  
+Artigo (Poder360, 23/12/2026) cita: juros altos globais, Selic 13,75%, dívida bruta/PIB 83,7%, parcela pós-fixada da dívida, inflação acima da meta, gasto primário > PIB, endividamento de famílias/empresas. Trate como variáveis testáveis. Inclua governos de todas as orientações e casos **sem crise** com vulnerabilidades similares.
+
+**1. DEFINIÇÕES OPERACIONAIS E HORIZONTES**  
+- **Recessão**: 2 trimestres consecutivos de queda do PIB (CODACE ou Harding-Pagan).  
+- **Grande Recessão**: Queda PIB ≥3% (testar 3-5%) ou duração ≥6 trimestres.  
+- **Colapso**: Recessão + crise financeira (cambial/bancária/dívida) ou queda PIB ≥7%.  
+- **Hierarquia de Eventos**: Colapso > Dívida > Bancária > Cambial > Parada Súbita.  
+- **Horizontes**: H2 (24-36m) e H3 (36-48m) são **prioritários**. Classifique estudos pelo limite superior da janela testada.
+
+**2. PAÍSES COMPARÁVEIS**  
+Emergentes com: dívida local relevante, metas de inflação, conta capital aberta, exportadores de commodities. Episódios: Brasil (1998-99, 2014-16), México (1994-95), Turquia (2018+), Argentina (2001-02, 2018-19). **Obrigatório**: Compare crises vs. períodos vulneráveis sem colapso (ex.: Brasil 2008-09).
+
+**3. BLOCOS DE INDICADORES (24-48 MESES)**  
+**B10 POLÍTICA E INSTITUIÇÕES** (métricas operacionais obrigatórias):  
+- **Fragmentação Legislativa**: NEPP (Laakso-Taagepera) ou HHI de assentos.  
+- **Polarização**: Índice V-Dem de polarização elitista/massiva.  
+- **Incerteza**: Índice EPU (Baker et al.) ou dispersão de previsões macro.  
+- **Independência do BC**: Cukierman (de jure) + turnover não planejado (de facto).  
+- **Interação Obrigatória**: Teste polarização × independência do BC e fragmentação × descumprimento fiscal (reporte coeficientes).  
+- **Fontes**: ICRG, V-Dem, dados legislativos locais. Para séries incompletas, use fallbacks: turnover do BC, cláusulas de escape fiscais.
+
+**B6/B7 EMPRESAS, FAMÍLIAS E EMPREGO** (proxies para dados ausentes):  
+- **Empresas Zumbis**: Proporção de empresas com ICR < 1 por 3 anos consecutivos (idade >10 anos). Sem EBITDA, use:  
+  - Dívida corporativa/PIB (SCR do BC) ou ICR setorial (empresas listadas).  
+- **Informalidade**: PNAD Contínua (Brasil) ou ENOE (México). **Mecanismo**: Queda de renda formal → migração para informalidade. Compare evolução em crises vs. não crises.  
+- **Vulnerabilidade Familiar**: DSR (dívida/renda) e inadimplência. Use pesquisas de endividamento (BIS, BCs locais).
+
+**OUTROS BLOCOS** (priorize estoques e desequilíbrios acumulados):  
+- **B2 Fiscal**: Composição da dívida (pós-fixada/prefixada), r - g, estresse doméstico (leilões desertos).  
+- **B4 Crédito**: Hiato crédito/PIB, alavancagem não bancária.  
+- **B5 Câmbio**: Desalinhamento real, reservas em meses de importação.  
+
+**4. MÉTODOS E VALIDAÇÃO**  
+- **Obrigatório**: Validação fora da amostra (janela rolante/expansiva) e métricas de falsos positivos (FPR).  
+- **Controle de Overfitting**: Lasso/Elastic-Net ou correção para múltiplos testes.  
+- **Métricas**: AUROC, precisão, revocação, Brier Score.
+
+**5. ESTRATÉGIA DE BUSCA**  
+**Strings Multilingues**:  
+- Português: "polarização política AND previsão de crise", "empresas zumbis AND emergentes", "informalidade AND transmissão de choques".  
+- Inglês: "political fragmentation AND early warning", "zombie firms AND emerging markets", "informality AND crisis resilience".  
+- Espanhol: "polarización AND alerta temprano", "empresas zombis AND América Latina".  
+**Bases**: Google Scholar, RePEc, FMI, BIS, SciELO, Redalyc. **Meta**: 200 estudos únicos. Priorize working papers com DOI verificável.
+
+**6. TABELA DE EXTRAÇÃO** (colunas obrigatórias):  
+`id_lote | bloco_principal | horizonte_testado | serve_24_48m | indicadores_testados | metodo | validacao_fora_amostra | caso_sem_crise | verificacao_DOI_URL`
+
+**7. REGRAS DE INTEGRIDADE**  
+- Verifique DOI/URL em Crossref/base original.  
+- Deduplicação: DOI normalizado ou título + autor + ano.  
+- **Exclusão**: Estudos sem método empírico ou focados apenas em desenvolvidos.
+
+**8. EXECUÇÃO EM LOTES**  
+Lote 1: B10 (política) e B6/B7 (micro). Lote 2: B2 (fiscal) e B4 (crédito). Lote 3: Contraste crise vs. não crise.  
+**Entrega por lote**: Tabela CSV; contagem por bloco/horizonte; lista de DOIs duplicados.
+
+**NOTA FINAL**: Priorize estudos com interação quantitativa (A7) e fallbacks consistentes (A6). Não invente dados; cite fontes públicas (ex.: ICRG, PNAD).
