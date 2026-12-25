@@ -1,0 +1,63 @@
+{
+ "label": "plugsky:plugsky-micro",
+ "tentativas": [
+  {
+   "t": "25/12 04:59:13",
+   "status": "erro",
+   "erro": "HTTP 429: {\"error\":{\"message\":\"Shared capacity is saturated right now. Retry in 60 seconds, or upgrade for priority capacity. If plugsky-lite is healthy, try it \\u2014 this 429 does not consume your a",
+   "classe": "limite de taxa (429)"
+  },
+  {
+   "t": "25/12 04:59:26",
+   "texto": "{\n  \"A1\": {\"nota\": 9.5, \"defeito\": \"Definições operacionais são extremamente detalhadas e alinhadas ao objetivo de 24-48 meses, mas a subjetividade em escolher limiares (ex: '3% a 4% do PIB') como 'escolhas a testar' pode gerar inconsistência entre estudos se não houver padronização rigorosa na extração.\"},\n  \"A2\": {\"nota\": 8.8, \"defeito\": \"Critérios de comparabilidade são amplos (emergentes, exportadores de commodities), mas a lista de episódios candidatos foca excessivamente em crises cambiais/financeiras agudas, deixando brechas para identificar indicadores de recessões 'lentas' ou estruturais típicas de economias com alta informalidade como a brasileira.\"},\n  \"A3\": {\"nota\": 9.2, \"defeito\": \"Bloco B3 cobre juro básico, inclinação da curva e inflação com boas transformações, porém a descrição de 'juros nominais elevados' como variável candidata do artigo de opinião não é integrada como indicador estruturado para busca sistemática, ficando como hipótese solta.\"},\n  \"A4\": {\"nota\": 8.5, \"defeito\": \"Bloco B2 aborda dívida bruta/liquida, composição e velocidade de crescimento, mas a regra de incluir 'estresse doméstico' para dívida em moeda local é genérica; não há orientação específica sobre como tratar a dívida pós-fixada e indexada a inflação, crucial para o Brasil atual.\"},\n  \"A5\": {\"nota\": 9.0, \"defeito\": \"Bloco B1 e B5 estão bem estruturados com juros externos, fluxo de capital, reservas e câmbio real. A inclusão de 'índice de pressão cambial' e 'parada súbita' com desvios-padrão é forte, mas a busca pode sub-representar estudos que usam variáveis não tradicionais de conta corrente.\"},\n  \"A6\": {\"nota\": 7.5, \"defeito\": \"Blocos B6/B7 detalhados, mas a regra 'se o estudo só usar agregados de crédito e desemprego, marque cobertura limitada' cria uma exclusão rígida que pode descartar estudos valiosos que usam essas variáveis como controle, não como foco principal.\"},\n  \"A7\": {\"nota\": 8.0, \"defeito\": \"Bloco B10 é o mais detalhado (EPU, independência, regras fiscais, polarização), mas a separação entre métricas 'de jure' e 'de facto' é complexa e propensa a erros de codificação se o extraidor não tiver acesso ao texto completo de cada estudo.\"},\n  \"A8\": {\"nota\": 9.3, \"defeito\": \"Métodos estatísticos cobertos são completos (probit, hazard, Markov-switching, ML), mas a seção não especifica como lidar com a combinação de múltiplos horizontes em um único estudo, o que pode gerar classificação ambígua em H2/H3.\"},\n  \"A9\": {\"nota\": 6.5, \"defeito\": \"Estratégia de busca em três línguas e bases específicas é robusta, mas a cota de 200 estudos únicos é agressiva para um prompt isolado sem ferramenta de automação; risco alto de inclusão de estudos de baixa relevância para atingir a meta numérica.\"},\n  \"A10\": {\"nota\": 5.0, \"defeito\": \"Regras de execução em lotes e dedupicação são claras, mas a dependência de verificação manual de DOI/URL e a exigência de 'texto completo lido' para preencher campos críticos (principal_achados, metricas) inviabilizam a execução prática dentro do escopo de 200 estudos, gerando muitos 'não lido' ou 'não encontrado'.\"}\n}",
+   "status": "recebida"
+  }
+ ],
+ "valido": true,
+ "notas": {
+  "A1": {
+   "nota": 9.5,
+   "defeito": "Definições operacionais são extremamente detalhadas e alinhadas ao objetivo de 24-48 meses, mas a subjetividade em escolher limiares (ex: '3% a 4% do PIB') como 'escolhas a testar' pode gerar inconsistência entre estudos se não houver padronização rigorosa na extração."
+  },
+  "A2": {
+   "nota": 8.8,
+   "defeito": "Critérios de comparabilidade são amplos (emergentes, exportadores de commodities), mas a lista de episódios candidatos foca excessivamente em crises cambiais/financeiras agudas, deixando brechas para identificar indicadores de recessões 'lentas' ou estruturais típicas de economias com alta informalidade como a brasileira."
+  },
+  "A3": {
+   "nota": 9.2,
+   "defeito": "Bloco B3 cobre juro básico, inclinação da curva e inflação com boas transformações, porém a descrição de 'juros nominais elevados' como variável candidata do artigo de opinião não é integrada como indicador estruturado para busca sistemática, ficando como hipótese solta."
+  },
+  "A4": {
+   "nota": 8.5,
+   "defeito": "Bloco B2 aborda dívida bruta/liquida, composição e velocidade de crescimento, mas a regra de incluir 'estresse doméstico' para dívida em moeda local é genérica; não há orientação específica sobre como tratar a dívida pós-fixada e indexada a inflação, crucial para o Brasil atual."
+  },
+  "A5": {
+   "nota": 9.0,
+   "defeito": "Bloco B1 e B5 estão bem estruturados com juros externos, fluxo de capital, reservas e câmbio real. A inclusão de 'índice de pressão cambial' e 'parada súbita' com desvios-padrão é forte, mas a busca pode sub-representar estudos que usam variáveis não tradicionais de conta corrente."
+  },
+  "A6": {
+   "nota": 7.5,
+   "defeito": "Blocos B6/B7 detalhados, mas a regra 'se o estudo só usar agregados de crédito e desemprego, marque cobertura limitada' cria uma exclusão rígida que pode descartar estudos valiosos que usam essas variáveis como controle, não como foco principal."
+  },
+  "A7": {
+   "nota": 8.0,
+   "defeito": "Bloco B10 é o mais detalhado (EPU, independência, regras fiscais, polarização), mas a separação entre métricas 'de jure' e 'de facto' é complexa e propensa a erros de codificação se o extraidor não tiver acesso ao texto completo de cada estudo."
+  },
+  "A8": {
+   "nota": 9.3,
+   "defeito": "Métodos estatísticos cobertos são completos (probit, hazard, Markov-switching, ML), mas a seção não especifica como lidar com a combinação de múltiplos horizontes em um único estudo, o que pode gerar classificação ambígua em H2/H3."
+  },
+  "A9": {
+   "nota": 6.5,
+   "defeito": "Estratégia de busca em três línguas e bases específicas é robusta, mas a cota de 200 estudos únicos é agressiva para um prompt isolado sem ferramenta de automação; risco alto de inclusão de estudos de baixa relevância para atingir a meta numérica."
+  },
+  "A10": {
+   "nota": 5.0,
+   "defeito": "Regras de execução em lotes e dedupicação são claras, mas a dependência de verificação manual de DOI/URL e a exigência de 'texto completo lido' para preencher campos críticos (principal_achados, metricas) inviabilizam a execução prática dentro do escopo de 200 estudos, gerando muitos 'não lido' ou 'não encontrado'."
+  }
+ },
+ "fundo": {
+  "dia": "2026-12-25",
+  "rodadas": 1
+ }
+}

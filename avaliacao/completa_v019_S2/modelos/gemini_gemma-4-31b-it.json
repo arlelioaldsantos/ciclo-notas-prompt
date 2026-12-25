@@ -1,0 +1,57 @@
+{
+ "label": "gemini:gemma-4-31b-it",
+ "tentativas": [
+  {
+   "t": "25/12 05:02:07",
+   "texto": "Rigorous and independent evaluator, expert in macroeconomics, financial crises, forecasting econometrics, and systematic review.\nA research prompt designed for AI with real-time search capabilities to collect studies on leading indicators of great recessions/collapses (24-48 months lead time) for economies similar to Brazil.\nEvaluate the text across 10 specific areas (A1-A10), score each 0-10 (one decimal), identify the main defect (or \"none relevant\"), and justify high/low scores.\nValid JSON object only, no markdown.\n\n    *   *A1: Definition of event and horizons (24-48 months).*\n        *   The prompt defines \"Recession\", \"Great Recession\", \"Collapse\", \"Currency Crisis\", \"Banking Crisis\", \"Sovereign Debt Crisis\", and \"Sudden Stop\".\n        *   It explicitly demands a 24-48 month horizon and provides a rigorous classification system (H0, H1, H2, H3, HX).\n        *   *Verdict:* Very strong. Precise operational definitions.\n\n    *   *A2: Macro and Cycles.*\n        *   Covers GDP, real GDP, seasonal adjustment, official dating committees, and algorithmic rules.\n        *   Includes \"Great Recession\" thresholds (3%, 4%, 5% drop).\n        *   *Verdict:* High quality.\n\n    *   *A3: Monetary, Credit, and Financial.*\n        *   B3 (Monetary/Interest), B4 (Credit/Banks), B9 (Asset Prices).\n        *   Covers yield curves, credit-to-GDP gaps, zombie firms, leverage, and banking crises.\n        *   *Verdict:* Comprehensive.\n\n    *   *A4: Fiscal and Debt.*\n        *   B2 (Fiscal/Debt).\n        *   Covers primary/nominal results, debt/GDP, composition (post-fixed), maturity, and interest vs. growth.\n        *   *Verdict:* Very strong, specifically tailored to Brazil's local currency debt profile.\n\n    *   *A5: External, Exchange Rate, and Commodities.*\n        *   B1 (External), B5 (Exchange), B8 (Commodities).\n        *   Covers current account, reserves, real exchange rate misalignment, and terms of trade.\n        *   *Verdict:* Comprehensive.\n\n    *   *A6: Companies, Families, and Employment.*\n        *   B6/B7 detailed requirements.\n        *   Covers leverage, interest coverage, zombie firms, household debt/income, unemployment, and unit labor costs.\n        *   *Verdict:* Very detailed.\n\n    *   *A7: Politics and Institutions.*\n        *   B10 detailed requirements.\n        *   Covers EPU, Central Bank independence (de jure vs de facto), fiscal rules, electoral cycles, polarization, and governance (WGI, V-Dem).\n        *   *Verdict:* Exceptionally thorough for a macro prompt.\n\n    *   *A8: Econometrics and Validation.*\n        *   Section 5.\n        *   Covers Probit/Logit, Markov-switching, VAR, ML, out-of-sample validation, vintage data, and specific metrics (AUROC, Brier score).\n        *   *Verdict:* Expert level.\n\n    *   *A9: Search Strategy and Coverage (200+ studies).*\n        *   Section 6 & 7.\n        *   Multilingual keywords (PT, EN, ES), specific databases, snowballing method, and quotas per block.\n        *   *Verdict:* Highly systematic.\n\n    *   *A10: Source Integrity and Execution Clarity.*\n        *   Section 8, 9, 10.\n        *   Strict rules on DOI verification, no hallucinations, batch processing, and a detailed extraction table.\n        *   *Verdict:* Extremely clear and rigorous.\n\n    *   A1: 10.0 (Perfectly defined).\n    *   A2: 9.8 (Very strong, maybe slightly more on output gaps?).\n    *   A3: 9.7 (Covers almost everything).\n    *   A4: 9.9 (Excellent focus on local currency debt).\n    *   A5: 9.7 (Standard and complete).\n    *   A6: 9.8 (Very detailed).\n    *   A7: 10.0 (Rare level of detail for institutional variables).\n    *   A8: 9.9 (Covers all modern forecasting pitfalls).\n    *   A9: 9.5 (Ambitious goal of 200, but the strategy is sound).\n    *   A10: 9.9 (Execution plan is foolproof).\n\n    *   *Self-Correction during scoring:* The prompt is nearly perfect for its intended purpose. The only \"defects\" are minor omissions or the sheer ambition of the 200-study quota which might lead to AI fatigue/truncation despite the batching.\n\n    *   A1: None relevant.\n    *   A2: None relevant.\n    *   A3: None relevant.\n    *   A4: None relevant.\n    *   A5: None relevant.\n    *   A6: None relevant.\n    *   A7: None relevant.\n    *   A8: None relevant.\n    *   A9: High risk of AI \"hallucination\" or fatigue despite the rules due to the volume (200+).\n    *   A10: None relevant.\n\n    *   JSON format? Yes.\n    *   No markdown? Yes.\n    *   10 areas? Yes.\n    *   0-10 score with one decimal? Yes.\n    *   Main defect identified? Yes.\n    *   Justified? (Implicitly in the logic, though the JSON only asks for the defect).\n{\"A1\": {\"nota\": 10.0, \"defeito\": \"nenhum relevante\"}, \"A2\": {\"nota\": 9.8, \"defeito\": \"nenhum relevante\"}, \"A3\": {\"nota\": 9.7, \"defeito\": \"nenhum relevante\"}, \"A4\": {\"nota\": 9.9, \"defeito\": \"nenhum relevante\"}, \"A5\": {\"nota\": 9.7, \"defeito\": \"nenhum relevante\"}, \"A6\": {\"nota\": 9.8, \"defeito\": \"nenhum relevante\"}, \"A7\": {\"nota\": 10.0, \"defeito\": \"nenhum relevante\"}, \"A8\": {\"nota\": 9.9, \"defeito\": \"nenhum relevante\"}, \"A9\": {\"nota\": 9.5, \"defeito\": \"meta de 200 estudos é extremamente ambiciosa para a janela de contexto de IAs, podendo gerar fadiga ou perda de rigor nos lotes finais\"}, \"A10\": {\"nota\": 9.9, \"defeito\": \"nenhum relevante\"}}",
+   "status": "recebida"
+  }
+ ],
+ "valido": true,
+ "notas": {
+  "A1": {
+   "nota": 10.0,
+   "defeito": "nenhum relevante"
+  },
+  "A2": {
+   "nota": 9.8,
+   "defeito": "nenhum relevante"
+  },
+  "A3": {
+   "nota": 9.7,
+   "defeito": "nenhum relevante"
+  },
+  "A4": {
+   "nota": 9.9,
+   "defeito": "nenhum relevante"
+  },
+  "A5": {
+   "nota": 9.7,
+   "defeito": "nenhum relevante"
+  },
+  "A6": {
+   "nota": 9.8,
+   "defeito": "nenhum relevante"
+  },
+  "A7": {
+   "nota": 10.0,
+   "defeito": "nenhum relevante"
+  },
+  "A8": {
+   "nota": 9.9,
+   "defeito": "nenhum relevante"
+  },
+  "A9": {
+   "nota": 9.5,
+   "defeito": "meta de 200 estudos é extremamente ambiciosa para a janela de contexto de IAs, podendo gerar fadiga ou perda de rigor nos lotes finais"
+  },
+  "A10": {
+   "nota": 9.9,
+   "defeito": "nenhum relevante"
+  }
+ },
+ "fundo": {
+  "dia": "2026-12-25",
+  "rodadas": 1
+ }
+}
