@@ -1,6 +1,6 @@
 # Relatório do ciclo de melhoria do prompt de coleta de estudos
 
-Atualizado em 25/12/2026 16:22 (horário de Brasília). Em andamento; o ciclo segue até a meta ou até o teto de minutos do GitHub.
+Atualizado em 25/12/2026 17:18 (horário de Brasília). Em andamento; o ciclo segue até a meta ou até o teto de minutos do GitHub.
 
 Meta pedida: nota mínima 9,5 e média 9,9 em cada área. A meta não é informada aos avaliadores.
 
@@ -69,6 +69,7 @@ Regra de troca: ganho pareado médio por avaliador acima do ruído medido (0,17)
 | 34 | S1 | tokenharbor:deepseek-v4-flash:free | rejeitada | - | - | - | - | candidata rejeitada na validação |
 | 35 | S2 | tokenharbor:deepseek-v4-flash:free | rejeitada | - | - | - | - | candidata rejeitada na validação |
 | 36 | S3 | orcarouter:deepseek/deepseek-v4.1-flash-1214-free | rejeitada | - | - | - | - | candidata rejeitada na validação |
+| 37 | S4 | zai:glm-4.7-flash | c037_S4 | 9 | 8,42 | 8,48 | 0,06 | vigente mantida (pares insuficientes) (encerrada com os pares validos; pendentes sem cota) |
 
 Candidatas rejeitadas na validação:
 
@@ -98,7 +99,7 @@ Candidatas rejeitadas na validação:
 - ciclo 35 (tokenharbor:deepseek-v4-flash:free, S2): orcarouter:z-ai/glm-5.3-flash-free: truncada: nao termina com o fechamento esperado (consolidado ... lacunas); perdeu secao obrigatoria: integridade; longa demais (6540 palavras); numeros novos (possivelmente inventados): 100, 110, 115, 120, 160, 180, 230, 280; tokenharbor:deepseek-v4-flash:free: truncada: falta o marcador final FIM_PROMPT>>>; truncada: nao termina com o fechamento esperado (conso
 - ciclo 36 (orcarouter:deepseek/deepseek-v4.1-flash-1214-free, S3): orcarouter:deepseek/deepseek-v4.1-flash-1214-free: truncada: nao termina com o fechamento esperado (consolidado ... lacunas); perdeu secao obrigatoria: execucao em lotes; perdeu secao obrigatoria: portugues; perdeu secao obrigatoria: ingles; perdeu secao obrigatoria: espanhol
 
-Estratégias já tentadas: ciclo 17: S8 por orcarouter:z-ai/glm-5.3-flash-free; ciclo 18: S1 por requesty:google/gemma-4-31b-it; ciclo 19: S2 por inferaft:deepseek-v4.1-flash; ciclo 20: S3 por nvidia:nvidia/nemotron-3.5-super-vl-120b-a12b; ciclo 21: S4 por gemini:gemini-3.5-flash; ciclo 22: S5 por tokenharbor:deepseek-v4-flash:free; ciclo 23: S6 por vaaya:deepseek/deepseek-v4.1-flash:free; ciclo 24: S7 por tokenharbor:deepseek-v4-flash:free; ciclo 25: S8 por vaaya:deepseek/deepseek-v4.1-flash:free; ciclo 26: S1 por tokenharbor:deepseek-v4-flash:free; ciclo 27: S2 por vaaya:deepseek/deepseek-v4.1-flash:free; ciclo 28: S3 por cohere:command-a-03-2025; ciclo 29: S4 por vaaya:openai/gpt-oss-120b:free; ciclo 30: S5 por requesty:google/gemma-4-31b-it; ciclo 31: S6 por tokenharbor:deepseek-v4.1-flash:free; ciclo 32: S7 por vaaya:deepseek/deepseek-v4.1-flash:free; ciclo 33: S8 por orcarouter:z-ai/glm-5.3-flash-free; ciclo 34: S1 por tokenharbor:deepseek-v4-flash:free; ciclo 35: S2 por tokenharbor:deepseek-v4-flash:free; ciclo 36: S3 por orcarouter:deepseek/deepseek-v4.1-flash-1214-free
+Estratégias já tentadas: ciclo 18: S1 por requesty:google/gemma-4-31b-it; ciclo 19: S2 por inferaft:deepseek-v4.1-flash; ciclo 20: S3 por nvidia:nvidia/nemotron-3.5-super-vl-120b-a12b; ciclo 21: S4 por gemini:gemini-3.5-flash; ciclo 22: S5 por tokenharbor:deepseek-v4-flash:free; ciclo 23: S6 por vaaya:deepseek/deepseek-v4.1-flash:free; ciclo 24: S7 por tokenharbor:deepseek-v4-flash:free; ciclo 25: S8 por vaaya:deepseek/deepseek-v4.1-flash:free; ciclo 26: S1 por tokenharbor:deepseek-v4-flash:free; ciclo 27: S2 por vaaya:deepseek/deepseek-v4.1-flash:free; ciclo 28: S3 por cohere:command-a-03-2025; ciclo 29: S4 por vaaya:openai/gpt-oss-120b:free; ciclo 30: S5 por requesty:google/gemma-4-31b-it; ciclo 31: S6 por tokenharbor:deepseek-v4.1-flash:free; ciclo 32: S7 por vaaya:deepseek/deepseek-v4.1-flash:free; ciclo 33: S8 por orcarouter:z-ai/glm-5.3-flash-free; ciclo 34: S1 por tokenharbor:deepseek-v4-flash:free; ciclo 35: S2 por tokenharbor:deepseek-v4-flash:free; ciclo 36: S3 por orcarouter:deepseek/deepseek-v4.1-flash-1214-free; ciclo 37: S4 por zai:glm-4.7-flash
 
 ## Participantes da vigente (68)
 
@@ -145,7 +146,7 @@ gemini:gemini-3.5-flash-lite, gemini:gemini-flash-lite-latest, gemini:gemini-3.8
 - nvidia:nvidia/nemotron-3.5-bolt-e4b: outro erro
 - nvidia:stepfun-ai/step-5-preview: outro erro
 - nvidia:minimaxai/minimax-m3.1-flash: outro erro
-- nvidia:moonshotai/kimi-k3.1-pro: ainda nao chamado
+- nvidia:moonshotai/kimi-k3.1-pro: outro erro
 - nvidia:thinkingmachines/inkling-2-mini: ainda nao chamado
 - nvidia:thinkingmachines/inkling-2-small: ainda nao chamado
 - nvidia:qwen/qwen4-35b-a3b: ainda nao chamado
@@ -233,8 +234,8 @@ gemini:gemini-3.5-flash-lite, gemini:gemini-flash-lite-latest, gemini:gemini-3.8
 
 Modelos no pool atual: 186. Capazes de ler o prompt inteiro: 149. Incapazes: 37.
 
-Rodada de fundo da versão vigente (incorporada a este processo): em andamento; ultima fatia em 25/12 16:22.
+Rodada de fundo da versão vigente (incorporada a este processo): em andamento; ultima fatia em 25/12 17:18.
 
-Minutos do GitHub usados (acumulado, com preparo, arredondado para cima): 808 de 1700.
+Minutos do GitHub usados (acumulado, com preparo, arredondado para cima): 865 de 1700.
 
 Provedores com cota diária esgotada agora: aethercomputee, bazaarlink, cloudflare, gemini, inferaft, kiosapi, regolo, vaaya
