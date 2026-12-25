@@ -6,7 +6,7 @@
   "v021_S4": "versoes/prompt_v021_S4.txt",
   "v022_S5": "versoes/prompt_v022_S5.txt"
  },
- "ciclo": 33,
+ "ciclo": 34,
  "fase": "inicio",
  "estrategias_anteriores": [
   "rodada anterior: revisao manual v3",
@@ -1307,7 +1307,7 @@
    "fim": "25/12 15:12"
   }
  ],
- "ger_idx": 9,
+ "ger_idx": 17,
  "est_idx": 0,
  "falhas_estrategia": {},
  "ger_falhas": {
@@ -1324,7 +1324,8 @@
   "cohere:command-a-reasoning-08-2025": "HTTP 429: {\"error\":{\"message\":\"You are using a Trial key, which is limited to 1000 API calls / month. You can continue to use the Trial key for free or upgrade to a Production key with higher rate lim",
   "gemini:gemini-3.5-flash": "HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE",
   "sealion:aisingapore/Qwen-SEA-LION-v5-397B-A17B-Plus-NVFP4": "watchdog 240s exceeded",
-  "zai:glm-4.7-flash": "HTTP 429: {\"error\":{\"code\":\"1305\",\"message\":\"The service may be temporarily overloaded, please try again later\"}}"
+  "zai:glm-4.7-flash": "HTTP 429: {\"error\":{\"code\":\"1305\",\"message\":\"The service may be temporarily overloaded, please try again later\"}}",
+  "vaaya:openai/gpt-oss-120b:free": "cota diaria esgotada: HTTP 429: {\"error\":{\"type\":\"rate_limit_error\",\"code\":\"free_daily_limit\",\"message\":\"This request needs about 12,419 tokens plus room for the answer, an"
  },
  "avaliacoes_completas": {
   "v2": "rodada1_v2",
@@ -1335,8 +1336,8 @@
  "inicio": "24/12 00:36",
  "github": {
   "job_aberto": "51815979715-1-1798216789",
-  "minutos_job_parcial": 102,
-  "minutos_usados": 746,
+  "minutos_job_parcial": 107,
+  "minutos_usados": 751,
   "teto_minutos": 1700.0,
   "minutos_fechados": 644,
   "jobs": [
@@ -1353,11 +1354,18 @@
   ]
  },
  "fundo": {
-  "situacao": "em andamento; ultima fatia em 25/12 14:57",
+  "situacao": "em andamento; ultima fatia em 25/12 15:22",
   "ultimo_dia": "2026-12-25"
  },
  "ultima_saida": {
   "motivo": "fim do tempo deste job",
   "quando": "25/12 10:03"
+ },
+ "em_curso": {
+  "ciclo": 34,
+  "dir": "ciclo/ciclo_034",
+  "fase": "gerando",
+  "vigente_antes": "v022_S5",
+  "inicio": "25/12 15:22"
  }
 }
