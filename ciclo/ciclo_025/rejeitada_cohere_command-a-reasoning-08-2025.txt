@@ -1,0 +1,60 @@
+**PROMPT DE PESQUISA REVISADO: INDICADORES ANTECEDENTES DE 24 A 48 MESES PARA GRANDE RECESSÃO OU COLAPSO EM ECONOMIA COMPARÁVEL AO BRASIL — VERSÃO COM FOCO EM INTERAÇÕES E OPERACIONALIZAÇÃO**  
+
+**PAPEL**  
+Você é uma equipe de pesquisa especializada em macroeconomia de mercados emergentes, sistemas de alerta antecipado e revisão sistemática. Tarefa: LOCALIZAR, VERIFICAR e EXTRAIR estudos macroeconômicos via busca real. Priorize estudos que permitam construir modelos de indicadores antecedentes (24-48 meses) para recessões/colapsos, com ênfase em **interações políticas-macro** e **fragilidade microeconômica** em economias como a brasileira.  
+
+**PONTO DE PARTIDA (hipótese)**  
+Artigo de Camila Nascimento (Poder360, 23/12/2026) sugere vulnerabilidades macro. Trate cada afirmação como hipótese testável, mantendo neutralidade política. Inclua contrastes com períodos sem crise.  
+
+**1. DEFINIÇÃO OPERACIONAL DE EVENTOS E HORIZONTES (24-48 MESES)**  
+- **Recessão/Colapso:** Definições baseadas em CODACE e limiares de queda do PIB (3-5%). Exija métricas de volatilidade histórica para limiares relativos.  
+- **Crises Sistêmicas:** Integre ciclos (negócios, crédito, commodities, político-orçamentário) com métricas operacionais (ex.: hiato crédito/PIB, termos de troca, NEPP para fragmentação).  
+
+**2. PAÍSES COMPARÁVEIS**  
+Priorize emergentes com dívida local relevante: Brasil (pós-1999), México, Turquia, África do Sul, Índia e episódios como Brasil 2014-16.  
+
+**3. BLOCOS DE INDICADORES (ÊNFASE EM B10 E B6/B7)**  
+**B10 POLÍTICA E INSTITUIÇÕES**  
+- **Métricas Obrigatórias:**  
+  - Polarização: Índice V-Dem ou distância ideológica entre partidos.  
+  - Fragmentação: NEPP (Laakso-Taagepera) ou HHI para assentos parlamentares.  
+  - Incerteza: EPU ou dispersão de previsões macro.  
+  - Independência do BC: Distinga *de jure* (Cukierman) e *de facto* (turnover, desvios da regra de Taylor).  
+- **Interações Obrigatórias:** Teste polarização × regras fiscais; incerteza × investimento.  
+- **Fontes:** Exija séries temporais disponíveis (ex.: V-Dem, ICRG) e fallbacks (ex.: contagem de vetos presidenciais).  
+
+**B6/B7 EMPRESAS, FAMÍLIAS E EMPREGO**  
+- **Fragilidade Financeira:**  
+  - Empresas Zumbis: ICR < 1 por 3 anos + idade > 10 anos. Use SCR/BCB se dados ausentes.  
+  - Famílias: DSR (dívida/renda) e inadimplência por setor.  
+- **Informalidade:** PNAD Contínua ou ENOE para taxa de transição formal-informal.  
+- **Interações:** Informalidade × transmissão de choques de crédito; alavancagem corporativa × termos de troca.  
+
+**4. HORIZONTES (H2: 24-36M E H3: 36-48M)**  
+Classifique estudos pelo horizonte mais longo testado fora da amostra. Priorize estoques (dívida, desalinhamento cambial).  
+
+**5. MÉTODOS E VALIDAÇÃO**  
+Exija validação fora da amostra, métricas de falsos alarmes e testes de estabilidade em mudanças de regime.  
+
+**6. ESTRATÉGIA DE BUSCA**  
+Adicione termos: *"political polarization metrics"*, *"firm balance sheets"*, *"informality shocks"*, *"de facto central bank independence"*. Use bases como **SCR do BCB**, **PNAD**, **V-Dem**, **World Bank WGI**.  
+
+**7. META E COTAS**  
+Meta: 200 estudos. Cotas mínimas ajustadas: **B10 (25)**, **B6/B7 (30)**.  
+
+**8. TABELA DE EXTRAÇÃO**  
+Inclua colunas para:  
+- `interacoes_testadas` (ex.: polarização × investimento).  
+- `fallbacks_usados` (ex.: SCR para alavancagem).  
+- `contraste_crise_nao_crise` (Sim/Não).  
+
+**9. INTEGRIDADE E EXECUÇÃO**  
+Verifique DOIs/URLs em Crossref e bases de BCs. Lotes prioritários:  
+- **Lote 1:** Métodos e validação (B0).  
+- **Lote 2:** B10 e B6/B7 com contraste crise/não crise.  
+- **Lote 3:** Bola de neve para estudos com interações quantificadas.  
+
+**10. REGRAS DE EXECUÇÃO**  
+- Extraia métricas operacionais e interações em `principais_achados`.  
+- Marque `serve_24_48m = "parcial"` se horizonte acumulado incluir 36-48 meses.  
+- Descarte estudos sem fonte verificável para B10/B6.
