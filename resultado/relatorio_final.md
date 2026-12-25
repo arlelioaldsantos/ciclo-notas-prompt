@@ -1,6 +1,6 @@
 # Relatório do ciclo de melhoria do prompt de coleta de estudos
 
-Atualizado em 24/12/2026 13:54 (horário de Brasília). Em andamento; o ciclo segue até a meta ou até o teto de minutos do GitHub.
+Atualizado em 25/12/2026 04:43 (horário de Brasília). Em andamento; o ciclo segue até a meta ou até o teto de minutos do GitHub.
 
 Meta pedida: nota mínima 9,5 e média 9,9 em cada área. A meta não é informada aos avaliadores.
 
@@ -83,7 +83,7 @@ groq:openai/gpt-oss-120b, groq:qwen/qwen3.8-27b, groq:openai/gpt-oss-20b, gemini
 - openrouter:~recursive/flint-latest:free: outro erro
 - openrouter:google/gemma-4-31b-it:free: limite de taxa (429)
 - openrouter:z-ai/glm-5.3:free: limite de taxa (429)
-- openrouter:~z-ai/glm-latest:free: limite de taxa (429)
+- openrouter:~z-ai/glm-latest:free: outro erro
 - cloudflare:@cf/ibm-granite/granite-4.0-h-micro: cota diaria esgotada
 - cloudflare:@cf/meta/llama-3.1-8b-instruct-fp8-fast: cota diaria esgotada
 - cloudflare:@cf/mistral/mistral-7b-instruct-v0.2-lora: cota diaria esgotada
@@ -172,5 +172,3 @@ Modelos no pool atual: 186. Capazes de ler o prompt inteiro: 149. Incapazes: 37.
 Rodada de fundo da versão vigente (incorporada a este processo): em andamento; ultima fatia em 24/12 13:54.
 
 Minutos do GitHub usados (acumulado, com preparo, arredondado para cima): 322 de 1700.
-
-Provedores com cota diária esgotada agora: aethercomputee, bazaarlink, cloudflare, inferaft, kiosapi, meganova, plugsky, regolo, vaaya

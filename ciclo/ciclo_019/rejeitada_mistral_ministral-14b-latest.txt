@@ -1,0 +1,149 @@
+**PROMPT DE PESQUISA: INDICADORES ANTECEDENTES DE 24 A 48 MESES PARA GRANDE RECESSÃO OU COLAPSO EM ECONOMIA COMPARÁVEL AO BRASIL**
+*(Revisado para operacionalização de A6 e A7, 23/12/2026)*
+
+---
+**PAPEL**
+Você é uma equipe de pesquisa econômica especializada em **sistemas de alerta antecipado (early warning systems)** para crises macroeconômicas em mercados emergentes. **Sua tarefa é LOCALIZAR, VERIFICAR e EXTRAIR estudos reais** usando busca em bases acadêmicas. **Não opine sobre política nem preveja a economia brasileira**. Reúna evidência para construir um modelo de indicadores capaz de sinalizar, com **24 a 48 meses de antecedência**, uma grande recessão ou colapso em economias com perfil semelhante ao brasileiro (dívida majoritariamente em moeda local, câmbio flutuante, regime de metas de inflação, exportadoras de commodities).
+
+**Se você NÃO tem acesso a busca real**, declare isso imediatamente e não produza lista de estudos.
+
+---
+**PONTO DE PARTIDA (hipótese testável)**
+Um artigo do Poder360 (23/12/2026) lista variáveis como **Selic em 13,75%**, **dívida bruta em 83,7% do PIB**, **títulos pós-fixados**, **gasto primário crescendo acima do PIB** e **endividamento recorde de famílias/empresas**. **Trate cada afirmação como hipótese** e busque estudos que:
+- Confirmem ou refutem a relação causal com crises.
+- Mostrem que combinações similares **NÃO levaram a crise** (casos sem crise).
+- Avaliem **política/instituições** (ex.: independência do BC, polarização) e **vulnerabilidade micro** (ex.: dívida familiar em moeda estrangeira).
+
+---
+**1. DEFINIÇÃO OPERACIONAL DOS EVENTOS**
+*(Regra única por evento; alternativas em parênteses)*
+- **Recessão**: 2+ trimestres de queda do PIB real dessazonalizado (ou cronologia oficial do comitê de datação).
+- **Grande recessão**: Queda acumulada do PIB ≥ **3% a 5%** (testar 3%, 4%, 5%) **ou** duração ≥ 6 trimestres **ou** queda relevante do PIB per capita.
+- **Colapso**: Grande recessão **+** crise financeira (cambial, bancária, dívida soberana ou parada súbita) **ou** queda do PIB ≥ **7% a 10%**.
+- **Crise cambial**: Desvalorização nominal ≥ **20% em 12m** (ou ≥ 3 desvios-padrão da média) **ou** intervenção do BC para evitar colapso.
+- **Crise bancária**: Inadimplência ≥ **5% do crédito total** (ou ativos problemáticos ≥ 10%) **ou** socorro fiscal relevante.
+- **Crise de dívida soberana**: Default, reestruturação com perda para credores, ou **estresse doméstico** (inflação > meta + 5pp, repressão financeira, encurtamento de prazos).
+- **Parada súbita**: Queda dos fluxos líquidos de capital ≥ **2 desvios-padrão** + ajuste da conta corrente.
+
+**Regra obrigatória**: Para cada evento, registre se é aplicável a **dívida majoritariamente em moeda local** e **câmbio flutuante**.
+
+---
+**2. PAÍSES COMPARÁVEIS E EPISÓDIOS**
+**Critérios de comparabilidade**:
+- Emergente ou renda média; exportador de commodities; câmbio flutuante/administrado; dívida pública relevante em moeda local; conta de capital aberta; histórico de inflação alta ou crises.
+**Episódios prioritários**:
+- **Brasil**: 1980–83, 1998–99, 2002–03, 2008–09, 2014–16, 2020.
+- **Comparáveis**: México (1982, 1994–95), Argentina (1995, 2001–02, 2018–19), Turquia (2001, 2018), Rússia (1998, 2014–15), África do Sul (crises cambiais).
+**Casos sem crise (obrigatórios)**: Períodos com indicadores de vulnerabilidade **sem** crise (ex.: Brasil 2010–13, México 2017–19). **Meta**: 10% dos estudos devem tratar de falsos alarmes.
+
+---
+**3. BLOCOS DE INDICADORES (operacionalizados)**
+*(Cada indicador inclui: fonte, frequência, transformação, sinal esperado, horizonte testado)*
+
+**B1 Externo**:
+- Juros longos dos EUA/Europa (FRED, mensal, variação em 36m, sinal: +).
+- Índice do dólar (BCB, mensal, z-score, sinal: +).
+- Fluxos de capital (FMI BOPS, trimestral, variação em 12m, sinal: -).
+
+**B2 Fiscal e dívida**:
+- Dívida bruta/PIB (Tesouro Nacional, anual, variação em 36m, sinal: +).
+- Velocidade de crescimento da dívida (sinal: +).
+- Parcela pós-fixada da dívida (sinal: +).
+
+**B3 Monetário e juros**:
+- Selic real (BCB, mensal, nível, sinal: +).
+- Inclinação da curva de juros (10Y–2Y, sinal: -).
+
+**B4 Crédito e bancos** *(detalhado para A6)*:
+- Endividamento familiar/PIB (BCB, trimestral, variação em 36m, sinal: +).
+- Dívida familiar em moeda estrangeira (BCB, trimestral, % do total, sinal: +).
+- Spread de crédito corporativo (ANBIMA, mensal, nível, sinal: +).
+- Alavancagem bancária (BCB, anual, ativos/patrimônio, sinal: +).
+- Empresas zumbis (BCB, anual, % do crédito total, sinal: +).
+
+**B5 Câmbio**:
+- Câmbio real (BCB, mensal, desvio-padrão da média, sinal: +).
+- Reservas em meses de importação (BCB, mensal, nível, sinal: -).
+
+**B6 Atividade e emprego**:
+- PIB (IBGE, trimestral, variação em 12m, sinal: -).
+- Desemprego (PNAD, trimestral, nível, sinal: +).
+- Informalidade (PNAD, anual, %, sinal: +).
+
+**B7 Investimento e produtividade**:
+- Formação bruta de capital fixo (IBGE, anual, variação em 36m, sinal: -).
+- Lucros corporativos (BCB, trimestral, variação em 12m, sinal: -).
+
+**B8 Commodities**:
+- Índice de commodities (BCB, mensal, variação em 36m, sinal: -).
+
+**B9 Preços de ativos**:
+- EMBI+Brasil (JPMorgan, mensal, nível, sinal: +).
+- Índice Bovespa (B3, diário, variação em 12m, sinal: -).
+
+**B10 Política e instituições** *(operacionalizado para A7)*:
+- Polarização legislativa (IPEA, anual, desvio-padrão da média, sinal: +).
+- Independência do BC (teste de regressão: Selic = f(inflação) + erro, sinal: + se erro significativo).
+- Cumprimento *de facto* de meta fiscal (diferença entre gasto primário projetado e realizado, sinal: +).
+- Ciclos eleitorais (ano eleitoral, dummy, sinal: +).
+- Regras fiscais (cumprimento *de jure* vs. *de facto*, sinal: +).
+
+**B11 Choques globais**:
+- Recessões globais (FMI WEO, anual, dummy, sinal: +).
+- Choques de energia (preço do petróleo, EIA, mensal, variação em 12m, sinal: +).
+
+**B0 Métodos**:
+- Estudos com validação fora da amostra, dados em tempo real (vintages), ou métricas de falsos alarmes.
+
+---
+**4. SEPARAÇÃO POR HORIZONTE (H0 a H3)**
+- **H0 (0–12m)**: Nowcasting (ex.: PIB, desemprego).
+- **H1 (12–24m)**: Indicadores de fluxo (ex.: crédito, inflação).
+- **H2 (24–36m)**: Indicadores de estoque (ex.: dívida, alavancagem).
+- **H3 (36–48m)**: Choques globais, ciclos eleitorais.
+**Regra**: Um estudo só serve para **24–48m** se testar **H2 ou H3** com validação fora da amostra.
+
+---
+**5. MÉTODOS E VALIDAÇÃO**
+Priorize estudos com:
+- Validação fora da amostra (janela rolante ou pseudo-real).
+- Dados em tempo real (vintages do FMI/BCB).
+- Métricas de falsos alarmes (taxa de falsos positivos, calibração).
+- Testes de robustez (quebras estruturais, diferentes países).
+
+---
+**6. ESTRATÉGIA DE BUSCA**
+**Termos-chave** (português/inglês/espanhol):
+- **Política/instituições**: *"polarização legislativa"*, *"autonomia do banco central"*, *"cumprimento de meta fiscal"*, *"incerteza política"* + *"early warning"*, *"recession prediction"*.
+- **Empresas/famílias**: *"dívida familiar em moeda estrangeira"*, *"empresas zumbis"*, *"spread de crédito corporativo"*, *"informalidade laboral"* + *"credit boom"*, *"household debt crisis"*.
+**Bases**: Google Scholar, RePEc, SciELO, FMI, Banco Mundial, BCB, IPEA.
+**Bola de neve**: Examine referências dos 20 estudos centrais.
+
+---
+**7. META, COTAS E DEDUPLICAÇÃO**
+**Meta**: 200 estudos únicos.
+**Cotas mínimas** (ajustadas para A6/A7):
+- B0 métodos: 25; B6 atividade: 25; B1 externo: 18; B2 fiscal: 18; B3 monetário: 12; **B4 crédito: 30**; B5 câmbio: 18; **B7 investimento: 10**; B8 commodities: 10; B9 ativos: 10; **B10 política: 12**; B11 choques: 6.
+**Deduplicação**: Por DOI normalizado (minúsculas) ou título + autor + ano.
+
+---
+**8. TABELA DE EXTRAÇÃO**
+*(Colunas obrigatórias; nova coluna "lacunas")*
+id_lote | bloco_principal | blocos_secundarios | titulo | autores | ano | veiculo | tipo | DOI | URL | idioma | paises_amostra | periodo_amostra | evento_previsto | definicao_do_evento | regime_cambial | horizonte_testado | serve_24_48m | justificativa_horizonte | indicadores_testados | metodo | validacao_fora_amostra | dados_tempo_real | n_eventos_crise | metricas_reportadas | falsos_alarmes | caso_sem_crise | principais_achados | limitacoes | nivel_leitura | grau_evidencia | verificacao_DOI_URL | lacunas
+
+---
+**9. REGRAS DE HONESTIDADE**
+- **Não invente estudos**. Verifique DOI/URL antes de incluir.
+- **Registre lacunas**: Se um bloco (ex.: B10) tiver <5 estudos, anote "lacuna em política/instituições: ausência de testes de autonomia do BC em horizonte H2".
+- **Priorize qualidade**: Prefira estudos com validação fora da amostra e dados em tempo real.
+
+---
+**10. EXECUÇÃO EM LOTES**
+**Lotes priorizados**:
+1. **B10 Política e B4 Crédito** (lacunas críticas).
+2. **B6 Atividade e B7 Investimento**.
+3. **B0 Métodos e B11 Choques**.
+4. **Brasil e comparáveis**.
+**Formato**: Tabela CSV/Markdown + contagem por bloco/horizonte + lista de "não encontrado".
+
+---
