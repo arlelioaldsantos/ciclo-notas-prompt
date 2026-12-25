@@ -47,7 +47,8 @@
   "ciclo 31: S6 por tokenharbor:deepseek-v4.1-flash:free",
   "ciclo 32: S7 por vaaya:deepseek/deepseek-v4.1-flash:free",
   "ciclo 33: S8 por orcarouter:z-ai/glm-5.3-flash-free",
-  "ciclo 34: S1 por tokenharbor:deepseek-v4-flash:free"
+  "ciclo 34: S1 por tokenharbor:deepseek-v4-flash:free",
+  "ciclo 35: S2 por tokenharbor:deepseek-v4-flash:free"
  ],
  "historico": [
   {
@@ -1320,10 +1321,25 @@
    "resultado": "candidata rejeitada na validação",
    "candidata": "rejeitada",
    "fim": "25/12 15:28"
+  },
+  {
+   "ciclo": 35,
+   "inicio": "25/12 15:38",
+   "vigente_antes": "v022_S5",
+   "dir": "ciclo/ciclo_035",
+   "gerador": "tokenharbor:deepseek-v4-flash:free",
+   "estrategia": "S2",
+   "problemas": [
+    "orcarouter:z-ai/glm-5.3-flash-free: truncada: nao termina com o fechamento esperado (consolidado ... lacunas); perdeu secao obrigatoria: integridade; longa demais (6540 palavras); numeros novos (possivelmente inventados): 100, 110, 115, 120, 160, 180, 230, 280",
+    "tokenharbor:deepseek-v4-flash:free: truncada: falta o marcador final FIM_PROMPT>>>; truncada: nao termina com o fechamento esperado (consolidado ... lacunas)"
+   ],
+   "resultado": "candidata rejeitada na validação",
+   "candidata": "rejeitada",
+   "fim": "25/12 15:57"
   }
  ],
  "ger_idx": 17,
- "est_idx": 1,
+ "est_idx": 2,
  "falhas_estrategia": {},
  "ger_falhas": {
   "groq:openai/gpt-oss-120b": "contexto pequeno: HTTP 413: {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-120b` in organization `[org]` service tier `on_demand` on tokens per minute",
@@ -1351,8 +1367,8 @@
  "inicio": "24/12 00:36",
  "github": {
   "job_aberto": "51815979715-1-1798216789",
-  "minutos_job_parcial": 137,
-  "minutos_usados": 781,
+  "minutos_job_parcial": 142,
+  "minutos_usados": 786,
   "teto_minutos": 1700.0,
   "minutos_fechados": 644,
   "jobs": [
@@ -1375,12 +1391,5 @@
  "ultima_saida": {
   "motivo": "fim do tempo deste job",
   "quando": "25/12 10:03"
- },
- "em_curso": {
-  "ciclo": 35,
-  "dir": "ciclo/ciclo_035",
-  "fase": "gerando",
-  "vigente_antes": "v022_S5",
-  "inicio": "25/12 15:38"
  }
 }
