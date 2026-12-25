@@ -40,7 +40,8 @@
   "ciclo 24: S7 por tokenharbor:deepseek-v4-flash:free",
   "ciclo 25: S8 por vaaya:deepseek/deepseek-v4.1-flash:free",
   "ciclo 26: S1 por tokenharbor:deepseek-v4-flash:free",
-  "ciclo 27: S2 por vaaya:deepseek/deepseek-v4.1-flash:free"
+  "ciclo 27: S2 por vaaya:deepseek/deepseek-v4.1-flash:free",
+  "ciclo 28: S3 por cohere:command-a-03-2025"
  ],
  "historico": [
   {
@@ -1045,10 +1046,104 @@
    "resultado": "candidata rejeitada na validação",
    "candidata": "rejeitada",
    "fim": "25/12 08:39"
+  },
+  {
+   "ciclo": 28,
+   "inicio": "25/12 08:49",
+   "vigente_antes": "v022_S5",
+   "dir": "ciclo/ciclo_028",
+   "gerador": "cohere:command-a-03-2025",
+   "estrategia": "S3",
+   "candidata": "c028_S3",
+   "comparacao": {
+    "painel": 24,
+    "validos_cand": 9,
+    "validos_vig": 9,
+    "pares": 9,
+    "invalidos_cand": {
+     "cohere:command-a-03-2025": "sem resposta",
+     "cohere:command-r7b-arabic-02-2025": "sem resposta",
+     "cohere:command-r7b-12-2024": "sem resposta",
+     "cohere:command-a-reasoning-08-2025": "sem resposta"
+    },
+    "invalidos_vig": {
+     "cohere:command-a-03-2025": "sem resposta",
+     "cohere:command-r7b-arabic-02-2025": "sem resposta",
+     "cohere:command-r7b-12-2024": "sem resposta",
+     "cohere:command-a-reasoning-08-2025": "sem resposta"
+    },
+    "media_cand": 8.386,
+    "media_vig": 8.108,
+    "ganho_pareado": 0.278,
+    "mediana_ganho": -0.21,
+    "cand_melhor_em": 3,
+    "vig_melhor_em": 5,
+    "por_area": {
+     "A1": [
+      8.24,
+      8.96
+     ],
+     "A2": [
+      7.97,
+      8.33
+     ],
+     "A3": [
+      8.03,
+      8.01
+     ],
+     "A4": [
+      8.21,
+      7.93
+     ],
+     "A5": [
+      8.02,
+      7.88
+     ],
+     "A6": [
+      8.11,
+      8.79
+     ],
+     "A7": [
+      8.03,
+      8.79
+     ],
+     "A8": [
+      8.27,
+      8.49
+     ],
+     "A9": [
+      8.0,
+      8.21
+     ],
+     "A10": [
+      8.19,
+      8.47
+     ]
+    },
+    "min_cand": 3.0,
+    "min_vig": 1.5,
+    "vence": false,
+    "encerrada_sem_cota": true,
+    "ausentes": [
+     "gemini:gemini-3.5-flash-lite",
+     "cloudflare:@cf/daily-co/phonellm-mini-alpha-2",
+     "gemini:gemini-3.1-flash-lite-preview",
+     "cloudflare:@cf/qwen/qwen2.5-coder-32b-instruct",
+     "regolo:qwen3.5-122b",
+     "regolo:apertus-70b",
+     "cloudflare:@cf/qwen/qwen3.8-27b",
+     "inferaft:deepseek-v4.1-flash",
+     "regolo:qwen3.8-27b",
+     "gemini:gemini-3-flash-preview",
+     "regolo:deepseek-v4.1-flash"
+    ]
+   },
+   "resultado": "vigente mantida (pares insuficientes) (encerrada com os pares validos; pendentes sem cota)",
+   "fim": "25/12 09:36"
   }
  ],
  "ger_idx": 4,
- "est_idx": 2,
+ "est_idx": 3,
  "falhas_estrategia": {},
  "ger_falhas": {
   "groq:openai/gpt-oss-120b": "contexto pequeno: HTTP 413: {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-120b` in organization `[org]` service tier `on_demand` on tokens per minute",
@@ -1074,8 +1169,8 @@
  "inicio": "24/12 00:36",
  "github": {
   "job_aberto": "51749443390-1-1798184595",
-  "minutos_job_parcial": 293,
-  "minutos_usados": 615,
+  "minutos_job_parcial": 298,
+  "minutos_usados": 620,
   "teto_minutos": 1700.0,
   "minutos_fechados": 322,
   "jobs": [
@@ -1093,19 +1188,5 @@
  "ultima_saida": {
   "motivo": "fim do tempo deste job",
   "quando": "24/12 13:54"
- },
- "em_curso": {
-  "ciclo": 28,
-  "dir": "ciclo/ciclo_028",
-  "fase": "comparando",
-  "vigente_antes": "v022_S5",
-  "inicio": "25/12 08:49",
-  "g": {
-   "gerador": "cohere:command-a-03-2025",
-   "estrategia": "S3",
-   "estrategia_desc": "Prompt mestre mais modulos por bloco: um prompt mestre enxuto com as regras comuns (evento, horizonte, tabela, integridade) seguido de modulos curtos por bloco tematico, com modulos proprios e detalhados para empresas/familias/emprego e para politica/instituicoes. Tudo em um unico texto.",
-   "rejeitadas": []
-  },
-  "comparacao_inicio": 1798199487.3120322
  }
 }
