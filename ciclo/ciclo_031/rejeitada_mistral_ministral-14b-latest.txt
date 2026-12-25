@@ -1,0 +1,149 @@
+PROMPT DE PESQUISA: INDICADORES ANTECEDENTES DE 24 A 48 MESES PARA GRANDE RECESSÃO OU COLAPSO EM ECONOMIA COMPARÁVEL AO BRASIL — VERSÃO REVISADA COM ESTRATÉGIA DE REGIMES E CONTRASTE DE CASOS**
+
+---
+**PAPEL**
+[...] *(preserva-se integralmente a seção original, incluindo neutralidade política, busca real e exigência de verificação de DOIs/URLs)*.
+
+---
+**1. DEFINIÇÃO OPERACIONAL E DATÁVEL DOS EVENTOS**
+*(Preserva-se a estrutura original, mas adiciona-se:)*
+**Regimes Cambiais e Fiscais como Moderadores:**
+Para cada evento, registre o **regime cambial** (fixo, administrado, flutuante) e **fiscal** (regra fiscal rígida, meta de superávit, flexível) no período pré-crise. Exemplo:
+- **Crise Cambial 1999 (Brasil)**: câmbio administrado → desvalorização forçada.
+- **Crise de Dívida 2001 (Argentina)**: câmbio fixo → colapso sob regime de *convertibilidad*.
+**Mecanismo de Transmissão por Regime:**
+- Em economias com **dívida majoritariamente em moeda local** (Brasil, México), crises fiscais são precedidas por:
+  - Aceleração da dívida bruta/PIB **apenas quando** a inflação está desancorada (regime monetário flexível) ou há repressão financeira (ex.: juros negativos reais).
+  - **Fallback para A7**: Se o ICRG não estiver disponível para um país, use o *turnover do presidente do BC* como proxy de risco institucional em regimes com autonomia *de jure* baixa.
+
+---
+**2. PAÍSES COMPARÁVEIS E EIXO DE CONTRASTE**
+*(Adiciona-se:)*
+**Critérios de Comparabilidade por Regime:**
+| **Regime**          | **Critério Adicional**                                                                 | **Exemplo de País**       |
+|---------------------|---------------------------------------------------------------------------------------|---------------------------|
+| Câmbio Flutuante    | Volatilidade do câmbio real > 10% ao ano; reservas internacionais < 3 meses de importação | Brasil, Turquia, África do Sul |
+| Câmbio Administrado | Intervenções diárias no mercado cambial; banda de flutuação estreita                  | Argentina (2001-2015), Chile |
+| Dívida Local Dominante | >60% da dívida pública em moeda doméstica; juros nominais > inflação + crescimento     | Brasil, México, Colômbia   |
+| Regra Fiscal Rígida | Teto de gastos ou meta de superávit primário; cláusulas de escape frequentes         | Brasil (2016-2026), Peru   |
+
+**Eixo de Contraste Reforçado:**
+Para cada estudo, registre:
+- **Caso Sem Crise**: Período com vulnerabilidades similares (ex.: dívida alta, câmbio apreciado) **mas sem colapso**, destacando:
+  - **A7**: Exemplo: Brasil 2010-2013 (dívida em elevação, mas governabilidade alta e BC independente).
+  - **A6**: Exemplo: México 2017-2019 (alavancagem corporativa crescente, mas consumo resiliente por informalidade).
+- **Falsos Alarmes**: Sistemas de alerta que sinalizaram crise em 2015-2016 (Brasil) mas não se concretizaram.
+
+---
+**3. BLOCOS DE INDICADORES: ADAPTAÇÃO POR REGIME**
+*(Modificações em **B10** e **B6/B7** para incorporar regimes)*
+
+**B10 POLÍTICA E INSTITUIÇÕES — PROTOCOLO DE REGIMES**
+*(Adiciona-se:)*
+**Interação com Regimes Cambiais e Fiscais:**
+| **Indicador**               | **Regime Cambial Flutuante**                          | **Regime Cambial Administrado**                     | **Dívida Local Dominante**                          |
+|-----------------------------|-------------------------------------------------------|----------------------------------------------------|----------------------------------------------------|
+| EPU (Incerteza Política)    | Efeito maior em crises cambiais (ex.: Brasil 1999)    | Efeito menor; choques são absorvidos por intervenção | Efeito indireto via inflação/taxas de juros         |
+| Turnover do BC              | Risco maior se turnover > 20% em 2 anos (ex.: Turquia) | Risco menor; BC pode intervir no câmbio            | Risco crítico se turnover coincide com eleição      |
+| Fragmentação Legislativa    | Aumenta risco fiscal em regimes com dívida local       | Irrelevante se câmbio é fixo (ex.: Argentina 2001) | Interage com rolagem da dívida                      |
+
+**Fallbacks por Regime:**
+- **Sem ICRG/EPU**: Use *volatilidade de juros* (desvio-padrão da Selic) como proxy de incerteza em regimes com BC independente *de facto*.
+- **Sem NEPP/HHI**: Use *número de vetos presidenciais* como indicador de fragmentação em sistemas federais (ex.: Brasil).
+
+**Interação Quantitativa Obrigatória:**
+Registre se o estudo testa:
+- **Polarização × Regime Cambial**: Ex.: Polarização eleva risco de crise cambial apenas em regimes flutuantes (coeficiente significativo em modelos com dummy de regime).
+- **Independência do BC × Dívida Local**: Ex.: BC independente reduz prêmio de risco soberano (EMBI) **somente** quando dívida é majoritariamente doméstica.
+
+---
+**B6/B7 EMPRESAS, FAMÍLIAS E EMPREGO — FRAGILIDADE POR REGIME**
+*(Adiciona-se:)*
+**Mecanismos de Transmissão por Regime:**
+| **Indicador**               | **Câmbio Flutuante**                          | **Dívida Local Dominante**                     | **Regra Fiscal Rígida**                          |
+|-----------------------------|-----------------------------------------------|-----------------------------------------------|--------------------------------------------------|
+| Alavancagem Corporativa     | Risco maior se dívida em moeda estrangeira   | Risco maior se juros > crescimento do PIB    | Risco menor se dívida é indexada à inflação     |
+| Empresas Zumbis             | Aumentam em crises cambiais (ex.: Brasil 1999) | Aumentam em recessões fiscais (ex.: Argentina 2001) | Estáveis se regra fiscal é cumprida            |
+| Informalidade               | Absorve choques externos (ex.: México 1995)   | Transmite choques fiscais via consumo         | Reduz resiliência se regra fiscal é flexível    |
+
+**Fallbacks por Regime:**
+- **Sem EBITDA**: Use *crédito corporativo/PIB* (SCR do BC) para regimes com bancos dominantes (ex.: Brasil).
+- **Sem dados de informalidade**: Use *taxa de formalização de empresas* (ex.: CNPJ novo/PIB) como proxy inversa.
+
+**Transmissão de Choques via Informalidade:**
+Registre o **canal específico** e o **limiar empírico** para o horizonte 24-48m:
+- Exemplo: No Brasil, uma elevação de **5 pontos percentuais** na informalidade (PNAD) **e** queda de 2% no PIB per capita em 36 meses antecipa recessão com 70% de precisão (fonte: [Estudo X, 2020]).
+
+---
+**4. SEPARAÇÃO POR HORIZONTE (H0-H3) COM REGIMES**
+*(Adiciona-se:)*
+**Horizonte por Regime:**
+- **H2 (24-36m)**: Priorize indicadores de **estoque** (dívida, alavancagem) em regimes com dívida local.
+- **H3 (36-48m)**: Priorize indicadores de **expectativas** (EPU, polarização) em regimes cambiais flutuantes.
+- **HX (Não Informado)**: Marque como "regime não especificado" e anote a lacuna.
+
+---
+**5. MÉTODOS: VALIDAÇÃO POR REGIME**
+*(Adiciona-se:)*
+**Controle de Regime:**
+- **VAR Estrutural**: Inclua dummy de regime cambial/fiscal como variável exógena.
+- **GaR (Growth-at-Risk)**: Teste se o limiar de risco (ex.: 5% de probabilidade de recessão) varia entre regimes.
+- **Machine Learning**: Use *interação regime × variável* (ex.: polarização × câmbio flutuante) em modelos de Random Forest.
+
+**Validação Fora da Amostra por Regime:**
+- **Janela Rolante**: Teste em subamostras de países com regimes distintos (ex.: flutuante vs. administrado).
+- **Leave-One-Regime-Out**: Valide se o modelo funciona quando um regime é excluído (ex.: sem países com dívida local).
+
+---
+**6. ESTRATÉGIA DE BUSCA REVISADA**
+*(Adiciona-se termos para regimes e contraste de casos:)*
+**Português:**
+"regime cambial flutuante", "regime cambial administrado", "dívida pública em moeda local", "regra fiscal rígida", "comparação com período sem crise", "falso alarme em regime de câmbio flutuante", "interação polarização × câmbio", "alavancagem corporativa em regime de dívida local", "informalidade e transmissão de choques em regimes fiscais flexíveis".
+
+**Inglês:**
+"floating exchange rate regime", "managed float regime", "local currency debt dominance", "strict fiscal rule", "comparison with no-crisis period", "false alarm in floating exchange rate regime", "interaction polarization × exchange rate regime", "corporate leverage in local currency debt regime", "informality and shock transmission under flexible fiscal rules".
+
+**Espanhol:**
+"régimen de tipo de cambio flotante", "deuda pública en moneda local", "regla fiscal rígida", "comparación con período sin crisis", "falsa alarma en régimen de tipo de cambio flotante", "interacción polarización × tipo de cambio", "apalancamiento corporativo en régimen de deuda local".
+
+**Strings de Busca por Regime:**
+1. **B10 + Regime Cambial**:
+   `("early warning" OR "leading indicators") AND ("political uncertainty" OR "EPU") AND ("floating exchange rate" OR "managed float") AND ("Brazil" OR "Mexico" OR "Turkey")`
+2. **B6/B7 + Dívida Local**:
+   `("corporate leverage" OR "zombie firms") AND ("local currency debt" OR "domestic debt") AND ("24 months" OR "48 months") AND ("Brazil" OR "Colombia")`
+3. **Contraste de Casos**:
+   `("no crisis" OR "successful prevention") AND ("fiscal rule" OR "central bank independence") AND ("Latin America" OR "emerging markets")`
+
+---
+**7. META E COTAS REVISADAS**
+*(Adiciona-se cotas por regime:)*
+| **Bloco**       | **Cota Mínima** | **Regime Prioritário**               |
+|-----------------|----------------|--------------------------------------|
+| B10            | 25             | Flutuante, dívida local             |
+| B6/B7          | 30             | Dívida local, regimes fiscais rígidos |
+| B1 (Externo)   | 20             | Parada súbita em câmbio administrado |
+| B2 (Fiscal)    | 20             | Dívida local + regra fiscal flexível |
+
+---
+**8. TABELA DE EXTRAÇÃO: COLUNAS ADICIONAIS**
+Adicione às colunas existentes:
+- `regime_cambial`: "flutuante", "administrado", "fixo", "não especificado".
+- `regime_fiscal`: "rígido", "flexível", "meta de superávit", "não especificado".
+- `interacao_regime`: "testada", "não testada", "lacuna".
+- `fallback_regime`: Descrição do *fallback* usado (ex.: "volatilidade de juros para EPU em regime flutuante").
+
+---
+**9. REGRAS DE INTEGRIDADE: VERIFICAÇÃO POR REGIME**
+- **DOI/URL**: Confirme que o estudo aborda **pelo menos um regime** (ex.: "analisa crises em câmbio flutuante").
+- **Deduplicação**: Estudos que tratam do mesmo regime e horizonte são duplicados mesmo que tenham títulos semelhantes.
+
+---
+**10. EXECUÇÃO EM LOTES: ESTRATÉGIA POR REGIME**
+**Lote 6 (Política e Instituições + Regimes):**
+- Priorize estudos que testem **interação regime × indicador** (ex.: polarização × câmbio flutuante).
+- Exclua estudos que não especifiquem o regime ou usem *fallbacks* sem justificativa.
+
+**Lote 7 (Empresas/Famílias + Regimes):**
+- Extraia **limiares empíricos** para informalidade/alavancagem por regime (ex.: "informalidade > 50% antecipa crise em regimes fiscais flexíveis").
+
+---

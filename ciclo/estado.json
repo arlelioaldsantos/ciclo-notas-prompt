@@ -6,7 +6,7 @@
   "v021_S4": "versoes/prompt_v021_S4.txt",
   "v022_S5": "versoes/prompt_v022_S5.txt"
  },
- "ciclo": 30,
+ "ciclo": 31,
  "fase": "inicio",
  "estrategias_anteriores": [
   "rodada anterior: revisao manual v3",
@@ -43,7 +43,8 @@
   "ciclo 27: S2 por vaaya:deepseek/deepseek-v4.1-flash:free",
   "ciclo 28: S3 por cohere:command-a-03-2025",
   "ciclo 29: S4 por vaaya:openai/gpt-oss-120b:free",
-  "ciclo 30: S5 por requesty:google/gemma-4-31b-it"
+  "ciclo 30: S5 por requesty:google/gemma-4-31b-it",
+  "ciclo 31: S6 por tokenharbor:deepseek-v4.1-flash:free"
  ],
  "historico": [
   {
@@ -1257,10 +1258,25 @@
    ],
    "resultado": "vigente mantida (pares insuficientes) (encerrada com os pares validos; pendentes sem cota)",
    "fim": "25/12 14:17"
+  },
+  {
+   "ciclo": 31,
+   "inicio": "25/12 14:27",
+   "vigente_antes": "v022_S5",
+   "dir": "ciclo/ciclo_031",
+   "gerador": "tokenharbor:deepseek-v4.1-flash:free",
+   "estrategia": "S6",
+   "problemas": [
+    "mistral:ministral-14b-latest: truncada: nao termina com o fechamento esperado (consolidado ... lacunas); perdeu secao obrigatoria: ponto de partida; perdeu secao obrigatoria: tabela de extracao; perdeu secao obrigatoria: integridade; perdeu bloco B0; perdeu bloco B3; perdeu bloco B4; perdeu bloco B5; perdeu bloco B8; perdeu bloco B9; perdeu bloco B11; perdeu horizonte H1; perdeu colunas da tabela: id_lote, bloco_principal, blocos_secundarios, titulo, autores, veiculo; curta demais (1406 palavras contra 4573); numeros novos (possivelmente inventados): 50, 60, 70",
+    "tokenharbor:deepseek-v4.1-flash:free: perdeu secao obrigatoria: portugues"
+   ],
+   "resultado": "candidata rejeitada na validação",
+   "candidata": "rejeitada",
+   "fim": "25/12 14:28"
   }
  ],
- "ger_idx": 21,
- "est_idx": 5,
+ "ger_idx": 7,
+ "est_idx": 6,
  "falhas_estrategia": {},
  "ger_falhas": {
   "groq:openai/gpt-oss-120b": "contexto pequeno: HTTP 413: {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-120b` in organization `[org]` service tier `on_demand` on tokens per minute",
@@ -1287,8 +1303,8 @@
  "inicio": "24/12 00:36",
  "github": {
   "job_aberto": "51815979715-1-1798216789",
-  "minutos_job_parcial": 47,
-  "minutos_usados": 691,
+  "minutos_job_parcial": 52,
+  "minutos_usados": 696,
   "teto_minutos": 1700.0,
   "minutos_fechados": 644,
   "jobs": [
@@ -1305,7 +1321,7 @@
   ]
  },
  "fundo": {
-  "situacao": "em andamento; ultima fatia em 25/12 10:03",
+  "situacao": "em andamento; ultima fatia em 25/12 14:27",
   "ultimo_dia": "2026-12-25"
  },
  "ultima_saida": {
