@@ -1,6 +1,6 @@
 # Relatório do ciclo de melhoria do prompt de coleta de estudos
 
-Atualizado em 25/12/2026 08:49 (horário de Brasília). Em andamento; o ciclo segue até a meta ou até o teto de minutos do GitHub.
+Atualizado em 25/12/2026 09:46 (horário de Brasília). Em andamento; o ciclo segue até a meta ou até o teto de minutos do GitHub.
 
 Meta pedida: nota mínima 9,5 e média 9,9 em cada área. A meta não é informada aos avaliadores.
 
@@ -60,6 +60,7 @@ Regra de troca: ganho pareado médio por avaliador acima do ruído medido (0,17)
 | 25 | S8 | vaaya:deepseek/deepseek-v4.1-flash:free | rejeitada | - | - | - | - | candidata rejeitada na validação |
 | 26 | S1 | tokenharbor:deepseek-v4-flash:free | rejeitada | - | - | - | - | candidata rejeitada na validação |
 | 27 | S2 | vaaya:deepseek/deepseek-v4.1-flash:free | rejeitada | - | - | - | - | candidata rejeitada na validação |
+| 28 | S3 | cohere:command-a-03-2025 | c028_S3 | 9 | 8,11 | 8,39 | 0,28 | vigente mantida (pares insuficientes) (encerrada com os pares validos; pendentes sem cota) |
 
 Candidatas rejeitadas na validação:
 
@@ -82,7 +83,7 @@ Candidatas rejeitadas na validação:
 - ciclo 26 (tokenharbor:deepseek-v4-flash:free, S1): cohere:command-a-03-2025: truncada: nao termina com o fechamento esperado (consolidado ... lacunas); perdeu secao obrigatoria: deduplicacao; perdeu secao obrigatoria: tabela de extracao; perdeu secao obrigatoria: integridade; perdeu bloco B0; perdeu bloco B1; perdeu bloco B2; perdeu bloco B3; perdeu bloco B4; perdeu bloco B5; perdeu bloco B8; perdeu bloco B9; perdeu bloco B11; perdeu colunas da ta
 - ciclo 27 (vaaya:deepseek/deepseek-v4.1-flash:free, S2): orcarouter:deepseek/deepseek-v4.1-flash-1214-free: truncada: falta o marcador final FIM_PROMPT>>>; truncada: nao termina com o fechamento esperado (consolidado ... lacunas); perdeu secao obrigatoria: integridade; perdeu secao obrigatoria: execucao em lotes; cohere:command-a-reasoning-08-2025: truncada: nao termina com o fechamento esperado (consolidado ... lacunas); perdeu secao obrigatoria: defin
 
-Estratégias já tentadas: ciclo 8: S7 por requesty:google/gemma-4-31b-it; ciclo 9: S8 por mistral:ministral-14b-latest; ciclo 10: S1 por tokenharbor:deepseek-v4.1-flash:free; ciclo 11: S2 por tokenharbor:deepseek-v4-flash:free; ciclo 12: S3 por orcarouter:z-ai/glm-5.3-flash-free; ciclo 13: S4 por requesty:google/gemma-4-31b-it; ciclo 14: S5 por gemini:gemini-3-flash-preview; ciclo 15: S6 por sealion:aisingapore/Qwen-SEA-LION-v5-397B-A17B-Plus-NVFP4; ciclo 16: S7 por tokenharbor:deepseek-v4-flash:free; ciclo 17: S8 por orcarouter:z-ai/glm-5.3-flash-free; ciclo 18: S1 por requesty:google/gemma-4-31b-it; ciclo 19: S2 por inferaft:deepseek-v4.1-flash; ciclo 20: S3 por nvidia:nvidia/nemotron-3.5-super-vl-120b-a12b; ciclo 21: S4 por gemini:gemini-3.5-flash; ciclo 22: S5 por tokenharbor:deepseek-v4-flash:free; ciclo 23: S6 por vaaya:deepseek/deepseek-v4.1-flash:free; ciclo 24: S7 por tokenharbor:deepseek-v4-flash:free; ciclo 25: S8 por vaaya:deepseek/deepseek-v4.1-flash:free; ciclo 26: S1 por tokenharbor:deepseek-v4-flash:free; ciclo 27: S2 por vaaya:deepseek/deepseek-v4.1-flash:free
+Estratégias já tentadas: ciclo 9: S8 por mistral:ministral-14b-latest; ciclo 10: S1 por tokenharbor:deepseek-v4.1-flash:free; ciclo 11: S2 por tokenharbor:deepseek-v4-flash:free; ciclo 12: S3 por orcarouter:z-ai/glm-5.3-flash-free; ciclo 13: S4 por requesty:google/gemma-4-31b-it; ciclo 14: S5 por gemini:gemini-3-flash-preview; ciclo 15: S6 por sealion:aisingapore/Qwen-SEA-LION-v5-397B-A17B-Plus-NVFP4; ciclo 16: S7 por tokenharbor:deepseek-v4-flash:free; ciclo 17: S8 por orcarouter:z-ai/glm-5.3-flash-free; ciclo 18: S1 por requesty:google/gemma-4-31b-it; ciclo 19: S2 por inferaft:deepseek-v4.1-flash; ciclo 20: S3 por nvidia:nvidia/nemotron-3.5-super-vl-120b-a12b; ciclo 21: S4 por gemini:gemini-3.5-flash; ciclo 22: S5 por tokenharbor:deepseek-v4-flash:free; ciclo 23: S6 por vaaya:deepseek/deepseek-v4.1-flash:free; ciclo 24: S7 por tokenharbor:deepseek-v4-flash:free; ciclo 25: S8 por vaaya:deepseek/deepseek-v4.1-flash:free; ciclo 26: S1 por tokenharbor:deepseek-v4-flash:free; ciclo 27: S2 por vaaya:deepseek/deepseek-v4.1-flash:free; ciclo 28: S3 por cohere:command-a-03-2025
 
 ## Participantes da vigente (68)
 
@@ -111,7 +112,7 @@ gemini:gemini-3.5-flash-lite, gemini:gemini-flash-lite-latest, gemini:gemini-3.8
 - openrouter:~recursive/flint-latest:free: outro erro
 - openrouter:google/gemma-4-31b-it:free: limite de taxa (429)
 - openrouter:z-ai/glm-5.3:free: limite de taxa (429)
-- openrouter:~z-ai/glm-latest:free: ainda nao chamado
+- openrouter:~z-ai/glm-latest:free: limite de taxa (429)
 - cloudflare:@cf/ibm-granite/granite-4.0-h-micro: ainda nao chamado
 - cloudflare:@cf/meta/llama-3.1-8b-instruct-fp8-fast: ainda nao chamado
 - cloudflare:@cf/mistral/mistral-7b-instruct-v0.2-lora: ainda nao chamado
@@ -127,7 +128,7 @@ gemini:gemini-3.5-flash-lite, gemini:gemini-flash-lite-latest, gemini:gemini-3.8
 - cloudflare:@cf/qwen/qwen2.5-coder-32b-instruct: ainda nao chamado
 - cloudflare:@cf/daily-co/phonellm-mini-alpha-2: ainda nao chamado
 - nvidia:nvidia/nemotron-3.5-bolt-e4b: outro erro
-- nvidia:stepfun-ai/step-5-preview: ainda nao chamado
+- nvidia:stepfun-ai/step-5-preview: outro erro
 - nvidia:minimaxai/minimax-m3.1-flash: ainda nao chamado
 - nvidia:moonshotai/kimi-k3.1-pro: ainda nao chamado
 - nvidia:thinkingmachines/inkling-2-mini: ainda nao chamado
@@ -217,8 +218,8 @@ gemini:gemini-3.5-flash-lite, gemini:gemini-flash-lite-latest, gemini:gemini-3.8
 
 Modelos no pool atual: 186. Capazes de ler o prompt inteiro: 149. Incapazes: 37.
 
-Rodada de fundo da versão vigente (incorporada a este processo): em andamento; ultima fatia em 25/12 08:49.
+Rodada de fundo da versão vigente (incorporada a este processo): em andamento; ultima fatia em 25/12 09:46.
 
-Minutos do GitHub usados (acumulado, com preparo, arredondado para cima): 570 de 1700.
+Minutos do GitHub usados (acumulado, com preparo, arredondado para cima): 627 de 1700.
 
 Provedores com cota diária esgotada agora: aethercomputee, bazaarlink, cloudflare, gemini, inferaft, kiosapi, regolo
