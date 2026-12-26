@@ -1,6 +1,6 @@
 # Relatório do ciclo de melhoria do prompt de coleta de estudos
 
-Atualizado em 26/12/2026 17:43 (horário de Brasília). Em andamento; o ciclo segue até a meta ou até o teto de minutos do GitHub.
+Atualizado em 26/12/2026 18:07 (horário de Brasília). Em andamento; o ciclo segue até a meta ou até o teto de minutos do GitHub.
 
 Meta pedida: nota mínima 9,5 e média 9,9 em cada área. A meta não é informada aos avaliadores.
 
@@ -97,6 +97,7 @@ Regra de troca: ganho pareado médio por avaliador acima do ruído medido (0,17)
 | 62 | S5 | orcarouter:deepseek/deepseek-v4.1-flash-1214-free | rejeitada | - | - | - | - | candidata rejeitada na validação |
 | 63 | S6 | zai:glm-4.7-flash | c063_S6 | 9 | 7,93 | 8,26 | 0,32 | vigente mantida (pares insuficientes) (encerrada com os pares validos; pendentes sem cota) |
 | 64 | S7 | orcarouter:deepseek/deepseek-v4.1-flash-1214-free | c064_S7 | 9 | 8,41 | 8,34 | -0,07 | vigente mantida (pares insuficientes) (encerrada com os pares validos; pendentes sem cota) |
+| 65 | S8 | tokenharbor:deepseek-v4-flash:free | rejeitada | - | - | - | - | candidata rejeitada na validação |
 
 Candidatas rejeitadas na validação:
 
@@ -147,8 +148,9 @@ Candidatas rejeitadas na validação:
 - ciclo 60 (tokenharbor:deepseek-v4-flash:free, S3): orcarouter:z-ai/glm-5.3-flash-free: truncada: nao termina com o fechamento esperado (consolidado ... lacunas); tokenharbor:deepseek-v4-flash:free: truncada: falta o marcador final FIM_PROMPT>>>; truncada: nao termina com o fechamento esperado (consolidado ... lacunas)
 - ciclo 61 (tokenharbor:deepseek-v4-flash:free, S4): nvidia:z-ai/glm-5.3-flash: truncada: falta o marcador final FIM_PROMPT>>>; truncada: nao termina com o fechamento esperado (consolidado ... lacunas); perdeu secao obrigatoria: separacao por horizonte; perdeu secao obrigatoria: metodos e validacao; perdeu secao obrigatoria: meta e cotas; perdeu secao obrigatoria: deduplicacao; perdeu secao obrigatoria: tabela de extracao; perdeu secao obrigatoria: 
 - ciclo 62 (orcarouter:deepseek/deepseek-v4.1-flash-1214-free, S5): orcarouter:deepseek/deepseek-v4.1-flash-1214-free: truncada: falta o marcador final FIM_PROMPT>>>; truncada: nao termina com o fechamento esperado (consolidado ... lacunas); perdeu secao obrigatoria: separacao por horizonte; perdeu secao obrigatoria: metodos e validacao; perdeu secao obrigatoria: estrategia de busca; perdeu secao obrigatoria: meta e cotas; perdeu secao obrigatoria: deduplicacao; p
+- ciclo 65 (tokenharbor:deepseek-v4-flash:free, S8): nvidia:nvidia/nemotron-3.5-super-vl-120b-a12b: sem prompt na resposta; tokenharbor:deepseek-v4-flash:free: truncada: falta o marcador final FIM_PROMPT>>>; truncada: nao termina com o fechamento esperado (consolidado ... lacunas); perdeu secao obrigatoria: separacao por horizonte; perdeu secao obrigatoria: estrategia de busca; perdeu secao obrigatoria: meta e cotas; perdeu secao obrigatoria: dedupl
 
-Estratégias já tentadas: ciclo 45: S4 por vaaya:deepseek/deepseek-v4.1-flash:free; ciclo 46: S5 por vaaya:openai/gpt-oss-120b:free; ciclo 47: S6 por requesty:google/gemma-4-31b-it; ciclo 48: S7 por tokenharbor:deepseek-v4.1-flash:free; ciclo 49: S8 por vaaya:deepseek/deepseek-v4.1-flash:free; ciclo 50: S1 por orcarouter:z-ai/glm-5.3-flash-free; ciclo 51: S2 por vaaya:deepseek/deepseek-v4.1-flash:free; ciclo 52: S3 por orcarouter:z-ai/glm-5.3-flash-free; ciclo 53: S4 por vaaya:deepseek/deepseek-v4.1-flash:free; ciclo 54: S5 por orcarouter:z-ai/glm-5.3-flash-free; ciclo 55: S6 por vaaya:deepseek/deepseek-v4.1-flash:free; ciclo 56: S7 por orcarouter:z-ai/glm-5.3-flash-free; ciclo 57: S8 por tokenharbor:deepseek-v4-flash:free; ciclo 58: S1 por orcarouter:deepseek/deepseek-v4.1-flash-1214-free; ciclo 59: S2 por tokenharbor:deepseek-v4.1-flash:free; ciclo 60: S3 por tokenharbor:deepseek-v4-flash:free; ciclo 61: S4 por tokenharbor:deepseek-v4-flash:free; ciclo 62: S5 por orcarouter:deepseek/deepseek-v4.1-flash-1214-free; ciclo 63: S6 por zai:glm-4.7-flash; ciclo 64: S7 por orcarouter:deepseek/deepseek-v4.1-flash-1214-free
+Estratégias já tentadas: ciclo 46: S5 por vaaya:openai/gpt-oss-120b:free; ciclo 47: S6 por requesty:google/gemma-4-31b-it; ciclo 48: S7 por tokenharbor:deepseek-v4.1-flash:free; ciclo 49: S8 por vaaya:deepseek/deepseek-v4.1-flash:free; ciclo 50: S1 por orcarouter:z-ai/glm-5.3-flash-free; ciclo 51: S2 por vaaya:deepseek/deepseek-v4.1-flash:free; ciclo 52: S3 por orcarouter:z-ai/glm-5.3-flash-free; ciclo 53: S4 por vaaya:deepseek/deepseek-v4.1-flash:free; ciclo 54: S5 por orcarouter:z-ai/glm-5.3-flash-free; ciclo 55: S6 por vaaya:deepseek/deepseek-v4.1-flash:free; ciclo 56: S7 por orcarouter:z-ai/glm-5.3-flash-free; ciclo 57: S8 por tokenharbor:deepseek-v4-flash:free; ciclo 58: S1 por orcarouter:deepseek/deepseek-v4.1-flash-1214-free; ciclo 59: S2 por tokenharbor:deepseek-v4.1-flash:free; ciclo 60: S3 por tokenharbor:deepseek-v4-flash:free; ciclo 61: S4 por tokenharbor:deepseek-v4-flash:free; ciclo 62: S5 por orcarouter:deepseek/deepseek-v4.1-flash-1214-free; ciclo 63: S6 por zai:glm-4.7-flash; ciclo 64: S7 por orcarouter:deepseek/deepseek-v4.1-flash-1214-free; ciclo 65: S8 por tokenharbor:deepseek-v4-flash:free
 
 ## Participantes da vigente (98)
 
@@ -182,7 +184,7 @@ gemini:gemini-3.5-flash-lite, gemini:gemini-flash-lite-latest, gemini:gemini-3.8
 - nvidia:minimaxai/minimax-m3.1-flash: outro erro
 - nvidia:moonshotai/kimi-k3.1-pro: outro erro
 - nvidia:thinkingmachines/inkling-2-small: outro erro
-- nvidia:qwen/qwen4-35b-a3b: ainda nao chamado
+- nvidia:qwen/qwen4-35b-a3b: outro erro
 - nvidia:z-ai/glm-5.3-flash: ainda nao chamado
 - cohere:tiny-aya-global: limite de taxa (429)
 - cohere:tiny-aya-earth: limite de taxa (429)
@@ -253,8 +255,8 @@ gemini:gemini-3.5-flash-lite, gemini:gemini-flash-lite-latest, gemini:gemini-3.8
 
 Modelos no pool atual: 186. Capazes de ler o prompt inteiro: 149. Incapazes: 37.
 
-Rodada de fundo da versão vigente (incorporada a este processo): em andamento; ultima fatia em 26/12 17:43.
+Rodada de fundo da versão vigente (incorporada a este processo): em andamento; ultima fatia em 26/12 18:07.
 
-Minutos do GitHub usados (acumulado, com preparo, arredondado para cima): 1588 de 1700.
+Minutos do GitHub usados (acumulado, com preparo, arredondado para cima): 1612 de 1700.
 
 Provedores com cota diária esgotada agora: aethercomputee, bazaarlink, cloudflare, gemini, inferaft, regolo, vaaya
