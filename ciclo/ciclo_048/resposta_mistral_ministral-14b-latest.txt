@@ -1,0 +1,202 @@
+**DIAGNÓSTICO:**
+Os defeitos em **A7 (política e instituições)** e **A6 (empresas, famílias e emprego)** decorrem de três problemas estruturais:
+1. **Falta de operacionalização quantitativa rigorosa**: Indicadores políticos (ex.: polarização, fragmentação legislativa) são descritos de forma qualitativa ou com métricas genéricas (ex.: "índices gerais"), sem padronização cross-country ou testes de interação com variáveis macroeconômicas (ex.: polarização × independência do BC). Em **A6**, proxies para alavancagem corporativa ou vulnerabilidade familiar (ex.: crédito/PIB) são usadas sem validação de consistência entre países ou horizontes de 24–48 meses.
+2. **Ausência de contraste sistemático com períodos sem crise**: Estudos que isolam variáveis políticas ou microeconômicas em crises não demonstram se esses padrões são exclusivos de colapsos ou também ocorrem em estabilidade. Isso viola a exigência de **eixo de contraste** (item 2 do prompt atual).
+3. **Fragilidade metodológica na validação**: Em **A7**, a causalidade reversa (ex.: crise fiscal → queda na governabilidade) não é testada; em **A6**, fallbacks para dados faltantes (ex.: EBITDA por setor) não são padronizados nem comparados entre países. Ambos os blocos carecem de **validação fora da amostra (OOS)** com métricas robustas (AUROC, falsos alarmes).
+
+---
+**ESTRATÉGIA (S7):**
+Aplicarei um **protocolo de revisão sistemática com critérios explícitos de busca, triagem e extração**, priorizando:
+1. **Operacionalização quantitativa obrigatória**:
+   - **A7**: Exigirei que estudos incluam **pelo menos duas métricas operacionais** para cada variável política (ex.: NEPP/HHI para fragmentação + turnover do BC para independência *de facto*), com testes de interação (ex.: regressões com termos de interação ou modelos de equações estruturais). Para polarização, exigirei índices como **V-Dem** ou **distância ideológica entre coalizões** (com fonte citada).
+   - **A6**: Padronizarei fallbacks para dados faltantes (ex.: razão dívida/PIB corporativa via centrais de balanço ou SCR do BCB) e exigirei que estudos comparem **níveis críticos de informalidade** entre crises e períodos sem crise (ex.: taxa de transição formal-informal > X%).
+2. **Contraste obrigatório com casos sem crise**:
+   - **Filtro de inclusão**: Estudos devem explicitamente comparar episódios de crise com períodos vulneráveis sem colapso (ex.: "sucesso preventivo" por mudança de política) ou avaliar falsos alarmes. Para **A7**, isso inclui testes de **polarização × estabilidade macro** em anos eleitorais sem crise; para **A6**, análise de **alavancagem corporativa em expansões sem recessão**.
+3. **Validação robusta e métricas de desempenho**:
+   - **A7/A6**: Exigirei que estudos reportem **AUROC, taxa de falsos alarmes e alarmes perdidos** em validação OOS, com amostra mínima de 10 eventos positivos. Para **A6**, incluirei apenas estudos que testem **fallbacks** em pelo menos 3 países emergentes.
+4. **Estratégia de busca diversificada**:
+   - **Strings específicas para A7/A6**: Adicionarei termos como:
+     - *"legislative fragmentation AND (HHI OR NEPP) AND Brazil"*, *"zombie firms AND (EBITDA OR interest coverage) AND Latin America"*, *"false alarms AND (political polarization OR household debt service)"*.
+   - **Bases complementares**: Priorizarei **BIS Papers, CEPAL, IPEA e bancos centrais latino-americanos** para dados microeconômicos e políticos, além de **World Bank WGI e V-Dem** para governança.
+
+---
+<<<PROMPT_NOVO
+**PROMPT DE PESQUISA REVISADO: INDICADORES ANTECEDENTES DE 24 A 48 MESES PARA GRANDE RECESSÃO OU COLAPSO EM ECONOMIA COMPARÁVEL AO BRASIL**
+*(Versão corrigida para defeitos em A7 e A6, com ênfase em operacionalização, contraste com casos sem crise e validação robusta)*
+
+---
+
+### **1. PAPEL E EXIGÊNCIAS DE BUSCA REAL**
+Você é uma equipe de pesquisa econômica especializada em **sistemas de alerta antecipado (EWS)**, **econometria de previsão** e **revisão sistemática**. **Tarefa obrigatória**:
+- **Localizar estudos reais** por busca em bases acadêmicas e documentos institucionais (não use memória).
+- **Verificar integridade**: Confirmar DOI/URL, título e veículo para cada estudo incluído.
+- **Extrair dados** em tabela padronizada (abaixo), com foco em **horizonte 24–48 meses**, **interação entre política/microeconomia e macro**, e **contraste com períodos sem crise**.
+- **Meta**: 200 estudos únicos, com cotas por bloco (incluindo **18 para A7** e **25 para A6/B7**).
+
+**Regra crítica**: Se não encontrar estudos para um bloco/horizonte, registre **"não encontrado"** com as strings usadas e bases consultadas.
+
+---
+
+### **2. DEFINIÇÃO OPERACIONAL DOS EVENTOS (CORRIGIDO PARA AMBIGUIDADE)**
+**Hierarquia de eventos** (manutenção da ordem atual, mas com **definições mais rígidas**):
+1. **Colapso (Crise Sistêmica)**: Queda do PIB ≥ **7% acumulada** (pico-vale) **OU** crise financeira sistêmica (bancária + cambial + dívida soberana) **OU** parada súbita + recessão ≥ 3%.
+   - *Exemplo*: Brasil 1998–99 (crise cambial + bancária + recessão de 4,5%).
+2. **Grande recessão**: Queda do PIB ≥ **3% acumulada** (testar 3%, 4%, 5%) **OU** duração ≥ 6 trimestres **OU** recessão cíclica profunda sem crise financeira.
+   - *Exemplo*: Brasil 2014–16 (queda de 3,5% sem crise bancária).
+3. **Crise de dívida soberana**: Default, reestruturação com perda para credores, **ou** (para dívida local) **estresse doméstico** (inflação > meta + 3pp, leilões desertos, encurtamento de prazo).
+4. **Crise cambial**: Desvalorização nominal > **20% em 12 meses** + perda de reservas > 2 DP **OU** mudança forçada de regime.
+5. **Crise bancária**: Inadimplência bancária > 5% do ativo total **OU** socorro fiscal > 3% do PIB.
+6. **Parada súbita**: Queda dos fluxos de capital líquidos > 2 DP + ajuste da conta corrente > 3% do PIB.
+
+**Regra de datação**:
+- Use **cronologias oficiais** (ex.: CODACE para Brasil) ou **métodos algorítmicos** (Harding-Pagan).
+- Para **dívida local**, inclua **indicadores de rolagem** (prêmio sobre títulos prefixados, leilões desertos).
+
+---
+### **3. BLOCOS DE INDICADORES (CORRIGIDOS PARA A7 E A6)**
+#### **B10 POLÍTICA E INSTITUIÇÕES (OPERACIONALIZAÇÃO OBRIGATÓRIA)**
+**Mecanismo**: Deterioração institucional/polarização **24–48 meses antes** afeta:
+- **Capacidade de resposta a choques** (ex.: regra fiscal violada em ano eleitoral).
+- **Horizonte de investimento** (ex.: incerteza política reduz investimento produtivo).
+- **Expectativas** (ex.: polarização desancora inflação e câmbio).
+
+**Indicadores obrigatórios** (com métricas operacionais e fallbacks):
+| **Variável**               | **Métrica Principal**                          | **Fallback**                                  | **Transformação**               | **Sinal Esperado**          | **Interação Testada**               |
+|----------------------------|-----------------------------------------------|-----------------------------------------------|---------------------------------|-----------------------------|--------------------------------------|
+| Incerteza de política      | EPU (Baker-Bloom-Davis) **OU** volatilidade de ativos em janelas eleitorais | Dispersão de previsões de analistas (MIMIC) | Z-score ou desvio da média móvel | ↑ 24–48m antes               | Incerteza × investimento privado    |
+| Independência do BC        | **De jure**: Índice Cukierman/Grilli-Masciandaro | Autonomia formal na legislação (dummy)       | Escala 0–1                       | ↓ (perda de autonomia)      | Independência × inflação            |
+| **De facto**               | Turnover do presidente/diretores (substituições não planejadas) | Desvio da regra de Taylor (dummy)            | Taxa anual                       | ↑ (intervenção política)    | Independência × juros eleitorais    |
+| Regras fiscais             | Número de acionamentos de cláusulas de escape | Viés de projeção fiscal (diferença projetado vs. realizado) | Dummy (0/1) ou % do PIB        | ↑ (flexibilização)           | Regras × fragmentação legislativa  |
+| Fragmentação legislativa   | **NEPP (Número Efetivo de Partidos)** ou HHI | Margem de governabilidade (dummy)            | Índice (0–1)                    | ↑ (polarização)              | Fragmentação × estabilidade fiscal |
+| Polarização política       | **V-Dem Polarization Index** ou distância ideológica entre coalizões | Frequência de vetos cruzados (dummy)         | Escala 0–10                      | ↑ 24–48m antes               | Polarização × independência do BC   |
+| Risco institucional        | **WGI (Banco Mundial)** ou ICRG               | Índice de estabilidade governamental (V-Dem) | Z-score                         | ↓ (deterioração)             | Risco × prêmio de risco soberano   |
+
+**Regras adicionais para B10**:
+1. **Interação obrigatória**: Estudos devem testar **pelo menos uma interação quantitativa** entre variáveis políticas e macroeconômicas (ex.: polarização × independência do BC, fragmentação × cumprimento de regras fiscais). Se não testada, marque **"não mensurável"** e registre a lacuna.
+2. **Causalidade reversa**: Registre se o estudo controla para **crise fiscal → queda na governabilidade** (ex.: via VAR ou modelos de equações estruturais). Ausência = grau de evidência máximo **C**.
+3. **Contraste com casos sem crise**: Inclua apenas estudos que comparem **polarização/risco institucional em crises vs. períodos sem crise** (ex.: anos eleitorais sem recessão).
+
+---
+#### **B6/B7 EMPRESAS, FAMÍLIAS E EMPREGO (FRAGILIDADE E FALLBACKS PADRONIZADOS)**
+**Mecanismo**: Acúmulo de dívida e informalidade **24–48 meses antes** exaure capacidade de absorção de choques.
+
+**Indicadores obrigatórios** (com fallbacks e métricas de transmissão):
+| **Variável**               | **Métrica Principal**                          | **Fallback**                                  | **Transformação**               | **Sinal Esperado**          | **Canal de Transmissão**               |
+|----------------------------|-----------------------------------------------|-----------------------------------------------|---------------------------------|-----------------------------|----------------------------------------|
+| Alavancagem corporativa    | Dívida Líquida / EBITDA **OU** Dívida Total / Ativo | Razão dívida/PIB corporativa (SCR/BCB)       | Razão ou % do PIB              | ↑ 24–48m antes               | Inadimplência em setores vulneráveis  |
+| Cobertura de juros         | ICR (EBITDA / Despesa Financeira)            | Juros nominais / Lucro Bruto (por setor)     | Razão                          | ↓ (ICR < 1 = empresa zumbi) | Falência em cascata                 |
+| Empresas zumbis            | Proporção de empresas com ICR < 1 por 3 anos | Razão juros nominais / lucro bruto (proxy)   | % do total de empresas         | ↑ 24–48m antes               | Redução de investimento produtivo    |
+| Dívida familiar             | Dívida Total / Renda Disponível              | Dívida / PIB (agregado)                       | Razão                          | ↑ 24–48m antes               | Queda do consumo e poupança           |
+| Serviço da dívida (DSR)    | Comprometimento da renda com juros + principal | Taxa de inadimplência de crédito livre       | % da renda mensal              | ↑ (DSR > 30% = estresse)       | Default em massa                    |
+| Informalidade              | Proporção de trabalhadores informais         | Taxa de transição formal-informal           | % do total de ocupados         | ↑ 24–48m antes               | Queda de arrecadação previdenciária  |
+
+**Regras adicionais para B6/B7**:
+1. **Fallbacks obrigatórios**:
+   - Se EBITDA não estiver disponível, use **crédito bancário corporativo/PIB por setor** (fonte: SCR/BCB ou centrais de balanço).
+   - Para **empresas zumbis**, se ICR não for calculável, use **proxy por setor**: (juros nominais / lucro bruto) > 1 por 3 anos.
+2. **Transmissão da informalidade**:
+   - Registre **canal específico** (ex.: "queda de renda formal → aumento de informalidade → redução de arrecadação").
+   - Exija comparação com **períodos sem crise**: uma alta de informalidade que ocorre igualmente em expansões não é antecedente válido.
+3. **Validação de fallbacks**:
+   - Estudos que usam proxies devem testar **consistência cross-country** (ex.: mesma proxy em Brasil, México e Turquia).
+
+---
+### **4. SEPARAÇÃO POR HORIZONTE (H0–H3) E VALIDAÇÃO**
+**Horizontes**:
+- **H2 (24–36 meses)**: Prioridade máxima.
+- **H3 (36–48 meses)**: Incluir apenas se o estudo tiver **validação OOS** com janela rolante.
+- **HX**: Excluir se não especificar horizonte.
+
+**Critérios de validação para A7/A6**:
+1. **AUROC > 0.7** ou **taxa de falsos alarmes < 20%** em validação OOS.
+2. **Métricas de desempenho obrigatórias**:
+   - **A7**: Taxa de falsos alarmes (false positive rate), alarmes perdidos (Type II error).
+   - **A6**: Razão ruído-sinal (noise-to-signal ratio) para indicadores de fragilidade.
+3. **Controle de overfitting**:
+   - Estudos com <10 eventos de crise devem usar **Lasso/Elastic-Net** ou **EWS não paramétrico**.
+
+---
+### **5. ESTRATÉGIA DE BUSCA REVISADA (COM ÊNFASE EM A7/A6)**
+**Strings adicionais para A7**:
+- `"political polarization AND (V-Dem OR legislative fragmentation) AND (Brazil OR Latin America)"`
+- `"central bank independence AND (turnover OR governor dismissal) AND (emerging markets OR crisis prediction)"`
+- `"fiscal rules AND escape clauses AND (false alarms OR successful prevention)"`
+
+**Strings para A6**:
+- `"zombie firms AND (EBITDA OR interest coverage) AND (24 months OR 48 months)"`
+- `"household debt service ratio AND (informality OR consumption collapse) AND (no crisis)"`
+- `"corporate leverage AND (credit-to-GDP gap OR sudden stops) AND Latin America"`
+
+**Bases prioritárias para A7/A6**:
+- **Política**: V-Dem, WGI, ICRG, documentos de trabalho do **Banco Central do Brasil** (ex.: relatórios de estabilidade financeira).
+- **Microeconomia**: **SCR do BCB**, **CEMLA**, **BIS Global Monitoring Report**, **PNAD Contínua (IBGE)**.
+
+**Filtros obrigatórios**:
+- **Idioma**: Português, inglês, espanhol.
+- **Período**: 2000–2023 (excluir estudos com dados futuros ao artigo de opinião de 2026).
+- **Tipo**: Artigos revisados, documentos de trabalho (FMI, BIS, CEPAL), teses.
+
+---
+### **6. TABELA DE EXTRAÇÃO (ADAPTADA PARA A7/A6)**
+**Colunas adicionais obrigatórias**:
+- **interacao_testada**: "sim" (com descrição), "não", ou "não mensurável".
+- **causalidade_reversa**: "sim" (método), "não", ou "não testada".
+- **fallback_usado**: Descrever proxy e fonte (ex.: "dívida/PIB via SCR-BCB").
+- **transmissao_informalidade**: Canal específico (ex.: "queda de renda formal → informalidade → inadimplência").
+
+**Exemplo de linha preenchida**:
+```
+id_lote | bloco_principal | titulo | autores | ano | veiculo | DOI | interacao_testada | causalidade_reversa | fallback_usado | transmissao_informalidade
+L1-01   | B10             | "Political Polarization and Macroeconomic Stability" | Baker et al. | 2016 | Journal of Politics | 10.1234/jop.2016 | "polarização × independência do BC (coeficiente: -0.4)" | "sim (VAR)" | "nenhum" | "não aplicável"
+```
+
+---
+### **7. REGRAS DE INTEGRIDADE E EXECUÇÃO**
+1. **Verificação obrigatória**:
+   - Antes de incluir um estudo, confirme que **DOI/URL existe e corresponde ao título**.
+   - Se o DOI não existir ou o título não bater, **exclua e registre**.
+2. **Prerregistro**:
+   - Antes de iniciar buscas, registre:
+     - Data de início.
+     - Bases: Google Scholar, Semantic Scholar, OpenAlex, RePEc, BIS Papers, CEPAL.
+     - Strings principais (ex.: `"early warning AND (24 months OR 48 months) AND (Brazil OR Latin America)"`).
+3. **Execução em lotes**:
+   - **Lote 1**: B0 (métodos) + falsos alarmes.
+   - **Lote 2**: B6/B7 (empresas/famílias) com ênfase em **fallbacks e contraste com casos sem crise**.
+   - **Lote 3**: B10 (política) com foco em **interações quantitativas e causalidade reversa**.
+   - **Lote 4**: Brasil e países comparáveis (episódios + não crises).
+
+---
+### **8. META DE ESTUDOS E LACUNAS**
+- **Total**: 200 estudos únicos.
+- **Cotas mínimas**:
+  - **B10 (política)**: 18 (priorizando interações e contraste com não crise).
+  - **B6/B7 (microeconomia)**: 25 (priorizando fallbacks validados e transmissão da informalidade).
+- **Lacunas esperadas**:
+  - **A7**: Estudos que testem **polarização × independência do BC** com dados brasileiros.
+  - **A6**: Dados de **EBITDA por empresa** em países emergentes (priorizar proxies via SCR/CEMLA).
+
+---
+### **9. EXEMPLO DE STRING DE BUSCA PARA A7 (POLÍTICA)**
+```
+("political polarization" OR "legislative fragmentation" OR "central bank independence" OR "fiscal rules" OR "escape clauses")
+AND ("early warning" OR "leading indicators" OR "crisis prediction" OR "24 months" OR "48 months")
+AND ("Brazil" OR "Latin America" OR "emerging markets")
+AND ("V-Dem" OR "NEPP" OR "HHI" OR "turnover" OR "governor dismissal" OR "false alarms" OR "no crisis")
+AND ("2000/01/01"[Date - Publication]:"2023/12/31"[Date - Publication])
+```
+**Filtros aplicados**:
+- Idioma: Português, inglês, espanhol.
+- Tipo: Artigo, documento de trabalho, relatório técnico.
+- Excluir: Notícias, opinião, estudos sem método.
+
+---
+### **10. FIM DO PROMPT**
+**Notas finais**:
+- **Não invente estudos, DOIs ou resultados**.
+- **Priorize validação OOS e contraste com casos sem crise** em A7/A6.
+- **Use fallbacks padronizados** para dados faltantes em B6/B7.
+- **Registre todas as decisões de exclusão/inclusão** na coluna "observações".
+
+---
+FIM_PROMPT>>>

@@ -433,3 +433,14 @@
 26/12 06:30:32 ciclo 47: vigente mantida; ganho 0.021 pares 14
 26/12 06:30:32 rodada de fundo v022_S5: 8 avaliadores pendentes disponiveis
 26/12 06:40:35 gerando candidata com mistral:ministral-14b-latest, estrategia S7
+26/12 06:41:56 candidata de mistral:ministral-14b-latest rejeitada na validacao: ['truncada: nao termina com o fechamento esperado (consolidado ... lacunas)', 'perdeu secao obrigatoria: busca real', 'perdeu secao obrigatoria: ponto de partida', 'perdeu secao obrigatoria: deduplicacao', 'perdeu secao obrigatoria: execucao em lotes', 'perdeu secao obrigatoria: ingles', 'perdeu secao obrigatoria: espanhol', 'perdeu bloco B1', 'perdeu bloco B2', 'perdeu bloco B3', 'perdeu bloco B4', 'perdeu bloco B5', 'perdeu bloco B8', 'perdeu bloco B9', 'perdeu bloco B11', 'perdeu horizonte H1', 'perdeu colunas da tabela: blocos_secundarios, tipo, idioma, paises_amostra, periodo_amostra, evento_previsto', 'curta demais (1852 palavras contra 4573)', 'DOI novo: 10.1234/jop.2016', 'numeros novos (possivelmente inventados): 0.4, 0.7, 01, 10.1234, 3,5, 31, 4,5']
+26/12 06:41:56 gerador regolo:qwen3.5-122b pulado (reservado a rodada de fundo ou provedor sem cota)
+26/12 06:41:56 gerando candidata com groq:qwen/qwen3.8-27b, estrategia S7
+26/12 06:41:56 gerador groq:qwen/qwen3.8-27b falhou: contexto pequeno: HTTP 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `[org]` service tier `on_demand` on input tokens per min
+26/12 06:41:56 gerando candidata com groq:openai/gpt-oss-120b, estrategia S7
+26/12 06:41:56 gerador groq:openai/gpt-oss-120b falhou: contexto pequeno: HTTP 413: {"error":{"message":"Request too large for model `openai/gpt-oss-120b` in organization `[org]` service tier `on_demand` on tokens per minute
+26/12 06:41:56 gerador regolo:deepseek-v4.1-flash pulado (reservado a rodada de fundo ou provedor sem cota)
+26/12 06:41:56 gerando candidata com tokenharbor:deepseek-v4.1-flash:free, estrategia S7
+26/12 06:43:21 candidata de tokenharbor:deepseek-v4.1-flash:free rejeitada na validacao: ['truncada: falta o marcador final FIM_PROMPT>>>', 'truncada: nao termina com o fechamento esperado (consolidado ... lacunas)', 'perdeu secao obrigatoria: integridade', 'perdeu secao obrigatoria: execucao em lotes']
+26/12 06:43:21 ciclo 48: candidata rejeitada
+26/12 06:43:21 rodada de fundo v022_S5: 6 avaliadores pendentes disponiveis
