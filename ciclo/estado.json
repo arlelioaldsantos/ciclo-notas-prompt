@@ -69,7 +69,8 @@
   "ciclo 53: S4 por vaaya:deepseek/deepseek-v4.1-flash:free",
   "ciclo 54: S5 por orcarouter:z-ai/glm-5.3-flash-free",
   "ciclo 55: S6 por vaaya:deepseek/deepseek-v4.1-flash:free",
-  "ciclo 56: S7 por orcarouter:z-ai/glm-5.3-flash-free"
+  "ciclo 56: S7 por orcarouter:z-ai/glm-5.3-flash-free",
+  "ciclo 57: S8 por tokenharbor:deepseek-v4-flash:free"
  ],
  "historico": [
   {
@@ -1861,10 +1862,112 @@
    "resultado": "candidata rejeitada na validação",
    "candidata": "rejeitada",
    "fim": "26/12 09:40"
+  },
+  {
+   "ciclo": 57,
+   "inicio": "26/12 12:45",
+   "vigente_antes": "v022_S5",
+   "dir": "ciclo/ciclo_057",
+   "gerador": "tokenharbor:deepseek-v4-flash:free",
+   "estrategia": "S8",
+   "candidata": "c057_S8",
+   "comparacao": {
+    "painel": 24,
+    "validos_cand": 13,
+    "validos_vig": 12,
+    "pares": 12,
+    "invalidos_cand": {
+     "cohere:command-r7b-arabic-02-2025": "sem resposta",
+     "cohere:command-r7b-12-2024": "sem resposta",
+     "inferaft:deepseek-v4.1-flash": "sem resposta",
+     "cohere:command-a-reasoning-08-2025": "sem resposta"
+    },
+    "invalidos_vig": {
+     "cohere:command-r7b-arabic-02-2025": "sem resposta",
+     "cohere:command-r7b-12-2024": "sem resposta",
+     "cloudflare:@cf/qwen/qwen3.8-27b": "sem resposta",
+     "inferaft:deepseek-v4.1-flash": "sem resposta",
+     "cohere:command-a-reasoning-08-2025": "sem resposta"
+    },
+    "media_cand": 8.291,
+    "media_vig": 8.48,
+    "ganho_pareado": -0.189,
+    "mediana_ganho": -0.11,
+    "cand_melhor_em": 3,
+    "vig_melhor_em": 9,
+    "por_area": {
+     "A1": [
+      9.23,
+      9.02
+     ],
+     "A2": [
+      8.41,
+      8.41
+     ],
+     "A3": [
+      8.53,
+      8.29
+     ],
+     "A4": [
+      8.48,
+      8.38
+     ],
+     "A5": [
+      8.35,
+      8.08
+     ],
+     "A6": [
+      8.28,
+      8.18
+     ],
+     "A7": [
+      8.43,
+      8.12
+     ],
+     "A8": [
+      8.32,
+      8.22
+     ],
+     "A9": [
+      8.24,
+      7.92
+     ],
+     "A10": [
+      8.53,
+      8.29
+     ]
+    },
+    "min_cand": 1.0,
+    "min_vig": 3.0,
+    "vence": false,
+    "encerrada_sem_cota": true,
+    "ausentes": [
+     "gemini:gemini-3.5-flash-lite",
+     "gemini:gemini-3.1-flash-lite-preview",
+     "regolo:qwen3.5-122b",
+     "regolo:apertus-70b",
+     "cloudflare:@cf/qwen/qwen3.8-27b",
+     "inferaft:deepseek-v4.1-flash",
+     "regolo:qwen3.8-27b",
+     "gemini:gemini-3-flash-preview",
+     "regolo:deepseek-v4.1-flash"
+    ]
+   },
+   "rejeitadas_antes": [
+    {
+     "gerador": "cohere:command-a-plus-05-2026",
+     "estrategia": "S8",
+     "problemas": [
+      "numeros novos (possivelmente inventados): 0.78"
+     ]
+    }
+   ],
+   "resultado": "vigente mantida (encerrada com os pares validos; pendentes sem cota)",
+   "fim": "26/12 13:25"
   }
  ],
  "ger_idx": 17,
- "est_idx": 7,
+ "est_idx": 0,
  "falhas_estrategia": {},
  "ger_falhas": {
   "groq:openai/gpt-oss-120b": "contexto pequeno: HTTP 413: {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-120b` in organization `[org]` service tier `on_demand` on tokens per minute",
@@ -1893,8 +1996,8 @@
  "inicio": "24/12 00:36",
  "github": {
   "job_aberto": "51970148402-1-1798299897",
-  "minutos_job_parcial": 42,
-  "minutos_usados": 1330,
+  "minutos_job_parcial": 47,
+  "minutos_usados": 1335,
   "teto_minutos": 1700.0,
   "minutos_fechados": 1288,
   "jobs": [
@@ -1927,27 +2030,5 @@
  "ultima_saida": {
   "motivo": "fim do tempo deste job",
   "quando": "26/12 09:40"
- },
- "em_curso": {
-  "ciclo": 57,
-  "dir": "ciclo/ciclo_057",
-  "fase": "comparando",
-  "vigente_antes": "v022_S5",
-  "inicio": "26/12 12:45",
-  "g": {
-   "gerador": "tokenharbor:deepseek-v4-flash:free",
-   "estrategia": "S8",
-   "estrategia_desc": "Validacao e uso posterior: oriente a coleta para que os estudos de A6 e A7 tragam informacao suficiente para montar depois um modelo (definicao da variavel, transformacao, horizonte, desempenho, falsos alarmes), sem perder as demais areas.",
-   "rejeitadas": [
-    {
-     "gerador": "cohere:command-a-plus-05-2026",
-     "estrategia": "S8",
-     "problemas": [
-      "numeros novos (possivelmente inventados): 0.78"
-     ]
-    }
-   ]
-  },
-  "comparacao_inicio": 1798300137.6092815
  }
 }
