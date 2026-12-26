@@ -5,7 +5,55 @@
    "t": "26/12 16:50:25",
    "texto": "{\"A1\": {\"nota\": 9.2, \"defeito\": \"Definições de evento excepcionalmente detalhadas e datáveis (recessão, grande recessão, colapso, crise cambial/bancária/de dívida, parada súbita) com hierarquia explícita, múltiplos limiares a testar e regras claras de classificação de horizonte H0-H3/HX; a lacuna residual é a não operacionalização explícita de \\\"economia parecida com a brasileira\\\" para fins de seleção de eventos em estudos cross-country.\"}, \"A2\": {\"nota\": 8.8, \"defeito\": \"Integração de ciclos (negócios, crédito, commodities, político-orçamentário) é bem solicitada com métricas operacionais e reconhecimento do desacoplamento crédito/negócios (8-15 vs 3-5 anos), mas falta instrução mais precisa sobre como extrair resultados quantitativos de interação entre blocos de ciclos a partir de estudos que não usam a mesma taxonomia.\"}, \"A3\": {\"nota\": 8.7, \"defeito\": \"Blocos B3 e B4 cobrem juros nominais/reais, inclinação da curva, indexação, crescimento do crédito, hiato crédito/PIB, alavancagem, crédito em moeda estrangeira e interconexão, mas o prompt não exige explicitamente a extração de índices compostos de condições financeiras (FCI) nem detalha o canal de transmissão monetary-fiscal que é crítico em economias com dívida em moeda local e Selic elevada.\"}, \"A4\": {\"nota\": 9.1, \"defeito\": \"Cobertura excelente de fiscal e dívida em moeda local: resultado primário/nominal, velocidade da dívida, composição por indexador, prazo médio, necessidade bruta, r-g, passivos contingentes e estresse doméstico de rolagem (leilões desertos, encurtamento, prêmio em prefixados); a lacuna principal é a ausência de tratamento explícito dos mecanismos de dominância fiscal e financiamento monetário como indicadores antecedentes.\"}, \"A5\": {\"nota\": 9.0, \"defeito\": \"Blocos B1, B5 e B8 cobrem juros desenvolvidos, dólar, VIX, fluxos, conta corrente, reservas (com qualidade e composição), posição de investimento, EMBI/CDS, câmbio real/desalinhamento, termos de troca e commodities com canais de transmissão; o defeito residual é a não especificação de métricas de qualidade de reservas além das genéricas (ativa líquida, swaps), sem indicadores concretos como composição de maturidade e grau de confiança dos ativos.\"}, \"A6\": {\"nota\": 9.3, \"defeito\": \"Seção B6/B7 extremamente detalhada com métricas operacionais específicas (D/EBITDA, ICR, zumbis com definição estrita, DSR, informalidade, ULC), fallbacks obrigatórios em ordem de prioridade, regra de exclusão flexível e exigência de contraste sem crise; a única lacuna é a não inclusão do lado de ativos do balanço familiar (riqueza imobiliária, efeitos de wealth effect) e de indicadores de rentabilidade corporativa em janelas de 24-48 meses.\"}, \"A7\": {\"nota\": 9.2, \"defeito\": \"Seção B10 muito detalhada com métricas operacionais para EPU, independência do BC (de jure e de facto), regras fiscais, ciclos eleitorais, fragmentação (NEPP/HHI), polarização (V-Dem) e risco institucional (ICRG/WGI), além de protocolo de cobertura, interação quantitativa e endogeneidade; o defeito residual é a não exigência de estudos que isolem causalidade (instrumentos, natural experiments) para efeitos de política sobre 24-48 meses.\"}, \"A8\": {\"nota\": 9.0, \"defeito\": \"Checklist econometrigco muito abrangente: sinais, probit/logit, hazard/Cox, Markov-switching, VAR estrutural, growth-at-risk, ML, OOS (janela expansiva, rolante, leave-one-country-out), vintage vs revisadas, overfitting (Lasso, correção múltipla), métricas (AUROC, AUPRC, falsos alarmes, Brier) e desbalanceamento; a lacuna é a não inclusão de métodos bayesianos, model averaging e da avaliação de valor econômico prático dos alarmes (custo de falso alarme vs alarme perdido em moeda).\"}, \"A9\": {\"nota\": 8.8, \"defeito\": \"Estratégia de busca em três línguas com combinação bloco+evento+horizonte+país, strings booleanas documentadas, múltiplas bases acadêmicas e institucionais, bola de neve e cotas por bloco somando 207 estudos; o defeito principal é a disponibilização de apenas um exemplo de string por língua, sem variações sistemáticas por sub-topo, e a cobertura de bases brasileiras e latino-americanas pode ser mais específica (ex.: BDTD, acervo de revistas como RBE, RAEP).\"}}",
    "status": "recebida"
+  },
+  {
+   "t": "26/12 16:51:29",
+   "texto": "{\"A1\": {\"nota\": 9.0, \"defeito\": \"Definição de colapso/crise sistêmica é ambígua: exige grande recessão + crise financeira OU queda >7-10%, mas não define qual condição prevalece se uma estiver presente e a outra não\"}, \"A2\": {\"nota\": 7.5, \"defeito\": \"Integração de ciclos (negócios, crédito, commodities, político-orçamentário) é bem listada, mas os mecanismos de transmissão macro a 24-48 meses ficam implícitos nas listas de indicadores em vez de operacionalizados com métricas e canais\"}, \"A3\": {\"nota\": 8.0, \"defeito\": \"B3 e B4 cobrem bem juros, curva, crédito e bancos, mas o canal específico pelo qual a interação monetário-financeiro antecede crise a 24-48 meses não é detalhado com exemplos operacionais como em B10\"}, \"A4\": {\"nota\": 8.5, \"defeito\": \"B2 é muito detalhado (indexador, prazo médio, estresse de rolagem, r-g), mas o mecanismo causal de deterioração fiscal-dívida a colapso a 24-48 meses é listado mais como indicadores do que como transmissão quantificável\"}, \"A5\": {\"nota\": 8.5, \"defeito\": \"B1 e B5 são extensos (reservas, fluxos, EMBI, câmbio real), mas o mecanismo de choques externos para 24-48 meses é exigido ('Registre o mecanismo') sem guia de como extraí-lo de forma padronizada nos estudos\"}, \"A6\": {\"nota\": 8.5, \"defeito\": \"Seção muito robusta com fallbacks, informalidade e contraste sem crise, mas o prompt não especifica quais limiares de dívida/DSR/ICR seriam compatíveis com 24-48 meses de antecedência, deixando a comparação cross-estudo por extrator\"}, \"A7\": {\"nota\": 8.0, \"defeito\": \"B10 é bem operacionalizado (EPU, turnover, NEPP, V-Dem), mas endogeneidade e causalidade reversa são apenas 'registradas' sem diretriz metodológica de como avaliar estudos que não tratam o problema\"}, \"A8\": {\"nota\": 8.0, \"defeito\": \"Checklist econometria é abrangente (OOS, vintage, métricas, overfitting, ML), mas não há regra de síntese para estudos que reportam resultados conflitantes entre métodos ou que falham em um teste mas não em outro\"}, \"A9\": {\"nota\": 8.5, \"defeito\": \"Busca em três línguas, strings booleanas, bases amplas e cotas somam >200, mas não há regra explícita para redistribuição de cotas quando um bloco ultrapassa a meta e outro fica abaixo por escassez real de literatura\"}, \"A10\": {\"nota\": 7.5, \"defeito\": \"Regras de integridade e verificação são fortes (DOI, lote, preregistro, deduplicação), mas o prompt é extremamente longo e denso sem checklist-síntese ou exemplo de linha preenchida, aumentando risco de execução inconsistente entre lotes\"}}",
+   "status": "recebida"
   }
  ],
- "valido": false
+ "valido": true,
+ "concluido": true,
+ "notas": {
+  "A1": {
+   "nota": 9.0,
+   "defeito": "Definição de colapso/crise sistêmica é ambígua: exige grande recessão + crise financeira OU queda >7-10%, mas não define qual condição prevalece se uma estiver presente e a outra não"
+  },
+  "A2": {
+   "nota": 7.5,
+   "defeito": "Integração de ciclos (negócios, crédito, commodities, político-orçamentário) é bem listada, mas os mecanismos de transmissão macro a 24-48 meses ficam implícitos nas listas de indicadores em vez de operacionalizados com métricas e canais"
+  },
+  "A3": {
+   "nota": 8.0,
+   "defeito": "B3 e B4 cobrem bem juros, curva, crédito e bancos, mas o canal específico pelo qual a interação monetário-financeiro antecede crise a 24-48 meses não é detalhado com exemplos operacionais como em B10"
+  },
+  "A4": {
+   "nota": 8.5,
+   "defeito": "B2 é muito detalhado (indexador, prazo médio, estresse de rolagem, r-g), mas o mecanismo causal de deterioração fiscal-dívida a colapso a 24-48 meses é listado mais como indicadores do que como transmissão quantificável"
+  },
+  "A5": {
+   "nota": 8.5,
+   "defeito": "B1 e B5 são extensos (reservas, fluxos, EMBI, câmbio real), mas o mecanismo de choques externos para 24-48 meses é exigido ('Registre o mecanismo') sem guia de como extraí-lo de forma padronizada nos estudos"
+  },
+  "A6": {
+   "nota": 8.5,
+   "defeito": "Seção muito robusta com fallbacks, informalidade e contraste sem crise, mas o prompt não especifica quais limiares de dívida/DSR/ICR seriam compatíveis com 24-48 meses de antecedência, deixando a comparação cross-estudo por extrator"
+  },
+  "A7": {
+   "nota": 8.0,
+   "defeito": "B10 é bem operacionalizado (EPU, turnover, NEPP, V-Dem), mas endogeneidade e causalidade reversa são apenas 'registradas' sem diretriz metodológica de como avaliar estudos que não tratam o problema"
+  },
+  "A8": {
+   "nota": 8.0,
+   "defeito": "Checklist econometria é abrangente (OOS, vintage, métricas, overfitting, ML), mas não há regra de síntese para estudos que reportam resultados conflitantes entre métodos ou que falham em um teste mas não em outro"
+  },
+  "A9": {
+   "nota": 8.5,
+   "defeito": "Busca em três línguas, strings booleanas, bases amplas e cotas somam >200, mas não há regra explícita para redistribuição de cotas quando um bloco ultrapassa a meta e outro fica abaixo por escassez real de literatura"
+  },
+  "A10": {
+   "nota": 7.5,
+   "defeito": "Regras de integridade e verificação são fortes (DOI, lote, preregistro, deduplicação), mas o prompt é extremamente longo e denso sem checklist-síntese ou exemplo de linha preenchida, aumentando risco de execução inconsistente entre lotes"
+  }
+ }
 }
