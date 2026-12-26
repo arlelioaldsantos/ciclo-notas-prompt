@@ -71,7 +71,8 @@
   "ciclo 55: S6 por vaaya:deepseek/deepseek-v4.1-flash:free",
   "ciclo 56: S7 por orcarouter:z-ai/glm-5.3-flash-free",
   "ciclo 57: S8 por tokenharbor:deepseek-v4-flash:free",
-  "ciclo 58: S1 por orcarouter:deepseek/deepseek-v4.1-flash-1214-free"
+  "ciclo 58: S1 por orcarouter:deepseek/deepseek-v4.1-flash-1214-free",
+  "ciclo 59: S2 por tokenharbor:deepseek-v4.1-flash:free"
  ],
  "historico": [
   {
@@ -1979,10 +1980,113 @@
    "resultado": "candidata rejeitada na validação",
    "candidata": "rejeitada",
    "fim": "26/12 13:40"
+  },
+  {
+   "ciclo": 59,
+   "inicio": "26/12 13:50",
+   "vigente_antes": "v022_S5",
+   "dir": "ciclo/ciclo_059",
+   "gerador": "tokenharbor:deepseek-v4.1-flash:free",
+   "estrategia": "S2",
+   "candidata": "c059_S2",
+   "comparacao": {
+    "painel": 24,
+    "validos_cand": 9,
+    "validos_vig": 9,
+    "pares": 9,
+    "invalidos_cand": {
+     "cohere:command-a-03-2025": "sem resposta",
+     "cohere:command-r7b-arabic-02-2025": "sem resposta",
+     "cohere:command-r7b-12-2024": "sem resposta",
+     "cohere:command-a-reasoning-08-2025": "sem resposta"
+    },
+    "invalidos_vig": {
+     "cohere:command-a-03-2025": "sem resposta",
+     "cohere:command-r7b-arabic-02-2025": "sem resposta",
+     "cohere:command-r7b-12-2024": "sem resposta",
+     "cohere:command-a-reasoning-08-2025": "sem resposta"
+    },
+    "media_cand": 8.172,
+    "media_vig": 8.416,
+    "ganho_pareado": -0.243,
+    "mediana_ganho": 0.3,
+    "cand_melhor_em": 7,
+    "vig_melhor_em": 2,
+    "por_area": {
+     "A1": [
+      8.94,
+      8.52
+     ],
+     "A2": [
+      8.12,
+      7.8
+     ],
+     "A3": [
+      8.46,
+      8.2
+     ],
+     "A4": [
+      8.6,
+      8.23
+     ],
+     "A5": [
+      8.31,
+      8.22
+     ],
+     "A6": [
+      8.66,
+      8.03
+     ],
+     "A7": [
+      8.69,
+      8.11
+     ],
+     "A8": [
+      8.42,
+      8.23
+     ],
+     "A9": [
+      7.86,
+      8.04
+     ],
+     "A10": [
+      8.1,
+      8.32
+     ]
+    },
+    "min_cand": 1.5,
+    "min_vig": 3.0,
+    "vence": false,
+    "encerrada_sem_cota": true,
+    "ausentes": [
+     "gemini:gemini-3.5-flash-lite",
+     "cloudflare:@cf/daily-co/phonellm-mini-alpha-2",
+     "gemini:gemini-3.1-flash-lite-preview",
+     "cloudflare:@cf/qwen/qwen2.5-coder-32b-instruct",
+     "regolo:qwen3.5-122b",
+     "regolo:apertus-70b",
+     "cloudflare:@cf/qwen/qwen3.8-27b",
+     "inferaft:deepseek-v4.1-flash",
+     "regolo:qwen3.8-27b",
+     "gemini:gemini-3-flash-preview",
+     "regolo:deepseek-v4.1-flash"
+    ]
+   },
+   "rejeitadas_antes": [
+    {
+     "gerador": "zai:glm-4.7-flash",
+     "estrategia": "S2",
+     "problemas": [
+      "igual a vigente"
+     ]
+    }
+   ],
+   "resultado": "vigente mantida (pares insuficientes) (encerrada com os pares validos; pendentes sem cota)",
+   "fim": "26/12 14:39"
   }
  ],
  "ger_idx": 7,
- "est_idx": 1,
+ "est_idx": 2,
  "falhas_estrategia": {},
  "ger_falhas": {
   "groq:openai/gpt-oss-120b": "contexto pequeno: HTTP 413: {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-120b` in organization `[org]` service tier `on_demand` on tokens per minute",
@@ -2011,8 +2115,8 @@
  "inicio": "24/12 00:36",
  "github": {
   "job_aberto": "51970148402-1-1798299897",
-  "minutos_job_parcial": 112,
-  "minutos_usados": 1400,
+  "minutos_job_parcial": 117,
+  "minutos_usados": 1405,
   "teto_minutos": 1700.0,
   "minutos_fechados": 1288,
   "jobs": [
@@ -2045,27 +2149,5 @@
  "ultima_saida": {
   "motivo": "fim do tempo deste job",
   "quando": "26/12 09:40"
- },
- "em_curso": {
-  "ciclo": 59,
-  "dir": "ciclo/ciclo_059",
-  "fase": "comparando",
-  "vigente_antes": "v022_S5",
-  "inicio": "26/12 13:50",
-  "g": {
-   "gerador": "tokenharbor:deepseek-v4.1-flash:free",
-   "estrategia": "S2",
-   "estrategia_desc": "Estrutura mais curta e operacional: transforme instrucoes longas em regras de decisao diretas e passos executaveis, elimine repeticoes, e use o espaco ganho para detalhar A6 e A7. O texto final deve ser igual ou menor que o atual.",
-   "rejeitadas": [
-    {
-     "gerador": "zai:glm-4.7-flash",
-     "estrategia": "S2",
-     "problemas": [
-      "igual a vigente"
-     ]
-    }
-   ]
-  },
-  "comparacao_inicio": 1798304056.2093823
  }
 }
