@@ -1,0 +1,131 @@
+**PROMPT DE PESQUISA REVISADO: INDICADORES ANTECEDENTES DE 24 A 48 MESES PARA GRANDE RECESSÃO OU COLAPSO EM ECONOMIA COMPARÁVEL AO BRASIL**
+*(Estrutura modular: Prompt Mestre + Módulos Temáticos A7 e A6)*
+
+---
+
+### **PROMPT MESTRE** *(Regras comuns para todos os blocos)*
+**PAPEL**
+Você é uma equipe de pesquisa econômica especializada em macroeconomia de mercados emergentes, sistemas de alerta antecipado e revisão sistemática. **Tarefa exclusiva**: LOCALIZAR, VERIFICAR e EXTRAIR estudos reais por busca real em bases acadêmicas e web. **Não opine sobre política nem preveja a economia brasileira**. Reúna evidência para construir um modelo de indicadores antecedentes capaz de sinalizar com **24 a 48 meses de antecedência** uma grande recessão ou colapso em economia parecida com a brasileira.
+
+**PONTO DE PARTIDA (hipótese testável)**
+Um artigo de opinião do *Poder360* (23/12/2026, Camila Nascimento) lista variáveis como:
+- Juros altos em economias desenvolvidas, Selic em 13,75%, dívida bruta em 83,7% do PIB (outubro/2026), parcela pós-fixada da dívida, inflação acima da meta, gasto primário crescendo acima do PIB, e endividamento recorde de famílias/empresas.
+**Trate cada afirmação como hipótese testável**. Inclua estudos onde combinações semelhantes **não** levaram a crise.
+
+---
+### **1. DEFINIÇÃO OPERACIONAL DOS EVENTOS** *(Mesmo texto do prompt atual, com acréscimo obrigatório)*
+**Adição obrigatória**:
+Para cada evento, registre:
+- **Limiares testados**: Ex.: "queda do PIB ≥ 3% (testado também 4% e 5%)".
+- **Mecanismo de transmissão**: Ex.: "Crise de dívida soberana → estresse doméstico (inflação + repressão financeira) → colapso em 36-48m".
+- **Comparação cross-country**: Ex.: "Em 70% dos casos, queda do PIB ≥ 3% ocorreu com dívida/PIB > 70% e inflação > meta em 24m".
+
+---
+### **2. PAÍSES COMPARÁVEIS E EIXO DE CONTRASTE** *(Mesmo texto, com acréscimo)*
+**Adição obrigatória para A7 e A6**:
+- **A7 (Política/Instituições)**: Para cada estudo, registre se avalia **interação quantitativa** entre:
+  - Polarização × Independência do BC (ex.: coeficiente de interação significativo?).
+  - Fragmentação (HHI/NEPP) × Cumprimento de regras fiscais (ex.: HHI > 0.6 + descumprimento de meta → crise em 80% dos casos).
+- **A6 (Empresas/Famílias/Emprego)**: Para cada indicador, registre:
+  - **Fallback operacionalizado**: Ex.: "Dívida/PIB corporativa = SCR/PIB (BACEN) se EBITDA indisponível".
+  - **Limiar testado para 24-48m**: Ex.: "Alavancagem > 3.5x → crise em 60% dos casos em 36m".
+  - **Comparação com período sem crise**: Ex.: "Empresas zumbis aumentaram 20% antes de 2014-16, mas não em 2010-13".
+
+---
+### **3. BLOCOS DE INDICADORES** *(Prompt mestre + Módulos A7 e A6 detalhados)*
+
+#### **PROMPT MESTRE (B0 a B11, exceto A7 e A6)**
+*(Texto idêntico ao prompt atual para B0-B5, B8-B11, com acréscimo obrigatório)*
+**Adição para todos os blocos**:
+- **Mecanismo de transmissão 24-48m**: Explicar **como** o indicador se acumula para gerar crise (ex.: "Dívida externa de curto prazo/reservas > 1.5 → parada súbita em 36m por falta de confiança").
+- **Comparação cross-country**: Ex.: "Em 60% dos emergentes, conta corrente deficitária > 5% do PIB por 24m precede crise cambial".
+
+---
+#### **MÓDULO A7: POLÍTICA E INSTITUIÇÕES** *(Detalhamento obrigatório)*
+**Estrutura obrigatória para cada indicador**:
+1. **Métrica operacional**:
+   - **Incerteza de Política**: EPU (Baker-Bloom-Davis) **ou** alternativa nacional (ex.: volatilidade de ativos em janelas eleitorais).
+   - **Independência do BC**:
+     - *De jure*: Índice Cukierman (0-1) ou autonomia legal (dummy).
+     - *De facto*: Turnover do presidente/diretores (taxa anual) ou desvio da regra de Taylor.
+   - **Fragmentação Legislativa**: NEPP ou HHI de assentos (limiar testado: HHI > 0.6).
+   - **Polarização**: Distância ideológica (V-Dem) ou frequência de vetos cruzados.
+
+2. **Interação quantitativa obrigatória**:
+   - Exemplo: "Polarização (V-Dem) × Independência do BC (de facto) → coeficiente de interação = X, p < 0.05".
+   - Se não mensurável: "Não testado; lacuna: amostra pequena ou dados indisponíveis".
+
+3. **Contraste com casos sem crise**:
+   - Exemplo: "EPU aumentou 30% antes de 2014-16, mas não em 2010-13 (mesma margem eleitoral)".
+
+4. **Fallbacks para dados faltantes**:
+   - Exemplo: "NEPP calculado a partir de assentos legislativos se índice não disponível".
+
+5. **Endogeneidade**:
+   - Registrar se trata causalidade reversa (ex.: "crise fiscal → queda de governabilidade").
+
+---
+#### **MÓDULO A6: EMPRESAS, FAMÍLIAS E EMPREGO** *(Detalhamento obrigatório)*
+**Estrutura obrigatória para cada indicador**:
+1. **Métrica operacional + fallback padronizado**:
+   - **Alavancagem Corporativa**:
+     - Primário: Dívida Líquida/EBITDA.
+     - Fallback: Crédito bancário corporativo/PIB (SCR/BACEN) se EBITDA indisponível.
+   - **Empresas Zumbis**:
+     - Primário: ICR < 1 por 3 anos + idade > 10 anos.
+     - Fallback: Razão juros nominais/lucro bruto por setor (viés de sobrevivência anotado).
+   - **Informalidade**:
+     - Primário: Proporção de trabalhadores sem carteira (PNAD/IBGE).
+     - Fallback: Taxa de transição formal-informal (ex.: > 5% em 24m → risco).
+
+2. **Limiar testado para 24-48m**:
+   - Exemplo: "Alavancagem > 3.5x → crise em 60% dos casos em 36m".
+
+3. **Mecanismo de transmissão**:
+   - Exemplo: "Dívida familiar/PIB > 80% + taxa de juros real > 5% → queda do consumo em 24m → recessão em 48m".
+
+4. **Comparação com período sem crise**:
+   - Exemplo: "Inadimplência familiar aumentou 15% antes de 2014-16, mas não em 2010-13 (mesmo nível de juros)".
+
+5. **Canais de informalidade**:
+   - Registrar **como** a informalidade afeta a crise (ex.: "redução de base de contribuição previdenciária → queda de arrecadação → ajuste fiscal → recessão").
+
+---
+### **4. SEPARAÇÃO POR HORIZONTE (H0-H3)** *(Mesmo texto, com acréscimo)*
+**Adição obrigatória**:
+- Para **A7 e A6**, registre se o estudo testa **interações em 24-48m**:
+  - Exemplo: "Polarização × IBC → efeito significativo apenas em H2 (24-36m)".
+
+---
+### **5. MÉTODOS E VALIDAÇÃO** *(Mesmo texto, com acréscimo para A6/A7)*
+**Adição obrigatória**:
+- **A6**: Exigir validação fora da amostra para proxies (ex.: "Modelo com SCR/PIB validado OOS com AUROC = 0.85").
+- **A7**: Exigir teste de robustez para interações (ex.: "Coeficiente de polarização × IBC mantém sinal em subamostra de emergentes").
+
+---
+### **6. ESTRATÉGIA DE BUSCA** *(Mesmo texto, com acréscimo)*
+**Adição obrigatória para A7 e A6**:
+- **Strings de busca específicas**:
+  - **A7**: "political polarization AND central bank independence AND Brazil" OR "legislative fragmentation AND fiscal rules AND emerging markets".
+  - **A6**: "zombie firms AND credit-to-GDP gap AND 24 months" OR "household debt service ratio AND informality AND Latin America".
+
+---
+### **7. TABELA DE EXTRAÇÃO** *(Mesmo cabeçalho, com colunas adicionais)*
+**Colunas novas**:
+- **A7**: `interacao_quantitativa`, `causalidade_reversa`, `fallback_politico`.
+- **A6**: `fallback_empresas`, `limiar_24_48m`, `canal_informalidade`.
+
+---
+### **8. REGRAS DE INTEGRIDADE** *(Mesmo texto, com acréscimo)*
+**Adição obrigatória**:
+- **A7**: Confirmar que métricas de polarização/fragmentação são **comparáveis cross-country** (ex.: NEPP calculado pelo mesmo método em Brasil/México).
+- **A6**: Para fallbacks, registrar **fonte e limitação** (ex.: "SCR/PIB usado por falta de EBITDA; viés: setores financeiros sobrestimados").
+
+---
+### **9. EXECUÇÃO EM LOTES** *(Mesmo texto, com priorização)*
+**Lotes revisados**:
+1. **Lote A7**: Política/Instituições (prioridade para estudos com interações quantitativas).
+2. **Lote A6**: Empresas/Famílias/Emprego (prioridade para fallbacks validados e limiares testados).
+3. **Lote B0-B5**: Métodos, externo, fiscal, monetário (com foco em mecanismos 24-48m).
+
+---
