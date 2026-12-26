@@ -383,3 +383,14 @@
 25/12 19:00:27 ciclo 42: candidata rejeitada
 25/12 19:00:27 rodada de fundo v022_S5: 3 avaliadores pendentes disponiveis
 25/12 19:00:28 fim do job: fim do tempo deste job; minutos usados 966
+26/12 04:20:32 inicio/retomada; vigente v022_S5; pool 186; capazes 149; minutos usados 968; cotas esgotadas ['gemini']
+26/12 04:20:32 gerando candidata com groq:openai/gpt-oss-120b, estrategia S2
+26/12 04:20:32 gerador groq:openai/gpt-oss-120b falhou: contexto pequeno: HTTP 413: {"error":{"message":"Request too large for model `openai/gpt-oss-120b` in organization `[org]` service tier `on_demand` on tokens per minute
+26/12 04:20:32 gerando candidata com inferaft:deepseek-v4.1-flash, estrategia S2
+26/12 04:20:35 gerador inferaft:deepseek-v4.1-flash falhou: cota diaria esgotada: HTTP 429: {"error":{"message":"Free tier is busy. Try again shortly.","type":"rate_limit_error","code":"free_daily_busy"},"request_id":"9abf4ca4-0a91-
+26/12 04:20:35 gerando candidata com regolo:deepseek-v4.1-flash, estrategia S2
+26/12 04:22:29 candidata de regolo:deepseek-v4.1-flash rejeitada na validacao: ['truncada: falta o marcador final FIM_PROMPT>>>', 'truncada: nao termina com o fechamento esperado (consolidado ... lacunas)', 'perdeu secao obrigatoria: casos sem crise', 'perdeu secao obrigatoria: metodos e validacao', 'perdeu secao obrigatoria: meta e cotas', 'perdeu secao obrigatoria: deduplicacao', 'perdeu secao obrigatoria: execucao em lotes', 'perdeu secao obrigatoria: portugues', 'perdeu secao obrigatoria: ingles', 'perdeu secao obrigatoria: espanhol', 'perdeu horizonte H0', 'perdeu horizonte H1', 'perdeu horizonte H2', 'perdeu horizonte H3', 'longa demais (5333 palavras)']
+26/12 04:22:29 gerando candidata com vaaya:openai/gpt-oss-120b:free, estrategia S2
+26/12 04:23:54 candidata de vaaya:openai/gpt-oss-120b:free rejeitada na validacao: ['truncada: nao termina com o fechamento esperado (consolidado ... lacunas)', 'perdeu secao obrigatoria: portugues', 'perdeu secao obrigatoria: ingles', 'perdeu secao obrigatoria: espanhol', 'curta demais (1942 palavras contra 4573)', 'numeros novos (possivelmente inventados): 0.5, 0.6, 1.0, 1.5, 84']
+26/12 04:23:54 ciclo 43: candidata rejeitada
+26/12 04:23:54 rodada de fundo v022_S5: 67 avaliadores pendentes disponiveis

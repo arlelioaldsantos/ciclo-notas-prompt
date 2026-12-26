@@ -6,7 +6,7 @@
   "v021_S4": "versoes/prompt_v021_S4.txt",
   "v022_S5": "versoes/prompt_v022_S5.txt"
  },
- "ciclo": 42,
+ "ciclo": 43,
  "fase": "inicio",
  "estrategias_anteriores": [
   "rodada anterior: revisao manual v3",
@@ -55,7 +55,8 @@
   "ciclo 39: S6 por tokenharbor:deepseek-v4-flash:free",
   "ciclo 40: S7 por orcarouter:deepseek/deepseek-v4.1-flash-1214-free",
   "ciclo 41: S8 por orcarouter:deepseek/deepseek-v4.1-flash-1214-free",
-  "ciclo 42: S1 por mistral:ministral-14b-latest"
+  "ciclo 42: S1 por mistral:ministral-14b-latest",
+  "ciclo 43: S2 por vaaya:openai/gpt-oss-120b:free"
  ],
  "historico": [
   {
@@ -1527,10 +1528,25 @@
    "resultado": "candidata rejeitada na validação",
    "candidata": "rejeitada",
    "fim": "25/12 19:00"
+  },
+  {
+   "ciclo": 43,
+   "inicio": "26/12 04:20",
+   "vigente_antes": "v022_S5",
+   "dir": "ciclo/ciclo_043",
+   "gerador": "vaaya:openai/gpt-oss-120b:free",
+   "estrategia": "S2",
+   "problemas": [
+    "regolo:deepseek-v4.1-flash: truncada: falta o marcador final FIM_PROMPT>>>; truncada: nao termina com o fechamento esperado (consolidado ... lacunas); perdeu secao obrigatoria: casos sem crise; perdeu secao obrigatoria: metodos e validacao; perdeu secao obrigatoria: meta e cotas; perdeu secao obrigatoria: deduplicacao; perdeu secao obrigatoria: execucao em lotes; perdeu secao obrigatoria: portugues; perdeu secao obrigatoria: ingles; perdeu secao obrigatoria: espanhol; perdeu horizonte H0; perdeu horizonte H1; perdeu horizonte H2; perdeu horizonte H3; longa demais (5333 palavras)",
+    "vaaya:openai/gpt-oss-120b:free: truncada: nao termina com o fechamento esperado (consolidado ... lacunas); perdeu secao obrigatoria: portugues; perdeu secao obrigatoria: ingles; perdeu secao obrigatoria: espanhol; curta demais (1942 palavras contra 4573); numeros novos (possivelmente inventados): 0.5, 0.6, 1.0, 1.5, 84"
+   ],
+   "resultado": "candidata rejeitada na validação",
+   "candidata": "rejeitada",
+   "fim": "26/12 04:23"
   }
  ],
- "ger_idx": 0,
- "est_idx": 1,
+ "ger_idx": 10,
+ "est_idx": 2,
  "falhas_estrategia": {},
  "ger_falhas": {
   "groq:openai/gpt-oss-120b": "contexto pequeno: HTTP 413: {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-120b` in organization `[org]` service tier `on_demand` on tokens per minute",
@@ -1547,7 +1563,8 @@
   "gemini:gemini-3.5-flash": "HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE",
   "sealion:aisingapore/Qwen-SEA-LION-v5-397B-A17B-Plus-NVFP4": "watchdog 240s exceeded",
   "zai:glm-4.7-flash": "HTTP 429: {\"error\":{\"code\":\"1305\",\"message\":\"The service may be temporarily overloaded, please try again later\"}}",
-  "vaaya:openai/gpt-oss-120b:free": "cota diaria esgotada: HTTP 429: {\"error\":{\"type\":\"rate_limit_error\",\"code\":\"free_daily_limit\",\"message\":\"This request needs about 12,419 tokens plus room for the answer, an"
+  "vaaya:openai/gpt-oss-120b:free": "cota diaria esgotada: HTTP 429: {\"error\":{\"type\":\"rate_limit_error\",\"code\":\"free_daily_limit\",\"message\":\"This request needs about 12,419 tokens plus room for the answer, an",
+  "inferaft:deepseek-v4.1-flash": "cota diaria esgotada: HTTP 429: {\"error\":{\"message\":\"Free tier is busy. Try again shortly.\",\"type\":\"rate_limit_error\",\"code\":\"free_daily_busy\"},\"request_id\":\"9abf4ca4-0a91-"
  },
  "avaliacoes_completas": {
   "v2": "rodada1_v2",
@@ -1557,11 +1574,11 @@
  },
  "inicio": "24/12 00:36",
  "github": {
-  "job_aberto": "51815979715-1-1798216789",
-  "minutos_job_parcial": 322,
-  "minutos_usados": 966,
+  "job_aberto": "51914720458-1-1798269628",
+  "minutos_job_parcial": 7,
+  "minutos_usados": 973,
   "teto_minutos": 1700.0,
-  "minutos_fechados": 644,
+  "minutos_fechados": 966,
   "jobs": [
    {
     "job": "51576466028-1-1798112095",
@@ -1570,6 +1587,11 @@
    },
    {
     "job": "51749443390-1-1798184595",
+    "minutos": 322,
+    "fim": "interrompido"
+   },
+   {
+    "job": "51815979715-1-1798216789",
     "minutos": 322,
     "fim": "interrompido"
    }

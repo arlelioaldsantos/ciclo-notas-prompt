@@ -1,6 +1,6 @@
 # Relatório do ciclo de melhoria do prompt de coleta de estudos
 
-Atualizado em 25/12/2026 19:00 (horário de Brasília). Em andamento; o ciclo segue até a meta ou até o teto de minutos do GitHub.
+Atualizado em 26/12/2026 04:20 (horário de Brasília). Em andamento; o ciclo segue até a meta ou até o teto de minutos do GitHub.
 
 Meta pedida: nota mínima 9,5 e média 9,9 em cada área. A meta não é informada aos avaliadores.
 
@@ -247,4 +247,4 @@ Rodada de fundo da versão vigente (incorporada a este processo): em andamento; 
 
 Minutos do GitHub usados (acumulado, com preparo, arredondado para cima): 966 de 1700.
 
-Provedores com cota diária esgotada agora: aethercomputee, bazaarlink, cloudflare, gemini, inferaft, kiosapi, regolo, vaaya
+Provedores com cota diária esgotada agora: gemini

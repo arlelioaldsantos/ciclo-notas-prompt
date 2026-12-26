@@ -36,10 +36,58 @@
    "status": "erro",
    "erro": "HTTP 429: {\"error\":{\"message\":\"Usage window reached (21 requests / 10,417 tokens per 5 hours). Your next slot opens at 12:00 UTC; your account stays active and no action is needed.\",\"type\":\"rate_limit",
    "classe": "limite de taxa (429)"
+  },
+  {
+   "t": "26/12 04:24:12",
+   "texto": "{\"A1\": {\"nota\": 0.0, \"defeito\": \"A definição do evento e dos horizontes 24-48 meses é vaga, com múltiplas regras a testar (3%, 4%, 5%, 6-8 trimestres, 7-10%) e falta de clareza sobre qual limiar será adotado como padrão para identificar uma 'grande recessão' ou 'colapso'. A hierarquia de eventos é complexa e pode gerar confusão na classificação, especialmente com eventos sobrepostos. A falta de um horizonte temporal operacionalmente definido para os indicadores (ex.: defasagem de 24 meses a partir da data de referência do indicador) impede a aplicação consistente dos critérios.\"}, \"A2\": {\"nota\": 8.0, \"defeito\": \"O texto menciona ciclos (negócios, crédito, commodities, político-orçamentário) e sua sobreposição, mas não apresenta nenhum estudo que tenha mensurado essas interações de forma operacional (ex.: hiato crédito/PIB, termos de troca). A integração de ciclos é um requisito obrigatório, mas a ausência de exemplos concretos ou métricas de datação impede a avaliação adequada.\"}, \"A3\": {\"nota\": 7.5, \"defeito\": \"Embora mencione juros, dívida, inflação e expectativas, a relação entre esses elementos e o horizonte de 24 a 48 meses é pouco clara. A distinção entre estresse doméstico (dívida em moeda local) e crises de dívida externa é teórica, mas não há indicadores operacionais específicos para medir a sustentabilidade da dívida local em 2-4 anos. A falta de exemplos de como o juro nominal elevado afeta a dívida ao longo de 2-4 anos reduz a operacionalização.\"}, \"A4\": {\"nota\": 8.5, \"defeito\": \"A dívida bruta (83,7% do PIB) e a composição em títulos pós-fixados são citadas como hipótese, mas não há indicadores operacionais para medir a 'necessidade grossa de financiamento' ou o 'prêmio pago sobre títulos prefixados' ao longo de 24-48 meses. A distinção entre estresse doméstico e externo é mencionada, mas não há métricas claras para identificar o primeiro em diferentes contextos.\"}, \"A5\": {\"nota\": 7.0, \"defeito\": \"O texto menciona juros altos, guerras, energia cara e câmbio, mas não especifica indicadores mensuráveis para 'pressão cambial' (ex.: variação do câmbio, perda de reservas) com defasagem de 24-48 meses. A relação entre desvalorização e crises de balança de pagamentos é implícita, mas não há mecanismos claros de transmissão para o horizonte temporal exigido.\"}, \"A6\": {\"nota\": 6.5, \"defeito\": \"Embora mencione empresas zumbis, dívida familiar e emprego, não há indicadores operacionais específicos para 'alavancagem corporativa', 'cobertura de juros' ou 'serviço da dívida' com defasagem de 24-48 meses. A falta de métricas como 'razão dívida/PIB corporativa estimada' ou 'taxa de inadimplência de crédito familiar' impede a avaliação da vulnerabilidade microeconômica no longo prazo.\"}, \"A7\": {\"nota\": 7.0, \"defeito\": \"O texto menciona polarização, independência do BC e regras fiscais, mas não apresenta nenhum estudo que tenha medido a interação entre esses fatores (ex.: polarização × independência do BC) ou que tenha testado a causalidade reversa (ex.: crise fiscal → queda na governabilidade). A ausência de interações quantitativas reduz a robustez da análise.\"}, \"A8\": {\"nota\": 6.0, \"defeito\": \"O texto lista métodos (VAR, DFM, Cox, ML), mas não apresenta nenhum estudo que tenha validado esses métodos com validação fora da amostra (OOS), uso de vintages reais ou correção para sobreajuste. A exigência de validação robusta não é atendida, e a falta de métricas como AUROC ou Brier Score impede a avaliação da qualidade preditiva.\"}, \"A9\": {\"nota\": 5.0, \"defeito\": \"O protocolo de busca é detalhado, mas não há evidência de que tenha sido aplicado com sucesso para localizar 200+ estudos únicos. A ausência de uma lista acumulada de DOIs e títulos verificáveis, além da falta de registro de filtros aplicados (idioma, período, tipo de publicação), indica que a estratégia de busca ainda não foi testada na prática.\"}, \"A10\": {\"nota\": 5.5, \"defeito\": \"A integridade das fontes é comprometida pela falta de verificação de DOI/URL para cada estudo. A exigência de confirmar que o DOI corresponde ao título e ao veículo é crucial, mas o texto não inclui esse passo de validação. A clareza de execução é baixa, com muitas lacunas na operationalização dos indicadores e na separação entre metadados, resumo e texto completo.\"}}",
+   "status": "recebida"
   }
  ],
  "fundo": {
-  "dia": "2026-12-25",
-  "rodadas": 2
+  "dia": "2026-12-26",
+  "rodadas": 1
+ },
+ "valido": true,
+ "notas": {
+  "A1": {
+   "nota": 0.0,
+   "defeito": "A definição do evento e dos horizontes 24-48 meses é vaga, com múltiplas regras a testar (3%, 4%, 5%, 6-8 trimestres, 7-10%) e falta de clareza sobre qual limiar será adotado como padrão para identificar uma 'grande recessão' ou 'colapso'. A hierarquia de eventos é complexa e pode gerar confusão na classificação, especialmente com eventos sobrepostos. A falta de um horizonte temporal operacionalmente definido para os indicadores (ex.: defasagem de 24 meses a partir da data de referência do indicador) impede a aplicação consistente dos critérios."
+  },
+  "A2": {
+   "nota": 8.0,
+   "defeito": "O texto menciona ciclos (negócios, crédito, commodities, político-orçamentário) e sua sobreposição, mas não apresenta nenhum estudo que tenha mensurado essas interações de forma operacional (ex.: hiato crédito/PIB, termos de troca). A integração de ciclos é um requisito obrigatório, mas a ausência de exemplos concretos ou métricas de datação impede a avaliação adequada."
+  },
+  "A3": {
+   "nota": 7.5,
+   "defeito": "Embora mencione juros, dívida, inflação e expectativas, a relação entre esses elementos e o horizonte de 24 a 48 meses é pouco clara. A distinção entre estresse doméstico (dívida em moeda local) e crises de dívida externa é teórica, mas não há indicadores operacionais específicos para medir a sustentabilidade da dívida local em 2-4 anos. A falta de exemplos de como o juro nominal elevado afeta a dívida ao longo de 2-4 anos reduz a operacionalização."
+  },
+  "A4": {
+   "nota": 8.5,
+   "defeito": "A dívida bruta (83,7% do PIB) e a composição em títulos pós-fixados são citadas como hipótese, mas não há indicadores operacionais para medir a 'necessidade grossa de financiamento' ou o 'prêmio pago sobre títulos prefixados' ao longo de 24-48 meses. A distinção entre estresse doméstico e externo é mencionada, mas não há métricas claras para identificar o primeiro em diferentes contextos."
+  },
+  "A5": {
+   "nota": 7.0,
+   "defeito": "O texto menciona juros altos, guerras, energia cara e câmbio, mas não especifica indicadores mensuráveis para 'pressão cambial' (ex.: variação do câmbio, perda de reservas) com defasagem de 24-48 meses. A relação entre desvalorização e crises de balança de pagamentos é implícita, mas não há mecanismos claros de transmissão para o horizonte temporal exigido."
+  },
+  "A6": {
+   "nota": 6.5,
+   "defeito": "Embora mencione empresas zumbis, dívida familiar e emprego, não há indicadores operacionais específicos para 'alavancagem corporativa', 'cobertura de juros' ou 'serviço da dívida' com defasagem de 24-48 meses. A falta de métricas como 'razão dívida/PIB corporativa estimada' ou 'taxa de inadimplência de crédito familiar' impede a avaliação da vulnerabilidade microeconômica no longo prazo."
+  },
+  "A7": {
+   "nota": 7.0,
+   "defeito": "O texto menciona polarização, independência do BC e regras fiscais, mas não apresenta nenhum estudo que tenha medido a interação entre esses fatores (ex.: polarização × independência do BC) ou que tenha testado a causalidade reversa (ex.: crise fiscal → queda na governabilidade). A ausência de interações quantitativas reduz a robustez da análise."
+  },
+  "A8": {
+   "nota": 6.0,
+   "defeito": "O texto lista métodos (VAR, DFM, Cox, ML), mas não apresenta nenhum estudo que tenha validado esses métodos com validação fora da amostra (OOS), uso de vintages reais ou correção para sobreajuste. A exigência de validação robusta não é atendida, e a falta de métricas como AUROC ou Brier Score impede a avaliação da qualidade preditiva."
+  },
+  "A9": {
+   "nota": 5.0,
+   "defeito": "O protocolo de busca é detalhado, mas não há evidência de que tenha sido aplicado com sucesso para localizar 200+ estudos únicos. A ausência de uma lista acumulada de DOIs e títulos verificáveis, além da falta de registro de filtros aplicados (idioma, período, tipo de publicação), indica que a estratégia de busca ainda não foi testada na prática."
+  },
+  "A10": {
+   "nota": 5.5,
+   "defeito": "A integridade das fontes é comprometida pela falta de verificação de DOI/URL para cada estudo. A exigência de confirmar que o DOI corresponde ao título e ao veículo é crucial, mas o texto não inclui esse passo de validação. A clareza de execução é baixa, com muitas lacunas na operationalização dos indicadores e na separação entre metadados, resumo e texto completo."
+  }
  }
 }
