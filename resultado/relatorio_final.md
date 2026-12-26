@@ -1,6 +1,6 @@
 # Relatório do ciclo de melhoria do prompt de coleta de estudos
 
-Atualizado em 26/12/2026 05:13 (horário de Brasília). Em andamento; o ciclo segue até a meta ou até o teto de minutos do GitHub.
+Atualizado em 26/12/2026 05:38 (horário de Brasília). Em andamento; o ciclo segue até a meta ou até o teto de minutos do GitHub.
 
 Meta pedida: nota mínima 9,5 e média 9,9 em cada área. A meta não é informada aos avaliadores.
 
@@ -78,6 +78,7 @@ Regra de troca: ganho pareado médio por avaliador acima do ruído medido (0,17)
 | 43 | S2 | vaaya:openai/gpt-oss-120b:free | rejeitada | - | - | - | - | candidata rejeitada na validação |
 | 44 | S3 | mistral:ministral-14b-latest | rejeitada | - | - | - | - | candidata rejeitada na validação |
 | 45 | S4 | vaaya:deepseek/deepseek-v4.1-flash:free | rejeitada | - | - | - | - | candidata rejeitada na validação |
+| 46 | S5 | vaaya:openai/gpt-oss-120b:free | rejeitada | - | - | - | - | candidata rejeitada na validação |
 
 Candidatas rejeitadas na validação:
 
@@ -114,8 +115,9 @@ Candidatas rejeitadas na validação:
 - ciclo 43 (vaaya:openai/gpt-oss-120b:free, S2): regolo:deepseek-v4.1-flash: truncada: falta o marcador final FIM_PROMPT>>>; truncada: nao termina com o fechamento esperado (consolidado ... lacunas); perdeu secao obrigatoria: casos sem crise; perdeu secao obrigatoria: metodos e validacao; perdeu secao obrigatoria: meta e cotas; perdeu secao obrigatoria: deduplicacao; perdeu secao obrigatoria: execucao em lotes; perdeu secao obrigatoria: portugue
 - ciclo 44 (mistral:ministral-14b-latest, S3): regolo:gpt-oss-120b: truncada: nao termina com o fechamento esperado (consolidado ... lacunas); numeros novos (possivelmente inventados): 11.1, 11.2, 13, 14, 7.1, 7.2, 7.3, 7.4; nvidia:nvidia/nemotron-3.5-super-vl-120b-a12b: truncada: falta o marcador final FIM_PROMPT>>>; truncada: nao termina com o fechamento esperado (consolidado ... lacunas); perdeu secao obrigatoria: meta e cotas; perdeu secao
 - ciclo 45 (vaaya:deepseek/deepseek-v4.1-flash:free, S4): vaaya:deepseek/deepseek-v4.1-flash:free: truncada: falta o marcador final FIM_PROMPT>>>; truncada: nao termina com o fechamento esperado (consolidado ... lacunas); perdeu secao obrigatoria: meta e cotas; perdeu secao obrigatoria: deduplicacao; perdeu secao obrigatoria: tabela de extracao; perdeu secao obrigatoria: integridade; perdeu secao obrigatoria: execucao em lotes; perdeu secao obrigatoria: 
+- ciclo 46 (vaaya:openai/gpt-oss-120b:free, S5): zai:glm-4.7-flash: igual a vigente; tokenharbor:deepseek-v4.1-flash:free: truncada: nao termina com o fechamento esperado (consolidado ... lacunas); longa demais (5146 palavras); vaaya:openai/gpt-oss-120b:free: truncada: falta o marcador final FIM_PROMPT>>>; truncada: nao termina com o fechamento esperado (consolidado ... lacunas); numeros novos (possivelmente inventados): 100
 
-Estratégias já tentadas: ciclo 26: S1 por tokenharbor:deepseek-v4-flash:free; ciclo 27: S2 por vaaya:deepseek/deepseek-v4.1-flash:free; ciclo 28: S3 por cohere:command-a-03-2025; ciclo 29: S4 por vaaya:openai/gpt-oss-120b:free; ciclo 30: S5 por requesty:google/gemma-4-31b-it; ciclo 31: S6 por tokenharbor:deepseek-v4.1-flash:free; ciclo 32: S7 por vaaya:deepseek/deepseek-v4.1-flash:free; ciclo 33: S8 por orcarouter:z-ai/glm-5.3-flash-free; ciclo 34: S1 por tokenharbor:deepseek-v4-flash:free; ciclo 35: S2 por tokenharbor:deepseek-v4-flash:free; ciclo 36: S3 por orcarouter:deepseek/deepseek-v4.1-flash-1214-free; ciclo 37: S4 por zai:glm-4.7-flash; ciclo 38: S5 por orcarouter:deepseek/deepseek-v4.1-flash-1214-free; ciclo 39: S6 por tokenharbor:deepseek-v4-flash:free; ciclo 40: S7 por orcarouter:deepseek/deepseek-v4.1-flash-1214-free; ciclo 41: S8 por orcarouter:deepseek/deepseek-v4.1-flash-1214-free; ciclo 42: S1 por mistral:ministral-14b-latest; ciclo 43: S2 por vaaya:openai/gpt-oss-120b:free; ciclo 44: S3 por mistral:ministral-14b-latest; ciclo 45: S4 por vaaya:deepseek/deepseek-v4.1-flash:free
+Estratégias já tentadas: ciclo 27: S2 por vaaya:deepseek/deepseek-v4.1-flash:free; ciclo 28: S3 por cohere:command-a-03-2025; ciclo 29: S4 por vaaya:openai/gpt-oss-120b:free; ciclo 30: S5 por requesty:google/gemma-4-31b-it; ciclo 31: S6 por tokenharbor:deepseek-v4.1-flash:free; ciclo 32: S7 por vaaya:deepseek/deepseek-v4.1-flash:free; ciclo 33: S8 por orcarouter:z-ai/glm-5.3-flash-free; ciclo 34: S1 por tokenharbor:deepseek-v4-flash:free; ciclo 35: S2 por tokenharbor:deepseek-v4-flash:free; ciclo 36: S3 por orcarouter:deepseek/deepseek-v4.1-flash-1214-free; ciclo 37: S4 por zai:glm-4.7-flash; ciclo 38: S5 por orcarouter:deepseek/deepseek-v4.1-flash-1214-free; ciclo 39: S6 por tokenharbor:deepseek-v4-flash:free; ciclo 40: S7 por orcarouter:deepseek/deepseek-v4.1-flash-1214-free; ciclo 41: S8 por orcarouter:deepseek/deepseek-v4.1-flash-1214-free; ciclo 42: S1 por mistral:ministral-14b-latest; ciclo 43: S2 por vaaya:openai/gpt-oss-120b:free; ciclo 44: S3 por mistral:ministral-14b-latest; ciclo 45: S4 por vaaya:deepseek/deepseek-v4.1-flash:free; ciclo 46: S5 por vaaya:openai/gpt-oss-120b:free
 
 ## Participantes da vigente (98)
 
@@ -198,7 +200,7 @@ gemini:gemini-3.5-flash-lite, gemini:gemini-flash-lite-latest, gemini:gemini-3.8
 - unorouter:gpt-6:free: contexto pequeno
 - unorouter:gemini-3.1-flash-lite:free: limite de taxa (429)
 - unorouter:qwen3.8-27b:free: limite de taxa (429)
-- unorouter:gemini-flash-lite-latest:free: limite de taxa (429)
+- unorouter:gemini-flash-lite-latest:free: contexto pequeno
 - unorouter:gemini-3.6-flash:free: limite de taxa (429)
 - unorouter:gemini-3.5-flash-lite:free: limite de taxa (429)
 - llmkiwi:auto: outro erro
@@ -220,8 +222,8 @@ gemini:gemini-3.5-flash-lite, gemini:gemini-flash-lite-latest, gemini:gemini-3.8
 
 Modelos no pool atual: 186. Capazes de ler o prompt inteiro: 149. Incapazes: 37.
 
-Rodada de fundo da versão vigente (incorporada a este processo): em andamento; ultima fatia em 26/12 05:13.
+Rodada de fundo da versão vigente (incorporada a este processo): em andamento; ultima fatia em 26/12 05:38.
 
-Minutos do GitHub usados (acumulado, com preparo, arredondado para cima): 1020 de 1700.
+Minutos do GitHub usados (acumulado, com preparo, arredondado para cima): 1046 de 1700.
 
 Provedores com cota diária esgotada agora: aethercomputee, bazaarlink, gemini, inferaft
