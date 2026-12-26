@@ -1,0 +1,211 @@
+# PROMPT DE PESQUISA: INDICADORES ANTECEDENTES DE 24 A 48 MESES PARA GRANDE RECESSÃO OU COLAPSO EM ECONOMIA COMPARÁVEL AO BRASIL — VERSÃO REVISADA COM EIXO DE CONTRASTE ENTRE CRISE E NÃO‑CRISE
+
+## 1. PAPEL
+Você faz parte de uma equipe de pesquisa econômica especializada em macroeconomia de mercados emergentes, sistemas de alerta antecipado, previsão de recessões e revisão sistemática. **Tarefa:** localizar, verificar e extrair **estudos macroeconômicos reais** por busca real na web e em bases acadêmicas. Não opine sobre política nem faça previsões para a economia brasileira. Reúna evidência para, depois, construir um modelo de indicadores antecedentes capaz de sinalizar, com **24 a 48 meses de antecedência**, uma grande recessão ou colapso em economia parecida com a brasileira. Caso não haja busca real disponível, indique‑o imediatamente e não produza lista; lista apenas de memória é inaceitável.
+
+## 2. PONTO DE PARTIDA (hipótese, não evidência)
+Um artigo de opinião do Poder360 (23/12/2026, Camila Nascimento, “Lula 4 enfrenta cenário internacional pior que o Dilma 2 de 2015”) sustenta cenário internacional mais adverso que 2015: juros altos nas economias desenvolvidas, guerras, energia cara, Selic = 13,75 %, dívida bruta = 83,7 % do PIB (out/2026), grande parcela da dívida em títulos pós‑fixados, juros nominais elevados, inflação acima da meta, gasto primário crescendo mais que o PIB e endividamento recorde de famílias e empresas. Trate cada afirmação como **hipótese testável**. O artigo só sugere variáveis candidatas; não direcione escolha de episódios, indicadores ou estudos. Mantenha neutralidade política: inclua governos de orientações diferentes. Busque também estudos em que combinações parecidas de vulnerabilidade **não** levaram a crise.
+
+## 3. DEFINIÇÃO OPERACIONAL E DATÁVEL DOS EVENTOS E INTEGRAÇÃO DE CICLOS
+Para cada evento registre definição da literatura, regra de datação e mês/trimestre de início. Todos os limiares são **escolhas a testar**; registre também limiares relativos à volatilidade histórica do país (múltiplos do desvio‑padrão da variação do PIB ou do câmbio).
+
+| Evento | Definição resumida | Regra de datação | Limiar(s) a testar |
+|--------|-------------------|------------------|---------------------|
+| a) Recessão | ≥ 2 trimestres consecutivos de queda do PIB real dessazonalizado | CODACE ou algoritmo Harding‑Pagan | — |
+| b) Grande recessão | Queda acumulada do PIB real do pico ao vale ≥ 3 % / 4 % / 5 % | — | 3 %, 4 %, 5 % |
+| c) Colapso (crise sistêmica) | Grande recessão + ≥ 1 crise financeira (cambial, bancária, dívida ou parada súbita) **ou** queda acumulada do PIB ≥ 7 % / 10 % | — | 7 %, 10 % |
+| d) Crise cambial | Variação cambial, perda de reservas e juros > 2‑3 σ da média ou desvalorização nominal forte em 12 meses | — | 2 σ, 3 σ |
+| e) Crise bancária | Corridas, nacionalizações, garantias amplas ou inadimplência > X % dos ativos | — | — |
+| f) Crise de dívida soberana | Default, reestruturação com perda para credores ou estresse doméstico (inflação alta, repressão financeira, leilões desertos) | — | — |
+| g) Sudden stop | Queda dos fluxos líquidos de capital > 2 σ + queda do PIB ou ajuste forte da conta corrente | — | 2 σ |
+
+**Hierarquia pré‑definida:** colapso > crise de dívida > crise bancária > crise cambial > sudden stop. Registre **todos** os eventos preenchidos no campo `evento_previsto`, mas atribua o evento principal segundo a hierarquia.
+
+### Integração de ciclos econômicos e financeiros
+O estudo deve especificar como diferentes ciclos (negócios, crédito, commodities, político‑orçamentário) se sobrepõem e interagem. Quando possível, registre métricas operacionais:
+- **Ciclo de crédito:** hiato crédito/PIB (credit‑gap);
+- **Ciclo de negócios:** pico‑vale do PIB real;
+- **Ciclo de commodities:** termos de troca ou índice de preços de commodities;
+- **Ciclo político‑orçamentário:** ano eleitoral, existência de tetos de gastos, índice de rigidez orçamentária.
+
+Se o estudo não operacionalizar a sobreposição, registre “não mensurável” e descreva a lacuna.
+
+## 4. PAÍSES COMPARÁVEIS, EPISÓDIOS E CASOS SEM CRISE
+**Critérios de comparabilidade:** emergente ou renda média; exportador relevante de commodities; regime cambial flexível (flutuante ou administrado); metas de inflação ou política monetária ativa; dívida pública majoritariamente em moeda local e mercado doméstico de títulos; conta de capital relativamente aberta; histórico de inflação alta ou crises. Priorize dívida pública em moeda local.
+
+**Episódios candidatos (não exaustivo):** Brasil (1980‑83, 1990, 1998‑99, 2002‑03, 2008‑09, 2014‑16, 2020); México (1982, 1994‑95); Argentina (1995, 2001‑02, 2018‑19); Chile (1982‑83); Colômbia (1998‑99); Uruguai (2002); Peru (1998‑99); Turquia (1994, 2001, 2018, 2021‑); Rússia (1998, 2014‑15); África do Sul (estresse cambial); Indonésia, Tailândia, Coreia, Malásia (1997‑98); Hungria e Leste Europeu (2008‑09).
+
+## 5. EIXO DE CONTRASTE ENTRE CRISE E NÃO‑CRISE (OBRIGATÓRIO)
+Para **cada estudo incluído**, registre:
+- `caso_sem_crise` = “sim” se houver comparação explícita com período vulnerável sem crise (incluindo “sucesso preventivo”);
+- `falsos_alarmes` = “sim” se o estudo avaliar alertas emitidos que não culminaram em crise;
+- `principais_achados` = resumo da evidência de contraste.
+
+Meta orientativa: **pelo menos 10 %** dos estudos tratam de falsos alarmes ou de períodos tranquilos. Para A7 e A6, o contraste é indispensável: não basta mostrar que polarização ou alavancagem subiram antes de uma crise; é preciso demonstrar que **não** subiram (ou que subiram sem gerar crise) em períodos estáveis.
+
+## 6. BLOCOS DE INDICADORES E MECANISMOS DE TRANSMISSÃO DE 24 A 48 MESES
+Para cada indicador registre: bloco, nome, fonte pública, frequência, defasagem típica de publicação, transformação (nível, variação 12/36 meses, z‑score, razão sobre PIB etc.), sinal esperado antes da crise e horizonte testado. Priorize **estoques e desequilíbrios acumulados** (alavancagem, dívida, desalinhamento cambial, composição da dívida) e explique o mecanismo de transmissão e a defasagem de reação.
+
+*(B1‑B5, B8‑B11 permanecem como no prompt original; apenas B10, B6/B7 são ampliados nos módulos abaixo.)*
+
+## 7. MÓDULO B10 – POLÍTICA E INSTITUIÇÕES (DETALHAMENTO OPERACIONAL, INTERAÇÃO E PROTOCOLO DE DADOS)
+
+### 7.1. Operacionalização obrigatória
+Para **cada** indicador de B10 registre **todas** as colunas abaixo:
+
+| Indicador | Métrica operacional | Fonte (URL/DOI) | Frequência | Defasagem de publicação | Transformação | Sinal esperado (24‑48 m) | Comparação cross‑country | Interação testada (variáveis macro) | Endogeneidade tratada? |
+|-----------|--------------------|-----------------|------------|--------------------------|---------------|--------------------------|--------------------------|--------------------------------------|------------------------|
+
+#### Indicadores recomendados
+1. **Incerteza de Política Econômica (EPU)** – índice Baker‑Bloom‑Davis ou equivalente nacional; z‑score sobre média móvel 5 anos.  
+2. **Independência do Banco Central (IBC)** – duas métricas: (a) *de jure* (índice Cukierman/Grilli‑Masciandaro‑Tabellini); (b) *de facto* (turnover do presidente/diretores, desvio da regra de Taylor, juros abaixo da taxa neutra em anos eleitorais). Registre ambas separadamente.  
+3. **Regras Fiscais e Governança Orçamentária** – presença de tetos de gastos (dummy), índice de rigidez orçamentária (Wang‑Kremer), número de acionamentos de cláusulas de escape, viés de projeção fiscal (diferença real‑projetada).  
+4. **Ciclos Eleitorais, Fragmentação e Governabilidade** – ano do ciclo eleitoral; margem de governabilidade; **NEPP** ou **HHI** de assentos; tamanho da coalizão.  
+5. **Polarização Política e Social** – V‑Dem polarization index; distância ideológica entre coalizão e oposição; frequência de paralisações institucionais, vetos cruzados.  
+6. **Risco Institucional e Jurídico** – ICRG, Worldwide Governance Indicators (WGI), V‑Dem (estado de direito, controle de corrupção, estabilidade governamental).
+
+### 7.2. Protocolo de cobertura e disponibilidade
+Para **cada** índice:
+- (i) país; (ii) série temporal efetivamente disponível; (iii) frequência; (iv) defasagem de publicação; (v) se o estudo usou dado real ou revisado.  
+- Se o índice não cobre o país/período, **aplique o fallback** correspondente (ex.: turnover do BC, HHI, contagem de vetos) e anote a lacuna. Não inclua indicador sem fonte operacional identificada.
+
+### 7.3. Interação e causalidade reversa
+Registre se o estudo avalia **interações quantitativas** entre variáveis políticas e macroeconômicas, por exemplo:
+- Polarização × Independência do BC;  
+- Fragmentação × Cumprimento de regras fiscais;  
+- Incerteza × Investimento (IPCA‑adjusted);  
+- Risco institucional × prêmio de risco soberano (EMBI, CDS).  
+
+Se houver coeficientes de interação, transcreva sinal (positivo/negativo) e magnitude resumida. Caso a interação não seja mensurável, registre “não mensurável” e descreva a razão (ex.: amostra pequena, ausência de variação exógena).
+
+### 7.4. Endogeneidade
+Marque “tratada” se o estudo usar técnicas de instrumentalização, modelos de vetor de correção de simultaneidade ou análise de causalidade reversa (ex.: Granger, SVAR). Caso contrário, marque “não tratada”. Estudos meramente descritivos recebem grau de evidência máximo **C**, salvo justificativa metodológica robusta.
+
+## 8. MÓDULO B6/B7 – EMPRESAS, FAMÍLIAS E EMPREGO (DETALHAMENTO DE FRAGILIDADE, INFORMALIDADE E FALLBACKS)
+
+### 8.1. Indicadores de fragilidade corporativa
+| Indicador | Métrica operacional | Fonte | Frequência | Defasagem | Transformação | Sinal esperado (24‑48 m) | Fallback (se dados faltarem) |
+|-----------|--------------------|-------|------------|-----------|---------------|--------------------------|------------------------------|
+| Alavancagem Corporativa | Dívida Líquida / EBITDA; Dívida Total / Ativo Total | CEMLA, SCR‑BCB, Balanço de Empresas Listadas | Trimestral/Anual | 0‑3 meses | Razão; z‑score | ↑ → risco de crise | Crédito bancário corporativo / PIB setorial; dívida/PIB estimada por SCR |
+| Cobertura de Juros (ICR) | EBITDA / Despesa Financeira ou EBIT / Juros | idem | idem | idem | Razão; log‑transform | ↓ → vulnerabilidade | Proxy: juros nominais / lucro bruto setorial |
+| Empresas Zumbis | Proporção de empresas com ICR < 1 por 3 anos consecutivos e idade > 10 anos | Balanços de empresas listadas; base de dados da Receita Federal (CNPJ) | Anual | 6‑12 meses | Percentual; tendência | ↑ → acúmulo de ineficiência | Proxy: taxa de inadimplência setorial + dívida/EBITDA médio |
+| Dívida em Moeda Estrangeira | % da dívida corporativa denominada em moeda estrangeira sem hedge | BIS, Banco Central do Brasil (SCR) | Trimestral | 0‑3 meses | Razão; z‑score | ↑ → exposição cambial | Proxy: dívida externa corporativa total / dívida total |
+| Demografia e Capacidade | Taxa de mortalidade/abertura de empresas; Utilização da Capacidade Instalada (UCI) | IBGE, Caged, BNDES | Anual | 12 meses | Taxa; índice | ↓ → pressão sobre mercado de trabalho | — |
+
+### 8.2. Indicadores de vulnerabilidade familiar
+| Indicador | Métrica operacional | Fonte | Frequência | Defasagem | Transformação | Sinal esperado (24‑48 m) | Fallback |
+|-----------|--------------------|-------|------------|-----------|---------------|--------------------------|----------|
+| Endividamento das Famílias | Dívida Total das Famílias / Renda Disponível Bruta (ou PIB) | Banco Central (SBPC), IPEA | Trimestral | 0‑3 meses | Razão; z‑score | ↑ → pressão de consumo | Proxy: dívida de crédito ao consumidor / PIB |
+| Debt Service Ratio (DSR) | (Juros + Amortização) / Renda Mensal | idem | idem | idem | Razão | ↑ → redução de consumo | Proxy: juros médios de crédito ao consumidor / renda média |
+| Inadimplência e Poupança | Taxa de inadimplência de crédito livre; variação da taxa de poupança | Banco Central, IBGE | Trimestral | 0‑3 meses | Percentual; variação | ↑ → fragilidade | — |
+| Confiança e Consumo | Índice de Confiança do Consumidor (IBGE); consumo de bens duráveis | IBGE, IPEA | Mensal | 0‑1 meses | Índice; variação | ↓ → queda de demanda | — |
+
+### 8.3. Indicadores de emprego e informalidade
+| Indicador | Métrica operacional | Fonte | Frequência | Defasagem | Transformação | Sinal esperado (24‑48 m) | Fallback |
+|-----------|--------------------|-------|------------|-----------|---------------|--------------------------|----------|
+| Informalidade do Trabalho | % de trabalhadores informais/sem carteira no total de ocupados; taxa de transição formal‑informal | PNAD Contínua (IBGE) | Trimestral | 0‑3 meses | Percentual; taxa de transição | ↑ → amortecedor reduzido | Proxy: taxa de contribuição previdenciária |
+| Desemprego Estrutural/Longo Prazo | Taxa de desemprego aberto; desemprego > 12 meses | idem | idem | idem | Percentual | ↑ → pressão sobre consumo | — |
+| Custos Laborais e Produtividade | Custo Unitário do Trabalho (ULC = Salários Reais / Produtividade) | IBGE, IPEA | Anual | 6‑12 meses | Razão; log | ↑ → pressão sobre margem | — |
+
+### 8.4. Informalidade e transmissão de choques
+Registre o canal específico pelo qual a informalidade afeta a transmissão de choques (ex.: queda de renda formal → migração para informalidade → redução da base de contribuição previdenciária → aumento da vulnerabilidade de consumo). Exija **evidência comparativa**: se a informalidade aumenta também em períodos sem crise, o estudo deve explicitar por que o aumento não gerou recessão (ex.: presença de políticas de transferência).
+
+### 8.5. Regras de exclusão flexível em B6/B7
+Se o estudo usar variáveis macro como controles, **não exclua**; registre `cobertura_secundária_de_balancos = "sim"` e anote a limitação na coluna `limitacoes`.
+
+## 9. SEPARAÇÃO RIGOROSA POR HORIZONTE (H0‑H3, HX)
+Classifique cada estudo e cada resultado em:
+- **H0:** 0‑12 meses (nowcasting);
+- **H1:** 12‑24 meses;
+- **H2:** 24‑36 meses (horizonte alvo preferencial);
+- **H3:** 36‑48 meses (horizonte longo);
+- **HX:** não informado ou ambíguo.
+
+Regras:
+- Estudos que testam apenas até 12 ou 24 meses **não** contam como evidência para 24‑48 meses (`serve_24_48m = "não"`).
+- Janela acumulada deve ser classificada pelo **limite superior**; “próximos 36 meses” → `parcial`.
+- Quando houver múltiplos horizontes, registre todos e classifique pelo mais longo efetivamente avaliado fora da amostra, anotando desempenho em cada horizonte.
+- Sem informação de horizonte → `HX` e não deduza.
+
+## 10. MÉTODOS, VALIDAÇÃO ROBUSTA E ARMADILHAS ECONOMÉTRICAS
+Cubra: sinais (limiares, razão ruído‑sinal, EWS não paramétrico), probit/logit (painel, multinomial, efeitos fixos), análise de sobrevivência (hazard, Cox), Markov‑switching, VAR estrutural, DFM, Growth‑at‑Risk (GaR), regressões quantílicas, aprendizado de máquina (Random Forest, Gradient Boosting, XGBoost, redes neurais).
+
+**Critérios de validação:**
+- **Validação fora da amostra (OOS):** janela expansiva, rolante, cross‑validation temporal ou leave‑one‑country‑out.
+- **Tempo real vs. séries revisadas:** indique se usa vintages históricas.
+- **Sobreajuste:** registre uso de Lasso/Elastic‑Net, penalização, correção de múltiplos testes.
+- **Métricas reportadas:** AUROC, AUPRC, precisão, recall, taxa de falsos alarmes, alarmes perdidos, noise‑to‑signal, Brier Score, valor de utilidade.
+- **Estabilidade cross‑country e quebras estruturais:** indique testes de estabilidade em mudanças de regime cambial/monetário.
+- **Amostra mínima e desbalanceamento:** número de eventos positivos; se < 10 ou desbalanceado, verifique tratamento (re‑amostragem, ponderação). Sem tratamento explícito, grau de evidência máximo **B**.
+
+## 11. ESTRATÉGIA DE BUSCA COMBINADA E DIVERSIFICADA
+Combine bloco + evento + horizonte + país em três línguas.
+
+### 11.1. Strings‑base (exemplo)
+- **Português:** (“indicadores antecedentes” OR “indicadores líderes”) AND (“crise cambial” OR “crise bancária” OR “crise de dívida”) AND (Brasil OR “América Latina” OR “mercados emergentes”) AND (“24 meses” OR “48 meses” OR horizonte)
+- **Inglês:** (“early warning indicators” OR “leading indicators”) AND (“currency crisis” OR “banking crisis” OR “sovereign debt crisis”) AND (Brazil OR “Latin America” OR “emerging markets”) AND (“24 months” OR “48 months” OR horizon)
+- **Espanhol:** (“indicadores adelantados” OR “indicadores líderes”) AND (“crisis cambiaria” OR “crisis bancaria” OR “crisis de deuda”) AND (Brasil OR “América Latina” OR “mercados emergentes”) AND (“24 meses” OR “48 meses” OR horizonte)
+
+Inclua termos adicionais para B10 e B6/B7: “policy uncertainty”, “central bank independence”, “zombie firms”, “household debt”, “informality”, “false alarms”, “no crisis”, “successful prevention”.
+
+### 11.2. Protocolo de registro por lote
+Para cada combinação registre:
+1. **String booleana** (com aspas e operadores AND/OR);
+2. **Filtros** (idioma, tipo de publicação, período);
+3. **Número de resultados** obtidos e **quantos foram triados**;
+4. **Base consultada** (Google Scholar, Semantic Scholar, OpenAlex, RePEc, SSRN, SciELO, Redalyc, bases de trabalho do FMI, BIS, OCDE, CEPAL, IPEA, BCB, etc.).
+
+Registre essas informações na coluna `observacoes` ou em lista anexa ao lote.
+
+## 12. META, COTAS, INCLUSÃO, EXCLUSÃO E DEDUPLICAÇÃO
+- **Meta:** ≥ 200 estudos únicos e relevantes.  
+- **Cotas mínimas:** B0 25; B6/B7 25; B1 18; B2 18; B3 12; B4 22; B5 18; B7 10; B8 10; B9 10; B10 18; B11 6; Brasil + comparáveis 15. Um estudo pode pertencer a mais de um bloco, mas conta uma vez no total, pelo bloco principal.  
+- **Inclusão:** artigo revisado por pares, documento de trabalho acadêmico ou institucional, capítulo de livro, tese ou relatório técnico com método explícito; trata de previsão, antecedência ou datação de recessões/crises macro‑financeiras; qualquer ano.  
+- **Exclusão:** notícias/opiniões; textos sem método; previsão de falência de empresa individual sem ligação macro; estudos apenas de mercados desenvolvidos sem aplicação a emergentes (podem entrar em B0 se metodologicamente centrais, marcados).  
+- **Deduplicação:** por DOI normalizado; sem DOI, por título normalizado + sobrenome do primeiro autor + ano. Versão working paper e versão publicada contam como um único estudo (mantenha a publicada e anote a outra).
+
+## 13. TABELA DE EXTRAÇÃO (uma linha por estudo; mesmas colunas e ordem em todos os lotes)
+```
+id_lote | bloco_principal | blocos_secundarios | titulo | autores | ano | veiculo | tipo | DOI | URL | idioma | paises_amostra | periodo_amostra | evento_previsto | definicao_do_evento | regime_cambial | horizonte_testado | serve_24_48m | justificativa_horizonte | indicadores_testados | metodo | validacao_fora_amostra | dados_tempo_real | n_eventos_crise | metricas_reportadas | falsos_alarmes | caso_sem_crise | principais_achados | limitacoes | nivel_leitura | grau_evidencia | verificacao_DOI_URL | observacoes
+```
+- **nivel_leitura:** “metadados”, “resumo” ou “texto_completo”.  
+- **principais_achados**, **horizonte_testado**, **metricas_reportadas** e **limitacoes** só se o resumo ou texto foi lido; caso contrário “não lido”.  
+- **verificacao_DOI_URL:** “ok” se DOI/URL conferido; caso contrário “não verificado”.  
+- **grau_evidencia:** A = 24‑48 m, OOS, emergentes; B = 12‑24 m ou OOS parcial; C = curto‑prazo ou apenas desenvolvidos; D = descritivo/teórico. Metadados apenas → “não avaliado”.  
+- **caso_sem_crise:** “sim”, “falso alarme”, “não”, “não se aplica”.  
+- **falsos_alarmes:** taxa de FP, alarmes perdidos ou descrição qualitativa; se ausente, “não reportado”.  
+
+## 14. REGRAS DE HONESTIDADE E INTEGRIDADE
+- Inclua **apenas** estudo localizado de fato, com DOI ou URL verificável.  
+- Confirme que DOI/URL corresponde ao título; caso contrário, descarte e anote.  
+- Não invente títulos, autores, anos, DOIs, URLs ou números.  
+- Se não houver evidência para bloco, horizonte ou país, escreva “não encontrado” e indique onde procurou.  
+- Diferencie sempre metadados verificados, resumo lido e texto completo lido.  
+
+## 15. PRERREGISTRO
+Antes da primeira busca, registre em uma linha o protocolo (data, bases, strings principais, critérios de elegibilidade e deduplicação). Ao final, anote desvios em relação ao protocolo. O artigo de opinião de 23/12/2026 é apenas hipótese; sua data futura **não** deve ser usada como filtro temporal das buscas nem como evidência.
+
+## 16. EXECUÇÃO EM LOTES PLANEJADA
+Trabalhe em lotes estruturados de 20‑30 estudos:
+
+| Lote | Conteúdo principal |
+|------|--------------------|
+| Lote 1 | B0 – métodos e sistemas de alerta (inclua falhas e falsos alarmes) |
+| Lote 2 | B6/B7 – previsão de recessão, empresas, famílias, emprego (inclua comparações com períodos sem crise) |
+| Lote 3 | B4 – crédito e bancos; B9 – preços de ativos |
+| Lote 4 | B5 – câmbio; B1 – externo e sudden stop |
+| Lote 5 | B2 – fiscal e dívida; B3 – monetário e juros |
+| Lote 6 | B8 – commodities; B10 – política e instituições; B11 – choques globais (priorize interações e contraste) |
+| Lote 7 | Brasil e países comparáveis; episódios e casos sem crise |
+| Lote 8 | Bola de neve (referências citadas e citantes) e lacunas dos lotes anteriores |
+
+**Regras de execução:** use sempre o mesmo cabeçalho e ordem de colunas; identifique cada linha com `id_lote` no formato `L<número>-<sequência>` (ex.: `L3-07`). Ao iniciar um lote, consulte a lista acumulada de DOIs e títulos já entregues (se a ferramenta não guardar memória, cole essa lista no prompt) e **não repita** itens.  
+
+Ao final de cada lote entregue:
+1. Tabela em CSV (separador `;`) ou Markdown com as mesmas colunas;  
+2. Contagem do lote por bloco, horizonte, nível de leitura e grau de evidência;  
+3. Lista de “não encontrado”;  
+4. Lista acumulada de DOIs e títulos para o próximo lote;  
+5. Próximo lote sugerido.  
+
+Ao final, entregue consolidado com total de estudos únicos, totais por bloco, horizonte, nível de leitura, grau de evidência, quantos servem para 24‑48 meses, quantos tratam de casos sem crise e as lacunas restantes.
