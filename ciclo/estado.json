@@ -59,7 +59,8 @@
   "ciclo 43: S2 por vaaya:openai/gpt-oss-120b:free",
   "ciclo 44: S3 por mistral:ministral-14b-latest",
   "ciclo 45: S4 por vaaya:deepseek/deepseek-v4.1-flash:free",
-  "ciclo 46: S5 por vaaya:openai/gpt-oss-120b:free"
+  "ciclo 46: S5 por vaaya:openai/gpt-oss-120b:free",
+  "ciclo 47: S6 por requesty:google/gemma-4-31b-it"
  ],
  "historico": [
   {
@@ -1593,79 +1594,98 @@
    "resultado": "candidata rejeitada na validação",
    "candidata": "rejeitada",
    "fim": "26/12 05:28"
-  }
- ],
- "ger_idx": 21,
- "est_idx": 5,
- "falhas_estrategia": {},
- "ger_falhas": {
-  "groq:openai/gpt-oss-120b": "contexto pequeno: HTTP 413: {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-120b` in organization `[org]` service tier `on_demand` on tokens per minute",
-  "groq:qwen/qwen3.8-27b": "contexto pequeno: HTTP 413: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `[org]` service tier `on_demand` on input tokens per min",
-  "regolo:deepseek-v4.1-flash": "cota diaria esgotada: HTTP 402: {\"error\":{\"message\":\"Daily token limit reached. Your access resets automatically tomorrow - upgrade your plan to raise the limit.\",\"type\":\"d",
-  "regolo:gpt-oss-120b": "cota diaria esgotada: HTTP 402: {\"error\":{\"message\":\"Daily token limit reached. Your access resets automatically tomorrow - upgrade your plan to raise the limit.\",\"type\":\"d",
-  "gemini:gemini-4-hydrogen": "HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE",
-  "cohere:command-a-plus-05-2026": "HTTP 429: {\"error\":{\"message\":\"You are using a Trial key, which is limited to 1000 API calls / month. You can continue to use the Trial key for free or upgrade to a Production key with higher rate lim",
-  "gemini:gemini-3.8-flash": "watchdog 240s exceeded",
-  "nvidia:z-ai/glm-5.3-flash": "watchdog 240s exceeded",
-  "cohere:command-a-03-2025": "HTTP 429: {\"error\":{\"message\":\"You are using a Trial key, which is limited to 1000 API calls / month. You can continue to use the Trial key for free or upgrade to a Production key with higher rate lim",
-  "nvidia:nvidia/nemotron-3.5-super-vl-120b-a12b": "watchdog 240s exceeded",
-  "cohere:command-a-reasoning-08-2025": "HTTP 429: {\"error\":{\"message\":\"You are using a Trial key, which is limited to 1000 API calls / month. You can continue to use the Trial key for free or upgrade to a Production key with higher rate lim",
-  "gemini:gemini-3.5-flash": "HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE",
-  "sealion:aisingapore/Qwen-SEA-LION-v5-397B-A17B-Plus-NVFP4": "watchdog 240s exceeded",
-  "zai:glm-4.7-flash": "HTTP 429: {\"error\":{\"code\":\"1305\",\"message\":\"The service may be temporarily overloaded, please try again later\"}}",
-  "vaaya:openai/gpt-oss-120b:free": "cota diaria esgotada: HTTP 429: {\"error\":{\"type\":\"rate_limit_error\",\"code\":\"free_daily_limit\",\"message\":\"This request needs about 12,419 tokens plus room for the answer, an",
-  "inferaft:deepseek-v4.1-flash": "cota diaria esgotada: HTTP 429: {\"error\":{\"message\":\"Free tier is busy. Try again shortly.\",\"type\":\"rate_limit_error\",\"code\":\"free_daily_busy\"},\"request_id\":\"9abf4ca4-0a91-"
- },
- "avaliacoes_completas": {
-  "v2": "rodada1_v2",
-  "v019_S2": "completa_v019_S2",
-  "v021_S4": "completa_v021_S4",
-  "v022_S5": "completa_v022_S5"
- },
- "inicio": "24/12 00:36",
- "github": {
-  "job_aberto": "51914720458-1-1798269628",
-  "minutos_job_parcial": 127,
-  "minutos_usados": 1093,
-  "teto_minutos": 1700.0,
-  "minutos_fechados": 966,
-  "jobs": [
-   {
-    "job": "51576466028-1-1798112095",
-    "minutos": 322,
-    "fim": "interrompido"
-   },
-   {
-    "job": "51749443390-1-1798184595",
-    "minutos": 322,
-    "fim": "interrompido"
-   },
-   {
-    "job": "51815979715-1-1798216789",
-    "minutos": 322,
-    "fim": "interrompido"
-   }
-  ]
- },
- "fundo": {
-  "situacao": "em andamento; ultima fatia em 26/12 05:38",
-  "ultimo_dia": "2026-12-26"
- },
- "ultima_saida": {
-  "motivo": "fim do tempo deste job",
-  "quando": "25/12 19:00"
- },
- "em_curso": {
-  "ciclo": 47,
-  "dir": "ciclo/ciclo_047",
-  "fase": "comparando",
-  "vigente_antes": "v022_S5",
-  "inicio": "26/12 05:38",
-  "g": {
+  },
+  {
+   "ciclo": 47,
+   "inicio": "26/12 05:38",
+   "vigente_antes": "v022_S5",
+   "dir": "ciclo/ciclo_047",
    "gerador": "requesty:google/gemma-4-31b-it",
    "estrategia": "S6",
-   "estrategia_desc": "Comparabilidade e regimes: detalhe como regimes cambiais, fiscais e institucionais diferentes mudam os antecedentes, e peca estudos que testem se indicadores de A6 e A7 funcionam em economias comparaveis ao Brasil.",
-   "rejeitadas": [
+   "candidata": "c047_S6",
+   "comparacao": {
+    "painel": 24,
+    "validos_cand": 14,
+    "validos_vig": 14,
+    "pares": 14,
+    "invalidos_cand": {
+     "cohere:command-a-03-2025": "sem resposta",
+     "cohere:command-r7b-arabic-02-2025": "sem resposta",
+     "cohere:command-r7b-12-2024": "sem resposta",
+     "regolo:qwen3.8-27b": "sem resposta",
+     "cohere:command-a-reasoning-08-2025": "sem resposta",
+     "regolo:deepseek-v4.1-flash": "sem resposta"
+    },
+    "invalidos_vig": {
+     "cohere:command-a-03-2025": "sem resposta",
+     "cohere:command-r7b-arabic-02-2025": "sem resposta",
+     "cohere:command-r7b-12-2024": "sem resposta",
+     "regolo:qwen3.8-27b": "sem resposta",
+     "cohere:command-a-reasoning-08-2025": "sem resposta",
+     "regolo:deepseek-v4.1-flash": "sem resposta"
+    },
+    "media_cand": 8.528,
+    "media_vig": 8.506,
+    "ganho_pareado": 0.021,
+    "mediana_ganho": -0.025,
+    "cand_melhor_em": 4,
+    "vig_melhor_em": 7,
+    "por_area": {
+     "A1": [
+      9.06,
+      8.98
+     ],
+     "A2": [
+      8.56,
+      8.56
+     ],
+     "A3": [
+      8.41,
+      8.53
+     ],
+     "A4": [
+      8.49,
+      8.6
+     ],
+     "A5": [
+      8.41,
+      8.37
+     ],
+     "A6": [
+      8.36,
+      8.39
+     ],
+     "A7": [
+      8.68,
+      8.51
+     ],
+     "A8": [
+      8.38,
+      8.62
+     ],
+     "A9": [
+      8.2,
+      8.2
+     ],
+     "A10": [
+      8.51,
+      8.52
+     ]
+    },
+    "min_cand": 3.0,
+    "min_vig": 3.0,
+    "vence": false,
+    "encerrada_sem_cota": true,
+    "ausentes": [
+     "gemini:gemini-3.5-flash-lite",
+     "gemini:gemini-3.1-flash-lite-preview",
+     "inferaft:deepseek-v4.1-flash",
+     "regolo:qwen3.8-27b",
+     "gemini:gemini-3-flash-preview",
+     "regolo:deepseek-v4.1-flash"
+    ]
+   },
+   "rejeitadas_antes": [
     {
      "gerador": "tokenharbor:deepseek-v4-flash:free",
      "estrategia": "S6",
@@ -1694,8 +1714,69 @@
       "curta demais (2354 palavras contra 4573)"
      ]
     }
-   ]
-  },
-  "comparacao_inicio": 1798274745.8455486
+   ],
+   "resultado": "vigente mantida (encerrada com os pares validos; pendentes sem cota)",
+   "fim": "26/12 06:30"
+  }
+ ],
+ "ger_idx": 21,
+ "est_idx": 6,
+ "falhas_estrategia": {},
+ "ger_falhas": {
+  "groq:openai/gpt-oss-120b": "contexto pequeno: HTTP 413: {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-120b` in organization `[org]` service tier `on_demand` on tokens per minute",
+  "groq:qwen/qwen3.8-27b": "contexto pequeno: HTTP 413: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `[org]` service tier `on_demand` on input tokens per min",
+  "regolo:deepseek-v4.1-flash": "cota diaria esgotada: HTTP 402: {\"error\":{\"message\":\"Daily token limit reached. Your access resets automatically tomorrow - upgrade your plan to raise the limit.\",\"type\":\"d",
+  "regolo:gpt-oss-120b": "cota diaria esgotada: HTTP 402: {\"error\":{\"message\":\"Daily token limit reached. Your access resets automatically tomorrow - upgrade your plan to raise the limit.\",\"type\":\"d",
+  "gemini:gemini-4-hydrogen": "HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE",
+  "cohere:command-a-plus-05-2026": "HTTP 429: {\"error\":{\"message\":\"You are using a Trial key, which is limited to 1000 API calls / month. You can continue to use the Trial key for free or upgrade to a Production key with higher rate lim",
+  "gemini:gemini-3.8-flash": "watchdog 240s exceeded",
+  "nvidia:z-ai/glm-5.3-flash": "watchdog 240s exceeded",
+  "cohere:command-a-03-2025": "HTTP 429: {\"error\":{\"message\":\"You are using a Trial key, which is limited to 1000 API calls / month. You can continue to use the Trial key for free or upgrade to a Production key with higher rate lim",
+  "nvidia:nvidia/nemotron-3.5-super-vl-120b-a12b": "watchdog 240s exceeded",
+  "cohere:command-a-reasoning-08-2025": "HTTP 429: {\"error\":{\"message\":\"You are using a Trial key, which is limited to 1000 API calls / month. You can continue to use the Trial key for free or upgrade to a Production key with higher rate lim",
+  "gemini:gemini-3.5-flash": "HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE",
+  "sealion:aisingapore/Qwen-SEA-LION-v5-397B-A17B-Plus-NVFP4": "watchdog 240s exceeded",
+  "zai:glm-4.7-flash": "HTTP 429: {\"error\":{\"code\":\"1305\",\"message\":\"The service may be temporarily overloaded, please try again later\"}}",
+  "vaaya:openai/gpt-oss-120b:free": "cota diaria esgotada: HTTP 429: {\"error\":{\"type\":\"rate_limit_error\",\"code\":\"free_daily_limit\",\"message\":\"This request needs about 12,419 tokens plus room for the answer, an",
+  "inferaft:deepseek-v4.1-flash": "cota diaria esgotada: HTTP 429: {\"error\":{\"message\":\"Free tier is busy. Try again shortly.\",\"type\":\"rate_limit_error\",\"code\":\"free_daily_busy\"},\"request_id\":\"9abf4ca4-0a91-"
+ },
+ "avaliacoes_completas": {
+  "v2": "rodada1_v2",
+  "v019_S2": "completa_v019_S2",
+  "v021_S4": "completa_v021_S4",
+  "v022_S5": "completa_v022_S5"
+ },
+ "inicio": "24/12 00:36",
+ "github": {
+  "job_aberto": "51914720458-1-1798269628",
+  "minutos_job_parcial": 132,
+  "minutos_usados": 1098,
+  "teto_minutos": 1700.0,
+  "minutos_fechados": 966,
+  "jobs": [
+   {
+    "job": "51576466028-1-1798112095",
+    "minutos": 322,
+    "fim": "interrompido"
+   },
+   {
+    "job": "51749443390-1-1798184595",
+    "minutos": 322,
+    "fim": "interrompido"
+   },
+   {
+    "job": "51815979715-1-1798216789",
+    "minutos": 322,
+    "fim": "interrompido"
+   }
+  ]
+ },
+ "fundo": {
+  "situacao": "em andamento; ultima fatia em 26/12 05:38",
+  "ultimo_dia": "2026-12-26"
+ },
+ "ultima_saida": {
+  "motivo": "fim do tempo deste job",
+  "quando": "25/12 19:00"
  }
 }
