@@ -1595,7 +1595,7 @@
    "fim": "26/12 05:28"
   }
  ],
- "ger_idx": 17,
+ "ger_idx": 21,
  "est_idx": 5,
  "falhas_estrategia": {},
  "ger_falhas": {
@@ -1625,8 +1625,8 @@
  "inicio": "24/12 00:36",
  "github": {
   "job_aberto": "51914720458-1-1798269628",
-  "minutos_job_parcial": 82,
-  "minutos_usados": 1048,
+  "minutos_job_parcial": 87,
+  "minutos_usados": 1053,
   "teto_minutos": 1700.0,
   "minutos_fechados": 966,
   "jobs": [
@@ -1658,8 +1658,44 @@
  "em_curso": {
   "ciclo": 47,
   "dir": "ciclo/ciclo_047",
-  "fase": "gerando",
+  "fase": "comparando",
   "vigente_antes": "v022_S5",
-  "inicio": "26/12 05:38"
+  "inicio": "26/12 05:38",
+  "g": {
+   "gerador": "requesty:google/gemma-4-31b-it",
+   "estrategia": "S6",
+   "estrategia_desc": "Comparabilidade e regimes: detalhe como regimes cambiais, fiscais e institucionais diferentes mudam os antecedentes, e peca estudos que testem se indicadores de A6 e A7 funcionam em economias comparaveis ao Brasil.",
+   "rejeitadas": [
+    {
+     "gerador": "tokenharbor:deepseek-v4-flash:free",
+     "estrategia": "S6",
+     "problemas": [
+      "truncada: falta o marcador final FIM_PROMPT>>>",
+      "truncada: nao termina com o fechamento esperado (consolidado ... lacunas)",
+      "perdeu secao obrigatoria: separacao por horizonte",
+      "perdeu secao obrigatoria: metodos e validacao",
+      "perdeu secao obrigatoria: estrategia de busca",
+      "perdeu secao obrigatoria: meta e cotas",
+      "perdeu secao obrigatoria: deduplicacao",
+      "perdeu secao obrigatoria: tabela de extracao",
+      "perdeu secao obrigatoria: integridade",
+      "perdeu secao obrigatoria: execucao em lotes",
+      "perdeu secao obrigatoria: portugues",
+      "perdeu secao obrigatoria: ingles",
+      "perdeu secao obrigatoria: espanhol",
+      "perdeu bloco B6",
+      "perdeu bloco B7",
+      "perdeu horizonte H0",
+      "perdeu horizonte H1",
+      "perdeu horizonte H2",
+      "perdeu horizonte H3",
+      "perdeu horizonte HX",
+      "perdeu colunas da tabela: id_lote, bloco_principal, blocos_secundarios, titulo, autores, veiculo",
+      "curta demais (2354 palavras contra 4573)"
+     ]
+    }
+   ]
+  },
+  "comparacao_inicio": 1798274745.8455486
  }
 }
