@@ -57,7 +57,8 @@
   "ciclo 41: S8 por orcarouter:deepseek/deepseek-v4.1-flash-1214-free",
   "ciclo 42: S1 por mistral:ministral-14b-latest",
   "ciclo 43: S2 por vaaya:openai/gpt-oss-120b:free",
-  "ciclo 44: S3 por mistral:ministral-14b-latest"
+  "ciclo 44: S3 por mistral:ministral-14b-latest",
+  "ciclo 45: S4 por vaaya:deepseek/deepseek-v4.1-flash:free"
  ],
  "historico": [
   {
@@ -1561,10 +1562,24 @@
    "resultado": "candidata rejeitada na validação",
    "candidata": "rejeitada",
    "fim": "26/12 04:40"
+  },
+  {
+   "ciclo": 45,
+   "inicio": "26/12 04:50",
+   "vigente_antes": "v022_S5",
+   "dir": "ciclo/ciclo_045",
+   "gerador": "vaaya:deepseek/deepseek-v4.1-flash:free",
+   "estrategia": "S4",
+   "problemas": [
+    "vaaya:deepseek/deepseek-v4.1-flash:free: truncada: falta o marcador final FIM_PROMPT>>>; truncada: nao termina com o fechamento esperado (consolidado ... lacunas); perdeu secao obrigatoria: meta e cotas; perdeu secao obrigatoria: deduplicacao; perdeu secao obrigatoria: tabela de extracao; perdeu secao obrigatoria: integridade; perdeu secao obrigatoria: execucao em lotes; perdeu secao obrigatoria: ingles; perdeu secao obrigatoria: espanhol; perdeu colunas da tabela: id_lote, bloco_principal, blocos_secundarios, titulo, autores, veiculo"
+   ],
+   "resultado": "candidata rejeitada na validação",
+   "candidata": "rejeitada",
+   "fim": "26/12 05:03"
   }
  ],
- "ger_idx": 0,
- "est_idx": 3,
+ "ger_idx": 4,
+ "est_idx": 4,
  "falhas_estrategia": {},
  "ger_falhas": {
   "groq:openai/gpt-oss-120b": "contexto pequeno: HTTP 413: {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-120b` in organization `[org]` service tier `on_demand` on tokens per minute",
@@ -1574,7 +1589,7 @@
   "gemini:gemini-4-hydrogen": "HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE",
   "cohere:command-a-plus-05-2026": "HTTP 429: {\"error\":{\"message\":\"You are using a Trial key, which is limited to 1000 API calls / month. You can continue to use the Trial key for free or upgrade to a Production key with higher rate lim",
   "gemini:gemini-3.8-flash": "watchdog 240s exceeded",
-  "nvidia:z-ai/glm-5.3-flash": "prazo",
+  "nvidia:z-ai/glm-5.3-flash": "watchdog 240s exceeded",
   "cohere:command-a-03-2025": "HTTP 429: {\"error\":{\"message\":\"You are using a Trial key, which is limited to 1000 API calls / month. You can continue to use the Trial key for free or upgrade to a Production key with higher rate lim",
   "nvidia:nvidia/nemotron-3.5-super-vl-120b-a12b": "watchdog 240s exceeded",
   "cohere:command-a-reasoning-08-2025": "HTTP 429: {\"error\":{\"message\":\"You are using a Trial key, which is limited to 1000 API calls / month. You can continue to use the Trial key for free or upgrade to a Production key with higher rate lim",
@@ -1593,8 +1608,8 @@
  "inicio": "24/12 00:36",
  "github": {
   "job_aberto": "51914720458-1-1798269628",
-  "minutos_job_parcial": 42,
-  "minutos_usados": 1008,
+  "minutos_job_parcial": 47,
+  "minutos_usados": 1013,
   "teto_minutos": 1700.0,
   "minutos_fechados": 966,
   "jobs": [
@@ -1622,12 +1637,5 @@
  "ultima_saida": {
   "motivo": "fim do tempo deste job",
   "quando": "25/12 19:00"
- },
- "em_curso": {
-  "ciclo": 45,
-  "dir": "ciclo/ciclo_045",
-  "fase": "gerando",
-  "vigente_antes": "v022_S5",
-  "inicio": "26/12 04:50"
  }
 }
