@@ -2228,7 +2228,7 @@
    "fim": "26/12 16:34"
   }
  ],
- "ger_idx": 12,
+ "ger_idx": 18,
  "est_idx": 6,
  "falhas_estrategia": {},
  "ger_falhas": {
@@ -2258,8 +2258,8 @@
  "inicio": "24/12 00:36",
  "github": {
   "job_aberto": "51970148402-1-1798299897",
-  "minutos_job_parcial": 243,
-  "minutos_usados": 1531,
+  "minutos_job_parcial": 248,
+  "minutos_usados": 1536,
   "teto_minutos": 1700.0,
   "minutos_fechados": 1288,
   "jobs": [
@@ -2296,8 +2296,27 @@
  "em_curso": {
   "ciclo": 64,
   "dir": "ciclo/ciclo_064",
-  "fase": "gerando",
+  "fase": "comparando",
   "vigente_antes": "v022_S5",
-  "inicio": "26/12 16:44"
+  "inicio": "26/12 16:44",
+  "g": {
+   "gerador": "orcarouter:deepseek/deepseek-v4.1-flash-1214-free",
+   "estrategia": "S7",
+   "estrategia_desc": "Protocolo de revisao sistematica (estilo de revisao sistematica com criterios explicitos de busca, triagem, extracao e qualidade), com perguntas de pesquisa por area e registro de cada decisao, reforcando A6 e A7.",
+   "rejeitadas": [
+    {
+     "gerador": "tokenharbor:deepseek-v4.1-flash:free",
+     "estrategia": "S7",
+     "problemas": [
+      "truncada: falta o marcador final FIM_PROMPT>>>",
+      "truncada: nao termina com o fechamento esperado (consolidado ... lacunas)",
+      "perdeu secao obrigatoria: integridade",
+      "perdeu secao obrigatoria: execucao em lotes",
+      "perdeu colunas da tabela: limitacoes, nivel_leitura, grau_evidencia, verificacao_DOI_URL"
+     ]
+    }
+   ]
+  },
+  "comparacao_inicio": 1798314507.6243045
  }
 }
