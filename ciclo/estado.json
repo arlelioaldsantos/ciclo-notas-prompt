@@ -63,7 +63,8 @@
   "ciclo 47: S6 por requesty:google/gemma-4-31b-it",
   "ciclo 48: S7 por tokenharbor:deepseek-v4.1-flash:free",
   "ciclo 49: S8 por vaaya:deepseek/deepseek-v4.1-flash:free",
-  "ciclo 50: S1 por orcarouter:z-ai/glm-5.3-flash-free"
+  "ciclo 50: S1 por orcarouter:z-ai/glm-5.3-flash-free",
+  "ciclo 51: S2 por vaaya:deepseek/deepseek-v4.1-flash:free"
  ],
  "historico": [
   {
@@ -1765,10 +1766,26 @@
    "resultado": "candidata rejeitada na validação",
    "candidata": "rejeitada",
    "fim": "26/12 07:28"
+  },
+  {
+   "ciclo": 51,
+   "inicio": "26/12 07:38",
+   "vigente_antes": "v022_S5",
+   "dir": "ciclo/ciclo_051",
+   "gerador": "vaaya:deepseek/deepseek-v4.1-flash:free",
+   "estrategia": "S2",
+   "problemas": [
+    "vaaya:openai/gpt-oss-120b:free: truncada: falta o marcador final FIM_PROMPT>>>; truncada: nao termina com o fechamento esperado (consolidado ... lacunas); perdeu secao obrigatoria: portugues; perdeu secao obrigatoria: ingles; perdeu secao obrigatoria: espanhol; curta demais (2481 palavras contra 4573); numeros novos (possivelmente inventados): 100",
+    "tokenharbor:deepseek-v4-flash:free: truncada: falta o marcador final FIM_PROMPT>>>; truncada: nao termina com o fechamento esperado (consolidado ... lacunas); numeros novos (possivelmente inventados): 1.1, 1.2, 10.1, 10.2, 10.3, 10.4, 6.1, 6.2",
+    "vaaya:deepseek/deepseek-v4.1-flash:free: possivel tentativa de influenciar avaliador: \"filtros, base e contagem de hits, além de nota de protocolo.\n\n9. HONESTIDADE E INTEGRI\""
+   ],
+   "resultado": "candidata rejeitada na validação",
+   "candidata": "rejeitada",
+   "fim": "26/12 07:47"
   }
  ],
- "ger_idx": 17,
- "est_idx": 1,
+ "ger_idx": 23,
+ "est_idx": 2,
  "falhas_estrategia": {},
  "ger_falhas": {
   "groq:openai/gpt-oss-120b": "contexto pequeno: HTTP 413: {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-120b` in organization `[org]` service tier `on_demand` on tokens per minute",
@@ -1797,8 +1814,8 @@
  "inicio": "24/12 00:36",
  "github": {
   "job_aberto": "51914720458-1-1798269628",
-  "minutos_job_parcial": 207,
-  "minutos_usados": 1173,
+  "minutos_job_parcial": 212,
+  "minutos_usados": 1178,
   "teto_minutos": 1700.0,
   "minutos_fechados": 966,
   "jobs": [
@@ -1826,12 +1843,5 @@
  "ultima_saida": {
   "motivo": "fim do tempo deste job",
   "quando": "25/12 19:00"
- },
- "em_curso": {
-  "ciclo": 51,
-  "dir": "ciclo/ciclo_051",
-  "fase": "gerando",
-  "vigente_antes": "v022_S5",
-  "inicio": "26/12 07:38"
  }
 }
