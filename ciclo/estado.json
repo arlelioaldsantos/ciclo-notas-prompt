@@ -2118,12 +2118,12 @@
    "fim": "26/12 15:20"
   }
  ],
- "ger_idx": 18,
+ "ger_idx": 4,
  "est_idx": 4,
  "falhas_estrategia": {},
  "ger_falhas": {
   "groq:openai/gpt-oss-120b": "contexto pequeno: HTTP 413: {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-120b` in organization `[org]` service tier `on_demand` on tokens per minute",
-  "groq:qwen/qwen3.8-27b": "contexto pequeno: HTTP 413: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `[org]` service tier `on_demand` on input tokens per min",
+  "groq:qwen/qwen3.8-27b": "HTTP 429: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `[org]` service tier `on_demand` on output tokens per minute (OTPM): Limit 1000, Requested 1035. The reque",
   "regolo:deepseek-v4.1-flash": "cota diaria esgotada: HTTP 402: {\"error\":{\"message\":\"Daily token limit reached. Your access resets automatically tomorrow - upgrade your plan to raise the limit.\",\"type\":\"d",
   "regolo:gpt-oss-120b": "cota diaria esgotada: HTTP 402: {\"error\":{\"message\":\"Daily token limit reached. Your access resets automatically tomorrow - upgrade your plan to raise the limit.\",\"type\":\"d",
   "gemini:gemini-4-hydrogen": "HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE",
@@ -2148,8 +2148,8 @@
  "inicio": "24/12 00:36",
  "github": {
   "job_aberto": "51970148402-1-1798299897",
-  "minutos_job_parcial": 167,
-  "minutos_usados": 1455,
+  "minutos_job_parcial": 172,
+  "minutos_usados": 1460,
   "teto_minutos": 1700.0,
   "minutos_fechados": 1288,
   "jobs": [
