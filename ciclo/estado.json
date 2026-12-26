@@ -67,7 +67,8 @@
   "ciclo 51: S2 por vaaya:deepseek/deepseek-v4.1-flash:free",
   "ciclo 52: S3 por orcarouter:z-ai/glm-5.3-flash-free",
   "ciclo 53: S4 por vaaya:deepseek/deepseek-v4.1-flash:free",
-  "ciclo 54: S5 por orcarouter:z-ai/glm-5.3-flash-free"
+  "ciclo 54: S5 por orcarouter:z-ai/glm-5.3-flash-free",
+  "ciclo 55: S6 por vaaya:deepseek/deepseek-v4.1-flash:free"
  ],
  "historico": [
   {
@@ -1829,10 +1830,26 @@
    "resultado": "candidata rejeitada na validação",
    "candidata": "rejeitada",
    "fim": "26/12 08:56"
+  },
+  {
+   "ciclo": 55,
+   "inicio": "26/12 09:06",
+   "vigente_antes": "v022_S5",
+   "dir": "ciclo/ciclo_055",
+   "gerador": "vaaya:deepseek/deepseek-v4.1-flash:free",
+   "estrategia": "S6",
+   "problemas": [
+    "vaaya:openai/gpt-oss-120b:free: truncada: falta o marcador final FIM_PROMPT>>>; truncada: nao termina com o fechamento esperado (consolidado ... lacunas); perdeu secao obrigatoria: execucao em lotes; numeros novos (possivelmente inventados): 21, 6.1, 6.2, 6.3, 6.4",
+    "tokenharbor:deepseek-v4-flash:free: truncada: falta o marcador final FIM_PROMPT>>>; truncada: nao termina com o fechamento esperado (consolidado ... lacunas); perdeu secao obrigatoria: integridade; perdeu secao obrigatoria: execucao em lotes; longa demais (4895 palavras)",
+    "vaaya:deepseek/deepseek-v4.1-flash:free: truncada: falta o marcador final FIM_PROMPT>>>; truncada: nao termina com o fechamento esperado (consolidado ... lacunas); perdeu secao obrigatoria: meta e cotas; perdeu secao obrigatoria: deduplicacao; perdeu secao obrigatoria: tabela de extracao; perdeu secao obrigatoria: integridade; perdeu secao obrigatoria: execucao em lotes; perdeu colunas da tabela: id_lote, bloco_principal, blocos_secundarios, titulo, autores, veiculo"
+   ],
+   "resultado": "candidata rejeitada na validação",
+   "candidata": "rejeitada",
+   "fim": "26/12 09:15"
   }
  ],
- "ger_idx": 17,
- "est_idx": 5,
+ "ger_idx": 23,
+ "est_idx": 6,
  "falhas_estrategia": {},
  "ger_falhas": {
   "groq:openai/gpt-oss-120b": "contexto pequeno: HTTP 413: {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-120b` in organization `[org]` service tier `on_demand` on tokens per minute",
@@ -1861,8 +1878,8 @@
  "inicio": "24/12 00:36",
  "github": {
   "job_aberto": "51914720458-1-1798269628",
-  "minutos_job_parcial": 293,
-  "minutos_usados": 1259,
+  "minutos_job_parcial": 298,
+  "minutos_usados": 1264,
   "teto_minutos": 1700.0,
   "minutos_fechados": 966,
   "jobs": [
@@ -1890,12 +1907,5 @@
  "ultima_saida": {
   "motivo": "fim do tempo deste job",
   "quando": "25/12 19:00"
- },
- "em_curso": {
-  "ciclo": 55,
-  "dir": "ciclo/ciclo_055",
-  "fase": "gerando",
-  "vigente_antes": "v022_S5",
-  "inicio": "26/12 09:06"
  }
 }
