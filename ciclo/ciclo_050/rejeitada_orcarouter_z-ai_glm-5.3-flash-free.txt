@@ -1,0 +1,178 @@
+PROMPT DE PESQUISA: INDICADORES ANTECEDENTES DE 24 A 48 MESES PARA GRANDE RECESSÃO OU COLAPSO EM ECONOMIA COMPARÁVEL AO BRASIL — VERSÃO REVISADA COM OPERACIONALIZAÇÃO DETALHADA DE B10 (POLÍTICA E INSTITUIÇÕES) E B6/B7 (EMPRESAS, FAMÍLIAS E EMPREGO)
+
+PAPEL (same)
+
+PONTO DE PARTIDA (same)
+
+1. DEFINIÇÃO OPERACIONAL... (same, keep a-g and hierarchy and cycles)
+
+2. PAÍSES COMPARÁVEIS... (same + eixo de contraste)
+
+3. BLOCOS... B1, B2, B3, B4, B5, B8, B9, B11, B0 (same), then B10 (rewritten), then B6/B7 (rewritten).
+
+4. HORIZONTES (same)
+
+5. MÉTODOS (same)
+
+6. BUSCA (same + note about dedicated strings)
+
+7. META/COTAS (same)
+
+8. TABELA (same)
+
+9. HONESTIDADE (same)
+
+10. LOTES (same)
+
+Now let me write it all out, keeping unchanged parts as close to original as possible. I'll copy the original text for unchanged sections. For B10 and B6/B7, rewrite with the new structure but preserving all original requirements (metrics, fallbacks, protocol, endogeneity, flexible exclusion, informality transmission, etc.) plus new content.
+
+Let me draft B10 fully:
+
+---
+B10 POLÍTICA E INSTITUIÇÕES — VARIÁVEIS OBSERVÁVEIS, FONTES COM FREQUÊNCIA E DEFASAGEM, INTERAÇÕES E CAUSALIDADE REVERSA (DETALHAMENTO OBRIGATÓRIO)
+Mecanismo de transmissão 24-48m: deteriorações institucionais e instabilidade política corroem a capacidade de resposta a choques fiscais e macroeconômicos, afetam o horizonte de investimento produtivo e desancoram expectativas antes que a crise produtiva se materialize.
+
+TABELA DE OPERACIONALIZAÇÃO — para cada linha, registre métrica usada pelo estudo, transformação (z-score, desvio da média móvel, dummy), sinal esperado e horizonte testado:
+1. Incerteza de Política Econômica — observável: índice EPU (Baker-Bloom-Davis) ou equivalente nacional, frequência mensal; proxies: dispersão de previsões de analistas (ex.: boletim Focus do Banco Central do Brasil, Consensus Economics), contagem ponderada de termos em jornais, volatilidade de ativos em janelas pré-eleitorais. Sinal esperado: elevação sustentada 24 a 48 meses antes.
+2. Independência do Banco Central — distinguir obrigatoriamente: (a) de jure: índices de Cukierman e Grilli-Masciandaro-Tabellini, autonomia formal, mandatos não coincidentes (série por país, atualização irregular); (b) de facto: turnover do presidente/diretores do BC (contagem de substituições não planejadas; fontes: relatórios e sites dos bancos centrais, Database of Political Institutions), desvio sistemático da regra de Taylor, juros abaixo da neutra em anos eleitorais, divergência em votos do comitê (atas). Registre qual métrica o estudo usa; não combine jure e facto sem teste.
+3. Regras Fiscais e Governança Orçamentária — observáveis: presença de teto de gastos ou meta de resultado (IMF Fiscal Rules Dataset e bases nacionais, atualização anual ou irregular); dummy de descumprimento e tamanho do desvio; número e frequência de acionamentos de cláusulas de escape (documentos orçamentários); viés de projeção fiscal (projetado vs. realizado em relatórios de execução, frequência mensal/trimestral); índice de rigidez orçamentária.
+4. Fragmentação Legislativa e Governabilidade — observáveis: Número Efetivo de Partidos Parlamentares (NEPP, Laakso-Taagepera) e HHI de assentos, calculáveis a partir de resultados eleitorais oficiais (ex.: TSE no Brasil; parlamentos e bases comparativas como ParlGov e Database of Political Institutions; por eleição); margem de governabilidade (proporção de assentos da coalizão); tamanho e heterogeneidade da coalizão.
+5. Polarização Política e Social — observáveis: índices de polarização de elites e massas do V-Dem (anual); distância ideológica entre coalizão e oposição (Manifesto Project/MARPOR, por eleição); contagem objetiva de paralisações institucionais, vetos cruzados e contenciosos constitucionais (fontes oficiais e imprensa indexada).
+6. Risco Institucional e Jurídico — ICRG (mensal), Worldwide Governance Indicators (WGI, Banco Mundial, anual), V-Dem (anual): qualidade burocrática, estado de direito, controle de corrupção, estabilidade governamental. Registre se o estudo usou dado real ou revisado.
+
+PROTOCOLO DE COBERTURA E DISPONIBILIDADE (B10): para CADA índice, registre: (i) país; (ii) série temporal efetivamente disponível; (iii) frequência; (iv) defasagem de publicação; (v) dado real ou revisado. Se o índice não cobrir o país/período, use os proxies acima e anote. Não inclua indicador sem fonte operacional identificada. Priorize métricas objetivas com série contínua (turnover, cláusulas de escape, NEPP/HHI) e registre a lacuna quando um índice desejado não existir.
+
+COMPARABILIDADE ENTRE PAÍSES (B10): para mensurar polarização e risco institucional de forma comparável: use a MESMA métrica e fonte para todos os países do estudo; padronize por z-score dentro da história do próprio país ou por percentil na amostra de países comparáveis, nunca compare níveis brutos de escalas distintas; registre se o índice cobre igualmente as janelas de crise e de não crise; se a cobertura for desigual, registre a lacuna e não impute valor.
+
+INTERAÇÕES PRÉ-ESPECIFICADAS (B10, OBRIGATÓRIO): ao triar estudos, procure explicitamente estes pares e registre se cada um é testado: (i) polarização × independência do BC (de facto); (ii) fragmentação (NEPP) × cumprimento de regras fiscais; (iii) incerteza de política × investimento; (iv) risco institucional × prêmio de risco soberano (EMBI/CDS); (v) ano eleitoral × política monetária e fiscal. Se o estudo reportar coeficiente de interação, transcreva a ideia central, o sinal e a direção da magnitude; se não testar, registre "não testado" (não "não mensurável" sem antes checar apêndices). Registre também interações com blocos macro: se a variável política modera o efeito de B2/B3/B4 (ex.: dívida/PIB elevando probabilidade de crise apenas sob alta polarização), transcreva.
+
+ENDOGENEIDADE E CAUSALIDADE REVERSA (B10): registre se o estudo trata a causalidade reversa entre instabilidade política e deterioração macro (ex.: crise fiscal → queda de popularidade e governabilidade; recessão → polarização). Métodos aceitáveis: defasagem das variáveis políticas, instrumentos, VAR/Granger, eventos naturais. Se não tratar, marque "não tratada". Estudos apenas descritivos recebem grau de evidência máximo C, salvo justificativa metodológica.
+
+CONTRASTE COM NÃO CRISE (B10): para cada indicador político, registre o comportamento em períodos sem crise quando o estudo permitir (nível e tendência em janelas comparáveis). Alta de polarização ou de incerteza que ocorre igualmente em períodos tranquilos não é antecedente sem qualificação; registre a qualificação no campo "caso_sem_crise".
+
+STRINGS DE BUSCA DEDICADAS (B10):
+- Português: ("indicadores antecedentes" OR "sistema de alerta antecipado" OR "previsão de crises") AND ("incerteza de política econômica" OR "independência do banco central" OR "turnover banco central" OR "regra fiscal" OR "teto de gastos" OR "fragmentação legislativa" OR "número efetivo de partidos" OR "polarização política" OR "risco institucional") AND (Brasil OR "América Latina" OR "mercados emergentes") AND (crise OR recessão OR "default");
+- Inglês: ("early warning" OR "leading indicators" OR "crisis prediction") AND ("economic policy uncertainty" OR "central bank independence" OR "governor turnover" OR "fiscal rules" OR "legislative fragmentation" OR "effective number of parties" OR "political polarization" OR "political instability" OR "country risk") AND (Brazil OR "Latin America" OR "emerging markets") AND (crisis OR recession OR default) AND ("interaction" OR "moderating" OR "endogeneity" OR "reverse causality" OR "false alarms" OR "tranquil periods");
+- Espanhol: ("sistema de alerta temprano" OR "indicadores adelantados" OR "predicción de crisis") AND ("incertidumbre de política" OR "independencia del banco central" OR "rotación del banco central" OR "reglas fiscales" OR "fragmentación legislativa" OR "polarización política" OR "inestabilidad política" OR "riesgo país") AND ("América Latina" OR "economías emergentes") AND (crisis OR recesión OR "cesación de pagos").
+---
+
+That's long. Maybe ~600 words for B10. The original B10 was ~450 words. Net add ~150-200 words. OK.
+
+Now B6/B7:
+
+---
+B6/B7 EMPRESAS, FAMÍLIAS E EMPREGO — VARIÁVEIS OBSERVÁVEIS, FONTES COM FREQUÊNCIA E DEFASAGEM, FALLBACKS HIERARQUIZADOS E INTERAÇÕES (DETALHAMENTO OBRIGATÓRIO)
+Mecanismo de transmissão 24-48m: a deterioração do balanço microeconômico (acúmulo de dívidas a juros altos, compressão de margens e rigidez no emprego) é processo de gestação lenta: o comprometimento financeiro inicial não gera inadimplência imediata, mas exaure a capacidade de absorção de choques 2 a 4 anos antes do colapso.
+
+TABELA DE OPERACIONALIZAÇÃO — para cada linha, registre métrica, transformação, sinal esperado e horizonte:
+EMPRESAS:
+1. Alavancagem corporativa — observável: dívida líquida/EBITDA e dívida total/ativo total em demonstrações financeiras de empresas listadas (no Brasil: CVM/B3, ITR trimestral e DFP anual) e central de balanços do banco central; proxy macro: crédito corporativo/PIB (registros de crédito do BC, ex.: SCR do Banco Central do Brasil, mensal; BIS, trimestral). Sinal: alta sustentada 24 a 48 meses antes.
+2. Cobertura de juros (ICR) — observável: EBITDA/despesa financeira (ou EBIT/juros) por empresa (CVM/B3); proxy: ICR mediano por setor a partir de empresas listadas, com viés de sobrevivência anotado; proxy macro: spread médio do crédito corporativo e inadimplência por setor (BC, mensal).
+3. Empresas zumbis — definição estrita: ICR < 1 por 3 anos consecutivos e idade > 10 anos (exige balanços); proxies quando indisponível: razão entre juros nominais e lucro bruto aproximado por setor; participação de crédito a empresas com inadimplência prolongada; anote a divergência em relação à definição canônica.
+4. Dívida corporativa em moeda estrangeira sem hedge — observável: parcela da dívida em FX (central de balanços, registros de crédito, BIS); proxy: crédito em moeda estrangeira/total.
+5. Demografia e capacidade — taxa de mortalidade/abertura de empresas (estatísticas oficiais de demografia empresarial, ex.: IBGE, anual) e utilização da capacidade instalada (sondagens industriais, ex.: FGV/CNI, mensal).
+FAMÍLIAS:
+6. Endividamento — dívida total das famílias/renda disponível bruta (ou PIB) (bancos centrais, ex.: BCB; BIS; frequência mensal/trimestral).
+7. Serviço da dívida (DSR) — comprometimento da renda mensal com principal e juros (séries de comprometimento de renda dos bancos centrais; registrar frequência e cobertura).
+8. Inadimplência e poupança — taxa de inadimplência por modalidade (crédito livre: cartão, pessoal, veículo; BC, mensal) e variação da taxa de poupança (contas nacionais).
+9. Confiança e consumo — índice de confiança do consumidor (ex.: FGV, mensal) e consumo/vendas de bens duráveis (pesquisas mensais de comércio).
+EMPREGO, SALÁRIOS E INFORMALIDADE:
+10. Informalidade — proporção de informais/sem carteira nos ocupados (PNAD Contínua do IBGE; ENOE/INEGI no México; CEDLAS/SEDLAC para harmonização; frequência mensal/trimestral) e taxa de transição formal-informal (microdados).
+11. Desemprego — taxa aberta, desemprego de longa duração (> 12 meses) e subutilização da força de trabalho (mesmas fontes domiciliares).
+12. Custos laborais — custo unitário do trabalho (ULC = salários reais/produtividade) e massa salarial real (contas nacionais e pesquisas mensais).
+
+FALLBACKS HIERARQUIZADOS (B6/B7): quando EBITDA e despesas financeiras por empresa não existirem ou forem incompletos, NÃO exclua o estudo; use esta ordem de preferência e registre o nível usado: (1) balanços diretos de empresas listadas (CVM/B3 ou equivalente nacional); (2) central de balanços e registros de crédito do banco central (ex.: SCR do BCB, CEMLA); (3) ICR aproximado por setor a partir de empresas listadas, com viés de sobrevivência anotado; (4) pesquisas de crédito e financiamento do BIS, OCDE ou bancos centrais locais. REGRA DE CONSISTÊNCIA: escolha UM fallback principal por estudo e registre os demais apenas como robustez; não misture proxies diferentes na mesma série sem anotar quebra; quando dois proxies coexistirem, registre se o estudo reporta convergência entre eles.
+
+INFORMALIDADE — OPERACIONALIZAÇÃO ÚNICA E CANAL DE TRANSMISSÃO: defina informalidade de forma única por estudo (sem carteira assinada OU sem contribuição previdenciária; registre qual) e registre: (i) variação da informalidade nos 24 a 48 meses anteriores ao evento; (ii) canal específico: queda de renda formal empurrando trabalhadores para a informalidade; redução da base de contribuição previdenciária; inadimplência de famílias informais (inclusive consignado); resiliência do consumo via transferências públicas; (iii) interação informalidade × endividamento das famílias (famílias informais têm crédito mais caro e menor amortecedor). Não imponha limiar quantitativo: registre o limiar usado pelo estudo e exija a evolução do indicador em CASOS SEM CRISE — alta de informalidade que ocorre igualmente em períodos sem colapso não é antecedente sem qualificação.
+
+INTERAÇÕES EMPRESA–FAMÍLIA–EMPREGO (OBRIGATÓRIO): registre se o estudo testa interações quantitativas entre os três sub-blocos, por exemplo: alavancagem corporativa × inadimplência familiar; informalidade × serviço da dívida; desemprego × consumo de duráveis; ULC × margens corporativas; crédito corporativo × crédito a famílias (boom conjunto). Se reportar coeficiente, transcreva sinal e ideia central; se não testar, registre "não testado".
+
+REGRAS DE EXCLUSÃO FLEXÍVEL EM B6/B7: se o estudo focar prioritariamente em variáveis macro e usar agregados de crédito e desemprego apenas como controles, NÃO exclua; registre "cobertura secundária de balanços" e avalie pelo foco principal, anotando a limitação.
+
+STRINGS DE BUSCA DEDICADAS (B6/B7):
+- Português: ("indicadores antecedentes" OR "sistema de alerta antecipado" OR "previsão de recessão") AND ("empresas zumbis" OR "cobertura de juros" OR "alavancagem corporativa" OR "endividamento das famílias" OR "comprometimento de renda" OR "inadimplência" OR "informalidade" OR "custo unitário do trabalho") AND (Brasil OR "América Latina" OR "mercados emergentes") AND (crise OR recessão);
+- Inglês: ("early warning" OR "leading indicators" OR "crisis prediction") AND ("zombie firms" OR "interest coverage ratio" OR "corporate leverage" OR "household debt" OR "debt service ratio" OR "household leverage" OR "informality" OR "informal employment" OR "unit labor costs") AND (Brazil OR "Latin America" OR "emerging markets") AND (crisis OR recession OR "financial crisis");
+- Espanhol: ("indicadores adelantados" OR "sistema de alerta temprano" OR "predicción de recesiones") AND ("empresas zombis" OR "cobertura de intereses" OR "apalancamiento corporativo" OR "endeudamiento de los hogares" OR "servicio de la deuda" OR "informalidad" OR "empleo informal") AND ("América Latina" OR "economías emergentes") AND (crisis OR recesión).
+---
+
+That's ~700 words vs original ~550. Net add ~150.
+
+In section 6, add: "Use também as strings dedicadas de B10 e B6/B7 definidas na seção 3, combinadas com os termos de contraste abaixo." Keep the rest.
+
+Now let me also make sure I preserve everything else. Let me now assemble the full prompt, copying unchanged sections from the original.
+
+I need to count words. Let me write it and estimate. Portuguese text; I'll count approximately by section as I go. The limit is 4200 words for the whole response? "Até 4200 palavras. Português." — This seems to apply to the whole response or at least the prompt. The DIAGNÓSTICO (120) + ESTRATÉGIA (100) + prompt (≤4200). To be safe, keep prompt ≤ ~4000 words.
+
+Let me estimate the original prompt's word count precisely-ish. I'll count paragraph by paragraph roughly.
+
+Title: "PROMPT DE PESQUISA: INDICADORES ANTECEDENTES DE 24 A 48 MESES PARA GRANDE RECESSÃO OU COLAPSO EM ECONOMIA COMPARÁVEL AO BRASIL — VERSÃO REVISADA COM EIXO DE CONTRASTE ENTRE CRISE E NÃO CRISE" ≈ 30 words.
+
+PAPEL: "Você é uma equipe de pesquisa econômica especializada em macroeconomia de mercados emergentes, sistemas de alerta antecipado, previsão de recessões e revisão sistemática. Tarefa: LOCALIZAR, VERIFICAR e EXTRAIR estudos macroeconômicos reais por busca real na web e em bases acadêmicas. Não opine sobre política nem preveja a economia brasileira. Reúna evidência para, depois, construir um modelo de indicadores antecedentes capaz de sinalizar com 24 a 48 meses de antecedência uma grande recessão ou colapso em economia parecida com a brasileira. Se NÃO houver busca real disponível, diga isso no início e não produza lista; lista só de memória é inaceitável." ≈ 95 words.
+
+PONTO DE PARTIDA ≈ 135 words.
+
+Section 1: intro ~25; a) ~55; b) ~45; c) ~45; d) ~55; e) ~30; f) ~55; g) ~35; hierarchy ~75; cycles ~110. Total ≈ 530.
+
+Section 2: criteria ~65; episodes ~75; eixo contraste ~130. Total ≈ 270.
+
+Section 3: intro ~75; B1 ~95; B2 ~95; B3 ~45; B4 ~40; B5 ~20; B8 ~30; B9 ~30; B11 ~15; B0 ~20; B10 ~450; B6/B7 ~600. Total ≈ 1515.
+
+Section 4 ≈ 240.
+Section 5 ≈ 290.
+Section 6 ≈ 400.
+Section 7 ≈ 290.
+Section 8 ≈ 340.
+Section 9 ≈ 240.
+Section 10 ≈ 340.
+
+Total ≈ 30+95+135+530+270+1515+240+290+400+290+340+240+340 ≈ 4715? That seems too high. Hmm, my per-section estimates may be inflated. Let me recount a couple.
+
+Section 1 intro: "Para cada evento, registre definição da literatura, regra de datação e mês/trimestre de início. Todos os limiares são ESCOLHAS A TESTAR; registre também limiares relativos à volatilidade histórica do país (múltiplos do desvio-padrão da variação do PIB ou do câmbio)." ≈ 40 words.
+
+a) ≈ 45: "Recessão: dois ou mais trimestres consecutivos de queda do PIB real dessazonalizado; alternativas: cronologias oficiais de ciclos (no Brasil, o comitê de datação de ciclos - CODACE) e regras algorítmicas de picos e vales (Harding-Pagan)." ≈ 35.
+
+b) ≈ 45. c) ≈ 45. d) ≈ 55. e) ≈ 30. f) ≈ 55. g) ≈ 35. Hierarchy ≈ 70. Cycles ≈ 105. Section 1 total ≈ 40+35+45+45+55+30+55+35+70+105 = 515. OK ~500.
+
+Section 3: intro: "Para cada indicador registre: bloco, nome, fonte pública, frequência, defasagem típica de publicação, transformação (nível, variação em 12 ou 36 meses, desvio da tendência com filtro unilateral, hiato, razão sobre PIB, z-score), sinal esperado antes da crise e horizonte testado. Para 24 a 48 meses, priorize ESTOQUE e desequilíbrio acumulado (alavancagem, dívida, desalinhamento cambial, composição da dívida), explicando o mecanismo de transmissão e defasagem de reação." ≈ 70.
+
+B1 ≈ 90. B2 ≈ 90. B3 ≈ 45. B4 ≈ 40. B5 ≈ 20. B8 ≈ 30. B9 ≈ 30. B11 ≈ 15. B0 ≈ 20. B10 original ≈ 430. B6/B7 original ≈ 560. Total ≈ 70+90+90+45+40+20+30+30+15+20+430+560 = 1440.
+
+Section 4 ≈ 230. Section 5 ≈ 280. Section 6 ≈ 380. Section 7 ≈ 280. Section 8 ≈ 330. Section 9 ≈ 230. Section 10 ≈ 330.
+
+Total original ≈ 30+95+135+515+270+1440+230+280+380+280+330+230+330 = 4545? Hmm that's already near 4200. My estimates are probably too generous. Let me spot-check section 6:
+
+"Português: indicadores antecedentes; indicadores líderes; sistema de alerta antecipado; alerta precoce; previsão de recessão; previsão de crises; crise cambial; crise bancária; crise da dívida; crise fiscal; parada súbita; ciclo de crédito; hiato crédito-PIB; curva de juros; termos de troca; vulnerabilidade externa; recessão brasileira 2014-2016; datação de ciclos econômicos; crescimento em risco; falsos alarmes; incerteza de política econômica; independência do Banco Central; turnover banco central; regra fiscal; fragmentação legislativa; número efetivo de partidos; polarização política; empresas zumbis; cobertura de juros; comprometimento de renda; taxa de servimento da dívida; informalidade; custo unitário do trabalho." — that's ~65 "words" (terms separated by semicolons; each term 1-4 words). ≈ 110 words.
+
+Inglês ≈ 110. Espanhol ≈ 75. Protocolo ≈ 130. Bases ≈ 55. Bola de neve ≈ 25. Section 6 ≈ 505? Hmm. Actually let me count the protocol: "Para cada combinação de bloco/evento/horizonte/país, documente: (i) a string booleana utilizada, com aspas e operadores AND/OR, por exemplo: ("early warning" OR "leading indicators") AND ("currency crisis" OR "sudden stops") AND (Brazil OR "Latin America" OR "emerging markets") AND ("24 months" OR "48 months" OR horizon); (ii) filtros aplicados (idioma, tipo de publicação, período de publicação); (iii) número de resultados obtidos e quantos foram triados; (iv) base consultada. Esse registro é obrigatório na coluna "observacoes" ou em lista anexa ao lote." ≈ 85 words. "Aplique variações..." ≈ 55. So protocol ≈ 140. Section 6 ≈ 110+110+75+140+55+25 = 515.
+
+Hmm. So the original might be ~4400-4600 words already? That can't be, because the task says the revised must be ≤4200 and the original presumably was within limits in previous cycles. Let me recount more carefully with a few sections.
+
+Section 8: "id_lote | bloco_principal | ..." the column list is ~34 tokens. Rules: nivel_leitura ~35; principais_achados ~25; verificacao ~30; grau_evidencia ~65; caso_sem_crise ~45; falsos_alarmes ~35; observacoes ~30. Plus intro ~15. Total ≈ 280.
+
+Section 10: intro ~10; lotes list ~90; regras ~90; final ~85. ≈ 275.
+
+Section 5: intro ~45; validation bullets: OOS ~35; tempo real ~30; overfitting ~30; métricas ~55; estabilidade ~30; amostra mínima ~55. ≈ 280.
+
+Section 7: meta ~35; cotas ~55; inclusão ~45; exclusão ~45; dedup ~55. ≈ 235.
+
+Section 9: bullets ~150; preregistro ~55; verificação ~40. ≈ 245.
+
+Section 4: ~230.
+
+Section 2: ~270.
+
+PONTO DE PARTIDA: ~135.
+
+PAPEL: ~95.
+
+Title: ~30.
+
+Section 1: ~515.
+
+Section 3: ~1440.
+
+Total: 30+95+135+515+270+1440+230+280+515+235+280+245+275 = 4545.
+
+Hmm, that suggests the original is ~4500 words, which exceeds 4200. But my counting is likely overestimating (I tend to overcount). Actually, let me count one section precisely: PAPEL.
+
+"Você(1) é(2) uma(3) equipe(4) de(5) pesquisa(6) econômica(7) especializada(8) em(9) macroeconomia(10) de(11) mercados(12) emergentes,(13) sistemas(14) de(15) alerta(16) antecipado,(17) previsão(18) de(19) recessões(20) e(21) revisão(22) sistemática.(23) Tarefa:(24) LOCALIZAR,(25) VERIFICAR(26) e(27) EXTRAIR(28) estudos(29) macroeconômicos(30) reais(31) por(32) busca(33) real(34) na(35) web(36) e(37) em(38) bases(39) acadêmicas.(40) Não(41) opine(42) sobre(43) política(44) nem(45) preveja(46) a(47) economia(48) brasileira.(49) Reúna(50) evidência(51) para,(52) depois,(53) construir(54) um(55) modelo(56) de(57) indicadores(58) antecedentes(59) capaz(60) de(61) sinalizar(62) com(63) 24(64) a(65) 48(66) meses(67) de(68) antecedência(69) uma(70) grande(71) recessão(72) ou(73) colapso(74) em(75) economia(76) parecida(77) com(78) a(79) brasileira.(80) Se(81) NÃO(82) houver(83) busca(84) real(85) disponível,(86) diga
