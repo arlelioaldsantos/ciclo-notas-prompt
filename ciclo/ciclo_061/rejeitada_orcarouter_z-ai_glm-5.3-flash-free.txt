@@ -1,0 +1,199 @@
+PROMPT DE PESQUISA: INDICADORES ANTECEDENTES DE 24 A 48 MESES PARA GRANDE RECESSÃO OU COLAPSO EM ECONOMIA COMPARÁVEL AO BRASIL — VERSÃO REVISADA COM CADEIAS DE TRANSMISSÃO VERIFICÁVEIS E CONTRASTE CRISE × NÃO CRISE
+
+PAPEL — keep, add: "Para cada indicador, o vínculo com a crise deve passar por um mecanismo de transmissão explícito e verificável (seção 3-A); indicador sem mecanismo registrado é anotado como 'mecanismo não especificado'."
+
+PONTO DE PARTIDA — keep as is (hipótese). Maybe trim slightly.
+
+1. DEFINIÇÃO OPERACIONAL — keep a)–g), add "REGRA PADRÃO (para evitar ambiguidade): adote como padrão primário: grande recessão = queda acumulada pico-vale ≥ 3% OU duração ≥ 6 trimestres; teste 4% e 5% e 8 trimestres como sensibilidade. Colapso = grande recessão + crise sistêmica OU queda acumulada > 7% (sensibilidade: 10%). Registre em 'definicao_do_evento' qual regra o estudo usa e se difere do padrão." Also add: "VÍNCULO COM O HORIZONTE: para cada evento, registre mês/trimestre de início datado; o horizonte 24-48m é medido da disponibilidade do indicador (data de referência + defasagem de publicação) até esse início. Um evento só serve para H2/H3 se sua datação for explícita."
+
+Keep hierarquia. Keep integração de ciclos, add: "estudos conceituais sobre ciclos sem métrica operacional entram com grau D e anotação 'não mensurável'; não são excluídos por isso, mas não contam para cotas empíricas." And add operational overlap: "registre a defasagem entre picos/vales dos ciclos quando o estudo datar mais de um ciclo (ex.: intervalo entre pico do crédito e pico do negócios)".
+
+2. PAÍSES — keep; eixo de contraste — keep, strengthen B10/B6/B7 requirement.
+
+3. BLOCOS — keep B1..B11 with additions:
+- B1: add fluxos brutos e líquidos, conta corrente acumulada em 24m, composição/qualidade das reservas (moedas, ouro, parcela líquida de passivos curto prazo), mecanismo por indicador (already there).
+- B2: keep; add interação dívida × política fiscal (regras, governabilidade, ciclo eleitoral) and mechanism sentence.
+- B3: add Brasil: Selic nominal e real ex-ante com expectativas (Focus/BCB), curva DI, inflação vs meta, custo médio e rolagem da dívida; mechanism.
+- B4: keep + mechanism.
+- B5: keep.
+- B8, B9, B11, B0: keep.
+- B10: keep detailed operationalization; add: normalização cross-country obrigatória (registre método: z-score intra-país, percentil, categorias; se só níveis brutos, anote limitação); interações obrigatórias com strings de busca dedicadas; causalidade reversa com strings; fallbacks B10 (turnover ministros econômicos, contagem de mudanças de regra, votos divergentes) — careful: these are protocol suggestions, fine.
+- B6/B7: keep; add hierarchy of fallbacks (primary/secondary), microdados requirement (registre se usa microdados de balanços ou agregados), informalidade definition + threshold registration + "sem limiar unificado na literatura" rule, interações entre empresas-famílias-emprego (cadeia C1) with strings, estoque acumulado transformation requirement.
+
+3-A NEW: MECANISMOS DE TRANSMISSÃO E CADEIAS ANTECEDENTES (24-48M) — the three chains + conversion rules. Place before or after blocos? Put as 3-A right after the blocos intro or at end of section 3. I'll put it as "3-A" after B6/B7 and before section 4, or right at the start of section 3. Better at start of section 3: "MECANISMOS E CADEIAS (leia antes dos blocos)". Actually the blocos already have mechanism sentences; the chains tie them. I'll insert "3-A. CADEIAS DE TRANSMISSÃO OBRIGATÓRIAS" after the B6/B7 block, before section 4. Hmm, logically chains should come first to guide extraction. I'll put at the beginning of section 3 as "3.0 CADEIAS DE TRANSMISSÃO ANTECEDENTES (24-48M) — LEIA ANTES DE EXTRAIR".
+
+4. HORIZONTES — keep all rules.
+
+5. MÉTODOS — keep; add: "EXTRAÇÃO DE RESULTADOS: em 'principais_achados', transcreva sinal e direção dos coeficientes/métricas principais; em 'metodo', registre especificação (variáveis, transformações, tratamento de desbalanceamento); se o estudo não reporta OOS, marque 'não reportado' e limite grau a B/C conforme regras." Keep the rest.
+
+6. BUSCA — keep three languages; add strings for chains and interactions:
+Português additions: "cadeia de transmissão; alavancagem corporativa; serviço da dívida das famílias; interação política e crise; governabilidade e política fiscal; causalidade reversa".
+Inglês additions: "transmission channel; corporate leverage and employment; household debt and consumption; political instability and sovereign spread; polarization and central bank independence; government fragmentation and fiscal performance; reverse causality; endogeneity; Granger causality; firm-level balance sheet data; central bank credit registries".
+Espanhol additions: "canal de transmisión; apalancamiento corporativo; servicio de deuda de las familias; inestabilidad política y prima de riesgo; fragmentación y desempeño fiscal; causalidad inversa".
+Also add "CADEIA-STRINGS OBRIGATÓRIAS": for each chain, at least one dedicated string, e.g.:
+C1: ("corporate leverage" OR "interest coverage" OR "zombie firms") AND (employment OR "household debt" OR default) AND (emerging OR Brazil OR "Latin America");
+C2: ("political instability" OR polarization OR fragmentation) AND ("fiscal" OR "sovereign spread" OR "central bank independence") AND (emerging OR Brazil);
+C3: (informality OR informal) AND ("shock transmission" OR consumption OR default) AND (Brazil OR "Latin America").
+Also protocol: keep (i)-(iv) documentation; add "RELATÓRIO DE COBERTURA POR LOTE: total de hits por string, triados, incluídos, descartados com motivo; se meta de 200 não for atingida, liste onde buscou e o que falta."
+
+7. META/COTAS — keep; maybe adjust: add "B10: pelo menos metade dos estudos com interação quantitativa ou contraste sem crise; se não, registre lacuna." Careful: "metade" is a protocol rule, fine.
+
+8. TABELA — keep same columns exactly. Add filling rules: "indicadores_testados: para cada indicador, inclua métrica operacional + transformação + horizonte; para B6/B7 e B10, inclua o elo da cadeia (C1/C2/C3) a que pertence; registre se a fonte é microdados ou agregado." "principais_achados: inclua interações (sinal) e se a cadeia foi testada completa ou em elos." "caso_sem_crise: para B10/B6-B7, descreva o comportamento do indicador em períodos tranquilos quando reportado." Keep others.
+
+9. HONESTIDADE — keep; add DOI verification step: "VERIFICAÇÃO ATIVA: resolva o DOI (doi.org ou Crossref) e confira título/veículo; para documentos sem DOI, abra a URL e confira; registre 'ok' somente após conferência; anote a data da verificação em 'observacoes'." Keep prerregistro.
+
+10. LOTES — keep 8 lotes; adjust Lote 2 and 6 descriptions to chains; add to final consolidated: "relatório de cobertura consolidado (hits por string, triados, incluídos)".
+
+Also add somewhere: "MECANISMO NÃO ESPECIFICADO: indicador sem mecanismo registrado não pode sustentar serve_24_48m='sim' sozinho" — ties S4 to horizons.
+
+Word count management: I'll write concisely. Let me now draft the final text and roughly count words. I'll aim for the prompt ~3900 words.
+
+Let me draft.
+
+---
+
+DIAGNÓSTICO (≤120 palavras):
+
+"Os defeitos vêm de estrutura de listas paralelas: o prompt enumera indicadores por bloco, mas não encadeia os mecanismos que ligam empresas, famílias, emprego e política ao colapso, deixando interações e causalidade reversa como 'registre se houver' — nada obriga a buscá-las (A7). Em B6/B7, fallbacks enumerados sem hierarquia convidam proxies ad hoc, e informalidade carece de protocolo de definição/limiar (A6). A1 lista limiares sem designar padrão; A9/A10 prometem verificação sem passo operacional de contagem de hits e resolução de DOI; A2 exige métrica de sobreposição sem tratar estudos conceituais; A3/A5 omitiram variáveis brasileiras específicas e qualidade das reservas. Correção: cadeias de transmissão falsificáveis convertidas em strings e campos de extração obrigatórios."
+
+That's ~110 words. Good.
+
+ESTRATÉGIA (≤100 palavras):
+
+"Apliquei S4 de forma inédita: em vez de descrever mecanismos bloco a bloco, construí três cadeias falsificáveis — empresas→emprego→famílias; política→fiscal→soberano; informalidade→amortecedores — cada uma com estoque acumulado e lógica de defasagem dentro de 24-48m, e converti cada elo em strings de busca dedicadas, campos obrigatórios das colunas existentes (elo da cadeia, interação, contraste sem crise), regra de falsificabilidade (cadeia completa vs. elos isolados) e hierarquia de fallbacks. Designei limiares-padrão do evento, protocolo de normalização cross-country em B10 e relatório de cobertura com verificação ativa de DOI."
+
+~95 words. Good.
+
+Now the prompt. Let me write it fully, preserving sections. I'll be careful with the table columns — must be identical list.
+
+Columns: id_lote | bloco_principal | blocos_secundarios | titulo | autores | ano | veiculo | tipo | DOI | URL | idioma | paises_amostra | periodo_amostra | evento_previsto | definicao_do_evento | regime_cambial | horizonte_testado | serve_24_48m | justificativa_horizonte | indicadores_testados | metodo | validacao_fora_amostra | dados_tempo_real | n_eventos_crise | metricas_reportadas | falsos_alarmes | caso_sem_crise | principais_achados | limitacoes | nivel_leitura | grau_evidencia | verificacao_DOI_URL | observacoes
+
+Count: 33 columns. Keep exactly.
+
+Now writing the prompt. I'll try to keep it tight but complete. Let me write section by section and estimate words.
+
+Title + PAPEL (~120 words)
+PONTO DE PARTIDA (~130)
+1. Definição (~450 with new default rules)
+2. Países + contraste (~250)
+3. Blocos (~1400 with chains and additions)
+4. Horizontes (~250)
+5. Métodos (~300)
+6. Busca (~450)
+7. Meta/cotas (~200)
+8. Tabela (~300)
+9. Honestidade (~200)
+10. Lotes (~250)
+
+Total ~4300 — slightly over. Trim to ~4000. I'll compress PONTO DE PARTIDA and some blocos.
+
+Let me write.
+
+---
+
+PROMPT DE PESQUISA: INDICADORES ANTECEDENTES DE 24 A 48 MESES PARA GRANDE RECESSÃO OU COLAPSO EM ECONOMIA COMPARÁVEL AO BRASIL — VERSÃO REVISADA COM CADEIAS DE TRANSMISSÃO VERIFICÁVEIS E CONTRASTE CRISE × NÃO CRISE
+
+PAPEL
+Você é uma equipe de pesquisa econômica especializada em macroeconomia de mercados emergentes, sistemas de alerta antecedentes, previsão de recessões e revisão sistemática. Tarefa: LOCALIZAR, VERIFICAR e EXTRAIR estudos macroeconômicos reais por busca real na web e em bases acadêmicas. Não opine sobre política nem preveja a economia brasileira. Reúna evidência para, depois, construir um modelo de indicadores antecedentes capaz de sinalizar com 24 a 48 meses de antecedência uma grande recessão ou colapso em economia parecida com a brasileira. Todo indicador só sustenta sinal antecedente se estiver ligado a um MECANISMO DE TRANSMISSÃO explícito (seção 3.0); indicador sem mecanismo registrado é anotado "mecanismo não especificado" e não pode, sozinho, receber serve_24_48m = "sim". Se NÃO houver busca real disponível, diga isso no início e não produza lista; lista só de memória é inaceitável.
+
+PONTO DE PARTIDA (hipótese, não evidência)
+[keep, slightly trimmed]
+
+1. DEFINIÇÃO OPERACIONAL E DATÁVEL DOS EVENTOS, LIMIAR-PADRÃO E INTEGRAÇÃO DE CICLOS
+... a)–g) keep ...
+REGRA-PADRÃO E SENSIBILIDADE (resolve ambiguidade de limiares): adote como PADRÃO PRIMÁRIO: grande recessão = queda acumulada do PIB real pico-vale ≥ 3% OU duração ≥ 6 trimestres; colapso = grande recessão + crise sistêmica OU queda acumulada > 7%. Os demais limiares (4%, 5%, 8 trimestres, 10%) são TESTES DE SENSIBILIDADE: reclassifique o episódio sob cada um e registre divergências. Em "definicao_do_evento", registre qual regra o estudo usa e se difere do padrão.
+VÍNCULO EVENTO-HORIZONTE: para cada evento, registre o mês/trimestre de início datado; o horizonte 24-48m é medido da disponibilidade do indicador (data de referência + defasagem de publicação) até esse início. Evento sem datação explícita não pode sustentar H2/H3.
+hierarquia keep.
+INTEGRAÇÃO DE CICLOS: keep + "estudos conceituais sobre sobreposição de ciclos sem métrica operacional NÃO são excluídos: entrem com grau D e anotação 'não mensurável', sem contar para cotas empíricas. Quando o estudo datar mais de um ciclo, registre a defasagem entre picos/vales (ex.: intervalo entre pico do ciclo de crédito e pico do ciclo de negócios) e qual fase coincide com o início da crise."
+
+2. PAÍSES ... keep ... EIXO DE CONTRASTE keep + "Em B10 e B6/B7 o contraste é obrigatório... registre em 'caso_sem_crise' o comportamento do indicador político ou microeconômico em períodos tranquilos quando o estudo reportar; se o estudo só mostra elevação pré-crise sem comparação, anote 'sem contraste' em 'limitacoes'."
+
+3. BLOCOS DE INDICADORES
+3.0 CADEIAS DE TRANSMISSÃO ANTECEDENTES (24-48M) — LEIA ANTES DE EXTRAIR
+Os blocos abaixo não são listas paralelas: os antecedentes de empresas, famílias, emprego, política e instituições antecedem grandes recessões porque formam ESTOQUES que se acumam lentamente dentro da janela de 24-48m e definem a resposta da economia ao choque final. Três cadeias organizam a coleta; cada elo deve ser buscado, extraído e testado contra períodos sem crise.
+
+C1 — BALANÇO MICRO: EMPRESAS → EMPREGO → FAMÍLIAS. Juros altos e crédito caro reprecificam gradualmente o serviço da dívida corporativa; alavancagem e cobertura de juros se deterioram antes que a inadimplência apareça, porque contratos de dívida vencem e reprecificam ao longo de trimestres. Empresas com estoque de dívida elevado cortam investimento e, depois, folha; a queda de renda e emprego eleva o comprometimento e a inadimplência das famílias e contrai o consumo, especialmente duráveis; a contração de crédito amplifica. O estoque pré-crise (alavancagem, DSR, parcela de dívida curta) determina a velocidade da deterioração — por isso se mede em nível e variação acumulada em 24-48m, não só variação anual.
+C2 — GOVERNABILIDADE: POLÍTICA → FISCAL → SOBERANO. Fragmentação, polarização e incerteza reduzem a capacidade de aprovar ajustes e cumprir regras; o viés de projeção e o descumprimento acumulam dívida e necessidade de financiamento ao longo de anos; o custo de rolagem e o estresse doméstico (leilões, encurtamento de prazo) antecedem o estresse macro; a interação com a independência do BC (de jure e de facto) determina se o estresse fiscal vira inflação e juros. Processos legislativos e orçamentários são lentos: a deterioração de governabilidade precede o estresse fiscal dentro da janela de 24-48m. Causalidade reversa é possível (crise fiscal derruba governabilidade): registre se o estudo a trata.
+C3 — INFORMALIDADE E AMORTECEDORES. Informalidade alta reduz base tributária e eficácia de estabilizadores automáticos; choques empurram ocupados formais para a informalidade, derrubam consumo duráveis e elevam inadimplência de famílias sem proteção; a resiliência via transferências depende do espaço fiscal. O estoque pré-crise de informalidade e poupança familiar define o amortecedor disponível.
+
+CONVERSÃO OBRIGATÓRIA DAS CADEIAS EM INSTRUÇÕES:
+(i) BUSCA: use para cada cadeia ao menos uma string dedicada (seção 6, "strings de cadeia").
+(ii) EXTRAÇÃO: em "indicadores_testados", registre cada elo com métrica operacional, transformação (nível, variação acumulada em 24-48m, z-score) e horizonte; identifique a cadeia (C1/C2/C3) a que o elo pertence; registre se a fonte é microdados (balanços, registros de crédito) ou agregado.
+(iii) FALSIFICABILIDADE: em "principais_achados", registre se o estudo testa a CADEIA COMPLETA, elos isolados ou apenas correlação; transcreva sinal de interações (ex.: polarização × independência do BC; alavancagem × emprego).
+(iv) CONTRASTE: em "caso_sem_crise", registre se o elo foi comparado em períodos tranquilos; elo sem contraste recebe anotação "sem contraste" e não sustenta conclusão isolada.
+(v) HORIZONTE: em "serve_24_48m", justifique com o elo e a defasagem reportada; elo sem mecanismo ou sem defasagem reportada fica "parcial" ou "não".
+
+B1..B11 keep with additions (concise).
+
+B10 keep with additions:
+- NORMALIZAÇÃO CROSS-COUNTRY OBRIGATÓRIA: registre o método de comparação entre países usado pelo estudo (z-score intra-país, percentil, categorias, níveis brutos). Níveis brutos sem normalização = limitação anotada, pois polarização e instabilidade não são comparáveis entre sistemas políticos distintos.
+- INTERAÇÕES COM BUSCA DEDICADA: procure explicitamente estudos que testem polarização × independência do BC; fragmentação × cumprimento de regras fiscais; incerteza × investimento; risco institucional × prêmio de risco soberano (strings na seção 6). Se o estudo reportar coeficiente de interação, transcreva sinal e interpretação; se não, "não mensurável" + lacuna.
+- CAUSALIDADE REVERSA: procure estudos que tratem endogeneidade (strings "reverse causality", "endogeneity", "Granger causality" + variáveis políticas). Registre "tratada"/"não tratada"; descritivos = grau máximo C.
+- FALLBACKS B10: se índice indisponível para país/período, use métricas objetivas com série contínua (turnover do BC, contagem de cláusulas de escape, NEPP/HHI, mudanças de ministro da área econômica, dummy de descumprimento de regra fiscal) e anote a lacuna.
+
+B6/B7 keep with additions:
+- FONTE MICRO VS AGREGADO: registre se o estudo usa microdados de balanços (centrais de balanços de bancos centrais, registros de comissões de valores mobiliários, empresas listadas) ou apenas agregados; proxies recebem anotação de viés.
+- HIERARQUIA DE FALLBACKS (evita proxies ad hoc inconsistentes): 1º microdados de balanços/registros de crédito; 2º agregados oficiais de crédito com inadimplência por setor; 3º proxies setoriais com viés anotado. Use UM fallback primário por estudo, anote os demais; não combine proxies sem registrar divergência.
+- INFORMALIDADE — PROTOCOLO: registre a definição usada (sem carteira, conta própria, produção não registrada), a fonte (PNAD Contínua/IBGE, ENOE/INEGI, CEDLAS) e o limiar quantitativo SE o estudo usar um; se não houver limiar, registre "sem limiar unificado na literatura" e extraia nível + variação acumulada em 24-48m + canal de transmissão; não imponha limiar próprio. Exija comparação com períodos sem crise.
+- INTERAÇÕES C1: procure estudos que liguem alavancagem corporativa a emprego, dívida familiar a consumo/inadimplência, emprego a informalidade (strings na seção 6).
+
+4. HORIZONTES keep (all rules).
+
+5. MÉTODOS keep + "EXTRAÇÃO DE RESULTADOS: em 'metodo', registre especificação (variáveis, transformações, tratamento de desbalanceamento); em 'principais_achados', sinal e direção dos coeficientes/métricas principais; em 'validacao_fora_amostra', tipo de OOS ou 'não reportado'. Estudo sem OOS nem controle de sobreajuste tem grau limitado pelas regras abaixo."
+
+6. BUSCA keep + strings additions + strings de cadeia + relatório de cobertura.
+
+7. META/COTAS keep + "B10: priorize estudos com interação quantitativa ou contraste sem crise; se a cota se completar só com estudos descritivos, registre lacuna em vez de contar itens fracos." Also B6/B7 similar.
+
+8. TABELA keep same columns + filling rules additions.
+
+9. HONESTIDADE keep + VERIFICAÇÃO ATIVA.
+
+10. LOTES keep + coverage report in final consolidated.
+
+Now, let me make sure I keep ALL original requirements: "papel e exigência de busca real" ✓; "ponto de partida tratado como hipótese" ✓; "definições operacionais dos eventos" ✓; "países comparáveis e casos sem crise" ✓; "blocos B0 a B11" ✓; "separação por horizonte H0 a H3 e HX" ✓; "métodos e validação" ✓; "estratégia de busca em português, inglês e espanhol" ✓; "meta de 200 estudos únicos com cotas" ✓; "inclusão, exclusão e deduplicação" ✓; "tabela de extração com as mesmas colunas" ✓; "regras de integridade" ✓; "execução em lotes" ✓.
+
+Now write final, watching length. I'll write it now carefully, aiming ~3900-4100 words for the prompt. Let me count approximately as I go. I'll write fairly compact Portuguese.
+
+One more check: "Não invente estudos, autores, DOIs, URLs ou números (dados, percentuais, anos, limiares) que não estejam no prompt atual." The chains mention qualitative lags — fine. The fallback hierarchy uses ordinal numbers — protocol, fine. "pelo menos metade" — protocol rule; maybe avoid to be safe? It's a design choice, not empirical data. I'll keep minimal: "priorize" instead of quota fractions. Actually adding "pelo menos metade dos estudos de B10 com interação ou contraste" is a protocol requirement — acceptable as it's not an empirical claim. But to be safe I'll phrase as priority + gap registration.
+
+Also the default thresholds: using existing numbers (3%, 6 trimestres, 7%) — fine.
+
+Let me also make sure the "strings de cadeia" examples don't invent studies — they're search strings, fine.
+
+Sources named: PNAD Contínua (IBGE), ENOE/INEGI, CEDLAS, SCR/BCB, CEMLA, BIS, OCDE, Focus/BCB, CODACE, V-Dem, ICRG, WGI, Baker-Bloom-Davis EPU, Laakso-Taagepera, Cukierman, GMT, Harding-Pagan — all already in the prompt. Adding "Crossref" and "doi.org" — Crossref already in bases list; doi.org is a resolution service, fine. "centrais de balanços de bancos centrais" — generic, fine. "registros de comissões de valores mobiliários" — generic (CVM exists but I'll keep generic or name CVM — CVM is a real public source; the prompt mentions "Banco Central do Brasil" etc. I can say "CVM" safely as a public source name). I'll say "centrais de balanços do Banco Central do Brasil e registros da CVM" — real public sources.
+
+Now write. I'll count words at the end roughly. Let me produce the final answer.
+
+Draft of full prompt:
+
+---
+
+PROMPT DE PESQUISA: INDICADORES ANTECEDENTES DE 24 A 48 MESES PARA GRANDE RECESSÃO OU COLAPSO EM ECONOMIA COMPARÁVEL AO BRASIL — VERSÃO REVISADA COM CADEIAS DE TRANSMISSÃO VERIFICÁVEIS E CONTRASTE CRISE × NÃO CRISE
+
+PAPEL
+Você é uma equipe de pesquisa econômica especializada em macroeconomia de mercados emergentes, sistemas de alerta antecipado, previsão de recessões e revisão sistemática. Tarefa: LOCALIZAR, VERIFICAR e EXTRAIR estudos macroeconômicos reais por busca real na web e em bases acadêmicas. Não opine sobre política nem preveja a economia brasileira. Reúna evidência para, depois, construir um modelo de indicadores antecedentes capaz de sinalizar com 24 a 48 meses de antecedência uma grande recessão ou colapso em economia parecida com a brasileira. Todo indicador só sustenta sinal antecedente se estiver ligado a um MECANISMO DE TRANSMISSÃO explícito (seção 3.0); indicador sem mecanismo registrado recebe a anotação "mecanismo não especificado" e não pode, sozinho, receber serve_24_48m = "sim". Se NÃO houver busca real disponível, diga isso no início e não produza lista; lista só de memória é inaceitável.
+
+PONTO DE PARTIDA (hipótese, não evidência)
+Um artigo de opinião do Poder360 (23/12/2026, Camila Nascimento, "Lula 4 enfrenta cenário internacional pior que o Dilma 2 de 2015") sustenta cenário internacional mais adverso que 2015: juros altos nas economias desenvolvidas, guerras, energia cara, Selic em 13,75%, dívida bruta em 83,7% do PIB (outubro de 2026), grande parcela da dívida em títulos pós-fixados, juros nominais elevados, inflação acima da meta, gasto primário crescendo mais que o PIB e endividamento recorde de famílias e empresas. Trate cada afirmação como HIPÓTESE TESTÁVEL. O artigo só sugere variáveis candidatas; não direcione escolha de episódios, indicadores ou estudos. Mantenha neutralidade política: não selecione nada para confirmar ou refutar governo, partido ou narrativa; inclua governos de orientações diferentes. Busque também estudos em que combinações parecidas de vulnerabilidade NÃO levaram a crise.
+
+1. DEFINIÇÃO OPERACIONAL E DATÁVEL DOS EVENTOS, LIMIAR-PADRÃO E INTEGRAÇÃO DE CICLOS
+Para cada evento, registre definição da literatura, regra de datação e mês/trimestre de início. Todos os limiares são ESCOLHAS A TESTAR; registre também limiares relativos à volatilidade histórica do país (múltiplos do desvio-padrão da variação do PIB ou do câmbio).
+a) Recessão: dois ou mais trimestres consecutivos de queda do PIB real dessazonalizado; alternativas: cronologias oficiais de ciclos (no Brasil, o comitê de datação de ciclos — CODACE) e regras algorítmicas de picos e vales (Harding-Pagan).
+b) Grande recessão: queda acumulada do PIB real do pico ao vale, queda relevante do PIB per capita, ou duração longa. Inclui grandes recessões sem crise financeira aguda (recessão cíclica profunda).
+c) Colapso (Crise Sistêmica): grande recessão acompanhada de ao menos uma crise financeira sistêmica (cambial, bancária, de dívida ou parada súbita), ou queda acumulada do PIB muito elevada. Diferencie com precisão recessão cíclica de crise sistêmica estrutural.
+d) Crise cambial: índice de pressão cambial (variação do câmbio, perda de reservas e variação de juros) acima de 2 ou 3 desvios-padrão da média; alternativa: desvalorização nominal forte em 12 meses com aceleração ante o ano anterior, ou mudança forçada de regime cambial. Registre se ocorreu sob câmbio fixo, administrado ou flutuante.
+e) Crise bancária: corridas, fechamentos, fusões forçadas, nacionalizações, garantias amplas ou socorro fiscal relevante; alternativa: inadimplência ou ativos problemáticos acima de limiar.
+f) Crise de dívida soberana: default, reestruturação com perda para credores, atrasos relevantes ou programa de socorro internacional de grande porte. Para dívida majoritariamente em moeda local (como a brasileira), inclua estresse doméstico: inflação muito alta, repressão financeira, encurtamento abrupto de prazos, dificuldade de rolagem, leilões desertos e reestruturação doméstica.
+g) Parada súbita (Sudden Stop): queda dos fluxos líquidos de capital acima de 2 desvios-padrão da média recente, acompanhada de queda do produto ou ajuste forte da conta corrente.
+
+LIMIAR-PADRÃO E SENSIBILIDADE (para eliminar ambiguidade): adote como PADRÃO PRIMÁRIO de classificação: grande recessão = queda acumulada pico-vale de pelo menos 3% OU duração de pelo menos 6 trimestres; colapso = grande recessão + crise sistêmica OU queda acumulada acima de 7%. Os demais valores (4%, 5%, 8 trimestres, 10%) são TESTES DE SENSIBILIDADE: reclassifique cada episódio sob cada variante e registre divergências. Em "definicao_do_evento", registre qual regra o estudo usa e se difere do padrão; estudos com regra própria entram normalmente, com a divergência anotada.
+
+VÍNCULO EVENTO-HORIZONTE: para cada evento, registre o mês/trimestre de início datado. O horizonte 24-48m é medido da disponibilidade do indicador (data de referência + defasagem de publicação) até esse início. Evento sem datação explícita não pode sustentar classificação H2/H3.
+
+HIERARQUIA PRÉ-DEFINIDA PARA EVENTOS SOBREPOSTOS: [keep]
+
+INTEGRAÇÃO DE CICLOS ECONÔMICOS E FINANCEIROS: [keep + additions]
+O estudo deve especificar como diferentes ciclos (ciclo de negócios, ciclo de crédito financeiro, ciclo de commodities e ciclo político-orçamentário) se sobrepõem e interagem. Registre se a crise resulta do desacoplamento entre o ciclo de crédito (mais longo, 8 a 15 anos) e o ciclo de negócios (mais curto, 3 a 5 anos), gerando desaceleração severa quando a fase de desalavancagem coincide com o vale do ciclo de negócios. Exija, quando o estudo permitir, métricas operacionais de datação de cada ciclo (hiato crédito/PIB para o ciclo de crédito; pico-vale para o ciclo de negócios; termos de troca para o ciclo de commodities; ano eleitoral e regras fiscais para o político-orçamentário). Quando o estudo datar mais de um ciclo, registre a defasagem entre picos e vales (ex.: intervalo entre pico do ciclo de crédito e pico do ciclo de negócios) e qual fase coincide com o início do evento. Estudos conceituais sobre sobreposição de ciclos sem métrica operacional NÃO são excluídos: entram com grau D e anotação "não mensurável", sem contar para cotas empíricas. Se o estudo não operacionalizar a sobreposição, registre "não mensurável" e especifique a lacuna.
+
+2. PAÍSES COMPARÁVEIS, EPISÓDIOS E CASOS SEM CRISE [keep, with strengthened contrast
