@@ -1,0 +1,54 @@
+{
+ "label": "kilo:openrouter/free",
+ "tentativas": [
+  {
+   "t": "26/12 16:01:25",
+   "texto": "{\"A1\": {\"nota\": 9.0, \"defeito\": \"Definições de eventos e horizontes são extremamente detalhadas e registram múltiplos limiares, mas deixam a escolha dos valores críticos a cargo do pesquisador, o que pode introduzir flexibilidade de dados se não houver pré-registro rigoroso; o prompt mitiga isso ao exigir registro, mas a abertura permanece como principal defeito operacional.\"}, \"A2\": {\"nota\": 8.5, \"defeito\": \"Integração de ciclos (crédito, negócios, commodities, político-orçamentário) é bem conceituada, mas pressupõe disponibilidade de séries históricas longas para datação de ciclos (especialmente o ciclo de crédito de 8-15 anos), que são escassas ou inconsistentes em muitas economias emergentes comparáveis; o prompt reconhece a lacuna, mas a prática de medição permanece difícil.\"}, \"A3\": {\"nota\": 8.5, \"defeito\": \"Blocos monetário, de crédito e financeiro são abrangentes, porém os procedimentos de fallback para dados de crédito em economias emergentes (quando EBITDA/despesas financeiras por empresa não existem) são operacionalmente complexos e exigem julgamento qualitativo sobre proxies, o que pode variar entre estudos e introduzir inconsistência na extração.\"}, \"A4\": {\"nota\": 8.0, \"defeito\": \"Bloco fiscal e dívida trata bem composição e indicadores de estresse doméstico, mas a distinção entre estresse fiscal doméstico e crises de dívida externa em moeda local é teórica em muitos casos; indicadores universais de sustentabilidade fiscal além do resultado primário ainda são pouco padronizados na literatura internacional para emergentes.\"}, \"A5\": {\"nota\": 8.5, \"defeito\": \"Definição de parada súbita baseada em 2 desvios-padrão da volatilidade recente de fluxos de capital pode não ser comparável across países com diferentes níveis de abertura financeira e regimes de capital; o prompt reconhece a variabilidade, mas a padronização do limiar é o principal defeito aplicável.\"}, \"A6\": {\"nota\": 8.5, \"defeito\": \"Definição rigorosa de empresas zumbis (ICR<1 por 3 anos, idade>10) é amplamente inaplicável a mercados emergentes onde demonstrações financeiras detalhadas são escassas; embora o prompt liste fallbacks, a transição entre a definição canônica e os proxies pode gerar inconsistência na categorização entre os estudos incluídos.\"}, \"A7\": {\"nota\": 8.0, \"defeito\": \"Operacionalização de índices de independência do Banco Central (de jure vs. de facto) e polarização política requer séries históricas consistentes across múltiplos países, que frequentemente estão indisponíveis ou são revisados pós-fato; o prompt registra a lacuna e propõe fallbacks, mas a viabilidade prática de cobertura cross-country permanece como defeito central.\"}, \"A8\": {\"nota\": 8.5, \"defeito\": \"Checklist de validação econométrica é extremamente rigorosa e cobre todos os aspectos relevantes, porém a exigência de múltiplas métricas (OOS, dados em tempo real, estabilidade cross-country, etc.) pode excluir estudos que não reportam todos os itens, riscoando viés de seleção na revisão sistemática se não for gerenciada com ponderação.\"}, \"A9\": {\"nota\": 8.5, \"defeito\": \"Strings de busca booleanas em três línguas com filtros complexos são bem estruturadas, mas a dependência de bases de dados específicas (Google Scholar, Semantic Scholar, etc.) e restrições de indexação podem excluir estudos relevantes não indexados ou atrás de paywalls; o protocolo reconhece a necessidade de bola de neve, mas a cobertura inicial pode ser incompleta.\"}, \"A10\": {\"nota\": 9.0, \"defeito\": \"Regras de integridade e deduplicação são claras, porém o fallback de deduplicação por título normalizado + autor + ano apresenta risco de falsos merges ou splits se títulos variam entre working paper e versão publicada; o prompt prioriza DOI, mas a regra secundária é o principal ponto de atenção para integridade de lotes grandes.\"}}",
+   "status": "recebida"
+  }
+ ],
+ "valido": true,
+ "concluido": true,
+ "notas": {
+  "A1": {
+   "nota": 9.0,
+   "defeito": "Definições de eventos e horizontes são extremamente detalhadas e registram múltiplos limiares, mas deixam a escolha dos valores críticos a cargo do pesquisador, o que pode introduzir flexibilidade de dados se não houver pré-registro rigoroso; o prompt mitiga isso ao exigir registro, mas a abertura permanece como principal defeito operacional."
+  },
+  "A2": {
+   "nota": 8.5,
+   "defeito": "Integração de ciclos (crédito, negócios, commodities, político-orçamentário) é bem conceituada, mas pressupõe disponibilidade de séries históricas longas para datação de ciclos (especialmente o ciclo de crédito de 8-15 anos), que são escassas ou inconsistentes em muitas economias emergentes comparáveis; o prompt reconhece a lacuna, mas a prática de medição permanece difícil."
+  },
+  "A3": {
+   "nota": 8.5,
+   "defeito": "Blocos monetário, de crédito e financeiro são abrangentes, porém os procedimentos de fallback para dados de crédito em economias emergentes (quando EBITDA/despesas financeiras por empresa não existem) são operacionalmente complexos e exigem julgamento qualitativo sobre proxies, o que pode variar entre estudos e introduzir inconsistência na extração."
+  },
+  "A4": {
+   "nota": 8.0,
+   "defeito": "Bloco fiscal e dívida trata bem composição e indicadores de estresse doméstico, mas a distinção entre estresse fiscal doméstico e crises de dívida externa em moeda local é teórica em muitos casos; indicadores universais de sustentabilidade fiscal além do resultado primário ainda são pouco padronizados na literatura internacional para emergentes."
+  },
+  "A5": {
+   "nota": 8.5,
+   "defeito": "Definição de parada súbita baseada em 2 desvios-padrão da volatilidade recente de fluxos de capital pode não ser comparável across países com diferentes níveis de abertura financeira e regimes de capital; o prompt reconhece a variabilidade, mas a padronização do limiar é o principal defeito aplicável."
+  },
+  "A6": {
+   "nota": 8.5,
+   "defeito": "Definição rigorosa de empresas zumbis (ICR<1 por 3 anos, idade>10) é amplamente inaplicável a mercados emergentes onde demonstrações financeiras detalhadas são escassas; embora o prompt liste fallbacks, a transição entre a definição canônica e os proxies pode gerar inconsistência na categorização entre os estudos incluídos."
+  },
+  "A7": {
+   "nota": 8.0,
+   "defeito": "Operacionalização de índices de independência do Banco Central (de jure vs. de facto) e polarização política requer séries históricas consistentes across múltiplos países, que frequentemente estão indisponíveis ou são revisados pós-fato; o prompt registra a lacuna e propõe fallbacks, mas a viabilidade prática de cobertura cross-country permanece como defeito central."
+  },
+  "A8": {
+   "nota": 8.5,
+   "defeito": "Checklist de validação econométrica é extremamente rigorosa e cobre todos os aspectos relevantes, porém a exigência de múltiplas métricas (OOS, dados em tempo real, estabilidade cross-country, etc.) pode excluir estudos que não reportam todos os itens, riscoando viés de seleção na revisão sistemática se não for gerenciada com ponderação."
+  },
+  "A9": {
+   "nota": 8.5,
+   "defeito": "Strings de busca booleanas em três línguas com filtros complexos são bem estruturadas, mas a dependência de bases de dados específicas (Google Scholar, Semantic Scholar, etc.) e restrições de indexação podem excluir estudos relevantes não indexados ou atrás de paywalls; o protocolo reconhece a necessidade de bola de neve, mas a cobertura inicial pode ser incompleta."
+  },
+  "A10": {
+   "nota": 9.0,
+   "defeito": "Regras de integridade e deduplicação são claras, porém o fallback de deduplicação por título normalizado + autor + ano apresenta risco de falsos merges ou splits se títulos variam entre working paper e versão publicada; o prompt prioriza DOI, mas a regra secundária é o principal ponto de atenção para integridade de lotes grandes."
+  }
+ }
+}
