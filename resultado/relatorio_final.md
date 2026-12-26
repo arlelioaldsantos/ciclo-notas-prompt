@@ -1,6 +1,6 @@
 # Relatório do ciclo de melhoria do prompt de coleta de estudos
 
-Atualizado em 26/12/2026 07:57 (horário de Brasília). Em andamento; o ciclo segue até a meta ou até o teto de minutos do GitHub.
+Atualizado em 26/12/2026 08:22 (horário de Brasília). Em andamento; o ciclo segue até a meta ou até o teto de minutos do GitHub.
 
 Meta pedida: nota mínima 9,5 e média 9,9 em cada área. A meta não é informada aos avaliadores.
 
@@ -84,6 +84,7 @@ Regra de troca: ganho pareado médio por avaliador acima do ruído medido (0,17)
 | 49 | S8 | vaaya:deepseek/deepseek-v4.1-flash:free | rejeitada | - | - | - | - | candidata rejeitada na validação |
 | 50 | S1 | orcarouter:z-ai/glm-5.3-flash-free | rejeitada | - | - | - | - | candidata rejeitada na validação |
 | 51 | S2 | vaaya:deepseek/deepseek-v4.1-flash:free | rejeitada | - | - | - | - | candidata rejeitada na validação |
+| 52 | S3 | orcarouter:z-ai/glm-5.3-flash-free | rejeitada | - | - | - | - | candidata rejeitada na validação |
 
 Candidatas rejeitadas na validação:
 
@@ -125,8 +126,9 @@ Candidatas rejeitadas na validação:
 - ciclo 49 (vaaya:deepseek/deepseek-v4.1-flash:free, S8): orcarouter:z-ai/glm-5.3-flash-free: truncada: nao termina com o fechamento esperado (consolidado ... lacunas); perdeu secao obrigatoria: tabela de extracao; perdeu secao obrigatoria: ingles; perdeu secao obrigatoria: espanhol; perdeu horizonte H1; perdeu horizonte H2; perdeu colunas da tabela: id_lote, bloco_principal, blocos_secundarios, titulo, autores, veiculo; longa demais (5377 palavras); num
 - ciclo 50 (orcarouter:z-ai/glm-5.3-flash-free, S1): orcarouter:z-ai/glm-5.3-flash-free: truncada: nao termina com o fechamento esperado (consolidado ... lacunas); perdeu secao obrigatoria: metodos e validacao; perdeu secao obrigatoria: deduplicacao; perdeu secao obrigatoria: integridade; perdeu horizonte H0; perdeu horizonte H1; perdeu horizonte H2; perdeu horizonte H3; perdeu horizonte HX; perdeu colunas da tabela: blocos_secundarios, titulo, auto
 - ciclo 51 (vaaya:deepseek/deepseek-v4.1-flash:free, S2): vaaya:openai/gpt-oss-120b:free: truncada: falta o marcador final FIM_PROMPT>>>; truncada: nao termina com o fechamento esperado (consolidado ... lacunas); perdeu secao obrigatoria: portugues; perdeu secao obrigatoria: ingles; perdeu secao obrigatoria: espanhol; curta demais (2481 palavras contra 4573); numeros novos (possivelmente inventados): 100; tokenharbor:deepseek-v4-flash:free: truncada: fal
+- ciclo 52 (orcarouter:z-ai/glm-5.3-flash-free, S3): orcarouter:z-ai/glm-5.3-flash-free: truncada: nao termina com o fechamento esperado (consolidado ... lacunas); perdeu secao obrigatoria: integridade; numeros novos (possivelmente inventados): 100, 120, 1500, 1800, 3500, 4000, 4200
 
-Estratégias já tentadas: ciclo 32: S7 por vaaya:deepseek/deepseek-v4.1-flash:free; ciclo 33: S8 por orcarouter:z-ai/glm-5.3-flash-free; ciclo 34: S1 por tokenharbor:deepseek-v4-flash:free; ciclo 35: S2 por tokenharbor:deepseek-v4-flash:free; ciclo 36: S3 por orcarouter:deepseek/deepseek-v4.1-flash-1214-free; ciclo 37: S4 por zai:glm-4.7-flash; ciclo 38: S5 por orcarouter:deepseek/deepseek-v4.1-flash-1214-free; ciclo 39: S6 por tokenharbor:deepseek-v4-flash:free; ciclo 40: S7 por orcarouter:deepseek/deepseek-v4.1-flash-1214-free; ciclo 41: S8 por orcarouter:deepseek/deepseek-v4.1-flash-1214-free; ciclo 42: S1 por mistral:ministral-14b-latest; ciclo 43: S2 por vaaya:openai/gpt-oss-120b:free; ciclo 44: S3 por mistral:ministral-14b-latest; ciclo 45: S4 por vaaya:deepseek/deepseek-v4.1-flash:free; ciclo 46: S5 por vaaya:openai/gpt-oss-120b:free; ciclo 47: S6 por requesty:google/gemma-4-31b-it; ciclo 48: S7 por tokenharbor:deepseek-v4.1-flash:free; ciclo 49: S8 por vaaya:deepseek/deepseek-v4.1-flash:free; ciclo 50: S1 por orcarouter:z-ai/glm-5.3-flash-free; ciclo 51: S2 por vaaya:deepseek/deepseek-v4.1-flash:free
+Estratégias já tentadas: ciclo 33: S8 por orcarouter:z-ai/glm-5.3-flash-free; ciclo 34: S1 por tokenharbor:deepseek-v4-flash:free; ciclo 35: S2 por tokenharbor:deepseek-v4-flash:free; ciclo 36: S3 por orcarouter:deepseek/deepseek-v4.1-flash-1214-free; ciclo 37: S4 por zai:glm-4.7-flash; ciclo 38: S5 por orcarouter:deepseek/deepseek-v4.1-flash-1214-free; ciclo 39: S6 por tokenharbor:deepseek-v4-flash:free; ciclo 40: S7 por orcarouter:deepseek/deepseek-v4.1-flash-1214-free; ciclo 41: S8 por orcarouter:deepseek/deepseek-v4.1-flash-1214-free; ciclo 42: S1 por mistral:ministral-14b-latest; ciclo 43: S2 por vaaya:openai/gpt-oss-120b:free; ciclo 44: S3 por mistral:ministral-14b-latest; ciclo 45: S4 por vaaya:deepseek/deepseek-v4.1-flash:free; ciclo 46: S5 por vaaya:openai/gpt-oss-120b:free; ciclo 47: S6 por requesty:google/gemma-4-31b-it; ciclo 48: S7 por tokenharbor:deepseek-v4.1-flash:free; ciclo 49: S8 por vaaya:deepseek/deepseek-v4.1-flash:free; ciclo 50: S1 por orcarouter:z-ai/glm-5.3-flash-free; ciclo 51: S2 por vaaya:deepseek/deepseek-v4.1-flash:free; ciclo 52: S3 por orcarouter:z-ai/glm-5.3-flash-free
 
 ## Participantes da vigente (98)
 
@@ -231,8 +233,8 @@ gemini:gemini-3.5-flash-lite, gemini:gemini-flash-lite-latest, gemini:gemini-3.8
 
 Modelos no pool atual: 186. Capazes de ler o prompt inteiro: 149. Incapazes: 37.
 
-Rodada de fundo da versão vigente (incorporada a este processo): em andamento; ultima fatia em 26/12 07:57.
+Rodada de fundo da versão vigente (incorporada a este processo): em andamento; ultima fatia em 26/12 08:22.
 
-Minutos do GitHub usados (acumulado, com preparo, arredondado para cima): 1185 de 1700.
+Minutos do GitHub usados (acumulado, com preparo, arredondado para cima): 1210 de 1700.
 
 Provedores com cota diária esgotada agora: aethercomputee, bazaarlink, gemini, inferaft, regolo
