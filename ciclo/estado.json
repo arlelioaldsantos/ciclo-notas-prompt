@@ -58,7 +58,8 @@
   "ciclo 42: S1 por mistral:ministral-14b-latest",
   "ciclo 43: S2 por vaaya:openai/gpt-oss-120b:free",
   "ciclo 44: S3 por mistral:ministral-14b-latest",
-  "ciclo 45: S4 por vaaya:deepseek/deepseek-v4.1-flash:free"
+  "ciclo 45: S4 por vaaya:deepseek/deepseek-v4.1-flash:free",
+  "ciclo 46: S5 por vaaya:openai/gpt-oss-120b:free"
  ],
  "historico": [
   {
@@ -1576,10 +1577,26 @@
    "resultado": "candidata rejeitada na validação",
    "candidata": "rejeitada",
    "fim": "26/12 05:03"
+  },
+  {
+   "ciclo": 46,
+   "inicio": "26/12 05:13",
+   "vigente_antes": "v022_S5",
+   "dir": "ciclo/ciclo_046",
+   "gerador": "vaaya:openai/gpt-oss-120b:free",
+   "estrategia": "S5",
+   "problemas": [
+    "zai:glm-4.7-flash: igual a vigente",
+    "tokenharbor:deepseek-v4.1-flash:free: truncada: nao termina com o fechamento esperado (consolidado ... lacunas); longa demais (5146 palavras)",
+    "vaaya:openai/gpt-oss-120b:free: truncada: falta o marcador final FIM_PROMPT>>>; truncada: nao termina com o fechamento esperado (consolidado ... lacunas); numeros novos (possivelmente inventados): 100"
+   ],
+   "resultado": "candidata rejeitada na validação",
+   "candidata": "rejeitada",
+   "fim": "26/12 05:28"
   }
  ],
  "ger_idx": 14,
- "est_idx": 4,
+ "est_idx": 5,
  "falhas_estrategia": {},
  "ger_falhas": {
   "groq:openai/gpt-oss-120b": "contexto pequeno: HTTP 413: {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-120b` in organization `[org]` service tier `on_demand` on tokens per minute",
@@ -1608,8 +1625,8 @@
  "inicio": "24/12 00:36",
  "github": {
   "job_aberto": "51914720458-1-1798269628",
-  "minutos_job_parcial": 67,
-  "minutos_usados": 1033,
+  "minutos_job_parcial": 72,
+  "minutos_usados": 1038,
   "teto_minutos": 1700.0,
   "minutos_fechados": 966,
   "jobs": [
@@ -1637,12 +1654,5 @@
  "ultima_saida": {
   "motivo": "fim do tempo deste job",
   "quando": "25/12 19:00"
- },
- "em_curso": {
-  "ciclo": 46,
-  "dir": "ciclo/ciclo_046",
-  "fase": "gerando",
-  "vigente_antes": "v022_S5",
-  "inicio": "26/12 05:13"
  }
 }
