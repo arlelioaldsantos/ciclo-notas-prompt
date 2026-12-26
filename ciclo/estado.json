@@ -68,7 +68,8 @@
   "ciclo 52: S3 por orcarouter:z-ai/glm-5.3-flash-free",
   "ciclo 53: S4 por vaaya:deepseek/deepseek-v4.1-flash:free",
   "ciclo 54: S5 por orcarouter:z-ai/glm-5.3-flash-free",
-  "ciclo 55: S6 por vaaya:deepseek/deepseek-v4.1-flash:free"
+  "ciclo 55: S6 por vaaya:deepseek/deepseek-v4.1-flash:free",
+  "ciclo 56: S7 por orcarouter:z-ai/glm-5.3-flash-free"
  ],
  "historico": [
   {
@@ -1846,10 +1847,24 @@
    "resultado": "candidata rejeitada na validação",
    "candidata": "rejeitada",
    "fim": "26/12 09:15"
+  },
+  {
+   "ciclo": 56,
+   "inicio": "26/12 09:25",
+   "vigente_antes": "v022_S5",
+   "dir": "ciclo/ciclo_056",
+   "gerador": "orcarouter:z-ai/glm-5.3-flash-free",
+   "estrategia": "S7",
+   "problemas": [
+    "orcarouter:z-ai/glm-5.3-flash-free: truncada: nao termina com o fechamento esperado (consolidado ... lacunas); perdeu secao obrigatoria: ponto de partida; perdeu secao obrigatoria: metodos e validacao; perdeu secao obrigatoria: tabela de extracao; perdeu secao obrigatoria: integridade; perdeu secao obrigatoria: portugues; perdeu secao obrigatoria: ingles; perdeu secao obrigatoria: espanhol; perdeu horizonte H1; perdeu horizonte H2; perdeu colunas da tabela: id_lote, bloco_principal, blocos_secundarios, titulo, autores, veiculo; numeros novos (possivelmente inventados): 1,250, 10.1, 10.2, 10.3, 10.4, 100, 101, 102"
+   ],
+   "resultado": "candidata rejeitada na validação",
+   "candidata": "rejeitada",
+   "fim": "26/12 09:40"
   }
  ],
- "ger_idx": 4,
- "est_idx": 6,
+ "ger_idx": 9,
+ "est_idx": 7,
  "falhas_estrategia": {},
  "ger_falhas": {
   "groq:openai/gpt-oss-120b": "contexto pequeno: HTTP 413: {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-120b` in organization `[org]` service tier `on_demand` on tokens per minute",
@@ -1878,8 +1893,8 @@
  "inicio": "24/12 00:36",
  "github": {
   "job_aberto": "51914720458-1-1798269628",
-  "minutos_job_parcial": 318,
-  "minutos_usados": 1284,
+  "minutos_job_parcial": 322,
+  "minutos_usados": 1288,
   "teto_minutos": 1700.0,
   "minutos_fechados": 966,
   "jobs": [
@@ -1901,18 +1916,11 @@
   ]
  },
  "fundo": {
-  "situacao": "em andamento; ultima fatia em 26/12 09:25",
+  "situacao": "em andamento; ultima fatia em 26/12 09:40",
   "ultimo_dia": "2026-12-26"
  },
  "ultima_saida": {
   "motivo": "fim do tempo deste job",
-  "quando": "25/12 19:00"
- },
- "em_curso": {
-  "ciclo": 56,
-  "dir": "ciclo/ciclo_056",
-  "fase": "gerando",
-  "vigente_antes": "v022_S5",
-  "inicio": "26/12 09:25"
+  "quando": "26/12 09:40"
  }
 }
