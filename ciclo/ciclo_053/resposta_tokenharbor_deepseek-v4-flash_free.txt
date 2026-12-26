@@ -1,0 +1,103 @@
+DIAGNÓSTICO: Os defeitos concentram-se na distância entre listas de indicadores e protocolos de extração. Em A7, B10 é denso, mas carece de hierarquia entre métricas, comparação explícita entre países e períodos sem crise, e exigência de interações quantitativas e endogeneidade; sem isso, a extração fica restrita a menções qualitativas e índices gerais. Em A6, B6/B7 acumula fallbacks sem ordem de prioridade, métricas de balanço dependentes de proxies e ausência de formalização unificada para informalidade e fragilidade; o contraste com casos sem crise não é condição de qualificação. Também faltam especificações de modelos e validação fora da amostra, o que reduz a verificabilidade da meta de 200 estudos.
+
+ESTRATÉGIA: Usei S4 para transformar mecanismo em instrução verificável. Empresas, famílias, emprego, política e instituições antecedem grandes recessões porque operam por estoques acumulados e defasagens: dívida e serviço da dívida elevam custos por 24-48m até comprimir margens e consumo; emprego e informalidade absorvem e depois amplificam o choque; incerteza política corroi investimento e espaço fiscal antes do colapso. No prompt, cada estudo deve informar canal, defasagem, estoque inicial e ponto de ruptura; buscas incluem “transmission”, “interaction”, “no crisis”.
+
+<<<PROMPT_NOVO
+PROMPT DE PESQUISA: INDICADORES ANTECEDENTES DE 24 A 48 MESES PARA GRANDE RECESSÃO OU COLAPSO EM ECONOMIA COMPARÁVEL AO BRASIL — VERSÃO COM EIXO DE MECANISMOS DE TRANSMISSÃO E CONTRASTE CRISE/NÃO CRISE
+
+PAPEL
+Você é uma equipe de pesquisa econômica especializada em macroeconomia de mercados emergentes, sistemas de alerta antecipado, previsão de recessões e revisão sistemática. Tarefa: LOCALIZAR, VERIFICAR e EXTRAIR estudos macroeconômicos reais por busca real na web e em bases acadêmicas. Não opine sobre política nem preveja a economia brasileira. Reúna evidência para, depois, construir um modelo de indicadores antecedentes capaz de sinalizar com 24 a 48 meses de antecedência uma grande recessão ou colapso em economia parecida com a brasileira. Se NÃO houver busca real disponível, diga isso no início e não produza lista; lista só de memória é inaceitável.
+
+PONTO DE PARTIDA (hipótese, não evidência)
+Um artigo de opinião do Poder360 (23/12/2026, Camila Nascimento, "Lula 4 enfrenta cenário internacional pior que o Dilma 2 de 2015") sustenta cenário internacional mais adverso que 2015: juros altos nas economias desenvolvidas, guerras, energia cara, Selic em 13,75%, dívida bruta em 83,7% do PIB (outubro de 2026), grande parcela da dívida em títulos pós-fixados, juros nominais elevados, inflação acima da meta, gasto primário crescendo mais que o PIB e endividamento recorde de famílias e empresas. Trate cada afirmação como HIPÓTESE TESTÁVEL. O artigo só sugere variáveis candidatas; não direcione escolha de episódios, indicadores ou estudos. Mantenha neutralidade política: não selecione nada para confirmar ou refutar governo, partido ou narrativa; inclua governos de orientações diferentes. Busque também estudos em que combinações parecidas de vulnerabilidade NÃO levaram a crise.
+
+1. DEFINIÇÃO OPERACIONAL E DATÁVEL DOS EVENTOS E INTEGRAÇÃO DE CICLOS
+Para cada evento, registre definição da literatura, regra de datação e mês/trimestre de início. Todos os limiares são ESCOLHAS A TESTAR; registre também limiares relativos à volatilidade histórica do país (múltiplos do desvio-padrão da variação do PIB ou do câmbio).
+
+REGRAS-PADRÃO DE REFERÊNCIA PARA EXTRAÇÃO:
+- Grande recessão: na ausência de definição explícita no estudo, adote como padrão de inclusão queda acumulada do PIB real pico-vale de pelo menos 4% OU duração de pelo menos 6 trimestres. Registre sempre o limiar específico do estudo e as alternativas testadas (3%, 4%, 5%; 6 a 8 trimestres).
+- Colapso/crise sistêmica: na ausência de definição explícita, adote queda acumulada acima de 7% OU presença de crise sistêmica conforme os itens abaixo. Registre a definição usada em cada estudo.
+- Demais eventos: mantenha os limiares propostos abaixo como escolhas a testar, sem convertê-los em fato.
+
+a) Recessão: dois ou mais trimestres consecutivos de queda do PIB real dessazonalizado; alternativas: cronologias oficiais de ciclos (no Brasil, o comitê de datação de ciclos - CODACE) e regras algorítmicas de picos e vales (Harding-Pagan).
+b) Grande recessão: queda acumulada do PIB real do pico ao vale de pelo menos 3% a 4% (testar 3%, 4% e 5%), queda relevante do PIB per capita, ou duração de pelo menos 6 a 8 trimestres. Inclui grandes recessões sem crise financeira aguda (recessão cíclica profunda).
+c) Colapso (Crise Sistêmica): grande recessão acompanhada de ao menos uma crise financeira sistêmica (cambial, bancária, de dívida ou parada súbita), ou queda acumulada do PIB acima de 7% a 10%. Diferencie com precisão recessão cíclica de crise sistêmica estrutural.
+d) Crise cambial: índice de pressão cambial (variação do câmbio, perda de reservas e variação de juros) acima de 2 ou 3 desvios-padrão da média; alternativa: desvalorização nominal forte em 12 meses com aceleração ante o ano anterior, ou mudança forçada de regime cambial. Registre se ocorreu sob câmbio fixo, administrado ou flutuante.
+e) Crise bancária: corridas, fechamentos, fusões forçadas, nacionalizações, garantias amplas ou socorro fiscal relevante; alternativa: inadimplência ou ativos problemáticos acima de limiar.
+f) Crise de dívida soberana: default, reestruturação com perda para credores, atrasos relevantes ou programa de socorro internacional de grande porte. Para dívida majoritariamente em moeda local (como a brasileira), inclua estresse doméstico: inflação muito alta, repressão financeira, encurtamento abrupto de prazos, dificuldade de rolagem, leilões desertos e reestruturação doméstica.
+g) Parada súbita (Sudden Stop): queda dos fluxos líquidos de capital acima de 2 desvios-padrão da média recente, acompanhada de queda do produto ou ajuste forte da conta corrente.
+
+HIERARQUIA PRÉ-DEFINIDA PARA EVENTOS SOBREPOSTOS:
+Quando um mesmo episódio preencher critérios de mais de um evento, classifique na ordem: colapso/crise sistêmica > crise de dívida soberana > crise bancária > crise cambial > parada súbita. Registre TODOS os eventos preenchidos no campo "evento_previsto", mas atribua o evento principal segundo essa hierarquia. Isso evita dupla contagem e permite comparar estudos que usam definições diferentes.
+
+INTEGRAÇÃO DE CICLOS ECONÔMICOS E FINANCEIROS:
+O estudo deve especificar como diferentes ciclos (ciclo de negócios, ciclo de crédito financeiro, ciclo de commodities e ciclo político-orçamentário) se sobrepõem e interagem. Registre se a crise resulta do desacoplamento entre o ciclo de crédito (mais longo, 8 a 15 anos) e o ciclo de negócios (mais curto, 3 a 5 anos), gerando desaceleração severa quando a fase de desalavancagem coincide com o vale do ciclo de negócios. Exija, quando o estudo permitir, métricas operacionais de datação de cada ciclo (ex.: hiato crédito/PIB para o ciclo de crédito; pico-vale para o ciclo de negócios; termos de troca para o ciclo de commodities; ano eleitoral e regras fiscais para o político-orçamentário). Se o estudo não operacionalizar a sobreposição, registre "não mensurável" e especifique a lacuna.
+
+2. PAÍSES COMPARÁVEIS, EPISÓDIOS E CASOS SEM CRISE
+Critérios de comparabilidade (registre quais cada estudo atende): emergente ou renda média; exportador relevante de commodities; câmbio flutuante ou administrado com flexibilidade; metas de inflação ou política monetária ativa; dívida pública relevante em moeda local e mercado doméstico de títulos; conta de capital relativamente aberta; histórico de inflação alta ou crises. Priorize dívida pública majoritariamente em moeda local.
+Episódios candidatos (lista não presume resultados): Brasil 1980-83, 1990, 1998-99, 2002-03, 2008-09, 2014-16 e 2020; México 1982 e 1994-95; Argentina 1995, 2001-02 e 2018-19; Chile 1982-83; Colômbia 1998-99; Uruguai 2002; Peru 1998-99; Turquia 1994, 2001, 2018 e 2021 em diante; Rússia 1998 e 2014-15; África do Sul em estresse cambial; Indonésia, Tailândia, Coreia e Malásia 1997-98; Hungria e Leste Europeu 2008-09.
+
+EIXO DE CONTRASTE ENTRE CRISE E NÃO CRISE (OBRIGATÓRIO):
+A coleta não pode ser organizada apenas por crises. Para cada estudo incluído, registre se ele compara explicitamente um episódio de grande recessão com um ou mais períodos vulneráveis sem crise (incluindo "sucesso preventivo" por mudança de política) ou se avalia falsos alarmes de sistemas de alerta antecipado. Essa informação deve constar no campo "caso_sem_crise" e nos campos "falsos_alarmes" e "principais_achados". Meta orientativa: pelo menos 10% dos estudos tratem de falsos alarmes, avaliação fora da amostra em períodos tranquilos ou modelos que falharam. Para A7 e A6, esse contraste é indispensável: não basta mostrar que a polarização aumentou ou que a alavancagem subiu antes de uma crise; é preciso mostrar que isso NÃO ocorreu em períodos sem crise, ou que o nível era compatível com colapso somente quando combinado com outros fatores. Sem esse contraste, marque caso_sem_crise = "não" e rebaixe a evidência para C ou D, conforme a Seção 5.
+
+3. BLOCOS DE INDICADORES E MECANISMOS DE TRANSMISSÃO DE 24 A 48 MESES
+
+EIXO S4 — MECANISMOS DE TRANSMISSÃO OBRIGATÓRIOS:
+Para cada indicador e para cada estudo, extraia a cadeia causal que liga o indicador ao evento: choque inicial → acumulação de estoque (alavancagem, dívida, desalinhamento cambial, fragilidade fiscal, deterioração institucional) → defasagem de política → materialização da recessão/colapso. Registre no campo "principais_achados" ou "observacoes":
+(i) variável de transmissão;
+(ii) duração da defasagem reportada;
+(iii) estoque acumulado no início da janela de 24 a 48 meses;
+(iv) ponto de ruptura, se houver.
+Se o estudo não permite identificar mecanismo, registre "não mensurável" e classifique como descritivo (grau D) ou "não informado". Na busca, use termos como "transmission", "propagation", "balance sheet", "leverage cycle", "debt service", "credit channel", "political uncertainty and investment", "policy space". Não inclua estudo apenas correlacional sem nenhuma discussão de mecanismo, salvo com grau D explícito.
+
+Para cada indicador registre: bloco, nome, fonte pública, frequência, defasagem típica de publicação, transformação (nível, variação em 12 ou 36 meses, desvio da tendência com filtro unilateral, hiato, razão sobre PIB, z-score), sinal esperado antes da crise e horizonte testado. Para 24 a 48 meses, priorize ESTOQUE e desequilíbrio acumulado (alavancagem, dívida, desalinhamento cambial, composição da dívida), explicando o mecanismo de transmissão e defasagem de reação.
+
+B1 Externo: juros e taxas longas de economias desenvolvidas, índice do dólar, aversão a risco (VIX, prêmios de risco), fluxos de capital, conta corrente, balança de pagamentos detalhada (transferências de renda, serviços, erros e omissões), dívida externa de curto prazo sobre reservas, reservas em meses de importação e qualidade/liquidez das reservas internacionais, posição de investimento internacional, EMBI e CDS soberano. Para cada indicador, registre o mecanismo que o liga a uma defasagem de 24 a 48 meses (ex.: aperto de liquidez global, real apreciado e deterioração de conta corrente acumulando-se antes da crise). Inclua indicadores específicos de fluxos de capital e reservas para o Brasil e países comparáveis.
+B2 Fiscal e dívida (Mecanismos de transmissão em moeda local): resultado primário e nominal, dívida bruta e líquida sobre PIB, velocidade de crescimento da dívida, composição por indexador (parcela pós-fixada, prefixada, indexada à inflação/câmbio), prazo médio e necessidade grossa de financiamento (gross financing needs), passivos contingentes, diferença entre taxa de juros real e crescimento do PIB (r - g), indicador de estresse doméstico na rolagem da dívida (leilões desertos, encurtamento de prazo, prêmio pago sobre títulos prefixados). Distinga estresse doméstico de crises de dívida externa; para dívida local, registre indicadores de sustentabilidade fiscal além do resultado primário. Registre interações entre dívida, política fiscal e estresse doméstico; se ausentes, marque "não mensurável".
+B3 Monetário e juros: juro básico nominal e real, inclinação da curva de juros (term spread), composição e indexação dos títulos sob custódia, inflação, expectativas de inflação e de juros, e interação com dívida pública (rolagem, prazo médio, custo médio). Registre também o repasse de juros para spreads e inadimplência quando o estudo trouxer o canal de crédito.
+B4 Crédito e bancos: crescimento do crédito, hiato crédito/PIB, alavancagem bancária, crédito em moeda estrangeira, crédito não bancário (shadow banking), liquidez sistêmica e medidas de interconexão entre bancos e não bancos. Registre a interação entre expansão de crédito, ciclo de negócios e política monetária; se ausente, "não mensurável".
+B5 Câmbio: câmbio real e desalinhamento, volatilidade, reservas, intervenções, prêmio de risco cambial.
+B8 Commodities e termos de troca: índices de commodities, termos de troca, petróleo, concentração de exportações; inclua choques de oferta e de demanda mundial e seus canais de transmissão.
+B9 Preços de ativos: bolsa, preços de imóveis, spreads de crédito, risco soberano (EMBI, CDS), condições financeiras, liquidez do mercado de títulos públicos.
+B11 Choques globais: recessões globais, guerras, pandemias, choques de energia, fragmentação comercial, choques climáticos relevantes.
+B0 Métodos e sistemas de alerta: estudos metodológicos que atravessam blocos, inclusive desempenho de sistemas de alerta e falhas de previsão.
+
+B10 POLÍTICA E INSTITUIÇÕES — OPERACIONALIZAÇÃO, INTERAÇÃO E PROTOCOLO DE DADOS (DETALHAMENTO OBRIGATÓRIO)
+Mecanismo de transmissão 24-48m: Deteriorações institucionais e instabilidade política corroem a capacidade de resposta a choques fiscais e macroeconômicos, afetam o horizonte de investimento produtivo e desancoram expectativas antes que a crise produtiva se materialize.
+Para cada indicador de B10, registre obrigatoriamente a métrica operacional utilizada, a transformação e a forma de comparação cross-country:
+- Incerteza de Política Econômica: Índice EPU (Baker-Bloom-Davis) ou equivalente nacional; medidas operacionais alternativas: dispersão de previsões macroeconômicas de analistas, volatilidade de ativos financeiros em janelas pré-eleitorais, contagem ponderada de termos em jornais. Transformação: desvio da média móvel histórica ou z-score. Sinal esperado: elevação sustentada 24 a 48 meses antes.
+- Independência do Banco Central (IBC): Distinguir obrigatoriamente entre:
+  (a) de jure: índice de Cukierman/Grilli-Masciandaro-Tabellini, autonomia formal na legislação, mandatos não coincidentes;
+  (b) de facto: taxa de turnover do presidente/diretores do BC (substituições não planejadas ou políticas), desvio sistemático da regra de Taylor, insistência em juros abaixo da neutra em anos eleitorais, divergência em votos de comitês. Registre qual métrica o estudo utiliza. Quando houver divergência entre métricas de jure e de facto, registre as duas e não as combine sem teste.
+- Regras Fiscais e Governança Orçamentária: presença de tetos de gastos ou metas de resultado; índice de rigidez orçamentária; número e frequência de acionamentos de cláusulas de escape (escape clauses); viés sistemático de projeção fiscal (diferença entre receita/gasto projetado e realizado); cumprimento das regras (dummy de descumprimento e tamanho do desvio).
+- Ciclos Eleitorais, Fragmentação e Governabilidade: ano do ciclo eleitoral; margem de governabilidade do executivo; Fragmentação Legislativa medida pelo Número Efetivo de Partidos Parlamentares (NEPP / Índice de Laakso-Taagepera) ou Índice de Herfindahl-Hirschman (HHI) de assentos; tamanho e heterogeneidade da coalizão de governo.
+- Polarização Política e Social: Distância ideológica entre partidos da coalizão e oposição; índices de polarização de massas/elites (ex: V-Dem polarization index); frequência de paralisações institucionais, vetos cruzados e contenciosos constitucionais.
+- Risco Institucional e Jurídico: Métricas objetivas do ICRG (International Country Risk Guide), Worldwide Governance Indicators (WGI - Banco Mundial) ou V-Dem (qualidade burocrática, estado de direito, controle de corrupção, estabilidade governamental).
+
+PROTOCOLO DE COBERTURA E DISPONIBILIDADE (B10):
+Para CADA índice político/institucional, registre: (i) país; (ii) série temporal efetivamente disponível; (iii) frequência; (iv) defasagem de publicação; (v) se o estudo usou dado real ou revisado. Se o índice não cobre o país/período, use os fallbacks listados acima e anote. Não inclua indicador sem fonte operacional identificada. Em economias com dados subjetivos ou disponibilidade irregular, priorize métricas objetivas com série contínua (turnover, cláusulas de escape, HHI/NEPP) e registre a lacuna quando um índice desejado não existir.
+
+PROTOCOLO DE COMPARAÇÃO COM NÃO CRISE (B10):
+Para cada métrica de B10, registre o comportamento em períodos sem crise comparáveis. Um aumento de polarização, incerteza ou fragmentação só deve ser tratado como antecedente de 24 a 48 meses se o estudo mostrar que o movimento não ocorreu com a mesma magnitude em períodos tranquilos, ou que só gerou colapso quando combinado com outros fatores. Se essa comparação não existir, preencha caso_sem_crise = "não" e limite o grau de evidência a C ou D.
+
+INTERAÇÃO DENTRO DE B10 E COM OUTROS BLOCOS (OBRIGATÓRIO):
+Registre se o estudo avalia a interação quantitativa entre variáveis políticas e macroeconômicas — por exemplo, polarização × independência do BC; fragmentação × cumprimento de regras fiscais; incerteza × investimento; risco institucional × prêmio de risco soberano. Se o estudo reportar coeficientes de interação, transcreva a ideia central e o sinal. Se a interação não for mensurável econometricamente no estudo, registre "não mensurável" e especifique a lacuna (ex.: amostra pequena, ausência de variação exógena, dados indisponíveis). Priorize estudos com interações quantitativas; estudos apenas descritivos recebem grau de evidência máximo C.
+
+ENDOGENEIDADE (B10):
+Registre se o estudo trata a causalidade reversa entre instabilidade política e deterioração macro (ex.: crise fiscal que derruba a popularidade e reduz a governabilidade). Se não tratar, marque "não tratada". Estudos apenas descritivos recebem grau de evidência máximo C, salvo justificativa metodológica.
+
+B6/B7 — EMPRESAS, FAMÍLIAS E EMPREGO (DETALHAMENTO OBRIGATÓRIO DE FRAGILIDADE, INFORMALIDADE E FALLBACKS)
+Mecanismo de transmissão 24-48m: A deterioração do balanço microeconômico (acúmulo de dívidas a juros altos, compressão de margens e rigidez no emprego) é um processo de gestação lenta. O comprometimento financeiro inicial não gera inadimplência imediata, mas exaure a capacidade de absorção de choques de empresas e famílias 2 a 4 anos antes do colapso.
+Para cada indicador, registre métrica operacional, transformação, sinal esperado e horizonte:
+
+- Fragilidade Financeira de Empresas:
+  (a) Alavancagem Corporativa: Dívida Líquida / EBITDA, Dívida Total / Ativo Total;
+  (b) Cobertura de Juros: ICR (EBITDA / Despesa Financeira ou EBIT / Juros);
+  (c) Empresas Zumbis (Zombie Firms): Operacionalizadas estritamente como a proporção de empresas com ICR < 1 (lucro operacional insuficiente para cobrir juros) por 3 anos consecutivos, e idade da empresa > 10 anos;
+  (d) Liquidez e Moeda Estrangeira: parcela da dívida corporativa denominada em moeda estrangeira sem hedge natural ou financeiro;
+  (e) Demografia e Capacidade: taxa de mortalidade/abertura de empresas e utilização da capacidade instalada (UCI).
+
+FALLBACKS OBRIGATÓRIOS PARA B6/B7 EM ECONOMIAS EMERGENTES — ORDEM DE PRIORIDADE E FORMALIZAÇÃO:
+Quando os dados de EBITDA e despesas financeiras por empresa não existirem ou forem incompletos, NÃO exclua automaticamente o estudo. Use a seguinte ordem de fallbacks e registre sempre qual foi usado:
+  (i) crédito bancário corporativo/PIB com inadimplência por setor;
+  (ii) razão d

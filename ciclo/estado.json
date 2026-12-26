@@ -65,7 +65,8 @@
   "ciclo 49: S8 por vaaya:deepseek/deepseek-v4.1-flash:free",
   "ciclo 50: S1 por orcarouter:z-ai/glm-5.3-flash-free",
   "ciclo 51: S2 por vaaya:deepseek/deepseek-v4.1-flash:free",
-  "ciclo 52: S3 por orcarouter:z-ai/glm-5.3-flash-free"
+  "ciclo 52: S3 por orcarouter:z-ai/glm-5.3-flash-free",
+  "ciclo 53: S4 por vaaya:deepseek/deepseek-v4.1-flash:free"
  ],
  "historico": [
   {
@@ -1797,10 +1798,26 @@
    "resultado": "candidata rejeitada na validação",
    "candidata": "rejeitada",
    "fim": "26/12 08:12"
+  },
+  {
+   "ciclo": 53,
+   "inicio": "26/12 08:22",
+   "vigente_antes": "v022_S5",
+   "dir": "ciclo/ciclo_053",
+   "gerador": "vaaya:deepseek/deepseek-v4.1-flash:free",
+   "estrategia": "S4",
+   "problemas": [
+    "vaaya:openai/gpt-oss-120b:free: truncada: falta o marcador final FIM_PROMPT>>>; truncada: nao termina com o fechamento esperado (consolidado ... lacunas); perdeu secao obrigatoria: execucao em lotes; numeros novos (possivelmente inventados): 1,2, 1,5, 2,5, 6.1, 6.2, 6.3, 6.4, 80",
+    "tokenharbor:deepseek-v4-flash:free: truncada: falta o marcador final FIM_PROMPT>>>; truncada: nao termina com o fechamento esperado (consolidado ... lacunas); perdeu secao obrigatoria: separacao por horizonte; perdeu secao obrigatoria: metodos e validacao; perdeu secao obrigatoria: estrategia de busca; perdeu secao obrigatoria: meta e cotas; perdeu secao obrigatoria: deduplicacao; perdeu secao obrigatoria: tabela de extracao; perdeu secao obrigatoria: integridade; perdeu secao obrigatoria: execucao em lotes; perdeu secao obrigatoria: portugues; perdeu secao obrigatoria: ingles; perdeu secao obrigatoria: espanhol; perdeu horizonte H0; perdeu horizonte H1; perdeu horizonte H2; perdeu horizonte H3; perdeu horizonte HX; perdeu colunas da tabela: id_lote, bloco_principal, blocos_secundarios, titulo, autores, veiculo",
+    "vaaya:deepseek/deepseek-v4.1-flash:free: truncada: falta o marcador final FIM_PROMPT>>>; truncada: nao termina com o fechamento esperado (consolidado ... lacunas); perdeu secao obrigatoria: meta e cotas; perdeu secao obrigatoria: deduplicacao; perdeu secao obrigatoria: tabela de extracao; perdeu secao obrigatoria: integridade; perdeu secao obrigatoria: execucao em lotes; perdeu colunas da tabela: id_lote, bloco_principal, blocos_secundarios, titulo, autores, veiculo"
+   ],
+   "resultado": "candidata rejeitada na validação",
+   "candidata": "rejeitada",
+   "fim": "26/12 08:31"
   }
  ],
- "ger_idx": 12,
- "est_idx": 3,
+ "ger_idx": 23,
+ "est_idx": 4,
  "falhas_estrategia": {},
  "ger_falhas": {
   "groq:openai/gpt-oss-120b": "contexto pequeno: HTTP 413: {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-120b` in organization `[org]` service tier `on_demand` on tokens per minute",
@@ -1829,8 +1846,8 @@
  "inicio": "24/12 00:36",
  "github": {
   "job_aberto": "51914720458-1-1798269628",
-  "minutos_job_parcial": 247,
-  "minutos_usados": 1213,
+  "minutos_job_parcial": 252,
+  "minutos_usados": 1218,
   "teto_minutos": 1700.0,
   "minutos_fechados": 966,
   "jobs": [
@@ -1858,12 +1875,5 @@
  "ultima_saida": {
   "motivo": "fim do tempo deste job",
   "quando": "25/12 19:00"
- },
- "em_curso": {
-  "ciclo": 53,
-  "dir": "ciclo/ciclo_053",
-  "fase": "gerando",
-  "vigente_antes": "v022_S5",
-  "inicio": "26/12 08:22"
  }
 }
