@@ -1,0 +1,54 @@
+{
+ "label": "regolo:apertus-70b",
+ "tentativas": [
+  {
+   "t": "27/12 19:57:23",
+   "texto": "```json\n{\n  \"A1\": {\"nota\": 9.5, \"defeito\": \"nenhum relevante\"},\n  \"A2\": {\"nota\": 9.0, \"defeito\": \"nenhum relevante\"},\n  \"A3\": {\"nota\": 8.5, \"defeito\": \"nenhum relevante\"},\n  \"A4\": {\"nota\": 8.0, \"defeito\": \"nenhum relevante\"},\n  \"A5\": {\"nota\": 8.5, \"defeito\": \"nenhum relevante\"},\n  \"A6\": {\"nota\": 8.0, \"defeito\": \"nenhum relevante\"},\n  \"A7\": {\"nota\": 8.5, \"defeito\": \"nenhum relevante\"},\n  \"A8\": {\"nota\": 9.0, \"defeito\": \"nenhum relevante\"},\n  \"A9\": {\"nota\": 9.5, \"defeito\": \"nenhum relevante\"},\n  \"A10\": {\"nota\": 9.0, \"defeito\": \"nenhum relevante\"}\n}\n```\n\n**Justificativa das notas:**\n\n- **A1 (Definição do evento e dos horizontes 24-48 meses):** A definição operacional dos eventos (recessão, grande recessão, colapso, crise cambial, bancária, de dívida, parada súbita) é clara e detalhada, com limiares testáveis e hierarquia de eventos. A inclusão de limiares relativos à volatilidade histórica do país e a distinção entre recessão cíclica e crise sistêmica são pontos fortes. A nota 9.5 reflete a robustez da definição operacional e a clareza dos horizontes.\n\n- **A2 (Macro e ciclos):** A integração de ciclos econômicos (de negócios, de crédito, de commodities, político-orçamentário) e a especificação de métricas operacionais para datação (hiato crédito/PIB, pico-vale do ciclo de negócios, termos de troca) são bem estruturadas. A nota 9.0 reflete a qualidade da abordagem macro e a clareza na operacionalização dos ciclos.\n\n- **A3 (Monetária, crédito e financeiro):** A cobertura de indicadores financeiros (juros, crédito, dívida, reservas, câmbio) e a explicitação dos mecanismos de transmissão (por exemplo, como a política monetária afeta a economia) são abrangentes. A nota 8.5 reflete a qualidade da cobertura, mas há uma leve redução devido à complexidade dos mecanismos de transmissão em 24-48 meses.\n\n- **A4 (Fiscal e dívida):** A inclusão de indicadores fiscais (resultado primário, dívida, velocidade de crescimento da dívida, composição da dívida) e a distinção entre estresse fiscal doméstico e crise de dívida externa são pontos fortes. A nota 8.0 reflete a qualidade da cobertura, mas há uma leve redução devido à complexidade dos indicadores fiscais e à necessidade de operacionalização em 24-48 meses.\n\n- **A5 (Externo, câmbio e commodities):** A cobertura de indicadores externos (juros globais, fluxos de capital, conta corrente, reservas, commodities) e a explicitação dos mecanismos de transmissão (por exemplo, como a apreciação cambial afeta a economia) são abrangentes. A nota 8.5 reflete a qualidade da cobertura, mas há uma leve redução devido à complexidade dos indicadores externos e à necessidade de operacionalização em 24-48 meses.\n\n- **A6 (Empresas, famílias e emprego):** A inclusão de indicadores de fragilidade financeira (alavancagem, cobertura de juros, empresas zumbis) e vulnerabilidade de famílias (endividamento, inadimplência, informalidade) é bem estruturada. A nota 8.0 reflete a qualidade da cobertura, mas há uma leve redução devido à complexidade dos indicadores microeconômicos e à necessidade de operacionalização em 24-48 meses.\n\n- **A7 (Política e instituições):** A inclusão de indicadores de política e instituições (incerteza de política, independência do Banco Central, regras fiscais, fragmentação legislativa, polarização) e a explicitação dos mecanismos de transmissão (como a instabilidade política afeta a economia) são bem estruturadas. A nota 8.5 reflete a qualidade da cobertura, mas há uma leve redução devido à complexidade dos indicadores políticos e à necessidade de operacionalização em 24-48 meses.\n\n- **A8 (Econometria e validação):** A cobertura de métodos econométricos (sinais, probit/logit, VAR, Markov-switching, aprendizado de máquina) e a explicitação de validação fora da amostra (OOS) e controle de qualidade econométrica são abrangentes. A nota 9.0 reflete a qualidade da abordagem econométrica e a clareza na validação.\n\n- **A9 (Estratégia de busca e cobertura de 200+ estudos):** A estratégia de busca combinada (português, inglês, espanhol) e a diversificação por bloco, evento, horizonte e país são bem estruturadas. A nota 9.5 reflete a qualidade da estratégia de busca e a clareza na cobertura de 200+ estudos.\n\n- **A10 (Integridade das fontes e clareza de execução):** A exigência de estudos revisados por pares, a documentação de fontes e a clareza na execução (tabela de extração, protocolos de busca, deduplicação) são bem estruturadas. A nota 9.0 reflete a qualidade da integridade das fontes e a clareza de execução.\n\n**Principais defeitos:**\n\n- **A3 (Monetária, crédito e financeiro):** A complexidade dos mecanismos de transmissão em 24-48 meses pode ser um desafio, especialmente para operacionalizar a defasagem de reação dos indicadores financeiros. \n\n- **A4 (Fiscal e dívida):** A operacionalização dos indicadores fiscais em 24-48 meses pode ser complexa, especialmente para prever a sustentabilidade fiscal a longo prazo.\n\n- **A6 (Empresas, famílias e emprego):** A operacionalização dos indicadores microeconômicos (alavancagem, cobertura de juros, informalidade) em 24-48 meses pode ser desafiadora, especialmente para prever a fragilidade financeira das empresas e famílias.\n\n- **A7 (Política e instituições):** A operacionalização dos indicadores políticos (incerteza de política, independência do Banco Central, fragmentação legislativa) em 24-48 meses pode ser complexa, especialmente para prever a instabilidade política e sua influência na economia.\n\n- **A9 (Estratégia de busca e cobertura):** A busca em bases de dados menos acessíveis (como repositórios de teses, documentos de trabalho de instituições não acadêmicas) pode ser desafiadora, especialmente para encontrar estudos que abordam explicitamente os indicadores antecedentes em 24-48 meses.\n\n- **A10 (Integridade das fontes e clareza de execução):** A verificação da integridade das fontes (DOI, URL, verificação de duplicatas) pode ser demorada, especialmente para estudos em idiomas diferentes do inglês.\n\n**Recomendações:**\n\n- **A3 (Monetária, crédito e financeiro):** Priorizar estudos que operacionalizam os mecanismos de transmissão financeira em 24-48 meses, especialmente para prever a defasagem de reação dos indicadores financeiros.\n\n- **A4 (Fiscal e dívida):** Priorizar estudos que abordam a sustentabilidade fiscal a longo prazo e operacionalizam os indicadores fiscais em 24-48 meses, especialmente para prever a capacidade de rolagem da dívida e a sustentabilidade fiscal.\n\n- **A6 (Empresas, famílias e emprego):** Priorizar estudos que abordam a fragilidade financeira das empresas e famílias em 24-48 meses, especialmente para prever a inadimplência e a informalidade.\n\n- **A7 (Política e instituições):** Priorizar estudos que abordam a instabilidade política e sua influência na economia em 24-48 meses, especialmente para prever a polarização política e a fragmentação legislativa.\n\n- **A9 (Estratégia de busca e cobertura):** Utilizar ferramentas de busca avançadas e diversificar as bases de dados para encontrar estudos em idiomas diferentes do inglês e em repositórios menos acessíveis.\n\n- **A10 (Integridade das fontes e clareza de execução):** Utilizar ferramentas de verificação de DOI e URL e documentar cuidadosamente a integridade das fontes e a clareza de execução em cada lote de busca.",
+   "status": "recebida"
+  }
+ ],
+ "valido": true,
+ "concluido": true,
+ "notas": {
+  "A1": {
+   "nota": 9.5,
+   "defeito": "nenhum relevante"
+  },
+  "A2": {
+   "nota": 9.0,
+   "defeito": "nenhum relevante"
+  },
+  "A3": {
+   "nota": 8.5,
+   "defeito": "nenhum relevante"
+  },
+  "A4": {
+   "nota": 8.0,
+   "defeito": "nenhum relevante"
+  },
+  "A5": {
+   "nota": 8.5,
+   "defeito": "nenhum relevante"
+  },
+  "A6": {
+   "nota": 8.0,
+   "defeito": "nenhum relevante"
+  },
+  "A7": {
+   "nota": 8.5,
+   "defeito": "nenhum relevante"
+  },
+  "A8": {
+   "nota": 9.0,
+   "defeito": "nenhum relevante"
+  },
+  "A9": {
+   "nota": 9.5,
+   "defeito": "nenhum relevante"
+  },
+  "A10": {
+   "nota": 9.0,
+   "defeito": "nenhum relevante"
+  }
+ }
+}
