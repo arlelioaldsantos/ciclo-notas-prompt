@@ -2623,8 +2623,8 @@
  "inicio": "24/12 00:36",
  "github": {
   "job_aberto": "52126383116-1-1798383464",
-  "minutos_job_parcial": 152,
-  "minutos_usados": 1848,
+  "minutos_job_parcial": 157,
+  "minutos_usados": 1853,
   "teto_minutos": 1000000.0,
   "minutos_fechados": 1696,
   "jobs": [
@@ -2671,8 +2671,40 @@
  "em_curso": {
   "ciclo": 71,
   "dir": "ciclo/ciclo_071",
-  "fase": "gerando",
+  "fase": "comparando",
   "vigente_antes": "v022_S5",
-  "inicio": "27/12 14:12"
+  "inicio": "27/12 14:12",
+  "g": {
+   "gerador": "requesty:google/gemma-4-31b-it",
+   "estrategia": "S6",
+   "estrategia_desc": "Comparabilidade e regimes: detalhe como regimes cambiais, fiscais e institucionais diferentes mudam os antecedentes, e peca estudos que testem se indicadores de A6 e A7 funcionam em economias comparaveis ao Brasil.",
+   "rejeitadas": [
+    {
+     "gerador": "tokenharbor:deepseek-v4-flash:free",
+     "estrategia": "S6",
+     "problemas": [
+      "truncada: falta o marcador final FIM_PROMPT>>>",
+      "truncada: nao termina com o fechamento esperado (consolidado ... lacunas)",
+      "perdeu secao obrigatoria: separacao por horizonte",
+      "perdeu secao obrigatoria: metodos e validacao",
+      "perdeu secao obrigatoria: estrategia de busca",
+      "perdeu secao obrigatoria: meta e cotas",
+      "perdeu secao obrigatoria: deduplicacao",
+      "perdeu secao obrigatoria: tabela de extracao",
+      "perdeu secao obrigatoria: integridade",
+      "perdeu secao obrigatoria: execucao em lotes",
+      "perdeu secao obrigatoria: portugues",
+      "perdeu secao obrigatoria: ingles",
+      "perdeu secao obrigatoria: espanhol",
+      "perdeu horizonte H0",
+      "perdeu horizonte H1",
+      "perdeu horizonte H2",
+      "perdeu horizonte H3",
+      "perdeu colunas da tabela: id_lote, bloco_principal, blocos_secundarios, titulo, autores, veiculo"
+     ]
+    }
+   ]
+  },
+  "comparacao_inicio": 1798392709.6494193
  }
 }
