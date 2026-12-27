@@ -1,0 +1,668 @@
+{
+  "total_estudos": 446,
+  "total_mencoes_indicadores": 1223,
+  "modelos_pool_usados": [
+    "gemini:gemini-3.1-flash-lite",
+    "gemini:gemini-3.5-flash",
+    "gemini:gemini-3.5-flash-lite",
+    "gemini:gemini-flash-lite-latest",
+    "groq:openai/gpt-oss-120b",
+    "groq:openai/gpt-oss-20b",
+    "groq:openai/gpt-oss-safeguard-20b",
+    "groq:qwen/qwen3.8-27b",
+    "mistral:ministral-3b-latest",
+    "openrouter:nvidia/nemotron-3.5-lightning:free"
+  ],
+  "resumo_categorias": [
+    {
+      "categoria": "juros_e_curva",
+      "estudos_duas_leituras": 43,
+      "estudos_uma_leitura": 82,
+      "estudos_24_48m": 2,
+      "antecedencia_mediana_meses": "12"
+    },
+    {
+      "categoria": "credito_bancario",
+      "estudos_duas_leituras": 41,
+      "estudos_uma_leitura": 91,
+      "estudos_24_48m": 2,
+      "antecedencia_mediana_meses": "12"
+    },
+    {
+      "categoria": "outros",
+      "estudos_duas_leituras": 19,
+      "estudos_uma_leitura": 109,
+      "estudos_24_48m": 0,
+      "antecedencia_mediana_meses": "4"
+    },
+    {
+      "categoria": "atividade_e_producao",
+      "estudos_duas_leituras": 18,
+      "estudos_uma_leitura": 53,
+      "estudos_24_48m": 1,
+      "antecedencia_mediana_meses": "21.5"
+    },
+    {
+      "categoria": "cambio",
+      "estudos_duas_leituras": 16,
+      "estudos_uma_leitura": 42,
+      "estudos_24_48m": 1,
+      "antecedencia_mediana_meses": "12.5"
+    },
+    {
+      "categoria": "reservas_internacionais",
+      "estudos_duas_leituras": 15,
+      "estudos_uma_leitura": 20,
+      "estudos_24_48m": 0,
+      "antecedencia_mediana_meses": "2"
+    },
+    {
+      "categoria": "divida_externa",
+      "estudos_duas_leituras": 12,
+      "estudos_uma_leitura": 21,
+      "estudos_24_48m": 0,
+      "antecedencia_mediana_meses": "não informado"
+    },
+    {
+      "categoria": "bolsa_e_ativos",
+      "estudos_duas_leituras": 11,
+      "estudos_uma_leitura": 39,
+      "estudos_24_48m": 2,
+      "antecedencia_mediana_meses": "36"
+    },
+    {
+      "categoria": "inflacao",
+      "estudos_duas_leituras": 9,
+      "estudos_uma_leitura": 22,
+      "estudos_24_48m": 0,
+      "antecedencia_mediana_meses": "12"
+    },
+    {
+      "categoria": "politica_monetaria",
+      "estudos_duas_leituras": 8,
+      "estudos_uma_leitura": 29,
+      "estudos_24_48m": 0,
+      "antecedencia_mediana_meses": "não informado"
+    },
+    {
+      "categoria": "solidez_bancaria",
+      "estudos_duas_leituras": 8,
+      "estudos_uma_leitura": 22,
+      "estudos_24_48m": 0,
+      "antecedencia_mediana_meses": "não informado"
+    },
+    {
+      "categoria": "fluxos_de_capital",
+      "estudos_duas_leituras": 8,
+      "estudos_uma_leitura": 19,
+      "estudos_24_48m": 0,
+      "antecedencia_mediana_meses": "12"
+    },
+    {
+      "categoria": "confianca",
+      "estudos_duas_leituras": 8,
+      "estudos_uma_leitura": 15,
+      "estudos_24_48m": 0,
+      "antecedencia_mediana_meses": "1"
+    },
+    {
+      "categoria": "conta_corrente",
+      "estudos_duas_leituras": 6,
+      "estudos_uma_leitura": 17,
+      "estudos_24_48m": 1,
+      "antecedencia_mediana_meses": "24"
+    },
+    {
+      "categoria": "comercio_exterior",
+      "estudos_duas_leituras": 6,
+      "estudos_uma_leitura": 16,
+      "estudos_24_48m": 0,
+      "antecedencia_mediana_meses": "12"
+    },
+    {
+      "categoria": "precos_imoveis",
+      "estudos_duas_leituras": 6,
+      "estudos_uma_leitura": 15,
+      "estudos_24_48m": 0,
+      "antecedencia_mediana_meses": "não informado"
+    },
+    {
+      "categoria": "commodities_e_termos_de_troca",
+      "estudos_duas_leituras": 6,
+      "estudos_uma_leitura": 11,
+      "estudos_24_48m": 0,
+      "antecedencia_mediana_meses": "12"
+    },
+    {
+      "categoria": "divida_publica",
+      "estudos_duas_leituras": 5,
+      "estudos_uma_leitura": 19,
+      "estudos_24_48m": 0,
+      "antecedencia_mediana_meses": "não informado"
+    },
+    {
+      "categoria": "emprego",
+      "estudos_duas_leituras": 4,
+      "estudos_uma_leitura": 11,
+      "estudos_24_48m": 0,
+      "antecedencia_mediana_meses": "9"
+    },
+    {
+      "categoria": "endividamento_familias",
+      "estudos_duas_leituras": 4,
+      "estudos_uma_leitura": 10,
+      "estudos_24_48m": 1,
+      "antecedencia_mediana_meses": "48"
+    },
+    {
+      "categoria": "incerteza_politica",
+      "estudos_duas_leituras": 4,
+      "estudos_uma_leitura": 10,
+      "estudos_24_48m": 0,
+      "antecedencia_mediana_meses": "7"
+    },
+    {
+      "categoria": "investimento_e_produtividade",
+      "estudos_duas_leituras": 4,
+      "estudos_uma_leitura": 7,
+      "estudos_24_48m": 0,
+      "antecedencia_mediana_meses": "não informado"
+    },
+    {
+      "categoria": "deficit_fiscal",
+      "estudos_duas_leituras": 3,
+      "estudos_uma_leitura": 9,
+      "estudos_24_48m": 0,
+      "antecedencia_mediana_meses": "não informado"
+    },
+    {
+      "categoria": "spread_risco_soberano",
+      "estudos_duas_leituras": 2,
+      "estudos_uma_leitura": 12,
+      "estudos_24_48m": 0,
+      "antecedencia_mediana_meses": "12"
+    },
+    {
+      "categoria": "endividamento_empresas",
+      "estudos_duas_leituras": 2,
+      "estudos_uma_leitura": 9,
+      "estudos_24_48m": 0,
+      "antecedencia_mediana_meses": "não informado"
+    },
+    {
+      "categoria": "renda_e_consumo",
+      "estudos_duas_leituras": 2,
+      "estudos_uma_leitura": 6,
+      "estudos_24_48m": 0,
+      "antecedencia_mediana_meses": "12"
+    },
+    {
+      "categoria": "condicoes_financeiras_globais",
+      "estudos_duas_leituras": 1,
+      "estudos_uma_leitura": 18,
+      "estudos_24_48m": 0,
+      "antecedencia_mediana_meses": "não informado"
+    },
+    {
+      "categoria": "instituicoes",
+      "estudos_duas_leituras": 1,
+      "estudos_uma_leitura": 14,
+      "estudos_24_48m": 0,
+      "antecedencia_mediana_meses": "não informado"
+    },
+    {
+      "categoria": "inadimplencia",
+      "estudos_duas_leituras": 0,
+      "estudos_uma_leitura": 1,
+      "estudos_24_48m": 0,
+      "antecedencia_mediana_meses": "não informado"
+    }
+  ],
+  "ranking_consolidado": [
+    {
+      "rank": 1,
+      "indicador": "Crescimento do Crédito",
+      "area": "credito_alavancagem",
+      "sinal_esperado": 1,
+      "antecedencia_meses": "24-48",
+      "evidencia_24_48m": "alta",
+      "serie_publica_brasil": "CRESCIMENTO_CREDITO_TRIMESTRAL",
+      "racional_economico": "Expansão excessiva do crédito precede bolhas e desalavancagem forçada."
+    },
+    {
+      "rank": 2,
+      "indicador": "Crescimento do PIB real",
+      "area": "atividade_emprego",
+      "sinal_esperado": -1,
+      "antecedencia_meses": "24-48",
+      "evidencia_24_48m": "alta",
+      "serie_publica_brasil": "Crescimento do PIB real trimestral (IBGE)",
+      "racional_economico": "Desaceleração persistente do PIB sinaliza perda de dinamismo estrutural."
+    },
+    {
+      "rank": 3,
+      "indicador": "Gap do Produto",
+      "area": "atividade_emprego",
+      "sinal_esperado": -1,
+      "antecedencia_meses": "24-48",
+      "evidencia_24_48m": "alta",
+      "serie_publica_brasil": "Gap do Produto (IBGE)",
+      "racional_economico": "Hiato negativo indica capacidade ociosa e risco de recessão deflacionária."
+    },
+    {
+      "rank": 4,
+      "indicador": "Taxa de Câmbio Efetiva Real",
+      "area": "externo_cambio",
+      "sinal_esperado": 1,
+      "antecedencia_meses": "24-48",
+      "evidencia_24_48m": "alta",
+      "serie_publica_brasil": "Taxa de Câmbio Efetiva Real (IPCA) - BCB",
+      "racional_economico": "Sobrevalorização cambial prolongada gera desequilíbrios na balança comercial."
+    },
+    {
+      "rank": 5,
+      "indicador": "Deficit da Conta Corrente",
+      "area": "externo_cambio",
+      "sinal_esperado": -1,
+      "antecedencia_meses": "24-48",
+      "evidencia_24_48m": "alta",
+      "serie_publica_brasil": "Deficit da conta corrente (BCB)",
+      "racional_economico": "Dependência de capital externo para financiar déficits correntes aumenta vulnerabilidade."
+    },
+    {
+      "rank": 6,
+      "indicador": "Oferta de Moeda M2",
+      "area": "monetaria_juros",
+      "sinal_esperado": 1,
+      "antecedencia_meses": "24-48",
+      "evidencia_24_48m": "alta",
+      "serie_publica_brasil": "Banco Central do Brasil - M2",
+      "racional_economico": "Contração abrupta da liquidez monetária precede crises de crédito."
+    },
+    {
+      "rank": 7,
+      "indicador": "Curva de Juros (3M-10Y)",
+      "area": "monetaria_juros",
+      "sinal_esperado": 1,
+      "antecedencia_meses": "24-48",
+      "evidencia_24_48m": "alta",
+      "serie_publica_brasil": "Curva de juros brasileira (3M-10Y)",
+      "racional_economico": "Inversão da curva reflete expectativas de recessão futura."
+    },
+    {
+      "rank": 8,
+      "indicador": "Lacuna de Crédito",
+      "area": "credito_alavancagem",
+      "sinal_esperado": 1,
+      "antecedencia_meses": "24-48",
+      "evidencia_24_48m": "media",
+      "serie_publica_brasil": "LACUNA_CREDITO_GDP",
+      "racional_economico": "Desvio do crédito em relação à tendência histórica do PIB."
+    },
+    {
+      "rank": 9,
+      "indicador": "Gap de Crédito-PIB",
+      "area": "credito_alavancagem",
+      "sinal_esperado": 1,
+      "antecedencia_meses": "24-48",
+      "evidencia_24_48m": "media",
+      "serie_publica_brasil": "GAP_CREDITO_PIB",
+      "racional_economico": "Alavancagem excessiva do setor privado em relação ao PIB."
+    },
+    {
+      "rank": 10,
+      "indicador": "Índice de Fragilidade do Setor Bancário",
+      "area": "financeiro_ativos",
+      "sinal_esperado": 1,
+      "antecedencia_meses": "24-48",
+      "evidencia_24_48m": "media",
+      "serie_publica_brasil": "Inadimplência Carteira de Crédito (BCB)",
+      "racional_economico": "Aumento da inadimplência reduz a capacidade de intermediação financeira."
+    },
+    {
+      "rank": 11,
+      "indicador": "Desalinhamento da Taxa de Câmbio Real",
+      "area": "externo_cambio",
+      "sinal_esperado": 1,
+      "antecedencia_meses": "24-48",
+      "evidencia_24_48m": "alta",
+      "serie_publica_brasil": "Indicador de Desalinhamento Cambial (IPCA)",
+      "racional_economico": "Desvio dos fundamentos cambiais sinaliza risco de ajuste abrupto."
+    },
+    {
+      "rank": 12,
+      "indicador": "Saldo da Conta Corrente",
+      "area": "externo_cambio",
+      "sinal_esperado": -1,
+      "antecedencia_meses": "24-48",
+      "evidencia_24_48m": "alta",
+      "serie_publica_brasil": "Saldo da conta corrente (BCB)",
+      "racional_economico": "Indicador de desequilíbrios externos estruturais."
+    },
+    {
+      "rank": 13,
+      "indicador": "Spread Longo-Curto",
+      "area": "monetaria_juros",
+      "sinal_esperado": -1,
+      "antecedencia_meses": "12-24",
+      "evidencia_24_48m": "media",
+      "serie_publica_brasil": "Spread NTN-B 2035 e DI 1 ano",
+      "racional_economico": "Sinalizador clássico de estresse no mercado de renda fixa."
+    },
+    {
+      "rank": 14,
+      "indicador": "Custo de Hedge em Dólar",
+      "area": "externo_cambio",
+      "sinal_esperado": 1,
+      "antecedencia_meses": "12-24",
+      "evidencia_24_48m": "media",
+      "serie_publica_brasil": "Taxa de câmbio futura (forward) menos spot",
+      "racional_economico": "Aumento do custo de proteção indica desconfiança externa."
+    },
+    {
+      "rank": 15,
+      "indicador": "Preço de Risco Doméstico",
+      "area": "financeiro_ativos",
+      "sinal_esperado": 1,
+      "antecedencia_meses": "12-24",
+      "evidencia_24_48m": "media",
+      "serie_publica_brasil": "Spread de crédito corporativo",
+      "racional_economico": "Prêmio de risco elevado encarece o financiamento das empresas."
+    },
+    {
+      "rank": 16,
+      "indicador": "Fluxos Líquidos de Capital Externo",
+      "area": "externo_cambio",
+      "sinal_esperado": -1,
+      "antecedencia_meses": "12-24",
+      "evidencia_24_48m": "media",
+      "serie_publica_brasil": "Investimentos em Carteira no País (BCB)",
+      "racional_economico": "Saída de capital volátil precede crises de balanço de pagamentos."
+    },
+    {
+      "rank": 17,
+      "indicador": "Importações",
+      "area": "externo_cambio",
+      "sinal_esperado": 1,
+      "antecedencia_meses": "12-24",
+      "evidencia_24_48m": "media",
+      "serie_publica_brasil": "Valor das importações (IBGE)",
+      "racional_economico": "Queda nas importações reflete contração da demanda interna."
+    },
+    {
+      "rank": 18,
+      "indicador": "Boom de Crédito",
+      "area": "credito_alavancagem",
+      "sinal_esperado": 1,
+      "antecedencia_meses": "12-24",
+      "evidencia_24_48m": "baixa",
+      "serie_publica_brasil": "BOOM_CREDITO_TRIMESTRAL",
+      "racional_economico": "Ciclos de boom e bust no crédito bancário."
+    },
+    {
+      "rank": 19,
+      "indicador": "Vulnerabilidade Bancária",
+      "area": "financeiro_ativos",
+      "sinal_esperado": 1,
+      "antecedencia_meses": "12-24",
+      "evidencia_24_48m": "baixa",
+      "serie_publica_brasil": "Índice de Estresse Financeiro (BCB)",
+      "racional_economico": "Indicador sintético de estresse no sistema financeiro."
+    },
+    {
+      "rank": 20,
+      "indicador": "Taxa de Inflação ao Consumidor",
+      "area": "monetaria_juros",
+      "sinal_esperado": 1,
+      "antecedencia_meses": "12-24",
+      "evidencia_24_48m": "baixa",
+      "serie_publica_brasil": "IPCA - Variação Acumulada em 12 Meses",
+      "racional_economico": "Inflação descontrolada força aperto monetário recessivo."
+    }
+  ],
+  "mapeamento_bruto_lotes": [
+    {
+      "nome": "crescimento do crédito",
+      "area": "credito_alavancagem",
+      "sinal_esperado": 1,
+      "antecedencia_meses_tipica": "24-48",
+      "evidencia_24_48m": "alta",
+      "serie_brasil_sugerida": "CRESCIMENTO_CREDITO_TRIMESTRAL",
+      "justificativa_curta": "Expansão rápida do crédito costuma preceder crises de demanda em economias emergentes.",
+      "modelo_ia": "groq:openai/gpt-oss-120b",
+      "lote": 1
+    },
+    {
+      "nome": "lacuna de crédito",
+      "area": "credito_alavancagem",
+      "sinal_esperado": 1,
+      "antecedencia_meses_tipica": "24-48",
+      "evidencia_24_48m": "media",
+      "serie_brasil_sugerida": "LACUNA_CREDITO_GDP",
+      "justificativa_curta": "A diferença entre crédito disponível e necessidade de crédito (gap) sinaliza vulnerabilidade financeira.",
+      "modelo_ia": "groq:openai/gpt-oss-120b",
+      "lote": 1
+    },
+    {
+      "nome": "gap de crédito-pib",
+      "area": "credito_alavancagem",
+      "sinal_esperado": 1,
+      "antecedencia_meses_tipica": "24-48",
+      "evidencia_24_48m": "media",
+      "serie_brasil_sugerida": "GAP_CREDITO_PIB",
+      "justificativa_curta": "Um aumento do gap indica excesso de alavancagem que antecede recessões.",
+      "modelo_ia": "groq:openai/gpt-oss-120b",
+      "lote": 1
+    },
+    {
+      "nome": "boom de crédito",
+      "area": "credito_alavancagem",
+      "sinal_esperado": 1,
+      "antecedencia_meses_tipica": "12-24",
+      "evidencia_24_48m": "baixa",
+      "serie_brasil_sugerida": "BOOM_CREDITO_TRIMESTRAL",
+      "justificativa_curta": "Picos de crédito de curta duração podem ser precursores de choques de liquidez.",
+      "modelo_ia": "groq:openai/gpt-oss-120b",
+      "lote": 1
+    },
+    {
+      "nome": "Curva de Juros (Spread Longo-Curto)",
+      "area": "monetaria_juros",
+      "sinal_esperado": -1,
+      "antecedencia_meses_tipica": "12-24",
+      "evidencia_24_48m": "media",
+      "serie_brasil_sugerida": "Spread entre NTN-B 2035 e DI 1 ano (ou inversão da curva)",
+      "justificativa_curta": "A inversão ou achatamento da curva de juros é um dos indicadores mais robustos para prever recessões, sinalizando expectativas de queda de atividade futura.",
+      "modelo_ia": "groq:qwen/qwen3.8-27b",
+      "lote": 2
+    },
+    {
+      "nome": "Custo de Hedge em Dólar",
+      "area": "externo_cambio",
+      "sinal_esperado": 1,
+      "antecedencia_meses_tipica": "12-24",
+      "evidencia_24_48m": "media",
+      "serie_brasil_sugerida": "Taxa de câmbio futura (forward) menos spot, ou prêmio de risco soberano em moeda estrangeira",
+      "justificativa_curta": "O aumento do custo para se proteger contra a desvalorização do real indica estresse no setor externo e vulnerabilidade a choques globais.",
+      "modelo_ia": "groq:qwen/qwen3.8-27b",
+      "lote": 2
+    },
+    {
+      "nome": "Preço de Risco Doméstico (Domestic Price of Risk)",
+      "area": "financeiro_ativos",
+      "sinal_esperado": 1,
+      "antecedencia_meses_tipica": "12-24",
+      "evidencia_24_48m": "media",
+      "serie_brasil_sugerida": "Spread de crédito corporativo (BDRs ou debêntures) ou volatilidade do Ibovespa",
+      "justificativa_curta": "O aumento do prêmio de risco exigido por investidores domésticos reflete a percepção de maior incerteza e risco de crédito, antecedendo crises.",
+      "modelo_ia": "groq:qwen/qwen3.8-27b",
+      "lote": 2
+    },
+    {
+      "nome": "Vulnerabilidade Bancária (Market-based)",
+      "area": "financeiro_ativos",
+      "sinal_esperado": 1,
+      "antecedencia_meses_tipica": "12-24",
+      "evidencia_24_48m": "baixa",
+      "serie_brasil_sugerida": "Índice de Estresse Financeiro (FSI) ou spread de crédito bancário",
+      "justificativa_curta": "Medidas baseadas no mercado de vulnerabilidade bancária capturam o estresse no sistema financeiro que frequentemente precede contrações econômicas.",
+      "modelo_ia": "groq:qwen/qwen3.8-27b",
+      "lote": 2
+    },
+    {
+      "nome": "Curva de juros brasileira",
+      "area": "monetaria_juros",
+      "sinal_esperado": 1,
+      "antecedencia_meses_tipica": "12-24",
+      "evidencia_24_48m": "alta",
+      "serie_brasil_sugerida": "Curva de juros brasileira (3M-10Y)",
+      "justificativa_curta": "Alta curva de juros precede recessões em 24-48 meses, evidenciada em 154 estudos.",
+      "modelo_ia": "groq:openai/gpt-oss-20b",
+      "lote": 3
+    },
+    {
+      "nome": "PIB",
+      "area": "atividade_emprego",
+      "sinal_esperado": -1,
+      "antecedencia_meses_tipica": "24-48",
+      "evidencia_24_48m": "alta",
+      "serie_brasil_sugerida": "PIB anual (IBGE)",
+      "justificativa_curta": "Muitos estudos mostram queda do PIB antecede recessão",
+      "modelo_ia": "groq:openai/gpt-oss-safeguard-20b",
+      "lote": 4
+    },
+    {
+      "nome": "crescimento do PIB real",
+      "area": "atividade_emprego",
+      "sinal_esperado": -1,
+      "antecedencia_meses_tipica": "24-48",
+      "evidencia_24_48m": "alta",
+      "serie_brasil_sugerida": "Crescimento do PIB real trimestral (IBGE)",
+      "justificativa_curta": "Declínio no crescimento real precede recessão em 79 menções",
+      "modelo_ia": "groq:openai/gpt-oss-safeguard-20b",
+      "lote": 4
+    },
+    {
+      "nome": "gap do produto",
+      "area": "atividade_emprego",
+      "sinal_esperado": -1,
+      "antecedencia_meses_tipica": "24-48",
+      "evidencia_24_48m": "alta",
+      "serie_brasil_sugerida": "Gap do Produto (IBGE)",
+      "justificativa_curta": "Gap maior que 0 sinaliza desaceleração futura",
+      "modelo_ia": "groq:openai/gpt-oss-safeguard-20b",
+      "lote": 4
+    },
+    {
+      "nome": "Taxa de Câmbio Real",
+      "area": "externo_cambio",
+      "sinal_esperado": 1,
+      "antecedencia_meses_tipica": "24-48",
+      "evidencia_24_48m": "alta",
+      "serie_brasil_sugerida": "Taxa de Câmbio Efetiva Real (IPCA) - Banco Central do Brasil",
+      "justificativa_curta": "A valorização excessiva e prolongada da taxa de câmbio real erode a competitividade externa, acumulando desequilíbrios no balanço de pagamentos que antecedem crises cambiais e recessões em horizontes estendidos.",
+      "modelo_ia": "gemini:gemini-3.5-flash-lite",
+      "lote": 5
+    },
+    {
+      "nome": "Desalinhamento da Taxa de Câmbio Real",
+      "area": "externo_cambio",
+      "sinal_esperado": 1,
+      "antecedencia_meses_tipica": "24-48",
+      "evidencia_24_48m": "alta",
+      "serie_brasil_sugerida": "Indicador de Desalinhamento Cambial (IPCA) - Estimativas de mercado e BCB",
+      "justificativa_curta": "Desvios significativos da taxa de câmbio real em relação ao seu fundamento de longo prazo sinalizam vulnerabilidades externas severas com poder preditivo de médio prazo para crises.",
+      "modelo_ia": "gemini:gemini-3.5-flash-lite",
+      "lote": 5
+    },
+    {
+      "nome": "oferta de moeda m2",
+      "area": "monetaria_juros",
+      "sinal_antecedencia": 1,
+      "sinal_esperado": 1,
+      "antecedencia_meses_tipica": "24-48",
+      "evidencia_24_48m": "alta",
+      "serie_brasil_sugerida": "Banco Central do Brasil - Meio circulante restrito e ampliado (M2)",
+      "justificativa_curta": "Expansões excessivas da oferta de moeda M2 frequentemente refletem desequilíbrios macroeconômicos e pressões inflacionárias que antecedem crises e recessões de médio prazo em economias emergentes.",
+      "modelo_ia": "gemini:gemini-flash-lite-latest",
+      "lote": 6
+    },
+    {
+      "nome": "Índice de Fragilidade do Setor Bancário",
+      "area": "financeiro_ativos",
+      "sinal_esperado": 1,
+      "antecedencia_meses_tipica": "24-48",
+      "evidencia_24_48m": "media",
+      "serie_brasil_sugerida": "Índice de Estresse Financeiro (BCB) / Inadimplência Carteira de Crédito",
+      "justificativa_curta": "Aumento da vulnerabilidade bancária e acúmulo de riscos nos balanços restringem a oferta de crédito com defasagem longa, antecipando recessões.",
+      "modelo_ia": "gemini:gemini-3.5-flash",
+      "lote": 7
+    },
+    {
+      "nome": "Fluxos Líquidos de Capital Externo",
+      "area": "externo_cambio",
+      "sinal_esperado": -1,
+      "antecedencia_meses_tipica": "12-24",
+      "evidencia_24_48m": "media",
+      "serie_brasil_sugerida": "Balanço de Pagamentos - Investimentos em Carteira no País (BCB)",
+      "justificativa_curta": "Reversão ou desaceleração nos fluxos de capital internacional restringe liquidez externa, deprecia o câmbio e força ajustes recessivos.",
+      "modelo_ia": "gemini:gemini-3.5-flash",
+      "lote": 7
+    },
+    {
+      "nome": "Taxa de Inflação ao Consumidor",
+      "area": "monetaria_juros",
+      "sinal_esperado": 1,
+      "antecedencia_meses_tipica": "12-24",
+      "evidencia_24_48m": "baixa",
+      "serie_brasil_sugerida": "IPCA - Variação Acumulada em 12 Meses (IBGE)",
+      "justificativa_curta": "Aceleração inflacionária induz a ciclo de aperto monetário pela Selic, corroendo o poder de compra e desestimulando a atividade futura.",
+      "modelo_ia": "gemini:gemini-3.5-flash",
+      "lote": 7
+    },
+    {
+      "nome": "Índice de Confiança Empresarial",
+      "area": "atividade_emprego",
+      "sinal_esperado": -1,
+      "antecedencia_meses_tipica": "12-24",
+      "evidencia_24_48m": "baixa",
+      "serie_brasil_sugerida": "Índice de Confiança Empresarial - ICE (FGV)",
+      "justificativa_curta": "Queda no sentimento das empresas antecipa a redução nos gastos com investimento fixo e contratação de mão de obra.",
+      "modelo_ia": "gemini:gemini-3.5-flash",
+      "lote": 7
+    },
+    {
+      "nome": "deficit da conta corrente",
+      "area": "externo_cambio",
+      "sinal_esperado": -1,
+      "antecedencia_meses_tipica": "24-48",
+      "evidencia_24_48m": "alta",
+      "serie_brasil_sugerida": "Deficit da conta corrente (Boletim Econômico do BCB ou Fundo Monetário Internacional - FMI)",
+      "justificativa_curta": "Aumento do déficit na conta corrente, especialmente em períodos de crise externa ou desequilíbrios comerciais, sinaliza vulnerabilidade cambial e restrição de fluxos externos, antecipando recessão.",
+      "modelo_ia": "mistral:ministral-3b-latest",
+      "lote": 8
+    },
+    {
+      "nome": "importações",
+      "area": "externo_cambio",
+      "sinal_esperado": 1,
+      "antecedencia_meses_tipica": "12-24",
+      "evidencia_24_48m": "media",
+      "serie_brasil_sugerida": "Valor das importações (IBGE - Instituto Brasileiro de Geografia e Estatística)",
+      "justificativa_curta": "Aumento abrupto das importações pode indicar desequilíbrios comerciais ou descontentamento fiscal, sinalizando pressões externas que podem levar à recessão.",
+      "modelo_ia": "mistral:ministral-3b-latest",
+      "lote": 8
+    },
+    {
+      "nome": "saldo da conta corrente (ou imbalances externos)",
+      "area": "externo_cambio",
+      "sinal_esperado": -1,
+      "antecedencia_meses_tipica": "24-48",
+      "evidencia_24_48m": "alta",
+      "serie_brasil_sugerida": "Saldo da conta corrente (FMI ou BCB) ou Indicador de Desequilíbrios Externos (composição de fluxos)",
+      "justificativa_curta": "Deterioração persistente do saldo da conta corrente, especialmente em cenários de crise externa, é um forte indicador de vulnerabilidade cambial e recessão.",
+      "modelo_ia": "mistral:ministral-3b-latest",
+      "lote": 8
+    }
+  ]
+}
