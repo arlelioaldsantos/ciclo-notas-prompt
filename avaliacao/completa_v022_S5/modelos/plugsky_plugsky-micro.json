@@ -72,10 +72,58 @@
    "status": "erro",
    "erro": "HTTP 429: {\"error\":{\"message\":\"The free plan allows 20,000 tokens per minute. Retry in 17 seconds, or upgrade for a larger allowance.\",\"type\":\"rate_limit_error\",\"code\":\"429\",\"param\":null,\"error_code\":",
    "classe": "limite de taxa (429)"
+  },
+  {
+   "t": "27/12 04:26:53",
+   "texto": "{\"A1\": {\"nota\": 9.5, \"defeito\": \"A definição operacional de eventos é extremamente detalhada e hierarquizada, cobrindo recessão, grande recessão, colapso, crise cambial, bancária, de dívida e parada súbita com limiares claros (3-4% PIB, 6-8 trimestres, 2-3 desvios-padrão). O defeito apontado é a subjetividade residual nos limiares 'a testar' e a necessidade de datação via CODACE/Harding-Pagan, que pode variar entre estudos, exigindo padronização rigorosa na extração.\"}, \"A2\": {\"nota\": 8.8, \"defeito\": \"A seção de países comparáveis e episódios candidatos é robusta, mas o texto foca excessivamente em crises passadas sem garantir a projeção para o horizonte 24-48 meses futuro. O defeito é a falta de uma regra explícita de como mapear esses episódios históricos para o cenário brasileiro atual, exigindo mais trabalho de mapeamento de ciclos.\"}, \"A3\": {\"nota\": 9.2, \"defeito\": \"O bloco B1 (externo) e B3 (monetário) cobre variáveis cruciais (juros globais, VIX, taxa básica, inclinação da curva) com mecanismos de transmissão bem explicados (aperto de liquidez global, real apreciado). O defeito é a predominância de foco em dívida externa; para a economia brasileira, com dívida majoritariamente em moeda local, falta maior ênfase nos mecanismos de estresse doméstico na rolagem da dívida (leilões desertos, encurtamento de prazo) detalhados em B2.\"}, \"A4\": {\"nota\": 8.5, \"defeito\": \"A seção B2 sobre fiscal e dívida em moeda local é bem estruturada (resultado primário, dívida bruta/PIB, r-g, leilões desertos). O defeito é a dicotomia entre estresse doméstico e crises de dívida externa não estar totalmente integrada ao modelo de transmissão 24-48m, exigindo mais articulação com os blocos externos e monetários.\"}, \"A5\": {\"nota\": 9.0, \"defeito\": \"A cobertura de indicadores externos (juros desenvolvidos, dólar, EMBI, CDS, reservas, posição de investimento internacional) é completa e os mecanismos de ligação a defasagem de 24-48 meses são bem articulados (ex.: aperto de liquidez global → deterioração de conta corrente). O defeito menor é a possível sobreposição com B11 (choques globais) sem uma fronteira clara de atribuição de causa em modelos multivariados.\"}, \"A6\": {\"nota\": 7.5, \"defeito\": \"A seção B6/B7 sobre empresas, famílias e emprego é detalhada, mas sofre do problema clássico de dados em economias emergentes: a falta de EBITDA por empresa e a necessidade de fallbacks (crédito/PIB corporativo, ICR aproximado). O defeito crítico é a regra de exclusão flexível: se o estudo usar apenas agregados macro de desemprego como controle, ele entra, mas a cobertura de balanços reais fica secundária, dificultando a avaliação da vulnerabilidade pré-crise.\"}, \"A7\": {\"nota\": 6.0, \"defeito\": \"A seção B10 sobre política e instituições tem ótimos índices (EPU, IBC de jure/de facto, regras fiscais, fragmentação, polarização, ICRG). O defeito grave é a ausência de uma operação quantitativa efetiva de interação entre variáveis políticas e macroeconômicas em muitos estudos; muitos reportam apenas correlações descritivas. A exigência de 'interação quantitativa' não é cumprida pela maioria, limitando o grau de evidência.\"}, \"A8\": {\"nota\": 9.3, \"defeito\": \"A seção 5 sobre métodos e validação é exemplar, cobrindo OOS, tempo real vs revisado, overfitting, métricas (AUROC, Brier, etc.) e estabilidade cross-country. O defeito é a rigidez na classificação de grau de evidência (A/B/C/D) que pode ser excessivamente restritiva se o estudo usar métodos avançados mas com amostra muito pequena, penalizando indevidamente.\"}, \"A9\": {\"nota\": 5.5, \"defeito\": \"A estratégia de busca combinada (bloco+evento+horizonte+país) em três línguas é metodologicamente correta, mas a meta de 200 estudos ÚNICOS e a estrutura de lotes de 20-30 estudos exigem uma execução de busca real que o texto descreve mas não executa. O defeito é a promessa de coleta que depende de ferramentas externas; sem busca real, o prompt fica em teoria. A cobertura de literatura cinzenta (FMI, BIS, BCB) é citada mas não validada em volume.\"}, \"A10\": {\"nota\": 8.0, \"defeito\": \"O protocolo de execução em lotes planejados (Lote 1 a 8) e as regras de honestidade/integridade são claras e rigorosas. O defeito é a dependência de verificação bibliográfica pós-coleta; sem a execução real das buscas, a garantia de 'DOI/URL verificável' não pode ser aferida. Além disso, a exclusão de 'textos de opinião' é clara, mas a fronteira entre 'artigo de opinião' e 'documento de trabalho institucional' pode ser borrada na prática, exigindo julgamento do avaliador.\"}}",
+   "status": "recebida"
   }
  ],
  "fundo": {
-  "dia": "2026-12-26",
-  "rodadas": 2
+  "dia": "2026-12-27",
+  "rodadas": 1
+ },
+ "valido": true,
+ "notas": {
+  "A1": {
+   "nota": 9.5,
+   "defeito": "A definição operacional de eventos é extremamente detalhada e hierarquizada, cobrindo recessão, grande recessão, colapso, crise cambial, bancária, de dívida e parada súbita com limiares claros (3-4% PIB, 6-8 trimestres, 2-3 desvios-padrão). O defeito apontado é a subjetividade residual nos limiares 'a testar' e a necessidade de datação via CODACE/Harding-Pagan, que pode variar entre estudos, exigindo padronização rigorosa na extração."
+  },
+  "A2": {
+   "nota": 8.8,
+   "defeito": "A seção de países comparáveis e episódios candidatos é robusta, mas o texto foca excessivamente em crises passadas sem garantir a projeção para o horizonte 24-48 meses futuro. O defeito é a falta de uma regra explícita de como mapear esses episódios históricos para o cenário brasileiro atual, exigindo mais trabalho de mapeamento de ciclos."
+  },
+  "A3": {
+   "nota": 9.2,
+   "defeito": "O bloco B1 (externo) e B3 (monetário) cobre variáveis cruciais (juros globais, VIX, taxa básica, inclinação da curva) com mecanismos de transmissão bem explicados (aperto de liquidez global, real apreciado). O defeito é a predominância de foco em dívida externa; para a economia brasileira, com dívida majoritariamente em moeda local, falta maior ênfase nos mecanismos de estresse doméstico na rolagem da dívida (leilões desertos, encurtamento de prazo) detalhados em B2."
+  },
+  "A4": {
+   "nota": 8.5,
+   "defeito": "A seção B2 sobre fiscal e dívida em moeda local é bem estruturada (resultado primário, dívida bruta/PIB, r-g, leilões desertos). O defeito é a dicotomia entre estresse doméstico e crises de dívida externa não estar totalmente integrada ao modelo de transmissão 24-48m, exigindo mais articulação com os blocos externos e monetários."
+  },
+  "A5": {
+   "nota": 9.0,
+   "defeito": "A cobertura de indicadores externos (juros desenvolvidos, dólar, EMBI, CDS, reservas, posição de investimento internacional) é completa e os mecanismos de ligação a defasagem de 24-48 meses são bem articulados (ex.: aperto de liquidez global → deterioração de conta corrente). O defeito menor é a possível sobreposição com B11 (choques globais) sem uma fronteira clara de atribuição de causa em modelos multivariados."
+  },
+  "A6": {
+   "nota": 7.5,
+   "defeito": "A seção B6/B7 sobre empresas, famílias e emprego é detalhada, mas sofre do problema clássico de dados em economias emergentes: a falta de EBITDA por empresa e a necessidade de fallbacks (crédito/PIB corporativo, ICR aproximado). O defeito crítico é a regra de exclusão flexível: se o estudo usar apenas agregados macro de desemprego como controle, ele entra, mas a cobertura de balanços reais fica secundária, dificultando a avaliação da vulnerabilidade pré-crise."
+  },
+  "A7": {
+   "nota": 6.0,
+   "defeito": "A seção B10 sobre política e instituições tem ótimos índices (EPU, IBC de jure/de facto, regras fiscais, fragmentação, polarização, ICRG). O defeito grave é a ausência de uma operação quantitativa efetiva de interação entre variáveis políticas e macroeconômicas em muitos estudos; muitos reportam apenas correlações descritivas. A exigência de 'interação quantitativa' não é cumprida pela maioria, limitando o grau de evidência."
+  },
+  "A8": {
+   "nota": 9.3,
+   "defeito": "A seção 5 sobre métodos e validação é exemplar, cobrindo OOS, tempo real vs revisado, overfitting, métricas (AUROC, Brier, etc.) e estabilidade cross-country. O defeito é a rigidez na classificação de grau de evidência (A/B/C/D) que pode ser excessivamente restritiva se o estudo usar métodos avançados mas com amostra muito pequena, penalizando indevidamente."
+  },
+  "A9": {
+   "nota": 5.5,
+   "defeito": "A estratégia de busca combinada (bloco+evento+horizonte+país) em três línguas é metodologicamente correta, mas a meta de 200 estudos ÚNICOS e a estrutura de lotes de 20-30 estudos exigem uma execução de busca real que o texto descreve mas não executa. O defeito é a promessa de coleta que depende de ferramentas externas; sem busca real, o prompt fica em teoria. A cobertura de literatura cinzenta (FMI, BIS, BCB) é citada mas não validada em volume."
+  },
+  "A10": {
+   "nota": 8.0,
+   "defeito": "O protocolo de execução em lotes planejados (Lote 1 a 8) e as regras de honestidade/integridade são claras e rigorosas. O defeito é a dependência de verificação bibliográfica pós-coleta; sem a execução real das buscas, a garantia de 'DOI/URL verificável' não pode ser aferida. Além disso, a exclusão de 'textos de opinião' é clara, mas a fronteira entre 'artigo de opinião' e 'documento de trabalho institucional' pode ser borrada na prática, exigindo julgamento do avaliador."
+  }
  }
 }
