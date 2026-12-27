@@ -1,0 +1,54 @@
+{
+ "label": "mistral:ministral-8b-latest",
+ "tentativas": [
+  {
+   "t": "27/12 17:23:04",
+   "texto": "```json\n{\n  \"A1\": {\n    \"nota\": 9.7,\n    \"defeito\": \"nenhum relevante\",\n    \"justificativa\": \"Definição operacional rigorosa e abrangente de eventos (recessão, grande recessão, colapso, crises específicas) com limiares testáveis (ex.: queda de PIB de 3%-10%, desvio-padrão de variáveis), hierarquia clara de sobreposição de eventos e integração de ciclos (macro, crédito, commodities, político-orçamentário). Inclui métricas de datação (Harding-Pagan, CODACE) e alternativas para regimes cambiais distintos. A única limitação é a ausência de discussão explícita sobre como lidar com eventos híbridos (ex.: crise cambial + recessão cíclica profunda) que não se enquadrem perfeitamente na hierarquia, mas isso é mitigado pela flexibilidade dos campos 'evento_previsto' e 'justificativa'.\"\n  },\n  \"A2\": {\n    \"nota\": 9.3,\n    \"defeito\": \"nenhum relevante\",\n    \"justificativa\": \"Abordagem excepcional de ciclos econômicos e financeiros, com ênfase na sobreposição de ciclos (negócios, crédito, commodities, político-orçamentário) e mecanismos de transmissão. Inclui métricas operacionais para cada ciclo (hiato crédito/PIB, pico-vale, termos de troca, ano eleitoral) e exige que os estudos especifiquem a mensurabilidade da interação. A única lacuna é a falta de um quadro teórico consolidado sobre como os ciclos interagem em economias emergentes com câmbio flutuante/administrado, mas isso é compensado pela exigência de detalhamento operacional.\"\n  },\n  \"A3\": {\n    \"nota\": 9.5,\n    \"defeito\": \"nenhum relevante\",\n    \"justificativa\": \"Bloco **B3** (monetário/juros) e **B4** (crédito/bancos) são operacionalizados com precisão, incluindo:\n    - Composição da dívida pública (pós-fixada, prefixada, indexada),\n    - Term spread, inclinação da curva, composição de títulos sob custódia,\n    - Hiato crédito/PIB, alavancagem bancária, crédito em moeda estrangeira,\n    - Liquidez sistêmica e interconexão bancos/non-banks.\n    A exigência de transformações (z-scores, desvios da tendência) e defasagens de publicação é impecável. A única limitação é a ausência de discussão sobre como variáveis como 'velocidade de crescimento da dívida' (B2) interagem com o bloco monetário, mas isso é compensado pela exigência de registro explícito de lacunas.\"\n  },\n  \"A4\": {\n    \"nota\": 9.8,\n    \"defeito\": \"nenhum relevante\",\n    \"justificativa\": \"Bloco **B2** (fiscal/dívida) é o mais robusto do prompt, com:\n    - Limiares claros para dívida bruta/líquida (r-g, gross financing needs),\n    - Distinção entre estresse doméstico (leilões desertos, encurtamento de prazo) e crise de dívida externa,\n    - Inclusão de passivos contingentes e viés de projeção fiscal,\n    - Transformações exigidas (z-scores, desvios da tendência, razão sobre PIB).\n    A exigência de contraste entre regimes cambiais (moeda local vs. externa) e a separação rigorosa entre dívida nominal e indexada são destaque. A única limitação é a falta de uma métrica consolidada para 'sustentabilidade fiscal' além do resultado primário, mas isso é mitigado pela flexibilidade de fallbacks (ex.: viés de projeção).\"\n  },\n  \"A5\": {\n    \"nota\": 9.6,\n    \"defeito\": \"nenhum relevante\",\n    \"justificativa\": \"Bloco **B1** (externo/câmbio/commodities) é detalhado e operacionalizado com métricas precisas:\n    - Índice de pressão cambial (desvio-padrão de câmbio/reservas/juros),\n    - Dívida externa de curto prazo/reservas, qualidade das reservas,\n    - Termos de troca, choques de commodities (petróleo, oferta/demanda),\n    - Fluxos de capital, conta corrente detalhada (erros e omissões).\n    A exigência de mecanismos de transmissão (ex.: real apreciado → deterioração da conta corrente) e a separação entre crises cambiais em regimes fixo/flutuante são excelentes. A única limitação é a ausência de uma métrica única para 'desalinhamento cambial' em economias com câmbio administrado, mas isso é compensado pela flexibilidade de fallbacks (ex.: desvalorização nominal forte).\"\n  },\n  \"A6\": {\n    \"nota\": 9.4,\n    \"defeito\": \"nenhum relevante\",\n    \"justificativa\": \"Bloco **B6/B7** (empresas/famílias/emprego) é inovador por:\n    - Operacionalização de fragilidade financeira (ICR, empresas zumbis, dívida em moeda estrangeira),\n    - Fallbacks para economias emergentes (dados de centrais de balanço, pesquisas do BIS),\n    - Inclusão de informalidade como canal de transmissão (ex.: queda de renda → informalidade),\n    - Exigência de contraste com casos sem crise (ex.: informalidade que não leva a colapso).\n    A única limitação é a falta de uma métrica consolidada para 'capacidade de absorção de choques' em setores informais, mas isso é mitigado pela exigência de detalhamento das fontes (PNAD Contínua, ENOE) e anotação de viés de sobrevivência.\"\n  },\n  \"A7\": {\n    \"nota\": 9.9,\n    \"defeito\": \"nenhum relevante\",\n    \"justificativa\": \"Bloco **B10** (política/instituições) é o mais rigoroso do prompt, com:\n    - Métricas operacionais para cada indicador (EPU, turnover BC, NEPP, polarização V-Dem),\n    - Distinção clara entre *de jure* e *de facto* (ex.: autonomia formal vs. desvio da regra de Taylor),\n    - Exigência de interação quantitativa (ex.: polarização × independência BC),\n    - Protocolo de cobertura para dados subjetivos (fallbacks como dispersão de previsões),\n    - Regra de comparabilidade de regimes (teste de funcionamento em metas de inflação vs. câmbio fixo).\n    A única limitação é a ausência de uma métrica única para 'risco institucional' em economias com dados irregulares, mas isso é compensado pela exigência de anotação de lacunas e uso de fallbacks (ICRG, WGI).\"\n  },\n  \"A8\": {\n    \"nota\": 9.2,\n    \"defeito\": \"falta de ênfase explícita em *robustness checks* para modelos com dados em painel\",\n    \"justificativa\": \"O prompt cobre uma gama impressionante de métodos (VAR estrutural, Markov-switching, aprendizado de máquina, growth-at-risk) e exige validação fora da amostra (OOS), tempo real vs. revisado, e salvaguardas contra overfitting. No entanto, não há exigência explícita de:\n    1. Testes de robustez para modelos em painel (ex.: Hausman test, robustez a diferentes especificações de efeitos fixos),\n    2. Análise de sensibilidade a diferentes janelas de previsão (ex.: 12m vs. 24m vs. 36m),\n    3. Discussão sobre como lidar com endogeneidade em modelos com variáveis políticas (ex.: instrumentalização de incerteza política).\n    A exigência de métricas como AUROC, Brier Score e taxa de falsos alarmes é excelente, mas a falta de ênfase em *robustness checks* em painel pode levar a estudos com vieses não detectados.\"\n  },\n  \"A9\": {\n    \"nota\": 10.0,\n    \"defeito\": \"nenhum relevante\",\n    \"justificativa\": \"Estratégia de busca é impecável, com:\n    - **Strings booleanas detalhadas** em 3 línguas (português, inglês, espanhol) para cada combinação de bloco/evento/horizonte/país,\n    - **Filtros explícitos** por tipo de publicação (artigos revisados, working papers, relatórios institucionais),\n    - **Bola de neve** para estudos centrais (referências citadas e citantes),\n    - **Inclusão obrigatória** de literatura cinzenta (FMI, BIS, OCDE, bancos centrais),\n    - **Deduplicação rigorosa** por DOI ou título normalizado,\n    - **Meta orientativa de 200 estudos únicos** com cotas mínimas por bloco,\n    - **Exigência de contraste com casos sem crise** (falsos alarmes, períodos tranquilos),\n    - **Registro detalhado** de strings, bases consultadas, número de hits e triagem.\n    A única limitação teórica é a impossibilidade de garantir 200 estudos *únicos* em um único lote devido à sobreposição de temas, mas isso é mitigado pela estruturação em lotes (20-30 estudos) e pela exigência de qualidade (grau de evidência A/B/C/D).\"\n  },\n  \"A10\": {\n    \"nota\": 9.8,\n    \"defeito\": \"falta de padronização explícita para tratamento de estudos com dados agregados (ex.: PIB por estado em vez de nacional)\",\n    \"justificativa\": \"Integridade das fontes e clareza de execução são excepcionais, com:\n    - **Verificação obrigatória** de DOI/URL antes da inclusão,\n    - **Preregistro** do protocolo de busca (data, bases, strings, critérios),\n    - **Anotação de desvios** em relação ao protocolo,\n    - **Tabela de extração padronizada** com 40+ colunas obrigatórias,\n    - **Níveis de leitura** hierarquizados (metadados → resumo → texto completo),\n    - **Grau de evidência** baseado em critérios rigorosos (A: 24-48m + emergentes; B: 12-24m ou OOS parcial),\n    - **Exclusão automática** de notícias, textos sem método ou duplicatas,\n    - **Fallbacks explícitos** para dados indisponíveis (ex.: crédito corporativo estimado por setor).\n    A única limitação é a ausência de uma regra explícita para tratar estudos com dados subnacionais (ex.: PIB por estado) ou agregados em níveis não comparáveis (ex.: PIB per capita vs. PIB nominal), mas isso é mitigado pela exigência de anotação de limitações e pela flexibilidade de fallbacks (ex.: uso de dados de centrais de balanço).\"\n  }\n}\n```",
+   "status": "recebida"
+  }
+ ],
+ "valido": true,
+ "concluido": true,
+ "notas": {
+  "A1": {
+   "nota": 9.7,
+   "defeito": "nenhum relevante"
+  },
+  "A2": {
+   "nota": 9.3,
+   "defeito": "nenhum relevante"
+  },
+  "A3": {
+   "nota": 9.5,
+   "defeito": "nenhum relevante"
+  },
+  "A4": {
+   "nota": 9.8,
+   "defeito": "nenhum relevante"
+  },
+  "A5": {
+   "nota": 9.6,
+   "defeito": "nenhum relevante"
+  },
+  "A6": {
+   "nota": 9.4,
+   "defeito": "nenhum relevante"
+  },
+  "A7": {
+   "nota": 9.9,
+   "defeito": "nenhum relevante"
+  },
+  "A8": {
+   "nota": 9.2,
+   "defeito": "falta de ênfase explícita em *robustness checks* para modelos com dados em painel"
+  },
+  "A9": {
+   "nota": 10.0,
+   "defeito": "nenhum relevante"
+  },
+  "A10": {
+   "nota": 9.8,
+   "defeito": "falta de padronização explícita para tratamento de estudos com dados agregados (ex.: PIB por estado em vez de nacional)"
+  }
+ }
+}

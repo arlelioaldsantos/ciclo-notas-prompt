@@ -1,0 +1,54 @@
+{
+ "label": "plugsky:plugsky-micro",
+ "tentativas": [
+  {
+   "t": "27/12 17:21:55",
+   "texto": "{\n  \"A1\": {\"nota\": 9.5, \"defeito\": \"Definições operacionais claras e hierarquização de eventos evitam dupla contagem, mas a subjetividade na escolha de limiares (ex.: 3% a 4% de queda do PIB) como 'escolhas a testar' pode gerar inconsistência entre estudos se não houver padronização rigorosa no protocolo de extração.\"},\n  \"A2\": {\"nota\": 8.8, \"defeito\": \"Integração de ciclos (crédito, negócios, commodities) é bem descrita, mas a maioria dos estudos identificados foca em choques únicos; a análise de sobreposição de ciclos de durações diferentes (8-15 anos vs 3-5 anos) permanece escassa na literatura de alerta precoce para emergentes.\"},\n  \"A3\": {\"nota\": 9.2, \"defeito\": \"Bloco B3 cobre juro básico, inclinação da curva e composição de títulos, mas a interação específica entre juro real (r-g) e estresse de rolagem de dívida em moeda local (leilões desertos, encurtamento de prazo) ainda é sub-representada em estudos de 24-48m para o Brasil.\"},\n  \"A4\": {\"nota\": 7.5, \"defeito\": \"Boa cobertura de estoque de dívida e composição indexadora, porém a distinção entre estresse doméstico (relevante para dívida em moeda local) e crises externas é muitas vezes confusa; poucos estudos testam explicitamente o limiar de 'necessidade grossa de financiamento' acumulada em 24-48m.\"},\n  \"A5\": {\"nota\": 9.0, \"defeito\": \"Cobertura completa de indicadores externos (juros globais, VIX, fluxos de capital, EMBI, reservas). O defeito reside na dificuldade de isolar o efeito da posição de investimento internacional e EMBI/CDS como variáveis independentes em janelas de 24-48m, dado o alto ruído conjunto com choques globais.\"},\n  \"A6\": {\"nota\": 8.0, \"defeito\": \"Indicadores de vulnerabilidade de empresas e famílias estão bem definidos (alavancagem, ICR, DSR), mas a aplicação prática em economias com alta informalidade (como o Brasil) depende de fallbacks (crédito bancário/PIB, proxies de zumbis) que introduzem viés de sobrevivência e limitações de comparação cross-country.\"},\n  \"A7\": {\"nota\": 6.5, \"defeito\": \"O protocolo é extremamente detalhado, mas a operacionalização de índices de polarização e governabilidade em dados de tempo real para economias emergentes ainda é precária; muitos estudos usam indicadores de jure sem validar contra de facto, comprometendo a comparação de regimes.\"},\n  \"A8\": {\"nota\": 9.3, \"defeito\": \"Critérios de validação (OOS, tempo real vs revisado, overfitting) são rigorosos e bem definidos. O defeito menor é a falta de um padrão único de relatório de métricas: alguns estudos reportam apenas AUC, outros precisão/recall, dificultando comparação direta no metanálise.\"},\n  \"A9\": {\"nota\": 5.0, \"defeito\": \"A meta de 200+ estudos é ambiciosa e o protocolo de strings de busca (trilíngue + blocos + eventos) corre alto risco de sobrecarregar a busca, retornando muitos itens fora do tema ou duplicatas não verificadas; a filtragem manual será o gargalo crítico.\"},\n  \"A10\": {\"nota\": 8.5, \"defeito\": \"Estrutura de lotes e regras de deduplicação são claras e úteis, mas a dependência de verificação bibliográfica manual de DOI/URL para cada estudo adiciona etapa operacional significativa; risco de estudos relevantes serem descartados por links quebrados ou metadados incompletos em bases regionais.\"}\n}",
+   "status": "recebida"
+  }
+ ],
+ "valido": true,
+ "concluido": true,
+ "notas": {
+  "A1": {
+   "nota": 9.5,
+   "defeito": "Definições operacionais claras e hierarquização de eventos evitam dupla contagem, mas a subjetividade na escolha de limiares (ex.: 3% a 4% de queda do PIB) como 'escolhas a testar' pode gerar inconsistência entre estudos se não houver padronização rigorosa no protocolo de extração."
+  },
+  "A2": {
+   "nota": 8.8,
+   "defeito": "Integração de ciclos (crédito, negócios, commodities) é bem descrita, mas a maioria dos estudos identificados foca em choques únicos; a análise de sobreposição de ciclos de durações diferentes (8-15 anos vs 3-5 anos) permanece escassa na literatura de alerta precoce para emergentes."
+  },
+  "A3": {
+   "nota": 9.2,
+   "defeito": "Bloco B3 cobre juro básico, inclinação da curva e composição de títulos, mas a interação específica entre juro real (r-g) e estresse de rolagem de dívida em moeda local (leilões desertos, encurtamento de prazo) ainda é sub-representada em estudos de 24-48m para o Brasil."
+  },
+  "A4": {
+   "nota": 7.5,
+   "defeito": "Boa cobertura de estoque de dívida e composição indexadora, porém a distinção entre estresse doméstico (relevante para dívida em moeda local) e crises externas é muitas vezes confusa; poucos estudos testam explicitamente o limiar de 'necessidade grossa de financiamento' acumulada em 24-48m."
+  },
+  "A5": {
+   "nota": 9.0,
+   "defeito": "Cobertura completa de indicadores externos (juros globais, VIX, fluxos de capital, EMBI, reservas). O defeito reside na dificuldade de isolar o efeito da posição de investimento internacional e EMBI/CDS como variáveis independentes em janelas de 24-48m, dado o alto ruído conjunto com choques globais."
+  },
+  "A6": {
+   "nota": 8.0,
+   "defeito": "Indicadores de vulnerabilidade de empresas e famílias estão bem definidos (alavancagem, ICR, DSR), mas a aplicação prática em economias com alta informalidade (como o Brasil) depende de fallbacks (crédito bancário/PIB, proxies de zumbis) que introduzem viés de sobrevivência e limitações de comparação cross-country."
+  },
+  "A7": {
+   "nota": 6.5,
+   "defeito": "O protocolo é extremamente detalhado, mas a operacionalização de índices de polarização e governabilidade em dados de tempo real para economias emergentes ainda é precária; muitos estudos usam indicadores de jure sem validar contra de facto, comprometendo a comparação de regimes."
+  },
+  "A8": {
+   "nota": 9.3,
+   "defeito": "Critérios de validação (OOS, tempo real vs revisado, overfitting) são rigorosos e bem definidos. O defeito menor é a falta de um padrão único de relatório de métricas: alguns estudos reportam apenas AUC, outros precisão/recall, dificultando comparação direta no metanálise."
+  },
+  "A9": {
+   "nota": 5.0,
+   "defeito": "A meta de 200+ estudos é ambiciosa e o protocolo de strings de busca (trilíngue + blocos + eventos) corre alto risco de sobrecarregar a busca, retornando muitos itens fora do tema ou duplicatas não verificadas; a filtragem manual será o gargalo crítico."
+  },
+  "A10": {
+   "nota": 8.5,
+   "defeito": "Estrutura de lotes e regras de deduplicação são claras e úteis, mas a dependência de verificação bibliográfica manual de DOI/URL para cada estudo adiciona etapa operacional significativa; risco de estudos relevantes serem descartados por links quebrados ou metadados incompletos em bases regionais."
+  }
+ }
+}
