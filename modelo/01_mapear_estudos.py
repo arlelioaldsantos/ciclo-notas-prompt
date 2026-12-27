@@ -151,7 +151,7 @@ def main():
         if isinstance(res, Exception):
             print(f"[01] Lote {meta['batch']} falhou no pool: {res}")
             continue
-        model_name, content = res
+        content, model_name = res
         models_used.append(model_name)
         parsed = extract_json(content)
         if isinstance(parsed, dict) and isinstance(parsed.get("indicadores"), list):
@@ -194,7 +194,7 @@ def main():
             '"serie_publica_brasil": "...", "racional_economico": "..."}]}'
         )
         try:
-            consol_model, consol_txt = free_pool.chat(
+            consol_txt, consol_model = free_pool.chat(
                 [
                     {"role": "system", "content": "Responda apenas JSON valido em portugues."},
                     {"role": "user", "content": consol_prompt},

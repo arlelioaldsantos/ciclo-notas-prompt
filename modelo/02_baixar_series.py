@@ -172,23 +172,32 @@ def fetch_ipea(sercodigo):
 
 def fetch_fred(fid):
     url = f"https://fred.stlouisfed.org/graph/fredgraph.csv?id={fid}"
+    raw_txt = None
     last_err = None
-    for attempt in range(3):
+    for attempt in range(2):
         try:
-            r = requests.get(url, headers=HEADERS, timeout=25)
+            r = requests.get(url, headers=HEADERS, timeout=10)
             if r.status_code == 200 and len(r.text) > 50:
-                df = pd.read_csv(io.StringIO(r.text))
-                df.columns = ["date", "value"]
-                df["date"] = pd.to_datetime(df["date"], errors="coerce")
-                df["value"] = pd.to_numeric(df["value"], errors="coerce")
-                df = df.dropna().sort_values("date")
-                df = df[df["date"] >= "1995-01-01"]
-                return df.set_index("date")["value"].resample("MS").mean()
+                raw_txt = r.text
+                break
             last_err = f"HTTP {r.status_code}"
         except Exception as e:
             last_err = str(e)
-        time.sleep(1.5 * (attempt + 1))
-    raise RuntimeError(last_err)
+        time.sleep(1.0)
+    if raw_txt is None:
+        cache_file = ROOT / "dados_entrada" / "fred_cache" / f"{fid}.csv"
+        if cache_file.exists() and cache_file.stat().st_size > 50:
+            raw_txt = cache_file.read_text(encoding="utf-8")
+            print(f"[02] Aviso: FRED {fid} via cache local (API direta: {last_err})")
+        else:
+            raise RuntimeError(last_err)
+    df = pd.read_csv(io.StringIO(raw_txt))
+    df.columns = ["date", "value"]
+    df["date"] = pd.to_datetime(df["date"], errors="coerce")
+    df["value"] = pd.to_numeric(df["value"], errors="coerce")
+    df = df.dropna().sort_values("date")
+    df = df[df["date"] >= "1995-01-01"]
+    return df.set_index("date")["value"].resample("MS").mean()
 
 
 def main():

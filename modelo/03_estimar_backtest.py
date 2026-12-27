@@ -630,7 +630,7 @@ def main():
         {"Metrica": "Indicadores em ALERTA hoje", "Valor": f"{len(alertas_2026)} de {len(df_uni)}"},
     ]
     add_sheet("Resumo_Executivo", pd.DataFrame(resumo_rows))
-    if (OUT_DIR / "indicadores_candidatos.csv").exists():
+    if (OUT_DIR / "indicadores_candidatos.csv").exists() and (OUT_DIR / "indicadores_candidatos.csv").stat().st_size > 5:
         add_sheet("Mapeamento_446_Estudos", pd.read_csv(OUT_DIR / "indicadores_candidatos.csv"))
     add_sheet("Desempenho_Indicadores", df_uni)
     add_sheet("Modelos_Horizontes", df_scen)

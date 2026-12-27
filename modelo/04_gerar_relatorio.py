@@ -75,7 +75,7 @@ def main():
 
     draft_model, draft_txt = "fallback", ""
     try:
-        draft_model, draft_txt = free_pool.chat(
+        draft_txt, draft_model = free_pool.chat(
             [
                 {"role": "system", "content": "Escreva em portugues claro, didatico e rigoroso, sem nomes de bancos ou consultorias."},
                 {"role": "user", "content": prompt_redacao},
@@ -101,7 +101,7 @@ def main():
             "TEXTO PARA REVISAR:\n" + draft_txt
         )
         try:
-            rev_model, rev_txt = free_pool.chat(
+            rev_txt, rev_model = free_pool.chat(
                 [
                     {"role": "system", "content": "Retorne apenas o texto revisado em Markdown limpo em portugues."},
                     {"role": "user", "content": prompt_rev},
