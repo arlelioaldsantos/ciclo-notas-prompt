@@ -79,7 +79,8 @@
   "ciclo 63: S6 por zai:glm-4.7-flash",
   "ciclo 64: S7 por orcarouter:deepseek/deepseek-v4.1-flash-1214-free",
   "ciclo 65: S8 por tokenharbor:deepseek-v4-flash:free",
-  "ciclo 66: S1 por regolo:glm5.3"
+  "ciclo 66: S1 por regolo:glm5.3",
+  "ciclo 67: S2 por orcarouter:z-ai/glm-5.3-flash-free"
  ],
  "historico": [
   {
@@ -2367,10 +2368,26 @@
    "resultado": "candidata rejeitada na validação",
    "candidata": "rejeitada",
    "fim": "27/12 04:26"
+  },
+  {
+   "ciclo": 67,
+   "inicio": "27/12 04:36",
+   "vigente_antes": "v022_S5",
+   "dir": "ciclo/ciclo_067",
+   "gerador": "orcarouter:z-ai/glm-5.3-flash-free",
+   "estrategia": "S2",
+   "problemas": [
+    "sealion:aisingapore/Nemotron-SEA-LION-v4.8-120B-A12B: igual a vigente",
+    "zai:glm-4.7-flash: igual a vigente",
+    "orcarouter:z-ai/glm-5.3-flash-free: truncada: nao termina com o fechamento esperado (consolidado ... lacunas); numeros novos (possivelmente inventados): 110, 120, 130, 1410, 150, 230, 245, 260"
+   ],
+   "resultado": "candidata rejeitada na validação",
+   "candidata": "rejeitada",
+   "fim": "27/12 04:54"
   }
  ],
- "ger_idx": 5,
- "est_idx": 1,
+ "ger_idx": 9,
+ "est_idx": 2,
  "falhas_estrategia": {},
  "ger_falhas": {
   "groq:openai/gpt-oss-120b": "contexto pequeno: HTTP 413: {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-120b` in organization `[org]` service tier `on_demand` on tokens per minute",
@@ -2399,8 +2416,8 @@
  "inicio": "24/12 00:36",
  "github": {
   "job_aberto": "52074249279-1-1798355994",
-  "minutos_job_parcial": 32,
-  "minutos_usados": 1644,
+  "minutos_job_parcial": 37,
+  "minutos_usados": 1649,
   "teto_minutos": 1700.0,
   "minutos_fechados": 1612,
   "jobs": [
@@ -2438,12 +2455,5 @@
  "ultima_saida": {
   "motivo": "fim do tempo deste job",
   "quando": "26/12 18:07"
- },
- "em_curso": {
-  "ciclo": 67,
-  "dir": "ciclo/ciclo_067",
-  "fase": "gerando",
-  "vigente_antes": "v022_S5",
-  "inicio": "27/12 04:36"
  }
 }
