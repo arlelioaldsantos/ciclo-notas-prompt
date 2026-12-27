@@ -6,7 +6,7 @@
   "v021_S4": "versoes/prompt_v021_S4.txt",
   "v022_S5": "versoes/prompt_v022_S5.txt"
  },
- "ciclo": 73,
+ "ciclo": 75,
  "fase": "inicio",
  "estrategias_anteriores": [
   "rodada anterior: revisao manual v3",
@@ -2928,6 +2928,161 @@
    ],
    "resultado": "vigente mantida (encerrada com os pares validos; pendentes sem cota)",
    "fim": "27/12 17:17"
+  },
+  {
+   "ciclo": 74,
+   "inicio": "27/12 18:06",
+   "fim": "27/12 18:06",
+   "vigente_antes": "v022_S5",
+   "dir": "ciclo/reeaval_c063",
+   "gerador": "reavaliacao",
+   "estrategia": "c063_S6",
+   "candidata": "c063_S6",
+   "comparacao": {
+    "painel": 117,
+    "validos_cand": 57,
+    "validos_vig": 56,
+    "pares": 56,
+    "cortados_saneamento": [
+     "kilo:nvidia/nemotron-3.5-lightning:free"
+    ],
+    "invalidos_cand": {
+     "cohere:command-a-03-2025": "sem resposta",
+     "cohere:command-r7b-arabic-02-2025": "sem resposta",
+     "openrouter:~recursive/flint-latest:free": "sem resposta",
+     "cohere:command-a-reasoning-08-2025": "sem resposta",
+     "bazaarlink:reflection/beam-contributor:free": "sem resposta",
+     "cohere:tiny-aya-water": "sem resposta",
+     "groq:qwen/qwen3.8-27b": "sem resposta",
+     "meganova:FallenMerick/MN-Violet-Lotus-12B": "R2 nota uniforme 10.0 em tudo com defeitos genericos e sem comentario especifico",
+     "cohere:command-r-08-2024": "sem resposta",
+     "groq:openai/gpt-oss-120b": "sem resposta",
+     "bazaarlink:qwen/qwen3.7-flash:free": "sem resposta",
+     "bazaarlink:nvidia/nemotron-3.5-lightning-free:free": "sem resposta",
+     "groq:openai/gpt-oss-20b": "sem resposta"
+    },
+    "invalidos_vig": {
+     "cohere:command-a-03-2025": "sem resposta",
+     "cohere:command-r7b-arabic-02-2025": "sem resposta",
+     "cohere:command-a-reasoning-08-2025": "sem resposta",
+     "bazaarlink:reflection/beam-contributor:free": "sem resposta",
+     "cohere:tiny-aya-water": "sem resposta",
+     "groq:qwen/qwen3.8-27b": "sem resposta",
+     "meganova:FallenMerick/MN-Violet-Lotus-12B": "R2 nota uniforme 10.0 em tudo com defeitos genericos e sem comentario especifico",
+     "plugsky:plugsky-micro": "sem resposta",
+     "groq:openai/gpt-oss-120b": "sem resposta",
+     "kilo:~recursive/flint-latest:free": "sem resposta",
+     "bazaarlink:qwen/qwen3.7-flash:free": "sem resposta",
+     "bazaarlink:nvidia/nemotron-3.5-lightning-free:free": "sem resposta",
+     "groq:openai/gpt-oss-20b": "sem resposta"
+    },
+    "media_cand": 8.847,
+    "media_vig": 8.813,
+    "ganho_pareado": 0.034,
+    "mediana_ganho": 0.0,
+    "cand_melhor_em": 27,
+    "vig_melhor_em": 23,
+    "por_area": {
+     "A1": [
+      9.14,
+      9.08
+     ],
+     "A2": [
+      8.57,
+      8.53
+     ],
+     "A3": [
+      8.74,
+      8.73
+     ],
+     "A4": [
+      8.82,
+      8.87
+     ],
+     "A5": [
+      8.64,
+      8.66
+     ],
+     "A6": [
+      8.81,
+      8.84
+     ],
+     "A7": [
+      8.86,
+      9.06
+     ],
+     "A8": [
+      8.84,
+      8.86
+     ],
+     "A9": [
+      8.64,
+      8.67
+     ],
+     "A10": [
+      9.08,
+      9.18
+     ]
+    },
+    "min_cand": 6.5,
+    "min_vig": 6.5,
+    "vence": false,
+    "encerrada_por_limite_de_tempo": true,
+    "ausentes": [
+     "gemini:gemini-3.5-flash-lite",
+     "cloudflare:@cf/aisingapore/gemma-sea-lion-v4-27b-it",
+     "cloudflare:@cf/daily-co/phonellm-mini-alpha-2",
+     "gemini:gemini-3.1-flash-lite-preview",
+     "cloudflare:@cf/qwen/qwen2.5-coder-32b-instruct",
+     "openrouter:~recursive/flint-latest:free",
+     "cloudflare:@cf/qwen/qwen3.8-27b",
+     "cloudflare:@cf/google/gemma-4-26b-a4b-it",
+     "inferaft:deepseek-v4.1-flash",
+     "gemini:gemini-3-flash-preview",
+     "bazaarlink:reflection/beam-contributor:free",
+     "openrouter:nvidia/nemotron-3.5-super-vl:free",
+     "cloudflare:@cf/openai/gpt-oss-120b",
+     "cloudflare:@cf/meta/llama-3.1-8b-instruct-fp8-fast",
+     "cloudflare:@cf/zai-org/glm-4.7-flash",
+     "gemini:gemini-flash-lite-latest",
+     "cohere:command-r-08-2024",
+     "cohere:c4ai-aya-expanse-32b",
+     "cloudflare:@cf/ibm-granite/granite-4.0-h-micro",
+     "cloudflare:@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+     "openrouter:recursive/flint-v1.1:free",
+     "gemini:gemini-4-hydrogen",
+     "gemini:gemini-helium",
+     "cohere:command-a-plus-05-2026",
+     "gemini:gemini-4-helium",
+     "openrouter:nvidia/nemotron-3.5-lightning:free",
+     "gemini:gemini-3.6-flash",
+     "cohere:tiny-aya-fire",
+     "cloudflare:@cf/meta/llama-4-scout-17b-16e-instruct",
+     "kilo:~recursive/flint-latest:free",
+     "cohere:tiny-aya-earth",
+     "bazaarlink:qwen/qwen3.7-flash:free",
+     "gemini:gemini-3.7-flash",
+     "gemini:gemini-3.5-flash",
+     "kilo:kilo-auto/free",
+     "gemini:gemini-flash-latest",
+     "cloudflare:@cf/mistralai/mistral-small-3.1-24b-instruct",
+     "gemini:gemini-robotics-er-2-preview",
+     "gemini:gemini-3.1-flash-lite",
+     "cohere:command-r-plus-08-2024",
+     "openrouter:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+     "kilo:recursive/flint-v1.1:free",
+     "openrouter:openrouter/free",
+     "kilo:reflection/beam-contributor",
+     "cohere:tiny-aya-global",
+     "bazaarlink:nvidia/nemotron-3.5-lightning-free:free",
+     "gemini:gemini-3.8-flash",
+     "cloudflare:@cf/mistral/mistral-7b-instruct-v0.2-lora",
+     "gemini:gemma-4-26b-a4b-it",
+     "cloudflare:@cf/openai/gpt-oss-20b",
+     "cohere:north-mini-code-1.0"
+    ]
+   },
+   "resultado": "reavaliacao de c063_S6: vigente mantida"
   }
  ],
  "ger_idx": 2,
@@ -2961,8 +3116,8 @@
  "inicio": "24/12 00:36",
  "github": {
   "job_aberto": "52144669193-1-1798402898",
-  "minutos_job_parcial": 42,
-  "minutos_usados": 2060,
+  "minutos_job_parcial": 47,
+  "minutos_usados": 2065,
   "teto_minutos": 1000000.0,
   "minutos_fechados": 2018,
   "jobs": [
@@ -3019,15 +3174,165 @@
    "vigente_na_origem": "v022_S5",
    "dir": "ciclo/reeaval_c063",
    "painel": "ampliado",
-   "situacao": "pendente",
-   "tentativas": 0,
+   "situacao": "encerrada sem promocao",
+   "tentativas": 1,
    "motivo": "ganho pareado +0,324 com apenas 9 pares; reavaliar com o painel ampliado e a regra de corte",
-   "vigente_comparada": "v022_S5"
+   "vigente_comparada": "v022_S5",
+   "comparacao": {
+    "painel": 117,
+    "validos_cand": 57,
+    "validos_vig": 56,
+    "pares": 56,
+    "cortados_saneamento": [
+     "kilo:nvidia/nemotron-3.5-lightning:free"
+    ],
+    "invalidos_cand": {
+     "cohere:command-a-03-2025": "sem resposta",
+     "cohere:command-r7b-arabic-02-2025": "sem resposta",
+     "openrouter:~recursive/flint-latest:free": "sem resposta",
+     "cohere:command-a-reasoning-08-2025": "sem resposta",
+     "bazaarlink:reflection/beam-contributor:free": "sem resposta",
+     "cohere:tiny-aya-water": "sem resposta",
+     "groq:qwen/qwen3.8-27b": "sem resposta",
+     "meganova:FallenMerick/MN-Violet-Lotus-12B": "R2 nota uniforme 10.0 em tudo com defeitos genericos e sem comentario especifico",
+     "cohere:command-r-08-2024": "sem resposta",
+     "groq:openai/gpt-oss-120b": "sem resposta",
+     "bazaarlink:qwen/qwen3.7-flash:free": "sem resposta",
+     "bazaarlink:nvidia/nemotron-3.5-lightning-free:free": "sem resposta",
+     "groq:openai/gpt-oss-20b": "sem resposta"
+    },
+    "invalidos_vig": {
+     "cohere:command-a-03-2025": "sem resposta",
+     "cohere:command-r7b-arabic-02-2025": "sem resposta",
+     "cohere:command-a-reasoning-08-2025": "sem resposta",
+     "bazaarlink:reflection/beam-contributor:free": "sem resposta",
+     "cohere:tiny-aya-water": "sem resposta",
+     "groq:qwen/qwen3.8-27b": "sem resposta",
+     "meganova:FallenMerick/MN-Violet-Lotus-12B": "R2 nota uniforme 10.0 em tudo com defeitos genericos e sem comentario especifico",
+     "plugsky:plugsky-micro": "sem resposta",
+     "groq:openai/gpt-oss-120b": "sem resposta",
+     "kilo:~recursive/flint-latest:free": "sem resposta",
+     "bazaarlink:qwen/qwen3.7-flash:free": "sem resposta",
+     "bazaarlink:nvidia/nemotron-3.5-lightning-free:free": "sem resposta",
+     "groq:openai/gpt-oss-20b": "sem resposta"
+    },
+    "media_cand": 8.847,
+    "media_vig": 8.813,
+    "ganho_pareado": 0.034,
+    "mediana_ganho": 0.0,
+    "cand_melhor_em": 27,
+    "vig_melhor_em": 23,
+    "por_area": {
+     "A1": [
+      9.14,
+      9.08
+     ],
+     "A2": [
+      8.57,
+      8.53
+     ],
+     "A3": [
+      8.74,
+      8.73
+     ],
+     "A4": [
+      8.82,
+      8.87
+     ],
+     "A5": [
+      8.64,
+      8.66
+     ],
+     "A6": [
+      8.81,
+      8.84
+     ],
+     "A7": [
+      8.86,
+      9.06
+     ],
+     "A8": [
+      8.84,
+      8.86
+     ],
+     "A9": [
+      8.64,
+      8.67
+     ],
+     "A10": [
+      9.08,
+      9.18
+     ]
+    },
+    "min_cand": 6.5,
+    "min_vig": 6.5,
+    "vence": false,
+    "encerrada_por_limite_de_tempo": true,
+    "ausentes": [
+     "gemini:gemini-3.5-flash-lite",
+     "cloudflare:@cf/aisingapore/gemma-sea-lion-v4-27b-it",
+     "cloudflare:@cf/daily-co/phonellm-mini-alpha-2",
+     "gemini:gemini-3.1-flash-lite-preview",
+     "cloudflare:@cf/qwen/qwen2.5-coder-32b-instruct",
+     "openrouter:~recursive/flint-latest:free",
+     "cloudflare:@cf/qwen/qwen3.8-27b",
+     "cloudflare:@cf/google/gemma-4-26b-a4b-it",
+     "inferaft:deepseek-v4.1-flash",
+     "gemini:gemini-3-flash-preview",
+     "bazaarlink:reflection/beam-contributor:free",
+     "openrouter:nvidia/nemotron-3.5-super-vl:free",
+     "cloudflare:@cf/openai/gpt-oss-120b",
+     "cloudflare:@cf/meta/llama-3.1-8b-instruct-fp8-fast",
+     "cloudflare:@cf/zai-org/glm-4.7-flash",
+     "gemini:gemini-flash-lite-latest",
+     "cohere:command-r-08-2024",
+     "cohere:c4ai-aya-expanse-32b",
+     "cloudflare:@cf/ibm-granite/granite-4.0-h-micro",
+     "cloudflare:@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+     "openrouter:recursive/flint-v1.1:free",
+     "gemini:gemini-4-hydrogen",
+     "gemini:gemini-helium",
+     "cohere:command-a-plus-05-2026",
+     "gemini:gemini-4-helium",
+     "openrouter:nvidia/nemotron-3.5-lightning:free",
+     "gemini:gemini-3.6-flash",
+     "cohere:tiny-aya-fire",
+     "cloudflare:@cf/meta/llama-4-scout-17b-16e-instruct",
+     "kilo:~recursive/flint-latest:free",
+     "cohere:tiny-aya-earth",
+     "bazaarlink:qwen/qwen3.7-flash:free",
+     "gemini:gemini-3.7-flash",
+     "gemini:gemini-3.5-flash",
+     "kilo:kilo-auto/free",
+     "gemini:gemini-flash-latest",
+     "cloudflare:@cf/mistralai/mistral-small-3.1-24b-instruct",
+     "gemini:gemini-robotics-er-2-preview",
+     "gemini:gemini-3.1-flash-lite",
+     "cohere:command-r-plus-08-2024",
+     "openrouter:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+     "kilo:recursive/flint-v1.1:free",
+     "openrouter:openrouter/free",
+     "kilo:reflection/beam-contributor",
+     "cohere:tiny-aya-global",
+     "bazaarlink:nvidia/nemotron-3.5-lightning-free:free",
+     "gemini:gemini-3.8-flash",
+     "cloudflare:@cf/mistral/mistral-7b-instruct-v0.2-lora",
+     "gemini:gemma-4-26b-a4b-it",
+     "cloudflare:@cf/openai/gpt-oss-20b",
+     "cohere:north-mini-code-1.0"
+    ]
+   },
+   "atualizado": "27/12 18:06"
   }
  ],
  "reeaval_c063_agendada": true,
  "em_curso_reaval": {},
  "em_curso": {
-  "comparacao_inicio": 1798402902.672147
- }
+  "ciclo": 75,
+  "dir": "ciclo/ciclo_075",
+  "fase": "gerando",
+  "vigente_antes": "v022_S5",
+  "inicio": "27/12 18:06"
+ },
+ "diag_idx": 3
 }

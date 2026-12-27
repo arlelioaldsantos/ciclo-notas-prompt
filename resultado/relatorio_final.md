@@ -1,6 +1,6 @@
 # Relatório do ciclo de melhoria do prompt de coleta de estudos
 
-Atualizado em 27/12/2026 17:21 (horário de Brasília). Em andamento; o ciclo segue até a meta ou até o teto de minutos do GitHub.
+Atualizado em 27/12/2026 18:06 (horário de Brasília). Em andamento; o ciclo segue até a meta ou até o teto de minutos do GitHub.
 
 Meta pedida: nota mínima 9,5 e média 9,9 em cada área. A meta não é informada aos avaliadores.
 
@@ -106,6 +106,7 @@ Regra de troca: ganho pareado médio por avaliador acima do ruído medido (0,17)
 | 71 | S6 | requesty:google/gemma-4-31b-it | c071_S6 | 16 | 8,26 | 8,26 | -0,00 | vigente mantida (encerrada com os pares validos; pendentes sem cota) |
 | 72 | S7 | regolo:qwen3.5-122b | c072_S7 | 13 | 8,58 | 8,41 | -0,17 | vigente mantida (encerrada pelo limite de tempo da comparacao) |
 | 73 | S8 | sealion:aisingapore/Nemotron-SEA-LION-v4.8-120B-A12B | c073_S8 | 13 | 8,45 | 8,49 | 0,04 | vigente mantida (encerrada com os pares validos; pendentes sem cota) |
+| 74 | c063_S6 | reavaliacao | c063_S6 | 56 | 8,81 | 8,85 | 0,03 | reavaliacao de c063_S6: vigente mantida |
 
 Candidatas rejeitadas na validação:
 
@@ -391,6 +392,6 @@ Modelos no pool atual: 314. Capazes de ler o prompt inteiro: 265. Incapazes: 49.
 
 Rodada de fundo da versão vigente (incorporada a este processo): em andamento; ultima fatia em 27/12 17:17.
 
-Minutos do GitHub usados (acumulado, com preparo, arredondado para cima): 2018 de 1000000.
+Minutos do GitHub usados (acumulado, com preparo, arredondado para cima): 2060 de 1000000.
 
-Provedores com cota diária esgotada agora: aethercomputee, cheapllm, cloudflare, gemini, inferaft, kiosapi
+Provedores com cota diária esgotada agora: aethercomputee, bazaarlink, cheapllm, cloudflare, gemini, inferaft, kiosapi
