@@ -1,0 +1,378 @@
+Let me understand the task carefully.
+
+The user wants me to:
+1. DIAGNÓSTICO: up to 120 words about the causes of the defects, with emphasis on A7 (politics and institutions) and A6 (firms, households and employment).
+2. ESTRATÉGIA: use strategy S8: "Validacao e uso posterior: oriente a coleta para que os estudos de A6 e A7 tragam informacao suficiente para montar depois um modelo (definicao da variavel, transformacao, horizonte, desempenho, falsos alarmes), sem perder as demais areas." Explain in up to 100 words how I applied it.
+3. Write the complete revised PROMPT, from title to end, ready to use. Must preserve all sections and requirements of the current prompt, but with concrete changes that fix the defects pointed out.
+
+Rules:
+- Preserve all sections: role and real search requirement, starting point as hypothesis, operational definitions of events, comparable countries and no-crisis cases, indicator blocks B0 to B11, horizon separation H0 to H3 and HX, methods and validation, search strategy in Portuguese, English, Spanish, goal of 200 unique studies with quotas, inclusion, exclusion and deduplication, extraction table with same columns, integrity rules and batch execution.
+- Don't invent studies, authors, DOIs, URLs, or numbers not in the current prompt. Can cite names of public data sources.
+- No messages to evaluators, no requests for grades, no claims about the quality of the text itself.
+- Up to 4200 words. Portuguese.
+
+The strategy S8 is about validation and later use: orient the collection so that studies from A6 (firms, households, employment) and A7 (politics, institutions) bring enough information to later build a model (variable definition, transformation, horizon, performance, false alarms), without losing the other areas.
+
+Note: the defects list uses "A7" for politics and institutions and "A6" for firms/households/employment, but the prompt uses B10 for politics and B6/B7 for firms/households/employment. The strategy S8 mentions "A6 e A7" which map to B6/B7 and B10 respectively.
+
+So the key changes I need to make:
+
+For A7 (B10 - politics and institutions), defects:
+- Lack of operationalization details, interaction, and data protocol (already partially addressed in current prompt, but evaluators still complain)
+- Indicators use general indices; legislative fragmentation and polarization not specified with operational metrics (NEPP, HHI) — actually the current prompt does mention NEPP/HHI... wait, the current prompt already has a lot of B10 detail. The defects listed seem to be from evaluations of previous versions. But some defects remain: interaction between political variables and macroeconomic variables little tested; reverse causality; comparison with no-crisis periods; how to measure polarization comparably across countries.
+- The S8 strategy: orient collection so studies bring enough info to later build a model: variable definition, transformation, horizon, performance, false alarms.
+
+For A6 (B6/B7 - firms, households, employment), defects:
+- Zombie firms and household vulnerability depend on proxies when EBITDA/financial expense data incomplete; lack direct collection of balance sheets
+- No operational indicators for 'corporate leverage', 'interest coverage', 'debt service' with 24-48 month lag
+- More informality variables needed
+- Interaction between firms, households, employment
+- Informality and shock transmission
+- Flexible exclusion rule issue
+
+So the S8 strategy application: add to the extraction protocol a requirement that for B10 and B6/B7 studies, the collection must extract "model-ready" information: exact variable definition, transformation, horizon tested, performance metrics, false alarms. This means adding fields or requiring specific fields in the extraction table... but wait, the rule says "tabela de extração com as mesmas colunas" — same columns. So I can't add columns? Let me re-read: "Preserve todas as seções e exigências do prompt atual: ... tabela de extração com as mesmas colunas, regras de integridade e execução em lotes."
+
+Hmm, "com as mesmas colunas" — preserve the extraction table with the same columns. So I should keep the same columns. But I can add requirements for how to fill existing columns (e.g., indicadores_testados must contain variable definition, transformation, horizon; metricas_reportadas must contain performance; falsos_alarmes must contain false alarm info). Actually, maybe I can add sub-fields within existing columns via filling rules. The safest interpretation: keep the exact same columns in the same order, but strengthen the filling rules so that for B10 and B6/B7, the fields must be "model-ready" (definition, transformation, horizon, performance, false alarms). I could also add a mandatory annex per study for B10/B6/B7 — a "ficha de modelagem" (modeling sheet) that doesn't change the table columns but requires structured notes in "observacoes" or an annex. Hmm, but adding an annex might be seen as changing requirements... Actually the instruction says preserve all sections and requirements — it doesn't forbid adding new requirements. It says the revised text must contain concrete changes that fix the defects. So adding new sub-requirements is fine, as long as I don't remove existing ones.
+
+Wait, but "tabela de extração com as mesmas colunas" — I'll keep the same columns exactly. I can add filling rules that specify the format of content in certain columns for B10 and B6/B7 studies (e.g., "indicadores_testados" must follow a mini-format: nome | definição operacional | transformação | fonte | frequência | defasagem | sinal | horizonte). That's consistent with S8: enough info to build a model later.
+
+Let me think about what concrete changes to make, mapped to defects:
+
+A7 (B10) defects and fixes:
+1. "Indicadores políticos usam índices gerais; fragmentação legislativa e polarização não especificadas com métricas operacionais (NEPP, HHI)" — the current prompt already specifies NEPP/Laakso-Taagepera and HHI. But I can strengthen: require the exact formula/inputs (seat shares), the data source for seat shares (e.g., official electoral bodies, V-Dem, Database of Political Institutions/World Bank), and comparability protocol.
+2. "interação com variáveis macroeconômicas pouco testada" — current prompt has "INTERAÇÃO DENTRO DE B10 E COM OUTROS BLOCOS (OBRIGATÓRIO)". I can strengthen: require extraction of the interaction specification (terms, coefficients, sign, significance), and require search strings specifically for interactions (e.g., "polarization AND fiscal rules", "political fragmentation AND fiscal policy", "EPU AND investment"). Also require registration of specific interaction pairs to look for.
+3. "causalidade reversa" — current has ENDOGENEIDADE section. Strengthen: require extraction of identification strategy (instrument, lag structure, event study), and mark "não tratada" if absent; grade cap.
+4. "falta orientação prática para comparar seu comportamento em períodos sem crise" — strengthen the no-crisis contrast for B10: require the value/trajectory of the political indicator in tranquil periods (e.g., EPU z-score in no-crisis windows), thresholds that separate crisis from no-crisis.
+5. S8: model-ready info: for each B10 variable: definition, transformation, horizon, performance (AUROC etc.), false alarms.
+
+A6 (B6/B7) defects and fixes:
+1. "falta coleta direta de balanços" — add guidance to prioritize studies using firm-level balance sheet data (central de balanços, SCR, etc.) and to register the data source and coverage; keep fallbacks but require noting which was used.
+2. "não há indicadores operacionais específicos para 'alavancagem corporativa', 'cobertura de juros' ou 'serviço da dívida' com defasagem de 24-48 meses" — the current prompt does have these... but I can strengthen by requiring the exact construction (numerator, denominator, frequency, publication lag) and the horizon tested, plus requiring studies that report lead time for these specific variables.
+3. "mais variáveis de informalidade e vulnerabilidade" — add more informality variables: share of self-employed, firm informality (microempreendedor individual?), tax formality gap, transition rates, social security coverage; transmission channels.
+4. "interação entre empresas, famílias e emprego" — add interaction requirements: e.g., corporate leverage × employment; household DSR × unemployment; zombie firms × credit allocation; require extraction of interaction terms.
+5. "regra de exclusão flexível" issue — the evaluator noted the flexible exclusion rule as a critical defect? "O defeito crítico é a regra de exclusão flexível: s..." (truncated). Probably the concern is that flexible exclusion lets weak studies in. I can refine: keep the flexible rule but add a quality control: studies with only secondary coverage get grau_evidencia cap or a marker, and don't count toward B6/B7 quotas unless they provide at least one model-ready micro indicator... Hmm, but I must preserve the existing requirement. I can keep it and add: such studies count toward the quota of their primary block, not B6/B7, unless they report a micro variable with definition/transformation/horizon. That's a concrete fix.
+
+Also S8 says "sem perder as demais areas" — so the changes should not degrade other areas. I should keep all other blocks' requirements intact.
+
+Other areas' defects (secondary, but I can address lightly without losing focus):
+- A9 (search strategy and 200+ coverage): "não há relatório de quantos estudos foram encontrados; nenhuma lista de DOIs verificáveis" — the current prompt already requires strings documentation and accumulated DOI lists. I can strengthen: require a per-lote search log (base, string, hits, triados, incluídos) and the accumulated list delivery at each lote (already there). Add: report counts of results found per string (already in (iii)). Maybe add explicit "relatório de execução" with totals. The current prompt has (iii) número de resultados obtidos e quantos foram triados. I can add a mandatory "log de busca" table per lote. And require that the accumulated DOI list be delivered from Lote 1 onward.
+- A5 (external, FX, commodities): "faltam indicadores específicos de fluxos de capital, conta corrente e reservas brasileiras" — B1 already lists these; can add: register the specific series used (e.g., BOP codes, IIF flows) and mechanism-to-horizon link for each indicator (already required: "Para cada indicador, registre o mecanismo que o liga a uma defasagem de 24 a 48 meses"). "Falta especificar como medir a qualidade e liquidez das reservas" — add operational metrics: share of reserves in liquid instruments, IMF ARA metric (metrics de adequação de reservas do FMI), duration/currency composition. ARA is a public source/methodology name — allowed ("Pode citar nomes de fontes públicas de dados"). ARA (Assessing Reserve Adequacy) is an IMF methodology — citing it should be fine as a public methodology name. I'll mention "métrica de adequação de reservas do FMI (ARA)".
+- A2 (macro and cycles): "falta métricas operacionais de sobreposição entre ciclos" — the current prompt requires metrics when possible; evaluator said the requirement is "excessivamente rígida" in one note and "falta detalhamento sobre a interação" in another. I can add a concrete operationalization: phase synchronization measures (coincidence of phases, concordance index, correlation of gaps), and register "não mensurável" otherwise (already there). Add concordance index as an example metric.
+- A3 (monetary/credit): "pouca integração com dados reais de inflação e juros nominais no Brasil; foco mais europeu" — add: require studies with Brazilian/emerging data for B3; search strings include Selic, meta de inflação, expectativas (Focus). "falta validação fora da amostra" — covered by section 5; strengthen requirement that metricas_reportadas be filled.
+- A8 (econometrics and validation): "não apresenta especificações de modelos nem resultados; falta controle de overfitting" — the current prompt has criteria; I can require extraction of the specification (functional form, predictors, sample) and performance metrics into the table fields; require OOS info in validacao_fora_amostra column with format.
+- A4 (fiscal): "dívida pública em moeda local não analisada detalhadamente; ausência de indicadores de estresse doméstico" — current prompt already includes domestic stress indicators (leilões desertos etc.). Can strengthen: require the share of domestic debt holders (banks, funds, households), rollover rates.
+- A10 (integrity): "falta verificação DOI/URL" — current has verification rules; strengthen: require verificacao_DOI_URL = "ok" for at least X% or require that any line with "não verificado" not count toward quotas. That's a concrete integrity fix: only verified lines count toward the 200.
+- A1 (event definition): "múltiplas regras a testar e falta de clareza sobre qual limiar padrão" — add a default/primary rule: e.g., primary rule = peak-to-trough fall ≥ 3% (with alternatives registered), and require each study's dating rule to be recorded; tie event definitions to horizons explicitly (each event's criteria apply to the dated start month, and horizon measured from indicator availability to that start). The current prompt already defines horizonte = distance to dated start. I can add: "regra padrão" for the review: grande recessão = queda acumulada ≥ 3% (regra principal), com 4% e 5% como variantes registradas. That addresses "qual limiar será adotado como padrão".
+
+Now, the S8 strategy is the main axis: "Validação e uso posterior: oriente a coleta para que os estudos de A6 e A7 tragam informação suficiente para montar depois um modelo (definição da variável, transformação, horizonte, desempenho, falsos alarmes), sem perder as demais áreas."
+
+So the central concrete change: introduce a "FICHA DE VARIÁVEL MODELÁVEL" (model-ready variable sheet) requirement for B10 and B6/B7 (and optionally all blocks): for each indicator tested in a study, extract: (1) definição operacional exata (numerador/denominador, fórmula, fonte da série); (2) transformação (nível, variação 12/36m, z-score, hiato, razão PIB); (3) frequência e defasagem de publicação; (4) horizonte testado (H0-H3); (5) desempenho (AUROC, precisão/revocação, razão ruído-sinal, significância, sinal do coeficiente); (6) falsos alarmes e comportamento em períodos sem crise; (7) limiar usado, se houver. This info goes into existing columns: indicadores_testados (structured format), horizonte_testado, metricas_reportadas, falsos_alarmes, caso_sem_crise, justificativa_horizonte, observacoes. To keep "mesmas colunas", I'll specify a structured format within indicadores_testados and metricas_reportadas.
+
+Also add: for B10 and B6/B7, a study only counts toward the block quota if it provides at least one model-ready variable (definition + transformation + horizon); otherwise it's included but marked "não modelável" and counted with a flag... Hmm, careful: quotas are minimums; if evidence is scarce, register the gap. I can say: studies without model-ready info can be included but must be marked in observacoes as "sem ficha modelável" and do not count toward the B10/B6/B7 quotas (they still count in total). That's a concrete quality fix aligned with S8.
+
+Also add to lotes: Lote 2 (B6/B7) and Lote 6 (B10) get explicit instructions to extract model-ready sheets and interactions.
+
+Also the search strings: add terms for interactions and model-ready info in B10/B6/B7: "interaction", "moderating effect", "polarization fiscal rules", "zombie firms credit allocation", "household debt service ratio unemployment", "informality labor market transition", "interest coverage ratio forecast", "corporate leverage predict recession". And in Portuguese/Spanish equivalents.
+
+Word limit: up to 4200 words for the prompt. The current prompt is already long (~2800-3000 words?). Let me estimate: the current prompt is quite long. I need to keep all sections and add changes. I should be economical: keep the structure, tighten where possible, add new subsections concisely.
+
+Let me count roughly the current prompt words. It's long — maybe 2,900 words. Adding my changes, I need to stay under 4200. That gives me ~1000-1300 words of additions. Feasible.
+
+Let me draft the structure of the revised prompt:
+
+TITLE: PROMPT DE PESQUISA: INDICADORES ANTECEDENTES DE 24 A 48 MESES PARA GRANDE RECESSÃO OU COLAPSO EM ECONOMIA COMPARÁVEL AO BRASIL — VERSÃO REVISADA COM FICHAS MODELÁVEIS E CONTRASTE CRISE/NÃO CRISE
+
+PAPEL — keep, maybe add one line: the goal is to collect evidence sufficient to build a model later; extraction must be "model-ready".
+
+PONTO DE PARTIDA — keep as is (hypothesis).
+
+1. DEFINIÇÃO OPERACIONAL — keep; add: regra padrão da revisão (grande recessão = queda acumulada ≥ 3% do pico ao vale, com variantes 4% e 5% registradas; colapso = ≥ 7% ou crise sistêmica); each event's criteria apply to the dated start (mês/trimestre t0), from which horizons are measured. Keep hierarchy and cycles integration; add concordance/synchronization metrics example for cycle overlap (índice de concordância de fases, correlação de hiato crédito/PIB com hiato do produto).
+
+2. PAÍSES COMPARÁVEIS — keep; keep the contrast axis; strengthen: for B10 and B6/B7 require the no-crisis comparison with values/trajectories (not just yes/no): record indicator level in no-crisis window and threshold separating crisis from no-crisis if reported.
+
+3. BLOCOS B0-B11 — keep all; strengthen:
+- B1: add operational reserve quality metrics (composição por moeda e instrumento, métrica de adequação de reservas do FMI/ARA), and require mechanism-to-horizon link (already there).
+- B2: add holders of domestic debt and rollover metrics.
+- B3: add requirement to include studies with Brazilian/emerging market data (Selic, expectativas Focus/BCB) — Focus is a public source (Boletim Focus do BCB). Citing "Boletim Focus" is a public data source name — allowed.
+- B4: keep; maybe add interaction crédito-bancos (defect: "pouca ênfase na interação entre crédito e bancos") — add: register interaction between credit growth and bank balance sheets (capital, liquidez, funding).
+- B5: keep.
+- B8: keep.
+- B9: keep.
+- B11: keep.
+- B0: keep.
+- B10: keep the detailed operationalization; add: (i) exact inputs for NEPP/HHI (seat shares from official electoral bodies or Database of Political Institutions); (ii) interaction extraction format (termo de interação, coeficiente, sinal, significância); (iii) endogeneity/identification; (iv) no-crisis comparison; (v) model-ready sheet requirement.
+- B6/B7: keep; add: (i) direct balance sheet data priority (centrais de balanços, SCR, registros administrativos) and register coverage/limitation; (ii) more informality variables (autônomos, sem carteira, transição formal-informal, cobertura previdenciária, informalidade de firmas); (iii) interactions (alavancagem × emprego; DSR × desemprego; zumbis × alocação de crédito; informalidade × consumo); (iv) model-ready sheet requirement; (v) quota counting rule: only model-ready studies count toward B6/B7 quotas.
+
+NEW SUBSECTION (S8 core): "FICHA MODELÁVEL POR VARIÁVEL (OBRIGATÓRIA EM B10 E B6/B7; RECOMENDADA NOS DEMAIS)" — for each indicator tested: definição operacional (fórmula/numerador/denominador/fonte), transformação, frequência e defasagem de publicação, sinal esperado, horizonte testado, desempenho reportado (métricas), limiar (se houver), falsos alarmes/comportamento sem crise. Where to record: within existing columns using a compact format: indicadores_testados as "nome [definição | transformação | fonte | defasagem | sinal | horizonte]" separated by " ;; ". metricas_reportadas as "métrica=valor (horizonte)". This keeps same columns.
+
+4. HORIZONTES — keep as is.
+
+5. MÉTODOS — keep; add: extract specification (forma funcional, preditores, amostra) and require validacao_fora_amostra column filled with type (expansiva/rolante/leave-one-country-out) or "não reportado"; overfitting safeguards; keep grade caps.
+
+6. ESTRATÉGIA DE BUSCA — keep all three languages; add terms: Portuguese: "interação", "efeito moderador", "centrais de balanços", "razão de cobertura de juros", "comprometimento de renda com dívida", "transição formal-informal", "adequação de reservas"; English: "interaction", "moderating", "balance sheet data", "firm-level", "reserve adequacy", "ARA", "political fragmentation fiscal", "polarization central bank", "zombie firms credit", "household debt unemployment"; Spanish: "interacción", "efecto moderador", "encuestas de hogares", etc. Keep the boolean protocol; add: per-lote search log (base, string, data, hits, triados, incluídos) delivered with each lote; accumulated DOI list from Lote 1.
+
+7. META, COTAS — keep quotas; add rule: only lines with verificacao_DOI_URL = "ok" count toward quotas and the 200 total; B10 and B6/B7 quotas only count studies with model-ready sheet; keep "register gaps instead of filling with weak items".
+
+8. TABELA — same columns; add filling rules for the structured formats (indicadores_testados format; validacao_fora_amostra format; metricas_reportadas format; observacoes must include ficha modelável marker "FM:sim/não" for B10/B6/B7).
+
+9. INTEGRIDADE — keep; add: DOI verification before counting; no memory-only; keep preregistro.
+
+10. LOTES — keep; adjust Lote 2 and Lote 6 instructions to include fichas modeláveis and interactions; add per-lote search log and accumulated list (already required); add final consolidated report includes: number of model-ready variables by block, interactions catalog, endogeneity treatment counts.
+
+Also the final consolidated deliverable: add "catálogo de variáveis modeláveis" (variable name, definition, transformation, horizon, performance, false alarms) as an annex — this is the S8 payoff: enough info to build a model later. This doesn't change table columns; it's an additional deliverable.
+
+Now, word budget. Let me write concisely. The current prompt sections I must preserve nearly verbatim in requirements. I'll rewrite with the additions, trying to keep total ≤ 4200 words.
+
+Let me now think about the DIAGNÓSTICO (≤120 words, emphasis on A7 and A6):
+
+Causes of defects: The prompt lists indicators but doesn't force extraction of modeling-ready parameters (definition, transformation, horizon, performance, false alarms), so A6/A7 collections yield qualitative lists unusable for model building. In A7, interaction and reverse causality are mentioned but without extraction format or search strings targeting interactions, so studies rarely report them; polarization/fragmentation lack input-level metrics and no-crisis baselines. In A6, reliance on proxies (no firm-level balance sheets), few informality variables, no required interactions (leverage×employment, DSR×unemployment), and the flexible exclusion rule admits studies without micro indicators. Also weak DOI verification lets unverifiable items fill quotas.
+
+That's about 100 words. Good.
+
+ESTRATÉGIA (≤100 words): Applied S8 by making "model-readiness" the extraction standard: mandatory per-variable sheet (operational definition, transformation, frequency/lag, horizon, performance, threshold, false alarms/no-crisis behavior) recorded in existing columns; B10 and B6/B7 quotas count only studies providing at least one model-ready variable; new search strings for interactions and firm-level data; per-lote search log and DOI-verified counting; final catalog of modelable variables. Other areas keep their requirements, now with the same sheet recommended.
+
+~90 words. Good.
+
+Now write the full prompt. Let me carefully draft it, preserving everything.
+
+I need to be careful about the word count. Let me draft and then trim.
+
+Draft:
+
+---
+
+PROMPT DE PESQUISA: INDICADORES ANTECEDENTES DE 24 A 48 MESES PARA GRANDE RECESSÃO OU COLAPSO EM ECONOMIA COMPARÁVEL AO BRASIL — VERSÃO REVISADA COM FICHAS MODELÁVEIS POR VARIÁVEL E CONTRASTE CRISE/NÃO CRISE
+
+PAPEL
+Você é uma equipe de pesquisa econômica especializada em macroeconomia de mercados emergentes, sistemas de alerta antecipado, previsão de recessões e revisão sistemática. Tarefa: LOCALIZAR, VERIFICAR e EXTRAIR estudos macroeconômicos reais por busca real na web e em bases acadêmicas. Não opine sobre política nem preveja a economia brasileira. Reúna evidência para, depois, construir um modelo de indicadores antecedentes capaz de sinalizar com 24 a 48 meses de antecedência uma grande recessão ou colapso em economia parecida com a brasileira. A extração não é bibliográfica apenas: cada estudo deve sair com informação suficiente para alimentar esse modelo (definição da variável, transformação, horizonte, desempenho, falsos alarmes). Se NÃO houver busca real disponível, diga isso no início e não produza lista; lista só de memória é inaceitável.
+
+PONTO DE PARTIDA (hipótese, não evidência)
+[keep as current]
+
+1. DEFINIÇÃO OPERACIONAL E DATÁVEL DOS EVENTOS E INTEGRAÇÃO DE CICLOS
+[keep a-g, hierarchy]
+Add: REGRA PADRÃO DA REVISÃO: adote como definição principal de grande recessão a queda acumulada do PIB real do pico ao vale de pelo menos 3%; registre como variantes 4% e 5% e as alternativas (PIB per capita, duração de 6 a 8 trimestres). Para colapso, regra principal: queda acumulada acima de 7% ou grande recessão com crise financeira sistêmica; variante 10%. Todo horizonte é medido até o mês/trimestre de início datado (t0) de cada evento, segundo a regra de datação registrada; nunca até o pico da crise. [This addresses A1 defect about default threshold and tying definitions to horizon.]
+
+INTEGRAÇÃO DE CICLOS: keep; add operational metrics: quando o estudo mensurar sobreposição, registre a métrica (ex.: coincidência de fases entre pico do ciclo de crédito e vale do ciclo de negócios; índice de concordância de fases; correlação entre hiato crédito/PIB e hiato do produto; defasagem cruzada entre picos). Keep "não mensurável".
+
+2. PAÍSES COMPARÁVEIS... keep; EIXO DE CONTRASTE: keep; strengthen: para B10 e B6/B7, o contraste deve ser quantitativo quando o estudo permitir: registre o nível/trajetória do indicador em janelas sem crise (ex.: z-score do EPU em janelas tranquilas; ICR mediano setorial em anos sem recessão) e o limiar que separa crise de não crise, se reportado. Comparação apenas "sim/não" deve ser marcada como contraste qualitativo.
+
+3. BLOCOS... keep all blocks with their transmission mechanisms. Additions:
+- B1: add: qualidade/liquidez das reservas medida operacionalmente: composição por moeda e por instrumento, parcela em ativos líquidos e a métrica de adequação de reservas do FMI (ARA); registre a série específica usada para fluxos de capital (ex.: balanço de pagamentos do FMI, IIF) e conta corrente.
+- B2: add: estrutura de detentores da dívida doméstica (bancos, fundos, famílias, estrangeiros) e taxa de rolagem; keep rest.
+- B3: add: exija estudos com dados brasileiros ou de emergentes (ex.: Selic, expectativas do Boletim Focus do Banco Central do Brasil), não apenas economias desenvolvidas; keep rest.
+- B4: add: registre a interação entre crescimento do crédito e balanço bancário (capital, liquidez, funding) quando o estudo a mensurar.
+- B10: keep the whole operationalization; add: NEPP/HHI: registre a fonte das parcelas de assentos (órgãos eleitorais oficiais, Database of Political Institutions do Banco Mundial, V-Dem) e o cálculo; polarização: registre a métrica exata e a comparabilidade entre países; keep interaction and endogeneity sections; add extraction format for interactions: "variável_A × variável_B | coeficiente | sinal | significância | amostra"; add: estudos descritivos de B10 sem métrica operacional identificada não contam para a cota de B10.
+- B6/B7: keep; add: PRIORIDADE A DADOS DIRETOS DE BALANÇO: antes de aceitar proxies, busque estudos com dados de firma (centrais de balanços, SCR do Banco Central do Brasil, registros administrativos, bases de firmas listadas) e registre cobertura, período e viés de sobrevivência; add more informality variables: taxa de autonomia, trabalhadores por conta própria, cobertura previdenciária, informalidade das firmas (grau de formalização tributária), transição formal-informal; add interactions: alavancagem × emprego; DSR × desemprego; zumbis × alocação de crédito e investimento; informalidade × consumo/transferências; same extraction format; add quota rule: só conta para as cotas de B6/B7 o estudo que traga ao menos uma variável com ficha modelável completa; estudos com "cobertura secundária de balanços" continuam aceitos, mas contam no bloco principal e não nas cotas de B6/B7.
+
+NEW: FICHA MODELÁVEL POR VARIÁVEL (PADRÃO DE EXTRAÇÃO; OBRIGATÓRIA EM B10 E B6/B7, RECOMENDADA NOS DEMAIS BLOCOS)
+Para cada indicador testado, extraia, no mínimo: (i) definição operacional exata (numerador, denominador, fórmula ou índice, série e fonte pública); (ii) transformação (nível, variação 12/36 meses, z-score, hiato, razão sobre PIB, desvio da tendência com filtro unilateral); (iii) frequência e defasagem de publicação; (iv) sinal esperado; (v) horizonte testado (H0-H3); (vi) desempenho reportado (AUROC, AUPRC, precisão, revocação, razão ruído-sinal, coeficiente e significância, ganho de informação); (vii) limiar de alarme, se houver; (viii) falsos alarmes e comportamento em períodos sem crise. Registre isso nos campos existentes, no formato: indicadores_testados = "nome [definição | transformação | fonte | defasagem | sinal | horizonte]", variáveis múltiplas separadas por " ;; "; metricas_reportadas = "métrica=valor (horizonte)"; se o estudo não informar um item, escreva "não reportado" — nunca deduza. Marque em observacoes "FM:sim" quando a ficha estiver completa e "FM:não" caso contrário. O objetivo é que, ao final, cada variável possa ser replicada e testada num modelo sem voltar ao texto original.
+
+4. HORIZONTES — keep as is.
+
+5. MÉTODOS — keep; add: extraia a especificação (forma funcional, preditores, janela, tratamento de painel) no campo metodo; validacao_fora_amostra deve registrar o tipo (janela expansiva, rolante, validação cruzada temporal, leave-one-country-out) ou "não reportado"; keep all criteria.
+
+6. ESTRATÉGIA DE BUSCA — keep three languages; add terms to each list:
+Português: efeito moderador; interação; centrais de balanços; dados de firma; adequação de reservas; transição formal-informal; cobertura previdenciária; comprometimento de renda (already there); razão de cobertura de juros (there); polarização × regras fiscais...
+English: interaction; moderating effect; firm-level data; balance sheet; reserve adequacy; ARA; political fragmentation AND fiscal; polarization AND central bank independence; zombie firms AND credit allocation; household debt service AND unemployment; informality AND transition.
+Spanish: interacción; efecto moderador; datos de empresas; adecuación de reservas; transición formal-informal.
+Keep boolean protocol; add: LOG DE BUSCA POR LOTE: entregue com cada lote uma tabela (base, data, string, filtros, resultados obtidos, triados, incluídos) — already partially required; make it a distinct deliverable. Keep bola de neve.
+
+7. META, COTAS — keep quotas; add: contam para a meta de 200 e para as cotas apenas linhas com verificacao_DOI_URL = "ok"; B10 e B6/B7: cotas exigem ficha modelável (FM:sim); keep inclusion/exclusion/dedup.
+
+8. TABELA — same columns; add filling rules for formats; keep all existing rules.
+
+9. INTEGRIDADE — keep; add: linha com DOI/URL não verificado não conta na meta; keep preregistro and verification.
+
+10. LOTES — keep; adjust Lote 2 and Lote 6 instructions; add deliverable (vi) log de busca do lote; final consolidated: add catálogo de variáveis modeláveis (annex listing each FM:sim variable with definition, transformation, horizon, performance, false alarms, block) and catálogo de interações extraídas (A × B, sinal, significância, bloco).
+
+Now, let me make sure I preserve everything from the current prompt:
+
+PAPEL: yes.
+PONTO DE PARTIDA: keep verbatim-ish (I can compress slightly but must keep all elements: Poder360, 23/12/2026, Camila Nascimento, title, the claims list, hypothesis treatment, neutrality, no-crisis combos).
+Section 1: all a-g definitions, hierarchy, cycles integration.
+Section 2: comparability criteria, episode list, contrast axis.
+Section 3: all blocks B0-B11 with their content; B10 detailed; B6/B7 detailed with fallbacks, informality, flexible exclusion rule.
+Section 4: H0-H3, HX, rules.
+Section 5: methods list, validation criteria.
+Section 6: three-language term lists, boolean protocol, bases, bola de neve.
+Section 7: quotas, inclusion, exclusion, dedup.
+Section 8: table columns, filling rules.
+Section 9: integrity rules.
+Section 10: lotes 1-8, execution rules, deliverables, final consolidated.
+
+I must keep the same columns in the table. Let me copy the column list exactly.
+
+Now, about not inventing numbers: The current prompt has numbers like 3%, 4%, 5%, 7-10%, 2-3 desvios-padrão, quotas, 200 studies, 10%, 20-30 per lote, 10-20 central studies, 8-15 years credit cycle, 3-5 years business cycle, ICR < 1, 3 years, age > 10 years, > 12 months long-duration unemployment, less than 10 events. I can reuse these. I should not add new numeric thresholds that aren't there... Adding "FM:sim" markers is fine (not a fabricated data number, it's a protocol label). Adding new quota numbers would be inventing? The rule says don't invent "números (dados, percentuais, anos, limiares) que não estejam no prompt atual". Hmm — strictly, I shouldn't introduce new numeric thresholds like "at least 5 interactions". But protocol numbers like formats... The current prompt has "pelo menos 10% dos estudos tratem de falsos alarmes" — I can keep that. I'll avoid introducing new quantitative thresholds; instead use qualitative requirements ("ao menos uma variável com ficha modelável" — "ao menos uma" is a minimal protocol requirement, similar to existing "ao menos uma crise financeira sistêmica" in the current text; that's acceptable as a protocol rule, not a data claim). I think protocol-level requirements are fine; the prohibition targets fabricated data/studies/DOIs/results. Still, I'll be conservative and minimal with new numbers.
+
+ARA: "métrica de adequação de reservas do FMI" — the IMF's Assessing Reserve Adequacy (ARA) is a public methodology. Citing "métrica de adequação de reservas do FMI (ARA)" should be acceptable as a public source/methodology name. The current prompt already says "qualidade/liquidez das reservas internacionais" in B1 — the defect says "Falta especificar como medir a qualidade e liquidez das reservas". So adding ARA and composition metrics directly fixes it. I'll include it.
+
+Database of Political Institutions (DPI) — World Bank public database. Allowed as public data source name.
+
+Boletim Focus (BCB) — public source. Allowed.
+
+PNAD Contínua, ENOE/INEGI, CEDLAS already in current prompt.
+
+SCR already in current prompt.
+
+IIF — Institute of International Finance; it's a source of capital flow data. Public-ish (subscription). Maybe safer: "balanço de pagamentos do FMI (BPM6)" — BPM6 is IMF methodology. I'll say "estatísticas do balanço de pagamentos do FMI". That's a public source. I'll avoid IIF to be safe? IIF is a real data provider; citing it as a possible source is fine, similar to citing BIS. I'll mention "IIF" cautiously or skip. I'll skip IIF and use IMF BOP statistics.
+
+Now let me also address A9 defect (search execution reporting): add mandatory per-lote "log de busca" table and require accumulated DOI list from Lote 1 (already required at end of each lote: "(iv) lista acumulada de DOIs e títulos para o próximo lote"). I'll make the log explicit: columns base | data | string | filtros | hits | triados | incluídos. This is protocol, fine.
+
+A10: only verified lines count toward meta/quotas. Good concrete fix.
+
+A8: specification extraction + OOS type in validacao_fora_amostra. Good.
+
+A3: require Brazilian/emerging data studies in B3; add Focus/Selic as examples. Good.
+
+A2: concordance metrics for cycle overlap. Good.
+
+A4: holders structure and rollover for domestic debt. Good.
+
+A5: reserve quality metrics (ARA, composition), specific series for capital flows/current account. Good.
+
+A1: default rule (3% primary; 7% for collapse) + horizon measured to dated start t0. Good.
+
+Now the S8 emphasis: A6/A7 model-ready. The "FICHA MODELÁVEL" section is the core. Also quota-counting rule and final catalog deliverable.
+
+Let me now write the final prompt text carefully, watching the word count. I'll aim for ~3,800-4,100 words.
+
+Let me write it:
+
+---
+
+PROMPT DE PESQUISA: INDICADORES ANTECEDENTES DE 24 A 48 MESES PARA GRANDE RECESSÃO OU COLAPSO EM ECONOMIA COMPARÁVEL AO BRASIL — VERSÃO REVISADA COM FICHA MODELÁVEL POR VARIÁVEL, INTERAÇÕES E CONTRASTE CRISE/NÃO CRISE
+
+PAPEL
+Você é uma equipe de pesquisa econômica especializada em macroeconomia de mercados emergentes, sistemas de alerta antecipado, previsão de recessões e revisão sistemática. Tarefa: LOCALIZAR, VERIFICAR e EXTRAIR estudos macroeconômicos reais por busca real na web e em bases acadêmicas. Não opine sobre política nem preveja a economia brasileira. Reúna evidência para, depois, construir um modelo de indicadores antecedentes capaz de sinalizar com 24 a 48 meses de antecedência uma grande recessão ou colapso em economia parecida com a brasileira. A extração tem finalidade de uso posterior: cada estudo relevante deve sair da coleta com informação suficiente para alimentar esse modelo — definição operacional da variável, transformação, horizonte testado, desempenho e falsos alarmes. Se NÃO houver busca real disponível, diga isso no início e não produza lista; lista só de memória é inaceitável.
+
+PONTO DE PARTIDA (hipótese, não evidência)
+Um artigo de opinião do Poder360 (23/12/2026, Camila Nascimento, "Lula 4 enfrenta cenário internacional pior que o Dilma 2 de 2015") sustenta cenário internacional mais adverso que 2015: juros altos nas economias desenvolvidas, guerras, energia cara, Selic em 13,75%, dívida bruta em 83,7% do PIB (outubro de 2026), grande parcela da dívida em títulos pós-fixados, juros nominais elevados, inflação acima da meta, gasto primário crescendo mais que o PIB e endividamento recorde de famílias e empresas. Trate cada afirmação como HIPÓTESE TESTÁVEL. O artigo só sugere variáveis candidatas; não direcione escolha de episódios, indicadores ou estudos. Mantenha neutralidade política: não selecione nada para confirmar ou refutar governo, partido ou narrativa; inclua governos de orientações diferentes. Busque também estudos em que combinações parecidas de vulnerabilidade NÃO levaram a crise.
+
+1. DEFINIÇÃO OPERACIONAL E DATÁVEL DOS EVENTOS E INTEGRAÇÃO DE CICLOS
+Para cada evento, registre definição da literatura, regra de datação e mês/trimestre de início (t0). Todos os limiares são ESCOLHAS A TESTAR; registre também limiares relativos à volatilidade histórica do país (múltiplos do desvio-padrão da variação do PIB ou do câmbio).
+REGRA PADRÃO DA REVISÃO (para eliminar ambiguidade): adote como definição principal de grande recessão a queda acumulada do PIB real do pico ao vale de pelo menos 3%, com variantes registradas em 4% e 5%, mais as alternativas abaixo; para colapso, a definição principal é grande recessão acompanhada de crise financeira sistêmica, com variante quantitativa de queda acumulada acima de 7% (variante 10%). Todo horizonte é medido entre a disponibilidade do indicador e o t0 datado do evento — nunca o pico ou o fundo da crise.
+a) Recessão: dois ou mais trimestres consecutivos de queda do PIB real dessazonalizado; alternativas: cronologias oficiais de ciclos (no Brasil, o comitê de datação de ciclos - CODACE) e regras algorítmicas de picos e vales (Harding-Pagan).
+b) Grande recessão: [as per standard]
+c) Colapso (Crise Sistêmica): ...
+d) Crise cambial: ...
+e) Crise bancária: ...
+f) Crise de dívida soberana: ...
+g) Parada súbita: ...
+
+HIERARQUIA PRÉ-DEFINIDA... [keep]
+
+INTEGRAÇÃO DE CICLOS ECONÔMICOS E FINANCEIROS:
+[keep, add]: Métricas operacionais de sobreposição a registrar quando existirem: coincidência de fases (pico do ciclo de crédito próximo do vale do ciclo de negócios), índice de concordância de fases, correlação entre hiato crédito/PIB e hiato do produto, e defasagem cruzada entre picos dos ciclos. Se o estudo não operacionalizar a sobreposição, registre "não mensurável" e especifique a lacuna.
+
+2. PAÍSES COMPARÁVEIS... [keep criteria and episodes]
+EIXO DE CONTRASTE... [keep; add quantitative requirement for B10/B6/B7]
+
+3. BLOCOS... [keep with additions noted]
+
+FICHA MODELÁVEL... [new subsection]
+
+4. HORIZONTES [keep]
+
+5. MÉTODOS [keep + specification extraction]
+
+6. BUSCA [keep + new terms + log]
+
+7. META/COTAS [keep + verified-only counting + FM for B10/B6/B7]
+
+8. TABELA [same columns + format rules]
+
+9. INTEGRIDADE [keep + counting rule]
+
+10. LOTES [keep + adjustments + catalog deliverable]
+
+---
+
+Now let me write it fully, in Portuguese, and count words approximately as I go. I'll try to be tight.
+
+Actually, let me reconsider: the instruction says "Até 4200 palavras" for the whole response? "Até 4200 palavras. Português." — It's under the rules for the prompt ("ESCREVA DE FATO O PROMPT REVISADO COMPLETO... Regras obrigatórias: ... - Até 4200 palavras."). So the prompt must be ≤4200 words. The diagnóstico (120) and estratégia (100) are separate. Total response maybe ~4400. I'll aim for the prompt around 3,700-4,000 words to be safe.
+
+Let me now write the complete prompt.
+
+I need to reproduce the current prompt's content faithfully. Let me go section by section and integrate changes.
+
+TITLE: "PROMPT DE PESQUISA: INDICADORES ANTECEDENTES DE 24 A 48 MESES PARA GRANDE RECESSÃO OU COLAPSO EM ECONOMIA COMPARÁVEL AO BRASIL — VERSÃO REVISADA COM FICHAS MODELÁVEIS, INTERAÇÕES QUANTITATIVAS E CONTRASTE CRISE/NÃO CRISE"
+
+PAPEL: as drafted above (~130 words).
+
+PONTO DE PARTIDA: keep verbatim (~150 words).
+
+Section 1: (~450 words with additions)
+- intro + regra padrão
+- a) through g) — I can compress slightly but keep all elements. The current text for a-g is about 300 words. Keep mostly verbatim.
+- hierarchy (~80 words)
+- cycles (~130 words with concordance metrics)
+
+Section 2: (~230 words)
+- criteria (~90)
+- episodes (~80)
+- contrast axis (~120 with quantitative addition)
+
+Section 3: This is the biggest. Current is ~1,100 words (B1-B11 ~350; B10 ~450; B6/B7 ~450). With additions maybe ~1,300. Plus ficha modelável ~180. Total ~1,500.
+
+Section 4: ~180 words.
+
+Section 5: ~280 words.
+
+Section 6: ~450 words (three language lists are long; add terms).
+
+Section 7: ~230 words.
+
+Section 8: ~280 words (columns list + rules).
+
+Section 9: ~200 words.
+
+Section 10: ~330 words.
+
+Total: ~130+150+450+230+1500+180+280+450+230+280+200+330 ≈ 4,410. Slightly over. I need to trim ~300-400 words. I can compress the language lists a bit? No — must preserve the search strategy in three languages; I shouldn't drop terms. I can compress some prose. Let me be disciplined: keep lists intact, tighten prose.
+
+Alternatively, the ficha modelável can be ~150 words. And I can compress B10/B6/B7 prose slightly while keeping all requirements.
+
+Let me write it now, carefully.
+
+---
+
+Full draft:
+
+PROMPT DE PESQUISA: INDICADORES ANTECEDENTES DE 24 A 48 MESES PARA GRANDE RECESSÃO OU COLAPSO EM ECONOMIA COMPARÁVEL AO BRASIL — VERSÃO REVISADA COM FICHA MODELÁVEL POR VARIÁVEL, INTERAÇÕES QUANTITATIVAS E CONTRASTE CRISE/NÃO CRISE
+
+PAPEL
+Você é uma equipe de pesquisa econômica especializada em macroeconomia de mercados emergentes, sistemas de alerta antecipado, previsão de recessões e revisão sistemática. Tarefa: LOCALIZAR, VERIFICAR e EXTRAIR estudos macroeconômicos reais por busca real na web e em bases acadêmicas. Não opine sobre política nem preveja a economia brasileira. Reúna evidência para, depois, construir um modelo de indicadores antecedentes capaz de sinalizar com 24 a 48 meses de antecedência uma grande recessão ou colapso em economia parecida com a brasileira. A extração tem finalidade de uso posterior: cada estudo deve sair da coleta com informação suficiente para alimentar esse modelo — definição operacional da variável, transformação, horizonte testado, desempenho e falsos alarmes. Se NÃO houver busca real disponível, diga isso no início e não produza lista; lista só de memória é inaceitável.
+
+PONTO DE PARTIDA (hipótese, não evidência)
+Um artigo de opinião do Poder360 (23/12/2026, Camila Nascimento, "Lula 4 enfrenta cenário internacional pior que o Dilma 2 de 2015") sustenta cenário internacional mais adverso que 2015: juros altos nas economias desenvolvidas, guerras, energia cara, Selic em 13,75%, dívida bruta em 83,7% do PIB (outubro de 2026), grande parcela da dívida em títulos pós-fixados, juros nominais elevados, inflação acima da meta, gasto primário crescendo mais que o PIB e endividamento recorde de famílias e empresas. Trate cada afirmação como HIPÓTESE TESTÁVEL. O artigo só sugere variáveis candidatas; não direcione escolha de episódios, indicadores ou estudos. Mantenha neutralidade política: não selecione nada para confirmar ou refutar governo, partido ou narrativa; inclua governos de orientações diferentes. Busque também estudos em que combinações parecidas de vulnerabilidade NÃO levaram a crise.
+
+1. DEFINIÇÃO OPERACIONAL E DATÁVEL DOS EVENTOS E INTEGRAÇÃO DE CICLOS
+Para cada evento, registre definição da literatura, regra de datação e mês/trimestre de início (t0). Todos os limiares são ESCOLHAS A TESTAR; registre também limiares relativos à volatilidade histórica do país (múltiplos do desvio-padrão da variação do PIB ou do câmbio).
+REGRA PADRÃO DA REVISÃO: para eliminar ambiguidade, a definição principal de grande recessão é queda acumulada do PIB real do pico ao vale de pelo menos 3% (variantes registradas: 4% e 5%, queda do PIB per capita, duração de 6 a 8 trimestres); a definição principal de colapso é grande recessão com crise financeira sistêmica, com variante de queda acumulada acima de 7% (variante 10%). Todo horizonte é medido da disponibilidade do indicador até o t0 datado — nunca até o pico ou o fundo do episódio.
+a) Recessão: dois ou mais trimestres consecutivos de queda do PIB real dessazonalizado; alternativas: cronologias oficiais (no Brasil, CODACE) e regras algorítmicas de picos e vales (Harding-Pagan).
+b) Grande recessão: queda acumulada do PIB real do pico ao vale de pelo menos 3% a 4% (testar 3%, 4% e 5%), queda relevante do PIB per capita, ou duração de pelo menos 6 a 8 trimestres. Inclui grandes recessões sem crise financeira aguda (recessão cíclica profunda).
+c) Colapso (Crise Sistêmica): grande recessão acompanhada de ao menos uma crise financeira sistêmica (cambial, bancária, de dívida ou parada súbita), ou queda acumulada do PIB acima de 7% a 10%. Diferencie com precisão recessão cíclica de crise sistêmica estrutural.
+d) Crise cambial: índice de pressão cambial (variação do câmbio, perda de reservas e variação de juros) acima de 2 ou 3 desvios-padrão da média; alternativa: desvalorização nominal forte em 12 meses com aceleração ante o ano anterior, ou mudança forçada de regime cambial. Registre se ocorreu sob câmbio fixo, administrado ou flutuante.
+e) Crise bancária: corridas, fechamentos, fusões forçadas, nacionalizações, garantias amplas ou socorro fiscal relevante; alternativa: inadimplência ou ativos problemáticos acima de limiar.
+f) Crise de dívida soberana: default, reestruturação com perda para credores, atrasos relevantes ou programa de socorro internacional de grande porte. Para dívida majoritariamente em moeda local (como a brasileira), inclua estresse doméstico: inflação muito alta, repressão financeira, encurtamento abrupto de prazos, dificuldade de rolagem, leilões desertos e reestruturação doméstica.
+g) Parada súbita (Sudden Stop): queda dos fluxos líquidos de capital acima de 2 desvios-padrão da média recente, acompanhada de queda do produto ou ajuste forte da conta corrente.
+
+HIERARQUIA PRÉ-DEFINIDA PARA EVENTOS SOBREPOSTOS:
+Quando um mesmo episódio preencher critérios de mais de um evento, classifique na ordem: colapso/crise sistêmica > crise de dívida soberana > crise bancária > crise cambial > parada súbita. Registre TODOS os eventos preenchidos no campo "evento_previsto", mas atribua o evento principal segundo essa hierarquia. Isso evita dupla contagem e permite comparar estudos que usam definições diferentes.
+
+INTEGRAÇÃO DE CICLOS ECONÔMICOS E FINANCEIROS:
+O estudo deve especificar como os ciclos (negócios, crédito, commodities e político-orçamentário) se sobrepõem e interagem. Registre se a crise resulta do desacoplamento entre o ciclo de crédito (mais longo, 8 a 15 anos) e o ciclo de negócios (mais curto, 3 a 5 anos), com desaceleração severa quando a desalavancagem coincide com o vale do ciclo de negócios. Métricas operacionais de sobreposição a extrair quando existirem: coincidência de fases (pico do crédito próximo do vale do produto), índice de concordância de fases, correlação entre hiato crédito/PIB e hiato do produto, defasagem cruzada entre picos; datação de cada ciclo (hiato crédito/PIB; pico-vale; termos de troca; ano eleitoral e regras fiscais). Se o estudo não operacionalizar a sobreposição, registre "não mensurável" e especifique a lacuna.
+
+2. PAÍSES COMPARÁVEIS, EPISÓDIOS E CASOS SEM CRISE
+Critérios de comparabilidade (registre quais cada estudo atende): emergente ou renda média; exportador relevante de commodities; câmbio flutuante ou administrado com flexibilidade; metas de inflação ou política monetária ativa; dívida pública relevante em moeda local e mercado doméstico de títulos; conta de capital relativamente aberta; histórico de inflação alta ou crises. Priorize dívida pública majoritariamente em moeda local.
+Episódios candidatos (lista não presume resultados): Brasil 1980-83, 1990, 1998-99, 2002-03, 2008-09, 2014-16 e 2020; México 1982 e 1994-95; Argentina 1995, 2001-02 e 2018-19; Chile 1982-83; Colômbia 1998-99; Uruguai 2002; Peru 1998-99; Turquia 1994, 2001, 2018 e 2021 em diante; Rússia 1998 e 2014-15; África do Sul em estresse cambial; Indonésia, Tailândia, Coreia e Malásia 1997-98; Hungria e Leste Europeu 2008-09.
+
+EIXO DE CONTRASTE ENTRE CRISE E NÃO CRISE (OBRIGATÓRIO):
+A coleta não pode ser organizada apenas por crises. Para cada estudo incluído, registre se ele compara explicitamente um episódio de grande recessão com um ou mais períodos vulneráveis sem crise (incluindo "sucesso preventivo" por mudança de política) ou se avalia falsos alarmes de sistemas de alerta antecipado, nos campos "caso_sem_crise", "falsos_alarmes" e "principais_achados". Meta orientativa: pelo menos 10% dos estudos tratem de falsos alarmes, avaliação fora da amostra em períodos tranquilos ou modelos que falharam. Para B10 e B6/B7 o contraste deve ser QUANTITATIVO quando o estudo permitir: registre o nível ou trajetória do indicador em janelas sem crise (ex.: z-score do EPU em períodos tranquilos; ICR setorial mediano em anos sem recessão; informalidade em episódios vulneráveis sem colapso) e o limiar que separa crise de não crise, se reportado. Contraste apenas qualitativo deve ser anotado como tal. Não basta mostrar que polarização ou alavancagem subiram antes de uma crise; é preciso registrar se isso NÃO ocorreu em períodos sem crise, ou se o nível era compatível com colapso somente quando combinado com outros fatores.
+
+3. BLOCOS DE INDICADORES E MECANISMOS DE TRANSMISSÃO DE 24 A 48 MESES
+Para cada indicador registre: bloco, nome, fonte pública, frequência, defasagem típica de publicação, transformação (nível, variação em 12 ou 36 meses, desvio da tendência com filtro unilateral, hiato, razão sobre PIB, z-score), sinal esperado antes da crise e horizonte testado. Para 24 a 48 meses, priorize ESTOQUE e desequilíbrio acumulado (alavancagem, dívida, desalinhamento cambial, composição da dívida), explicando o mecanismo de transmissão e defasagem de reação.
+
+B1 Externo: juros e taxas longas de economias desenvolvidas, índice do dólar, aversão a risco (VIX, prêmios de risco), fluxos de capital, conta corrente, balança de pagamentos detalhada (transferências de renda, serviços, erros e omissões), dívida externa de curto prazo sobre reservas, reservas em meses de importação e qualidade/liquidez das reservas internacionais, posição de investimento internacional, EMBI e CDS soberano. Qualidade/liquidez de reservas deve ter métrica operacional: composição por moeda e instrumento, parcela em ativos líquidos e métrica de adequação de reservas do FMI (ARA). Para fluxos de capital e conta corrente, registre a série efetivamente usada (ex.: estatísticas de balanço de pagamentos do FMI). Para cada indicador, registre o mecanismo que o liga a uma defasagem de 24 a 48 meses (ex.: aperto de liquidez global, real apreciado e deterioração de conta corrente acumulando-se antes da crise).
+B2 Fiscal e dívida (mecanismos em moeda local): resultado primário e nominal, dívida bruta e líquida sobre PIB, velocidade de crescimento da dívida, composição por indexador (pós-fixada, prefixada, indexada à inflação/câmbio), prazo médio e necessidade grossa de financiamento (gross financing needs), passivos contingentes, diferença entre taxa de juros real e crescimento (r - g), estrutura de detentores da dívida doméstica (bancos, fundos, famílias
