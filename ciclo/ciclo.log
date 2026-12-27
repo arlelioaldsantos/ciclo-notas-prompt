@@ -663,3 +663,17 @@
 27/12 04:54:03 candidata de orcarouter:z-ai/glm-5.3-flash-free rejeitada na validacao: ['truncada: nao termina com o fechamento esperado (consolidado ... lacunas)', 'numeros novos (possivelmente inventados): 110, 120, 130, 1410, 150, 230, 245, 260']
 27/12 04:54:03 ciclo 67: candidata rejeitada
 27/12 04:54:03 rodada de fundo v022_S5: 27 avaliadores pendentes disponiveis
+27/12 05:04:03 erro no ciclo: dictionary changed size during iteration
+Traceback (most recent call last):
+  File "/home/runner/work/ciclo-notas-prompt/ciclo-notas-prompt/ciclo_melhoria.py", line 1157, in main
+    gravar_melhor(st); escrever_relatorio(st)
+                       ^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/ciclo-notas-prompt/ciclo-notas-prompt/ciclo_melhoria.py", line 834, in escrever_relatorio
+    L.append('Provedores com cota diária esgotada agora: ' + ', '.join(sorted(p for p in COTAS if provedor_bloqueado(p))) + '\n')
+                                                                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/ciclo-notas-prompt/ciclo-notas-prompt/ciclo_melhoria.py", line 834, in <genexpr>
+    L.append('Provedores com cota diária esgotada agora: ' + ', '.join(sorted(p for p in COTAS if provedor_bloqueado(p))) + '\n')
+                                                                                         ^^^^^
+RuntimeError: dictionary changed size during iteration
+
+27/12 05:04:33 gerando candidata com vaaya:openai/gpt-oss-120b:free, estrategia S3
