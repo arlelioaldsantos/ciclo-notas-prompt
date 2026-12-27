@@ -1,0 +1,222 @@
+#!/usr/bin/env python3
+"""Gera STATUS_NOTAS.md (resumo em portugues das notas do prompt) a partir dos resultados do repositorio.
+Somente leitura dos resultados; escreve STATUS_NOTAS.md e status_notas_historico.json.
+Todos os numeros vem dos dados. Opcionalmente UMA chamada a uma IA gratuita do pool acrescenta um comentario
+qualitativo, que e descartado se contiver numeros. Uso: python3 status_notas.py (STATUS_SEM_IA=1 desliga a chamada a IA)
+"""
+import json, sys, os, re, statistics, datetime
+from pathlib import Path
+from zoneinfo import ZoneInfo
+
+ROOT = Path(__file__).resolve().parent
+os.chdir(ROOT)
+sys.path.insert(0, str(ROOT))
+import ciclo_melhoria as C   # reaproveita a mesma leitura de notas, regra de validade e lista de fronteira
+
+A = C.A
+NOMES = {'A1': 'definição do evento e horizontes 24-48 meses', 'A2': 'macro e ciclos', 'A3': 'monetária, crédito e financeiro',
+         'A4': 'fiscal e dívida', 'A5': 'externo, câmbio e commodities', 'A6': 'empresas, famílias e emprego',
+         'A7': 'política e instituições', 'A8': 'econometria e validação', 'A9': 'estratégia de busca e cobertura 200+',
+         'A10': 'integridade das fontes e clareza de execução'}
+META_MIN, META_MEDIA = 9.5, 9.9
+HIST_P = ROOT / 'status_notas_historico.json'
+OUT_P = ROOT / 'STATUS_NOTAS.md'
+BRT = ZoneInfo('America/Sao_Paulo')
+
+def f(x, d=2):
+    if x is None: return '-'
+    return f'{x:.{d}f}'.replace('.', ',')
+
+def sinal(x, d=2):
+    if x is None: return '-'
+    return ('+' if x > 0 else '') + f(x, d)
+
+def coletar():
+    st = C.estado()
+    vig = st['vigente']
+    S = C.stats_versao(st, vig)
+    notas = C.notas_da_versao(st, vig)
+    H = st.get('historico', [])
+    return st, vig, S, notas, H
+
+def estrategia_regras(st, vig, S, notas, H):
+    L = []
+    areas = sorted(A, key=lambda a: S['por_area'][a]['media'])
+    fracas = areas[:3]
+    L.append('**1. Onde estão as maiores distâncias.** As áreas com menor média são ' +
+             '; '.join(f"{a} ({NOMES[a]}), média {f(S['por_area'][a]['media'])}, faltam {f(META_MEDIA - S['por_area'][a]['media'])} para 9,9" for a in fracas) +
+             '. As próximas candidatas devem concentrar as mudanças nessas áreas, sem perder o que já foi ganho nas demais.')
+    # avaliadores que puxam a minima
+    zeros = []
+    baixos = []
+    for k, v in notas.items():
+        ns = [v[a]['nota'] for a in A]
+        if any(x == 0 for x in ns):
+            zeros.append((k, sum(1 for x in ns if x == 0), round(statistics.mean(ns), 2)))
+        baixos.append((round(statistics.mean(ns), 2), k, min(ns)))
+    baixos.sort()
+    com_alguma = sum(1 for v in notas.values() if min(v[a]['nota'] for a in A) < META_MIN)
+    txt = f"**2. A nota mínima é o obstáculo mais duro.** {com_alguma} dos {len(notas)} avaliadores válidos deram nota abaixo de 9,5 em pelo menos uma área. "
+    if zeros:
+        txt += 'Deram zero: ' + '; '.join(f"{k} (zero em {z} de 10 áreas, média {f(m)})" for k, z, m in zeros) + '. '
+    txt += ('Os avaliadores com menor média são ' + '; '.join(f"{k} ({f(m)})" for m, k, _ in baixos[:5]) + '. '
+            'As notas baixas válidas nunca são descartadas e nenhum avaliador é escolhido por dar nota alta, então a mínima de 9,5 só será atingida se esses avaliadores mudarem de opinião diante de um texto melhor. '
+            'Vale ler os defeitos que eles apontam e verificar se são procedentes e corrigíveis no texto; se forem apenas rigor idiossincrático de modelos pequenos, a meta de mínima pode ser inalcançável e isso deve ser dito com clareza.')
+    L.append(txt)
+    # estagnacao
+    promos = [h for h in H if h.get('promovida')]
+    ult = promos[-1]['ciclo'] if promos else 0
+    depois = [h for h in H if h['ciclo'] > ult]
+    comp = [h for h in depois if h.get('comparacao') and h['comparacao'].get('ganho_pareado') is not None]
+    rej = [h for h in depois if 'rejeitada' in (h.get('resultado') or '')]
+    insuf = [h for h in comp if (h['comparacao'].get('pares') or 0) < 12]
+    melhor = max(comp, key=lambda h: h['comparacao']['ganho_pareado']) if comp else None
+    txt = f"**3. Estagnação.** A última troca de versão foi no ciclo {ult} ({promos[-1]['promovida'] if promos else 'v2'}). "
+    txt += f"Desde então houve {len(depois)} ciclos: {len(rej)} candidatas rejeitadas na validação e {len(comp)} comparadas às cegas, das quais {len(insuf)} terminaram com menos de 12 pares válidos. "
+    if melhor:
+        txt += f"O melhor ganho pareado nesse período foi {sinal(melhor['comparacao']['ganho_pareado'], 3)} (ciclo {melhor['ciclo']}, estratégia {melhor.get('estrategia')}, {melhor['comparacao'].get('pares')} pares). "
+    if len(depois) >= 10:
+        txt += 'Como nenhuma candidata superou a vigente por mais que o ruído (0,17) com pares suficientes, a estagnação está confirmada. '
+    L.append(txt)
+    # recomendacoes
+    R = []
+    if depois and len(rej) / max(1, len(depois)) > 0.5:
+        R.append(f"Reduzir as rejeições na validação ({len(rej)} de {len(depois)} ciclos): pedir aos geradores alterações por blocos de substituição sobre o texto vigente, em vez do texto inteiro, e aceitar marcadores de fim em formatos variados, mantendo as mesmas checagens de seções, números e integridade.")
+    if insuf:
+        R.append(f"Garantir pares suficientes: {len(insuf)} comparações ficaram abaixo de 12 pares, muitas por falta de cota ou limite de tempo. Dar prioridade de cota aos avaliadores do painel e repetir com o mesmo painel as candidatas que tiveram ganho positivo com poucos pares.")
+    if melhor and melhor['comparacao']['ganho_pareado'] > 0 and (melhor['comparacao'].get('pares') or 0) < 12:
+        R.append(f"Reavaliar a candidata do ciclo {melhor['ciclo']} ({melhor.get('estrategia')}), que teve ganho positivo com pares insuficientes.")
+    R.append('Mudar de família de estratégia: em vez de reescrever o texto inteiro, fazer revisões cirúrgicas dirigidas aos defeitos concretos mais citados nas áreas ' + ', '.join(fracas) + ', preservando o restante da versão vigente.')
+    R.append('Pedir aos modelos de fronteira gratuitos um diagnóstico dos defeitos apontados pelos avaliadores mais severos, e transformar cada defeito procedente em uma instrução verificável do prompt.')
+    R.append('Manter a comparação às cegas, com os mesmos avaliadores, ordem alternada e a mesma regra de validade, e só trocar a vigente quando o ganho pareado superar o ruído.')
+    L.append('**4. Caminhos recomendados.**\n' + '\n'.join(f'- {r}' for r in R))
+    return '\n\n'.join(L), zeros, baixos
+
+def comentario_ia(resumo_numerico, estrategia):
+    """UMA chamada a uma IA gratuita. Devolve (texto, modelo) ou (None, motivo)."""
+    try:
+        import free_pool
+    except Exception as e:
+        return None, 'pool indisponível'
+    pool = free_pool.get_pool()
+    bym = {f'{m.provider}:{m.model}': m for m in pool.models}
+    ordem = ['regolo:gpt-oss-120b', 'mistral:ministral-14b-latest', 'cohere:command-a-03-2025', 'sealion:aisingapore/Nemotron-SEA-LION-v4.8-120B-A12B',
+             'gemini:gemini-3-flash-preview', 'zai:glm-4.7-flash']
+    lab = next((l for l in ordem if l in bym), None)
+    if not lab: return None, 'nenhum modelo gratuito disponível'
+    pedido = ("Você é consultor de metodologia de pesquisa. Abaixo estão o resumo das notas de um prompt de coleta de estudos e uma estratégia calculada por regras. "
+              "Escreva em português, em um único parágrafo de até 90 palavras, um comentário qualitativo sobre a estratégia para chegar às metas. "
+              "NÃO escreva nenhum número, algarismo, data ou porcentagem. Não invente fatos.\n\n=== RESUMO ===\n" + resumo_numerico +
+              "\n\n=== ESTRATÉGIA POR REGRAS ===\n" + estrategia)
+    try:
+        m = bym[lab]
+        pool._pace_provider(m.provider)
+        t = pool._call(m, [{'role': 'user', 'content': pedido}], False, 3000)
+    except Exception:
+        return None, f'{lab} falhou'
+    if not t or not t.strip(): return None, f'{lab} sem resposta'
+    t = re.sub(r'<think>.*?</think>', '', t, flags=re.S).strip()
+    t = t.split('</think>')[-1].strip()
+    if re.search(r'\d', t): return None, f'{lab} respondeu com números; comentário descartado'
+    if len(t) < 40: return None, f'{lab} resposta curta demais'
+    return t[:1200], lab
+
+def main():
+    agora = datetime.datetime.now(BRT)
+    st, vig, S, notas, H = coletar()
+    hist = []
+    if HIST_P.exists():
+        try: hist = json.loads(HIST_P.read_text())
+        except Exception: hist = []
+    ant = hist[-1] if hist else None
+    estrat, zeros, baixos = estrategia_regras(st, vig, S, notas, H)
+
+    snap = {'quando': agora.strftime('%d/%m/%Y %H:%M'), 'ciclo': st.get('ciclo'), 'vigente': vig, 'n': S['n'],
+            'fronteira': S['fronteira_n'], 'media': S['todas']['media'], 'mediana': S['todas']['mediana'], 'minima': S['todas']['minima'],
+            'areas': {a: S['por_area'][a]['media'] for a in A}}
+
+    L = []
+    L.append('# Status das notas do prompt de coleta de estudos\n')
+    L.append(f"Atualizado em {agora.strftime('%d/%m/%Y %H:%M')} (horário de Brasília). Este resumo é gerado automaticamente pelo GitHub a cada 12 horas, sem custo.\n")
+    L.append('Metas: nota mínima 9,5 e média 9,9 em cada área. Os avaliadores não conhecem as metas.\n')
+    L.append('## Situação atual\n')
+    L.append(f"- Melhor versão vigente: **{vig}**")
+    L.append(f"- Ciclo atual: **{st.get('ciclo')}** (ciclos concluídos registrados: {len(H)})")
+    ec = st.get('em_curso')
+    if ec: L.append(f"- Ciclo em andamento: {ec.get('ciclo')} (fase: {ec.get('fase')}, início {ec.get('inicio')})")
+    L.append(f"- Avaliadores válidos: **{S['n']}**, dos quais **{S['fronteira_n']}** de fronteira")
+    t = S['todas']
+    L.append(f"- Todas as notas: média **{f(t['media'])}**, mediana **{f(t['mediana'])}**, mínima **{f(t['minima'])}**")
+    L.append(f"- Meta atingida: **{'sim' if S['meta'] else 'não'}**\n")
+    L.append('## Notas por área\n')
+    L.append('| Área | Descrição | n | média | mediana | mínima | n fronteira | média fronteira | falta para média 9,9 | notas abaixo de 9,5 |')
+    L.append('|---|---|---|---|---|---|---|---|---|---|')
+    for a in A:
+        p = S['por_area'][a]
+        abaixo = sum(1 for v in notas.values() if v[a]['nota'] < META_MIN)
+        L.append(f"| {a} | {NOMES[a]} | {p['n']} | {f(p['media'])} | {f(p['mediana'])} | {f(p['minima'])} | {p['n_fronteira']} | {f(p['media_fronteira'])} | {f(max(0, META_MEDIA - p['media'])) if p['media'] is not None else '-'} | {abaixo} |")
+    L.append('')
+    L.append('## Distância até as metas\n')
+    falta_media = [a for a in A if S['por_area'][a]['media'] is None or S['por_area'][a]['media'] < META_MEDIA]
+    falta_min = [a for a in A if S['por_area'][a]['minima'] is None or S['por_area'][a]['minima'] < META_MIN]
+    L.append(f"- Áreas com média abaixo de 9,9: {len(falta_media)} de 10" + (f" ({', '.join(falta_media)})" if falta_media else ''))
+    L.append(f"- Áreas com mínima abaixo de 9,5: {len(falta_min)} de 10" + (f" ({', '.join(falta_min)})" if falta_min else ''))
+    if t['media'] is not None:
+        L.append(f"- Média geral: {f(t['media'])}, faltam {f(max(0, META_MEDIA - t['media']))} para 9,9\n")
+    L.append('## Tendência em relação ao status anterior\n')
+    if ant:
+        L.append(f"Status anterior: {ant['quando']} (Brasília), ciclo {ant['ciclo']}, versão {ant['vigente']}.\n")
+        L.append('| Indicador | anterior | atual | diferença |')
+        L.append('|---|---|---|---|')
+        L.append(f"| média geral | {f(ant['media'])} | {f(t['media'])} | {sinal(t['media'] - ant['media']) if t['media'] is not None and ant['media'] is not None else '-'} |")
+        L.append(f"| mínima geral | {f(ant['minima'])} | {f(t['minima'])} | {sinal(t['minima'] - ant['minima']) if t['minima'] is not None and ant['minima'] is not None else '-'} |")
+        L.append(f"| avaliadores válidos | {ant['n']} | {S['n']} | {S['n'] - ant['n']:+d} |")
+        for a in A:
+            a0, a1 = ant['areas'].get(a), S['por_area'][a]['media']
+            L.append(f"| média {a} | {f(a0)} | {f(a1)} | {sinal(a1 - a0) if a0 is not None and a1 is not None else '-'} |")
+        if ant['vigente'] != vig:
+            L.append(f"\nA versão vigente mudou de {ant['vigente']} para {vig}.")
+    else:
+        L.append('Este é o primeiro status; a tendência aparecerá a partir do próximo.')
+    L.append('')
+    L.append('## Comparações pareadas recentes (candidata contra vigente, às cegas)\n')
+    L.append('| Ciclo | Quando | Estratégia | Vigente antes | Pares | Média vigente | Média candidata | Ganho pareado | Resultado |')
+    L.append('|---|---|---|---|---|---|---|---|---|')
+    for h in H[-10:]:
+        c = h.get('comparacao') or {}
+        L.append(f"| {h.get('ciclo')} | {h.get('inicio', '')} | {h.get('estrategia', '')} | {h.get('vigente_antes', '')} | {c.get('pares', '-')} | {f(c.get('media_vig'))} | {f(c.get('media_cand'))} | {sinal(c.get('ganho_pareado'), 3) if c.get('ganho_pareado') is not None else '-'} | {h.get('resultado', '')} |")
+    promos = [h for h in H if h.get('promovida')]
+    L.append('')
+    L.append('Versões promovidas: ' + ('; '.join(f"{h['promovida']} (ciclo {h['ciclo']}, ganho pareado {sinal(h.get('comparacao', {}).get('ganho_pareado'), 3)})" for h in promos) if promos else 'nenhuma além da v2') + '\n')
+    L.append('## Avaliadores que deram zero\n')
+    if zeros:
+        for k, z, m in zeros:
+            L.append(f"- {k}: zero em {z} de 10 áreas (média {f(m)})")
+    else:
+        L.append('- Nenhum avaliador válido deu zero.')
+    L.append('')
+    L.append('## Estratégia para chegar às metas\n')
+    L.append(estrat + '\n')
+    if os.environ.get('STATUS_SEM_IA') != '1':
+        resumo = f"versão {vig}; avaliadores {S['n']}; média geral {t['media']}; mínima {t['minima']}; " + '; '.join(f"{a} média {S['por_area'][a]['media']}" for a in A)
+        txt, info = comentario_ia(resumo, estrat)
+        if txt:
+            L.append(f"Comentário complementar de uma IA gratuita ({info}), sem números:\n")
+            L.append('> ' + txt.replace('\n', ' ') + '\n')
+            snap['ia'] = info
+        else:
+            L.append(f"_Comentário complementar de IA gratuita não incluído ({info}); a estratégia acima foi calculada por regras a partir dos dados._\n")
+            snap['ia'] = 'não incluído: ' + str(info)
+    L.append('## Histórico dos status\n')
+    L.append('| Quando (Brasília) | Ciclo | Versão | Avaliadores | Média | Mediana | Mínima |')
+    L.append('|---|---|---|---|---|---|---|')
+    for s in (hist + [snap])[-10:]:
+        L.append(f"| {s['quando']} | {s['ciclo']} | {s['vigente']} | {s['n']} | {f(s['media'])} | {f(s['mediana'])} | {f(s['minima'])} |")
+    L.append('')
+    OUT_P.write_text('\n'.join(L), encoding='utf-8')
+    hist.append(snap)
+    HIST_P.write_text(json.dumps(hist[-60:], ensure_ascii=False, indent=1), encoding='utf-8')
+    print(f"STATUS_NOTAS.md gravado: versao {vig}, ciclo {st.get('ciclo')}, n {S['n']}, media {t['media']}, minima {t['minima']}")
+
+if __name__ == '__main__':
+    main()
