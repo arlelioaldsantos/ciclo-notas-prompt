@@ -2850,8 +2850,8 @@
  "inicio": "24/12 00:36",
  "github": {
   "job_aberto": "52126383116-1-1798383464",
-  "minutos_job_parcial": 278,
-  "minutos_usados": 1974,
+  "minutos_job_parcial": 283,
+  "minutos_usados": 1979,
   "teto_minutos": 1000000.0,
   "minutos_fechados": 1696,
   "jobs": [
@@ -2898,8 +2898,34 @@
  "em_curso": {
   "ciclo": 73,
   "dir": "ciclo/ciclo_073",
-  "fase": "gerando",
+  "fase": "comparando",
   "vigente_antes": "v022_S5",
-  "inicio": "27/12 16:24"
+  "inicio": "27/12 16:24",
+  "g": {
+   "gerador": "sealion:aisingapore/Nemotron-SEA-LION-v4.8-120B-A12B",
+   "estrategia": "S8",
+   "estrategia_desc": "Validacao e uso posterior: oriente a coleta para que os estudos de A6 e A7 tragam informacao suficiente para montar depois um modelo (definicao da variavel, transformacao, horizonte, desempenho, falsos alarmes), sem perder as demais areas.",
+   "rejeitadas": [
+    {
+     "gerador": "regolo:glm5.3",
+     "estrategia": "S8",
+     "problemas": [
+      "truncada: nao termina com o fechamento esperado (consolidado ... lacunas)",
+      "perdeu secao obrigatoria: metodos e validacao",
+      "perdeu secao obrigatoria: deduplicacao",
+      "perdeu secao obrigatoria: tabela de extracao",
+      "perdeu secao obrigatoria: integridade",
+      "perdeu secao obrigatoria: ingles",
+      "perdeu secao obrigatoria: espanhol",
+      "perdeu horizonte H1",
+      "perdeu horizonte H2",
+      "perdeu colunas da tabela: id_lote, bloco_principal, blocos_secundarios, titulo, autores, veiculo",
+      "longa demais (5425 palavras)",
+      "numeros novos (possivelmente inventados): 1,100, 1,300, 1,500, 100, 120, 130, 150, 1500"
+     ]
+    }
+   ]
+  },
+  "comparacao_inicio": 1798400147.912669
  }
 }
