@@ -86,7 +86,8 @@
   "ciclo 70: S5 por regolo:gpt-oss-120b",
   "ciclo 71: S6 por requesty:google/gemma-4-31b-it",
   "ciclo 72: S7 por regolo:qwen3.5-122b",
-  "ciclo 73: S8 por sealion:aisingapore/Nemotron-SEA-LION-v4.8-120B-A12B"
+  "ciclo 73: S8 por sealion:aisingapore/Nemotron-SEA-LION-v4.8-120B-A12B",
+  "ciclo 75: S1 por regolo:gpt-oss-120b"
  ],
  "historico": [
   {
@@ -3083,10 +3084,111 @@
     ]
    },
    "resultado": "reavaliacao de c063_S6: vigente mantida"
+  },
+  {
+   "ciclo": 75,
+   "inicio": "27/12 18:06",
+   "vigente_antes": "v022_S5",
+   "dir": "ciclo/ciclo_075",
+   "gerador": "regolo:gpt-oss-120b",
+   "estrategia": "S1",
+   "candidata": "c075_S1",
+   "comparacao": {
+    "painel": 24,
+    "validos_cand": 11,
+    "validos_vig": 11,
+    "pares": 11,
+    "cortados_saneamento": [],
+    "invalidos_cand": {
+     "cohere:command-a-03-2025": "sem resposta",
+     "cohere:command-r7b-arabic-02-2025": "sem resposta",
+     "openrouter:~recursive/flint-latest:free": "sem resposta"
+    },
+    "invalidos_vig": {
+     "cohere:command-a-03-2025": "sem resposta",
+     "cohere:command-r7b-arabic-02-2025": "sem resposta"
+    },
+    "media_cand": 8.773,
+    "media_vig": 8.85,
+    "ganho_pareado": -0.077,
+    "mediana_ganho": 0.05,
+    "cand_melhor_em": 6,
+    "vig_melhor_em": 5,
+    "por_area": {
+     "A1": [
+      9.07,
+      8.88
+     ],
+     "A2": [
+      8.75,
+      8.38
+     ],
+     "A3": [
+      8.78,
+      8.72
+     ],
+     "A4": [
+      8.87,
+      8.84
+     ],
+     "A5": [
+      8.8,
+      8.71
+     ],
+     "A6": [
+      8.75,
+      8.68
+     ],
+     "A7": [
+      8.77,
+      8.92
+     ],
+     "A8": [
+      9.03,
+      8.87
+     ],
+     "A9": [
+      8.62,
+      8.68
+     ],
+     "A10": [
+      9.05,
+      9.05
+     ]
+    },
+    "min_cand": 7.0,
+    "min_vig": 7.5,
+    "vence": false,
+    "encerrada_por_limite_de_tempo": true,
+    "ausentes": [
+     "gemini:gemini-3.5-flash-lite",
+     "cloudflare:@cf/aisingapore/gemma-sea-lion-v4-27b-it",
+     "cloudflare:@cf/daily-co/phonellm-mini-alpha-2",
+     "gemini:gemini-3.1-flash-lite-preview",
+     "cloudflare:@cf/qwen/qwen2.5-coder-32b-instruct",
+     "bazaarlink:deepseek/deepseek-flash-free:free",
+     "openrouter:~recursive/flint-latest:free",
+     "cloudflare:@cf/qwen/qwen3.8-27b",
+     "bazaarlink:stealth/glyph-cluster:free",
+     "inferaft:deepseek-v4.1-flash",
+     "gemini:gemini-3-flash-preview"
+    ]
+   },
+   "rejeitadas_antes": [
+    {
+     "gerador": "tokenharbor:deepseek-v4.1-flash:free",
+     "estrategia": "S1",
+     "problemas": [
+      "longa demais (5541 palavras)"
+     ]
+    }
+   ],
+   "resultado": "vigente mantida (pares insuficientes) (encerrada pelo limite de tempo da comparacao)",
+   "fim": "27/12 18:56"
   }
  ],
  "ger_idx": 11,
- "est_idx": 0,
+ "est_idx": 1,
  "falhas_estrategia": {},
  "ger_falhas": {
   "groq:openai/gpt-oss-120b": "contexto pequeno: HTTP 413: {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-120b` in organization `[org]` service tier `on_demand` on tokens per minute",
@@ -3116,8 +3218,8 @@
  "inicio": "24/12 00:36",
  "github": {
   "job_aberto": "52144669193-1-1798402898",
-  "minutos_job_parcial": 92,
-  "minutos_usados": 2110,
+  "minutos_job_parcial": 97,
+  "minutos_usados": 2115,
   "teto_minutos": 1000000.0,
   "minutos_fechados": 2018,
   "jobs": [
@@ -3327,27 +3429,5 @@
  ],
  "reeaval_c063_agendada": true,
  "em_curso_reaval": {},
- "em_curso": {
-  "ciclo": 75,
-  "dir": "ciclo/ciclo_075",
-  "fase": "comparando",
-  "vigente_antes": "v022_S5",
-  "inicio": "27/12 18:06",
-  "g": {
-   "gerador": "regolo:gpt-oss-120b",
-   "estrategia": "S1",
-   "estrategia_desc": "Reescrita dirigida de A6 (empresas, familias e emprego) e A7 (politica e instituicoes): para cada uma, liste variaveis observaveis, proxies, fontes publicas com frequencia e defasagem, e strings de busca booleanas em portugues, ingles e espanhol. Mantenha o resto do texto praticamente igual.",
-   "rejeitadas": [
-    {
-     "gerador": "tokenharbor:deepseek-v4.1-flash:free",
-     "estrategia": "S1",
-     "problemas": [
-      "longa demais (5541 palavras)"
-     ]
-    }
-   ]
-  },
-  "comparacao_inicio": 1798405893.8772867
- },
  "diag_idx": 4
 }

@@ -1,0 +1,57 @@
+{
+ "label": "freeai:auto",
+ "tentativas": [
+  {
+   "t": "27/12 18:56:52",
+   "texto": "```json\n{\n  \"A1\": {\n    \"nota\": 9.2,\n    \"defeito\": \"A definição de colapso como 'grande recessão + crise financeira sistêmica OU queda acumulada >7-10%' cria ambiguidade lógica: um colapso de 8% sem crise financeira é classificado como colapso, mas a hierarquia pré-definida o subordina a uma crise cambial que o mesmo episódio também preenche, gerando classificação dependente da ordem de resolução.\"\n  },\n  \"A2\": {\n    \"nota\": 8.8,\n    \"defeito\": \"O ciclo político-orçamentário é listado como ciclo a integrar, mas sua operacionalização (ano eleitoral, regras fiscais) é tratada quase exclusivamente em B10, criando risco de fragmentação analítica: o prompt não exige que o estudo registre a sobreposição temporal entre vale do ciclo de negócios e fase de desalavancagem do crédito com dados quantitativos, apenas que registre 'não mensurável' como saída.\"\n  },\n  \"A3\": {\n    \"nota\": 8.5,\n    \"defeito\": \"B3 (monetário e juros) tem cota mínima de apenas 12 estudos, a segunda mais baixa entre os blocos temáticos, e não exige métricas de interação entre política monetária e ciclo de crédito (ex.: efeitos da inclinação da curva sobre o hiato crédito/PIB), apesar de a Seção 1 exigir explicitamente essa integração.\"\n  },\n  \"A4\": {\n    \"nota\": 9.0,\n    \"defeito\": \"O prompt lista 'leilões desertos' e 'prêmio sobre títulos prefixados' como indicadores de estresse doméstico na rolagem da dívida, mas não define limiares operacionais para esses indicadores nem exige que o estudo os separe de proxies de risco soberano genérico (EMBI/CDS), arriscando colapso conceitual entre estresse de rolagem e precificação de risco.\"\n  },\n  \"A5\": {\n    \"nota\": 8.7,\n    \"defeito\": \"B1 inclui 'balança de pagamentos detalhada (transferências de renda, serviços, erros e omissões)', mas o prompt não exige que o estudo registre a decomposição setorial da conta corrente nem o grau de conversibilidade da conta de capital, o que é crítico para distinguir parada súbita genuína de ajuste ordinário em economias com conta de capital parcialmente aberta.\"\n  },\n  \"A6\": {\n    \"nota\": 9.3,\n    \"defeito\": \"A regra de exclusão flexível ('não exclua o estudo se usar agregados de crédito e desemprego apenas como variáveis de controle') pode admitir estudos cujo tratamento de balanços microeconômicos é tão superficial que a coluna 'cobertura secundária de balanços' perde valor informativo, diluindo a qualidade da extração em B6/B7.\"\n  },\n  \"A7\": {\n    \"nota\": 9.1,\n    \"defeito\": \"O protocolo exige registro de interações quantitativas (polarização × independência do BC, fragmentação × cumprimento de regras fiscais), mas a maioria dos estudos em ciências políticas usa dados de painel curto ou cross-section, tornando improvável que 18 estudos atinjam esse requisito; o prompt não prevê cota reduzida nem escala de qualidade específica para interações em B10.\"\n  },\n  \"A8\": {\n    \"nota\": 9.4,\n    \"defeito\": \"A distinção entre dados de tempo real (vintages) e revisados é exigida como campo de extração, mas o prompt não define como classificar estudos que usam vintages parciais (ex.: dados de inflação em tempo real mas PIB revisado), o que é comum na literatura de EWS e pode gerar classificação inconsistente entre lotes.\"\n  },\n  \"A9\": {\n    \"nota\": 8.9,\n    \"defeito\": \"A soma das cotas mínimas por bloco (209) excede a meta de 200 estudos únicos, mas o prompt não resolve explicitamente como um estudo que pertence a dois blocos conta para as cotas de ambos — a regra 'conta uma vez no total, pelo bloco principal' resolve a contagem total, mas deixa ambíguo se o bloco secundário também recebe crédito de cota.\"\n  },\n  \"A10\": {\n    \"nota\": 9.5,\n    \"defeito\": \"O preregistro exige registro do protocolo 'antes de iniciar a primeira busca', mas não define formato obrigatório nem local de armazenamento, criando risco de que o registro seja feito de forma informal e não auditável ao final do processo, especialmente em execuções em múltiplos lotes com sessões independentes.\"\n  }\n}\n```",
+   "status": "recebida"
+  }
+ ],
+ "valido": true,
+ "notas": {
+  "A1": {
+   "nota": 9.2,
+   "defeito": "A definição de colapso como 'grande recessão + crise financeira sistêmica OU queda acumulada >7-10%' cria ambiguidade lógica: um colapso de 8% sem crise financeira é classificado como colapso, mas a hierarquia pré-definida o subordina a uma crise cambial que o mesmo episódio também preenche, gerando classificação dependente da ordem de resolução."
+  },
+  "A2": {
+   "nota": 8.8,
+   "defeito": "O ciclo político-orçamentário é listado como ciclo a integrar, mas sua operacionalização (ano eleitoral, regras fiscais) é tratada quase exclusivamente em B10, criando risco de fragmentação analítica: o prompt não exige que o estudo registre a sobreposição temporal entre vale do ciclo de negócios e fase de desalavancagem do crédito com dados quantitativos, apenas que registre 'não mensurável' como saída."
+  },
+  "A3": {
+   "nota": 8.5,
+   "defeito": "B3 (monetário e juros) tem cota mínima de apenas 12 estudos, a segunda mais baixa entre os blocos temáticos, e não exige métricas de interação entre política monetária e ciclo de crédito (ex.: efeitos da inclinação da curva sobre o hiato crédito/PIB), apesar de a Seção 1 exigir explicitamente essa integração."
+  },
+  "A4": {
+   "nota": 9.0,
+   "defeito": "O prompt lista 'leilões desertos' e 'prêmio sobre títulos prefixados' como indicadores de estresse doméstico na rolagem da dívida, mas não define limiares operacionais para esses indicadores nem exige que o estudo os separe de proxies de risco soberano genérico (EMBI/CDS), arriscando colapso conceitual entre estresse de rolagem e precificação de risco."
+  },
+  "A5": {
+   "nota": 8.7,
+   "defeito": "B1 inclui 'balança de pagamentos detalhada (transferências de renda, serviços, erros e omissões)', mas o prompt não exige que o estudo registre a decomposição setorial da conta corrente nem o grau de conversibilidade da conta de capital, o que é crítico para distinguir parada súbita genuína de ajuste ordinário em economias com conta de capital parcialmente aberta."
+  },
+  "A6": {
+   "nota": 9.3,
+   "defeito": "A regra de exclusão flexível ('não exclua o estudo se usar agregados de crédito e desemprego apenas como variáveis de controle') pode admitir estudos cujo tratamento de balanços microeconômicos é tão superficial que a coluna 'cobertura secundária de balanços' perde valor informativo, diluindo a qualidade da extração em B6/B7."
+  },
+  "A7": {
+   "nota": 9.1,
+   "defeito": "O protocolo exige registro de interações quantitativas (polarização × independência do BC, fragmentação × cumprimento de regras fiscais), mas a maioria dos estudos em ciências políticas usa dados de painel curto ou cross-section, tornando improvável que 18 estudos atinjam esse requisito; o prompt não prevê cota reduzida nem escala de qualidade específica para interações em B10."
+  },
+  "A8": {
+   "nota": 9.4,
+   "defeito": "A distinção entre dados de tempo real (vintages) e revisados é exigida como campo de extração, mas o prompt não define como classificar estudos que usam vintages parciais (ex.: dados de inflação em tempo real mas PIB revisado), o que é comum na literatura de EWS e pode gerar classificação inconsistente entre lotes."
+  },
+  "A9": {
+   "nota": 8.9,
+   "defeito": "A soma das cotas mínimas por bloco (209) excede a meta de 200 estudos únicos, mas o prompt não resolve explicitamente como um estudo que pertence a dois blocos conta para as cotas de ambos — a regra 'conta uma vez no total, pelo bloco principal' resolve a contagem total, mas deixa ambíguo se o bloco secundário também recebe crédito de cota."
+  },
+  "A10": {
+   "nota": 9.5,
+   "defeito": "O preregistro exige registro do protocolo 'antes de iniciar a primeira busca', mas não define formato obrigatório nem local de armazenamento, criando risco de que o registro seja feito de forma informal e não auditável ao final do processo, especialmente em execuções em múltiplos lotes com sessões independentes."
+  }
+ },
+ "fundo": {
+  "dia": "2026-12-27",
+  "rodadas": 1
+ }
+}
