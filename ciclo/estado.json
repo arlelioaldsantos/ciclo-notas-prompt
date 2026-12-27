@@ -3221,7 +3221,7 @@
    "fim": "27/12 19:35"
   }
  ],
- "ger_idx": 5,
+ "ger_idx": 7,
  "est_idx": 3,
  "falhas_estrategia": {},
  "ger_falhas": {
@@ -3252,8 +3252,8 @@
  "inicio": "24/12 00:36",
  "github": {
   "job_aberto": "52144669193-1-1798402898",
-  "minutos_job_parcial": 147,
-  "minutos_usados": 2165,
+  "minutos_job_parcial": 152,
+  "minutos_usados": 2170,
   "teto_minutos": 1000000.0,
   "minutos_fechados": 2018,
   "jobs": [
@@ -3467,8 +3467,23 @@
  "em_curso": {
   "ciclo": 78,
   "dir": "ciclo/ciclo_078",
-  "fase": "gerando",
+  "fase": "comparando",
   "vigente_antes": "v022_S5",
-  "inicio": "27/12 19:45"
+  "inicio": "27/12 19:45",
+  "g": {
+   "gerador": "tokenharbor:deepseek-v4.1-flash:free",
+   "estrategia": "S4",
+   "estrategia_desc": "Mecanismos de transmissao: explique por que empresas, familias, emprego, politica e instituicoes antecedem grandes recessoes em 24 a 48 meses (canais, defasagens, estoques acumulados) e converta isso em instrucoes de busca e de extracao verificaveis.",
+   "rejeitadas": [
+    {
+     "gerador": "zai:glm-4.7-flash",
+     "estrategia": "S4",
+     "problemas": [
+      "10 blocos de edicao, nenhum trecho localizado no prompt atual"
+     ]
+    }
+   ]
+  },
+  "comparacao_inicio": 1798411737.5981863
  }
 }
