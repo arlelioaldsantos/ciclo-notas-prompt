@@ -1,0 +1,27 @@
+(diagnostico por sealion:aisingapore/Nemotron-SEA-LION-v4.8-120B-A12B)
+**DIAGNÓSTICO CIRÚRGICO**
+
+**1. A9 — Estratégia de Busca e Cobertura 200+ (Média 8.56)**
+*Defeitos procedentes:* Meta 200+ únicos inalizável sem abordagem faseada; falta protocolo pré-registrado de strings e controle de duplicatas; escassez de dados em português para B10/B6/B7; strings em 3 línguas geram ruído excessivo.
+
+*Correções cirúrgicas:*
+- **Seção 7 (Meta, Cotas, Inclusão, Exclusão, Deduplicação):** Substituir "Meta: pelo menos 200 estudos ÚNICOS e relevantes" por: *"Meta orientativa: 200 estudos únicos. Abordagem faseada obrigatória: Fase 1 (50 estudos) com contraste crise/non-crise e DOI/URL verificável; Fase 2 (100); Fase 3 (200). Se Fase 1 não atingir 50, registrar lacuna de evidência e não forçar inclusão de itens fracos."*
+- **Seção 6 (Estratégia de Busca):** Inserir após "PROTOCOLO DE BUSCA COM STRINGS E FILTROS": *"Pré-registro obrigatório: antes de cada lote, registre em 'observacoes' a string booleana exata, filtros (idioma, tipo, período), base consultada e hits brutos. Controle de duplicatas: registre hits brutos, triados e duplicatas removidas por lote. Para blocos com escassez de dados em português (B10, B6/B7), priorize estudos em inglês/espanhol com amostras de emergentes comparáveis e registre a lacuna de cobertura linguística."*
+- **Seção 6 (Strings):** Adicionar filtro de relevância: *"Incluir termos de exclusão para ruído: NOT (case study OR 'single firm' OR 'microfinance' OR 'corporate governance' OR 'individual bankruptcy')."*
+
+**2. A2 — Macro e Ciclos (Média 8.73)**
+*Defeitos procedentes:* Prazos de ciclos (8–15 anos, 3–5 anos) apresentados como dados estabelecidos sem calibração empírica por país; falta métricas operacionais concretas para datação e sobreposição; inconsistência de escopo entre B6/B7, Seção 3 e Lote 2.
+
+*Correções cirúrgicas:*
+- **Seção 1 (Definição Operacional):** Substituir trecho sobre prazos por: *"Os prazos dos ciclos (crédito, negócios, commodities, político-orçamentário) são hipóteses a testar. Registre a calibração empírica utilizada pelo estudo (ex.: filtro HP, Baxter-King, picos/vales) ou anote 'não calibrado por país'. Não assuma prazos fixos como dado estabelecido."*
+- **Seção 1 (Integração de Ciclos):** Inserir após "Exija, quando o estudo permitir, métricas operacionais...": *"Métricas operacionais obrigatórias para registro: Ciclo de crédito: hiato crédito/PIB (filtro HP/Baxter-King); Ciclo de negócios: pico-vale (Harding-Pagan/CODACE); Ciclo de commodities: termos de troca (filtro HP); Ciclo político-orçamentário: ano eleitoral + índice de rigidez orçamentária. Registre se o estudo mede sobreposição (ex.: correlação de hiato crédito/PIB com hiato PIB) ou anote 'não mensurável'."*
+- **Seção 3 (Blocos):** Adicionar nota de escopo: *"B6: Empresas, Famílias e Emprego (fragilidade micro, informalidade). B7: Investimento, Produtividade e Empresas (agregados de atividade, produtividade total dos fatores). Não há sobreposição de indicadores entre B6 e B7. Lote 2 cobre B6/B7 exclusivamente."*
+
+**3. A5 — Externo, Câmbio e Commodities (Média 8.76)**
+*Defeitos procedentes:* Bloco B8 raso (uma linha); ausência de indicadores clássicos de EWS externo (desalinhamento câmbio real, déficit corrente/PIB, concentração exportações, dívida externa curta/reservas); falta limiares quantitativos; mecanismo de transmissão 24–48m solto; ausência de medição de qualidade/liquidez das reservas e parada súbita.
+
+*Correções cirúrgicas:*
+- **Seção 3 (B8 — Commodities e Termos de Troca):** Substituir linha única por: *"B8: Índices de commodities (UNCTAD, IMF, World Bank), termos de troca (exportações/importações), concentração de exportações (HHI), choques de oferta/demanda mundial (preços de petróleo, metais, alimentos). Fonte: UNCTAD, IMF IFS, World Bank, CEPAL. Frequência: mensal. Defasagem: 1–2 meses. Transformação: variação 12/36 meses, desvio da tendência (filtro HP unilateral). Sinal esperado: deterioração sustentada 24–48m antes. Horizontes: H2/H3. Mecanismo: choques de termos de troca afetam conta corrente e renda nacional, acumulando vulnerabilidade externa."*
+- **Seção 3 (B1 — Externo):** Inserir indicadores clássicos: *"Desalinhamento do câmbio real (PPP, BEER, FEER); Déficit corrente/PIB; Concentração de exportações (HHI); Dívida externa de curto prazo sobre reservas internacionais; Dívida externa de curto prazo sobre PIB. Limiares a testar: dívida curta/reservas > 100%; déficit corrente/PIB < -5%."*
+- **Seção 3 (B5 — Câmbio):** Inserir: *"Qualidade/liquidez das reservas: composição por moeda, ativos de alta liquidez (Treasuries, ouro), reservas líquidas (menos passivos de curto prazo). Fonte: IFS, Banco Central, CEPAL."*
+- **Seção 3 (B1/B5):** Inserir protocolo de parada súbita: *"Parada súbita: queda dos fluxos líquidos de capital > 2 desvio-padrão da média recente (mínimo 12 meses) + queda do produto ou ajuste forte da conta corrente. Registre fonte dos fluxos (BOP, IFS, CEPAL)."*

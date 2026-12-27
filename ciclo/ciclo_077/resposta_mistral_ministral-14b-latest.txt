@@ -1,0 +1,130 @@
+Aqui estão os blocos cirúrgicos de edição, priorizando as áreas mais fracas (A9, A2, A5) com foco em **modularização**, **operacionalização** e **controle de execução**:
+
+---
+
+### **Bloco 1: Meta e Abordagem Faseada (A9)**
+<<<SUBSTITUIR
+Meta: pelo menos 200 estudos ÚNICOS e relevantes.
+===POR
+Meta orientativa: **200 estudos únicos** (máximo 15% de repetição entre lotes).
+**Abordagem faseada obrigatória**:
+- **Fase 1 (50 estudos)**: Priorize estudos com **DOI/URL verificável** e contraste explícito crise/non-crise. Se não atingir 50, registre lacuna de evidência e **não force inclusão de itens fracos**.
+- **Fase 2 (100 estudos)**: Expanda para estudos sem contraste direto, mas com metodologia robusta (grau A/B).
+- **Fase 3 (200 estudos)**: Inclua estudos com grau C ou lacunas temáticas preenchidas.
+**Critério de parada**: Se um bloco não atingir 80% da cota mínima em Fase 1, registre "lacuna de evidência" e justifique.
+>>>FIM
+
+---
+
+### **Bloco 2: Protocolo de Busca Pré-Registrado (A9)**
+<<<INSERIR_DEPOIS
+PROTOCOLO DE BUSCA COM STRINGS E FILTROS:
+===TEXTO
+**Pré-registro obrigatório**:
+Antes de cada lote, registre em "observacoes":
+1. **String booleana exata** (com operadores AND/OR, aspas, NOT para exclusão de ruído):
+   Exemplo: `("early warning" OR "leading indicators") AND ("currency crisis" OR "sudden stops") AND (Brazil OR "Latin America") AND ("24 months" OR "48 months") NOT (case study OR "single firm" OR "microfinance")`.
+2. **Filtros aplicados**: Idioma (PT/EN/ES), tipo (artigo, working paper, relatório), período (2000–2026), base (Google Scholar, RePEc, etc.).
+3. **Controle de duplicatas**:
+   - Hits brutos: X
+   - Triados: Y
+   - Duplicatas removidas: Z (por DOI ou título normalizado)
+4. **Lacunas linguísticas**: Para B10/B6/B7, priorize estudos em inglês/espanhol com amostras de emergentes comparáveis e registre a lacuna de cobertura em português.
+>>>FIM
+
+---
+
+### **Bloco 3: Calibração Empírica de Ciclos (A2)**
+<<<SUBSTITUIR
+Os prazos dos ciclos (crédito, negócios, commodities, político-orçamentário) são hipóteses a testar.
+===POR
+Os prazos dos ciclos **não são dados estabelecidos**. Registre obrigatoriamente:
+- **Métrica de datação** utilizada pelo estudo (ex.: filtro HP para ciclo de crédito, pico-vale Harding-Pagan para ciclo de negócios, termos de troca para commodities, ano eleitoral + índice de rigidez orçamentária para político).
+- **Calibração por país**: Se o estudo não especificar, anote "não calibrado por país" e registre a lacuna.
+- **Sobreposição**: Se o estudo medir interação entre ciclos (ex.: correlação hiato crédito/PIB × hiato PIB), transcreva o método. Se não mensurável, anote "lacuna: ausência de variação exógena/dados indisponíveis".
+>>>FIM
+
+---
+
+### **Bloco 4: Métricas Operacionais de Ciclos (A2)**
+<<<INSERIR_DEPOIS
+Exija, quando o estudo permitir, métricas operacionais...
+===TEXTO
+**Métricas obrigatórias para registro** (se o estudo não fornecer, anote "não operacionalizado"):
+- **Ciclo de crédito**: Hiato crédito/PIB (filtro HP ou Baxter-King).
+- **Ciclo de negócios**: Pico-vale (Harding-Pagan ou CODACE).
+- **Ciclo de commodities**: Termos de troca (variação 12/36 meses, desvio da tendência com filtro HP unilateral).
+- **Ciclo político-orçamentário**: Ano eleitoral + índice de rigidez orçamentária (ex.: cumprimento de tetos de gastos).
+**Sobreposição**: Registre se o estudo avalia:
+- Desacoplamento (ex.: fase de desalavancagem coincidindo com vale do ciclo de negócios).
+- Sincronização global (ex.: correlação entre ciclos de crédito em emergentes).
+>>>FIM
+
+---
+
+### **Bloco 5: Bloco B8 (Commodities) – Operacionalização (A5)**
+<<<SUBSTITUIR
+B8 Commodities e termos de troca: índices de commodities, termos de troca, petróleo, concentração de exportações; inclua choques de oferta e de demanda mundial e seus canais de transmissão.
+===POR
+**B8: Commodities e Termos de Troca**
+- **Indicadores obrigatórios**:
+  - Índices: UNCTAD, IMF, World Bank (frequência: mensal).
+  - Termos de troca: Exportações/Importações (transformação: variação 12/36 meses, desvio da tendência com filtro HP unilateral).
+  - Concentração de exportações: Índice de Herfindahl-Hirschman (HHI).
+  - Choques: Preços de petróleo (Brent), metais (LME), alimentos (FAO).
+- **Mecanismo de transmissão**: Deterioração sustentada (24–48m) → conta corrente e renda nacional.
+- **Horizontes**: H2/H3.
+- **Fonte**: UNCTAD, IMF IFS, World Bank, CEPAL.
+- **Limiares a testar**: Queda > 2 desvios-padrão da média móvel 36m.
+>>>FIM
+
+---
+
+### **Bloco 6: Indicadores Clássicos de EWS Externo (A5)**
+<<<INSERIR_DEPOIS
+B1 Externo: juros e taxas longas de economias desenvolvidas...
+===TEXTO
+**Indicadores clássicos de vulnerabilidade externa** (registre se o estudo os usa):
+- **Desalinhamento cambial**: PPP, BEER, FEER (limiar: > 10% do equilíbrio de longo prazo).
+- **Déficit corrente/PIB**: Limiar crítico: < -5% (testar -4%, -6%).
+- **Dívida externa de curto prazo**:
+  - Sobre reservas: > 100% (limiar de parada súbita).
+  - Sobre PIB: > 20% (para economias com dívida local predominante).
+- **Concentração de exportações**: HHI > 0.18 (alto risco de choques setoriais).
+- **Qualidade das reservas**: Composição por moeda (Treasuries, ouro), reservas líquidas (menos passivos de curto prazo).
+>>>FIM
+
+---
+
+### **Bloco 7: Parada Súbita e Fluxos de Capital (A5)**
+<<<INSERIR_DEPOIS
+Parada súbita (Sudden Stop): queda dos fluxos líquidos de capital acima de 2 desvios-padrão da média recente...
+===TEXTO
+**Protocolo de parada súbita**:
+1. **Queda dos fluxos líquidos de capital**:
+   - > 2 desvios-padrão da média móvel 12m (fonte: BOP, IFS, CEPAL).
+   - Acompanhada de: queda do PIB ou ajuste forte da conta corrente.
+2. **Fonte dos fluxos**: Registre origem (FDI, portfólio, outros fluxos).
+3. **Interação com ciclo externo**: Se o estudo vincula parada súbita a choques de commodities ou juros externos, anote o mecanismo.
+>>>FIM
+
+---
+
+### **Bloco 8: Escopo de B6/B7 (A6) – Clarificação**
+<<<SUBSTITUIR
+B6/B7 — EMPRESAS, FAMÍLIAS E EMPREGO (DETALHAMENTO OBRIGATÓRIO DE FRAGILIDADE, INFORMALIDADE E FALLBACKS)
+===POR
+**B6: Empresas, Famílias e Emprego** (fragilidade micro, informalidade, transmissão de choques).
+**B7: Investimento, Produtividade e Empresas** (agregados de atividade, produtividade total dos fatores, ciclos de investimento).
+**Regra de alocação**:
+- Estudos com **balanços micro** (EBITDA, alavancagem, informalidade) → B6.
+- Estudos com **agregados macro** (investimento/PIB, produtividade, ciclos de atividade) → B7.
+**Lote 2 cobre exclusivamente B6/B7** (sem sobreposição com B10 ou B2).
+>>>FIM
+
+---
+**Notas**:
+- **Modularização**: Blocos 1–2 (A9) e 3–4 (A2) isolam problemas de execução e operacionalização.
+- **Operacionalização**: Blocos 5–7 (A5) preenchem lacunas em B8, B1 e parada súbita com métricas concretas.
+- **Clareza**: Bloco 8 evita ambiguidade entre B6/B7 e outros blocos.
+- **Preservação**: Todos os blocos obrigatórios (B0–B11, horizontes, tabela) são mantidos.
