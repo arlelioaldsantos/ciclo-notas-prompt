@@ -2737,8 +2737,8 @@
  "inicio": "24/12 00:36",
  "github": {
   "job_aberto": "52126383116-1-1798383464",
-  "minutos_job_parcial": 213,
-  "minutos_usados": 1909,
+  "minutos_job_parcial": 218,
+  "minutos_usados": 1914,
   "teto_minutos": 1000000.0,
   "minutos_fechados": 1696,
   "jobs": [
@@ -2785,8 +2785,29 @@
  "em_curso": {
   "ciclo": 72,
   "dir": "ciclo/ciclo_072",
-  "fase": "gerando",
+  "fase": "comparando",
   "vigente_antes": "v022_S5",
-  "inicio": "27/12 15:26"
+  "inicio": "27/12 15:26",
+  "g": {
+   "gerador": "regolo:qwen3.5-122b",
+   "estrategia": "S7",
+   "estrategia_desc": "Protocolo de revisao sistematica (estilo de revisao sistematica com criterios explicitos de busca, triagem, extracao e qualidade), com perguntas de pesquisa por area e registro de cada decisao, reforcando A6 e A7.",
+   "rejeitadas": [
+    {
+     "gerador": "mistral:ministral-14b-latest",
+     "estrategia": "S7",
+     "problemas": [
+      "truncada: nao termina com o fechamento esperado (consolidado ... lacunas)",
+      "perdeu secao obrigatoria: ponto de partida",
+      "perdeu secao obrigatoria: tabela de extracao",
+      "perdeu horizonte H1",
+      "perdeu horizonte HX",
+      "perdeu colunas da tabela: id_lote, bloco_principal, blocos_secundarios, titulo, veiculo, tipo",
+      "numeros novos (possivelmente inventados): 0.01, 0.05, 0.3, 0.4, 0.85, 120, 150, 32"
+     ]
+    }
+   ]
+  },
+  "comparacao_inicio": 1798396144.9516366
  }
 }
