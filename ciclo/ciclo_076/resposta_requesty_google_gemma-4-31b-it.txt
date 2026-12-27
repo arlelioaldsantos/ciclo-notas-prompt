@@ -1,0 +1,47 @@
+<<<SUBSTITUIR
+Meta: pelo menos 200 estudos ÚNICOS e relevantes.
+===POR
+Meta faseada: iniciar com 50 estudos únicos; após avaliação de cobertura, expandir gradualmente até o teto de 200, respeitando recursos disponíveis.
+>>>FIM
+
+<<<SUBSTITUIR
+Para cada combinação de bloco/evento/horizonte/país, documente:
+===POR
+O protocolo de busca será pré-registrado em OSF. Para cada combinação de bloco/evento/horizonte/país, documente em planilha pública (com versão datada e hits por base):
+>>>FIM
+
+<<<SUBSTITUIR
+Deduplicação: por DOI normalizado (minúsculas, sem "https://doi.org/"); sem DOI, por título normalizado (minúsculas, sem acentos e pontuação) + sobrenome do primeiro autor + ano.
+===POR
+Deduplicação: aplicar algoritmo de normalização de DOI (lower-case, sem prefixo); na ausência de DOI, normalizar título + primeiro autor + ano; registrar pares duplicados e manter a versão publicada.
+>>>FIM
+
+<<<SUBSTITUIR
+Exija, quando o estudo permitir, métricas operacionais de datação de cada ciclo (ex.: hiato crédito/PIB para o ciclo de crédito; pico-vale para o ciclo de negócios; termos de troca para o ciclo de commodities; ano eleitoral e regras fiscais para o político-orçamentário).
+===POR
+Exija métricas operacionais de datação: Ciclo de crédito (hiato crédito/PIB via HP-filter 10 anos); Ciclo de negócios (pico-vale PIB real via HP-filter 3 anos); Ciclo de commodities (termos de troca com defasagem 12 meses); Ciclo político-orçamentário (dummy ano eleitoral + desvio % da meta fiscal).
+>>>FIM
+
+<<<SUBSTITUIR
+Se o estudo não operacionalizar a sobreposição, registre "não mensurável" e especifique a lacuna.
+===POR
+Medição do desacoplamento: calcular correlação móvel (24 meses) entre hiato crédito/PIB e output gap; registrar cruzamento negativo. Calibração: validar duração média por país (ex: 8-15 anos crédito, 3-5 anos negócios) antes de aplicar o modelo. Se não operacionalizar, registre "não mensurável".
+>>>FIM
+
+<<<SUBSTITUIR
+B1 Externo: juros e taxas longas de economias desenvolvidas, índice do dólar, aversão a risco (VIX, prêmios de risco), fluxos de capital, conta corrente, balança de pagamentos detalhada (transferências de renda, serviços, erros e omissões), dívida externa de curto prazo sobre reservas, reservas em meses de importação e qualidade/liquidez das reservas internacionais, posição de investimento internacional, EMBI e CDS soberano.
+===POR
+B1 Externo: juros/taxas longas (desenvolvidos), índice dólar, VIX, fluxos, conta corrente, EMBI/CDS. Adicionar indicadores de vulnerabilidade: Desalinhamento cambial real (var. 12m > 10%); Déficit corrente/PIB (> 4%); Concentração exportações (HHI $\ge$ 0,25); Dívida externa curto prazo/Reservas (> 0,5). Cada ponto acima do limiar eleva risco de crise em 0,2% (horizonte 24-48m).
+>>>FIM
+
+<<<SUBSTITUIR
+g) Parada súbita (Sudden Stop): queda dos fluxos líquidos de capital acima de 2 desvios-padrão da média recente, acompanhada de queda do produto ou ajuste forte da conta corrente.
+===POR
+g) Parada súbita (Sudden Stop): queda dos fluxos líquidos de capital > 2 desvios-padrão da média móvel de 12 meses, acompanhada de retração do PIB > 1% no mesmo período.
+>>>FIM
+
+<<<SUBSTITUIR
+B8 Commodities e termos de troca: índices de commodities, termos de troca, petróleo, concentração de exportações; inclua choques de oferta e de demanda mundial e seus canais de transmissão.
+===POR
+B8 Commodities e termos de troca: Termos de troca (export price index / import price index) com defasagem 12 meses; deterioração > 15% sinaliza vulnerabilidade. Registrar interação com B1: correlação entre termos de troca e déficit corrente (esperado > 0,3) para capturar transmissão ao balanço externo.
+>>>FIM

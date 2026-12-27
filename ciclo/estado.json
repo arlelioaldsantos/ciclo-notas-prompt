@@ -87,7 +87,8 @@
   "ciclo 71: S6 por requesty:google/gemma-4-31b-it",
   "ciclo 72: S7 por regolo:qwen3.5-122b",
   "ciclo 73: S8 por sealion:aisingapore/Nemotron-SEA-LION-v4.8-120B-A12B",
-  "ciclo 75: S1 por regolo:gpt-oss-120b"
+  "ciclo 75: S1 por regolo:gpt-oss-120b",
+  "ciclo 76: S2 por requesty:google/gemma-4-31b-it"
  ],
  "historico": [
   {
@@ -3185,10 +3186,26 @@
    ],
    "resultado": "vigente mantida (pares insuficientes) (encerrada pelo limite de tempo da comparacao)",
    "fim": "27/12 18:56"
+  },
+  {
+   "ciclo": 76,
+   "inicio": "27/12 19:06",
+   "vigente_antes": "v022_S5",
+   "dir": "ciclo/ciclo_076",
+   "gerador": "requesty:google/gemma-4-31b-it",
+   "estrategia": "S2",
+   "problemas": [
+    "sealion:aisingapore/Qwen-SEA-LION-v5-397B-A17B-Plus-NVFP4: numeros novos (possivelmente inventados): 0,2, 0,25, 0,3, 0,5, 50",
+    "tokenharbor:deepseek-v4-flash:free: numeros novos (possivelmente inventados): 0,2, 0,25, 0,3, 0,5, 50",
+    "requesty:google/gemma-4-31b-it: numeros novos (possivelmente inventados): 0,2, 0,25, 0,3, 0,5, 50"
+   ],
+   "resultado": "candidata rejeitada na validação",
+   "candidata": "rejeitada",
+   "fim": "27/12 19:17"
   }
  ],
- "ger_idx": 14,
- "est_idx": 1,
+ "ger_idx": 21,
+ "est_idx": 2,
  "falhas_estrategia": {},
  "ger_falhas": {
   "groq:openai/gpt-oss-120b": "contexto pequeno: HTTP 413: {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-120b` in organization `[org]` service tier `on_demand` on tokens per minute",
@@ -3218,8 +3235,8 @@
  "inicio": "24/12 00:36",
  "github": {
   "job_aberto": "52144669193-1-1798402898",
-  "minutos_job_parcial": 112,
-  "minutos_usados": 2130,
+  "minutos_job_parcial": 117,
+  "minutos_usados": 2135,
   "teto_minutos": 1000000.0,
   "minutos_fechados": 2018,
   "jobs": [
@@ -3429,12 +3446,5 @@
  ],
  "reeaval_c063_agendada": true,
  "em_curso_reaval": {},
- "diag_idx": 5,
- "em_curso": {
-  "ciclo": 76,
-  "dir": "ciclo/ciclo_076",
-  "fase": "gerando",
-  "vigente_antes": "v022_S5",
-  "inicio": "27/12 19:06"
- }
+ "diag_idx": 5
 }

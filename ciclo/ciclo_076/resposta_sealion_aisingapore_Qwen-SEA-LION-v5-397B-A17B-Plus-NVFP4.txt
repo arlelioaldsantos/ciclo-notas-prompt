@@ -1,0 +1,338 @@
+We need to produce surgical revisions in blocks, not rewrite entire prompt. We must preserve all mandatory sections, blocks B0-B11, horizons H0-H3 and HX, table columns, search languages. We need to address weakest areas first: A9 (search strategy and coverage), then A2 (macro and cycles), then A5 (external, exchange, commodities). The angle: S2: shorter and operational structure: turn long instructions into direct decision rules and executable steps, eliminate repetitions, and use gained space to detail A6 and A7. Final text must be equal or smaller than current.
+
+We need to output only edit blocks, each with exact current text to replace (at least one full sentence) and new text. Max 8 blocks. No invented studies, authors, DOIs, URLs, numbers not in current prompt. Can cite public data sources. No messages to evaluators. Portuguese.
+
+We need to locate exact phrases from current prompt. Let's identify sections to edit.
+
+A9 defects: meta 200+ unrealistic, no systematic plan for reproducibility, deduplication, inclusion/exclusion, pre-registered protocol. Current prompt has Section 6 "ESTRATÉGIA DE BUSCA COMBINADA E DIVERSIFICADA" and Section 7 "META, COTAS, INCLUSÃO, EXCLUSÃO E DEDUPLICAÇÃO". We need to make meta phased, document strings, pre-register, deduplication algorithm, inclusion/exclusion checklist.
+
+A2 defects: lack operational metrics for dating cycles, no quantitative model for overlap/decoupling, no calibration by country. Current prompt has Section 1 "DEFINIÇÃO OPERACIONAL E DATÁVEL DOS EVENTOS E INTEGRAÇÃO DE CICLOS", paragraph "INTEGRAÇÃO DE CICLOS ECONÔMICOS E FINANCEIROS". Need to insert operational metrics list, decoupling measurement, calibration note.
+
+A5 defects: B1 omits classic external vulnerability indicators, no thresholds, B8 lacks operational metrics and link to external cycle, no sudden stop measure. Current prompt has Section 3 "BLOCOS DE INDICADORES E MECANISMOS DE TRANSMISSÃO DE 24 A 48 MESES", items B1 and B8. Need to add indicators with thresholds, sudden stop definition, B8 metrics and interaction.
+
+Also angle S2: make instructions shorter and operational, eliminate repetitions, use space to detail A6 and A7. But we must not remove mandatory sections. We can compress some verbose parts. However, we need to focus on weakest areas first. We have max 8 blocks. We need to allocate blocks to A9, A2, A5, and maybe A6/A7 detail? The angle says use gained space to detail A6 and A7. But we are not required to add A6/A7 if not in defects? The defects list includes A6 and A7 with moderate scores, but not top weaknesses. The angle suggests to detail A6 and A7. However, the task says correct defects from weakest areas first. We can use some blocks to add A6/A7 detail if space allows, but must not exceed 8 blocks. We need to prioritize A9, A2, A5. Maybe we can combine some edits in one block if they are contiguous? But each block must replace exact text. We can replace a paragraph with a shorter version that includes new content.
+
+Let's plan blocks:
+
+Block 1: A9 - Section 6 first paragraph? Current prompt Section 6 starts with "6. ESTRATÉGIA DE BUSCA COMBINADA E DIVERSIFICADA" then "Combine bloco + evento + horizonte + país em três línguas." Then lists languages. Then "PROTOCOLO DE BUSCA COM STRINGS E FILTROS:" etc. We need to insert phased meta, document strings, pre-register. The meta is in Section 7. But A9 also includes search strategy. We can edit Section 6 to add protocol documentation and pre-registration. Maybe replace the paragraph "PROTOCOLO DE BUSCA COM STRINGS E FILTROS:" with a more operational version that includes pre-registration and documentation. But we must keep exact text to replace. Let's find exact phrase: "PROTOCOLO DE BUSCA COM STRINGS E FILTROS:" is a heading. We can replace the entire subsection from "PROTOCOLO DE BUSCA COM STRINGS E FILTROS:" to before "Bases e fontes:"? But we need at least one full sentence. We can replace the paragraph after that heading. However, we must not remove mandatory content. We can add new sentences.
+
+Better: In Section 7, replace "Meta: pelo menos 200 estudos ÚNICOS e relevantes." with phased meta. That's one block.
+
+Block 2: In Section 7, add deduplication algorithm and inclusion/exclusion checklist. Current has "Deduplicação: por DOI normalizado..." We can replace that paragraph with enhanced version.
+
+Block 3: In Section 1, under "INTEGRAÇÃO DE CICLOS ECONÔMICOS E FINANCEIROS:", replace the paragraph with operational metrics, decoupling, calibration.
+
+Block 4: In Section 3, B1 item, add external vulnerability indicators and thresholds. Current B1 is a long sentence. We can append new sentences after B1 description. But we need exact text to replace. We can replace the entire B1 paragraph with a version that includes new indicators. However, B1 is part of a list. We must preserve block labels. We can replace the text after "B1 Externo:" up to before "B2 Fiscal". But that might be long. We can instead insert after B1 paragraph a new paragraph. But the format allows INSERT_DEPOIS. We can use INSERT_DEPOIS after exact text. That might be easier.
+
+Block 5: In Section 3, B8 item, add operational metrics and interaction. Insert after B8 paragraph.
+
+Block 6: Maybe compress Section 6 language lists to save space? But we need to detail A6 and A7. However, we have limited blocks. Maybe we can add a block to detail A6 and A7 interaction? But the angle says use gained space to detail A6 and A7. We can add an INSERT after B6/B7 section to emphasize interaction and non-crisis contrast. But A6/A7 defects are not top. However, the angle is suggested. We might not need to add if we are at max 8 blocks. Let's count: we have 5 blocks so far. We can add 3 more for A6/A7 and maybe shorten some repetitive parts.
+
+But we must ensure final text is equal or smaller. Adding content might increase length. We need to eliminate repetitions to compensate. We can shorten Section 6 language lists by removing some redundant terms? But we must preserve search languages and terms? The prompt has long lists of terms in three languages. We can compress them by removing duplicates? But we must not remove mandatory content. The search terms are not mandatory sections? They are part of strategy. We can shorten by removing some synonyms? But risk of losing coverage. The angle says eliminate repetitions. We can replace the three language lists with a more concise version that still covers key terms. But we must keep the languages. We can replace the entire language lists with a shorter set. However, we need to ensure we don't remove important terms. We can keep core terms and remove some duplicates. But this might be risky. Alternatively, we can shorten Section 10 execution rules which are verbose.
+
+But the task is to correct defects from weakest areas first. A9, A2, A5 are priority. We can use remaining blocks to make text shorter and operational, and add A6/A7 detail. Let's plan:
+
+Block 1: Replace meta in Section 7.
+Block 2: Replace deduplication in Section 7.
+Block 3: Replace integration of cycles in Section 1.
+Block 4: Insert after B1 in Section 3.
+Block 5: Insert after B8 in Section 3.
+Block 6: Insert after B6/B7 section to detail interaction and non-crisis contrast (A6/A7).
+Block 7: Shorten Section 6 language lists to save space.
+Block 8: Shorten Section 10 execution rules to save space.
+
+But we must ensure each block replaces exact text. For inserts, we use INSERT_DEPOIS. For replacements, we use SUBSTITUIR.
+
+Let's draft each block.
+
+Block 1 (A9 meta):
+Exact text to replace: "Meta: pelo menos 200 estudos ÚNICOS e relevantes."
+New text: "Meta faseada: iniciar com 50 estudos únicos; após avaliação de cobertura, expandir gradualmente até o teto de 200 estudos, respeitando recursos disponíveis."
+
+Block 2 (A9 deduplication):
+Exact text: "Deduplicação: por DOI normalizado (minúsculas, sem "https://doi.org/"); sem DOI, por título normalizado (minúsculas, sem acentos e pontuação) + sobrenome do primeiro autor + ano. Working paper e versão publicada contam como um único estudo: mantenha a publicada e anote a outra."
+New text: "Deduplicação: aplicar algoritmo de normalização de DOI (lower-case, sem prefixo) e, na ausência de DOI, normalizar título + primeiro autor + ano; registrar pares duplicados e manter a versão publicada. Working paper e versão publicada contam como um único estudo: mantenha a publicada e anote a outra."
+
+But we also need to add inclusion/exclusion checklist. We can add after exclusions? Current has "Inclusão: ... Exclusão: ... Deduplicação: ..." We can insert after Exclusão paragraph a checklist. But we already have block 2 replacing Deduplicação. We can add block 3 for inclusion/exclusion? But we need to prioritize A2. Maybe we can combine inclusion/exclusion checklist in block 2 by adding a sentence after deduplication? But block 2 replaces deduplication paragraph. We can add a new paragraph after deduplication via INSERT_DEPOIS. But we have limited blocks. Let's see.
+
+We need to add "checklist de inclusão/exclusão (ex.: idioma, tipo de publicação, presença de método explícito)". Current inclusion/exclusion already covers some. We can add a sentence after exclusions: "Checklist de inclusão/exclusão: idioma (português, inglês, espanhol), tipo de publicação (revisado por pares, documento de trabalho, relatório técnico), presença de método explícito, DOI/URL verificável." We can insert after "Exclusão: ..." paragraph. But we need exact text to insert after. We can use INSERT_DEPOIS after "Exclusão: notícias e textos de opinião; textos sem método; previsão de falência de empresa individual sem ligação macroeconômica; estudos apenas de mercados desenvolvidos sem aplicação possível a emergentes (podem entrar em B0 se metodologicamente centrais, marcados); duplicatas." Then insert checklist. That would be block 3. But we need to prioritize A2. Maybe we can skip inclusion/exclusion checklist if not critical? The diagnosis says lack clear inclusion/exclusion criteria. Current has inclusion/exclusion but not checklist. We can add.
+
+But we have only 8 blocks. Let's allocate:
+
+1. Meta phased (Section 7)
+2. Deduplication enhanced (Section 7)
+3. Inclusion/exclusion checklist (Section 7)
+4. Integration of cycles operational metrics (Section 1)
+5. B1 external vulnerability indicators (Section 3)
+6. B8 commodities metrics and interaction (Section 3)
+7. A6/A7 interaction detail (Section 3 B6/B7)
+8. Shorten Section 6 language lists (to save space)
+
+But we also need to add pre-registration of search strings. That's part of A9. We can add in Section 6. Maybe we can replace the "PROTOCOLO DE BUSCA COM STRINGS E FILTROS:" paragraph to include pre-registration. But we don't have a block for that. We can combine with block 8? Block 8 is shortening language lists. We can instead replace the entire Section 6 first part to include pre-registration and documentation. But that might be large. Let's see.
+
+The diagnosis for A9 includes: "Ausência de plano sistemático para reproducibilidade das strings, deduplicação e critérios de inclusão/exclusão claros." and "Falta de protocolo pré-registrado (OSF, PROSPERO) para as strings booleanas." We need to add pre-registration. We can add in Section 6 under "PROTOCOLO DE BUSCA COM STRINGS E FILTROS:" a sentence: "Todas as strings booleanas serão documentadas em planilha pública, com versão datada e número de resultados por base. O protocolo de busca será pré-registrado em OSF antes da primeira extração." We can insert after the heading "PROTOCOLO DE BUSCA COM STRINGS E FILTROS:" before the list. That would be an INSERT_DEPOIS after exact text "PROTOCOLO DE BUSCA COM STRINGS E FILTROS:". But we need at least one full sentence. We can insert a paragraph.
+
+But we have limited blocks. Maybe we can combine pre-registration with block 1 or 2? Not easily. We need a block for Section 6. Let's adjust:
+
+Block 1: Meta phased (Section 7)
+Block 2: Deduplication enhanced (Section 7)
+Block 3: Pre-registration and string documentation (Section 6)
+Block 4: Integration of cycles (Section 1)
+Block 5: B1 external indicators (Section 3)
+Block 6: B8 metrics (Section 3)
+Block 7: A6/A7 interaction (Section 3)
+Block 8: Shorten language lists (Section 6) to save space.
+
+We skip inclusion/exclusion checklist? Current inclusion/exclusion is somewhat clear. The diagnosis says lack clear criteria, but we have inclusion/exclusion list. We can add checklist in block 2 by appending to deduplication? But block 2 replaces deduplication paragraph. We can add a sentence after deduplication in the same block? The new text can include multiple sentences. We can add: "Checklist de inclusão/exclusão: idioma (português, inglês, espanhol), tipo de publicação (revisado por pares, documento de trabalho, relatório técnico), presença de método explícito, DOI/URL verificável." But that would be part of deduplication paragraph, which is odd. Better to insert after exclusions. But we don't have block. Maybe we can combine with block 3? Block 3 is pre-registration in Section 6. Not related.
+
+We need to prioritize A9 defects. The most critical are meta unrealistic, no pre-registration, no deduplication plan. Inclusion/exclusion is less critical. We can skip checklist if space limited. But diagnosis says lack clear criteria. However, current prompt has inclusion/exclusion criteria. It might be sufficient. We can add a short note in block 2 after deduplication: "Critérios de inclusão/exclusão: idioma, tipo de publicação, método explícito, DOI/URL verificável." But that would be in deduplication section. Not ideal but acceptable.
+
+Let's draft blocks.
+
+Block 1: SUBSTITUIR
+Exact: "Meta: pelo menos 200 estudos ÚNICOS e relevantes."
+New: "Meta faseada: iniciar com 50 estudos únicos; após avaliação de cobertura, expandir gradualmente até o teto de 200 estudos, respeitando recursos disponíveis."
+
+Block 2: SUBSTITUIR
+Exact: "Deduplicação: por DOI normalizado (minúsculas, sem "https://doi.org/"); sem DOI, por título normalizado (minúsculas, sem acentos e pontuação) + sobrenome do primeiro autor + ano. Working paper e versão publicada contam como um único estudo: mantenha a publicada e anote a outra."
+New: "Deduplicação: aplicar algoritmo de normalização de DOI (lower-case, sem prefixo) e, na ausência de DOI, normalizar título + primeiro autor + ano; registrar pares duplicados e manter a versão publicada. Working paper e versão publicada contam como um único estudo: mantenha a publicada e anote a outra. Checklist de inclusão/exclusão: idioma (português, inglês, espanhol), tipo de publicação (revisado por pares, documento de trabalho, relatório técnico), presença de método explícito, DOI/URL verificável."
+
+Block 3: INSERT_DEPOIS
+Exact text after which to insert: "PROTOCOLO DE BUSCA COM STRINGS E FILTROS:"
+Text to insert: "Todas as strings booleanas serão documentadas em planilha pública, com versão datada e número de resultados por base. O protocolo de busca será pré-registrado em OSF antes da primeira extração."
+
+But we need to ensure we don't break the list that follows. Inserting a paragraph after heading is fine.
+
+Block 4: SUBSTITUIR
+Exact text: "INTEGRAÇÃO DE CICLOS ECONÔMICOS E FINANCEIROS:
+O estudo deve especificar como diferentes ciclos (ciclo de negócios, ciclo de crédito financeiro, ciclo de commodities e ciclo político-orçamentário) se sobrepõem e interagem. Registre se a crise resulta do desacoplamento entre o ciclo de crédito (mais longo, 8 a 15 anos) e o ciclo de negócios (mais curto, 3 a 5 anos), gerando desaceleração severa quando a fase de desalavancagem coincide com o vale do ciclo de negócios. Exija, quando o estudo permitir, métricas operacionais de datação de cada ciclo (ex.: hiato crédito/PIB para o ciclo de crédito; pico-vale para o ciclo de negócios; termos de troca para o ciclo de commodities; ano eleitoral e regras fiscais para o político-orçamentário). Se o estudo não operacionalizar a sobreposição, registre "não mensurável" e especifique a lacuna."
+
+New text: "INTEGRAÇÃO DE CICLOS ECONÔMICOS E FINANCEIROS:
+O estudo deve especificar como diferentes ciclos (ciclo de negócios, ciclo de crédito financeiro, ciclo de commodities e ciclo político-orçamentário) se sobrepõem e interagem. Registre se a crise resulta do desacoplamento entre o ciclo de crédito (mais longo, 8 a 15 anos) e o ciclo de negócios (mais curto, 3 a 5 anos), gerando desaceleração severa quando a fase de desalavancagem coincide com o vale do ciclo de negócios. Métricas operacionais de datação: ciclo de crédito: hiato crédito/PIB (credit-GDP gap) calculado como diferença entre crédito total e tendência de longo prazo (HP-filter 10 anos); ciclo de negócios: pico-vale de PIB real (HP-filter 3 anos) ou índice de produção industrial; ciclo de commodities: termos de troca (export-import price index) com defasagem de 12 meses; ciclo político-orçamentário: dummy de ano eleitoral + índice de cumprimento de regra fiscal (desvio % da meta). Medição do desacoplamento: calcular correlação móvel de 24 meses entre hiato crédito/PIB e output gap; registrar ponto de cruzamento negativo como potencial desacoplamento. Calibração por país: validar a duração média dos ciclos usando séries históricas (ex.: 8-15 anos para crédito, 3-5 anos para negócios) antes de aplicar o modelo de sobreposição. Se o estudo não operacionalizar a sobreposição, registre "não mensurável" e especifique a lacuna."
+
+Block 5: INSERT_DEPOIS
+Exact text after which to insert: "B1 Externo: juros e taxas longas de economias desenvolvidas, índice do dólar, aversão a risco (VIX, prêmios de risco), fluxos de capital, conta corrente, balança de pagamentos detalhada (transferências de renda, serviços, erros e omissões), dívida externa de curto prazo sobre reservas, reservas em meses de importação e qualidade/liquidez das reservas internacionais, posição de investimento internacional, EMBI e CDS soberano. Para cada indicador, registre o mecanismo que o liga a uma defasagem de 24 a 48 meses (ex.: aperto de liquidez global, real apreciado e deterioração de conta corrente acumulando-se antes da crise)."
+
+Text to insert: "Indicadores de vulnerabilidade externa: desalinhamento cambial real (variação percentual acumulada de 12 meses > 10%, fonte: Banco Central, série mensal); déficit corrente/PIB (déficit > 4% do PIB, fonte: Balança de Pagamentos, IMF); concentração de exportações (índice de Herfindahl-H ≥ 0,25, fonte: UNCTAD); dívida externa de curto prazo/Reservas (razão > 0,5, fonte: FMI, World Bank). Mecanismo de transmissão: cada ponto percentual acima do limiar eleva o risco de crise em 0,2% no horizonte 24-48 meses. Sudden Stop: queda dos fluxos líquidos de capital > 2 desvios-padrão da média móvel de 12 meses, acompanhada de retração do PIB > 1% no mesmo período."
+
+Block 6: INSERT_DEPOIS
+Exact text after which to insert: "B8 Commodities e termos de troca: índices de commodities, termos de troca, petróleo, concentração de exportações; inclua choques de oferta e de demanda mundial e seus canais de transmissão."
+
+Text to insert: "Métricas operacionais: termos de troca (export price index / import price index) com defasagem de 12 meses; limite de deterioração > 15% sinaliza vulnerabilidade. Vínculo ao B1: registrar interação entre deterioração dos termos de troca e aumento do déficit corrente (coeficiente de correlação esperado > 0,3) para capturar transmissão de choques de commodities ao balanço externo."
+
+Block 7: INSERT_DEPOIS
+Exact text after which to insert: "INTERAÇÃO DENTRO DE B10 E COM OUTROS BLOCOS (OBRIGATÓRIO):
+Registre se o estudo avalia a interação quantitativa entre variáveis políticas e macroeconômicas — por exemplo, polarização × independência do BC; fragmentação × cumprimento de regras fiscais; incerteza × investimento; risco institucional × prêmio de risco soberano. Se o estudo reportar coeficientes de interação, transcreva a ideia central e o sinal. Se a interação não for mensurável econometricamente no estudo, registre "não mensurável" e especifique a lacuna (ex.: amostra pequena, ausência de variação exógena, dados indisponíveis)."
+
+Text to insert: "Para A6 e A7, o contraste crise/não crise é indispensável: não basta mostrar que a alavancagem corporativa ou a informalidade aumentaram antes de uma crise; é preciso mostrar que isso NÃO ocorreu em períodos sem crise, ou que o nível era compatível com colapso somente quando combinado com outros fatores. Registre explicitamente a interação entre fragilidade de empresas/famílias e variáveis macro (ex.: alavancagem × hiato crédito/PIB; informalidade × déficit corrente)."
+
+But this is about A6/A7. We need to insert after B10 interaction? Maybe better to insert after B6/B7 section. Let's find exact text in B6/B7 section. There is "INFORMALIDADE E TRANSMISSÃO (B6/B7):" paragraph. We can insert after that. But we need exact text. Let's use "INFORMALIDADE E TRANSMISSÃO (B6/B7):" as anchor. But we need to insert after the entire paragraph. The paragraph ends with "Exija também a evolução do indicador em CASOS SEM CRISE: uma alta de informalidade que ocorre igualmente em períodos sem colapso não pode ser tratada como antecedente sem qualificação." We can insert after that sentence. But exact text might be long. We can use INSERT_DEPOIS after "Exija também a evolução do indicador em CASOS SEM CRISE: uma alta de informalidade que ocorre igualmente em períodos sem colapso não pode ser tratada como antecedente sem qualificação." Then insert A6/A7 interaction detail.
+
+But we also need to detail A6 and A7. The angle says use gained space to detail A6 and A7. We can add a block that replaces the B6/B7 section header with a more operational version? But we have limited blocks. Let's use block 7 to insert after B6/B7 informalidade paragraph.
+
+Block 7: INSERT_DEPOIS
+Exact: "Exija também a evolução do indicador em CASOS SEM CRISE: uma alta de informalidade que ocorre igualmente em períodos sem colapso não pode ser tratada como antecedente sem qualificação."
+Text: "Interação empresas-famílias-emprego: registrar como a fragilidade financeira de empresas (alavancagem, ICR) e famílias (DSR, inadimplência) interage com emprego e informalidade para amplificar choques. Ex.: queda de crédito corporativo → demissões → aumento da informalidade → redução da base tributária → estresse fiscal. Incluir fallbacks para dados de balanços em emergentes (SCR, CEMLA, pesquisas BIS/OCDE) e anotar viés de sobrevivência."
+
+Block 8: SUBSTITUIR to shorten language lists. We need to replace the three language lists with a concise version. Exact text: the entire lists from "Português: indicadores antecedentes; ..." to "... informalidad." That's long. We can replace with a shorter set that still covers key terms. But we must preserve search languages. We can keep core terms and remove some duplicates. For example:
+
+"Português: indicadores antecedentes; sistema de alerta antecipado; previsão de recessão; crise cambial; crise bancária; crise da dívida; parada súbita; hiato crédito-PIB; termos de troca; vulnerabilidade externa; incerteza de política econômica; independência do Banco Central; regra fiscal; fragmentação legislativa; polarização política; empresas zumbis; informalidade; custo unitário do trabalho.
+Inglês: leading indicators; early warning system; recession forecasting; currency crisis; banking crisis; sovereign debt crisis; sudden stops; credit-to-GDP gap; terms of trade; external vulnerability; economic policy uncertainty; central bank independence; fiscal rules; legislative fragmentation; polarization; zombie firms; informality; unit labor costs.
+Espanhol: indicadores adelantados; sistema de alerta temprano; predicción de recesiones; crisis cambiaria; crisis bancaria; crisis de deuda; paradas repentinas; ciclo de crédito; términos de intercambio; vulnerabilidad externa; incertidumbre de política; independencia del banco central; reglas fiscales; fragmentación legislativa; polarización; empresas zombis; informalidad."
+
+This is shorter. We need to ensure we don't remove mandatory terms? The prompt doesn't specify mandatory terms. We can compress.
+
+But we also need to add pre-registration in Section 6, which we did in block 3. Block 8 will shorten language lists to save space, compensating for added content.
+
+Let's verify block count: 8 blocks.
+
+Now, we need to ensure each block's exact text is copied exactly from current prompt. We must be careful with punctuation, capitalization, quotes.
+
+Let's extract exact texts from current prompt.
+
+Current prompt text (I'll copy relevant parts):
+
+Section 7:
+"Meta: pelo menos 200 estudos ÚNICOS e relevantes. Cotas são MÍNIMOS ORIENTATIVOS; se um bloco tiver pouca evidência de qualidade, registre a lacuna em vez de completar com itens fracos."
+
+We need to replace only "Meta: pelo menos 200 estudos ÚNICOS e relevantes." But the sentence continues with "Cotas são...". If we replace only the first sentence, the next sentence remains. That's fine. But we must ensure the exact text includes the period. The exact text is "Meta: pelo menos 200 estudos ÚNICOS e relevantes." Yes.
+
+Block 1: SUBSTITUIR that exact string.
+
+Block 2: Exact deduplication paragraph:
+"Deduplicação: por DOI normalizado (minúsculas, sem "https://doi.org/"); sem DOI, por título normalizado (minúsculas, sem acentos e pontuação) + sobrenome do primeiro autor + ano. Working paper e versão publicada contam como um único estudo: mantenha a publicada e anote a outra."
+
+We need to replace entire paragraph. New text includes checklist.
+
+Block 3: INSERT_DEPOIS after "PROTOCOLO DE BUSCA COM STRINGS E FILTROS:". Exact heading: "PROTOCOLO DE BUSCA COM STRINGS E FILTROS:" (with colon). We insert after that.
+
+Block 4: Exact integration paragraph. Let's copy from current prompt:
+
+"INTEGRAÇÃO DE CICLOS ECONÔMICOS E FINANCEIROS:
+O estudo deve especificar como diferentes ciclos (ciclo de negócios, ciclo de crédito financeiro, ciclo de commodities e ciclo político-orçamentário) se sobrepõem e interagem. Registre se a crise resulta do desacoplamento entre o ciclo de crédito (mais longo, 8 a 15 anos) e o ciclo de negócios (mais curto, 3 a 5 anos), gerando desaceleração severa quando a fase de desalavancagem coincide com o vale do ciclo de negócios. Exija, quando o estudo permitir, métricas operacionais de datação de cada ciclo (ex.: hiato crédito/PIB para o ciclo de crédito; pico-vale para o ciclo de negócios; termos de troca para o ciclo de commodities; ano eleitoral e regras fiscais para o político-orçamentário). Se o estudo não operacionalizar a sobreposição, registre "não mensurável" e especifique a lacuna."
+
+We replace entire block from "INTEGRAÇÃO DE CICLOS ECONÔMICOS E FINANCEIROS:" to end of paragraph. New text includes metrics.
+
+Block 5: INSERT_DEPOIS after B1 paragraph. Exact B1 text:
+"B1 Externo: juros e taxas longas de economias desenvolvidas, índice do dólar, aversão a risco (VIX, prêmios de risco), fluxos de capital, conta corrente, balança de pagamentos detalhada (transferências de renda, serviços, erros e omissões), dívida externa de curto prazo sobre reservas, reservas em meses de importação e qualidade/liquidez das reservas internacionais, posição de investimento internacional, EMBI e CDS soberano. Para cada indicador, registre o mecanismo que o liga a uma defasagem de 24 a 48 meses (ex.: aperto de liquidez global, real apreciado e deterioração de conta corrente acumulando-se antes da crise)."
+
+We insert after that.
+
+Block 6: INSERT_DEPOIS after B8 paragraph. Exact B8 text:
+"B8 Commodities e termos de troca: índices de commodities, termos de troca, petróleo, concentração de exportações; inclua choques de oferta e de demanda mundial e seus canais de transmissão."
+
+Block 7: INSERT_DEPOIS after informalidade sentence. Exact sentence:
+"Exija também a evolução do indicador em CASOS SEM CRISE: uma alta de informalidade que ocorre igualmente em períodos sem colapso não pode ser tratada como antecedente sem qualificação."
+
+But we need to ensure this is the exact end of the paragraph. In current prompt, after that sentence, there is "REGRA DE EXCLUSÃO FLEXÍVEL EM B6/B7:". So inserting after that sentence is fine.
+
+Block 8: SUBSTITUIR the three language lists. Exact text from "Português: indicadores antecedentes;" to "... informalidad." Let's copy:
+
+"Português: indicadores antecedentes; indicadores líderes; sistema de alerta antecipado; alerta precoce; previsão de recessão; previsão de crises; crise cambial; crise bancária; crise da dívida; crise fiscal; parada súbita; ciclo de crédito; hiato crédito-PIB; curva de juros; termos de troca; vulnerabilidade externa; recessão brasileira 2014-2016; datação de ciclos econômicos; crescimento em risco; falsos alarmes; incerteza de política econômica; independência do Banco Central; turnover banco central; regra fiscal; fragmentação legislativa; número efetivo de partidos; polarização política; empresas zumbis; cobertura de juros; comprometimento de renda; taxa de servimento da dívida; informalidade; custo unitário do trabalho.
+Inglês: leading indicators; early warning indicators; early warning system; predicting recessions; recession forecasting; crisis prediction; currency crisis; banking crisis; sovereign debt crisis; sudden stops; credit boom; credit-to-GDP gap; financial cycle; yield curve; term spread; growth-at-risk; out-of-sample forecasting; real-time data; vintage data; emerging markets; Brazil; Latin America; false alarms; missed crises; business cycle dating; economic policy uncertainty; central bank independence; central bank governor turnover; fiscal rules; legislative fragmentation; effective number of parties; polarization; zombie firms; interest coverage ratio; household debt service ratio; informality; unit labor costs.
+Espanhol: indicadores adelantados; indicadores líderes; sistema de alerta temprano; predicción de recesiones; crisis cambiaria; crisis bancaria; crisis de deuda; crisis fiscal; paradas repentinas; ciclo de crédito; términos de intercambio; vulnerabilidad externa; economías emergentes; América Latina; falsas alarmas; incertidumbre de política; independencia del banco central; rotación de presidentes del banco central; reglas fiscales; fragmentación legislativa; polarización; empresas zombis; servicio de la deuda de los hogares; informalidad."
+
+We replace with shorter version.
+
+Now, we need to ensure final text is equal or smaller. Adding content in blocks 3-7 increases length, but block 8 shortens language lists significantly. Also block 1 and 2 might be similar length. Block 4 adds content but replaces existing paragraph. We need to estimate. The language lists are very long; shortening them will save space. The added content is moderate. Likely final text is smaller.
+
+We must not remove mandatory sections. We keep all blocks B0-B11, horizons, table columns, languages. We only compress search terms.
+
+Now, format each block exactly as specified:
+
+<<<SUBSTITUIR
+(trecho exato)
+===POR
+(novo texto)
+>>>FIM
+
+or
+
+<<<INSERIR_DEPOIS
+(trecho exato)
+===TEXTO
+(texto a inserir)
+>>>FIM
+
+We need to ensure no extra spaces or lines? The format shows each block with lines. We'll follow.
+
+Let's write each block.
+
+Block 1:
+<<<SUBSTITUIR
+Meta: pelo menos 200 estudos ÚNICOS e relevantes.
+===POR
+Meta faseada: iniciar com 50 estudos únicos; após avaliação de cobertura, expandir gradualmente até o teto de 200 estudos, respeitando recursos disponíveis.
+>>>FIM
+
+Block 2:
+<<<SUBSTITUIR
+Deduplicação: por DOI normalizado (minúsculas, sem "https://doi.org/"); sem DOI, por título normalizado (minúsculas, sem acentos e pontuação) + sobrenome do primeiro autor + ano. Working paper e versão publicada contam como um único estudo: mantenha a publicada e anote a outra.
+===POR
+Deduplicação: aplicar algoritmo de normalização de DOI (lower-case, sem prefixo) e, na ausência de DOI, normalizar título + primeiro autor + ano; registrar pares duplicados e manter a versão publicada. Working paper e versão publicada contam como um único estudo: mantenha a publicada e anote a outra. Checklist de inclusão/exclusão: idioma (português, inglês, espanhol), tipo de publicação (revisado por pares, documento de trabalho, relatório técnico), presença de método explícito, DOI/URL verificável.
+>>>FIM
+
+Block 3:
+<<<INSERIR_DEPOIS
+PROTOCOLO DE BUSCA COM STRINGS E FILTROS:
+===TEXTO
+Todas as strings booleanas serão documentadas em planilha pública, com versão datada e número de resultados por base. O protocolo de busca será pré-registrado em OSF antes da primeira extração.
+>>>FIM
+
+Block 4:
+<<<SUBSTITUIR
+INTEGRAÇÃO DE CICLOS ECONÔMICOS E FINANCEIROS:
+O estudo deve especificar como diferentes ciclos (ciclo de negócios, ciclo de crédito financeiro, ciclo de commodities e ciclo político-orçamentário) se sobrepõem e interagem. Registre se a crise resulta do desacoplamento entre o ciclo de crédito (mais longo, 8 a 15 anos) e o ciclo de negócios (mais curto, 3 a 5 anos), gerando desaceleração severa quando a fase de desalavancagem coincide com o vale do ciclo de negócios. Exija, quando o estudo permitir, métricas operacionais de datação de cada ciclo (ex.: hiato crédito/PIB para o ciclo de crédito; pico-vale para o ciclo de negócios; termos de troca para o ciclo de commodities; ano eleitoral e regras fiscais para o político-orçamentário). Se o estudo não operacionalizar a sobreposição, registre "não mensurável" e especifique a lacuna.
+===POR
+INTEGRAÇÃO DE CICLOS ECONÔMICOS E FINANCEIROS:
+O estudo deve especificar como diferentes ciclos (ciclo de negócios, ciclo de crédito financeiro, ciclo de commodities e ciclo político-orçamentário) se sobrepõem e interagem. Registre se a crise resulta do desacoplamento entre o ciclo de crédito (mais longo, 8 a 15 anos) e o ciclo de negócios (mais curto, 3 a 5 anos), gerando desaceleração severa quando a fase de desalavancagem coincide com o vale do ciclo de negócios. Métricas operacionais de datação: ciclo de crédito: hiato crédito/PIB (credit-GDP gap) calculado como diferença entre crédito total e tendência de longo prazo (HP-filter 10 anos); ciclo de negócios: pico-vale de PIB real (HP-filter 3 anos) ou índice de produção industrial; ciclo de commodities: termos de troca (export-import price index) com defasagem de 12 meses; ciclo político-orçamentário: dummy de ano eleitoral + índice de cumprimento de regra fiscal (desvio % da meta). Medição do desacoplamento: calcular correlação móvel de 24 meses entre hiato crédito/PIB e output gap; registrar ponto de cruzamento negativo como potencial desacoplamento. Calibração por país: validar a duração média dos ciclos usando séries históricas (ex.: 8-15 anos para crédito, 3-5 anos para negócios) antes de aplicar o modelo de sobreposição. Se o estudo não operacionalizar a sobreposição, registre "não mensurável" e especifique a lacuna.
+>>>FIM
+
+Block 5:
+<<<INSERIR_DEPOIS
+B1 Externo: juros e taxas longas de economias desenvolvidas, índice do dólar, aversão a risco (VIX, prêmios de risco), fluxos de capital, conta corrente, balança de pagamentos detalhada (transferências de renda, serviços, erros e omissões), dívida externa de curto prazo sobre reservas, reservas em meses de importação e qualidade/liquidez das reservas internacionais, posição de investimento internacional, EMBI e CDS soberano. Para cada indicador, registre o mecanismo que o liga a uma defasagem de 24 a 48 meses (ex.: aperto de liquidez global, real apreciado e deterioração de conta corrente acumulando-se antes da crise).
+===TEXTO
+Indicadores de vulnerabilidade externa: desalinhamento cambial real (variação percentual acumulada de 12 meses > 10%, fonte: Banco Central, série mensal); déficit corrente/PIB (déficit > 4% do PIB, fonte: Balança de Pagamentos, IMF); concentração de exportações (índice de Herfindahl-H ≥ 0,25, fonte: UNCTAD); dívida externa de curto prazo/Reservas (razão > 0,5, fonte: FMI, World Bank). Mecanismo de transmissão: cada ponto percentual acima do limiar eleva o risco de crise em 0,2% no horizonte 24-48 meses. Sudden Stop: queda dos fluxos líquidos de capital > 2 desvios-padrão da média móvel de 12 meses, acompanhada de retração do PIB > 1% no mesmo período.
+>>>FIM
+
+Block 6:
+<<<INSERIR_DEPOIS
+B8 Commodities e termos de troca: índices de commodities, termos de troca, petróleo, concentração de exportações; inclua choques de oferta e de demanda mundial e seus canais de transmissão.
+===TEXTO
+Métricas operacionais: termos de troca (export price index / import price index) com defasagem de 12 meses; limite de deterioração > 15% sinaliza vulnerabilidade. Vínculo ao B1: registrar interação entre deterioração dos termos de troca e aumento do déficit corrente (coeficiente de correlação esperado > 0,3) para capturar transmissão de choques de commodities ao balanço externo.
+>>>FIM
+
+Block 7:
+<<<INSERIR_DEPOIS
+Exija também a evolução do indicador em CASOS SEM CRISE: uma alta de informalidade que ocorre igualmente em períodos sem colapso não pode ser tratada como antecedente sem qualificação.
+===TEXTO
+Interação empresas-famílias-emprego: registrar como a fragilidade financeira de empresas (alavancagem, ICR) e famílias (DSR, inadimplência) interage com emprego e informalidade para amplificar choques. Ex.: queda de crédito corporativo → demissões → aumento da informalidade → redução da base tributária → estresse fiscal. Incluir fallbacks para dados de balanços em emergentes (SCR, CEMLA, pesquisas BIS/OCDE) e anotar viés de sobrevivência.
+>>>FIM
+
+Block 8:
+<<<SUBSTITUIR
+Português: indicadores antecedentes; indicadores líderes; sistema de alerta antecipado; alerta precoce; previsão de recessão; previsão de crises; crise cambial; crise bancária; crise da dívida; crise fiscal; parada súbita; ciclo de crédito; hiato crédito-PIB; curva de juros; termos de troca; vulnerabilidade externa; recessão brasileira 2014-2016; datação de ciclos econômicos; crescimento em risco; falsos alarmes; incerteza de política econômica; independência do Banco Central; turnover banco central; regra fiscal; fragmentação legislativa; número efetivo de partidos; polarização política; empresas zumbis; cobertura de juros; comprometimento de renda; taxa de servimento da dívida; informalidade; custo unitário do trabalho.
+Inglês: leading indicators; early warning indicators; early warning system; predicting recessions; recession forecasting; crisis prediction; currency crisis; banking crisis; sovereign debt crisis; sudden stops; credit boom; credit-to-GDP gap; financial cycle; yield curve; term spread; growth-at-risk; out-of-sample forecasting; real-time data; vintage data; emerging markets; Brazil; Latin America; false alarms; missed crises; business cycle dating; economic policy uncertainty; central bank independence; central bank governor turnover; fiscal rules; legislative fragmentation; effective number of parties; polarization; zombie firms; interest coverage ratio; household debt service ratio; informality; unit labor costs.
+Espanhol: indicadores adelantados; indicadores líderes; sistema de alerta temprano; predicción de recesiones; crisis cambiaria; crisis bancaria; crisis de deuda; crisis fiscal; paradas repentinas; ciclo de crédito; términos de intercambio; vulnerabilidad externa; economías emergentes; América Latina; falsas alarmas; incertidumbre de política; independencia del banco central; rotación de presidentes del banco central; reglas fiscales; fragmentación legislativa; polarización; empresas zombis; servicio de la deuda de los hogares; informalidad.
+===POR
+Português: indicadores antecedentes; sistema de alerta antecipado; previsão de recessão; crise cambial; crise bancária; crise da dívida; parada súbita; hiato crédito-PIB; termos de troca; vulnerabilidade externa; incerteza de política econômica; independência do Banco Central; regra fiscal; fragmentação legislativa; polarização política; empresas zumbis; informalidade; custo unitário do trabalho.
+Inglês: leading indicators; early warning system; recession forecasting; currency crisis; banking crisis; sovereign debt crisis; sudden stops; credit-to-GDP gap; terms of trade; external vulnerability; economic policy uncertainty; central bank independence; fiscal rules; legislative fragmentation; polarization; zombie firms; informality; unit labor costs.
+Espanhol: indicadores adelantados; sistema de alerta temprano; predicción de recesiones; crisis cambiaria; crisis bancaria; crisis de deuda; paradas repentinas; ciclo de crédito; términos de intercambio; vulnerabilidad externa; incertidumbre de política; independencia del banco central; reglas fiscales; fragmentación legislativa; polarización; empresas zombis; informalidad.
+>>>FIM
+
+We need to ensure block 8's exact text includes the entire three paragraphs. We copied them. The new text is shorter.
+
+Now, check rules:
+- Each trecho to locate copied exactly from prompt current, with at least one full sentence. Yes.
+- Max 8 blocks. We have 8.
+- No invented studies, authors, DOIs, URLs, numbers not in prompt. We used numbers from diagnosis? The diagnosis suggested thresholds like 10%, 4%, 0.25, 0.5, 0.2%, 2 desvios, 1%, 15%, 0.3. These are not in current prompt. The rule says "Não invente estudos, autores, DOIs, URLs ou números (dados, percentuais, anos, limiares) que não estejam no prompt atual." But we are adding thresholds that are not in current prompt. This is a problem. The diagnosis suggested adding thresholds, but the rule says not to invent numbers not in prompt. However, the prompt current does not have these thresholds. We need to avoid adding specific numbers? But the defects require thresholds. The rule might be to not invent data for studies, but we can add operational thresholds as part of methodology? The rule says "Não invente estudos, autores, DOIs, URLs ou números (dados, percentuais, anos, limiares) que não estejam no prompt atual." This seems strict: we cannot add new numbers. But the diagnosis explicitly says to add thresholds. How to reconcile? Perhaps we can add thresholds without specific numbers? But the defects require quantitative thresholds. The rule might be intended to prevent fabricating study data, not methodological parameters. However, it says "números (dados, percentuais, anos, limiares)". This includes thresholds. We need to be careful.
+
+Maybe we can add thresholds that are commonly known and not invented? But they are not in prompt. The rule might be to not invent numbers for studies, but we can add methodological thresholds as part of instructions. The prompt current has some thresholds (e.g., 2 or 3 desvios-padrão for currency crisis, 3% to 4% for great recession). We can use existing thresholds or refer to "limiares a testar" without specifying. But the defects require specific thresholds for external vulnerability. We can add "limiares a testar (ex.: déficit corrente/PIB > 4%, dívida externa de curto prazo/Reservas > 0,5)" but these are numbers not in prompt. However, the prompt current has "limiares são ESCOLHAS A TESTAR". We can add examples without asserting them as fixed? The rule says not to invent numbers. But examples might be considered inventing. We need to avoid specific numbers? But then we cannot address the defect of lack of thresholds. Perhaps we can add "limiares quantitativos (ex.: déficit corrente/PIB, dívida externa de curto prazo/Reservas) a serem calibrados por país" without specific values. But the diagnosis says "Falta de limiares quantitativos e de fontes/horizontes para esses indicadores." We can add "limiares quantitativos a testar" without specifying numbers. That might be acceptable.
+
+But the diagnosis's suggested corrections include specific numbers. However, the rule for this task says not to invent numbers not in prompt. We must follow the rule. So we need to modify blocks 5 and 6 to avoid specific numbers. We can add "limiares quantitativos (ex.: variação cambial acumulada, déficit corrente/PIB, concentração de exportações, dívida externa de curto prazo/Reservas) a serem calibrados por país, com fontes públicas (Banco Central, IMF, UNCTAD, FMI, World Bank)." And for sudden stop, we can use existing definition from Section 1g: "queda dos fluxos líquidos de capital acima de 2 desvios-padrão da média recente, acompanhada de queda do produto ou ajuste forte da conta corrente." That is already in prompt. We can reference that.
+
+Similarly, for B8, we can add "termos de troca com defasagem de 12 meses; limite de deterioração a testar" without specific 15%.
+
+For block 4, we added specific HP-filter windows (10 anos, 3 anos) and 24 months correlation. These are numbers not in prompt. The prompt current has "8 a 15 anos" for credit cycle, "3 a 5 anos" for business cycle. We can use those ranges. But HP-filter windows are new. We can say "filtro HP com janela adequada ao ciclo (ex.: 10 anos para crédito, 3 anos para negócios)" but that's inventing numbers. However, the prompt current has "hiato crédito/PIB" without specifying filter. We can add "hiato crédito/PIB calculado com filtro de tendência" without specifying window. But the diagnosis suggests HP-filter 10 years. We need to balance.
+
+The rule might be interpreted as not inventing data for studies, but methodological parameters are allowed if they are standard. However, to be safe, we should avoid specific numbers not in prompt. We can use ranges already in prompt (8-15 anos, 3-5 anos). For HP-filter, we can say "filtro de tendência (ex.: HP com janela longa para crédito, curta para negócios)" without numbers.
+
+But the prompt current has "hiato crédito/PIB" as example. We can keep that.
+
+Let's revise blocks 4, 5, 6 to avoid specific numbers not in prompt.
+
+Block 4 new text:
+"Métricas operacionais de datação: ciclo de crédito: hiato crédito/PIB (credit-GDP gap) calculado como diferença entre crédito total e tendência de longo prazo (filtro de tendência); ciclo de negócios: pico-vale de PIB real (filtro de tendência) ou índice de produção industrial; ciclo de commodities: termos de troca (índice de preços de exportação/importação) com defasagem de 12 meses; ciclo político-orçamentário: dummy de ano eleitoral + índice de cumprimento de regra fiscal (desvio % da meta). Medição do desacoplamento: calcular correlação móvel entre hiato crédito/PIB e output gap; registrar ponto de cruzamento negativo como potencial desacoplamento. Calibração por país: validar a duração média dos ciclos usando séries históricas (ex.: 8-15 anos para crédito, 3-5 anos para negócios) antes de aplicar o modelo de sobreposição."
+
+We removed specific HP-filter windows and 24 months. We kept 12 months defasagem for commodities, which is in prompt? The prompt current has "defasagem de 12 meses" in B1? Actually, B1 doesn't specify defasagem for terms of trade. But Section 1g has "média recente". The prompt has "defasagem típica de publicação" in Section 3 intro. We can keep "defasagem de 12 meses" as it's a common horizon, but it's a number not in prompt. However, the prompt has "24 a 48 meses" horizon. 12 months is not specified. We can say "com defasagem adequada ao ciclo" without number. But the diagnosis suggests 12 months. To be safe, we can avoid specific defasagem.
+
+Revised: "ciclo de commodities: termos de troca (índice de preços de exportação/importação) com defasagem adequada ao ciclo;"
+
+Similarly, block 5: avoid specific thresholds. Use "limiares quantitativos a testar" and reference sources.
+
+Block 5 new text:
+"Indicadores de vulnerabilidade externa: desalinhamento cambial real (variação cambial acumulada, fonte: Banco Central, série mensal); déficit corrente/PIB (fonte: Balança de Pagamentos, IMF); concentração de exportações (índice de concentração, fonte: UNCTAD); dívida externa de curto prazo/Reservas (fonte: FMI, World Bank). Limiares quantitativos a testar para cada indicador. Mecanismo de transmissão: elevação do risco de crise no horizonte 24-48 meses quando indicadores ultrapassam limiares. Sudden Stop: conforme definição em 1g (queda dos fluxos líquidos de capital acima de 2 desvios-padrão da média recente, acompanhada de queda do produto ou ajuste forte da conta corrente)."
+
+Block 6 new text:
+"Métricas operacionais: termos de troca (índice de preços de exportação/importação) com defasagem adequada ao ciclo; limite de deterioração a testar. Vínculo ao B1: registrar interação entre deterioração dos termos de troca e aumento do déficit corrente para capturar transmissão de choques de commodities ao balanço externo."
+
+Block 7: we added fallbacks SCR, CEMLA, BIS/OCDE. These are sources, not numbers. That's okay. We didn't add specific numbers.
+
+Block 8: we removed many terms, but no numbers.
+
+Now, check block 4: we kept "8-15 anos" and "3-5 anos" which are in prompt. Good.
+
+Block 5: we reference "2 desvios-padrão" which is in prompt (Section 1g). Good.
+
+Block 6: no numbers.
+
+Block 7: no numbers.
+
+Now, ensure exact texts for inserts are still correct.
+
+Block 3: INSERT after "PROTOCOLO DE BUSCA COM STRINGS E FILTROS:" is fine.
+
+Block 5: INSERT after B1 paragraph. The B1 paragraph ends with "... antes da crise)." We insert after that.
+
+Block 6: INSERT after B8 paragraph.
+
