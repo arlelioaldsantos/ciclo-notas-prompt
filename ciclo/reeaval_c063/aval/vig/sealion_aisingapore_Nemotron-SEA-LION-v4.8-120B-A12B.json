@@ -1,0 +1,54 @@
+{
+ "label": "sealion:aisingapore/Nemotron-SEA-LION-v4.8-120B-A12B",
+ "tentativas": [
+  {
+   "t": "27/12 17:37:51",
+   "texto": "{\"A1\": {\"nota\": 9.5, \"defeito\": \"Limiar de 'Colapso' (7-10% queda PIB) excessivamente alto para economias comparáveis ao Brasil (ex: 2015-16 ~3,8%), forçando classificação hierárquica que pode obscurecer mecanismos específicos de recessão profunda sem crise financeira.\"}, \"A2\": {\"nota\": 8.5, \"defeito\": \"Exige que os estudos operacionalizem a interação entre ciclos (crédito, negócios, commodities, político) mas não fornece um framework de combinação ou peso para a busca, tornando a extração de 'interação quantitativa' dependente da disponibilidade de estudos específicos e não da estratégia de busca.\"}, \"A3\": {\"nota\": 8.0, \"defeito\": \"A exigência de registrar 'fonte pública, frequência, defasagem de publicação' para cada indicador complexo (ex: spread de juros reais, hiato crédito/PIB) impõe uma carga de mapeamento de dados que muitas vezes não existe em bases públicas para todos os países comparáveis, tornando a execução inviável sem um banco de dados pré-construído.\"}, \"A4\": {\"nota\": 7.5, \"defeito\": \"Indicadores como 'necessidade bruta de financiamento', 'passivos contingentes' e 'prêmio sobre títulos prefixados' raramente estão disponíveis em séries públicas de alta frequência para economias emergentes; a exigência de 'fonte pública' para esses construtos cria uma lacuna de dados estrutural que o prompt não resolve.\"}, \"A5\": {\"nota\": 8.5, \"defeito\": \"Cota mínima de apenas 6 estudos para B11 (Choques globais) é insuficiente dada a importância de choques externos (juros EUA, commodities, geopolítica) para EMs; além disso, 'choques climáticos relevantes' é vago e difícil de operacionalizar quantitativamente em horizonte 24-48m.\"}, \"A6\": {\"nota\": 7.0, \"defeito\": \"A definição estrita de 'Empresas Zumbis' (ICR<1 por 3 anos consecutivos + idade>10) e a exigência de registrar fontes/falhas para cada estudo tornam a meta de 200 estudos únicos inviável sem acesso a microdados de balanços (SCR, CEMLA, firmas listadas) que não estão disponíveis em tempo real para todos os países comparáveis.\"}, \"A7\": {\"nota\": 6.5, \"defeito\": \"A exigência de estudos com 'termos de interação quantitativa' (ex: polarização × independência do BC) entre variáveis políticas e macroeconômicas em horizonte 24-48m é extremamente rara na literatura; a cota de 18 estudos é provavelmente inalcançável sem incluir trabalhos de baixa qualidade ou teóricos.\"}, \"A8\": {\"nota\": 9.0, \"defeito\": \"A pressão para atingir 200 estudos únicos (mesmo com 'cotas orientativas') pode entrar em conflito com os critérios rigorosos de validação (A requer OOS, EMs, 24-48m); muitos estudos relevantes não reportam métricas como AUROC ou Noise-to-Signal, forçando 'não reportado' e reduzindo o grau de evidência.\"}, \"A9\": {\"nota\": 8.0, \"defeito\": \"A exigência de documentar string booleana, filtros, hits e triados para cada estudo na coluna 'observacoes' cria uma sobrecarga administrativa inviável para 200 linhas; o esquema de tabela única não suporta bem a gestão de logs de busca em lote, especialmente sem memória persistente entre lotes.\"}, \"A10\": {\"nota\": 9.5, \"defeito\": \"A inclusão de um artigo de opinião com data futura (23/12/2026) como 'PONTO DE PARTIDA' introduz um ruído de credibilidade no prompt, apesar do disclaimer explícito de não usá-lo como evidência ou filtro temporal.\"}}",
+   "status": "recebida"
+  }
+ ],
+ "valido": true,
+ "concluido": true,
+ "notas": {
+  "A1": {
+   "nota": 9.5,
+   "defeito": "Limiar de 'Colapso' (7-10% queda PIB) excessivamente alto para economias comparáveis ao Brasil (ex: 2015-16 ~3,8%), forçando classificação hierárquica que pode obscurecer mecanismos específicos de recessão profunda sem crise financeira."
+  },
+  "A2": {
+   "nota": 8.5,
+   "defeito": "Exige que os estudos operacionalizem a interação entre ciclos (crédito, negócios, commodities, político) mas não fornece um framework de combinação ou peso para a busca, tornando a extração de 'interação quantitativa' dependente da disponibilidade de estudos específicos e não da estratégia de busca."
+  },
+  "A3": {
+   "nota": 8.0,
+   "defeito": "A exigência de registrar 'fonte pública, frequência, defasagem de publicação' para cada indicador complexo (ex: spread de juros reais, hiato crédito/PIB) impõe uma carga de mapeamento de dados que muitas vezes não existe em bases públicas para todos os países comparáveis, tornando a execução inviável sem um banco de dados pré-construído."
+  },
+  "A4": {
+   "nota": 7.5,
+   "defeito": "Indicadores como 'necessidade bruta de financiamento', 'passivos contingentes' e 'prêmio sobre títulos prefixados' raramente estão disponíveis em séries públicas de alta frequência para economias emergentes; a exigência de 'fonte pública' para esses construtos cria uma lacuna de dados estrutural que o prompt não resolve."
+  },
+  "A5": {
+   "nota": 8.5,
+   "defeito": "Cota mínima de apenas 6 estudos para B11 (Choques globais) é insuficiente dada a importância de choques externos (juros EUA, commodities, geopolítica) para EMs; além disso, 'choques climáticos relevantes' é vago e difícil de operacionalizar quantitativamente em horizonte 24-48m."
+  },
+  "A6": {
+   "nota": 7.0,
+   "defeito": "A definição estrita de 'Empresas Zumbis' (ICR<1 por 3 anos consecutivos + idade>10) e a exigência de registrar fontes/falhas para cada estudo tornam a meta de 200 estudos únicos inviável sem acesso a microdados de balanços (SCR, CEMLA, firmas listadas) que não estão disponíveis em tempo real para todos os países comparáveis."
+  },
+  "A7": {
+   "nota": 6.5,
+   "defeito": "A exigência de estudos com 'termos de interação quantitativa' (ex: polarização × independência do BC) entre variáveis políticas e macroeconômicas em horizonte 24-48m é extremamente rara na literatura; a cota de 18 estudos é provavelmente inalcançável sem incluir trabalhos de baixa qualidade ou teóricos."
+  },
+  "A8": {
+   "nota": 9.0,
+   "defeito": "A pressão para atingir 200 estudos únicos (mesmo com 'cotas orientativas') pode entrar em conflito com os critérios rigorosos de validação (A requer OOS, EMs, 24-48m); muitos estudos relevantes não reportam métricas como AUROC ou Noise-to-Signal, forçando 'não reportado' e reduzindo o grau de evidência."
+  },
+  "A9": {
+   "nota": 8.0,
+   "defeito": "A exigência de documentar string booleana, filtros, hits e triados para cada estudo na coluna 'observacoes' cria uma sobrecarga administrativa inviável para 200 linhas; o esquema de tabela única não suporta bem a gestão de logs de busca em lote, especialmente sem memória persistente entre lotes."
+  },
+  "A10": {
+   "nota": 9.5,
+   "defeito": "A inclusão de um artigo de opinião com data futura (23/12/2026) como 'PONTO DE PARTIDA' introduz um ruído de credibilidade no prompt, apesar do disclaimer explícito de não usá-lo como evidência ou filtro temporal."
+  }
+ }
+}

@@ -1,0 +1,54 @@
+{
+ "label": "nvidia:nvidia/nemotron-3.5-lightning-30b-a3b",
+ "tentativas": [
+  {
+   "t": "27/12 17:39:00",
+   "texto": "{\"A1\": {\"nota\": 9.5, \"defeito\": \"nenhum relevante; definições operacionais de eventos e horizontes 24-48 meses são extremamente detalhadas, com limiares explicitamente tratados como hipóteses de teste e hierarquia de classificação para evitar dupla contagem, cobrindo recessão, grande recessão, colapso, crises cambiais/bancárias/soberanas e parada súbita com precisão.\"}, \"A2\": {\"nota\": 9.5, \"defeito\": \"nenhum relevante; integração de ciclos econômicos e financeiros está plenamente especificada, com métricas de datação de cada ciclo (crédito, negócios, commodities, político-orçamentário) e exigência explícita de contraste crise/sem crise para validar indicadores antecedentes.\"}, \"A3\": {\"nota\": 9.0, \"defeito\": \"nenhum relevante; bloco monetário, crédito e financeiro é abrangente, embora a extensão de indicadores possa gerar sobreposição com outras áreas (B1, B4), todos os sub-elementos (juros, inclinação da curva, indexação, composição de títulos) são cobertos com mecanismos de transmissão 24-48m, mas a separação rigorosa entre variáveis domésticas e externas poderia ser mais explícita.\"}, \"A4\": {\"nota\": 9.5, \"defeito\": \"nenhum relevante; fiscal e dívida possui métricas operacionais completas, distinção rigorosa entre estresse doméstico e crises de dívida externa, indicadores de sustentabilidade fiscal além do resultado primário (velocidade de crescimento da dívida, composição por indexador, necessidade grossa de financiamento, prêmio pago sobre títulos prefixados, leilões desertes).\"}, \"A5\": {\"nota\": 9.5, \"defeito\": \"nenhum relevante; externo, câmbio e commodities têm índices e mecanismos de transmissão 24-48m bem especificados, incluindo índice do dólar, VIX, fluxos de capital, conta corrente, balança de pagamentos, dívida externa de curto prazo sobre reservas, reservas em meses de importação, qualidade/liquidez das reservas, EMBI, CDS, índices de commodities, termos de troca, petróleo, concentração de exportações.\"}, \"A6\": {\"nota\": 9.5, \"defeito\": \"nenhum relevante; empresas, famílias e emprego têm métricas operacionais rigorosas, fallbacks obrigatórios para economias emergentes (crédito bancário/PIB, centrais de balanço, SCR, CEMLA, pesquisas BIS/OCDE) e exigência de contraste com períodos sem crise, evitando tratar informalidade alta como antecedente sem qualificação.\"}, \"A7\": {\"nota\": 10.0, \"defeito\": \"nenhum relevante; política e instituições tem protocolo de cobertura por índice (país, série temporal efetivamente disponível, frequência, defasagem de publicação, se dado real ou revisado), distinção obrigatória de jure/de facto de independência do BC, regras fiscais, fragmentação legislativa (NEPP/HHI), polarização, risco institucional (ICRG, WGI, V-Dem), interação quantitativa obrigatória com outros blocos e regras de comparabilidade de regimes S6.\"}, \"A8\": {\"nota\": 9.5, \"defeito\": \"nenhum relevante; métodos e validação econométrica cobrem validação fora da amostra (janela expansiva, rolante, validação cruzada temporal), dados em tempo real vs revisados, salvaguardas contra sobreajuste (Lasso/Elastic-Net, correções para múltiplos testes), métricas reportadas (AUROC, AUPRC, precisão, recall, taxa de falsos alarmes, razão ruído-sinal, Brier score), estabilidade cross-country e tratamento de amostra desbalanceada (mínimo 10 eventos positivos ou métodos apropriados).\"}, \"A9\": {\"nota\": 9.5, \"defeito\": \"nenhum relevante; estratégia de busca combinada em três línguas (português, inglês, espanhol) com strings booleanas por bloco+evento+horizonte+país, filtros (idioma, tipo de publicação, período), número de resultados e quantos foram triados, base consultada, cotas mínimas por bloco (total 200+ estudos únicos), deduplicação por DOI normalizado ou título+autor+ano, e bola de neve nos 10-20 estudos centrais.\"}, \"A10\": {\"nota\": 10.0, \"defeito\": \"nenhum relevante; integridade das fontes e clareza de execução têm regras de honestidade e integridade (só incluir estudos localizados com DOI/URL verificáveis, nunca inventar resultados), verificação bibliográfica de DOI/URL correspondente ao título, prerregistro do protocolo, execução em lotes planejados de 20-30 estudos com cabeçalho e ordem de colunas idênticos, identificação por id_lote no formato L<número>-<sequência>, saída consolidada com totais por bloco, horizonte, nível de leitura e grau de evidência, e anotação de desvios em relação ao protocolo.\"}",
+   "status": "recebida"
+  }
+ ],
+ "valido": true,
+ "concluido": true,
+ "notas": {
+  "A1": {
+   "nota": 9.5,
+   "defeito": "nenhum relevante; definições operacionais de eventos e horizontes 24-48 meses são extremamente detalhadas, com limiares explicitamente tratados como hipóteses de teste e hierarquia de classificação para evitar dupla contagem, cobrindo recessão, grande recessão, colapso, crises cambiais/bancárias/soberanas e parada súbita com precisão."
+  },
+  "A2": {
+   "nota": 9.5,
+   "defeito": "nenhum relevante; integração de ciclos econômicos e financeiros está plenamente especificada, com métricas de datação de cada ciclo (crédito, negócios, commodities, político-orçamentário) e exigência explícita de contraste crise/sem crise para validar indicadores antecedentes."
+  },
+  "A3": {
+   "nota": 9.0,
+   "defeito": "nenhum relevante; bloco monetário, crédito e financeiro é abrangente, embora a extensão de indicadores possa gerar sobreposição com outras áreas (B1, B4), todos os sub-elementos (juros, inclinação da curva, indexação, composição de títulos) são cobertos com mecanismos de transmissão 24-48m, mas a separação rigorosa entre variáveis domésticas e externas poderia ser mais explícita."
+  },
+  "A4": {
+   "nota": 9.5,
+   "defeito": "nenhum relevante; fiscal e dívida possui métricas operacionais completas, distinção rigorosa entre estresse doméstico e crises de dívida externa, indicadores de sustentabilidade fiscal além do resultado primário (velocidade de crescimento da dívida, composição por indexador, necessidade grossa de financiamento, prêmio pago sobre títulos prefixados, leilões desertes)."
+  },
+  "A5": {
+   "nota": 9.5,
+   "defeito": "nenhum relevante; externo, câmbio e commodities têm índices e mecanismos de transmissão 24-48m bem especificados, incluindo índice do dólar, VIX, fluxos de capital, conta corrente, balança de pagamentos, dívida externa de curto prazo sobre reservas, reservas em meses de importação, qualidade/liquidez das reservas, EMBI, CDS, índices de commodities, termos de troca, petróleo, concentração de exportações."
+  },
+  "A6": {
+   "nota": 9.5,
+   "defeito": "nenhum relevante; empresas, famílias e emprego têm métricas operacionais rigorosas, fallbacks obrigatórios para economias emergentes (crédito bancário/PIB, centrais de balanço, SCR, CEMLA, pesquisas BIS/OCDE) e exigência de contraste com períodos sem crise, evitando tratar informalidade alta como antecedente sem qualificação."
+  },
+  "A7": {
+   "nota": 10.0,
+   "defeito": "nenhum relevante; política e instituições tem protocolo de cobertura por índice (país, série temporal efetivamente disponível, frequência, defasagem de publicação, se dado real ou revisado), distinção obrigatória de jure/de facto de independência do BC, regras fiscais, fragmentação legislativa (NEPP/HHI), polarização, risco institucional (ICRG, WGI, V-Dem), interação quantitativa obrigatória com outros blocos e regras de comparabilidade de regimes S6."
+  },
+  "A8": {
+   "nota": 9.5,
+   "defeito": "nenhum relevante; métodos e validação econométrica cobrem validação fora da amostra (janela expansiva, rolante, validação cruzada temporal), dados em tempo real vs revisados, salvaguardas contra sobreajuste (Lasso/Elastic-Net, correções para múltiplos testes), métricas reportadas (AUROC, AUPRC, precisão, recall, taxa de falsos alarmes, razão ruído-sinal, Brier score), estabilidade cross-country e tratamento de amostra desbalanceada (mínimo 10 eventos positivos ou métodos apropriados)."
+  },
+  "A9": {
+   "nota": 9.5,
+   "defeito": "nenhum relevante; estratégia de busca combinada em três línguas (português, inglês, espanhol) com strings booleanas por bloco+evento+horizonte+país, filtros (idioma, tipo de publicação, período), número de resultados e quantos foram triados, base consultada, cotas mínimas por bloco (total 200+ estudos únicos), deduplicação por DOI normalizado ou título+autor+ano, e bola de neve nos 10-20 estudos centrais."
+  },
+  "A10": {
+   "nota": 10.0,
+   "defeito": "nenhum relevante; integridade das fontes e clareza de execução têm regras de honestidade e integridade (só incluir estudos localizados com DOI/URL verificáveis, nunca inventar resultados), verificação bibliográfica de DOI/URL correspondente ao título, prerregistro do protocolo, execução em lotes planejados de 20-30 estudos com cabeçalho e ordem de colunas idênticos, identificação por id_lote no formato L<número>-<sequência>, saída consolidada com totais por bloco, horizonte, nível de leitura e grau de evidência, e anotação de desvios em relação ao protocolo."
+  }
+ }
+}
