@@ -60,7 +60,7 @@ def estrategia_regras(st, vig, S, notas, H):
     if zeros:
         txt += 'Deram zero: ' + '; '.join(f"{k} (zero em {z} de 10 áreas, média {f(m)})" for k, z, m in zeros) + '. '
     txt += ('Os avaliadores com menor média são ' + '; '.join(f"{k} ({f(m)})" for m, k, _ in baixos[:5]) + '. '
-            'As notas baixas válidas nunca são descartadas e nenhum avaliador é escolhido por dar nota alta, então a mínima de 9,5 só será atingida se esses avaliadores mudarem de opinião diante de um texto melhor. '
+            'Desde 27/12/2026 vale a regra de saneamento decidida pelo usuário: avaliadores que não são de fronteira e deram 0 ou nota até 5 em qualquer área da versão vigente ficam fora do painel; avaliadores de fronteira nunca são cortados. Entre os que ficaram, a mínima de 9,5 só será atingida se os mais severos mudarem de opinião diante de um texto melhor. '
             'Vale ler os defeitos que eles apontam e verificar se são procedentes e corrigíveis no texto; se forem apenas rigor idiossincrático de modelos pequenos, a meta de mínima pode ser inalcançável e isso deve ser dito com clareza.')
     L.append(txt)
     # estagnacao
@@ -188,7 +188,20 @@ def main():
     promos = [h for h in H if h.get('promovida')]
     L.append('')
     L.append('Versões promovidas: ' + ('; '.join(f"{h['promovida']} (ciclo {h['ciclo']}, ganho pareado {sinal(h.get('comparacao', {}).get('ganho_pareado'), 3)})" for h in promos) if promos else 'nenhuma além da v2') + '\n')
+    cortes = C.cortes_painel(st)
+    brutas = C.notas_brutas_da_versao(st, vig)
+    L.append('## Saneamento do painel\n')
+    L.append('Regra em vigor desde 27/12/2026, por decisão do usuário: sai do painel o avaliador que não é de fronteira e deu 0 ou nota até 5 em qualquer área da versão vigente. Avaliadores de fronteira nunca são cortados. A regra vale para as estatísticas e para os votos das comparações pareadas, e é recalculada quando entram notas novas. Lista em avaliadores_excluidos.json.\n')
+    L.append(f"- Modelos no pool: {len(C.LABELS)}; capazes de ler o prompt inteiro: {len(C.CAPAZES)}")
+    L.append(f"- Avaliadores válidos antes do saneamento: {len(brutas)}; excluídos pela regra: {len(cortes)}; avaliadores válidos no painel saneado: {len(notas)}\n")
+    if cortes:
+        L.append('| Avaliador excluído | menor nota | média | áreas com nota até 5 |')
+        L.append('|---|---|---|---|')
+        for k, c in sorted(cortes.items()):
+            L.append(f"| {k} | {f(c['menor_nota'])} | {f(c['media'])} | {', '.join(f'{a} ({f(v)})' for a, v in c['areas_ate_5'].items())} |")
+        L.append('')
     L.append('## Avaliadores que deram zero\n')
+
     if zeros:
         for k, z, m in zeros:
             L.append(f"- {k}: zero em {z} de 10 áreas (média {f(m)})")

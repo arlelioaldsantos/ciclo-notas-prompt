@@ -252,8 +252,14 @@ def chamar(lab, prompt, max_tokens=12000, tentativas=3, espera_cota=False, limit
         time.sleep(15)
     return None, err[:200]
 
-# ---------------- defeitos ----------------
-def notas_da_versao(st, versao):
+# ---------------- saneamento do painel (decisao do usuario em 27/12/2026) ----------------
+CORTE_NOTA = 5.0
+CORTE_ATIVO = True
+
+def eh_fronteira(lab):
+    return CA.is_frontier(lab.split(':', 1)[1])
+
+def notas_brutas_da_versao(st, versao):
     """Notas validas da versao: avaliacao completa se existir; senao a avaliacao pareada da comparacao que a promoveu."""
     rd = st['avaliacoes_completas'].get(versao)
     out = {}
@@ -267,6 +273,37 @@ def notas_da_versao(st, versao):
                 for f in glob.glob(str(ROOT / h['dir'] / 'aval' / 'cand' / '*.json')):
                     s = jload(f, {}) or {}
                     if s.get('valido') and s['label'] not in out and not incapaz(s['label']): out[s['label']] = s['notas']
+    return out
+
+def cortes_painel(st, versao=None):
+    """Regra persistente: avaliador que NAO e de fronteira e deu 0 ou nota <= 5 em qualquer area da versao vigente
+    sai do painel (estatisticas e votos pareados). Avaliadores de fronteira nunca sao cortados.
+    Recalculada a partir das notas gravadas da versao vigente, entao vale tambem para avaliadores novos."""
+    versao = versao or st['vigente']
+    out = {}
+    if not CORTE_ATIVO: return out
+    for k, v in notas_brutas_da_versao(st, versao).items():
+        if eh_fronteira(k): continue
+        baixas = {a: v[a]['nota'] for a in A if v[a]['nota'] <= CORTE_NOTA}
+        if baixas:
+            out[k] = {'areas_ate_5': baixas, 'menor_nota': min(baixas.values()), 'media': round(statistics.mean(v[a]['nota'] for a in A), 2)}
+    return out
+
+def gravar_cortes(st):
+    try:
+        c = cortes_painel(st)
+        jsave(ROOT / 'avaliadores_excluidos.json', {'regra': 'Exclui do painel avaliadores que nao sao de fronteira e deram 0 ou nota <= 5 em qualquer area da versao vigente. Avaliadores de fronteira nunca sao excluidos. Decisao do usuario em 27/12/2026.',
+              'versao_referencia': st['vigente'], 'atualizado': now_s(), 'total_excluidos': len(c), 'excluidos': dict(sorted(c.items()))})
+    except Exception as e:
+        log(f'erro ao gravar avaliadores_excluidos.json: {e}')
+
+# ---------------- defeitos ----------------
+def notas_da_versao(st, versao):
+    """Notas validas da versao, sem os avaliadores cortados pela regra de saneamento (ver cortes_painel)."""
+    out = notas_brutas_da_versao(st, versao)
+    if CORTE_ATIVO:
+        cortados = cortes_painel(st, st.get('vigente') or versao)
+        out = {k: v for k, v in out.items() if k not in cortados}
     return out
 
 def juntar_defeitos(st):
@@ -547,9 +584,20 @@ def painel(st):
     """Avaliadores fixos: capazes, com avaliacao valida da v2 na rodada de fundo (logo ela nao os chama mais).
     Ordem deterministica por hash do nome, sem olhar notas."""
     ok = []
+    try:
+        cortados = set(cortes_painel(st))
+    except Exception:
+        cortados = set()
     for lab in CAPAZES:
+        if lab in cortados: continue
         s = jload(AVAL / 'rodada1_v2' / 'modelos' / (safe(lab) + '.json'), {}) or {}
         if s.get('valido'): ok.append(lab)
+    # avaliadores novos (pool ampliado) com nota valida da versao vigente tambem entram no painel
+    try:
+        for lab in notas_da_versao(st, st['vigente']):
+            if lab not in ok and lab in CAPAZES and lab not in cortados: ok.append(lab)
+    except Exception:
+        pass
     ok.sort(key=lambda l: hashlib.md5(l.encode()).hexdigest())
     # diversidade: no maximo 4 por provedor
     cnt = {}; sel = []
@@ -660,8 +708,21 @@ def resultado_comparacao(cdir):
             extrai_valida(s)
             if s.get('valido'): D[lab] = s['notas']
             else: inval[nome][lab] = s.get('falha_conteudo')
+    cortados_cmp = []
+    if CORTE_ATIVO:
+        try:
+            base_corte = set(cortes_painel(estado()))
+        except Exception:
+            base_corte = set()
+        for lab in pan:
+            if eh_fronteira(lab): continue
+            if lab in base_corte or (lab in V and min(V[lab][a]['nota'] for a in A) <= CORTE_NOTA):
+                cortados_cmp.append(lab)
+        for lab in cortados_cmp:
+            C.pop(lab, None); V.pop(lab, None)
     pares = sorted(set(C) & set(V))
     r = {'painel': len(pan), 'validos_cand': len(C), 'validos_vig': len(V), 'pares': len(pares),
+         'cortados_saneamento': sorted(cortados_cmp),
          'invalidos_cand': inval['cand'], 'invalidos_vig': inval['vig']}
     if pares:
         d = [pm(C[k]) - pm(V[k]) for k in pares]
@@ -783,6 +844,7 @@ def participantes(st, versao):
     return parts, aus
 
 def escrever_relatorio(st, final=False):
+    gravar_cortes(st)
     vig = st['vigente']
     S = stats_versao(st, vig)
     L = []

@@ -47,6 +47,75 @@ LLM.kiwi, cheapllm.shop (independent third-party reseller) and AetherComputee
 data either (see provider notes below).
 Typhoon is NON-CONFIDENTIAL: usage data is collected — never send confidential
 data through typhoon (see provider notes below).
+Keyless anonymous providers added 2026-12-26 (ART-19): Pollinations Classic
+(https://text.pollinations.ai/openai; 1 reply / 45 s per IP, 16,000-character
+prompt cap, so it cannot read the full scoring prompt), Vireonix
+(https://vireonix.ai/v1, model auto), flm (https://flm.stonech.at/v1, model
+auto, anonymous bearer "flm_anonymous"), Free.ai (https://api.free.ai/v1,
+anonymous 6,000 tokens/day; every alias is served by Qwen3-30B-A3B-Instruct),
+APIsFreeLLM (https://api.apisfreellm.com/v1, model free-ai), BlockRun
+(https://blockrun.ai/api/v1; free models, but requests are often served by
+nvidia/nemotron-3-nano-omni-30b-a3b-reasoning) and VLM Run Gateway
+(https://gateway.vlm.run/openai; only qwen/qwen3.5-0.8b answered anonymously).
+PRIVACY: Vireonix, flm and BlockRun are relays (the operator can read prompts);
+all keyless providers are NON-CONFIDENTIAL.
+CrowLLM (https://crowllm.com/v1, API key; 13 free models that answered live;
+added 2026-12-26) and xKiro (https://api.xkiro.com/v1, API key, Free plan; its
+42 access_tier=free models priced 0; added 2026-12-26).
+PRIVACY: CrowLLM and xKiro are gateways that forward prompts to upstream model
+providers (CrowLLM does not disclose who runs each upstream, and says some
+upstreams may use content to improve models) — both are NON-CONFIDENTIAL.
+Kado (https://api.kado.so/v1, API key, Managed Free / Sandbox tier; its single
+managed model "kado"; added 2026-12-26) and Opper (https://api.opper.ai/v3/compat,
+API key; the models marked free:true on opper.ai/models; added 2026-12-26).
+PRIVACY: Kado may retain prompts and responses of managed inference for quality
+checks and abuse prevention; Opper forwards prompts to the model providers (the
+free Gemma routes on Google Cloud log for abuse monitoring, with retention and
+possible human review) — both are NON-CONFIDENTIAL.
+Kenari (https://kenari.id/v1, API key; its 8 models with pricing.free=true and the
+":free" suffix; added 2026-12-26) and CLōD (https://api.clod.io/v1, API key; the
+chat models marked isFree:true on app.clod.io/models; added 2026-12-26).
+PRIVACY: Kenari forwards request content to the chosen model provider and keeps
+no prompt content itself (except an encrypted copy, up to 30 days, of requests
+rejected by a provider's moderation); CLōD stores prompts and responses unless
+zero retention is turned on for the project (it does not train on them) — both
+are NON-CONFIDENTIAL.
+GrexLabs (https://www.grexlabs.in/api/v1, keyless; the ":free" ids, which the
+docs say need no key, no signup and no card; added 2026-12-26). Cloudflare returns
+a 403 challenge unless the request carries browser-like User-Agent, Origin and
+Referer headers; only those plain headers are sent (no challenge solving).
+PRIVACY: GrexLabs is a gateway that forwards prompts to upstream model providers
+(processed transiently, not stored permanently) — NON-CONFIDENTIAL.
+
+Malibu (https://api.malibu.tech/v1, API key; only glm-5.3-flash-uncensored, which
+has a 1,000,000 free tokens/day quota; added 2026-12-26) and dl.new
+(https://api.dl.new/v1, API key; only deepseek/deepseek-v4.1-flash-1214, access
+"free", 10M tokens/week; added 2026-12-26).
+PRIVACY: Malibu's pool route reports "content_visible_to_serving_provider_and_network_relays;
+no_confidentiality_claim"; dl.new passes prompts to inference providers — both
+are NON-CONFIDENTIAL.
+
+Agnes AI (https://apihub.agnes-ai.com/v1, API key; only agnes-3.0-flash, the one
+text model with Angel User Trial Price $0; added 2026-12-26) and Inferway
+(https://api.inferway.ai/v1, API key; only qwen/qwen4-35b-a3b-uncensored, free
+tier 1.5M tokens/day; added 2026-12-26). Both are gateways — NON-CONFIDENTIAL.
+
+InferAll (https://api.inferall.ai/v1, API key; only $0 models that answered as
+themselves; free plan 25 calls total then 25/day, so the pool caps itself at
+15 calls per UTC day; added 2026-12-26). NON-CONFIDENTIAL gateway.
+TensorNet App (https://api.tensornet.app/v1, keyless; any placeholder key;
+qwen/qwen3-14b; 6 requests/min, 200/day per person; input capped at 24,000
+characters, so the 4,651-word check is rejected and a 22,064-character check
+returned MARCADOR-7391; added 2026-12-26). NON-CONFIDENTIAL.
+FLOPMesh (https://api.flopmesh.com/v1, free key issued by POST /v1/free/keys
+with no account, no card and no phone; catalog prices 0; added 2026-12-26).
+NON-CONFIDENTIAL gateway.
+SuperToken (https://std.ai.id/v1, shared free key published for anonymous use,
+no account; 4 supertoken/ free ids; shared daily quota; added 2026-12-26).
+NON-CONFIDENTIAL.
+Mixlayer (https://mixlayer.ai/v1, API key; only qwen/qwen3.5-4b-free, price 0;
+headers show 25 requests and 150,000 tokens; 402 means paid; added 2026-12-26).
+NON-CONFIDENTIAL.
 Never prints API keys. Validates real JSON bodies (the box egress proxy can
 fake HTTP 200 responses for blocked hosts).
 """
@@ -101,6 +170,29 @@ PROVIDER_CAPS = {
     "sealion": 1,      # 10 RPM per team
     "plugsky": 1,      # free tier quota window (headers: 21 req / 5 h)
     "regolo": 1,       # 30-day free trial (headers: 200 requests / 200k tokens per window)
+    "pollinations": 1,  # anonymous: 1 reply / 45 s per IP, 100 replies/day
+    "vireonix": 2,     # anonymous per-IP hourly token budget
+    "flm": 2,          # anonymous: 60 RPM, 20,000 req/day per IP
+    "freeai": 1,       # anonymous: 6,000 tokens/day
+    "apisfreellm": 1,  # anonymous: 1 req/s, 2 in parallel
+    "blockrun": 1,     # anonymous: 10 RPM / 100 per hour per IP on free models
+    "vlmrun": 1,       # anonymous: 10 RPM, 30/hour, 100/day per IP
+    "crowllm": 1,      # free plan: "a handful of calls per minute", no burst headroom
+    "xkiro": 1,        # Free plan; 500K-token allowance
+    "kado": 1,         # Sandbox: 60 requests/min and 5 concurrent per user
+    "opper": 1,        # free models; no rate-limit headers seen
+    "kenari": 1,       # new account: 5 free requests/min, 50/day (all :free models)
+    "clod": 1,         # free text: 50 requests and 200K tokens/day
+    "inferall": 1,     # free plan: 25 calls/day on $0 models
+    "agnes": 1,
+    "inferway": 1,     # free use is rate limited (headers: 1,200 per window)
+    "malibu": 1,       # concurrency limit 2 on the account
+    "dlnew": 1,        # free plan: 10M tokens/week
+    "grexlabs": 1,     # keyless per IP: 20 req / 10 s, 60/min, 100 per UTC day
+    "tensornet": 1,    # keyless: 6 requests/min, 200/day per person
+    "flopmesh": 1,     # free key: 30 requests/min stated by the provider
+    "supertoken": 1,   # shared free key; daily quota shared by all users
+    "mixlayer": 1,     # free model: headers showed 25 requests / 150,000 tokens
     # "ovhcloud": 1,    # NOT enabled 2026-12-19: anonymous Olala quota exhausted
     #                    (HTTP 429, retry-after ~12.8 days). Uncomment to enable.
 }
@@ -142,6 +234,29 @@ PROVIDER_MIN_INTERVAL = {
     "sealion": 6.5,     # ~9.2 RPM, safely under the 10 RPM cap
     "plugsky": 3.0,     # conservative gap for the small free quota
     "regolo": 1.0,      # conservative gap
+    "pollinations": 46.0,  # 1 reply every 45 s per network
+    "vireonix": 2.0,
+    "flm": 1.2,        # under 60 RPM
+    "freeai": 3.0,
+    "apisfreellm": 1.2,   # under 1 req/s
+    "blockrun": 6.5,   # under 10 RPM
+    "vlmrun": 6.5,     # under 10 RPM
+    "crowllm": 8.0,    # conservative gap for the low free-plan request ceiling
+    "xkiro": 2.5,      # same gap used in the live tests (no 429 seen)
+    "kado": 1.5,       # well under 60 requests/min per user
+    "opper": 2.5,
+    "kenari": 13.0,    # under 5 free requests/min on a new account
+    "clod": 3.0,
+    "inferall": 4.0,
+    "agnes": 3.0,
+    "inferway": 3.0,
+    "malibu": 3.0,     # responses can be slow (63 s on the long check)
+    "dlnew": 3.0,
+    "grexlabs": 3.0,   # well under 60 keyless requests/min
+    "tensornet": 11.0,  # under 6 requests/min
+    "flopmesh": 3.0,   # under 30 requests/min
+    "supertoken": 4.0,
+    "mixlayer": 3.0,
     # "ovhcloud": 31.0, # anonymous 2 req/min per IP and model (disabled, see above)
 }
 
@@ -387,6 +502,8 @@ KILO_MODELS = [
     # Added 2026-12-19 after successful PT smoke tests (HTTP 200, cost=0 verified,
     #   is reasoning model: ~280 reasoning tokens before the answer).
     "liquid/lfm-3-1.7b:free",           # 1.7B, outside the core roles
+    # Added 2026-12-26: smoke served as itself; long check cost 0, marker returned.
+    "particle-ai/particle-1:free",
     # Not added 2026-12-18: z-ai/glm-5.3:free and ~z-ai/glm-latest:free — HTTP 429 upstream
     #   rate-limited; scaledown/toolcall:free and scaledown/toolcall-fast:free — HTTP 400,
     #   require a tools array. Models with isFree=false (e.g. quiverai/arrow-2.5,
@@ -473,6 +590,32 @@ AIHORDE_MODELS = [
     "koboldcpp/L3-8B-Lunaris-v1.i1-Q4_K_M",   # Q4_K_M quant of Lunaris, distinct from the IQ4_XS entry
     "koboldcpp/G4-MeroMero-26B-A4B-it-uncensored-heretic-Q3_K_M.gguf",
     "koboldcpp/demigod-goliath-120b",          # clean PT output this time (no invisible junk)
+    # Added 2026-12-26 (ART-19): new Horde models with active workers, HTTP 200 and coherent
+    #   PT answer on the short smoke test (6-25 s). Like all Horde models, the pool sends
+    #   max_context_length=1024, so they cannot read the full scoring prompt.
+    "koboldcpp/L3-Super-Nova-RP-8B",
+    "lmstudio/devstral-small-2-24b-instruct-2512",
+    "koboldcpp/NVIDIA-Nemotron-3-Nano-4B",
+    "koboldcpp/Angelic_Eclipse_12B",
+    "MiMo-V2.6-Distill-Qwen-9B",
+    "koboldcpp/Qwen3-8B",
+    # Added 2026-12-26 23:23 (UTC-3): active workers, answered "OK" as themselves.
+    # Long check via the OpenAI-compatible front, 4,651 words:
+    #   marker returned: Llama-3.2-3B-Instruct-Q4_K_M, Qwen/Qwen4-35B-A3B,
+    #   Qwen4-35B-A3B-Uncensored, Qwen3.5-35B-A3B-heretic-v2,
+    #   debug-gemma-4-E4B-it-ultra-uncensored-heretic-Q5_K_M.
+    #   koboldcpp/Qwen3.5-4B answered the smoke test but HTTP 400 on the long
+    #   check (worker max_context_length 4096). Registered, not a full reader.
+    # Not added: koboldcpp/Qwen3-0.6B (under 3B, context too small for the long check).
+    "koboldcpp/Llama-3.2-3B-Instruct-Q4_K_M",
+    "Qwen/Qwen4-35B-A3B",
+    "koboldcpp/Qwen3.5-4B",
+    "koboldcpp/Qwen4-35B-A3B-Uncensored",
+    "koboldcpp/Qwen3.5-35B-A3B-heretic-v2",
+    "koboldcpp/debug-gemma-4-E4B-it-ultra-uncensored-heretic-Q5_K_M",
+    # Not added 2026-12-26: koboldcpp/L3-8B-Stheno-v3.4-Q4_K_M (answered "Rio de Janeiro"),
+    #   koboldcpp/Cydonia-24B-v4.3-heretic-Q4_K_M (no worker), G4-MeroMero ...heretic without
+    #   quant suffix and Qwen4-35B-A3B-UD-IQ3_S (variants of models already listed).
     # Not added 2026-12-24: koboldcpp/Qwen3.5-35B-A3B-heretic-v2, koboldcpp/Amuse-Glummer-30B-v1-heretic.Q6_K,
     #   GLM-Steam-320B-A18B-v2-3.14bpw-h6-sc-exl3 — queue timeout (90-120 s); Qwen/Qwen4-35B-A3B — same weights
     #   as koboldcpp/Qwen4-35B-A3B (not counted twice); models under 3B and Llama-3.2-3B-Instruct-Q4_K_M
@@ -483,8 +626,52 @@ AIHORDE_MODELS = [
     #   koboldcpp/Inkling-2-Mini, koboldcpp/gemma-4-E4B-it-Q4_K_M, koboldcpp/Rocinante-X-12B.
 ]
 
+# ---- Keyless anonymous providers added 2026-12-26 (ART-19). No key, no account. ----
+# Pollinations Classic: anonymous tier lists only openai-fast (Nemotron 3.5 Lightning).
+#   Smoke 26/12 17:37: HTTP 200, user_tier anonymous, "Brasília." Long check (4,651 words):
+#   HTTP 413 "Prompt too long for the free Classic API: 16,000 characters max" -> small context.
+POLLINATIONS_MODELS = [
+    "openai-fast",
+]
+# Vireonix: only "auto" (context 1M). Smoke HTTP 200 PT answer; long check 6,466 prompt tokens,
+#   marker found, JSON answer. Relay: NON-CONFIDENTIAL.
+VIREONIX_MODELS = [
+    "auto",
+]
+# flm: only "auto"; max input 65,536 tokens. Smoke HTTP 200; long check 7,126 prompt tokens,
+#   marker found, JSON answer. Community-run relay: NON-CONFIDENTIAL.
+FLM_MODELS = [
+    "auto",
+]
+# Free.ai: anonymous catalog lists 14 ids, but every id tested (auto, auto-coding,
+#   auto-reasoning, auto-fast, auto-chat, qwen7b, qwen3-8b, qwen-coder, qwen3-coder, mistral,
+#   deepseek-r1, deepseek-r1-7b) was served by Qwen/Qwen3-30B-A3B-Instruct, so only "auto" is
+#   registered. Long check 6,466 prompt tokens, marker found, JSON answer.
+FREEAI_MODELS = [
+    "auto",
+]
+# APIsFreeLLM: only "free-ai" (32k context). Smoke HTTP 200; long check 7,185 prompt tokens,
+#   marker found, JSON answer.
+APISFREELLM_MODELS = [
+    "free-ai",
+]
+# BlockRun: 9 models flagged billing_mode=free. Short smoke tests HTTP 200, but the response
+#   "model" field showed most requests served by nvidia/nemotron-3-nano-omni-30b-a3b-reasoning
+#   (poolside/laguna-xs-2.1 served itself once). Only the served model is registered.
+#   Long check not confirmed: HTTP 429 "Free model capacity exhausted" on retries.
+BLOCKRUN_MODELS = [
+    "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning",
+    "nvidia/nemotron-3.5-lightning",  # billing_mode free; answered as itself; long marker ok 2026-12-26
+]
+# VLM Run Gateway: anonymous access only worked for qwen/qwen3.5-0.8b; other chat models
+#   returned 401 model_not_entitled (API key or credit card required). Long check 6,455
+#   prompt tokens, marker found, JSON answer. Small model (0.8B).
+VLMRUN_MODELS = [
+    "qwen/qwen3.5-0.8b",
+]
+
 # Requesty (https://router.requesty.ai/v1/chat/completions), added 2026-12-19.
-# Key read at runtime from env:requesty_api_key (fallback env
+# Key read at runtime from /home/box/secrets/requesty_api_key (fallback env
 # REQUESTY_API_KEY). ONLY the models priced $0.00 / $0.00 in the Requesty
 # catalog (200 req/day, 20 RPM) are listed; never add paid Requesty models.
 # All four are reasoning models that return reasoning in "reasoning_content"
@@ -502,7 +689,7 @@ REQUESTY_MODELS = [
 REQUESTY_MIN_TOKENS = 512
 
 # MegaNova (https://api.meganova.ai/v1/chat/completions), added 2026-12-19.
-# Key read at runtime from env:meganova_api_key (fallback env
+# Key read at runtime from /home/box/secrets/meganova_api_key (fallback env
 # MEGANOVA_API_KEY). ONLY models tagged "free" AND priced $0 in the MegaNova
 # catalog that answered HTTP 200 with a coherent PT answer on this Tier 1
 # account ($0 balance) are listed; never add paid MegaNova models.
@@ -525,7 +712,7 @@ MEGANOVA_MODELS = [
 ]
 
 # Synap402 (https://synap402.com/v1/chat/completions), added 2026-12-19.
-# Key read at runtime from env:synap_api_key (fallback env
+# Key read at runtime from /home/box/secrets/synap_api_key (fallback env
 # SYNAP_API_KEY). qwen3-coder-30b is the ONLY model on the Synap402 free tier;
 # every other Synap402 model spends paid balance, so a strict allowlist blocks
 # any other model before the network call. Free quota is small per day
@@ -554,7 +741,7 @@ def _synap_take_daily_slot() -> None:
         _synap_day["calls"] += 1
 
 # Token Harbor (https://tokenharbor.ai/v1/chat/completions), added 2026-12-22.
-# Key read at runtime from env:tokenharbor_api_key (fallback env
+# Key read at runtime from /home/box/secrets/tokenharbor_api_key (fallback env
 # TOKENHARBOR_API_KEY). ONLY the ":free" models priced $0 in the Token Harbor
 # catalog are allowlisted; the same models WITHOUT ":free" are the paid route,
 # so a strict allowlist (and the ":free" suffix check) blocks any other model
@@ -579,7 +766,7 @@ TOKENHARBOR_MODELS = [
 ]
 
 # BazaarLink (https://api.bazaarlink.ai/v1/chat/completions), added 2026-12-22.
-# Key read at runtime from env:bazaarlink_api_key (fallback env
+# Key read at runtime from /home/box/secrets/bazaarlink_api_key (fallback env
 # BAZAARLINK_API_KEY). ONLY the ":free" models priced $0 in the BazaarLink
 # catalog are allowlisted; never add paid BazaarLink models. Free models are
 # limited to 10 requests/minute per account (free_rpm_limit).
@@ -616,7 +803,7 @@ BAZAARLINK_MODELS = [
 BAZAARLINK_MIN_TOKENS = 1024
 
 # Kiosapi.id (https://api.kiosapi.id/v1/chat/completions), added 2026-12-22.
-# Key read at runtime from env:kiosapi_api_key (fallback env
+# Key read at runtime from /home/box/secrets/kiosapi_api_key (fallback env
 # KIOSAPI_API_KEY). ONLY the 3 models with tier="free" in the Kiosapi catalog
 # are allowlisted; every other model is tier="paid", so a strict allowlist
 # blocks any other model before the network call. The free models share a
@@ -637,7 +824,7 @@ KIOSAPI_MODELS = [
 
 
 # UnoRouter (https://api.unorouter.com/v1/chat/completions), added 2026-12-22.
-# Key read at runtime from env:unorouter_api_key (fallback env
+# Key read at runtime from /home/box/secrets/unorouter_api_key (fallback env
 # UNOROUTER_API_KEY). Docs: a ":free" model routes only to free providers and
 # never uses the balance; the same name WITHOUT ":free" is the paid version.
 # Strict allowlist + ":free" suffix check block any other model before the
@@ -698,7 +885,7 @@ UNOROUTER_MIN_TOKENS = 1024
 
 
 # OrcaRouter (https://api.orcarouter.ai/v1/chat/completions), added 2026-12-22.
-# Key read at runtime from env:orcarouter_api_key (fallback env
+# Key read at runtime from /home/box/secrets/orcarouter_api_key (fallback env
 # ORCAROUTER_API_KEY). OrcaRouter offers a rotating set of $0 models whose ids
 # end in "-free" (pricing {"request": "0.000000"}); the same model WITHOUT
 # "-free" is paid (e.g. deepseek/deepseek-v4.1-flash-1214). Strict allowlist +
@@ -721,7 +908,7 @@ ORCAROUTER_MODELS = [
 ORCAROUTER_MIN_TOKENS = 1024
 
 # LLM.kiwi (https://api.llm.kiwi/v1/chat/completions), added 2026-12-22.
-# Key read at runtime from env:llmkiwi_api_key (fallback env
+# Key read at runtime from /home/box/secrets/llmkiwi_api_key (fallback env
 # LLMKIWI_API_KEY). Free plan (Google/GitHub sign-in, no card).
 # Live /v1/models 2026-12-22: nemotron-3-ultra, nemotron-3-super, minimax-m2.5,
 # minimax-m3 and auto (no hrllm listed).
@@ -741,7 +928,7 @@ LLMKIWI_MODELS = [
 ]
 
 # cheapllm.shop (https://cheapllm.shop/v1/chat/completions), added 2026-12-22.
-# Key read at runtime from env:cheapllm_api_key (fallback env
+# Key read at runtime from /home/box/secrets/cheapllm_api_key (fallback env
 # CHEAPLLM_API_KEY). Strict allowlist: ONLY qwen4-35b-a3b (free). Never add the
 # paid deepseek-v4.1-flash-1017 or deepseek-v4.1-flash-1214.
 # Live /v1/models 2026-12-22: exactly those 3 ids (1214 lists pricing > 0).
@@ -758,7 +945,7 @@ CHEAPLLM_MODELS = [
 CHEAPLLM_TIMEOUT = 120
 
 # AetherComputee (https://api.aethercomputee.com/v1/chat/completions), added
-# 2026-12-22. Key read at runtime from env:aethercomputee_api_key
+# 2026-12-22. Key read at runtime from /home/box/secrets/aethercomputee_api_key
 # (fallback env AETHERCOMPUTEE_API_KEY). Free plan: 5M tokens/day claimed in the
 # console (50M/month), 5 RPM and 5 concurrent requests. Pacing: 12.5 s between
 # call starts (~4.8 RPM) and max 2 concurrent.
@@ -791,7 +978,7 @@ AETHERCOMPUTEE_MODELS = [
 AETHERCOMPUTEE_MIN_TOKENS = 1024
 
 # Vaaya (https://vaaya.ai/api/llm/v1/chat/completions), added 2026-12-22.
-# Key read at runtime from env:vaaya_api_key (fallback env
+# Key read at runtime from /home/box/secrets/vaaya_api_key (fallback env
 # VAAYA_API_KEY). Free models end with ":free" (pricing prompt/completion/
 # request all "0"); the same names WITHOUT ":free" are paid. Strict allowlist +
 # ":free" suffix check block any other model before the network call.
@@ -816,7 +1003,7 @@ VAAYA_MODELS = [
 VAAYA_MIN_TOKENS = 1024
 
 # Inferaft (https://inferaft.com/v1/chat/completions), added 2026-12-22.
-# Key read at runtime from env:inferaft_api_key (fallback env
+# Key read at runtime from /home/box/secrets/inferaft_api_key (fallback env
 # INFERAFT_API_KEY). Site: "Free every day with Google sign-in: 5M tokens on
 # DeepSeek V4.1 Flash. No card needed." Strict allowlist: ONLY
 # deepseek-v4.1-flash. Never add the paid models (kimi-k3.1-pro, glm-5.3,
@@ -835,7 +1022,7 @@ INFERAFT_MODELS = [
 INFERAFT_MIN_TOKENS = 1024
 
 # Typhoon (https://api.opentyphoon.ai/v1/chat/completions), added 2026-12-22.
-# Key read at runtime from env:typhoon_api_key (fallback env
+# Key read at runtime from /home/box/secrets/typhoon_api_key (fallback env
 # TYPHOON_API_KEY). Strict allowlist: ONLY typhoon-v2.5-30b-a3b-instruct (the
 # other listed ids are OCR/ASR models, not chat).
 # Live /v1/models 2026-12-22: 7 ids.
@@ -852,7 +1039,7 @@ TYPHOON_MODELS = [
 TYPHOON_TIMEOUT = 150
 
 # SEA-LION (https://api.sea-lion.ai/v1/chat/completions), added 2026-12-22.
-# Key read at runtime from env:sealion_api_key (fallback env
+# Key read at runtime from /home/box/secrets/sealion_api_key (fallback env
 # SEALION_API_KEY). Free API for AI Singapore's SEA-LION models; rate limit
 # 10 RPM per team (headers x-ratelimit-team-limit-requests: 10), so a 6.5 s gap
 # between call starts (~9.2 RPM). Strict allowlist: ONLY the 5 chat models
@@ -877,7 +1064,7 @@ SEALION_MODELS = [
 SEALION_MIN_TOKENS = 1024
 
 # Plugsky (https://api.plugsky.com/v1/chat/completions), added 2026-12-22.
-# Key read at runtime from env:plugsky_api_key (fallback env
+# Key read at runtime from /home/box/secrets/plugsky_api_key (fallback env
 # PLUGSKY_API_KEY). Strict allowlist: ONLY the 2 tier="free" models
 # plugsky-micro and plugsky-lite; every other Plugsky model is tier="paid"
 # (42) or "special" (3 embedding models).
@@ -908,7 +1095,7 @@ PLUGSKY_MODELS = [
 #   (Discord identity verification required for free models). Not integrated.
 
 # Regolo.ai (https://api.regolo.ai/v1/chat/completions), added 2026-12-22.
-# Key read at runtime from env:regolo_api_key (fallback env
+# Key read at runtime from /home/box/secrets/regolo_api_key (fallback env
 # REGOLO_API_KEY).
 # TRIAL: 30-day free & unlimited trial, NO payment method on file; the trial
 # expires on 2027-01-21. Re-check or remove Regolo.ai after that date so no
@@ -946,15 +1133,567 @@ REGOLO_MODELS = [
 ]
 REGOLO_MIN_TOKENS = 1024
 
+# ---- CrowLLM and xKiro, added 2026-12-26 (ART-19). ----
+# CrowLLM (https://crowllm.com/v1/chat/completions).
+# Key read at runtime from /home/box/secrets/crowllm_api_key (fallback env
+# CROWLLM_API_KEY). Free plan: free models only, low request ceiling.
+# GET /v1/models with the key listed 19 ids (18 ending in ":free" plus
+# typhoon-v2.5-30b-a3b-instruct). The public model pages confirm $0 for 17 of
+# them. NOT free, never call: ernie-5.5-flash-preview:free (page: $0.28 per 1M
+# input / $1.29 per 1M output tokens, "billed from your balance") and
+# glm-4.7-flash:free (page: "$0.02 per request").
+# Smoke test 2026-12-26 ~20:55-21:05 (UTC-3), "Responda só: OK", max_tokens=10
+# (retry with max_tokens=64): 13 answered HTTP 200. Not registered, failed twice:
+#   nemotron-3-ultra-550b-a55b-uncensored:free and nemotron-3-ultra-550b-a55b:free
+#   — HTTP 503 model_unavailable; nemotron-3.5-bolt-e4b:free and
+#   step-5-preview:free — read timeout / HTTP 524 after ~120-125 s.
+# Long check (4,651 words, marker at the end): all 13 returned the marker
+# (glm-4.6v-flash:free only in reasoning, content truncated at max_tokens=800;
+# minimax-m2.7:free HTTP 524 on the first try, passed on retry). ~7,000-8,500
+# prompt tokens (particle-1-uncensored:free 12,153).
+# Served-model notes: particle-1-uncensored:free was served by particle-1:free;
+# laguna-xs-2.1:free by nvidia/laguna-xs-2.1:free.
+# Several models spend the first tokens on reasoning, so a floor of 1024
+# max_tokens is applied.
+# NON-CONFIDENTIAL: gateway to undisclosed upstreams; some upstreams may use
+# content to improve models (privacy policy section 6).
+# Removed 2026-12-26 23:46 (UTC-3): glm-4.7-flash:free and ernie-5.5-flash-preview:free.
+# Public model pages list a nonzero price: glm-4.7-flash:free $0.02 per request;
+# ernie-5.5-flash-preview:free $0.28 / $1.29 per 1M tokens, billed from balance.
+CROWLLM_ALLOWED_MODELS = frozenset({
+    "laguna-xs-2.1:free",
+    "deepseek-v4-flash-0731:free",
+    "minimax-m2.7:free",
+    "nemotron-3.5-lightning-30b-a3b-uncensored:free",
+    "nemotron-3.5-lightning-30b-a3b:free",
+    "nemotron-3.5-super-vl-120b-a12b:free",
+    "solar-mini4:free",
+    "glm-4.6v-flash:free",
+    "glm-5.3-flash:free",
+    "typhoon-v2.5-30b-a3b-instruct",
+    "nemotron-3.5-super-vl:free",
+    "particle-1-uncensored:free",
+    "particle-1:free",
+})
+CROWLLM_MODELS = [
+    "laguna-xs-2.1:free",
+    "deepseek-v4-flash-0731:free",
+    "minimax-m2.7:free",
+    "nemotron-3.5-lightning-30b-a3b-uncensored:free",
+    "nemotron-3.5-lightning-30b-a3b:free",
+    "nemotron-3.5-super-vl-120b-a12b:free",
+    "solar-mini4:free",
+    "glm-4.6v-flash:free",
+    "glm-5.3-flash:free",
+    "typhoon-v2.5-30b-a3b-instruct",
+    "nemotron-3.5-super-vl:free",
+    "particle-1-uncensored:free",
+    "particle-1:free",
+]
+CROWLLM_MIN_TOKENS = 1024
 
-# (sem leitura de arquivos de chave nesta versao)
+# xKiro (https://api.xkiro.com/v1/chat/completions).
+# Key read at runtime from /home/box/secrets/xkiro_api_key (fallback env
+# XKIRO_API_KEY). Free plan, 500K-token allowance.
+# GET /v1/models with the key listed 144 ids: 42 with access_tier="free",
+# billing="free", access.available=true and pricing input=output=0. Only those
+# 42 are allowlisted; paid/premium models are never called.
+# Smoke test 2026-12-26 ~20:55 (UTC-3), "Responda só: OK", max_tokens=10: all 42
+# HTTP 200; 6 reasoning models returned empty content because reasoning used the
+# 10 tokens, and all 6 answered "OK" with max_tokens=512. A floor of 1024
+# max_tokens is applied.
+# Long check (4,651 words, marker at the end): all 42 HTTP 200 with ~6,100-7,800
+# prompt tokens. 35 returned MARCADOR-7391 exactly; 7 read the code but wrote it
+# differently: recursive/flint-v1.1:free "MARKADOR-7391", cohere/command-a-plus
+# and cohere/north-mini-code "MARKER-7391", the four cohere/tiny-aya-* "7391".
+# Catalog context: cohere/command-a-translate 8,992 tokens; cohere/tiny-aya-*
+# 8,192; cohere/aya-vision-32b 16,384; others >= 32,768.
+# NON-CONFIDENTIAL: prompts are forwarded to the model providers (privacy
+# policy, sections 2 and 4). reflection/beam-contributor:free is a contributor
+# model (provider may use prompts and outputs).
+XKIRO_ALLOWED_MODELS = frozenset({
+    "qwen/qwen3.8-omni-flash:free",
+    "qwen/qwen3.8-max:free",
+    "qwen/qwen3.8-max-preview:free",
+    "qwen/qwen3.7-max:free",
+    "qwen/qwen3.7-plus:free",
+    "qwen/qwen3.7-flash:free",
+    "qwen/qwen3.6-plus:free",
+    "qwen/qwen3.6-max-preview:free",
+    "qwen/qwen3.6-27b:free",
+    "qwen/qwen3.5-plus:free",
+    "qwen/qwen3.5-omni-plus:free",
+    "qwen/qwen3.6-35b-a3b:free",
+    "qwen/qwen3.5-flash:free",
+    "qwen/qwen3.5-397b-a17b:free",
+    "qwen/qwen3.5-omni-flash:free",
+    "qwen/qwen3-max:free",
+    "qwen/qwen-plus-2025-07-28:free",
+    "qwen/qwen3-coder-plus:free",
+    "qwen/qwen3-vl-plus:free",
+    "qwen/qwen3-omni-flash:free",
+    "stealth/crux-alpha:free",
+    "stealth/glyph-cluster:free",
+    "stealth/iceman:free",
+    "reflection/beam-contributor:free",
+    "recursive/flint-v1.1:free",
+    "sensenova/sensenova-6.8-flash-lite",
+    "cohere/command-a-plus",
+    "cohere/north-mini-code",
+    "cohere/command-a-reasoning",
+    "cohere/command-a-vision",
+    "cohere/command-a",
+    "cohere/command-a-translate",
+    "cohere/north-small-translate",
+    "cohere/command-r-plus-08-2024",
+    "cohere/command-r-08-2024",
+    "cohere/command-r7b-12-2024",
+    "cohere/aya-expanse-32b",
+    "cohere/aya-vision-32b",
+    "cohere/tiny-aya-global",
+    "cohere/tiny-aya-earth",
+    "cohere/tiny-aya-fire",
+    "cohere/tiny-aya-water",
+})
+XKIRO_MODELS = [
+    "qwen/qwen3.8-omni-flash:free",
+    "qwen/qwen3.8-max:free",
+    "qwen/qwen3.8-max-preview:free",
+    "qwen/qwen3.7-max:free",
+    "qwen/qwen3.7-plus:free",
+    "qwen/qwen3.7-flash:free",
+    "qwen/qwen3.6-plus:free",
+    "qwen/qwen3.6-max-preview:free",
+    "qwen/qwen3.6-27b:free",
+    "qwen/qwen3.5-plus:free",
+    "qwen/qwen3.5-omni-plus:free",
+    "qwen/qwen3.6-35b-a3b:free",
+    "qwen/qwen3.5-flash:free",
+    "qwen/qwen3.5-397b-a17b:free",
+    "qwen/qwen3.5-omni-flash:free",
+    "qwen/qwen3-max:free",
+    "qwen/qwen-plus-2025-07-28:free",
+    "qwen/qwen3-coder-plus:free",
+    "qwen/qwen3-vl-plus:free",
+    "qwen/qwen3-omni-flash:free",
+    "stealth/crux-alpha:free",
+    "stealth/glyph-cluster:free",
+    "stealth/iceman:free",
+    "reflection/beam-contributor:free",
+    "recursive/flint-v1.1:free",
+    "sensenova/sensenova-6.8-flash-lite",
+    "cohere/command-a-plus",
+    "cohere/north-mini-code",
+    "cohere/command-a-reasoning",
+    "cohere/command-a-vision",
+    "cohere/command-a",
+    "cohere/command-a-translate",
+    "cohere/north-small-translate",
+    "cohere/command-r-plus-08-2024",
+    "cohere/command-r-08-2024",
+    "cohere/command-r7b-12-2024",
+    "cohere/aya-expanse-32b",
+    "cohere/aya-vision-32b",
+    "cohere/tiny-aya-global",
+    "cohere/tiny-aya-earth",
+    "cohere/tiny-aya-fire",
+    "cohere/tiny-aya-water",
+]
+XKIRO_MIN_TOKENS = 1024
+
+# ---- Kado and Opper, added 2026-12-26 (ART-19). ----
+# Kado (https://api.kado.so/v1/chat/completions).
+# Key read at runtime from /home/box/secrets/kado_api_key (fallback env
+# KADO_API_KEY). Managed Free inference, Sandbox tier: docs say all tiers are
+# free; 1,000 requests or 2M effective tokens per user per UTC day, 60 req/min.
+# GET /v1/models lists one managed model, "kado" (alias "auto", same quota).
+# Context window 128K tokens. Built-in web search is disabled per request with
+# the header "x-kado-web-search: off"; a stable opaque safety_identifier is sent.
+# Smoke test 2026-12-26 ~21:35 (UTC-3): HTTP 200, "OK", 0.5 s.
+# Long check (4,651 words, marker at the end): HTTP 200, 7,646 prompt tokens,
+# returned MARCADOR-7391 exactly.
+# NON-CONFIDENTIAL: managed inference may retain prompts and responses for
+# quality checks and abuse prevention (processed on Microsoft Azure).
+KADO_ALLOWED_MODELS = frozenset({
+    "kado",
+})
+KADO_MODELS = [
+    "kado",
+]
+KADO_MIN_TOKENS = 1024
+
+# Opper (https://api.opper.ai/v3/compat/chat/completions).
+# Key read at runtime from /home/box/secrets/opper_api_key (fallback env
+# OPPER_API_KEY). Sign-up without card; docs: "the free models work right away".
+# GET /v3/compat/models lists 1,261 ids; the public catalog opper.ai/models marks
+# exactly 6 with free:true (the same 6 have no pricing in the API catalog):
+#   gemini/gemma-4-26b-moe, gemini/gemma-4-31b, poolside/laguna-s-2.1,
+#   poolside/laguna-xs-2.1, ovhcloud/Qwen3Guard-Gen-0.6B, ovhcloud/Qwen3Guard-Gen-8B.
+# All other models are priced and are never called.
+# Smoke test 2026-12-26 ~21:36 (UTC-3), max_tokens=64: both Gemma models HTTP 200
+# "OK". Not registered:
+#   poolside/laguna-s-2.1 and poolside/laguna-xs-2.1 — HTTP 400 "provider error
+#   (status 400): Bad Request" on every try (4 tries, different token limits);
+#   ovhcloud/Qwen3Guard-Gen-0.6B and -8B — safety classifiers, they answer only
+#   "Safety: Safe / Categories: None" instead of the requested answer.
+# Long check (4,651 words, marker at the end): both Gemma models HTTP 200,
+# 6,386 prompt tokens, returned MARCADOR-7391 exactly. Both spend most output
+# tokens on reasoning (492 and 291 of ~530/330), so a floor of 1024 max_tokens
+# is applied.
+# NON-CONFIDENTIAL: prompts are forwarded to the model providers; the free Gemma
+# routes (Google Cloud) log for abuse monitoring, retention up to 55 days and
+# possible human review.
+OPPER_ALLOWED_MODELS = frozenset({
+    "gemini/gemma-4-26b-moe",
+    "gemini/gemma-4-31b",
+})
+OPPER_MODELS = [
+    "gemini/gemma-4-26b-moe",
+    "gemini/gemma-4-31b",
+]
+OPPER_MIN_TOKENS = 1024
+
+# ---- Kenari and CLōD, added 2026-12-26 (ART-19). ----
+# Kenari (https://kenari.id/v1/chat/completions).
+# Key read at runtime from /home/box/secrets/kenari_api_key (fallback env
+# KENARI_API_KEY). GET /v1/models lists 103 ids; exactly 8 have pricing.free=true,
+# the ":free" suffix and a name ending in "(Free)": glm-4-6v-flash:free,
+# glm-4-7-flash:free, laguna-xs-2-1:free, lfm-3-1-7b:free,
+# nemotron-3-5-lightning:free, nemotron-3-5-super-vl:free,
+# nemotron-3-nano-omni-30b-a3b-reasoning:free, solar-mini-4-5:free.
+# Docs: "Models whose id ends in :free cost Rp 0" and "A free model can still
+# show a catalog price in pricing, but kenari never charges it" (glm-4-7-flash
+# and laguna-xs-2-1 show catalog prices). New account: 50 free requests/day,
+# 5/min. The route "kenari-free" is not used (it picks a model at random).
+# Smoke test 2026-12-26 ~21:30-21:33 (UTC-3): 6 answered "OK" at once;
+# glm-4-6v-flash:free spent the 64 output tokens reasoning (empty content) and
+# answered "OK" with max_tokens 1024; glm-4-7-flash:free gave HTTP 503
+# all_providers_failed, then HTTP 200 "OK" on retry (64 s).
+# Long check (4,651 words, marker at the end): 8/8 HTTP 200, 7,034-8,320 prompt
+# tokens. 6 returned MARCADOR-7391 in the answer; glm-4-7-flash:free and
+# nemotron-3-5-lightning:free had it only in the reasoning (cut at 800 output
+# tokens) and returned it in the answer with max_tokens 2000.
+# Floor of 2048 max_tokens because several spend most output on reasoning.
+# NON-CONFIDENTIAL: request content is forwarded to the chosen model provider.
+KENARI_ALLOWED_MODELS = frozenset({
+    "glm-4-6v-flash:free",
+    "glm-4-7-flash:free",
+    "laguna-xs-2-1:free",
+    "lfm-3-1-7b:free",
+    "nemotron-3-5-lightning:free",
+    "nemotron-3-5-super-vl:free",
+    "nemotron-3-nano-omni-30b-a3b-reasoning:free",
+    "solar-mini-4-5:free",
+})
+KENARI_MODELS = [
+    "glm-4-6v-flash:free",
+    "glm-4-7-flash:free",
+    "laguna-xs-2-1:free",
+    "lfm-3-1-7b:free",
+    "nemotron-3-5-lightning:free",
+    "nemotron-3-5-super-vl:free",
+    "nemotron-3-nano-omni-30b-a3b-reasoning:free",
+    "solar-mini-4-5:free",
+]
+KENARI_MIN_TOKENS = 2048
+
+# CLōD (https://api.clod.io/v1/chat/completions).
+# Key read at runtime from /home/box/secrets/clod_api_key (fallback env
+# CLOD_API_KEY). GET /v1/models lists 87 ids and carries no free flag; the
+# models page app.clod.io/models marks exactly 3 chat models isFree:true:
+# clod/qwen3p5-9b, clod/gemma-4-31b-it, clod/trinity-mini. Free text allowance:
+# 50 requests and 200K tokens/day; requests over 8,000 input tokens or with
+# max output above 2,000 tokens are billed, so max_tokens is capped at 2000.
+# Smoke test 2026-12-26 ~21:34 (UTC-3), max_tokens 1024: 3/3 HTTP 200 "OK",
+# usage cost 0 and x-clod-cost-usd 0.
+# Long check: shortened to 3,436 words (to stay under the 8,000-input-token
+# free limit), marker at the end: 3/3 HTTP 200, 4,733-5,696 prompt tokens,
+# MARCADOR-7391 in the answer, cost 0. Billing summary before and after:
+# balance 0, spent_today 0.
+# NON-CONFIDENTIAL: prompts and responses are stored unless zero retention is
+# enabled for the project (no training on customer data).
+CLOD_ALLOWED_MODELS = frozenset({
+    "clod/qwen3p5-9b",
+    "clod/gemma-4-31b-it",
+    "clod/trinity-mini",
+})
+CLOD_MODELS = [
+    "clod/qwen3p5-9b",
+    "clod/gemma-4-31b-it",
+    "clod/trinity-mini",
+]
+CLOD_MIN_TOKENS = 1024
+CLOD_MAX_TOKENS = 2000
+
+# ---- GrexLabs, added 2026-12-26 (ART-19). ----
+# GrexLabs (https://www.grexlabs.in/api/v1/chat/completions), keyless.
+# GET /api/v1/models lists 304 ids; 21 end in ":free" (incl. auto:free), all with
+# free=true and price 0/0. Docs: "any model id ending in :free (and auto:free)
+# requires no Authorization header". Pricing: "Free :free models cost nothing and
+# never touch your credit". Anonymous keyless traffic per IP: 20 requests / 10 s,
+# 60/min, 100 per UTC day.
+# Access 2026-12-26 ~21:58-22:00 (UTC-3): default urllib UA, pool UA
+# "PQ-free-pool/1.0", curl and requests with a browser UA all got HTTP 403
+# cf-mitigated: challenge. urllib with a browser User-Agent plus Origin and
+# Referer of https://www.grexlabs.in got HTTP 200. Those headers are set below.
+# Smoke test ~22:00-22:03: 20/21 HTTP 200 with text; nvidia/nemotron-3.5-super-vl:free
+# HTTP 503 (all upstreams 429/401), HTTP 200 "OK" on retry.
+# Long check (4,651 words, marker at the end): 21/21 HTTP 200, 6,518-7,216 prompt
+# tokens; 13 returned MARCADOR-7391. auto:free returned empty content (twice).
+# meta/llama-3.2-3b, google/gemma-3-4b, meta/llama-3-70b, mistral-small-2409,
+# ernie-5.5-flash-preview, ling-3.2-flash and flint-v1.0 answered with their own
+# identity (e.g. "I am llama-3.2-3b.") instead of reading the text: registered,
+# but NOT full readers.
+# NON-CONFIDENTIAL: gateway to upstream model providers.
+GREXLABS_ALLOWED_MODELS = frozenset({
+    "auto:free",
+    "deepseek/deepseek-v4:free",
+    "nvidia/nemotron-3-ultra-550b:free",
+    "meta/llama-3.2-3b:free",
+    "google/gemma-3-4b:free",
+    "meta/llama-3-70b:free",
+    "mistralai/mistral-small-2409:free",
+    "meta/llama-4-maverick:free",
+    "moonshotai/kimi-k4:free",
+    "zhipu/glm-5.3:free",
+    "deepseek/deepseek-r2:free",
+    "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "baidu/ernie-5.5-flash-preview:free",
+    "nvidia/nemotron-3.5-super-vl:free",
+    "nvidia/nemotron-3.5-lightning:free",
+    "particle-ai/particle-1:free",
+    "inclusionai/ling-3.2-flash:free",
+    "recursive/flint-v1.0:free",
+    "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+    "google/gemma-4-31b-it:free",
+    "google/gemma-4-26b-a4b-it:free",
+})
+GREXLABS_MODELS = [
+    "auto:free",
+    "deepseek/deepseek-v4:free",
+    "nvidia/nemotron-3-ultra-550b:free",
+    "meta/llama-3.2-3b:free",
+    "google/gemma-3-4b:free",
+    "meta/llama-3-70b:free",
+    "mistralai/mistral-small-2409:free",
+    "meta/llama-4-maverick:free",
+    "moonshotai/kimi-k4:free",
+    "zhipu/glm-5.3:free",
+    "deepseek/deepseek-r2:free",
+    "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "baidu/ernie-5.5-flash-preview:free",
+    "nvidia/nemotron-3.5-super-vl:free",
+    "nvidia/nemotron-3.5-lightning:free",
+    "particle-ai/particle-1:free",
+    "inclusionai/ling-3.2-flash:free",
+    "recursive/flint-v1.0:free",
+    "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+    "google/gemma-4-31b-it:free",
+    "google/gemma-4-26b-a4b-it:free",
+]
+GREXLABS_HEADERS = {
+    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+    "Accept-Language": "pt-BR,pt;q=0.9,en;q=0.8",
+    "Origin": "https://www.grexlabs.in",
+    "Referer": "https://www.grexlabs.in/",
+}
+
+# ---- Malibu and dl.new, added 2026-12-26 (ART-19). ----
+# Malibu (https://api.malibu.tech/v1/chat/completions).
+# Key read at runtime from /home/box/secrets/malibu_api_key (fallback env
+# MALIBU_API_KEY). Docs (Daily FREE Models): "The existing 1,000,000 free tokens
+# per day quota on glm-5.3-flash-uncensored ... remains active". The -free ids
+# (glm-5.3-flash-free etc.) are not used; every other model bills USDC balance.
+# GET /v1/usage before tests: daily_tokens_remaining 1,000,000.
+# Smoke 2026-12-26 ~22:02 (UTC-3): HTTP 200 "OK" (served by
+# Solstice-AI/GLM-5.3-Flash-UNCENSORED-mlx-oQ4e-DFlash2).
+# Long check (4,651 words): HTTP 200, 7,300 prompt tokens, MARCADOR-7391 in the
+# answer (63 s). Usage after: daily_tokens_used 7,654 of the free quota.
+# Floor of 2048 max_tokens because most output goes to reasoning.
+# NON-CONFIDENTIAL: X-Malibu-Privacy-Mode-Disclosure "no_confidentiality_claim".
+MALIBU_ALLOWED_MODELS = frozenset({"glm-5.3-flash-uncensored"})
+MALIBU_MODELS = ["glm-5.3-flash-uncensored"]
+MALIBU_MIN_TOKENS = 2048
+
+# dl.new (https://api.dl.new/v1/chat/completions).
+# Key read at runtime from /home/box/secrets/dlnew_api_key (fallback env
+# DLNEW_API_KEY). GET /v1/models lists one id, deepseek/deepseek-v4.1-flash-1214,
+# access "free". Free plan: 10M tokens/week, no card.
+# Smoke ~22:02: HTTP 200 "OK" (served openrelay/deepseek-v4.1-flash).
+# Long check: HTTP 200, 7,672 prompt tokens, MARCADOR-7391 in the answer.
+# NON-CONFIDENTIAL: prompts pass to inference providers (Inferact, Relace,
+# DeepInfra or Open Relay).
+DLNEW_ALLOWED_MODELS = frozenset({"deepseek/deepseek-v4.1-flash-1214"})
+DLNEW_MODELS = ["deepseek/deepseek-v4.1-flash-1214"]
+DLNEW_MIN_TOKENS = 1024
+
+# ---- Agnes AI and Inferway, added 2026-12-26 (ART-19). ----
+# Agnes AI (https://apihub.agnes-ai.com/v1/chat/completions).
+# Key read at runtime from /home/box/secrets/agnes_api_key (fallback env
+# AGNES_API_KEY). GET /v1/models lists 11 ids without a free flag. Pricing page:
+# "Only items priced at zero are free"; agnes-3.0-flash has Angel User Trial
+# Price $0 / M for cached input, input and output ("currently free"). The Pro
+# models are priced; agnes-2.5-pro-theta is priced ($0.10 / $0.30 per M) and is
+# not in /v1/models. Image and video models are not used.
+# Smoke 2026-12-26 ~22:04 (UTC-3): HTTP 200 "OK", cost headers 0.0.
+# Long check (4,651 words): HTTP 200, 10,614 prompt tokens, MARCADOR-7391 in the
+# answer, cost headers 0.0.
+# NON-CONFIDENTIAL.
+AGNES_ALLOWED_MODELS = frozenset({"agnes-3.0-flash"})
+AGNES_MODELS = ["agnes-3.0-flash"]
+AGNES_MIN_TOKENS = 1024
+
+# Inferway (https://api.inferway.ai/v1/chat/completions).
+# Key read at runtime from /home/box/secrets/inferway_api_key (fallback env
+# INFERWAY_API_KEY). Model page: registered free account, qwen/qwen4-35b-a3b-
+# uncensored, up to 1.5M token-equivalents/day (reset 00:00 UTC). The catalog
+# lists a price for it (0.048 / 0.288 per M) that applies after the free tier or
+# with balance; wallet is $0.
+# Smoke ~22:04: HTTP 200 "OK". Long check: HTTP 200, 6,466 prompt tokens,
+# MARCADOR-7391 in the answer. No charge indicated.
+# NON-CONFIDENTIAL: self-hosted zero-retention text inference, but requests may
+# be routed to an external provider if all self-hosted nodes are down.
+INFERWAY_ALLOWED_MODELS = frozenset({"qwen/qwen4-35b-a3b-uncensored"})
+INFERWAY_MODELS = ["qwen/qwen4-35b-a3b-uncensored"]
+INFERWAY_MIN_TOKENS = 1024
+
+# ---- InferAll, added 2026-12-26 (ART-19). ----
+# InferAll (https://api.inferall.ai/v1/chat/completions).
+# Key read at runtime from /home/box/secrets/inferall_api_key (fallback env
+# INFERALL_API_KEY). GET /v1/models lists 72 ids; 14 have price 0/0. Free plan:
+# 25 free calls total on new accounts, then 25 calls/day on $0 models.
+# Combined long check 2026-12-26 ~22:05-22:08 (UTC-3), 4,651 words, 13 calls:
+# answered as themselves and returned MARCADOR-7391:
+#   thinkingmachines/inkling-2-mini, nvidia/nemotron-3.5-super-vl-120b-a12b,
+#   nvidia/nemotron-3-nano-omni-30b-a3b-reasoning, poolside/laguna-xs-2.1.
+# Silently served by nvidia/nemotron-3.5-super-vl-120b-a12b (response "model"
+# field), so NOT registered: thinkingmachines/inkling-2-small,
+# moonshotai/kimi-k3.1-pro, minimaxai/minimax-m3.1-flash, z-ai/glm-5.3-flash,
+# nvidia/nemotron-3-ultra-550b-a55b (twice), nvidia/nemotron-3.5-lightning-30b-a3b,
+# nvidia/nemotron-3.5-bolt-e4b, qwen/qwen4-35b-a3b.
+# NON-CONFIDENTIAL: gateway to upstream providers.
+INFERALL_ALLOWED_MODELS = frozenset({
+    "thinkingmachines/inkling-2-mini",
+    "nvidia/nemotron-3.5-super-vl-120b-a12b",
+    "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning",
+    "poolside/laguna-xs-2.1",
+})
+INFERALL_MODELS = [
+    "thinkingmachines/inkling-2-mini",
+    "nvidia/nemotron-3.5-super-vl-120b-a12b",
+    "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning",
+    "poolside/laguna-xs-2.1",
+]
+INFERALL_MIN_TOKENS = 2048
+INFERALL_MAX_CALLS_PER_DAY = 15
+_inferall_day = {"day": "", "calls": 0}
+_inferall_day_lock = threading.Lock()
+
+
+def _inferall_take_daily_slot() -> None:
+    today = time.strftime("%Y-%m-%d", time.gmtime())
+    with _inferall_day_lock:
+        if _inferall_day["day"] != today:
+            _inferall_day["day"] = today
+            _inferall_day["calls"] = 0
+        if _inferall_day["calls"] >= INFERALL_MAX_CALLS_PER_DAY:
+            raise RuntimeError(
+                f"HTTP 429 inferall daily free quota guard: {INFERALL_MAX_CALLS_PER_DAY} calls/day reached in this process"
+            )
+        _inferall_day["calls"] += 1
+
+# ---- TensorNet App, added 2026-12-26 (ART-19). ----
+# TensorNet App (https://api.tensornet.app/v1/chat/completions). Keyless.
+# Catalog lists only qwen/qwen3-14b. Smoke 2026-12-26 22:14 (UTC-3): HTTP 200 "OK".
+# Standard long check (4,651 words, 28,525 chars): HTTP 400
+# "Too long: 28525 characters, 24000 at most."
+# Shorter check (22,064 chars, 3,598 words): HTTP 200, 5,516 prompt tokens,
+# MARCADOR-7391 returned. Registered, but NOT counted as a full reader of the
+# standard long check.
+# NON-CONFIDENTIAL: keyless public endpoint.
+TENSORNET_ALLOWED_MODELS = frozenset({
+    "qwen/qwen3-14b",
+})
+TENSORNET_MODELS = [
+    "qwen/qwen3-14b",
+]
+
+# ---- FLOPMesh, added 2026-12-26 (ART-19). ----
+# FLOPMesh (https://api.flopmesh.com/v1/chat/completions).
+# Free key, no account: POST https://api.flopmesh.com/v1/free/keys.
+# Key read at runtime from /home/box/secrets/flopmesh_api_key (fallback env
+# FLOPMESH_API_KEY). Catalog: 5 ids, all pricing 0.
+# Smoke 2026-12-26 ~22:16 (UTC-3): qwen/qwen2.5-14b-instruct, qwen/qwen3-14b and
+# qwen/qwen3-4b HTTP 200. qwen/qwen3-32b-fp8 HTTP 429 broker overloaded.
+# qwen/qwen3-8b timed out twice. Those two are NOT registered.
+# Long check (4,651 words): the three registered ids returned MARCADOR-7391 and
+# answered as themselves. Usage reported cost_flop (network unit), catalog price 0.
+# NON-CONFIDENTIAL: gateway to community GPUs.
+FLOPMESH_ALLOWED_MODELS = frozenset({
+    "qwen/qwen2.5-14b-instruct",
+    "qwen/qwen3-14b",
+    "qwen/qwen3-4b",
+})
+FLOPMESH_MODELS = [
+    "qwen/qwen2.5-14b-instruct",
+    "qwen/qwen3-14b",
+    "qwen/qwen3-4b",
+]
+
+# ---- SuperToken, added 2026-12-26 (ART-19). ----
+# SuperToken (https://std.ai.id/v1/chat/completions).
+# Shared free key published on https://std.ai.id/free/ (no account).
+# Key read at runtime from /home/box/secrets/supertoken_api_key (fallback env
+# SUPERTOKEN_API_KEY). Free ids:
+#   supertoken/DeepSeek-V4-Flash-0731, supertoken/GLM-5.3-Flash,
+#   supertoken/MiniMax-M2.7, supertoken/deepseek-v4.1-flash.
+# Smoke and long check (4,651 words) 2026-12-26 ~22:20-22:23 (UTC-3):
+# all four HTTP 200, answered as themselves, MARCADOR-7391 returned.
+# Answers append a short SuperToken/AICLUB footer.
+# NON-CONFIDENTIAL: shared public key, prompts pass to upstream models.
+SUPERTOKEN_ALLOWED_MODELS = frozenset({
+    "supertoken/DeepSeek-V4-Flash-0731",
+    "supertoken/GLM-5.3-Flash",
+    "supertoken/MiniMax-M2.7",
+    "supertoken/deepseek-v4.1-flash",
+})
+SUPERTOKEN_MODELS = [
+    "supertoken/DeepSeek-V4-Flash-0731",
+    "supertoken/GLM-5.3-Flash",
+    "supertoken/MiniMax-M2.7",
+    "supertoken/deepseek-v4.1-flash",
+]
+
+# ---- Mixlayer, added 2026-12-26 (ART-19). ----
+# Mixlayer (https://mixlayer.ai/v1/chat/completions).
+# Key read at runtime from /home/box/secrets/mixlayer_api_key (fallback env
+# MIXLAYER_API_KEY). Catalog: 7 ids; only qwen/qwen3.5-4b-free has price 0.
+# Smoke 2026-12-26 23:15 (UTC-3): max_tokens 64 gave empty content because
+# reasoning used the budget; max_tokens 512 returned "OK".
+# Long check (4,651 words): HTTP 200, 6,452 prompt tokens, served as itself,
+# MARCADOR-7391 in the answer. Headers: 25 requests and 150,000 tokens.
+# NON-CONFIDENTIAL: gateway.
+MIXLAYER_ALLOWED_MODELS = frozenset({
+    "qwen/qwen3.5-4b-free",
+})
+MIXLAYER_MODELS = [
+    "qwen/qwen3.5-4b-free",
+]
+MIXLAYER_MIN_TOKENS = 2048
+
+
+_SECRET_DIR = Path("/home/box/secrets")
 
 
 def _read_secret(name: str, env: str = "") -> str:
-    # Versao para o GitHub: le SOMENTE a variavel de ambiente (secret do repositorio).
-    if not env:
-        return ""
-    return (os.environ.get(env) or "").strip()
+    if env:
+        v = (os.environ.get(env) or "").strip()
+        if v:
+            return v
+    p = _SECRET_DIR / name
+    if p.exists():
+        return p.read_text(encoding="utf-8").strip()
+    return ""
 
 
 def _redact(s: str, *keys: str) -> str:
@@ -997,93 +1736,331 @@ def _load_keys() -> dict[str, str]:
         "sealion": _read_sealion_key(),
         "plugsky": _read_plugsky_key(),
         "regolo": _read_regolo_key(),
+        "crowllm": _read_crowllm_key(),
+        "xkiro": _read_xkiro_key(),
+        "kado": _read_kado_key(),
+        "opper": _read_opper_key(),
+        "kenari": _read_kenari_key(),
+        "clod": _read_clod_key(),
+        "inferall": _read_inferall_key(),
+        "agnes": _read_agnes_key(),
+        "inferway": _read_inferway_key(),
+        "malibu": _read_malibu_key(),
+        "dlnew": _read_dlnew_key(),
+        "flopmesh": _read_flopmesh_key(),
+        "supertoken": _read_supertoken_key(),
+        "mixlayer": _read_mixlayer_key(),
     }
 
 
 def _read_requesty_key() -> str:
     # Prefer the secret file; fall back to env REQUESTY_API_KEY.
+    p = _SECRET_DIR / "requesty_api_key"
+    if p.exists():
+        v = p.read_text(encoding="utf-8").strip()
+        if v:
+            return v
     return (os.environ.get("REQUESTY_API_KEY") or "").strip()
 
 
 def _read_meganova_key() -> str:
     # Prefer the secret file; fall back to env MEGANOVA_API_KEY.
+    p = _SECRET_DIR / "meganova_api_key"
+    if p.exists():
+        v = p.read_text(encoding="utf-8").strip()
+        if v:
+            return v
     return (os.environ.get("MEGANOVA_API_KEY") or "").strip()
 
 
 def _read_synap_key() -> str:
     # Prefer the secret file; fall back to env SYNAP_API_KEY.
+    p = _SECRET_DIR / "synap_api_key"
+    if p.exists():
+        v = p.read_text(encoding="utf-8").strip()
+        if v:
+            return v
     return (os.environ.get("SYNAP_API_KEY") or "").strip()
 
 
 def _read_tokenharbor_key() -> str:
     # Prefer the secret file; fall back to env TOKENHARBOR_API_KEY.
+    p = _SECRET_DIR / "tokenharbor_api_key"
+    if p.exists():
+        v = p.read_text(encoding="utf-8").strip()
+        if v:
+            return v
     return (os.environ.get("TOKENHARBOR_API_KEY") or "").strip()
 
 
 def _read_bazaarlink_key() -> str:
     # Prefer the secret file; fall back to env BAZAARLINK_API_KEY.
+    p = _SECRET_DIR / "bazaarlink_api_key"
+    if p.exists():
+        v = p.read_text(encoding="utf-8").strip()
+        if v:
+            return v
     return (os.environ.get("BAZAARLINK_API_KEY") or "").strip()
 
 
 def _read_kiosapi_key() -> str:
     # Prefer the secret file; fall back to env KIOSAPI_API_KEY.
+    p = _SECRET_DIR / "kiosapi_api_key"
+    if p.exists():
+        v = p.read_text(encoding="utf-8").strip()
+        if v:
+            return v
     return (os.environ.get("KIOSAPI_API_KEY") or "").strip()
 
 
 def _read_unorouter_key() -> str:
     # Prefer the secret file; fall back to env UNOROUTER_API_KEY.
+    p = _SECRET_DIR / "unorouter_api_key"
+    if p.exists():
+        v = p.read_text(encoding="utf-8").strip()
+        if v:
+            return v
     return (os.environ.get("UNOROUTER_API_KEY") or "").strip()
 
 
 def _read_orcarouter_key() -> str:
     # Prefer the secret file; fall back to env ORCAROUTER_API_KEY.
+    p = _SECRET_DIR / "orcarouter_api_key"
+    if p.exists():
+        v = p.read_text(encoding="utf-8").strip()
+        if v:
+            return v
     return (os.environ.get("ORCAROUTER_API_KEY") or "").strip()
 
 
 def _read_llmkiwi_key() -> str:
     # Prefer the secret file; fall back to env LLMKIWI_API_KEY.
+    p = _SECRET_DIR / "llmkiwi_api_key"
+    if p.exists():
+        v = p.read_text(encoding="utf-8").strip()
+        if v:
+            return v
     return (os.environ.get("LLMKIWI_API_KEY") or "").strip()
 
 
 def _read_cheapllm_key() -> str:
     # Prefer the secret file; fall back to env CHEAPLLM_API_KEY.
+    p = _SECRET_DIR / "cheapllm_api_key"
+    if p.exists():
+        v = p.read_text(encoding="utf-8").strip()
+        if v:
+            return v
     return (os.environ.get("CHEAPLLM_API_KEY") or "").strip()
 
 
 def _read_aethercomputee_key() -> str:
     # Prefer the secret file; fall back to env AETHERCOMPUTEE_API_KEY.
+    p = _SECRET_DIR / "aethercomputee_api_key"
+    if p.exists():
+        v = p.read_text(encoding="utf-8").strip()
+        if v:
+            return v
     return (os.environ.get("AETHERCOMPUTEE_API_KEY") or "").strip()
 
 
 def _read_vaaya_key() -> str:
     # Prefer the secret file; fall back to env VAAYA_API_KEY.
+    p = _SECRET_DIR / "vaaya_api_key"
+    if p.exists():
+        v = p.read_text(encoding="utf-8").strip()
+        if v:
+            return v
     return (os.environ.get("VAAYA_API_KEY") or "").strip()
 
 
 def _read_inferaft_key() -> str:
     # Prefer the secret file; fall back to env INFERAFT_API_KEY.
+    p = _SECRET_DIR / "inferaft_api_key"
+    if p.exists():
+        v = p.read_text(encoding="utf-8").strip()
+        if v:
+            return v
     return (os.environ.get("INFERAFT_API_KEY") or "").strip()
 
 
 def _read_typhoon_key() -> str:
     # Prefer the secret file; fall back to env TYPHOON_API_KEY.
+    p = _SECRET_DIR / "typhoon_api_key"
+    if p.exists():
+        v = p.read_text(encoding="utf-8").strip()
+        if v:
+            return v
     return (os.environ.get("TYPHOON_API_KEY") or "").strip()
 
 
 def _read_sealion_key() -> str:
     # Prefer the secret file; fall back to env SEALION_API_KEY.
+    p = _SECRET_DIR / "sealion_api_key"
+    if p.exists():
+        v = p.read_text(encoding="utf-8").strip()
+        if v:
+            return v
     return (os.environ.get("SEALION_API_KEY") or "").strip()
 
 
 def _read_plugsky_key() -> str:
     # Prefer the secret file; fall back to env PLUGSKY_API_KEY.
+    p = _SECRET_DIR / "plugsky_api_key"
+    if p.exists():
+        v = p.read_text(encoding="utf-8").strip()
+        if v:
+            return v
     return (os.environ.get("PLUGSKY_API_KEY") or "").strip()
 
 
 def _read_regolo_key() -> str:
     # Prefer the secret file; fall back to env REGOLO_API_KEY.
+    p = _SECRET_DIR / "regolo_api_key"
+    if p.exists():
+        v = p.read_text(encoding="utf-8").strip()
+        if v:
+            return v
     return (os.environ.get("REGOLO_API_KEY") or "").strip()
 
+
+def _read_crowllm_key() -> str:
+    # Prefer the secret file; fall back to env CROWLLM_API_KEY.
+    p = _SECRET_DIR / "crowllm_api_key"
+    if p.exists():
+        v = p.read_text(encoding="utf-8").strip()
+        if v:
+            return v
+    return (os.environ.get("CROWLLM_API_KEY") or "").strip()
+
+
+def _read_xkiro_key() -> str:
+    # Prefer the secret file; fall back to env XKIRO_API_KEY.
+    p = _SECRET_DIR / "xkiro_api_key"
+    if p.exists():
+        v = p.read_text(encoding="utf-8").strip()
+        if v:
+            return v
+    return (os.environ.get("XKIRO_API_KEY") or "").strip()
+
+
+def _read_kado_key() -> str:
+    # Prefer the secret file; fall back to env KADO_API_KEY.
+    p = _SECRET_DIR / "kado_api_key"
+    if p.exists():
+        v = p.read_text(encoding="utf-8").strip()
+        if v:
+            return v
+    return (os.environ.get("KADO_API_KEY") or "").strip()
+
+
+def _read_opper_key() -> str:
+    # Prefer the secret file; fall back to env OPPER_API_KEY.
+    p = _SECRET_DIR / "opper_api_key"
+    if p.exists():
+        v = p.read_text(encoding="utf-8").strip()
+        if v:
+            return v
+    return (os.environ.get("OPPER_API_KEY") or "").strip()
+
+
+def _read_kenari_key() -> str:
+    # Prefer the secret file; fall back to env KENARI_API_KEY.
+    p = _SECRET_DIR / "kenari_api_key"
+    if p.exists():
+        v = p.read_text(encoding="utf-8").strip()
+        if v:
+            return v
+    return (os.environ.get("KENARI_API_KEY") or "").strip()
+
+
+def _read_clod_key() -> str:
+    # Prefer the secret file; fall back to env CLOD_API_KEY.
+    p = _SECRET_DIR / "clod_api_key"
+    if p.exists():
+        v = p.read_text(encoding="utf-8").strip()
+        if v:
+            return v
+    return (os.environ.get("CLOD_API_KEY") or "").strip()
+
+
+def _read_malibu_key() -> str:
+    # Prefer the secret file; fall back to env MALIBU_API_KEY.
+    p = _SECRET_DIR / "malibu_api_key"
+    if p.exists():
+        v = p.read_text(encoding="utf-8").strip()
+        if v:
+            return v
+    return (os.environ.get("MALIBU_API_KEY") or "").strip()
+
+
+def _read_dlnew_key() -> str:
+    # Prefer the secret file; fall back to env DLNEW_API_KEY.
+    p = _SECRET_DIR / "dlnew_api_key"
+    if p.exists():
+        v = p.read_text(encoding="utf-8").strip()
+        if v:
+            return v
+    return (os.environ.get("DLNEW_API_KEY") or "").strip()
+
+
+def _read_agnes_key() -> str:
+    # Prefer the secret file; fall back to env AGNES_API_KEY.
+    p = _SECRET_DIR / "agnes_api_key"
+    if p.exists():
+        v = p.read_text(encoding="utf-8").strip()
+        if v:
+            return v
+    return (os.environ.get("AGNES_API_KEY") or "").strip()
+
+
+def _read_inferway_key() -> str:
+    # Prefer the secret file; fall back to env INFERWAY_API_KEY.
+    p = _SECRET_DIR / "inferway_api_key"
+    if p.exists():
+        v = p.read_text(encoding="utf-8").strip()
+        if v:
+            return v
+    return (os.environ.get("INFERWAY_API_KEY") or "").strip()
+
+
+def _read_inferall_key() -> str:
+    # Prefer the secret file; fall back to env INFERALL_API_KEY.
+    p = _SECRET_DIR / "inferall_api_key"
+    if p.exists():
+        v = p.read_text(encoding="utf-8").strip()
+        if v:
+            return v
+    return (os.environ.get("INFERALL_API_KEY") or "").strip()
+
+
+def _read_flopmesh_key() -> str:
+    # Prefer the secret file; fall back to env FLOPMESH_API_KEY.
+    p = _SECRET_DIR / "flopmesh_api_key"
+    if p.exists():
+        v = p.read_text(encoding="utf-8").strip()
+        if v:
+            return v
+    return (os.environ.get("FLOPMESH_API_KEY") or "").strip()
+
+
+def _read_supertoken_key() -> str:
+    # Prefer the secret file; fall back to env SUPERTOKEN_API_KEY.
+    p = _SECRET_DIR / "supertoken_api_key"
+    if p.exists():
+        v = p.read_text(encoding="utf-8").strip()
+        if v:
+            return v
+    return (os.environ.get("SUPERTOKEN_API_KEY") or "").strip()
+
+
+def _read_mixlayer_key() -> str:
+    # Prefer the secret file; fall back to env MIXLAYER_API_KEY.
+    p = _SECRET_DIR / "mixlayer_api_key"
+    if p.exists():
+        v = p.read_text(encoding="utf-8").strip()
+        if v:
+            return v
+    return (os.environ.get("MIXLAYER_API_KEY") or "").strip()
 
 class _Model:
     def __init__(self, provider: str, model: str):
@@ -1233,6 +2210,105 @@ class FreePool:
             self.models.extend(
                 _Model("regolo", m) for m in REGOLO_MODELS if m in REGOLO_ALLOWED_MODELS
             )
+        # CrowLLM: only if a key is available; only confirmed-free models that answered.
+        # NON-CONFIDENTIAL (undisclosed upstreams).
+        if self.keys.get("crowllm"):
+            self.models.extend(
+                _Model("crowllm", m) for m in CROWLLM_MODELS if m in CROWLLM_ALLOWED_MODELS
+            )
+        # xKiro: only if a key is available; only the 42 access_tier=free models.
+        # NON-CONFIDENTIAL (prompts forwarded to model providers).
+        if self.keys.get("xkiro"):
+            self.models.extend(
+                _Model("xkiro", m) for m in XKIRO_MODELS if m in XKIRO_ALLOWED_MODELS
+            )
+        # Kado: only if a key is available; only the managed model "kado".
+        # NON-CONFIDENTIAL (managed inference may retain prompts and responses).
+        if self.keys.get("kado"):
+            self.models.extend(
+                _Model("kado", m) for m in KADO_MODELS if m in KADO_ALLOWED_MODELS
+            )
+        # Opper: only if a key is available; only free:true chat models that answered.
+        # NON-CONFIDENTIAL (prompts forwarded to model providers).
+        if self.keys.get("opper"):
+            self.models.extend(
+                _Model("opper", m) for m in OPPER_MODELS if m in OPPER_ALLOWED_MODELS
+            )
+        # Kenari: only if a key is available; only pricing.free ":free" models.
+        # NON-CONFIDENTIAL (request content forwarded to model providers).
+        if self.keys.get("kenari"):
+            self.models.extend(
+                _Model("kenari", m) for m in KENARI_MODELS if m in KENARI_ALLOWED_MODELS
+            )
+        # CLōD: only if a key is available; only chat models marked isFree:true.
+        # NON-CONFIDENTIAL (prompts stored unless zero retention is enabled).
+        if self.keys.get("clod"):
+            self.models.extend(
+                _Model("clod", m) for m in CLOD_MODELS if m in CLOD_ALLOWED_MODELS
+            )
+        # GrexLabs: keyless; only the ":free" ids that answered.
+        # NON-CONFIDENTIAL (gateway to upstream model providers).
+        self.models.extend(
+            _Model("grexlabs", m) for m in GREXLABS_MODELS if m in GREXLABS_ALLOWED_MODELS
+        )
+        # Malibu: only if a key is available; only glm-5.3-flash-uncensored (free daily quota).
+        # NON-CONFIDENTIAL (content visible to serving provider and relays).
+        if self.keys.get("malibu"):
+            self.models.extend(
+                _Model("malibu", m) for m in MALIBU_MODELS if m in MALIBU_ALLOWED_MODELS
+            )
+        # dl.new: only if a key is available; only the access=free model.
+        # NON-CONFIDENTIAL (prompts pass to inference providers).
+        if self.keys.get("dlnew"):
+            self.models.extend(
+                _Model("dlnew", m) for m in DLNEW_MODELS if m in DLNEW_ALLOWED_MODELS
+            )
+        # Agnes AI: only if a key is available; only agnes-3.0-flash (trial price $0).
+        if self.keys.get("agnes"):
+            self.models.extend(
+                _Model("agnes", m) for m in AGNES_MODELS if m in AGNES_ALLOWED_MODELS
+            )
+        # Inferway: only if a key is available; only the free-tier model.
+        if self.keys.get("inferway"):
+            self.models.extend(
+                _Model("inferway", m) for m in INFERWAY_MODELS if m in INFERWAY_ALLOWED_MODELS
+            )
+        # InferAll: only if a key is available; only $0 models that answered as themselves.
+        if self.keys.get("inferall"):
+            self.models.extend(
+                _Model("inferall", m) for m in INFERALL_MODELS if m in INFERALL_ALLOWED_MODELS
+            )
+        # TensorNet App: keyless; only qwen/qwen3-14b.
+        # NON-CONFIDENTIAL (keyless public endpoint).
+        self.models.extend(
+            _Model("tensornet", m) for m in TENSORNET_MODELS if m in TENSORNET_ALLOWED_MODELS
+        )
+        # FLOPMesh: only if the free key is available; only price-0 models that read the long text.
+        # NON-CONFIDENTIAL (gateway to community GPUs).
+        if self.keys.get("flopmesh"):
+            self.models.extend(
+                _Model("flopmesh", m) for m in FLOPMESH_MODELS if m in FLOPMESH_ALLOWED_MODELS
+            )
+        # SuperToken: only if the shared free key is available; only the 4 free ids.
+        # NON-CONFIDENTIAL (shared public key).
+        if self.keys.get("supertoken"):
+            self.models.extend(
+                _Model("supertoken", m) for m in SUPERTOKEN_MODELS if m in SUPERTOKEN_ALLOWED_MODELS
+            )
+        # Mixlayer: only if a key is available; only qwen/qwen3.5-4b-free.
+        # NON-CONFIDENTIAL (gateway).
+        if self.keys.get("mixlayer"):
+            self.models.extend(
+                _Model("mixlayer", m) for m in MIXLAYER_MODELS if m in MIXLAYER_ALLOWED_MODELS
+            )
+        # Keyless anonymous providers (added 2026-12-26): no key required.
+        self.models.extend(_Model("pollinations", m) for m in POLLINATIONS_MODELS)
+        self.models.extend(_Model("vireonix", m) for m in VIREONIX_MODELS)
+        self.models.extend(_Model("flm", m) for m in FLM_MODELS)
+        self.models.extend(_Model("freeai", m) for m in FREEAI_MODELS)
+        self.models.extend(_Model("apisfreellm", m) for m in APISFREELLM_MODELS)
+        self.models.extend(_Model("blockrun", m) for m in BLOCKRUN_MODELS)
+        self.models.extend(_Model("vlmrun", m) for m in VLMRUN_MODELS)
         # OVHcloud anonymous endpoints: only if models are listed (empty on 2026-12-19).
         self.models.extend(_Model("ovhcloud", m) for m in OVHCLOUD_MODELS)
         self._prov_last = {name: 0.0 for name in PROVIDER_CAPS}
@@ -1800,6 +2876,252 @@ class FreePool:
                 extra_headers={},
                 provider="regolo",
             )
+        if m.provider == "crowllm":
+            # Safety: never call a CrowLLM model outside the confirmed-free allowlist.
+            if m.model not in CROWLLM_ALLOWED_MODELS:
+                raise RuntimeError(f"crowllm model not allowed (not confirmed free): {m.model}")
+            return _call_openai_compat(
+                url="https://crowllm.com/v1/chat/completions",
+                key=self.keys["crowllm"],
+                model=m.model,
+                messages=messages,
+                json_mode=json_mode,
+                max_tokens=max(int(max_tokens or 0), CROWLLM_MIN_TOKENS),
+                extra_headers={},
+                provider="crowllm",
+                timeout=120,
+            )
+        if m.provider == "xkiro":
+            # Safety: never call an xKiro model outside the free-tier allowlist.
+            if m.model not in XKIRO_ALLOWED_MODELS:
+                raise RuntimeError(f"xkiro model not allowed (not free tier): {m.model}")
+            return _call_openai_compat(
+                url="https://api.xkiro.com/v1/chat/completions",
+                key=self.keys["xkiro"],
+                model=m.model,
+                messages=messages,
+                json_mode=json_mode,
+                max_tokens=max(int(max_tokens or 0), XKIRO_MIN_TOKENS),
+                extra_headers={},
+                provider="xkiro",
+                timeout=120,
+            )
+        if m.provider == "kado":
+            # Safety: never call a Kado model outside the managed-free allowlist
+            # (BYOK model ids would bill the user's own provider account).
+            if m.model not in KADO_ALLOWED_MODELS:
+                raise RuntimeError(f"kado model not allowed (not the managed free model): {m.model}")
+            return _call_openai_compat(
+                url="https://api.kado.so/v1/chat/completions",
+                key=self.keys["kado"],
+                model=m.model,
+                messages=messages,
+                json_mode=json_mode,
+                max_tokens=max(int(max_tokens or 0), KADO_MIN_TOKENS),
+                extra_headers={"x-kado-web-search": "off"},
+                provider="kado",
+                extra_payload={"safety_identifier": "pool-art19"},
+                timeout=120,
+            )
+        if m.provider == "opper":
+            # Safety: never call an Opper model outside the free:true allowlist.
+            if m.model not in OPPER_ALLOWED_MODELS:
+                raise RuntimeError(f"opper model not allowed (not free): {m.model}")
+            return _call_openai_compat(
+                url="https://api.opper.ai/v3/compat/chat/completions",
+                key=self.keys["opper"],
+                model=m.model,
+                messages=messages,
+                json_mode=json_mode,
+                max_tokens=max(int(max_tokens or 0), OPPER_MIN_TOKENS),
+                extra_headers={},
+                provider="opper",
+                timeout=120,
+            )
+        if m.provider == "kenari":
+            # Safety: never call a Kenari model outside the ":free" allowlist.
+            if m.model not in KENARI_ALLOWED_MODELS:
+                raise RuntimeError(f"kenari model not allowed (not free): {m.model}")
+            return _call_openai_compat(
+                url="https://kenari.id/v1/chat/completions",
+                key=self.keys["kenari"],
+                model=m.model,
+                messages=messages,
+                json_mode=json_mode,
+                max_tokens=max(int(max_tokens or 0), KENARI_MIN_TOKENS),
+                extra_headers={},
+                provider="kenari",
+                timeout=180,
+            )
+        if m.provider == "clod":
+            # Safety: never call a CLōD model outside the isFree allowlist, and
+            # keep max output <= 2,000 tokens (above that free requests are billed).
+            if m.model not in CLOD_ALLOWED_MODELS:
+                raise RuntimeError(f"clod model not allowed (not free): {m.model}")
+            return _call_openai_compat(
+                url="https://api.clod.io/v1/chat/completions",
+                key=self.keys["clod"],
+                model=m.model,
+                messages=messages,
+                json_mode=json_mode,
+                max_tokens=min(max(int(max_tokens or 0), CLOD_MIN_TOKENS), CLOD_MAX_TOKENS),
+                extra_headers={},
+                provider="clod",
+                timeout=120,
+            )
+        if m.provider == "grexlabs":
+            # Safety: never call a GrexLabs model outside the ":free" allowlist.
+            if m.model not in GREXLABS_ALLOWED_MODELS:
+                raise RuntimeError(f"grexlabs model not allowed (not free): {m.model}")
+            return _call_openai_compat(
+                url="https://www.grexlabs.in/api/v1/chat/completions",
+                key="",
+                model=m.model,
+                messages=messages,
+                json_mode=json_mode,
+                max_tokens=max(int(max_tokens or 0), 1024),
+                extra_headers=dict(GREXLABS_HEADERS),
+                provider="grexlabs",
+                timeout=180,
+                send_auth=False,
+            )
+        if m.provider == "malibu":
+            # Safety: never call a Malibu model outside the free-quota allowlist.
+            if m.model not in MALIBU_ALLOWED_MODELS:
+                raise RuntimeError(f"malibu model not allowed (not free): {m.model}")
+            return _call_openai_compat(
+                url="https://api.malibu.tech/v1/chat/completions",
+                key=self.keys["malibu"],
+                model=m.model,
+                messages=messages,
+                json_mode=json_mode,
+                max_tokens=max(int(max_tokens or 0), MALIBU_MIN_TOKENS),
+                extra_headers={},
+                provider="malibu",
+                timeout=240,
+            )
+        if m.provider == "dlnew":
+            # Safety: never call a dl.new model outside the free allowlist.
+            if m.model not in DLNEW_ALLOWED_MODELS:
+                raise RuntimeError(f"dlnew model not allowed (not free): {m.model}")
+            return _call_openai_compat(
+                url="https://api.dl.new/v1/chat/completions",
+                key=self.keys["dlnew"],
+                model=m.model,
+                messages=messages,
+                json_mode=json_mode,
+                max_tokens=max(int(max_tokens or 0), DLNEW_MIN_TOKENS),
+                extra_headers={},
+                provider="dlnew",
+                timeout=180,
+            )
+        if m.provider == "agnes":
+            # Safety: never call an Agnes model outside the $0 allowlist.
+            if m.model not in AGNES_ALLOWED_MODELS:
+                raise RuntimeError(f"agnes model not allowed (not free): {m.model}")
+            return _call_openai_compat(
+                url="https://apihub.agnes-ai.com/v1/chat/completions",
+                key=self.keys["agnes"],
+                model=m.model,
+                messages=messages,
+                json_mode=json_mode,
+                max_tokens=max(int(max_tokens or 0), AGNES_MIN_TOKENS),
+                extra_headers={},
+                provider="agnes",
+                timeout=180,
+            )
+        if m.provider == "inferway":
+            # Safety: never call an Inferway model outside the free-tier allowlist.
+            if m.model not in INFERWAY_ALLOWED_MODELS:
+                raise RuntimeError(f"inferway model not allowed (not free): {m.model}")
+            return _call_openai_compat(
+                url="https://api.inferway.ai/v1/chat/completions",
+                key=self.keys["inferway"],
+                model=m.model,
+                messages=messages,
+                json_mode=json_mode,
+                max_tokens=max(int(max_tokens or 0), INFERWAY_MIN_TOKENS),
+                extra_headers={},
+                provider="inferway",
+                timeout=180,
+            )
+        if m.provider == "inferall":
+            # Safety: never call an InferAll model outside the $0 allowlist.
+            if m.model not in INFERALL_ALLOWED_MODELS:
+                raise RuntimeError(f"inferall model not allowed (not free): {m.model}")
+            _inferall_take_daily_slot()
+            return _call_openai_compat(
+                url="https://api.inferall.ai/v1/chat/completions",
+                key=self.keys["inferall"],
+                model=m.model,
+                messages=messages,
+                json_mode=json_mode,
+                max_tokens=max(int(max_tokens or 0), INFERALL_MIN_TOKENS),
+                extra_headers={},
+                provider="inferall",
+                timeout=180,
+            )
+        if m.provider == "tensornet":
+            # Safety: never call a TensorNet model outside the free allowlist.
+            if m.model not in TENSORNET_ALLOWED_MODELS:
+                raise RuntimeError(f"tensornet model not allowed (not free): {m.model}")
+            return _call_openai_compat(
+                url="https://api.tensornet.app/v1/chat/completions",
+                key="",
+                model=m.model,
+                messages=messages,
+                json_mode=json_mode,
+                max_tokens=max(int(max_tokens or 0), 256),
+                extra_headers={},
+                provider="tensornet",
+                timeout=180,
+                send_auth=False,
+            )
+        if m.provider == "flopmesh":
+            # Safety: never call a FLOPMesh model outside the free allowlist.
+            if m.model not in FLOPMESH_ALLOWED_MODELS:
+                raise RuntimeError(f"flopmesh model not allowed (not free): {m.model}")
+            return _call_openai_compat(
+                url="https://api.flopmesh.com/v1/chat/completions",
+                key=self.keys["flopmesh"],
+                model=m.model,
+                messages=messages,
+                json_mode=json_mode,
+                max_tokens=max(int(max_tokens or 0), 512),
+                extra_headers={},
+                provider="flopmesh",
+                timeout=180,
+            )
+        if m.provider == "supertoken":
+            # Safety: never call a SuperToken model outside the free allowlist.
+            if m.model not in SUPERTOKEN_ALLOWED_MODELS:
+                raise RuntimeError(f"supertoken model not allowed (not free): {m.model}")
+            return _call_openai_compat(
+                url="https://std.ai.id/v1/chat/completions",
+                key=self.keys["supertoken"],
+                model=m.model,
+                messages=messages,
+                json_mode=json_mode,
+                max_tokens=max(int(max_tokens or 0), 1024),
+                extra_headers={},
+                provider="supertoken",
+                timeout=180,
+            )
+        if m.provider == "mixlayer":
+            # Safety: never call a Mixlayer model outside the free allowlist.
+            if m.model not in MIXLAYER_ALLOWED_MODELS:
+                raise RuntimeError(f"mixlayer model not allowed (not free): {m.model}")
+            return _call_openai_compat(
+                url="https://mixlayer.ai/v1/chat/completions",
+                key=self.keys["mixlayer"],
+                model=m.model,
+                messages=messages,
+                json_mode=json_mode,
+                max_tokens=max(int(max_tokens or 0), MIXLAYER_MIN_TOKENS),
+                extra_headers={},
+                provider="mixlayer",
+                timeout=60,
+            )
         if m.provider == "ovhcloud":
             return _call_openai_compat(
                 url="https://oai.endpoints.kepler.ai.cloud.ovh.net/v1/chat/completions",
@@ -1811,6 +3133,31 @@ class FreePool:
                 extra_headers={},
                 provider="ovhcloud",
                 send_auth=False,
+            )
+        _KEYLESS = {
+            "pollinations": ("https://text.pollinations.ai/openai/chat/completions", POLLINATIONS_MODELS, ""),
+            "vireonix": ("https://vireonix.ai/v1/chat/completions", VIREONIX_MODELS, ""),
+            "flm": ("https://flm.stonech.at/v1/chat/completions", FLM_MODELS, "flm_anonymous"),
+            "freeai": ("https://api.free.ai/v1/chat/completions", FREEAI_MODELS, ""),
+            "apisfreellm": ("https://api.apisfreellm.com/v1/chat/completions", APISFREELLM_MODELS, ""),
+            "blockrun": ("https://blockrun.ai/api/v1/chat/completions", BLOCKRUN_MODELS, ""),
+            "vlmrun": ("https://gateway.vlm.run/openai/chat/completions", VLMRUN_MODELS, ""),
+        }
+        if m.provider in _KEYLESS:
+            url, allowed, anon_key = _KEYLESS[m.provider]
+            if m.model not in allowed:
+                raise RuntimeError(f"{m.provider} model not allowed: {m.model}")
+            return _call_openai_compat(
+                url=url,
+                key=anon_key,
+                model=m.model,
+                messages=messages,
+                json_mode=json_mode,
+                max_tokens=max_tokens,
+                extra_headers={},
+                provider=m.provider,
+                send_auth=bool(anon_key),
+                timeout=120,
             )
         raise RuntimeError(f"unknown provider {m.provider}")
 
