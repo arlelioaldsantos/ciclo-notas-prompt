@@ -2,6 +2,12 @@
 
 _Periodo analisado: 1995-01 a 2026-12 (384 meses) | Base de literatura: 446 estudos | Redacao/Revisao: pool de IAs gratuitas (groq:openai/gpt-oss-120b / groq:qwen/qwen3.8-27b)_
 
+## Nota de conferencia dos numeros (calculada em Python)
+
+A leitura dos modelos para dezembro de 2026, treinados com todos os meses avaliaveis, e a seguinte. No horizonte de 24 a 48 meses, o indice composto marca 0,094 (limiar de alerta 0,35), o logit marca 0,341 (limiar 0,50) e o probit marca 0,204 (limiar 0,30). No horizonte de 12 a 24 meses, o indice composto marca 0,054, o logit marca 0,224 e o probit marca 0,030. Nenhum desses valores passa do proprio limiar de alerta. Onde o texto abaixo atribui 0,341 ou 0,224 ao indice composto, o numero correto do indice composto e 0,094 e 0,054, porque 0,341 e 0,224 sao as leituras do logit.
+
+A validacao principal e a leave-one-episode-out, em que cada recessao domestica e prevista por um modelo que nao viu aquela recessao. No horizonte de 24 a 48 meses, a janela de 2001 cai quase toda dentro da mascara da crise de 1998-1999, e a mascara de 2020 comeca em janeiro de 2016. Por isso a avaliacao de 24 a 48 meses depende sobretudo de 2003 e de 2014-2016. Sao apenas tres episodios domesticos, e qualquer AUC deve ser lida com essa limitacao. A recessao de 2014-2016 nao foi sinalizada por nenhum dos tres modelos.
+
 # RELATÓRIO TÉCNICO-EXECUTIVO – VERSÃO v2
 **Previsão de Recessão na Economia Brasileira (Horizontes de 12–24 e 24–48 meses)**
 
@@ -53,7 +59,7 @@ Foram identificados **8 indicadores em ALERTA** e **4 em ATENÇÃO** entre os 34
 ### 3. Desempenho dos Modelos de Previsão
 
 Os modelos foram validados usando duas estratégias:
-1.  **LOEO (Leave-One-Out-Eras):** Testa o modelo excluindo sequencialmente períodos históricos para verificar a robustez.
+1.  **LOEO (leave-one-episode-out, deixa um episodio de fora):** Testa o modelo excluindo sequencialmente períodos históricos para verificar a robustez.
 2.  **Expansiva:** Aumenta o conjunto de treinamento ao longo do tempo.
 
 #### Tabela de Desempenho (Validação LOEO – Mais Conservadora)
@@ -219,4 +225,4 @@ O cenário atual (fim de 2026) mostra uma economia com **pressão fiscal elevada
 - graficos/02_probabilidade_probit_logit.png — Probabilidades fora da amostra (Logit e Probit)
 - graficos/03_ranking_indicadores_auc_nsr.png — Ranking dos indicadores por AUC fora da amostra
 - graficos/04_sinal_atual_brasil_2026.png — Termometro atual do Brasil (fim de 2026)
-- graficos/05_comparacao_horizontes.png — Comparacao entre horizontes (12-24m, 24-36m, 24-48m)
+- graficos/05_comparacao_horizontes.png — Comparacao v1 x v2 (24 a 48 meses)
