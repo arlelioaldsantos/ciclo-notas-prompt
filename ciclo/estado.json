@@ -85,7 +85,8 @@
   "ciclo 69: S4 por sealion:aisingapore/Nemotron-SEA-LION-v4.8-120B-A12B",
   "ciclo 70: S5 por regolo:gpt-oss-120b",
   "ciclo 71: S6 por requesty:google/gemma-4-31b-it",
-  "ciclo 72: S7 por regolo:qwen3.5-122b"
+  "ciclo 72: S7 por regolo:qwen3.5-122b",
+  "ciclo 73: S8 por sealion:aisingapore/Nemotron-SEA-LION-v4.8-120B-A12B"
  ],
  "historico": [
   {
@@ -2817,10 +2818,120 @@
    ],
    "resultado": "vigente mantida (encerrada pelo limite de tempo da comparacao)",
    "fim": "27/12 16:14"
+  },
+  {
+   "ciclo": 73,
+   "inicio": "27/12 16:24",
+   "vigente_antes": "v022_S5",
+   "dir": "ciclo/ciclo_073",
+   "gerador": "sealion:aisingapore/Nemotron-SEA-LION-v4.8-120B-A12B",
+   "estrategia": "S8",
+   "candidata": "c073_S8",
+   "comparacao": {
+    "painel": 24,
+    "validos_cand": 13,
+    "validos_vig": 13,
+    "pares": 13,
+    "invalidos_cand": {
+     "cohere:command-a-03-2025": "sem resposta",
+     "cohere:command-r7b-arabic-02-2025": "sem resposta",
+     "cohere:command-r7b-12-2024": "sem resposta",
+     "cohere:command-a-reasoning-08-2025": "sem resposta"
+    },
+    "invalidos_vig": {
+     "cohere:command-a-03-2025": "sem resposta",
+     "cohere:command-r7b-arabic-02-2025": "sem resposta",
+     "cohere:command-r7b-12-2024": "sem resposta",
+     "cohere:command-a-reasoning-08-2025": "sem resposta"
+    },
+    "media_cand": 8.494,
+    "media_vig": 8.452,
+    "ganho_pareado": 0.042,
+    "mediana_ganho": 0.02,
+    "cand_melhor_em": 7,
+    "vig_melhor_em": 5,
+    "por_area": {
+     "A1": [
+      9.06,
+      8.92
+     ],
+     "A2": [
+      8.36,
+      8.31
+     ],
+     "A3": [
+      8.4,
+      8.5
+     ],
+     "A4": [
+      8.48,
+      8.62
+     ],
+     "A5": [
+      8.48,
+      8.42
+     ],
+     "A6": [
+      8.49,
+      8.48
+     ],
+     "A7": [
+      8.53,
+      8.51
+     ],
+     "A8": [
+      8.58,
+      8.52
+     ],
+     "A9": [
+      7.88,
+      8.04
+     ],
+     "A10": [
+      8.25,
+      8.62
+     ]
+    },
+    "min_cand": 3.5,
+    "min_vig": 2.0,
+    "vence": false,
+    "encerrada_sem_cota": true,
+    "ausentes": [
+     "gemini:gemini-3.5-flash-lite",
+     "cloudflare:@cf/daily-co/phonellm-mini-alpha-2",
+     "gemini:gemini-3.1-flash-lite-preview",
+     "cloudflare:@cf/qwen/qwen2.5-coder-32b-instruct",
+     "cloudflare:@cf/qwen/qwen3.8-27b",
+     "inferaft:deepseek-v4.1-flash",
+     "gemini:gemini-3-flash-preview"
+    ]
+   },
+   "rejeitadas_antes": [
+    {
+     "gerador": "regolo:glm5.3",
+     "estrategia": "S8",
+     "problemas": [
+      "truncada: nao termina com o fechamento esperado (consolidado ... lacunas)",
+      "perdeu secao obrigatoria: metodos e validacao",
+      "perdeu secao obrigatoria: deduplicacao",
+      "perdeu secao obrigatoria: tabela de extracao",
+      "perdeu secao obrigatoria: integridade",
+      "perdeu secao obrigatoria: ingles",
+      "perdeu secao obrigatoria: espanhol",
+      "perdeu horizonte H1",
+      "perdeu horizonte H2",
+      "perdeu colunas da tabela: id_lote, bloco_principal, blocos_secundarios, titulo, autores, veiculo",
+      "longa demais (5425 palavras)",
+      "numeros novos (possivelmente inventados): 1,100, 1,300, 1,500, 100, 120, 130, 150, 1500"
+     ]
+    }
+   ],
+   "resultado": "vigente mantida (encerrada com os pares validos; pendentes sem cota)",
+   "fim": "27/12 17:17"
   }
  ],
  "ger_idx": 2,
- "est_idx": 7,
+ "est_idx": 0,
  "falhas_estrategia": {},
  "ger_falhas": {
   "groq:openai/gpt-oss-120b": "contexto pequeno: HTTP 413: {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-120b` in organization `[org]` service tier `on_demand` on tokens per minute",
@@ -2850,8 +2961,8 @@
  "inicio": "24/12 00:36",
  "github": {
   "job_aberto": "52126383116-1-1798383464",
-  "minutos_job_parcial": 318,
-  "minutos_usados": 2014,
+  "minutos_job_parcial": 322,
+  "minutos_usados": 2018,
   "teto_minutos": 1000000.0,
   "minutos_fechados": 1696,
   "jobs": [
@@ -2888,44 +2999,11 @@
   ]
  },
  "fundo": {
-  "situacao": "em andamento; ultima fatia em 27/12 16:24",
+  "situacao": "em andamento; ultima fatia em 27/12 17:17",
   "ultimo_dia": "2026-12-27"
  },
  "ultima_saida": {
-  "motivo": "teto de 1700 minutos atingido em 27/12 05:42",
-  "quando": "27/12 05:42"
- },
- "em_curso": {
-  "ciclo": 73,
-  "dir": "ciclo/ciclo_073",
-  "fase": "comparando",
-  "vigente_antes": "v022_S5",
-  "inicio": "27/12 16:24",
-  "g": {
-   "gerador": "sealion:aisingapore/Nemotron-SEA-LION-v4.8-120B-A12B",
-   "estrategia": "S8",
-   "estrategia_desc": "Validacao e uso posterior: oriente a coleta para que os estudos de A6 e A7 tragam informacao suficiente para montar depois um modelo (definicao da variavel, transformacao, horizonte, desempenho, falsos alarmes), sem perder as demais areas.",
-   "rejeitadas": [
-    {
-     "gerador": "regolo:glm5.3",
-     "estrategia": "S8",
-     "problemas": [
-      "truncada: nao termina com o fechamento esperado (consolidado ... lacunas)",
-      "perdeu secao obrigatoria: metodos e validacao",
-      "perdeu secao obrigatoria: deduplicacao",
-      "perdeu secao obrigatoria: tabela de extracao",
-      "perdeu secao obrigatoria: integridade",
-      "perdeu secao obrigatoria: ingles",
-      "perdeu secao obrigatoria: espanhol",
-      "perdeu horizonte H1",
-      "perdeu horizonte H2",
-      "perdeu colunas da tabela: id_lote, bloco_principal, blocos_secundarios, titulo, autores, veiculo",
-      "longa demais (5425 palavras)",
-      "numeros novos (possivelmente inventados): 1,100, 1,300, 1,500, 100, 120, 130, 150, 1500"
-     ]
-    }
-   ]
-  },
-  "comparacao_inicio": 1798400147.912669
+  "motivo": "fim do tempo deste job",
+  "quando": "27/12 17:17"
  }
 }
