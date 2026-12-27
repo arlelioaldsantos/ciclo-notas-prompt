@@ -1,0 +1,959 @@
+{
+  "versao": "v2",
+  "alvo": {
+    "domesticas": [
+      {
+        "nome": "2001",
+        "inicio": "2001-04-01",
+        "fim": "2001-12-01",
+        "motivo": "crise de energia (apagao)"
+      },
+      {
+        "nome": "2003",
+        "inicio": "2003-01-01",
+        "fim": "2003-06-01",
+        "motivo": "aperto apos a crise de confianca de 2002"
+      },
+      {
+        "nome": "2014-2016",
+        "inicio": "2014-04-01",
+        "fim": "2016-12-01",
+        "motivo": "grande recessao brasileira"
+      }
+    ],
+    "externas_excluidas": [
+      {
+        "nome": "1995",
+        "inicio": "1995-04-01",
+        "fim": "1995-09-01",
+        "motivo": "crise do Mexico"
+      },
+      {
+        "nome": "1998-1999",
+        "inicio": "1998-01-01",
+        "fim": "1999-03-01",
+        "motivo": "crises da Asia e da Russia, crise cambial"
+      },
+      {
+        "nome": "2008-2009",
+        "inicio": "2008-10-01",
+        "fim": "2009-03-01",
+        "motivo": "crise financeira global"
+      },
+      {
+        "nome": "2020",
+        "inicio": "2020-01-01",
+        "fim": "2020-06-01",
+        "motivo": "pandemia"
+      }
+    ],
+    "mascara_ligada": true,
+    "regra_mascara": "48 meses antes do inicio de cada episodio externo mais o proprio episodio, retirados de positivos e negativos",
+    "mascara": [
+      {
+        "episodio_externo": "1995",
+        "motivo": "crise do Mexico",
+        "mascara_inicio": "1991-04",
+        "mascara_fim": "1995-09"
+      },
+      {
+        "episodio_externo": "1998-1999",
+        "motivo": "crises da Asia e da Russia, crise cambial",
+        "mascara_inicio": "1994-01",
+        "mascara_fim": "1999-03"
+      },
+      {
+        "episodio_externo": "2008-2009",
+        "motivo": "crise financeira global",
+        "mascara_inicio": "2004-10",
+        "mascara_fim": "2009-03"
+      },
+      {
+        "episodio_externo": "2020",
+        "motivo": "pandemia",
+        "mascara_inicio": "2016-01",
+        "mascara_fim": "2020-06"
+      }
+    ],
+    "meses_mascarados": 159,
+    "positivos_retirados_pela_mascara": {
+      "24-48m": 24,
+      "24-36m": 12,
+      "12-24m": 0
+    },
+    "contagem_alvos": {
+      "24-48m": {
+        "meses_avaliaveis": 177,
+        "meses_positivos": 47
+      },
+      "24-36m": {
+        "meses_avaliaveis": 189,
+        "meses_positivos": 27
+      },
+      "12-24m": {
+        "meses_avaliaveis": 201,
+        "meses_positivos": 39
+      }
+    }
+  },
+  "indicadores_fixos_multivariados": [
+    "credito_pib_var24m",
+    "credito_pib_hiato",
+    "selic_real_expost",
+    "selic_var18m",
+    "conta_corrente_pib",
+    "cambio_real_hiato",
+    "termos_troca_var12m",
+    "reservas_var12m",
+    "us_fedfunds_var18m",
+    "us_curva_10y3m",
+    "cambio_ptax_var12m"
+  ],
+  "modelos_horizontes": [
+    {
+      "horizonte": "24-48m",
+      "validacao": "LOEO",
+      "modelo": "Indice Composto (Kaminsky-Reinhart)",
+      "auc": 0.463,
+      "acerto": 0.0,
+      "alarme_falso": 0.043,
+      "nsr": NaN,
+      "meses_avaliados": 162,
+      "meses_positivos": 47
+    },
+    {
+      "horizonte": "24-48m",
+      "validacao": "Expansiva",
+      "modelo": "Indice Composto (Kaminsky-Reinhart)",
+      "auc": 0.5,
+      "acerto": 0.0,
+      "alarme_falso": 0.07,
+      "nsr": NaN,
+      "meses_avaliados": 111,
+      "meses_positivos": 25
+    },
+    {
+      "horizonte": "24-48m",
+      "validacao": "LOEO",
+      "modelo": "Logit Regularizado (L2)",
+      "auc": 0.285,
+      "acerto": 0.0,
+      "alarme_falso": 0.017,
+      "nsr": NaN,
+      "meses_avaliados": 162,
+      "meses_positivos": 47
+    },
+    {
+      "horizonte": "24-48m",
+      "validacao": "Expansiva",
+      "modelo": "Logit Regularizado (L2)",
+      "auc": 0.135,
+      "acerto": 0.0,
+      "alarme_falso": 0.244,
+      "nsr": NaN,
+      "meses_avaliados": 111,
+      "meses_positivos": 25
+    },
+    {
+      "horizonte": "24-48m",
+      "validacao": "LOEO",
+      "modelo": "Probit",
+      "auc": 0.571,
+      "acerto": 0.362,
+      "alarme_falso": 0.026,
+      "nsr": 0.072,
+      "meses_avaliados": 162,
+      "meses_positivos": 47
+    },
+    {
+      "horizonte": "24-48m",
+      "validacao": "Expansiva",
+      "modelo": "Probit",
+      "auc": 0.209,
+      "acerto": 0.0,
+      "alarme_falso": 0.081,
+      "nsr": NaN,
+      "meses_avaliados": 111,
+      "meses_positivos": 25
+    },
+    {
+      "horizonte": "24-36m",
+      "validacao": "LOEO",
+      "modelo": "Indice Composto (Kaminsky-Reinhart)",
+      "auc": 0.331,
+      "acerto": 0.0,
+      "alarme_falso": 0.122,
+      "nsr": NaN,
+      "meses_avaliados": 174,
+      "meses_positivos": 27
+    },
+    {
+      "horizonte": "24-36m",
+      "validacao": "Expansiva",
+      "modelo": "Indice Composto (Kaminsky-Reinhart)",
+      "auc": 0.664,
+      "acerto": 0.0,
+      "alarme_falso": 0.164,
+      "nsr": NaN,
+      "meses_avaliados": 123,
+      "meses_positivos": 13
+    },
+    {
+      "horizonte": "24-36m",
+      "validacao": "LOEO",
+      "modelo": "Logit Regularizado (L2)",
+      "auc": 0.221,
+      "acerto": 0.0,
+      "alarme_falso": 0.136,
+      "nsr": NaN,
+      "meses_avaliados": 174,
+      "meses_positivos": 27
+    },
+    {
+      "horizonte": "24-36m",
+      "validacao": "Expansiva",
+      "modelo": "Logit Regularizado (L2)",
+      "auc": 0.213,
+      "acerto": 0.0,
+      "alarme_falso": 0.309,
+      "nsr": NaN,
+      "meses_avaliados": 123,
+      "meses_positivos": 13
+    },
+    {
+      "horizonte": "24-36m",
+      "validacao": "LOEO",
+      "modelo": "Probit",
+      "auc": 0.115,
+      "acerto": 0.0,
+      "alarme_falso": 0.0,
+      "nsr": NaN,
+      "meses_avaliados": 174,
+      "meses_positivos": 27
+    },
+    {
+      "horizonte": "24-36m",
+      "validacao": "Expansiva",
+      "modelo": "Probit",
+      "auc": 0.095,
+      "acerto": 0.0,
+      "alarme_falso": 0.118,
+      "nsr": NaN,
+      "meses_avaliados": 123,
+      "meses_positivos": 13
+    },
+    {
+      "horizonte": "12-24m",
+      "validacao": "LOEO",
+      "modelo": "Indice Composto (Kaminsky-Reinhart)",
+      "auc": 0.675,
+      "acerto": 0.564,
+      "alarme_falso": 0.116,
+      "nsr": 0.205,
+      "meses_avaliados": 186,
+      "meses_positivos": 39
+    },
+    {
+      "horizonte": "12-24m",
+      "validacao": "Expansiva",
+      "modelo": "Indice Composto (Kaminsky-Reinhart)",
+      "auc": 0.619,
+      "acerto": 0.0,
+      "alarme_falso": 0.066,
+      "nsr": NaN,
+      "meses_avaliados": 135,
+      "meses_positivos": 13
+    },
+    {
+      "horizonte": "12-24m",
+      "validacao": "LOEO",
+      "modelo": "Logit Regularizado (L2)",
+      "auc": 0.507,
+      "acerto": 0.154,
+      "alarme_falso": 0.203,
+      "nsr": 1.317,
+      "meses_avaliados": 192,
+      "meses_positivos": 39
+    },
+    {
+      "horizonte": "12-24m",
+      "validacao": "Expansiva",
+      "modelo": "Logit Regularizado (L2)",
+      "auc": 0.602,
+      "acerto": 0.0,
+      "alarme_falso": 0.289,
+      "nsr": NaN,
+      "meses_avaliados": 141,
+      "meses_positivos": 13
+    },
+    {
+      "horizonte": "12-24m",
+      "validacao": "LOEO",
+      "modelo": "Probit",
+      "auc": 0.543,
+      "acerto": 0.308,
+      "alarme_falso": 0.137,
+      "nsr": 0.446,
+      "meses_avaliados": 192,
+      "meses_positivos": 39
+    },
+    {
+      "horizonte": "12-24m",
+      "validacao": "Expansiva",
+      "modelo": "Probit",
+      "auc": 0.258,
+      "acerto": 0.0,
+      "alarme_falso": 0.141,
+      "nsr": NaN,
+      "meses_avaliados": 141,
+      "meses_positivos": 13
+    }
+  ],
+  "comparacao_v1_v2": [
+    {
+      "versao": "v1 (todas as recessoes CODACE)",
+      "horizonte": "24-48m",
+      "validacao": "Expansiva",
+      "modelo": "Indice Composto (Kaminsky-Reinhart)",
+      "auc": 0.553,
+      "acerto": 0.5,
+      "alarme_falso": 0.563
+    },
+    {
+      "versao": "v1 (todas as recessoes CODACE)",
+      "horizonte": "24-48m",
+      "validacao": "Expansiva",
+      "modelo": "Logit Regularizado (L2)",
+      "auc": 0.618,
+      "acerto": 0.5,
+      "alarme_falso": 0.282
+    },
+    {
+      "versao": "v1 (todas as recessoes CODACE)",
+      "horizonte": "24-48m",
+      "validacao": "Expansiva",
+      "modelo": "Probit",
+      "auc": 0.583,
+      "acerto": 0.5,
+      "alarme_falso": 0.366
+    },
+    {
+      "versao": "v1 (todas as recessoes CODACE)",
+      "horizonte": "12-24m",
+      "validacao": "Expansiva",
+      "modelo": "Indice Composto (Kaminsky-Reinhart)",
+      "auc": 0.237,
+      "acerto": 0.0,
+      "alarme_falso": 0.224
+    },
+    {
+      "versao": "v1 (todas as recessoes CODACE)",
+      "horizonte": "12-24m",
+      "validacao": "Expansiva",
+      "modelo": "Logit Regularizado (L2)",
+      "auc": 0.235,
+      "acerto": 0.333,
+      "alarme_falso": 0.607
+    },
+    {
+      "versao": "v1 (todas as recessoes CODACE)",
+      "horizonte": "12-24m",
+      "validacao": "Expansiva",
+      "modelo": "Probit",
+      "auc": 0.304,
+      "acerto": 0.333,
+      "alarme_falso": 0.527
+    },
+    {
+      "versao": "v2 (so recessoes domesticas)",
+      "horizonte": "24-48m",
+      "validacao": "LOEO",
+      "modelo": "Indice Composto (Kaminsky-Reinhart)",
+      "auc": 0.463,
+      "acerto": 0.0,
+      "alarme_falso": 0.043
+    },
+    {
+      "versao": "v2 (so recessoes domesticas)",
+      "horizonte": "24-48m",
+      "validacao": "Expansiva",
+      "modelo": "Indice Composto (Kaminsky-Reinhart)",
+      "auc": 0.5,
+      "acerto": 0.0,
+      "alarme_falso": 0.07
+    },
+    {
+      "versao": "v2 (so recessoes domesticas)",
+      "horizonte": "24-48m",
+      "validacao": "LOEO",
+      "modelo": "Logit Regularizado (L2)",
+      "auc": 0.285,
+      "acerto": 0.0,
+      "alarme_falso": 0.017
+    },
+    {
+      "versao": "v2 (so recessoes domesticas)",
+      "horizonte": "24-48m",
+      "validacao": "Expansiva",
+      "modelo": "Logit Regularizado (L2)",
+      "auc": 0.135,
+      "acerto": 0.0,
+      "alarme_falso": 0.244
+    },
+    {
+      "versao": "v2 (so recessoes domesticas)",
+      "horizonte": "24-48m",
+      "validacao": "LOEO",
+      "modelo": "Probit",
+      "auc": 0.571,
+      "acerto": 0.362,
+      "alarme_falso": 0.026
+    },
+    {
+      "versao": "v2 (so recessoes domesticas)",
+      "horizonte": "24-48m",
+      "validacao": "Expansiva",
+      "modelo": "Probit",
+      "auc": 0.209,
+      "acerto": 0.0,
+      "alarme_falso": 0.081
+    },
+    {
+      "versao": "v2 (so recessoes domesticas)",
+      "horizonte": "12-24m",
+      "validacao": "LOEO",
+      "modelo": "Indice Composto (Kaminsky-Reinhart)",
+      "auc": 0.675,
+      "acerto": 0.564,
+      "alarme_falso": 0.116
+    },
+    {
+      "versao": "v2 (so recessoes domesticas)",
+      "horizonte": "12-24m",
+      "validacao": "Expansiva",
+      "modelo": "Indice Composto (Kaminsky-Reinhart)",
+      "auc": 0.619,
+      "acerto": 0.0,
+      "alarme_falso": 0.066
+    },
+    {
+      "versao": "v2 (so recessoes domesticas)",
+      "horizonte": "12-24m",
+      "validacao": "LOEO",
+      "modelo": "Logit Regularizado (L2)",
+      "auc": 0.507,
+      "acerto": 0.154,
+      "alarme_falso": 0.203
+    },
+    {
+      "versao": "v2 (so recessoes domesticas)",
+      "horizonte": "12-24m",
+      "validacao": "Expansiva",
+      "modelo": "Logit Regularizado (L2)",
+      "auc": 0.602,
+      "acerto": 0.0,
+      "alarme_falso": 0.289
+    },
+    {
+      "versao": "v2 (so recessoes domesticas)",
+      "horizonte": "12-24m",
+      "validacao": "LOEO",
+      "modelo": "Probit",
+      "auc": 0.543,
+      "acerto": 0.308,
+      "alarme_falso": 0.137
+    },
+    {
+      "versao": "v2 (so recessoes domesticas)",
+      "horizonte": "12-24m",
+      "validacao": "Expansiva",
+      "modelo": "Probit",
+      "auc": 0.258,
+      "acerto": 0.0,
+      "alarme_falso": 0.141
+    }
+  ],
+  "top_10_indicadores_loeo_24_48": [
+    {
+      "indicador": "endividamento_fam_var24m",
+      "rotulo": "Variacao em 24m do endividamento das familias (p.p.)",
+      "area": "credito_alavancagem",
+      "sinal_esperado": 1,
+      "obs_validas": 237,
+      "loeo_auc_24_48": 0.935,
+      "loeo_meses": 69,
+      "loeo_positivos": 25,
+      "is_auc_24_48": 0.785,
+      "is_nsr_24_48": 0.252,
+      "is_auc_12_24": 0.654,
+      "ultima_data": "2026-11",
+      "ultimo_valor": 1.88,
+      "percentil_risco_atual": 40.5,
+      "status_atual_2026": "NORMAL"
+    },
+    {
+      "indicador": "conta_corrente_var24m",
+      "rotulo": "Variacao em 24m da conta corrente/PIB (p.p.)",
+      "area": "externo_cambio",
+      "sinal_esperado": -1,
+      "obs_validas": 358,
+      "loeo_auc_24_48": 0.884,
+      "loeo_meses": 120,
+      "loeo_positivos": 47,
+      "is_auc_24_48": 0.844,
+      "is_nsr_24_48": 0.163,
+      "is_auc_12_24": 0.556,
+      "ultima_data": "2026-12",
+      "ultimo_valor": 0.19,
+      "percentil_risco_atual": 33.8,
+      "status_atual_2026": "NORMAL"
+    },
+    {
+      "indicador": "cambio_real_hiato",
+      "rotulo": "Desvio do cambio real efetivo (valorizacao=-)",
+      "area": "externo_cambio",
+      "sinal_esperado": -1,
+      "obs_validas": 358,
+      "loeo_auc_24_48": 0.696,
+      "loeo_meses": 120,
+      "loeo_positivos": 47,
+      "is_auc_24_48": 0.662,
+      "is_nsr_24_48": 0.151,
+      "is_auc_12_24": 0.304,
+      "ultima_data": "2026-11",
+      "ultimo_valor": -4.653,
+      "percentil_risco_atual": 70.7,
+      "status_atual_2026": "ATENCAO"
+    },
+    {
+      "indicador": "selic_real_expost",
+      "rotulo": "Juro real Selic ex-post (% a.a.)",
+      "area": "monetaria_juros",
+      "sinal_esperado": 1,
+      "obs_validas": 372,
+      "loeo_auc_24_48": 0.695,
+      "loeo_meses": 120,
+      "loeo_positivos": 47,
+      "is_auc_24_48": 0.732,
+      "is_nsr_24_48": 0.108,
+      "is_auc_12_24": 0.692,
+      "ultima_data": "2026-12",
+      "ultimo_valor": 8.428,
+      "percentil_risco_atual": 61.8,
+      "status_atual_2026": "NORMAL"
+    },
+    {
+      "indicador": "us_vix",
+      "rotulo": "Volatilidade global VIX",
+      "area": "global_commodities",
+      "sinal_esperado": 1,
+      "obs_validas": 383,
+      "loeo_auc_24_48": 0.69,
+      "loeo_meses": 120,
+      "loeo_positivos": 47,
+      "is_auc_24_48": 0.621,
+      "is_nsr_24_48": 0.759,
+      "is_auc_12_24": 0.589,
+      "ultima_data": "2026-12",
+      "ultimo_valor": 23.725,
+      "percentil_risco_atual": 76.5,
+      "status_atual_2026": "ALERTA"
+    },
+    {
+      "indicador": "us_fedfunds_nivel",
+      "rotulo": "Nivel do juro basico EUA (% a.a.)",
+      "area": "global_commodities",
+      "sinal_esperado": 1,
+      "obs_validas": 383,
+      "loeo_auc_24_48": 0.654,
+      "loeo_meses": 120,
+      "loeo_positivos": 47,
+      "is_auc_24_48": 0.662,
+      "is_nsr_24_48": 0.064,
+      "is_auc_12_24": 0.718,
+      "ultima_data": "2026-12",
+      "ultimo_valor": 3.88,
+      "percentil_risco_atual": 63.4,
+      "status_atual_2026": "NORMAL"
+    },
+    {
+      "indicador": "comprometimento_renda_fam",
+      "rotulo": "Comprometimento de renda das familias (%)",
+      "area": "credito_alavancagem",
+      "sinal_esperado": 1,
+      "obs_validas": 259,
+      "loeo_auc_24_48": 0.619,
+      "loeo_meses": 69,
+      "loeo_positivos": 25,
+      "is_auc_24_48": 0.629,
+      "is_nsr_24_48": 0.843,
+      "is_auc_12_24": 0.549,
+      "ultima_data": "2026-11",
+      "ultimo_valor": 29.02,
+      "percentil_risco_atual": 100.0,
+      "status_atual_2026": "ALERTA"
+    },
+    {
+      "indicador": "us_curva_10y3m",
+      "rotulo": "Curva de juros EUA 10A-3M (p.p.)",
+      "area": "global_commodities",
+      "sinal_esperado": -1,
+      "obs_validas": 383,
+      "loeo_auc_24_48": 0.615,
+      "loeo_meses": 120,
+      "loeo_positivos": 47,
+      "is_auc_24_48": 0.609,
+      "is_nsr_24_48": 0.275,
+      "is_auc_12_24": 0.66,
+      "ultima_data": "2026-12",
+      "ultimo_valor": 0.673,
+      "percentil_risco_atual": 66.3,
+      "status_atual_2026": "ALERTA"
+    },
+    {
+      "indicador": "us_fedfunds_var18m",
+      "rotulo": "Alta do juro basico EUA em 18m (p.p.)",
+      "area": "global_commodities",
+      "sinal_esperado": 1,
+      "obs_validas": 365,
+      "loeo_auc_24_48": 0.596,
+      "loeo_meses": 120,
+      "loeo_positivos": 47,
+      "is_auc_24_48": 0.661,
+      "is_nsr_24_48": 0.362,
+      "is_auc_12_24": 0.471,
+      "ultima_data": "2026-12",
+      "ultimo_valor": -0.45,
+      "percentil_risco_atual": 34.2,
+      "status_atual_2026": "NORMAL"
+    },
+    {
+      "indicador": "us_curva_10y2y",
+      "rotulo": "Curva de juros EUA 10A-2A (p.p.)",
+      "area": "global_commodities",
+      "sinal_esperado": -1,
+      "obs_validas": 383,
+      "loeo_auc_24_48": 0.567,
+      "loeo_meses": 120,
+      "loeo_positivos": 47,
+      "is_auc_24_48": 0.561,
+      "is_nsr_24_48": 0.152,
+      "is_auc_12_24": 0.654,
+      "ultima_data": "2026-12",
+      "ultimo_valor": 0.288,
+      "percentil_risco_atual": 69.5,
+      "status_atual_2026": "NORMAL"
+    }
+  ],
+  "backtest_recessoes_domesticas": [
+    {
+      "modelo": "Indice Composto KR (24-48m)",
+      "recessao": "2001",
+      "inicio": "2001-04",
+      "meses_com_previsao_na_janela": 24,
+      "meses_na_janela": 48,
+      "sinalizou": "NAO",
+      "antecedencia_meses": NaN,
+      "pico": 0.162
+    },
+    {
+      "modelo": "Indice Composto KR (24-48m)",
+      "recessao": "2003",
+      "inicio": "2003-01",
+      "meses_com_previsao_na_janela": 45,
+      "meses_na_janela": 48,
+      "sinalizou": "NAO",
+      "antecedencia_meses": NaN,
+      "pico": 0.162
+    },
+    {
+      "modelo": "Indice Composto KR (24-48m)",
+      "recessao": "2014-2016",
+      "inicio": "2014-04",
+      "meses_com_previsao_na_janela": 48,
+      "meses_na_janela": 48,
+      "sinalizou": "NAO",
+      "antecedencia_meses": NaN,
+      "pico": 0.112
+    },
+    {
+      "modelo": "Logit L2 (24-48m)",
+      "recessao": "2001",
+      "inicio": "2001-04",
+      "meses_com_previsao_na_janela": 24,
+      "meses_na_janela": 48,
+      "sinalizou": "NAO",
+      "antecedencia_meses": NaN,
+      "pico": 0.193
+    },
+    {
+      "modelo": "Logit L2 (24-48m)",
+      "recessao": "2003",
+      "inicio": "2003-01",
+      "meses_com_previsao_na_janela": 45,
+      "meses_na_janela": 48,
+      "sinalizou": "NAO",
+      "antecedencia_meses": NaN,
+      "pico": 0.285
+    },
+    {
+      "modelo": "Logit L2 (24-48m)",
+      "recessao": "2014-2016",
+      "inicio": "2014-04",
+      "meses_com_previsao_na_janela": 48,
+      "meses_na_janela": 48,
+      "sinalizou": "NAO",
+      "antecedencia_meses": NaN,
+      "pico": 0.08
+    },
+    {
+      "modelo": "Probit (24-48m)",
+      "recessao": "2001",
+      "inicio": "2001-04",
+      "meses_com_previsao_na_janela": 24,
+      "meses_na_janela": 48,
+      "sinalizou": "SIM (23m)",
+      "antecedencia_meses": 23.0,
+      "pico": 1.0
+    },
+    {
+      "modelo": "Probit (24-48m)",
+      "recessao": "2003",
+      "inicio": "2003-01",
+      "meses_com_previsao_na_janela": 45,
+      "meses_na_janela": 48,
+      "sinalizou": "SIM (24-48m)",
+      "antecedencia_meses": 44.0,
+      "pico": 1.0
+    },
+    {
+      "modelo": "Probit (24-48m)",
+      "recessao": "2014-2016",
+      "inicio": "2014-04",
+      "meses_com_previsao_na_janela": 48,
+      "meses_na_janela": 48,
+      "sinalizou": "NAO",
+      "antecedencia_meses": NaN,
+      "pico": 0.0
+    },
+    {
+      "modelo": "Indice Composto KR (12-24m)",
+      "recessao": "2001",
+      "inicio": "2001-04",
+      "meses_com_previsao_na_janela": 24,
+      "meses_na_janela": 48,
+      "sinalizou": "SIM (23m)",
+      "antecedencia_meses": 23.0,
+      "pico": 0.56
+    },
+    {
+      "modelo": "Indice Composto KR (12-24m)",
+      "recessao": "2003",
+      "inicio": "2003-01",
+      "meses_com_previsao_na_janela": 45,
+      "meses_na_janela": 48,
+      "sinalizou": "SIM (24-48m)",
+      "antecedencia_meses": 44.0,
+      "pico": 0.56
+    },
+    {
+      "modelo": "Indice Composto KR (12-24m)",
+      "recessao": "2014-2016",
+      "inicio": "2014-04",
+      "meses_com_previsao_na_janela": 48,
+      "meses_na_janela": 48,
+      "sinalizou": "NAO",
+      "antecedencia_meses": NaN,
+      "pico": 0.0
+    },
+    {
+      "modelo": "Logit L2 (12-24m)",
+      "recessao": "2001",
+      "inicio": "2001-04",
+      "meses_com_previsao_na_janela": 24,
+      "meses_na_janela": 48,
+      "sinalizou": "SIM (20m)",
+      "antecedencia_meses": 20.0,
+      "pico": 0.921
+    },
+    {
+      "modelo": "Logit L2 (12-24m)",
+      "recessao": "2003",
+      "inicio": "2003-01",
+      "meses_com_previsao_na_janela": 45,
+      "meses_na_janela": 48,
+      "sinalizou": "SIM (24-48m)",
+      "antecedencia_meses": 41.0,
+      "pico": 0.921
+    },
+    {
+      "modelo": "Logit L2 (12-24m)",
+      "recessao": "2014-2016",
+      "inicio": "2014-04",
+      "meses_com_previsao_na_janela": 48,
+      "meses_na_janela": 48,
+      "sinalizou": "NAO",
+      "antecedencia_meses": NaN,
+      "pico": 0.128
+    },
+    {
+      "modelo": "Probit (12-24m)",
+      "recessao": "2001",
+      "inicio": "2001-04",
+      "meses_com_previsao_na_janela": 24,
+      "meses_na_janela": 48,
+      "sinalizou": "SIM (21m)",
+      "antecedencia_meses": 21.0,
+      "pico": 1.0
+    },
+    {
+      "modelo": "Probit (12-24m)",
+      "recessao": "2003",
+      "inicio": "2003-01",
+      "meses_com_previsao_na_janela": 45,
+      "meses_na_janela": 48,
+      "sinalizou": "SIM (24-48m)",
+      "antecedencia_meses": 42.0,
+      "pico": 1.0
+    },
+    {
+      "modelo": "Probit (12-24m)",
+      "recessao": "2014-2016",
+      "inicio": "2014-04",
+      "meses_com_previsao_na_janela": 48,
+      "meses_na_janela": 48,
+      "sinalizou": "NAO",
+      "antecedencia_meses": NaN,
+      "pico": 0.468
+    }
+  ],
+  "leitura_atual_2026": {
+    "modelos_finais": {
+      "24-48m": {
+        "kr": 0.094,
+        "logit": 0.341,
+        "probit": 0.204,
+        "data": "2026-12"
+      },
+      "12-24m": {
+        "kr": 0.054,
+        "logit": 0.224,
+        "probit": 0.03,
+        "data": "2026-12"
+      }
+    },
+    "limiares": {
+      "kr": 0.35,
+      "logit": 0.5,
+      "probit": 0.3
+    },
+    "n_alerta": 8,
+    "n_atencao": 4,
+    "n_total": 34,
+    "indicadores_em_alerta": [
+      {
+        "indicador": "us_vix",
+        "rotulo": "Volatilidade global VIX",
+        "area": "global_commodities",
+        "ultima_data": "2026-12",
+        "ultimo_valor": 23.725,
+        "percentil_risco_atual": 76.5
+      },
+      {
+        "indicador": "comprometimento_renda_fam",
+        "rotulo": "Comprometimento de renda das familias (%)",
+        "area": "credito_alavancagem",
+        "ultima_data": "2026-11",
+        "ultimo_valor": 29.02,
+        "percentil_risco_atual": 100.0
+      },
+      {
+        "indicador": "us_curva_10y3m",
+        "rotulo": "Curva de juros EUA 10A-3M (p.p.)",
+        "area": "global_commodities",
+        "ultima_data": "2026-12",
+        "ultimo_valor": 0.673,
+        "percentil_risco_atual": 66.3
+      },
+      {
+        "indicador": "divida_liquida_pib_var24m",
+        "rotulo": "Variacao em 24m da Divida Liquida/PIB (p.p.)",
+        "area": "fiscal",
+        "ultima_data": "2026-12",
+        "ultimo_valor": 8.22,
+        "percentil_risco_atual": 89.1
+      },
+      {
+        "indicador": "selic_real_var24m",
+        "rotulo": "Variacao em 24m do juro real Selic (p.p.)",
+        "area": "monetaria_juros",
+        "ultima_data": "2026-12",
+        "ultimo_valor": 2.547,
+        "percentil_risco_atual": 76.7
+      },
+      {
+        "indicador": "divida_bruta_pib_nivel",
+        "rotulo": "Divida bruta do governo geral (% PIB)",
+        "area": "fiscal",
+        "ultima_data": "2026-12",
+        "ultimo_valor": 83.28,
+        "percentil_risco_atual": 96.2
+      },
+      {
+        "indicador": "divida_bruta_pib_var24m",
+        "rotulo": "Variacao em 24m da Divida Bruta/PIB (p.p.)",
+        "area": "fiscal",
+        "ultima_data": "2026-12",
+        "ultimo_valor": 5.89,
+        "percentil_risco_atual": 76.3
+      },
+      {
+        "indicador": "endividamento_fam_nivel",
+        "rotulo": "Endividamento das familias (% renda)",
+        "area": "credito_alavancagem",
+        "ultima_data": "2026-11",
+        "ultimo_valor": 50.02,
+        "percentil_risco_atual": 99.6
+      }
+    ],
+    "indicadores_em_atencao": [
+      {
+        "indicador": "cambio_real_hiato",
+        "rotulo": "Desvio do cambio real efetivo (valorizacao=-)",
+        "area": "externo_cambio",
+        "ultima_data": "2026-11",
+        "ultimo_valor": -4.653,
+        "percentil_risco_atual": 70.7
+      },
+      {
+        "indicador": "pib_var12m",
+        "rotulo": "PIB real variacao em 12m (%)",
+        "area": "atividade_emprego",
+        "ultima_data": "2026-12",
+        "ultimo_valor": 1.103,
+        "percentil_risco_atual": 71.3
+      },
+      {
+        "indicador": "prod_ind_var12m",
+        "rotulo": "Producao industrial variacao em 12m (%)",
+        "area": "atividade_emprego",
+        "ultima_data": "2026-12",
+        "ultimo_valor": -2.788,
+        "percentil_risco_atual": 77.3
+      },
+      {
+        "indicador": "inadimplencia_var12m",
+        "rotulo": "Variacao em 12m da inadimplencia total (p.p.)",
+        "area": "credito_alavancagem",
+        "ultima_data": "2026-12",
+        "ultimo_valor": 0.92,
+        "percentil_risco_atual": 96.0
+      }
+    ]
+  },
+  "periodo_painel": {
+    "inicio": "1995-01",
+    "fim": "2026-12",
+    "meses": 384
+  }
+}
