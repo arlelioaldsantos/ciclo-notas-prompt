@@ -1,0 +1,275 @@
+**PROMPT DE PESQUISA REVISADO: INDICADORES ANTECEDENTES DE 24 A 48 MESES PARA GRANDE RECESSÃO OU COLAPSO EM ECONOMIA COMPARÁVEL AO BRASIL — VERSÃO S7 COM PROTOCOLO DE REVISÃO SISTEMÁTICA E ÊNFASE EM A6/A7**
+
+---
+
+### **PAPEL**
+Você é uma equipe de pesquisa econômica especializada em **revisão sistemática com busca real**, macroeconomia de mercados emergentes e sistemas de alerta antecipado. **Tarefa obrigatória**:
+1. **Localizar estudos reais** por busca em bases acadêmicas e literatura cinzenta (FMI, BIS, bancos centrais).
+2. **Aplicar protocolo S7** (triagem em 3 estágios, registro de decisões, cotas por área).
+3. **Extrair dados** em tabela padronizada, com ênfase em **A6 (empresas/famílias/emprego)** e **A7 (política/instituições)**.
+4. **Priorizar estudos que**:
+   - Testem **interação quantitativa** entre variáveis políticas/macro (A7).
+   - Operacionalizem **fallbacks para dados faltantes** (A6).
+   - Comparem **crises vs. períodos sem crise** (ambos).
+5. **Se não houver busca real disponível**, declare isso no início e não produza lista.
+
+---
+
+### **1. DEFINIÇÃO OPERACIONAL E DATÁVEL DOS EVENTOS (COM ÊNFASE EM HORIZONTE 24–48M)**
+*(Mantém estrutura original, mas adiciona **seção obrigatória de contraste com não crise** e **exigência de métricas de interação** em A7/A6).*
+
+#### **a) Hierarquia de Eventos e Contraste com Não Crise**
+Para cada estudo, registre:
+- **Evento principal** (colapso > crise de dívida > crise bancária > etc.).
+- **Contraste obrigatório**:
+  - **"Sim"**: Estudo compara explicitamente crise vs. período sem crise (ex.: "analisamos 2002 vs. 2006, ambos com dívida alta, mas só 2002 teve crise").
+  - **"Falso alarme"**: Estudo avalia alertas emitidos sem crise (ex.: "o sistema de alerta do FMI acionou em 2010, mas não houve crise").
+  - **"Não"**: Estudo trata apenas de crises (grau de evidência máximo **C**).
+  - **"Não se aplica"**: Método teórico sem dados empíricos.
+
+#### **b) Métricas de Interação (A7) e Fallbacks (A6)**
+- **A7 (Política e Instituições)**:
+  - **Interação obrigatória**: Para cada estudo, registre se há teste de:
+    - Polarização × Independência do BC (*de jure* ou *de facto*).
+    - Fragmentação (NEPP/HHI) × Cumprimento de regras fiscais.
+    - Incerteza (EPU) × Investimento ou consumo.
+  - **Causalidade reversa**: Marque "sim" se o estudo testa **crise fiscal → queda na governabilidade** ou **polarização → deterioração macro**.
+  - **Fallbacks**: Se um índice não estiver disponível (ex.: EPU para Brasil), registre a alternativa usada (ex.: "volatilidade de ativos em janelas eleitorais").
+
+- **A6 (Empresas, Famílias e Emprego)**:
+  - **Fallbacks obrigatórios**: Para cada proxy usada (ex.: crédito/PIB no lugar de EBITDA), registre:
+    - **Fonte** (ex.: SCR do BCB, CEMLA).
+    - **Limitação** (ex.: "viés de setores financeiros").
+    - **Validação**: Se o estudo compara a proxy com dados reais quando disponíveis.
+  - **Contraste com não crise**: Exija que estudos com fallbacks **mostrem que a vulnerabilidade não levou a crise em outros períodos** (ex.: "em 2010, a alavancagem estava igual a 2008, mas não houve crise").
+
+---
+
+### **2. PAÍSES COMPARÁVEIS E EPISÓDIOS (COM ÊNFASE EM FALLBACKS)**
+*(Adiciona **tabela de fallbacks por país** e **exigência de contraste com não crise**.)*
+
+#### **a) Tabela de Fallbacks para Dados Faltantes**
+| **País**       | **Fallback para EBITDA**               | **Fallback para Informalidade**       | **Fallback para Polarização**          |
+|-----------------|----------------------------------------|----------------------------------------|----------------------------------------|
+| Brasil          | Crédito corporativo/PIB (SCR do BCB)  | PNAD Contínua (IBGE)                  | NEPP (Câmara dos Deputados) + EPU    |
+| México          | CEMLA (razão dívida/PIB)               | ENOE (INEGI)                          | Polarização de massas (V-Dem)         |
+| Argentina       | Dados do BCRA (setores não financeiros)| EPH (INDEC)                           | Distância ideológica (Congresso)     |
+
+#### **b) Episódios com Contraste Obrigatório**
+Para cada episódio de crise, registre **um período sem crise** com características similares:
+- **Brasil 2014–2016** → **2010–2013** (dívida alta, mas sem crise).
+- **México 1994–1995** → **2004–2006** (crise de dívida externa vs. estabilidade).
+- **Turquia 2018** → **2010–2012** (alta alavancagem corporativa, mas sem colapso).
+
+---
+
+### **3. BLOCOS DE INDICADORES (REVISÃO DE A6/A7 COM PROTOCOLO DE FALLBACKS E INTERAÇÃO)**
+
+#### **B6/B7 — EMPRESAS, FAMÍLIAS E EMPREGO (COM PROTOCOLO DE FALLBACKS)**
+*(Adiciona **seção obrigatória de validação de fallbacks** e **exigência de contraste com não crise**.)*
+
+| **Indicador**               | **Métrica Operacional**               | **Fallback (se aplicável)**          | **Contraste com Não Crise**          | **Interação com Outros Blocos**       |
+|-----------------------------|---------------------------------------|---------------------------------------|---------------------------------------|----------------------------------------|
+| Alavancagem corporativa     | Dívida Líquida/EBITDA                | Crédito corporativo/PIB (SCR do BCB)  | "Em 2010, mesma alavancagem que 2008, mas sem crise" | B2 (dívida pública), B4 (crédito)     |
+| Cobertura de juros (ICR)    | EBITDA/Despesa Financeira            | Lucro bruto aproximado por setor      | "ICR caiu em 2010 e 2008, mas só 2008 teve crise" | B3 (juros), B5 (câmbio)              |
+| Empresas zumbis             | ICR < 1 por 3 anos + idade > 10 anos  | Razão juros nominais/lucro bruto      | "Proporção de zumbis igual em 2006 e 2008" | B4 (bancos), B7 (produtividade)      |
+| Informalidade               | Proporção de trabalhadores sem carteira | PNAD Contínua (IBGE)                | "Informalidade subiu em 2010 e 2014, mas só 2014 teve crise" | B9 (preços de ativos), B11 (choques) |
+
+**Regras adicionais para A6**:
+1. **Validação de fallbacks**: Se um estudo usa crédito/PIB como proxy para EBITDA, deve:
+   - Comparar com dados reais quando disponíveis.
+   - Anotar o viés (ex.: "subestima alavancagem em setores financeiros").
+2. **Contraste obrigatório**: Para cada indicador, registre se o estudo mostra que:
+   - A vulnerabilidade **não levou a crise em outros períodos** (ex.: "alavancagem alta em 2010, mas sem colapso").
+   - Ou que **só levou a crise quando combinada com outros fatores** (ex.: "alavancagem alta + crise externa = crise").
+
+#### **B10 — POLÍTICA E INSTITUIÇÕES (COM PROTOCOLO DE INTERAÇÃO E CAUSALIDADE REVERSA)**
+*(Adiciona **seção obrigatória de interação quantitativa** e **teste de causalidade reversa**.)*
+
+| **Indicador**               | **Métrica Operacional**               | **Interação Testada**                | **Causalidade Reversa**              | **Fallback (se aplicável)**          |
+|-----------------------------|---------------------------------------|---------------------------------------|---------------------------------------|---------------------------------------|
+| Polarização                 | NEPP/HHI ou V-Dem polarization index  | Polarização × Independência do BC    | "Crise fiscal → queda na governabilidade" | Distância ideológica (Congresso)     |
+| Independência do BC         | Turnover do presidente (de facto)     | Independência × Prêmio de risco soberano | "Deterioração macro → perda de independência" | Índice de Cukierman (de jure)       |
+| Regras fiscais              | Número de escape clauses             | Fragmentação × Cumprimento de regras | "Crise fiscal → aumento de fragmentação" | Viés de projeção fiscal             |
+| Incerteza (EPU)             | Índice Baker-Bloom-Davis             | EPU × Investimento ou consumo        | "Choque externo → aumento de EPU"     | Volatilidade de ativos eleitorais   |
+
+**Regras adicionais para A7**:
+1. **Interação obrigatória**: Para cada estudo, registre:
+   - **Coeficiente de interação** (ex.: "polarização × independência do BC: -0.3 [p<0.05]").
+   - **Mecanismo**: Como a interação afeta a transmissão (ex.: "polarização reduz a credibilidade do BC, aumentando o prêmio de risco").
+2. **Causalidade reversa**: Marque "sim" se o estudo testa:
+   - **Crise → Instabilidade política** (ex.: "a crise de 2015 aumentou a polarização").
+   - **Instabilidade → Crise** (ex.: "a polarização em 2018 levou à queda da governabilidade e piorou a crise fiscal").
+3. **Fallbacks**: Se um índice não estiver disponível (ex.: EPU para Brasil), registre:
+   - Alternativa usada (ex.: "volatilidade de ativos em janelas eleitorais").
+   - Limitação (ex.: "sensível a choques de mercado").
+
+---
+
+### **4. SEPARAÇÃO POR HORIZONTE (H0–H3) COM ÊNFASE EM 24–48M**
+*(Mantém estrutura original, mas adiciona **campo obrigatório de contraste com não crise**.)*
+
+| **Horizonte** | **Critério de Classificação**                          | **Exemplo de Estudo**                          | **Contraste com Não Crise**          |
+|---------------|-------------------------------------------------------|-----------------------------------------------|---------------------------------------|
+| H2 (24–36m)   | Indicador disponível 24–36 meses antes do evento     | "Alavancagem corporativa em 2013 prediz crise de 2016" | "Mesma alavancagem em 2010, mas sem crise" |
+| H3 (36–48m)   | Indicador disponível 36–48 meses antes do evento     | "Polarização em 2015 prediz crise de 2018"   | "Polarização em 2012 não levou a crise" |
+
+---
+
+### **5. MÉTODOS E VALIDAÇÃO ROBUSTA (COM ÊNFASE EM INTERAÇÃO E FALLBACKS)**
+*(Adiciona **seção obrigatória de teste de interação** e **validação de fallbacks**.)*
+
+#### **a) Métodos para Interação (A7)**
+- **Modelos com termos de interação**:
+  - Exemplo: `ΔPIB = β0 + β1 Polarização + β2 Independência_BC + β3 (Polarização × Independência_BC) + ε`.
+  - Registre o coeficiente `β3` e seu significado.
+- **Análise de sobrevivência**:
+  - Exemplo: "Estudo usa hazard model para testar como polarização afeta a probabilidade de crise".
+
+#### **b) Validação de Fallbacks (A6)**
+- **Comparação com dados reais**:
+  - Exemplo: "Estudo compara crédito/PIB com EBITDA quando disponível e encontra correlação de 0.85".
+- **Teste de robustez**:
+  - Exemplo: "Resultados se mantêm mesmo usando inadimplência setorial como proxy".
+
+#### **c) Controle de Overfitting**
+- **Métodos obrigatórios**:
+  - Penalização Lasso/Elastic-Net.
+  - Validação fora da amostra (OOS) com janela rolante.
+  - Correção para múltiplos testes (ex.: Bonferroni).
+
+---
+
+### **6. ESTRATÉGIA DE BUSCA COMBINADA (S7: PROTOCOLO DE REVISÃO SISTEMÁTICA)**
+*(Revisa strings para incluir **interação**, **fallbacks** e **contraste com não crise**.)*
+
+#### **a) Strings de Busca por Bloco**
+| **Bloco**       | **String Principal (Português)**                                                                 | **String Principal (Inglês)**                                                                 | **String Principal (Espanhol)**                                                                 |
+|-----------------|------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------|
+| **A6/A7**       | ("interação" OR "joint effect" OR "coefficient on") AND ("polarização" OR "fragmentação" OR "independência do BC") AND ("24 meses" OR "48 meses" OR "horizonte longo") AND ("fallback" OR "proxy" OR "dados faltantes") AND ("crise" AND "não crise" OR "false alarms" OR "successful prevention") | ("interaction" OR "joint effect" OR "coefficient on") AND ("polarization" OR "legislative fragmentation" OR "central bank independence") AND ("24 months" OR "48 months" OR "long horizon") AND ("fallback" OR "proxy" OR "missing data") AND ("crisis" AND "no crisis" OR "false alarms" OR "successful prevention") | ("interacción" OR "efecto conjunto" OR "coeficiente de") AND ("polarización" OR "fragmentación legislativa" OR "independencia del banco central") AND ("24 meses" OR "48 meses" OR "horizonte largo") AND ("fallback" OR "proxy" OR "datos faltantes") AND ("crisis" AND "no crisis" OR "falsas alarmas" OR "prevención exitosa") |
+| **A6 (Fallbacks)** | ("EBITDA" OR "alavancagem corporativa") AND ("proxy" OR "fallback" OR "dados faltantes") AND ("crédito/PIB" OR "inadimplência setorial" OR "SCR do BCB") AND ("Brasil" OR "México" OR "Argentina") | ("EBITDA" OR "corporate leverage") AND ("proxy" OR "fallback" OR "missing data") AND ("credit/PIB" OR "sectoral default" OR "central bank balance sheet") AND ("Brazil" OR "Mexico" OR "Argentina") | ("EBITDA" OR "apalancamiento corporativo") AND ("proxy" OR "fallback" OR "datos faltantes") AND ("crédito/PIB" OR "incumplimiento sectorial" OR "balances del banco central") AND ("Brasil" OR "México" OR "Argentina") |
+| **A7 (Interação)** | ("polarização" OR "fragmentação" OR "independência do BC") AND ("interação" OR "joint effect" OR "coefficient on") AND ("crise" AND "não crise" OR "false alarms") | ("polarization" OR "fragmentation" OR "central bank independence") AND ("interaction" OR "joint effect" OR "coefficient on") AND ("crisis" AND "no crisis" OR "false alarms") | ("polarización" OR "fragmentación" OR "independencia del banco central") AND ("interacción" OR "efecto conjunto" OR "coeficiente de") AND ("crisis" AND "no crisis" OR "falsas alarmas") |
+
+#### **b) Bases e Filtros**
+- **Bases prioritárias**:
+  - Google Scholar, Semantic Scholar, RePEc/IDEAS, NBER, SSRN, SciELO, Redalyc.
+  - Literatura cinzenta: FMI Working Papers, BIS Papers, Banco Central do Brasil, CEPAL, IPEA.
+- **Filtros obrigatórios**:
+  - Idioma: Português, Inglês, Espanhol.
+  - Período: 2000–2023 (para capturar crises recentes e estudos com dados longos).
+  - Tipo: Artigos revisados, documentos de trabalho, capítulos de livro.
+
+#### **c) Bola de Neve**
+- Para os **20 estudos mais centrais**, examine:
+  - Referências citadas (para encontrar estudos antigos).
+  - Trabalhos que os citam (para encontrar atualizações).
+
+---
+
+### **7. META, COTAS, INCLUSÃO, EXCLUSÃO E DEDUPLICAÇÃO (COM ÊNFASE EM A6/A7)**
+*(Revisa cotas para priorizar **interação** e **fallbacks**.)*
+
+| **Bloco**       | **Cota Mínima** | **Critério de Inclusão**                                                                 | **Critério de Exclusão**                                                                 |
+|-----------------|-----------------|----------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------|
+| **A6 (Empresas/Famílias/Emprego)** | 35             | Estudo testa **fallbacks** (ex.: crédito/PIB como proxy para EBITDA) **e** faz contraste com não crise. | Sem operacionalização de fallbacks ou sem contraste com não crise.                     |
+| **A7 (Política/Instituições)**     | 25             | Estudo testa **interação quantitativa** (ex.: polarização × independência do BC) **e** causalidade reversa. | Sem teste de interação ou sem discussão de causalidade reversa.                          |
+| **B0 (Métodos)**                  | 25             | Estudos sobre **sistemas de alerta**, **falsos alarmes** ou **validação de fallbacks**. | Métodos sem aplicação empírica.                                                         |
+| **B1 (Externo)**                  | 18             | Estudos que ligam **fluxos de capital** ou **conta corrente** a crises com horizonte 24–48m. | Sem horizonte longo ou sem mecanismo de transmissão claro.                               |
+| **B2 (Fiscal/Dívida)**            | 18             | Estudos que testam **dívida pública em moeda local** e **estresse doméstico** (ex.: leilões desertos). | Sem foco em dívida local ou sem horizonte 24–48m.                                         |
+| **B4 (Crédito/Bancos)**            | 22             | Estudos que analisam **hiato crédito/PIB** ou **alavancagem bancária** com horizonte longo. | Sem teste de crédito ou sem contraste com não crise.                                     |
+| **B5 (Câmbio)**                   | 18             | Estudos que ligam **desalinhamento cambial** ou **reservas** a crises com horizonte 24–48m. | Sem mecanismo de transmissão claro.                                                      |
+| **B8 (Commodities)**              | 10             | Estudos que testam **termos de troca** ou **choques de oferta** com horizonte longo.      | Sem horizonte 24–48m.                                                                     |
+| **B9 (Preços de Ativos)**         | 10             | Estudos que ligam **spreads de crédito** ou **EMBI** a crises com horizonte longo.        | Sem horizonte 24–48m.                                                                     |
+| **B11 (Choques Globais)**         | 6              | Estudos sobre **guerras**, **pandemias** ou **fragmentação comercial** com impacto em emergentes. | Sem aplicação a economias emergentes.                                                   |
+
+**Regras adicionais**:
+- **Deduplicação**: Por DOI normalizado (minúsculas, sem "https://doi.org/"). Sem DOI, por título normalizado + autor + ano.
+- **Exclusão automática**:
+  - Estudos sem teste de **interação** (A7) ou **fallbacks** (A6).
+  - Estudos que **não comparam crise vs. não crise**.
+  - Estudos sem horizonte **24–48m** (exceto B0, que pode incluir métodos genéricos).
+
+---
+
+### **8. TABELA DE EXTRAÇÃO (COM COLUNAS ADICIONAIS PARA A6/A7)**
+*(Adiciona **colunas obrigatórias para interação (A7) e fallbacks (A6)**.)*
+
+| **Coluna**                          | **Descrição**                                                                                                                                                                                                 | **Exemplo de Preenchimento**                                                                 |
+|-------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------|
+| **interacao_testada**               | Sim/Não + descrição da interação testada (ex.: "polarização × independência do BC: coeficiente -0.3 [p<0.05]").                                                                                     | "Sim: fragmentação × cumprimento de regras fiscais (β = -0.4, p<0.01)"                      |
+| **causalidade_reversa**             | Sim/Não + descrição (ex.: "crise fiscal → queda na governabilidade").                                                                                                                                 | "Sim: teste de VAR mostra que crise de 2015 aumentou polarização em 2 anos."              |
+| **fallback_operacionalizado**        | Sim/Não + métrica usada (ex.: "crédito/PIB como proxy para EBITDA") + fonte + limitação.                                                                                                                   | "Sim: crédito corporativo/PIB (SCR do BCB), viés de setores financeiros."                   |
+| **contraste_não_crise**             | Sim/Não + descrição (ex.: "mesma alavancagem em 2010 e 2008, mas só 2008 teve crise").                                                                                                                       | "Sim: informalidade subiu em 2010 e 2014, mas só 2014 teve crise."                          |
+| **validacao_fallback**               | Sim/Não + método de validação (ex.: "comparação com EBITDA quando disponível").                                                                                                                           | "Sim: correlação de 0.85 entre crédito/PIB e EBITDA em setores não financeiros."          |
+| **grau_evidencia_a6_a7**             | A/B/C/D + justificativa (ex.: "A por teste de interação + contraste com não crise").                                                                                                                       | "A: teste de polarização × independência do BC + validação de fallbacks."                 |
+
+---
+### **9. REGRAS DE HONESTIDADE E INTEGRIDADE (COM ÊNFASE EM VERIFICAÇÃO DE FALLBACKS E INTERAÇÃO)**
+*(Adiciona **verificação obrigatória de fallbacks e interação**.)*
+
+1. **Verificação de DOI/URL**:
+   - Confirme que o DOI/URL **corresponde ao título e autores**.
+   - Se não corresponder, **exclua o estudo** e anote na coluna `observacoes`.
+
+2. **Verificação de Fallbacks (A6)**:
+   - Para cada proxy usada (ex.: crédito/PIB), verifique:
+     - **Fonte** (ex.: SCR do BCB).
+     - **Limitação** (ex.: "subestima alavancagem em setores financeiros").
+   - Se o estudo **não operacionaliza o fallback**, exclua ou marque como grau **C**.
+
+3. **Verificação de Interação (A7)**:
+   - Para cada estudo em A7, verifique:
+     - Se há **termo de interação** no modelo (ex.: `polarização × independência do BC`).
+     - Se há **discussão de causalidade reversa**.
+   - Se não houver, exclua ou marque como grau **C**.
+
+4. **Prerregistro**:
+   - Antes de iniciar as buscas, registre:
+     - **Data de início**.
+     - **Bases consultadas** (Google Scholar, RePEc, etc.).
+     - **Strings de busca** (ex.: `"interaction" AND "polarization" AND "central bank independence"`).
+     - **Critérios de elegibilidade** (ex.: "estudos que testam interação quantitativa ou fallbacks").
+
+5. **Relatório de Desvios**:
+   - Ao final, anote:
+     - **Desvios do protocolo** (ex.: "adicionamos 5 estudos em A7 por falta de material em A6").
+     - **Lacunas não preenchidas** (ex.: "nenhum estudo testou causalidade reversa em Argentina").
+
+---
+
+### **10. EXECUÇÃO EM LOTES PLANEJADA (COM ÊNFASE EM A6/A7)**
+*(Revisa lotes para priorizar **fallbacks** e **interação**.)*
+
+| **Lote** | **Foco Principal**                          | **Critérios de Inclusão**                                                                 | **Meta de Estudos** |
+|----------|--------------------------------------------|----------------------------------------------------------------------------------------|---------------------|
+| L1       | **A7 (Política e Instituições)**           | Estudos que testam **interação quantitativa** (ex.: polarização × independência do BC) **e** causalidade reversa. | 25                 |
+| L2       | **A6 (Empresas, Famílias e Emprego)**      | Estudos que operacionalizam **fallbacks** (ex.: crédito/PIB como proxy para EBITDA) **e** fazem contraste com não crise. | 35                 |
+| L3       | **B0 (Métodos e Sistemas de Alerta)**      | Estudos sobre **falsos alarmes**, **validação de fallbacks** ou **interação política-macro**. | 25                 |
+| L4       | **B1 (Externo) + B5 (Câmbio)**             | Estudos que ligam **fluxos de capital** ou **reservas** a crises com horizonte 24–48m. | 30                 |
+| L5       | **B2 (Fiscal/Dívida) + B3 (Monetário)**    | Estudos sobre **dívida em moeda local** e **estresse doméstico** (ex.: leilões desertos). | 30                 |
+| L6       | **B4 (Crédito/Bancos) + B9 (Preços de Ativos)** | Estudos sobre **hiato crédito/PIB** ou **spreads de crédito** com horizonte longo.      | 32                 |
+| L7       | **B8 (Commodities) + B11 (Choques Globais)** | Estudos sobre **termos de troca** ou **guerras** com impacto em emergentes.           | 16                 |
+| L8       | **Brasil e Países Comparáveis**            | Estudos sobre **Brasil 2014–2016**, **México 1994–1995**, etc., com contraste com não crise. | 20                 |
+| L9       | **Bola de Neve e Lacunas**                 | Referências dos estudos centrais e lacunas dos lotes anteriores.                        | 10                 |
+
+**Regras de execução**:
+- **Ordem de prioridade**: L1 (A7) e L2 (A6) devem ser concluídos primeiro.
+- **Deduplicação**: Consulte a lista acumulada de DOIs antes de cada lote.
+- **Relatório por lote**:
+  - Tabela em CSV/Markdown.
+  - Contagem por bloco, horizonte, nível de leitura e grau de evidência.
+  - Lista de "não encontrado".
+  - Lista acumulada de DOIs para o próximo lote.
+
+---
+### **11. ENTREGA FINAL**
+Ao final, entregue:
+1. **Tabela consolidada** (CSV/Markdown) com **200+ estudos únicos**.
+2. **Relatório de síntese** com:
+   - **Total de estudos por bloco** (ex.: A6 = 35, A7 = 25).
+   - **Estudos que servem para 24–48m** (ex.: 120/200).
+   - **Estudos com contraste de não crise** (ex.: 150/200).
+   - **Lacunas não preenchidas** (ex.: "nenhum estudo testou causalidade reversa em Colômbia").
+3. **Lista de DOIs verificados** (para auditoria).
+
+---
