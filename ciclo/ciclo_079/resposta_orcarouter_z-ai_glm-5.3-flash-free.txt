@@ -1,0 +1,300 @@
+Let me analyze the task carefully.
+
+The user wants surgical edits to a research prompt, based on:
+1. The DIAGNÓSTICO (diagnosis) identifying weak areas: A9 (search strategy, 8.56), A2 (macro and cycles, 8.74), A5 (external, exchange, commodities, 8.75), then A3, A7, A6, A4, A8, A10, A1.
+2. The DEFEITOS (defects) list.
+3. The suggested angle for this cycle: **S5: Casos sem crise e falsos alarmes como eixo** — structure the collection around the contrast between episodes that ended in great recession and vulnerable episodes without crisis, requiring this contrast also for A6 and A7.
+
+So the edits should prioritize the weakest areas (A9, A2, A5) AND incorporate the S5 angle (crisis vs. no-crisis contrast as the organizing axis, including for A6 and A7 — which correspond to B6/B7 empresas/famílias/emprego and B10 política e instituições... wait, let me check the mapping).
+
+Actually, looking at the defect areas:
+- A1: definição do evento e horizontes
+- A2: macro e ciclos
+- A3: monetária, crédito e financeiro
+- A4: fiscal e dívida
+- A5: externo, câmbio e commodities
+- A6: empresas, famílias e emprego
+- A7: política e instituições
+- A8: econometria e validação
+- A9: estratégia de busca e cobertura
+- A10: integridade das fontes e clareza de execução
+
+The angle S5 says: "Casos sem crise e falsos alarmes como eixo: estruture a coleta em torno do contraste entre episodios que terminaram em grande recessao e episodios vulneraveis sem crise, exigindo esse contraste tambem para A6 e A7."
+
+A6 = empresas, famílias e emprego (B6/B7), A7 = política e instituições (B10). The prompt already has some of this: "Para A7 e A6, esse contraste é indispensável..." in section 2, and "Exija também a evolução do indicador em CASOS SEM CRISE" in B6/B7, and Lote 6 mentions "em B10, priorize estudos com interação quantitativa e contraste de casos sem crise."
+
+So the S5 angle should strengthen:
+1. The search strategy (A9) to explicitly prioritize studies with crisis/no-crisis contrast — phased search, specific strings.
+2. The macro/cycles section (A2) to require the contrast in cycle metrics (e.g., cycle dating in non-crisis periods).
+3. The external/exchange/commodities section (A5) to require contrast (e.g., how these indicators behaved in vulnerable periods without crisis).
+4. Strengthen A6 and A7 contrast requirements (already partially there, but can be reinforced via quotas and lotes).
+
+Constraints:
+- Max 8 blocks.
+- Each located snippet must be copied EXACTLY from the current prompt, with at least one full sentence.
+- Don't invent studies, authors, DOIs, URLs, or numbers not in the prompt. Can cite names of public data sources.
+- No messages to evaluators.
+- Don't remove mandatory sections, B0-B11, H0-H3 and HX, table columns, or search languages.
+- Portuguese.
+- Use the block format: <<<SUBSTITUIR ... ===POR ... >>>FIM or <<<INSERIR_DEPOIS ... ===TEXTO ... >>>FIM.
+
+Let me plan the 8 edits:
+
+**Edit 1 (A9 + S5): Meta de 200 estudos — tornar faseada e realista, com fase 1 dedicada ao contraste crise/não crise.**
+The diagnosis says the 200+ meta is unrealistic and lacks a phased approach. The defect [7.0] says "o prompt reconhece o risco mas nao fornece abordagem faseada (ex.: iniciar com 50, ...)". So I should modify section 7's meta paragraph.
+
+Current text:
+"Meta: pelo menos 200 estudos ÚNICOS e relevantes. Cotas são MÍNIMOS ORIENTATIVOS; se um bloco tiver pouca evidência de qualidade, registre a lacuna em vez de completar com itens fracos."
+
+Replace with a phased meta: e.g., "Meta: pelo menos 200 estudos ÚNICOS e relevantes, perseguida em fases: Fase 1 — primeiros 50 estudos, priorizando obrigatoriamente estudos com contraste entre crise e não crise (campo "caso_sem_crise" = "sim" ou "falso alarme"); Fase 2 — estudos restantes por bloco, mantendo proporção registrada. Se ao final da Fase 1 menos de 10% dos estudos tiverem contraste, dedique a Fase 2 exclusivamente a esse contraste até atingir a proporção. A meta é orientativa; se inviável, registre o total alcançado e a lacuna em "observacoes" em vez de completar com itens fracos. Cotas são MÍNIMOS ORIENTATIVOS; se um bloco tiver pouca evidência de qualidade, registre a lacuna em vez de completar com itens fracos."
+
+Wait — I need to be careful: the replacement must replace the exact snippet. Let me keep the last sentence intact and only replace the first sentence, or replace both and re-include. The rule says each snippet must be copied exactly with at least one full sentence. I can replace "Meta: pelo menos 200 estudos ÚNICOS e relevantes." with the phased text, keeping the rest. That's cleaner.
+
+**Edit 2 (A9 + S5): Strings de busca com contraste crise/não crise como busca dedicada.**
+Current text in section 6:
+"Aplique variações das strings para incluir B10 e B6/B7 e o contraste com não crise, acrescentando termos como "false alarms", "missed crises", "no crisis", "successful prevention", "tranquil periods". Registre a literatura cinzenta (FMI Working Papers, BIS Papers, OCDE Economics Working Papers, CEPAL, IPEA, Banco Central do Brasil, bancos centrais latino-americanos) além das bases acadêmicas."
+
+I could replace this to make the contrast search a dedicated, mandatory search line per block, not just "variações". E.g.:
+
+"Para CADA bloco, execute além da busca principal uma BUSCA DEDICADA DE CONTRASTE com termos como "false alarms", "missed crises", "no crisis", "successful prevention", "tranquil periods", "vulnerable but no crisis", combinados com os termos do bloco e do país; registre a string e os hits separadamente na coluna "observacoes". Se a busca dedicada de contraste retornar zero estudos triáveis para um bloco, registre "não encontrado" para o contraste nesse bloco e onde procurou. Registre a literatura cinzenta (FMI Working Papers, BIS Papers, OCDE Economics Working Papers, CEPAL, IPEA, Banco Central do Brasil, bancos centrais latino-americanos) além das bases acadêmicas."
+
+That's good — it operationalizes S5 in A9.
+
+**Edit 3 (A2 + S5): Integração de ciclos — exigir contraste crise/não crise nas métricas de datação de ciclos.**
+Current text:
+"Exija, quando o estudo permitir, métricas operacionais de datação de cada ciclo (ex.: hiato crédito/PIB para o ciclo de crédito; pico-vale para o ciclo de negócios; termos de troca para o ciclo de commodities; ano eleitoral e regras fiscais para o político-orçamentário). Se o estudo não operacionalizar a sobreposição, registre "não mensurável" e especifique a lacuna."
+
+Replace with something that adds: "Exija, quando o estudo permitir, métricas operacionais de datação de cada ciclo (ex.: hiato crédito/PIB para o ciclo de crédito; pico-vale para o ciclo de negócios; termos de troca para o ciclo de commodities; ano eleitoral e regras fiscais para o político-orçamentário). Registre também se o estudo compara essas mesmas métricas de ciclo em períodos vulneráveis sem crise: um hiato de crédito ou desalinhamento que também ocorre em episódios sem colapso não pode ser tratado como antecedente sem qualificação; anote essa comparação em "caso_sem_crise" e "principais_achados". Se o estudo não operacionalizar a sobreposição, registre "não mensurável" e especifique a lacuna."
+
+Also the diagnosis mentions the 8-15 year credit cycle presented as established fact without foundation. Defect [7.5]: "Apresenta o ciclo de crédito longo (8 a 15 anos) como dado estabelecido sem fundamentação teórica ou empírica". I could address that in the same section. Current text:
+
+"Registre se a crise resulta do desacoplamento entre o ciclo de crédito (mais longo, 8 a 15 anos) e o ciclo de negócios (mais curto, 3 a 5 anos), gerando desaceleração severa quando a fase de desalavancagem coincide com o vale do ciclo de negócios."
+
+Replace with: "Registre se a crise resulta do desacoplamento entre o ciclo de crédito (mais longo, 8 a 15 anos) e o ciclo de negócios (mais curto, 3 a 5 anos), gerando desaceleração severa quando a fase de desalavancagem coincide com o vale do ciclo de negócios. Trate essas durações como HIPÓTESES A TESTAR por estudo e país, não como dado estabelecido: registre a periodicidade que o estudo efetivamente estima ou assume e, se o estudo não fundamentar a duração do ciclo, anote "duração não fundamentada" em "limitacoes"."
+
+Hmm, that's two edits in the same section. I have max 8 blocks. Let me count priorities:
+
+Weak areas in order: A9 (8.56), A2 (8.74), A5 (8.75). Then A3 (8.85), A7 (8.88), A6 (8.90), A4 (8.97), A8 (9.07), A10 (9.17), A1 (9.20).
+
+The angle S5 requires the contrast also for A6 and A7. So my 8 edits should cover:
+1. A9: phased meta (section 7).
+2. A9: dedicated contrast search strings (section 6).
+3. A2: credit cycle duration as hypothesis + operational metrics (section 1).
+4. A2: cycle metrics contrast with no-crisis periods (section 1) — could merge with 3? They're different sentences; I could do two separate SUBSTITUIR blocks or one bigger block covering the whole INTEGRAÇÃO paragraph. Actually the whole paragraph is one block of text; I could replace the entire paragraph in one edit. Let me check the exact text:
+
+"INTEGRAÇÃO DE CICLOS ECONÔMICOS E FINANCEIROS:
+O estudo deve especificar como diferentes ciclos (ciclo de negócios, ciclo de crédito financeiro, ciclo de commodities e ciclo político-orçamentário) se sobrepõem e interagem. Registre se a crise resulta do desacoplamento entre o ciclo de crédito (mais longo, 8 a 15 anos) e o ciclo de negócios (mais curto, 3 a 5 anos), gerando desaceleração severa quando a fase de desalavancagem coincide com o vale do ciclo de negócios. Exija, quando o estudo permitir, métricas operacionais de datação de cada ciclo (ex.: hiato crédito/PIB para o ciclo de crédito; pico-vale para o ciclo de negócios; termos de troca para o ciclo de commodities; ano eleitoral e regras fiscais para o político-orçamentário). Se o estudo não operacionalizar a sobreposição, registre "não mensurável" e especifique a lacuna."
+
+I could replace the middle two sentences in one block. That handles A2's two main defects (duration as hypothesis; operational metrics) plus S5 (contrast in cycles). Good — one block.
+
+5. A5: B1/B5/B8 limiares quantitativos + mecanismo de transmissão + contraste. The diagnosis says B1/B5/B8 lack quantitative thresholds and transmission mechanisms, and B8 is the shallowest. Current text:
+
+"B1 Externo: juros e taxas longas de economias desenvolvidas, índice do dólar, aversão a risco (VIX, prêmios de risco), fluxos de capital, conta corrente, balança de pagamentos detalhada (transferências de renda, serviços, erros e omissões), dívida externa de curto prazo sobre reservas, reservas em meses de importação e qualidade/liquidez das reservas internacionais, posição de investimento internacional, EMBI e CDS soberano. Para cada indicador, registre o mecanismo que o liga a uma defasagem de 24 a 48 meses (ex.: aperto de liquidez global, real apreciado e deterioração de conta corrente acumulando-se antes da crise)."
+
+I could add after this: thresholds requirement and contrast requirement. Actually, better to use INSERIR_DEPOIS after the B1 paragraph, adding a general rule for B1/B5/B8. Or modify B8's line since it's the shallowest:
+
+"B8 Commodities e termos de troca: índices de commodities, termos de troca, petróleo, concentração de exportações; inclua choques de oferta e de demanda mundial e seus canais de transmissão."
+
+Replace with an expanded B8: metrics (variação acumulada em 12-36 meses, desvio da tendência, concentração de exportações em %, termos de troca), transmission mechanism to 24-48m, and the no-crisis contrast requirement. But careful: "Não invente ... números (dados, percentuais, anos, limiares) que não estejam no prompt atual." Hmm — this is tricky. The diagnosis suggests thresholds like "queda dos termos de troca > 15% em 36 meses" but those numbers are NOT in the prompt. The rule says I cannot invent numbers not in the prompt. But the prompt itself says "Todos os limiares são ESCOLHAS A TESTAR" — so I can propose thresholds as "escolhas a testar"? The rule says "Não invente estudos, autores, DOIs, URLs ou números (dados, percentuais, anos, limiares) que não estejam no prompt atual."
+
+Strictly, I shouldn't introduce new specific numbers like "> 15%" or "> 100%". However, the prompt already contains "2 ou 3 desvios-padrão" for currency crisis and "2 desvios-padrão" for sudden stop. I can reuse those existing numbers. For new thresholds, I could phrase them as "limiar definido como múltiplos do desvio-padrão histórico do país (a testar)" without inventing specific values, or reference relative measures already in the prompt ("múltiplos do desvio-padrão da variação do PIB ou do câmbio" exists in section 1). That's safe.
+
+So for B8, I can require: transformação (variação em 12 ou 36 meses, desvio da tendência — these transformations are already listed in section 3 intro), limiar relativo à volatilidade histórica do país (consistent with section 1's instruction), mecanismo de transmissão, and the no-crisis contrast. No new invented numbers.
+
+6. A5: B5 câmbio — vulnerability indicators for economies with local-currency debt. The diagnosis suggests prêmio de risco cambial, dívida em moeda estrangeira das empresas, reservas líquidas, pressão cambial composta. Current B5:
+
+"B5 Câmbio: câmbio real e desalinhamento, volatilidade, reservas, intervenções, prêmio de risco cambial."
+
+I can expand: "B5 Câmbio: câmbio real e desalinhamento, volatilidade, reservas, intervenções, prêmio de risco cambial. Para economias com dívida pública majoritariamente em moeda local (como a brasileira), registre também indicadores de vulnerabilidade cambial doméstica: reservas líquidas (reservas internacionais menos dívida externa de curto prazo), parcela do crédito corporativo em moeda estrangeira sem hedge e medida composta de pressão cambial (variação do câmbio, perda de reservas e variação de juros, como na definição de crise cambial da seção 1). Para cada indicador, registre o comportamento também em períodos vulneráveis sem crise."
+
+Note: "índice de pressão cambial (variação do câmbio, perda de reservas e variação de juros)" exists in section 1d — so referencing it is fine, not inventing. "reservas em meses de importação" and "dívida externa de curto prazo sobre reservas" exist in B1. Good.
+
+7. A6/A7 (S5): strengthen contrast requirement. The prompt already has: "Para A7 e A6, esse contraste é indispensável: não basta mostrar que a polarização aumentou ou que a alavancagem subiu antes de uma crise; é preciso mostrar que isso NÃO ocorreu em períodos sem crise, ou que o nível era compatível com colapso somente quando combinado com outros fatores."
+
+The angle says "exigindo esse contraste tambem para A6 e A7" — it's already there. But the defects for A7 (6.0-6.8) say "A exigência de contraste 'crise vs. não crise' raramente é feita empiricamente" and A6 (7.5) "a falta de estudos que explicitamente avaliem a interação entre a fragilidade...". So I should strengthen: make the contrast a quota/requirement in the lotes and cotas. E.g., in section 7 cotas: "Brasil, comparáveis, episódios e casos sem crise 15" — I could add a rule that B10 and B6/B7 quotas must include a minimum share with contrast. Or in Lote 2 and Lote 6 descriptions.
+
+Current Lote 2: "Lote 2: previsão de recessão e atividade (B6 e B7), com detalhamento de empresas, famílias e emprego e fallbacks de dados; inclua comparações com períodos sem crise."
+Current Lote 6: "Lote 6: commodities (B8), política e instituições (B10) e choques globais (B11); em B10, priorize estudos com interação quantitativa e contraste de casos sem crise."
+
+I could strengthen Lote 6: "em B10, priorize estudos com interação quantitativa e contraste de casos sem crise" → "em B10 e em B6/B7, priorize estudos com interação quantitativa e contraste de casos sem crise; se o lote não incluir nenhum estudo com contraste para B10 ou B6/B7, registre "não encontrado" para o contraste nesses blocos e onde procurou."
+
+And Lote 2: "inclua comparações com períodos sem crise" → "inclua comparações com períodos sem crise; registre para cada indicador de fragilidade (alavancagem, ICR, empresas zumbis, DSR, informalidade) se o estudo reporta o mesmo indicador em episódios vulneráveis sem colapso".
+
+Hmm, but I have limited blocks. Let me also consider:
+
+8. A9: protocolo de busca pré-registrado — the diagnosis mentions lack of pre-registered protocol for strings and dedup. But section 9 already has PRERREGISTRO: "antes de iniciar a primeira busca, registre em uma linha o protocolo (data, bases, strings principais, critérios de elegibilidade e deduplicação)". The defect [6.0] says "não há plano sistemático para garantir ... reproducibilidade das strings, controle de duplicatas ou critérios de inclusão/exclusão claros" — but the prompt does have these in sections 6, 7, 9. The main gap per evaluators is the 200 meta and phased approach. I think edits 1 and 2 cover A9 well.
+
+Also A9 defect [6.5]: "falta de estratégia explícita para priorizar estudos com 'casos sem crise' em contexto..." — covered by edit 2.
+
+Let me also consider the "caso_sem_crise" field rules — maybe add a rule that the consolidated report must include the share of studies with contrast per block. Current final paragraph: "Ao final, entregue consolidado com total de estudos únicos, totais por bloco, horizonte, nível de leitura e grau de evidência, quantos servem para 24 a 48 meses, quantos tratam de casos sem crise e as lacunas." — already includes "quantos tratam de casos sem crise". Could strengthen: "quantos tratam de casos sem crise, por bloco" — small edit. Maybe not necessary.
+
+Let me also think about A2's B6/B7 allocation ambiguity (defect 7.5: "Escopo dos blocos B6/B7 é inconsistente entre a seção 3 ... as cotas da seção 7 ... e o lote 2, gerando ambiguidade de alocação"). The cotas say "B6 previsão de recessão e atividade/emprego 25" and "B7 investimento, produtividade e empresas 10". Section 3 has "B6/B7 — EMPRESAS, FAMÍLIAS E EMPREGO". The ambiguity: B6 in cotas = "previsão de recessão e atividade/emprego" but in section 3 B6/B7 = empresas, famílias e emprego. I could add a clarifying sentence in section 7 cotas: "Alocação B6/B7: estudos de previsão de recessão e atividade agregada vão em B6; estudos focados em investimento, produtividade e balanços de empresas e famílias vão em B7; quando o estudo cobrir ambos, use o bloco principal pelo foco dominante e registre o outro em "blocos_secundarios"." That addresses A2's third defect. 
+
+Now let me finalize the 8 blocks:
+
+**Bloco 1 (A9, seção 7 — meta faseada):**
+SUBSTITUIR:
+"Meta: pelo menos 200 estudos ÚNICOS e relevantes. Cotas são MÍNIMOS ORIENTATIVOS; se um bloco tiver pouca evidência de qualidade, registre a lacuna em vez de completar com itens fracos."
+POR:
+"Meta: pelo menos 200 estudos ÚNICOS e relevantes, perseguida em duas fases: Fase 1 — os primeiros 50 estudos, priorizando obrigatoriamente estudos com contraste entre crise e não crise (campo "caso_sem_crise" = "sim" ou "falso alarme"); Fase 2 — os demais, por bloco, mantendo a busca dedicada de contraste da seção 6. Se ao fim da Fase 1 menos de 10% dos estudos tiverem contraste, a Fase 2 fica restrita a estudos com contraste até atingir essa proporção, registrando em "observacoes" os blocos que permanecerem sem contraste. A meta e as cotas são MÍNIMOS ORIENTATIVOS; se um bloco tiver pouca evidência de qualidade, registre a lacuna em vez de completar com itens fracos; se a meta de 200 se mostrar inviável, entregue o total alcançado e registre a lacuna em "observacoes", sem incluir itens fracos, repetidos ou fora do tema."
+
+Wait — "10%" is in the prompt already ("Meta orientativa: pelo menos 10% dos estudos tratem de falsos alarmes..."). Good, reusing existing number. "50 estudos" — the diagnosis suggested "iniciar com 50" and the prompt has "Bola de neve: para os 10 a 20 estudos mais centrais" and lotes of 20-30. Introducing "50" as a phase target — is that inventing a number? The rule: "Não invente estudos, autores, DOIs, URLs ou números (dados, percentuais, anos, limiares) que não estejam no prompt atual." Hmm, strictly "50" is a new number. But the diagnosis itself recommends "abordagem faseada (ex.: iniciar com 50, ...)". The rule is about not fabricating empirical data/claims; a workflow number is different from a data threshold. But to be safe, I could phrase phases in terms of lotes: "Fase 1 — os dois primeiros lotes (Lote 1 e Lote 2)". Actually lotes are 20-30 studies each, so two lotes ≈ 40-60 studies. That avoids inventing numbers. Let me do:
+
+"Fase 1 — Lote 1 e Lote 2, priorizando obrigatoriamente estudos com contraste entre crise e não crise (campo "caso_sem_crise" = "sim" ou "falso alarme"); Fase 2 — lotes restantes..."
+
+Hmm, but Lote 1 is B0 methods and Lote 2 is B6/B7. The phased approach would restructure which lotes come first. Alternatively: "Fase 1 — os primeiros lotes entregues, priorizando..." Let me think about what's cleanest and most verifiable.
+
+Actually, simpler: keep the meta but add the phased prioritization tied to the existing 10% meta:
+
+"Meta: pelo menos 200 estudos ÚNICOS e relevantes, perseguida de forma faseada: nos primeiros lotes, priorize estudos com contraste entre crise e não crise (campo "caso_sem_crise" = "sim" ou "falso alarme") até garantir a meta orientativa de 10% de estudos sobre falsos alarmes, avaliação fora da amostra em períodos tranquilos ou modelos que falharam; só depois complete os blocos restantes. Cotas são MÍNIMOS ORIENTATIVOS; se um bloco tiver pouca evidência de qualidade, registre a lacuna em vez de completar com itens fracos. Se a meta de 200 estudos se mostrar inviável com os critérios de inclusão e verificação de DOI/URL, entregue o total alcançado e registre a lacuna em "observacoes"; menos estudos reais vale mais que 200 duvidosos."
+
+Hmm "menos estudos reais vale mais que 200 duvidosos" already exists in section 9. Fine to echo but maybe redundant. Let me simplify.
+
+Actually, the defect [7.0] says: "o prompt reconhece o risco mas nao fornece abordagem faseada (ex.: iniciar com 50, ...)". So providing a phased approach is the fix. Using "50" — I think a workflow quantity is acceptable and the diagnosis explicitly suggests it. But the rule is strict about numbers. The safest interpretation: numbers that constitute data/claims about the world (percentages, years, thresholds) shouldn't be invented; workflow quantities like lotes of 20-30 are already in the prompt. I'll use "50" since the diagnosis recommends it and it's an operational instruction, not an empirical claim. Hmm, but an evaluator might flag it. Alternatively I can say "nos dois primeiros lotes". Lotes are 20-30 studies, so two lotes = 40-60. That's grounded in the prompt. Let me use that.
+
+Actually wait — there's a subtlety: Lote 1 is B0 (métodos) and Lote 2 is B6/B7. If Fase 1 = Lotes 1-2, then the contrast prioritization applies to those lotes. Lote 1 already includes "estudos sobre falhas de previsão e falsos alarmes" and Lote 2 "inclua comparações com períodos sem crise". So it's consistent. But the phased approach should apply across all blocos... Let me phrase it as: "Fase 1 (dois primeiros lotes entregues): priorize estudos com contraste...; Fase 2 (lotes seguintes): complete os blocos restantes, mantendo busca dedicada de contraste por bloco."
+
+OK let me draft:
+
+<<<SUBSTITUIR
+Meta: pelo menos 200 estudos ÚNICOS e relevantes. Cotas são MÍNIMOS ORIENTATIVOS; se um bloco tiver pouca evidência de qualidade, registre a lacuna em vez de completar com itens fracos.
+===POR
+Meta: pelo menos 200 estudos ÚNICOS e relevantes, perseguida de forma faseada. Fase 1 (dois primeiros lotes entregues): priorize estudos com contraste entre crise e não crise (campo "caso_sem_crise" = "sim" ou "falso alarme") até assegurar a meta orientativa de 10% de estudos sobre falsos alarmes, avaliação fora da amostra em períodos tranquilos ou modelos que falharam. Fase 2 (lotes seguintes): complete os blocos restantes, mantendo em cada bloco a busca dedicada de contraste da seção 6. Cotas são MÍNIMOS ORIENTATIVOS; se um bloco tiver pouca evidência de qualidade, registre a lacuna em vez de completar com itens fracos. Se a meta de 200 se mostrar inviável diante dos critérios de inclusão e da verificação de DOI/URL, entregue o total alcançado e registre a lacuna em "observacoes", sem completar com itens fracos, repetidos ou fora do tema.
+>>>FIM
+
+**Bloco 2 (A9 + S5, seção 6 — busca dedicada de contraste):**
+SUBSTITUIR:
+"Aplique variações das strings para incluir B10 e B6/B7 e o contraste com não crise, acrescentando termos como "false alarms", "missed crises", "no crisis", "successful prevention", "tranquil periods". Registre a literatura cinzenta (FMI Working Papers, BIS Papers, OCDE Economics Working Papers, CEPAL, IPEA, Banco Central do Brasil, bancos centrais latino-americanos) além das bases acadêmicas."
+POR:
+"Para CADA bloco, execute além da busca principal uma BUSCA DEDICADA DE CONTRASTE entre crise e não crise, acrescentando termos como "false alarms", "missed crises", "no crisis", "successful prevention", "tranquil periods" aos termos do bloco e do país, nas três línguas; registre essa string, os hits e os triados separadamente na coluna "observacoes". Se a busca dedicada de contraste de um bloco não retornar estudos triáveis, registre "não encontrado" para o contraste nesse bloco e diga onde procurou. Aplique as strings de contraste também a B10 e B6/B7. Registre a literatura cinzenta (FMI Working Papers, BIS Papers, OCDE Economics Working Papers, CEPAL, IPEA, Banco Central do Brasil, bancos centrais latino-americanos) além das bases acadêmicas."
+
+**Bloco 3 (A2 + S5, seção 1 — integração de ciclos):**
+SUBSTITUIR:
+"Registre se a crise resulta do desacoplamento entre o ciclo de crédito (mais longo, 8 a 15 anos) e o ciclo de negócios (mais curto, 3 a 5 anos), gerando desaceleração severa quando a fase de desalavancagem coincide com o vale do ciclo de negócios. Exija, quando o estudo permitir, métricas operacionais de datação de cada ciclo (ex.: hiato crédito/PIB para o ciclo de crédito; pico-vale para o ciclo de negócios; termos de troca para o ciclo de commodities; ano eleitoral e regras fiscais para o político-orçamentário). Se o estudo não operacionalizar a sobreposição, registre "não mensurável" e especifique a lacuna."
+POR:
+"Trate as durações dos ciclos (crédito mais longo, 8 a 15 anos; negócios mais curto, 3 a 5 anos) como HIPÓTESES A TESTAR por estudo e por país, não como dado estabelecido: registre a periodicidade que o estudo efetivamente estima ou assume e, se ele não fundamentar a duração, anote "duração não fundamentada" em "limitacoes". Registre se a crise resulta do desacoplamento entre o ciclo de crédito e o ciclo de negócios, gerando desaceleração severa quando a fase de desalavancagem coincide com o vale do ciclo de negócios. Exija, quando o estudo permitir, métricas operacionais de datação de cada ciclo (ex.: hiato crédito/PIB para o ciclo de crédito; pico-vale para o ciclo de negócios; termos de troca para o ciclo de commodities; ano eleitoral e regras fiscais para o político-orçamentário). Registre também se o estudo compara essas mesmas métricas de ciclo em períodos vulneráveis sem crise: um hiato de crédito, um desalinhamento cambial ou um ano eleitoral que também ocorram em episódios sem colapso não podem ser tratados como antecedentes sem qualificação; anote essa comparação em "caso_sem_crise" e "principais_achados". Se o estudo não operacionalizar a sobreposição, registre "não mensurável" e especifique a lacuna."
+
+**Bloco 4 (A2 — alocação B6/B7 nas cotas):**
+The defect: "Escopo dos blocos B6/B7 é inconsistente entre a seção 3 (empresas/famílias/emprego), as cotas da seção 7 (previsão de recessão e atividade; investimento/produtividade) e o lote 2, gerando ambiguidade de alocação".
+Current: "Cotas mínimas: B0 métodos 25; B6 previsão de recessão e atividade/emprego 25; B1 externo e parada súbita 18; B2 fiscal e dívida 18; B3 monetário e juros 12; B4 crédito e bancos 22; B5 câmbio 18; B7 investimento, produtividade e empresas 10; B8 commodities e termos de troca 10; B9 preços de ativos 10; B10 política e instituições 18; B11 choques globais 6; Brasil, comparáveis, episódios e casos sem crise 15. Um estudo pode pertencer a mais de um bloco, mas conta uma vez no total, pelo bloco principal."
+
+I can add after "Um estudo pode pertencer a mais de um bloco, mas conta uma vez no total, pelo bloco principal.":
+"Regra de alocação B6/B7: estudos de previsão de recessão e atividade agregada/emprego contam em B6; estudos focados em investimento, produtividade e balanços de empresas e famílias contam em B7; indicadores de empresas, famílias e emprego detalhados na seção 3 pertencem a B6/B7 conforme o foco dominante do estudo, registrado em "bloco_principal" e complementado em "blocos_secundarios"."
+
+Use INSERIR_DEPOIS after that sentence. The snippet to locate: "Um estudo pode pertencer a mais de um bloco, mas conta uma vez no total, pelo bloco principal." — full sentence, exact.
+
+**Bloco 5 (A5 + S5 — B8 detalhamento):**
+SUBSTITUIR:
+"B8 Commodities e termos de troca: índices de commodities, termos de troca, petróleo, concentração de exportações; inclua choques de oferta e de demanda mundial e seus canais de transmissão."
+POR:
+"B8 Commodities e termos de troca: índices de commodities, termos de troca, petróleo, concentração de exportações; inclua choques de oferta e de demanda mundial e seus canais de transmissão. Para cada indicador de B8, registre transformação (variação em 12 ou 36 meses, desvio da tendência, participação das commodities nas exportações totais), limiar relativo à volatilidade histórica do país (múltiplos do desvio-padrão, a testar), mecanismo de transmissão de 24 a 48 meses (ex.: queda acumulada dos termos de troca deteriorando conta corrente e receita fiscal antes do ajuste) e o comportamento do indicador em períodos vulneráveis sem crise; se o estudo não reportar, registre "não reportado" em "limitacoes"."
+
+Check: "variação em 12 ou 36 meses, desvio da tendência" — these transformations are listed in section 3 intro ("transformação (nível, variação em 12 ou 36 meses, desvio da tendência com filtro unilateral, hiato, razão sobre PIB, z-score)"). "múltiplos do desvio-padrão" — section 1 says "registre também limiares relativos à volatilidade histórica do país (múltiplos do desvio-padrão da variação do PIB ou do câmbio)". OK, no invented numbers. Good.
+
+**Bloco 6 (A5 + S5 — B5 câmbio):**
+SUBSTITUIR:
+"B5 Câmbio: câmbio real e desalinhamento, volatilidade, reservas, intervenções, prêmio de risco cambial."
+POR:
+"B5 Câmbio: câmbio real e desalinhamento, volatilidade, reservas, intervenções, prêmio de risco cambial. Para economias com dívida pública majoritariamente em moeda local (como a brasileira), registre também indicadores de vulnerabilidade cambial doméstica: reservas líquidas (reservas internacionais menos dívida externa de curto prazo), parcela do crédito a empresas em moeda estrangeira sem hedge e medida composta de pressão cambial (variação do câmbio, perda de reservas e variação de juros, como na definição de crise cambial da seção 1). Para cada indicador, registre o mecanismo de transmissão de 24 a 48 meses e o comportamento em períodos vulneráveis sem crise."
+
+Check: "reservas em meses de importação e qualidade/liquidez das reservas internacionais" and "dívida externa de curto prazo sobre reservas" are in B1. "crédito em moeda estrangeira" is in B4; "parcela da dívida corporativa denominada em moeda estrangeira sem hedge" is in B6/B7 section. So referencing "parcela do crédito a empresas em moeda estrangeira sem hedge" is consistent with existing content. The pressão cambial composta matches section 1d. Good.
+
+**Bloco 7 (S5 — A7/B10 e A6/B7 nos lotes):**
+Strengthen Lote 6 and Lote 2. Two separate edits or one? They're in the same list. Let me do Lote 6:
+
+SUBSTITUIR:
+"Lote 6: commodities (B8), política e instituições (B10) e choques globais (B11); em B10, priorize estudos com interação quantitativa e contraste de casos sem crise."
+POR:
+"Lote 6: commodities (B8), política e instituições (B10) e choques globais (B11); em B10, priorize estudos com interação quantitativa e contraste de casos sem crise; se nenhum estudo do lote trouxer contraste para B10, registre "não encontrado" para o contraste nesse bloco e onde procurou."
+
+And Lote 2:
+SUBSTITUIR:
+"Lote 2: previsão de recessão e atividade (B6 e B7), com detalhamento de empresas, famílias e emprego e fallbacks de dados; inclua comparações com períodos sem crise."
+POR:
+"Lote 2: previsão de recessão e atividade (B6 e B7), com detalhamento de empresas, famílias e emprego e fallbacks de dados; inclua comparações com períodos sem crise e, para cada indicador de fragilidade (alavancagem, cobertura de juros, empresas zumbis, servimento da dívida, informalidade), registre se o estudo reporta o mesmo indicador em episódios vulneráveis sem colapso; se nenhum estudo do lote trouxer esse contraste, registre "não encontrado" e onde procurou."
+
+That's two blocks (7 and 8). Total count: 1 (meta), 2 (busca dedicada), 3 (ciclos), 4 (alocação B6/B7), 5 (B8), 6 (B5), 7 (Lote 6), 8 (Lote 2). That's 8 blocks. 
+
+But wait — should I also strengthen the B10 section itself (A7)? The angle says "exigindo esse contraste tambem para A6 e A7". The prompt's section 2 already says "Para A7 e A6, esse contraste é indispensável...". The B10 section has INTERAÇÃO DENTRO DE B10 but not explicitly the no-crisis contrast. Hmm. The B6/B7 section has "Exija também a evolução do indicador em CASOS SEM CRISE". B10 lacks an equivalent. Adding to B10 would directly serve the angle. Let me reconsider priorities.
+
+Weak areas: A9 (8.56) — 2 edits; A2 (8.74) — 2 edits; A5 (8.75) — 2 edits. That's 6. Remaining 2 for S5 angle on A6/A7. Options:
+- Lote 6 edit (B10 contrast enforcement) — serves A7 + S5.
+- Lote 2 edit (B6/B7 contrast enforcement) — serves A6 + S5.
+- Or a B10 section insertion adding the no-crisis contrast requirement analogous to B6/B7's.
+
+The B10 insertion might be more substantive for A7. Let me look at B10's structure: it has "INTERAÇÃO DENTRO DE B10 E COM OUTROS BLOCOS (OBRIGATÓRIO)" and "ENDOGENEIDADE (B10)". I could insert after the ENDOGENEIDADE paragraph a "CONTRASTE COM CASOS SEM CRISE (B10)" paragraph:
+
+"CONTRASTE COM CASOS SEM CRISE (B10):
+Para cada indicador de B10 (EPU, IBC de jure e de facto, regras fiscais, NEPP/HHI, polarização, risco institucional), registre se o estudo reporta a evolução do mesmo indicador em períodos vulneráveis sem crise: uma elevação de polarização, fragmentação ou incerteza que também ocorra em episódios sem colapso não pode ser tratada como antecedente sem qualificação. Se o estudo não trouxer esse contraste, registre "contraste ausente" em "limitacoes" e anote em "caso_sem_crise" = "não"."
+
+Hmm, but "caso_sem_crise" = "não" is already the rule for studies that only treat crises ("preencha "sim" se o estudo faz comparação explícita com período sem crise... "não" se trata apenas de crises"). So I don't need to restate that; just the contrast requirement.
+
+Which is better: Lote 2/Lote 6 edits or B10 insertion? The angle says "estruture a coleta em torno do contraste" — the lotes are the collection structure, so editing lotes fits "estruture a coleta". But the B10 insertion adds the requirement at the indicator level for A7, mirroring B6/B7. 
+
+Given max 8 blocks, let me prioritize:
+1. Meta faseada (A9) — top weak area.
+2. Busca dedicada de contraste (A9 + S5) — top weak area + angle.
+3. Ciclos: hipóteses + métricas + contraste (A2 + S5).
+4. Alocação B6/B7 nas cotas (A2).
+5. B8 detalhamento (A5 + S5).
+6. B5 vulnerabilidade doméstica (A5 + S5).
+7. B10 contraste insertion (A7 + S5) — directly serves the angle's "exigindo esse contraste tambem para A6 e A7".
+8. Lote 2 + Lote 6... can't do both in one block since they're separate snippets. Hmm.
+
+Option: combine 7 and 8 differently. Maybe skip the alocação B6/B7 (A2's third defect, scored 7.5 — lower priority within A2) and use that slot for Lote 2/Lote 6. Or merge Lote edits: they're adjacent lines in the list:
+
+"Lote 1: B0 métodos e sistemas de alerta gerais (inclua estudos sobre falhas de previsão e falsos alarmes).
+Lote 2: previsão de recessão e atividade (B6 e B7), com detalhamento de empresas, famílias e emprego e fallbacks de dados; inclua comparações com períodos sem crise."
+
+I could do one SUBSTITUIR covering both Lote 1 and Lote 2 lines? The rule says the snippet must include at least one full sentence — a multi-line snippet is fine as long as it's exact. But Lote 1 doesn't need changes. I could replace just Lote 2's line and separately Lote 6's line — that's 2 blocks.
+
+Alternatively, replace Lote 2 line and Lote 6 line in two blocks, dropping either the alocação B6/B7 or one of the A5 edits. Let me weigh:
+
+- A2 defects: (a) operational metrics for cycles [7.0-7.5] — addressed in bloco 3; (b) credit cycle duration unfounded [7.5] — addressed in bloco 3; (c) B6/B7 allocation ambiguity [7.5] — bloco 4.
+- A5 defects: (a) thresholds/mechanisms [7.0-7.5] — blocos 5-6; (b) domestic vulnerability indicators [7.0-7.5] — bloco 6; (c) B8 shallow [7.5] — bloco 5.
+- A7 defects: contrast rarely done empirically [6.2], operationalization complexity [6.8], interaction [6.0] — bloco 7 (B10 contrast insertion) addresses the contrast; the interaction is already covered in the prompt.
+- A6 defects: lack of studies evaluating interaction of fragility [7.5], informality detail [7.0-7.5] — the prompt already has INFORMALIDADE E TRANSMISSÃO and the no-crisis requirement; Lote 2 edit would enforce collection.
+
+The angle S5 is the "suggested angle for this cycle" — it should be prominent. The instruction: "proponha REVISÕES CIRÚRGICAS ... que corrijam os defeitos procedentes das áreas mais fracas (a primeira da lista é a mais fraca)" and "Ângulo sugerido para este ciclo: S5". So both: fix weak areas AND apply the S5 lens. My 8 blocks:
+
+1. A9: meta faseada (seção 7).
+2. A9+S5: busca dedicada de contraste (seção 6).
+3. A2+S5: ciclos — hipóteses, métricas, contraste (seção 1).
+4. A2: alocação B6/B7 (seção 7 cotas).
+5. A5+S5: B8 (seção 3).
+6. A5+S5: B5 (seção 3).
+7. A7+S5: B10 contraste (seção 3, inserir após ENDOGENEIDADE).
+8. A6+S5: Lote 2 (seção 10) — enforce contrast for B6/B7 collection.
+
+Hmm, but Lote 6 (B10) enforcement would also be nice. Could I fold the "não encontrado" registration into the B10 insertion and the busca dedicada edit? The busca dedicada edit (bloco 2) already says: "Se a busca dedicada de contraste de um bloco não retornar estudos triáveis, registre "não encontrado" para o contraste nesse bloco e diga onde procurou." That covers all blocos including B10 and B6/B7 at the search level. Then bloco 7 (B10 insertion) covers the extraction level, and bloco 8 (Lote 2) covers the lot level for B6/B7. Lote 6 already says "priorize estudos com interação quantitativa e contraste de casos sem crise" — decent. OK.
+
+Actually, wait. Let me reconsider bloco 4 (alocação B6/B7). Is it among "defeitos procedentes das áreas mais fracas"? A2 is the 2nd weakest area, and this defect is from A2 (score 7.5 within it). It's legitimate. But is it more valuable than a Lote 6 edit? The angle S5 emphasizes structuring collection around contrast. The lotes ARE the collection structure. Hmm.
+
+Alternatively, I could merge bloco 4 into the meta edit (both in section 7)? No — different snippets, must be separate blocks. 
+
+Let me think about what maximizes coverage:
+- A9: 2 edits (meta, busca) ✓
+- A2: 2 edits (ciclos, alocação) ✓
+- A5: 2 edits (B8, B5) ✓
+- A7: 1 edit (B10 contraste) ✓
+- A6: 1 edit (Lote 2) ✓
+
+That's 8. Good coverage of the three weakest areas plus the angle's A6/A7 requirement. I'll go with this.
+
+Now, let me verify exact snippets from the prompt. I must copy EXACTLY. Let me re-read the prompt text carefully.
+
+Snippet 1: "Meta: pelo menos 200 estudos ÚNICOS e relevantes. Cotas são MÍNIMOS ORIENTATIVOS; se um bloco tiver pouca evidência de qualidade, registre a lacuna em vez de completar com itens fracos."
+
+From the prompt: "Meta: pelo menos 200 estudos ÚNICOS e relevantes. Cotas são MÍNIMOS ORIENTATIVOS; se um bloco tiver pouca evidência de qualidade, registre a lacuna em vez de completar com itens fracos." ✓ exact.
+
+Snippet 2: "Aplique variações das strings para incluir B10 e B6/B7 e o contraste com não crise, acrescentando termos como "false alarms", "missed crises", "no crisis", "successful prevention", "tranquil periods". Registre a literatura cinzenta (FMI Working Papers, BIS Papers, OCDE Economics Working Papers, CEPAL, IPEA, Banco Central do Brasil, bancos centrais latino-americanos) além das bases acadêmicas." ✓ exact.
+
+Snippet 3: "Registre se a crise resulta do desacoplamento entre o ciclo de crédito (mais longo, 8 a 15 anos) e o ciclo de negócios (mais curto, 3 a 5 anos), gerando desaceleração severa quando a fase de desalavancagem coincide com o vale do ciclo de negócios. Exija, quando o estudo permitir, métricas operacionais de datação de cada ciclo (ex.: hiato crédito/PIB para o ciclo de crédito; pico-vale para o ciclo de negócios; termos de troca para o ciclo de commodities; ano eleitoral e regras fiscais para o político-orçamentário). Se o estudo não operacionalizar a sobreposição, registre "não mensurável" e especifique a lacuna." ✓ exact.
+
+Snippet 4: "Um estudo pode pertence a mais de um bloco..." — let me check: "Um estudo pode pertencer a mais de um bloco, mas conta uma vez no total, pelo bloco principal." ✓ exact. Use INSERIR_DEPOIS.
+
+Snippet 5: "B8 Commodities e termos de troca: índices de commodities, termos de troca, petróleo, concentração de exportações; inclua choques de oferta e de demanda mundial e seus canais de transmissão." ✓ exact.
+
+Snippet 6: "B5 Câmbio: câmbio real e desalinhamento, volatilidade, reservas, intervenções, prêmio de risco cambial." ✓ exact.
+
+Snippet 7 (INSERIR_DEPOIS): The ENDOGENEIDADE paragraph: "Registre se o estudo trata a causalidade reversa entre inst

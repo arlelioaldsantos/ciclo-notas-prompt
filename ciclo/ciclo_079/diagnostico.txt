@@ -1,0 +1,106 @@
+(diagnostico por mistral:ministral-14b-latest)
+### **DIAGNÓSTICO OBJETIVO DAS 3 ÁREAS MAIS FRACAS**
+
+#### **1. A9 – Estratégia de Busca e Cobertura (Média 8.56)**
+**Defeitos procedentes e correções cirúrgicas:**
+
+- **Meta de 200+ estudos únicos é inalcançável sem equipe dedicada e acesso institucional pleno** (4.5, 6.0, 7.0, 7.5, 7.5).
+  **Onde corrigir:** Seção **7. META, COTAS, INCLUSÃO, EXCLUSÃO E DEDUPLICAÇÃO**.
+  **Acrescentar/reescrever:**
+  > *"A meta de 200 estudos únicos é orientativa e deve ser ajustada conforme a viabilidade operacional. Priorize qualidade sobre quantidade: estudos com contraste crise/não crise, dados operacionais e horizonte 24-48m. Em caso de restrições de acesso ou recursos, reduza a meta para 100-150 estudos, garantindo representatividade por bloco e país. Registre explicitamente a lacuna em 'observações' se a meta não for atingida."*
+
+- **Falta de protocolo pré-registrado para strings booleanas e controle de duplicatas** (6.0, 6.5, 7.0).
+  **Onde corrigir:** Seção **6. PROTOCOLO DE BUSCA COM STRINGS E FILTROS** e **9. REGRAS DE HONESTIDADE E INTEGRIDADE**.
+  **Acrescentar/reescrever:**
+  > *"Antes de iniciar as buscas, **prerregistre** em documento anexo:
+  > - **Strings booleanas exatas** (com operadores AND/OR, aspas e termos de exclusão) para cada combinação bloco/evento/horizonte/país, em português, inglês e espanhol.
+  > - **Critérios de deduplicação**: DOI normalizado (minúsculas, sem prefixo) ou título normalizado + autor + ano. Caso haja divergência entre título e DOI, descarte.
+  > - **Filtros obrigatórios**: tipo de publicação (artigo revisado, working paper, relatório técnico), período de publicação (sem restrição temporal), e exclusão de notícias/opiniões.
+  > - **Bases prioritárias**: Google Scholar, RePEc/IDEAS, NBER, SSRN, SciELO, Redalyc, e literatura cinzenta (FMI, BIS, CEPAL). Anote o número de hits e a data da busca.
+  > **Desvios do protocolo** devem ser justificados em 'observações'."*
+
+- **Ausência de estratégia faseada para priorizar estudos com casos sem crise** (7.0).
+  **Onde corrigir:** Seção **2. PAÍSES COMPARÁVEIS, EPISÓDIOS E CASOS SEM CRISE**.
+  **Acrescentar/reescrever:**
+  > *"A busca deve ser **faseada** para garantir pelo menos 10% de estudos com contraste crise/não crise:
+  > - **Fase 1 (50 estudos)**: Priorize estudos que **explicitamente** comparam episódios de crise com períodos vulneráveis sem colapso (ex.: 'false alarms', 'successful prevention', 'tranquil periods'). Use strings como:
+  >   - `("no crisis" OR "false alarm" OR "successful prevention") AND ("leading indicators" OR "early warning") AND (Brazil OR "Latin America")`.
+  > - **Fase 2 (restantes)**: Complete com estudos de crise, mas registre em 'caso_sem_crise' = 'não' e anote a lacuna em 'observações'."*
+
+---
+
+#### **2. A2 – Macro e Ciclos (Média 8.74)**
+**Defeitos procedentes e correções cirúrgicas:**
+
+- **Falta de métricas operacionais para datação de ciclos e interação quantitativa** (7.0, 7.0, 7.5, 7.5).
+  **Onde corrigir:** Seção **1. INTEGRAÇÃO DE CICLOS ECONÔMICOS E FINANCEIROS**.
+  **Acrescentar/reescrever:**
+  > *"Para cada estudo, **exija métricas operacionais** de datação de ciclos, com fontes e transformações explícitas. Se ausentes, registre 'não mensurável' e especifique a lacuna:
+  > - **Ciclo de negócios**: Pico-vale do PIB real dessazonalizado (Harding-Pagan) ou datação oficial (CODACE no Brasil).
+  > - **Ciclo de crédito**: Hiato crédito/PIB (diferença entre crédito/PIB e sua média histórica) ou taxa de crescimento do crédito acima da tendência.
+  > - **Ciclo de commodities**: Variação acumulada dos termos de troca ou índice de commodities (ex.: Bloomberg Commodity Index) em 12-36 meses.
+  > - **Ciclo político-orçamentário**: Ano eleitoral (dummy), margem de governabilidade (NEPP), ou desvio do resultado primário projetado vs. realizado.
+  > **Interação quantitativa**: Se o estudo não reportar coeficientes de sobreposição (ex.: correlação entre hiato crédito/PIB e pico-vale do PIB), marque 'não mensurável' e anote em 'limitacoes'."*
+
+- **Ciclo de crédito longo (8-15 anos) afirmado sem fundamentação teórica/empírica** (7.5, 7.5).
+  **Onde corrigir:** Seção **1. INTEGRAÇÃO DE CICLOS** (parágrafo inicial).
+  **Acrescentar/reescrever:**
+  > *"O ciclo de crédito longo (8-15 anos) é **hipótese testável**, não dado estabelecido. Exija que o estudo:
+  > - **Fundamente** a periodicidade com teoria (ex.: modelos de alavancagem financeira como Minsky) ou evidência empírica (ex.: decomposição de séries de crédito via filtro HP ou ciclos de Band-pass).
+  > - **Calibre** o ciclo para o país em análise, ajustando a janela de 8-15 anos com base em dados históricos (ex.: hiato crédito/PIB no Brasil 1995-2020).
+  > Se ausente, registre 'hipótese não testada' em 'limitacoes'."*
+
+- **Ambiguidade na alocação de blocos B6/B7 (empresas/famílias) entre seções 3 e 7** (7.5).
+  **Onde corrigir:** Seção **3. BLOCOS DE INDICADORES** (descrição de B6/B7) e **7. COTAS**.
+  **Acrescentar/reescrever:**
+  > *"**Bloco B6 (Empresas, Famílias e Emprego)** cobre:
+  > - **Empresas**: Alavancagem, cobertura de juros, empresas zumbis, informalidade setorial.
+  > - **Famílias**: Endividamento, servimento da dívida, inadimplência, confiança.
+  > - **Emprego**: Informalidade, desemprego de longo prazo, custo unitário do trabalho.
+  > **Bloco B7 (Investimento e Produtividade)** é **subconjunto de B6** e deve ser alocado apenas se o estudo focar **investimento privado, produtividade ou fragilidade financeira agregada** (ex.: fluxos de crédito para investimento, ULC, UCI). Caso contrário, classifique como B6.
+  > **Cotas ajustadas**:
+  > - B6: 35 estudos (priorizando contraste crise/não crise).
+  > - B7: 10 estudos (somente se o foco for investimento/produtividade)."*
+
+---
+
+#### **3. A5 – Externo, Câmbio e Commodities (Média 8.75)**
+**Defeitos procedentes e correções cirúrgicas:**
+
+- **Falta de limiares quantitativos e mecanismos de transmissão claros para 24-48 meses** (7.0, 7.5, 7.5, 7.5).
+  **Onde corrigir:** Seção **3. BLOCOS DE INDICADORES** (B1, B5, B8).
+  **Acrescentar/reescrever:**
+  > *"Para cada indicador de **B1 (Externo)**, **B5 (Câmbio)** e **B8 (Commodities)**, registre:
+  > - **Limiares quantitativos** (ex.: dívida externa de curto prazo/reservas > 100%; desalinhamento cambial real > 20% acima da média histórica; queda dos fluxos de capital > 2 desvios-padrão).
+  > - **Mecanismo de transmissão para 24-48 meses**:
+  >   - **B1**: Aversão a risco global (VIX > 30) → aperto de liquidez → desalinhamento cambial → estresse fiscal.
+  >   - **B5**: Desalinhamento cambial real + volatilidade → intervenção do BC → esgotamento de reservas → crise de confiança.
+  >   - **B8**: Queda dos termos de troca > 15% em 36 meses → deterioração da conta corrente → necessidade de ajuste fiscal.
+  > Se o estudo não especificar limiares ou mecanismos, marque 'não operacionalizado' e anote em 'limitacoes'."*
+
+- **Ausência de indicadores de vulnerabilidade cambial para economias com dívida local predominante (ex.: Brasil)** (7.0, 7.5).
+  **Onde corrigir:** Seção **3. BLOCOS DE INDICADORES** (B5).
+  **Acrescentar/reescrever:**
+  > *"Para economias com dívida majoritariamente em moeda local (ex.: Brasil), **exija** indicadores de vulnerabilidade cambial **doméstica**:
+  > - **Prêmio de risco cambial**: Spread entre taxa de câmbio implícita (derivativos) e taxa de câmbio oficial.
+  > - **Dívida em moeda estrangeira das empresas**: % do crédito corporativo em USD sem hedge.
+  > - **Reservas líquidas**: Reservas internacionais menos dívida externa de curto prazo (em meses de importação).
+  > - **Pressão cambial composta**: Índice que combine variação do câmbio, perda de reservas e prêmio de risco (ex.: metodologia do FMI para crises cambiais).
+  > Se o estudo não incluir esses indicadores, registre 'lacuna em vulnerabilidade doméstica' em 'observacoes'."*
+
+- **Bloco B8 (Commodities) é o menos operacionalizado** (7.5).
+  **Onde corrigir:** Seção **3. BLOCOS DE INDICADORES** (B8).
+  **Acrescentar/reescrever:**
+  > *"**B8 (Commodities e Termos de Troca)** deve incluir:
+  > - **Métricas operacionais obrigatórias**:
+  >   - Índice de commodities (Bloomberg, CRB) ou termos de troca (exportações/importações em USD).
+  >   - **Choques de oferta/demanda**: Variação acumulada em 12-36 meses, com decomposição em componentes cíclicos e estruturais (filtro HP).
+  >   - **Concentração de exportações**: % das exportações em commodities (ex.: petróleo, minério) vs. manufaturados.
+  >   - **Preço do petróleo**: Brent ou WTI, com defasagem de 12-24 meses (canal de transmissão: inflação, balança comercial).
+  > - **Mecanismo de transmissão**:
+  >   - Queda dos termos de troca → deterioração da conta corrente → necessidade de ajuste fiscal → risco de crise de dívida.
+  >   - Choque de oferta (ex.: guerra) → inflação importada → aperto monetário → recessão.
+  > Se o estudo não operacionalizar esses indicadores, marque 'B8 não aplicável' e justifique em 'limitacoes'."*
+
+---
+**Nota final**: As correções são **cirúrgicas**, focadas em preencher lacunas específicas sem reescrever o restante do prompt. Priorizam **operacionalização**, **transparência** e **ajuste de metas realistas**.
