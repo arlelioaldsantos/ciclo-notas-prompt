@@ -570,6 +570,188 @@ FIM_PROMPT>>>
 {base}
 """
 
+# ---------------- revisao por trechos (aprovada pelo usuario em 27/12/2026) ----------------
+# Todos os modelos gratuitos, inclusive os de memoria curta, revisam UM trecho do prompt vigente e apontam defeitos
+# concretos por area. Nao e nota: a pontuacao continua so com quem le o prompt inteiro.
+REVISAO_DIR = ROOT / 'resultado' / 'revisao_trechos'
+LIMITE_REVISAO_SEG = int(os.environ.get('CICLO_LIMITE_REVISAO_SEG') or 1200)
+LIMITE_HORDE_SEG = int(os.environ.get('CICLO_LIMITE_HORDE_SEG') or 420)
+PALAVRAS_TRECHO_CURTO = 300
+PALAVRAS_TRECHO_LONGO = 1100
+
+def modelo_curto(lab):
+    return incapaz(lab) is not None
+
+def _secoes(txt):
+    linhas = txt.split(chr(10))
+    secs = []; atual = []
+    for l in linhas:
+        if re.match(r'^\d{1,2}\.\s+\S', l) and atual:
+            secs.append(chr(10).join(atual)); atual = [l]
+        else:
+            atual.append(l)
+    if atual: secs.append(chr(10).join(atual))
+    return secs
+
+def dividir_trechos(txt, alvo):
+    """Divide em trechos alinhados a secoes/paragrafos, cada um com ate 'alvo' palavras (paragrafos longos sao partidos)."""
+    unidades = []
+    for sec in _secoes(txt):
+        for par in re.split(r'\n\s*\n', sec):
+            if not par.strip(): continue
+            w = par.split()
+            if len(w) <= alvo:
+                unidades.append(par.strip())
+            else:
+                for i in range(0, len(w), alvo):
+                    unidades.append(' '.join(w[i:i + alvo]))
+    trechos = []; atual = []; n = 0
+    for u in unidades:
+        lu = len(u.split())
+        if atual and n + lu > alvo:
+            trechos.append((chr(10) + chr(10)).join(atual)); atual = []; n = 0
+        atual.append(u); n += lu
+    if atual: trechos.append((chr(10) + chr(10)).join(atual))
+    return trechos
+
+def pedido_revisao_trecho(trecho, i, n, curto):
+    areas = '; '.join(f'{a} {NOMES[a]}' for a in A)
+    if curto:
+        return ("Leia este TRECHO de um prompt de pesquisa que coleta estudos sobre indicadores antecedentes de grande recessao. "
+                "Aponte ate 3 defeitos concretos ou itens que faltam neste trecho. Uma linha por defeito, no formato:\n"
+                "DEFEITO | area | problema | o que falta\n"
+                "Areas: " + areas + "\nNao de nota. Responda so com as linhas.\n\n"
+                f"TRECHO {i + 1} de {n}:\n" + trecho)
+    return ("Voce revisa um TRECHO de um prompt de pesquisa destinado a IAs com busca real, que coletam estudos sobre indicadores antecedentes "
+            "de grande recessao ou colapso com 24 a 48 meses de antecedencia em economia parecida com a brasileira. "
+            "Aponte os defeitos concretos deste trecho e o que falta nele para orientar bem a coleta (clareza, verificabilidade, cobertura, coerencia com o objetivo). "
+            "Ate 5 defeitos, uma linha por defeito, exatamente neste formato:\n"
+            "DEFEITO | area | problema concreto | o que falta ou deveria ser acrescentado\n"
+            "Areas: " + areas + "\n"
+            "Nao de nota, nao invente estudos, autores, DOIs ou numeros. Responda apenas com as linhas no formato.\n\n"
+            f"TRECHO {i + 1} de {n}:\n" + trecho)
+
+def parse_revisao(t):
+    out = []
+    if not t: return out
+    t = re.sub(r'<think>.*?</think>', '', t, flags=re.S)
+    for l in t.split(chr(10)):
+        l = l.strip().strip('-*').strip()
+        if '|' not in l: continue
+        partes = [p.strip() for p in l.split('|')]
+        if partes and partes[0].upper().startswith('DEFEITO'): partes = partes[1:]
+        if len(partes) < 2: continue
+        m = re.search(r'\bA(10|[1-9])\b', partes[0])
+        area = 'A' + m.group(1) if m else 'geral'
+        prob = partes[1] if len(partes) > 1 else ''
+        falta = partes[2] if len(partes) > 2 else ''
+        if len(prob) < 8: continue
+        if re.search(r'^(problema|defeito)', prob, re.I): continue
+        out.append({'area': area, 'problema': prob[:400], 'falta': falta[:400]})
+    return out[:6]
+
+def revisao_trechos(st, cdir, base, defeitos):
+    """Revisao por trechos da versao vigente, uma vez por ciclo. Devolve o texto consolidado (ou '')."""
+    saida = REVISAO_DIR / cdir.name
+    cons_p = saida / 'consolidado.txt'
+    if cons_p.exists():
+        return cons_p.read_text(encoding='utf-8')
+    if os.environ.get('CICLO_SEM_REVISAO_TRECHOS') == '1':
+        return ''
+    saida.mkdir(parents=True, exist_ok=True)
+    (saida / 'revisoes').mkdir(exist_ok=True)
+    curtos = dividir_trechos(base, PALAVRAS_TRECHO_CURTO)
+    longos = dividir_trechos(base, PALAVRAS_TRECHO_LONGO)
+    jsave(saida / 'trechos.json', {'versao': st['vigente'], 'curtos': curtos, 'longos': longos})
+    # atribuicao: cada modelo revisa um trecho; rodizio garante cobertura de todos os trechos
+    modelos = sorted(LABELS, key=lambda l: hashlib.md5(l.encode()).hexdigest())
+    atrib = {}; kc = kl = 0
+    for lab in modelos:
+        if modelo_curto(lab):
+            atrib[lab] = ('curto', kc % len(curtos)); kc += 1
+        else:
+            atrib[lab] = ('longo', kl % len(longos)); kl += 1
+    jsave(saida / 'atribuicao.json', {k: list(v) for k, v in atrib.items()})
+    t0 = time.time()
+    limite = min(t0 + LIMITE_REVISAO_SEG, JOB_FIM - 600)
+    provs = {}
+    for lab in modelos:
+        f = saida / 'revisoes' / (safe(lab) + '.json')
+        if f.exists(): continue
+        if provedor_bloqueado(lab.split(':')[0]):
+            jsave(f, {'label': lab, 'ok': False, 'erro': 'provedor sem cota'}); continue
+        provs.setdefault(lab.split(':')[0], []).append(lab)
+    def worker(ls, cancel):
+        prov = ls[0].split(':')[0]
+        lim = min(limite, t0 + LIMITE_HORDE_SEG) if prov == 'aihorde' else limite
+        for lab in ls:
+            if cancel.is_set() or prazo_atingido() or time.time() > lim: return
+            tipo, i = atrib[lab]
+            tr = curtos if tipo == 'curto' else longos
+            pedido = pedido_revisao_trecho(tr[i], i, len(tr), tipo == 'curto')
+            try:
+                t, err = chamar(lab, pedido, 700 if tipo == 'curto' else 1500, tentativas=1, espera_cota=False, limite_ts=lim)
+            except Exception as e:
+                t, err = None, redigir(str(e))[:200]
+            defs = parse_revisao(t)
+            jsave(saida / 'revisoes' / (safe(lab) + '.json'), {'label': lab, 'tipo': tipo, 'trecho': i + 1, 'n_trechos': len(tr),
+                  'ok': bool(defs), 'defeitos': defs, 'erro': None if defs else (err or 'resposta sem linhas no formato'),
+                  'resposta': (t or '')[:4000], 'quando': now_s()})
+    if provs and time.time() < limite:
+        log(f'revisao por trechos {st["vigente"]}: {sum(len(v) for v in provs.values())} modelos a chamar; {len(curtos)} trechos curtos, {len(longos)} longos')
+        _rodar_com_prazo(provs, worker, limite)
+    revs = [jload(f, {}) for f in sorted((saida / 'revisoes').glob('*.json'))]
+    participantes = [r['label'] for r in revs if r.get('ok')]
+    curtos_ok = [r['label'] for r in revs if r.get('ok') and r.get('tipo') == 'curto']
+    # agrega por area
+    por_area = {}
+    for r in revs:
+        for d in r.get('defeitos') or []:
+            por_area.setdefault(d['area'], []).append(f"{d['problema']}" + (f" -> falta: {d['falta']}" if d['falta'] else '') + f" (trecho {r.get('trecho')}, {r['label']})")
+    linhas = []
+    for a in sorted(por_area, key=lambda a: (a == 'geral', a)):
+        vistos = []; sel = []
+        for x in por_area[a]:
+            k = re.sub(r'\W+', ' ', x.lower())[:70]
+            if k in vistos: continue
+            vistos.append(k); sel.append('- ' + x)
+        linhas.append(f'{a} ({len(por_area[a])} apontamentos):' + chr(10) + chr(10).join(sel[:25]))
+    agregado = (chr(10) + chr(10)).join(linhas)
+    tsave(saida / 'agregado.txt', agregado)
+    consolidado = ''
+    consolidador = None
+    if agregado and participantes:
+        notas = notas_da_versao(st, st['vigente'])
+        medias = {a: statistics.mean(v[a]['nota'] for v in notas.values()) if notas else 0 for a in A}
+        ordem = ', '.join(f"{a} ({medias[a]:.2f})" for a in sorted(A, key=lambda a: medias[a]))
+        pedido = ("Você é um especialista sênior em revisão sistemática e sistemas de alerta antecipado. Vários modelos revisaram trechos de um prompt de pesquisa "
+                  "e apontaram defeitos. Abaixo estão esses apontamentos agrupados por área, os defeitos dados pelos avaliadores que leem o prompt inteiro e o prompt vigente.\n"
+                  "TAREFA: consolide tudo em uma lista coerente de defeitos para o prompt inteiro: junte repetições, descarte apontamentos sem fundamento, vagos ou contraditórios "
+                  "com o próprio prompt, e verifique a coerência entre seções (uma correção num trecho não pode contradizer outro trecho). "
+                  "Ordene as áreas da mais fraca para a menos fraca segundo as médias atuais: " + ordem + ". "
+                  "Para cada defeito mantido, indique a seção do prompt e a correção cirúrgica sugerida. Não invente estudos, DOIs, URLs ou números. "
+                  "Não inclua mensagens a avaliadores. Até 700 palavras, em português, no formato:\n"
+                  "AREA Ax: defeito consolidado | seção | correção sugerida\n\n"
+                  "=== APONTAMENTOS DA REVISÃO POR TRECHOS ===\n" + agregado[:24000] + "\n\n=== DEFEITOS DOS AVALIADORES ===\n" + defeitos[:8000] + "\n\n=== PROMPT VIGENTE ===\n" + base)
+        for lab in DIAGNOSTICOS:
+            if lab not in BYM or provedor_bloqueado(lab.split(':')[0]) or prazo_atingido(): continue
+            t, err = chamar(lab, pedido, 6000, tentativas=1, espera_cota=False)
+            if t and len(t.strip()) > 200:
+                consolidado = re.sub(r'<think>.*?</think>', '', t, flags=re.S).strip(); consolidador = lab; break
+            log(f'consolidacao da revisao por trechos por {lab} falhou: {err or "resposta curta"}')
+    if not consolidado:
+        consolidado = agregado
+        consolidador = 'nenhum (lista agregada sem consolidacao por modelo)'
+    tsave(cons_p, consolidado)
+    resumo = {'ciclo': cdir.name, 'versao': st['vigente'], 'quando': now_s(), 'modelos_no_pool': len(LABELS),
+              'modelos_chamados': sum(1 for r in revs if r.get('erro') != 'provedor sem cota'),
+              'participantes': len(participantes), 'participantes_memoria_curta': len(curtos_ok),
+              'trechos_curtos': len(curtos), 'trechos_longos': len(longos), 'consolidador': consolidador,
+              'lista_participantes': sorted(participantes), 'duracao_seg': int(time.time() - t0)}
+    jsave(saida / 'resumo.json', resumo)
+    log(f"revisao por trechos: {len(participantes)} modelos participantes ({len(curtos_ok)} de memoria curta); consolidado por {consolidador}")
+    return consolidado
+
 def gerar(st, cdir):
     base = vigente_txt(st)
     defeitos, ndef = juntar_defeitos(st)
@@ -577,6 +759,12 @@ def gerar(st, cdir):
     anteriores = '\n'.join('- ' + x for x in st['estrategias_anteriores'][-14:])
     sid, sdesc = ESTRATEGIAS[st['est_idx'] % len(ESTRATEGIAS)]
     diagnostico = diagnosticar(st, cdir, base, defeitos)
+    try:
+        rev = revisao_trechos(st, cdir, base, defeitos)
+    except Exception as e:
+        rev = ''; log(f'revisao por trechos falhou: {e}')
+    if rev:
+        diagnostico = diagnostico + chr(10) + chr(10) + '=== REVISAO POR TRECHOS CONSOLIDADA (todos os modelos, inclusive os de memoria curta) ===' + chr(10) + rev
     tentados = []
     rejeitadas = []
     for k in range(len(GERADORES)):

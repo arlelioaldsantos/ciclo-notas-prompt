@@ -191,6 +191,24 @@ def main():
     L.append('Versões promovidas: ' + ('; '.join(f"{h['promovida']} (ciclo {h['ciclo']}, ganho pareado {sinal(h.get('comparacao', {}).get('ganho_pareado'), 3)})" for h in promos) if promos else 'nenhuma além da v2') + '\n')
     cortes = C.cortes_painel(st)
     brutas = C.notas_brutas_da_versao(st, vig)
+    L.append('## Revisão por trechos\n')
+    L.append('Desde 27/12/2026, por decisão do usuário: todos os modelos gratuitos, inclusive os de memória curta que não conseguem ler o prompt inteiro, revisam um trecho da versão vigente e apontam defeitos concretos por área. Um modelo de fronteira gratuito consolida os apontamentos, descarta o que não procede e entrega a lista aos geradores de revisões cirúrgicas. Essa revisão não dá nota: a pontuação continua só com quem lê o prompt inteiro. Arquivos em resultado/revisao_trechos/.\n')
+    pasta_rev = ROOT / 'resultado' / 'revisao_trechos'
+    revs = sorted(pasta_rev.glob('ciclo_*/resumo.json')) if pasta_rev.exists() else []
+    if revs:
+        rr = json.loads(revs[-1].read_text(encoding='utf-8'))
+        L.append(f"- Última revisão: {rr.get('ciclo')}, versão {rr.get('versao')}, em {rr.get('quando')} (Brasília)")
+        L.append(f"- Modelos participantes (apontaram defeitos no formato pedido): {rr.get('participantes')} de {rr.get('modelos_no_pool')} do pool; desses, de memória curta: {rr.get('participantes_memoria_curta')}")
+        L.append(f"- Trechos: {rr.get('trechos_curtos')} curtos para modelos de memória curta e {rr.get('trechos_longos')} longos para os demais; consolidação por {rr.get('consolidador')}\n")
+        cp = revs[-1].parent / 'consolidado.txt'
+        if cp.exists():
+            linhas_c = [l.strip() for l in cp.read_text(encoding='utf-8').splitlines() if l.strip()]
+            L.append('Principais defeitos consolidados:\n')
+            for l in linhas_c[:10]:
+                L.append('- ' + l[:400])
+            L.append('')
+    else:
+        L.append('Ainda não houve revisão por trechos.\n')
     L.append('## Saneamento do painel\n')
     L.append('Regra em vigor desde 27/12/2026, por decisão do usuário: sai do painel o avaliador que não é de fronteira e deu 0 ou nota até 5 em qualquer área da versão vigente. Avaliadores de fronteira nunca são cortados. A regra vale para as estatísticas e para os votos das comparações pareadas, e é recalculada quando entram notas novas. Lista em avaliadores_excluidos.json.\n')
     L.append(f"- Modelos no pool: {len(C.LABELS)}; capazes de ler o prompt inteiro: {len(C.CAPAZES)}")
