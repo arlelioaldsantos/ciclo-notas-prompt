@@ -1,0 +1,57 @@
+{
+ "label": "kenari:nemotron-3-5-lightning:free",
+ "tentativas": [
+  {
+   "t": "27/12 19:02:28",
+   "texto": "{\n  \"A1\": {\"nota\": 8.5, \"defeito\": \"limiares operacionais sao marcados como 'escolhas a testar' sem valores-padrao sugeridos, o pode gerar inconsistencia entre estudos na classificacao de eventos\"},\n  \"A2\": {\"nota\": 8.0, \"defeito\": \"operacionalizacao da sobreposicao de ciclos nao recebe formulas concretas ou fontes de dados para economias emergentes; fica como 'nao mensuravel' sem framework de fallback\"},\n  \"A3\": {\"nota\": 7.5, \"defeito\": \"dependencia excessiva de taxas de juros nominais e composicao cambial da divida sem abordar plenamente a volatilidade das taxas reais e problemas de revisao de dados em economias emergentes\"},\n  \"A4\": {\"nota\": 7.8, \"defeito\": \"orientacao limitada sobre como computar 'necessidade bruta de financiamento' e composicao da divida para paises com mercados de titulos subdesenvolvidos; distincao entre estresse interno e default externo e clara, mas indicadores operacionais podem ser dificies de construir para todos os paises comparaveis\"},\n  \"A5\": {\"nota\": 8.2, \"defeito\": \"definicao de paradaSuddenStop usa 2 desvios-padrao de fluxos de capital, o que pode ser estatisticamente frangil com amostras pequenas de crises em economias emergentes; tambem, indices de precos de commodities podem nao alinhar com a cesta de exportacoes do Brasil\"},\n  \"A6\": {\"nota\": 8.0, \"defeito\": \"indicadores de fallback para vulnerabilidade corporativa (ex.: credito/PIB, dados BIS) sao reconhecidos como imperfeitos e podem introduzir vi de sobrevivencia; o prompt nao fornece esquema de peso para combinar definicoes estritas e proxy, deixando a escolha ao pesquisador\"},\n  \"A7\": {\"nota\": 8.5, \"defeito\": \"requantizacao de termos de interacao quantitativa (ex.: polarizacao x independencia) across paises com disponibilidade de dados heterogenea pode excluir estudos relevantes; regras rigorosas de disponibilidade de dados podem resultar em cobertura esparsa para alguns paises comparaveis, especialmente para indices historicos de polarizacao\"},\n  \"A8\": {\"nota\": 7.5, \"defeito\": \"critérios de validação sao numerosos e rigorosos (fora da amostra, dados em tempo real, checagem de sobreajuste, eventos minimos); aplicar a todos os estudos pode ser impraticavel e pode excluir sistematicamente estudos mais antigos ou com amostras menores que ainda contem insights valiosos; o prompt nao oferece abordagem de validação em niveis\"},\n  \"A9\": {\"nota\": 7.0, \"defeito\": \"meta de 200+ estudos unicos e orientativa minima mas pode ser irrealista dado os criterios de inclusao rigorosos (especialmente o contraste crise/non-crise e a necessidade de DOI/URL verificavel); o prompt reconhece o risco mas nao fornece abordagem faseada (ex.: iniciar com 50, expandir), arriscando frustracao do pesquisador ou inclusao forçada de estudos de baixa qualidade para atingir a cota\"},\n  \"A10\": {\"nota\": 8.0, \"defeito\": \"plano de execucao assume memoria confiavel ou registro externo de DOIs/titulos acumulados across lotes; se o pesquisador nao puder manter esse estado, ha risco de duplicatas ou perda de estudos; tambem, a verificacao de DOI/URL de cada estudo e extremamente trabalhosa e pode nao ser viavel sem ferramentas automatizadas, potencialmente retardando ou impedindo a revisao\"}\n}",
+   "status": "recebida"
+  }
+ ],
+ "valido": true,
+ "notas": {
+  "A1": {
+   "nota": 8.5,
+   "defeito": "limiares operacionais sao marcados como 'escolhas a testar' sem valores-padrao sugeridos, o pode gerar inconsistencia entre estudos na classificacao de eventos"
+  },
+  "A2": {
+   "nota": 8.0,
+   "defeito": "operacionalizacao da sobreposicao de ciclos nao recebe formulas concretas ou fontes de dados para economias emergentes; fica como 'nao mensuravel' sem framework de fallback"
+  },
+  "A3": {
+   "nota": 7.5,
+   "defeito": "dependencia excessiva de taxas de juros nominais e composicao cambial da divida sem abordar plenamente a volatilidade das taxas reais e problemas de revisao de dados em economias emergentes"
+  },
+  "A4": {
+   "nota": 7.8,
+   "defeito": "orientacao limitada sobre como computar 'necessidade bruta de financiamento' e composicao da divida para paises com mercados de titulos subdesenvolvidos; distincao entre estresse interno e default externo e clara, mas indicadores operacionais podem ser dificies de construir para todos os paises comparaveis"
+  },
+  "A5": {
+   "nota": 8.2,
+   "defeito": "definicao de paradaSuddenStop usa 2 desvios-padrao de fluxos de capital, o que pode ser estatisticamente frangil com amostras pequenas de crises em economias emergentes; tambem, indices de precos de commodities podem nao alinhar com a cesta de exportacoes do Brasil"
+  },
+  "A6": {
+   "nota": 8.0,
+   "defeito": "indicadores de fallback para vulnerabilidade corporativa (ex.: credito/PIB, dados BIS) sao reconhecidos como imperfeitos e podem introduzir vi de sobrevivencia; o prompt nao fornece esquema de peso para combinar definicoes estritas e proxy, deixando a escolha ao pesquisador"
+  },
+  "A7": {
+   "nota": 8.5,
+   "defeito": "requantizacao de termos de interacao quantitativa (ex.: polarizacao x independencia) across paises com disponibilidade de dados heterogenea pode excluir estudos relevantes; regras rigorosas de disponibilidade de dados podem resultar em cobertura esparsa para alguns paises comparaveis, especialmente para indices historicos de polarizacao"
+  },
+  "A8": {
+   "nota": 7.5,
+   "defeito": "critérios de validação sao numerosos e rigorosos (fora da amostra, dados em tempo real, checagem de sobreajuste, eventos minimos); aplicar a todos os estudos pode ser impraticavel e pode excluir sistematicamente estudos mais antigos ou com amostras menores que ainda contem insights valiosos; o prompt nao oferece abordagem de validação em niveis"
+  },
+  "A9": {
+   "nota": 7.0,
+   "defeito": "meta de 200+ estudos unicos e orientativa minima mas pode ser irrealista dado os criterios de inclusao rigorosos (especialmente o contraste crise/non-crise e a necessidade de DOI/URL verificavel); o prompt reconhece o risco mas nao fornece abordagem faseada (ex.: iniciar com 50, expandir), arriscando frustracao do pesquisador ou inclusao forçada de estudos de baixa qualidade para atingir a cota"
+  },
+  "A10": {
+   "nota": 8.0,
+   "defeito": "plano de execucao assume memoria confiavel ou registro externo de DOIs/titulos acumulados across lotes; se o pesquisador nao puder manter esse estado, ha risco de duplicatas ou perda de estudos; tambem, a verificacao de DOI/URL de cada estudo e extremamente trabalhosa e pode nao ser viavel sem ferramentas automatizadas, potencialmente retardando ou impedindo a revisao"
+  }
+ },
+ "fundo": {
+  "dia": "2026-12-27",
+  "rodadas": 1
+ }
+}
