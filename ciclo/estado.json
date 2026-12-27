@@ -83,7 +83,8 @@
   "ciclo 67: S2 por orcarouter:z-ai/glm-5.3-flash-free",
   "ciclo 68: S3 por mistral:ministral-14b-latest",
   "ciclo 69: S4 por sealion:aisingapore/Nemotron-SEA-LION-v4.8-120B-A12B",
-  "ciclo 70: S5 por regolo:gpt-oss-120b"
+  "ciclo 70: S5 por regolo:gpt-oss-120b",
+  "ciclo 71: S6 por requesty:google/gemma-4-31b-it"
  ],
  "historico": [
   {
@@ -2590,10 +2591,123 @@
    ],
    "resultado": "vigente mantida (encerrada pelo limite de tempo da comparacao)",
    "fim": "27/12 14:02"
+  },
+  {
+   "ciclo": 71,
+   "inicio": "27/12 14:12",
+   "vigente_antes": "v022_S5",
+   "dir": "ciclo/ciclo_071",
+   "gerador": "requesty:google/gemma-4-31b-it",
+   "estrategia": "S6",
+   "candidata": "c071_S6",
+   "comparacao": {
+    "painel": 24,
+    "validos_cand": 16,
+    "validos_vig": 16,
+    "pares": 16,
+    "invalidos_cand": {
+     "cohere:command-a-03-2025": "sem resposta",
+     "cohere:command-r7b-arabic-02-2025": "sem resposta",
+     "cohere:command-r7b-12-2024": "sem resposta",
+     "cohere:command-a-reasoning-08-2025": "sem resposta"
+    },
+    "invalidos_vig": {
+     "cohere:command-a-03-2025": "sem resposta",
+     "cohere:command-r7b-arabic-02-2025": "sem resposta",
+     "cohere:command-r7b-12-2024": "sem resposta",
+     "cohere:command-a-reasoning-08-2025": "sem resposta"
+    },
+    "media_cand": 8.261,
+    "media_vig": 8.261,
+    "ganho_pareado": -0.001,
+    "mediana_ganho": 0.0,
+    "cand_melhor_em": 7,
+    "vig_melhor_em": 7,
+    "por_area": {
+     "A1": [
+      8.56,
+      8.62
+     ],
+     "A2": [
+      8.2,
+      8.29
+     ],
+     "A3": [
+      8.12,
+      8.15
+     ],
+     "A4": [
+      8.25,
+      8.35
+     ],
+     "A5": [
+      8.16,
+      8.21
+     ],
+     "A6": [
+      8.18,
+      8.19
+     ],
+     "A7": [
+      8.31,
+      8.16
+     ],
+     "A8": [
+      8.32,
+      8.19
+     ],
+     "A9": [
+      7.98,
+      8.08
+     ],
+     "A10": [
+      8.54,
+      8.36
+     ]
+    },
+    "min_cand": 1.5,
+    "min_vig": 1.5,
+    "vence": false,
+    "encerrada_sem_cota": true,
+    "ausentes": [
+     "gemini:gemini-3.5-flash-lite",
+     "gemini:gemini-3.1-flash-lite-preview",
+     "inferaft:deepseek-v4.1-flash",
+     "gemini:gemini-3-flash-preview"
+    ]
+   },
+   "rejeitadas_antes": [
+    {
+     "gerador": "tokenharbor:deepseek-v4-flash:free",
+     "estrategia": "S6",
+     "problemas": [
+      "truncada: falta o marcador final FIM_PROMPT>>>",
+      "truncada: nao termina com o fechamento esperado (consolidado ... lacunas)",
+      "perdeu secao obrigatoria: separacao por horizonte",
+      "perdeu secao obrigatoria: metodos e validacao",
+      "perdeu secao obrigatoria: estrategia de busca",
+      "perdeu secao obrigatoria: meta e cotas",
+      "perdeu secao obrigatoria: deduplicacao",
+      "perdeu secao obrigatoria: tabela de extracao",
+      "perdeu secao obrigatoria: integridade",
+      "perdeu secao obrigatoria: execucao em lotes",
+      "perdeu secao obrigatoria: portugues",
+      "perdeu secao obrigatoria: ingles",
+      "perdeu secao obrigatoria: espanhol",
+      "perdeu horizonte H0",
+      "perdeu horizonte H1",
+      "perdeu horizonte H2",
+      "perdeu horizonte H3",
+      "perdeu colunas da tabela: id_lote, bloco_principal, blocos_secundarios, titulo, autores, veiculo"
+     ]
+    }
+   ],
+   "resultado": "vigente mantida (encerrada com os pares validos; pendentes sem cota)",
+   "fim": "27/12 15:16"
   }
  ],
  "ger_idx": 21,
- "est_idx": 5,
+ "est_idx": 6,
  "falhas_estrategia": {},
  "ger_falhas": {
   "groq:openai/gpt-oss-120b": "contexto pequeno: HTTP 413: {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-120b` in organization `[org]` service tier `on_demand` on tokens per minute",
@@ -2623,8 +2737,8 @@
  "inicio": "24/12 00:36",
  "github": {
   "job_aberto": "52126383116-1-1798383464",
-  "minutos_job_parcial": 197,
-  "minutos_usados": 1893,
+  "minutos_job_parcial": 202,
+  "minutos_usados": 1898,
   "teto_minutos": 1000000.0,
   "minutos_fechados": 1696,
   "jobs": [
@@ -2667,44 +2781,5 @@
  "ultima_saida": {
   "motivo": "teto de 1700 minutos atingido em 27/12 05:42",
   "quando": "27/12 05:42"
- },
- "em_curso": {
-  "ciclo": 71,
-  "dir": "ciclo/ciclo_071",
-  "fase": "comparando",
-  "vigente_antes": "v022_S5",
-  "inicio": "27/12 14:12",
-  "g": {
-   "gerador": "requesty:google/gemma-4-31b-it",
-   "estrategia": "S6",
-   "estrategia_desc": "Comparabilidade e regimes: detalhe como regimes cambiais, fiscais e institucionais diferentes mudam os antecedentes, e peca estudos que testem se indicadores de A6 e A7 funcionam em economias comparaveis ao Brasil.",
-   "rejeitadas": [
-    {
-     "gerador": "tokenharbor:deepseek-v4-flash:free",
-     "estrategia": "S6",
-     "problemas": [
-      "truncada: falta o marcador final FIM_PROMPT>>>",
-      "truncada: nao termina com o fechamento esperado (consolidado ... lacunas)",
-      "perdeu secao obrigatoria: separacao por horizonte",
-      "perdeu secao obrigatoria: metodos e validacao",
-      "perdeu secao obrigatoria: estrategia de busca",
-      "perdeu secao obrigatoria: meta e cotas",
-      "perdeu secao obrigatoria: deduplicacao",
-      "perdeu secao obrigatoria: tabela de extracao",
-      "perdeu secao obrigatoria: integridade",
-      "perdeu secao obrigatoria: execucao em lotes",
-      "perdeu secao obrigatoria: portugues",
-      "perdeu secao obrigatoria: ingles",
-      "perdeu secao obrigatoria: espanhol",
-      "perdeu horizonte H0",
-      "perdeu horizonte H1",
-      "perdeu horizonte H2",
-      "perdeu horizonte H3",
-      "perdeu colunas da tabela: id_lote, bloco_principal, blocos_secundarios, titulo, autores, veiculo"
-     ]
-    }
-   ]
-  },
-  "comparacao_inicio": 1798392709.6494193
  }
 }
