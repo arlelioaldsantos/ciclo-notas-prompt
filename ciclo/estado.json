@@ -82,7 +82,8 @@
   "ciclo 66: S1 por regolo:glm5.3",
   "ciclo 67: S2 por orcarouter:z-ai/glm-5.3-flash-free",
   "ciclo 68: S3 por mistral:ministral-14b-latest",
-  "ciclo 69: S4 por sealion:aisingapore/Nemotron-SEA-LION-v4.8-120B-A12B"
+  "ciclo 69: S4 por sealion:aisingapore/Nemotron-SEA-LION-v4.8-120B-A12B",
+  "ciclo 70: S5 por regolo:gpt-oss-120b"
  ],
  "historico": [
   {
@@ -2488,10 +2489,111 @@
    },
    "resultado": "vigente mantida (encerrada pelo limite de tempo da comparacao)",
    "fim": "27/12 13:03"
+  },
+  {
+   "ciclo": 70,
+   "inicio": "27/12 13:13",
+   "vigente_antes": "v022_S5",
+   "dir": "ciclo/ciclo_070",
+   "gerador": "regolo:gpt-oss-120b",
+   "estrategia": "S5",
+   "candidata": "c070_S5",
+   "comparacao": {
+    "painel": 24,
+    "validos_cand": 16,
+    "validos_vig": 16,
+    "pares": 16,
+    "invalidos_cand": {
+     "cohere:command-a-03-2025": "sem resposta",
+     "cohere:command-r7b-arabic-02-2025": "sem resposta",
+     "cohere:command-r7b-12-2024": "sem resposta",
+     "cohere:command-a-reasoning-08-2025": "sem resposta"
+    },
+    "invalidos_vig": {
+     "cohere:command-a-03-2025": "sem resposta",
+     "cohere:command-r7b-arabic-02-2025": "sem resposta",
+     "cohere:command-r7b-12-2024": "sem resposta",
+     "cohere:command-a-reasoning-08-2025": "sem resposta"
+    },
+    "media_cand": 8.211,
+    "media_vig": 8.68,
+    "ganho_pareado": -0.469,
+    "mediana_ganho": -0.2,
+    "cand_melhor_em": 5,
+    "vig_melhor_em": 11,
+    "por_area": {
+     "A1": [
+      9.16,
+      8.8
+     ],
+     "A2": [
+      8.47,
+      8.38
+     ],
+     "A3": [
+      8.61,
+      7.5
+     ],
+     "A4": [
+      8.68,
+      7.58
+     ],
+     "A5": [
+      8.48,
+      7.47
+     ],
+     "A6": [
+      8.85,
+      8.71
+     ],
+     "A7": [
+      8.9,
+      8.34
+     ],
+     "A8": [
+      8.51,
+      8.56
+     ],
+     "A9": [
+      8.41,
+      8.18
+     ],
+     "A10": [
+      8.72,
+      8.6
+     ]
+    },
+    "min_cand": 2.0,
+    "min_vig": 3.0,
+    "vence": false,
+    "encerrada_por_limite_de_tempo": true,
+    "ausentes": [
+     "gemini:gemini-3.5-flash-lite",
+     "gemini:gemini-3.1-flash-lite-preview",
+     "inferaft:deepseek-v4.1-flash",
+     "gemini:gemini-3-flash-preview",
+     "cohere:command-a-reasoning-08-2025"
+    ]
+   },
+   "rejeitadas_antes": [
+    {
+     "gerador": "tokenharbor:deepseek-v4.1-flash:free",
+     "estrategia": "S5",
+     "problemas": [
+      "truncada: falta o marcador final FIM_PROMPT>>>",
+      "truncada: nao termina com o fechamento esperado (consolidado ... lacunas)",
+      "perdeu secao obrigatoria: integridade",
+      "perdeu secao obrigatoria: execucao em lotes",
+      "perdeu colunas da tabela: blocos_secundarios, titulo, autores, veiculo, URL, paises_amostra"
+     ]
+    }
+   ],
+   "resultado": "vigente mantida (encerrada pelo limite de tempo da comparacao)",
+   "fim": "27/12 14:02"
   }
  ],
  "ger_idx": 11,
- "est_idx": 4,
+ "est_idx": 5,
  "falhas_estrategia": {},
  "ger_falhas": {
   "groq:openai/gpt-oss-120b": "contexto pequeno: HTTP 413: {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-120b` in organization `[org]` service tier `on_demand` on tokens per minute",
@@ -2521,8 +2623,8 @@
  "inicio": "24/12 00:36",
  "github": {
   "job_aberto": "52126383116-1-1798383464",
-  "minutos_job_parcial": 122,
-  "minutos_usados": 1818,
+  "minutos_job_parcial": 127,
+  "minutos_usados": 1823,
   "teto_minutos": 1000000.0,
   "minutos_fechados": 1696,
   "jobs": [
@@ -2565,31 +2667,5 @@
  "ultima_saida": {
   "motivo": "teto de 1700 minutos atingido em 27/12 05:42",
   "quando": "27/12 05:42"
- },
- "em_curso": {
-  "ciclo": 70,
-  "dir": "ciclo/ciclo_070",
-  "fase": "comparando",
-  "vigente_antes": "v022_S5",
-  "inicio": "27/12 13:13",
-  "g": {
-   "gerador": "regolo:gpt-oss-120b",
-   "estrategia": "S5",
-   "estrategia_desc": "Casos sem crise e falsos alarmes como eixo: estruture a coleta em torno do contraste entre episodios que terminaram em grande recessao e episodios vulneraveis sem crise, exigindo esse contraste tambem para A6 e A7.",
-   "rejeitadas": [
-    {
-     "gerador": "tokenharbor:deepseek-v4.1-flash:free",
-     "estrategia": "S5",
-     "problemas": [
-      "truncada: falta o marcador final FIM_PROMPT>>>",
-      "truncada: nao termina com o fechamento esperado (consolidado ... lacunas)",
-      "perdeu secao obrigatoria: integridade",
-      "perdeu secao obrigatoria: execucao em lotes",
-      "perdeu colunas da tabela: blocos_secundarios, titulo, autores, veiculo, URL, paises_amostra"
-     ]
-    }
-   ]
-  },
-  "comparacao_inicio": 1798388236.8872864
  }
 }
