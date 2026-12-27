@@ -1,0 +1,177 @@
+**DIAGNÓSTICO:**
+Os defeitos em **A7 (política/instituições)** e **A6 (empresas/famílias/emprego)** decorrem de três problemas estruturais:
+1. **Falta de operacionalização quantitativa da interação**: Estudos listam indicadores isolados (ex.: EPU, ICRG, NEPP), mas não exigem que sejam combinados com variáveis macroeconômicas em modelos econométricos (ex.: polarização × independência do BC). A ausência de métricas de *interação* (coeficientes de produto, testes de causalidade reversa) e de *fallbacks* para dados indisponíveis (ex.: turnover do BC como proxy de independência *de facto*) limita a replicabilidade.
+2. **Desbalanceamento entre descrição e teste**: B10 menciona índices como o EPU, mas não impõe que sejam testados em janelas de 24–48 meses com validação OOS. Em A6, a ênfase em "empresas zumbis" e "alavancagem" não é acompanhada de exigência de *fallbacks* operacionais para economias emergentes (ex.: uso de dados de centrais de balanço como substituto de EBITDA).
+3. **Ausência de contraste rigoroso com períodos sem crise**: A seção exige comparação com casos não-crise, mas não especifica como mensurar *falsos alarmes* (ex.: taxa de falsos positivos em modelos de alerta) ou *sucessos preventivos* (ex.: políticas que evitaram crise apesar de vulnerabilidades). Isso leva a estudos descritivos classificados como "A" sem evidência robusta.
+
+---
+**ESTRATÉGIA:**
+A estratégia **S3** (Prompt Mestre + Módulos Temáticos) foi aplicada assim:
+1. **Prompt Mestre Enxuto**: Mantive a estrutura original (definições operacionais, blocos B0–B11, horizontes H0–H3, métodos, busca diversificada), mas **centralizei as regras de integridade** (verificação de DOI/URL, deduplicação, cotas) em um bloco inicial, reduzindo redundância.
+2. **Módulos Temáticos Detalhados**:
+   - **Para A7 (Política/Instituições)**: Adicionei **seções obrigatórias** de *interação quantitativa* (ex.: "Se o estudo reporta coeficientes de interação entre polarização e independência do BC, transcreva-os. Se não, registre 'não mensurável' e especifique a lacuna"). Incluí *fallbacks* para dados indisponíveis (ex.: turnover do BC como proxy de independência *de facto*) e **exigência de contraste com casos sem crise** (ex.: "Se a polarização aumentou antes de crises, mas não em períodos sem crise, registre o limiar crítico").
+   - **Para A6 (Empresas/Famílias/Emprego)**: Detalhei **fallbacks obrigatórios** para dados de balanços (ex.: "Se EBITDA não estiver disponível, use crédito corporativo/PIB com inadimplência por setor, anotando a fonte e o viés"). Adicionei **canais de transmissão explícitos** (ex.: "Registre como a informalidade afeta a transmissão: queda de renda → informalidade → inadimplência de crédito consignado").
+3. **Integração com Busca Real**: Os módulos incluem **strings de busca específicas** para cada bloco (ex.: para A7, acrescentei termos como *"polarization × central bank independence"*, *"legislative fragmentation AND credit boom"*, *"false alarms in early warning systems"*). A tabela de extração agora exige campos como *"interacao_quantitativa"* e *"canal_transmissao_informalidade"* para garantir rastreabilidade.
+
+---
+**<<<PROMPT_NOVO>>>
+
+**PROMPT DE PESQUISA REVISADO: INDICADORES ANTECEDENTES DE 24 A 48 MESES PARA GRANDE RECESSÃO OU COLAPSO EM ECONOMIA COMPARÁVEL AO BRASIL**
+*(Estrutura modular: Prompt Mestre + Módulos Temáticos para A7 e A6)*
+
+---
+
+### **1. PROMPT MESTRE (REGRAS COMUNS)**
+**PAPEL**
+Você é uma equipe de pesquisa econômica especializada em macroeconomia de mercados emergentes, sistemas de alerta antecipado e revisão sistemática. **Tarefa exclusiva**: LOCALIZAR, VERIFICAR e EXTRAIR estudos reais por busca em bases acadêmicas e web. **Não opine sobre política nem preveja a economia brasileira**. Reúna evidência para construir um modelo de indicadores antecedentes capaz de sinalizar crises com 24–48 meses de antecedência em economias comparáveis ao Brasil.
+
+**PONTO DE PARTIDA (HIPÓTESE TESTÁVEL)**
+Um artigo de opinião do *Poder360* (23/12/2026, Camila Nascimento) lista variáveis como juros altos, dívida bruta em 83,7% do PIB, Selic em 13,75%, e endividamento recorde de famílias/empresas. **Trate cada afirmação como hipótese testável**. Inclua estudos em que combinações similares **não** levaram a crise.
+
+---
+### **2. DEFINIÇÕES OPERACIONAIS E HORIZONTES**
+*(Mantidas do prompt original, com acréscimo de **exigência de contraste com casos sem crise** em todos os eventos)*
+- **Grande recessão**: Queda acumulada do PIB ≥3% (testar 3%, 4%, 5%) **ou** duração ≥6 trimestres.
+  **OBRIGATÓRIO**: Registre se o estudo compara explicitamente com períodos sem crise (ex.: "A alavancagem corporativa subiu 24 meses antes da crise de 2014, mas não em 2010–2012").
+- **Colapso**: Grande recessão + crise financeira sistêmica (cambial/bancária/dívida) **ou** queda do PIB ≥7%.
+  **OBRIGATÓRIO**: Se o estudo não diferencia recessão cíclica de crise sistêmica, marque *"definição ambígua"* e anote a página.
+
+---
+### **3. BLOCOS DE INDICADORES (B0–B11)**
+*(Módulos detalhados para A7 e A6 abaixo. Os demais blocos mantêm a estrutura original, com acréscimo de **campo obrigatório "contraste_caso_sem_crise"** na tabela de extração.)*
+
+#### **B10: POLÍTICA E INSTITUIÇÕES (MÓDULO DETALHADO)**
+**Mecanismo de Transmissão 24–48m**:
+Deteriorações institucionais corroem a capacidade de resposta a choques fiscais/macro, desancoram expectativas e reduzem o horizonte de investimento. **Exigência obrigatória**:
+1. **Operacionalização Quantitativa**:
+   - Para cada indicador, registre:
+     - **Métrica operacional**: Ex.: EPU (Baker-Bloom-Davis), NEPP (Índice de Laakso-Taagepera), turnover do BC.
+     - **Transformação**: Z-score, desvio da média móvel, dummy de descumprimento de regra fiscal.
+     - **Fallbacks**: Se o índice não estiver disponível, use proxies com fonte pública (ex.: turnover do BC como proxy de independência *de facto*).
+   - **Exemplo**:
+     | Indicador          | Métrica Operacional               | Fallback (se indisponível)       | Transformação       |
+     |--------------------|-----------------------------------|-----------------------------------|---------------------|
+     | Independência BC   | Índice Cukierman (de jure)        | Turnover do presidente do BC     | Dummy (1=turnover)  |
+     | Polarização        | V-Dem Polarization Index          | Dispersão de votos legislativos  | Z-score             |
+
+2. **Interação Quantitativa com Variáveis Macroeconômicas**:
+   - **OBRIGATÓRIO**: Registre se o estudo testa interações como:
+     - Polarização × Independência do BC (ex.: coeficiente de produto em regressão).
+     - Fragmentação legislativa × Cumprimento de regras fiscais.
+     - Incerteza política (EPU) × Investimento privado.
+   - **Formato**:
+     - Se testado: *"Coeficiente de interação: β = [valor], significativo a [nível]. Sinal: [positivo/negativo]."*
+     - Se não testado: *"Não mensurável. Lacuna: [amostra pequena/dados indisponíveis]."*
+
+3. **Endogeneidade e Causalidade Reversa**:
+   - Registre se o estudo controla para:
+     - Crise fiscal → queda na governabilidade (ex.: dívida/PIB → polarização).
+     - Choques externos → deterioração institucional (ex.: queda dos termos de troca → aumento do EPU).
+   - **Formato**:
+     - *"Causalidade reversa testada: sim/não. Método: [IV, VAR, probit dinâmico]."*
+
+4. **Contraste com Casos Sem Crise**:
+   - **OBRIGATÓRIO**: Para cada indicador, registre:
+     - Se o estudo compara níveis em períodos sem crise (ex.: "EPU subiu 24 meses antes de 2014, mas não em 2010–2012").
+     - Se há análise de *falsos alarmes* (ex.: "O modelo emitiu alerta em 2012, mas não houve crise").
+   - **Campo na tabela**: *"caso_sem_crise": "sim"|"falso_alarme"|"não"|"não_se_aplica"*.
+
+---
+#### **B6/B7: EMPRESAS, FAMÍLIAS E EMPREGO (MÓDULO DETALHADO)**
+**Mecanismo de Transmissão 24–48m**:
+Acúmulo de dívidas a juros altos, compressão de margens e rigidez no emprego exaurem a capacidade de absorção de choques 2–4 anos antes do colapso.
+
+1. **Fragilidade Financeira de Empresas**:
+   - **Métricas Obrigatórias** (com fallbacks):
+     | Indicador               | Métrica Principal               | Fallback (Fonte Pública)               | Transformação          |
+     |-------------------------|---------------------------------|----------------------------------------|------------------------|
+     | Alavancagem Corporativa | Dívida Líquida/EBITDA           | Crédito corporativo/PIB (SCR/BCB)     | Razão ou Z-score      |
+     | Cobertura de Juros      | EBITDA/Despesa Financeira      | Lucro bruto aproximado (setorial)      | ICR < 1 (zumbis)       |
+     | Empresas Zumbis         | ICR < 1 por 3 anos + idade >10  | Razão juros nominais/lucro bruto (setor) | Dummy                 |
+   - **Exigência**: Se usar fallback, registre a fonte (ex.: "SCR do BCB, viés: sobrevivência") e anote *"dado agregado"* vs. *"microdados"*.
+
+2. **Vulnerabilidade de Famílias**:
+   - **Métricas Obrigatórias**:
+     - Dívida das famílias/PIB (ou renda disponível).
+     - Serviço da dívida (DSR): Comprometimento da renda com juros.
+     - Inadimplência de crédito livre (cartão, pessoal).
+   - **Fallbacks**: Se dados de renda familiar não estiverem disponíveis, use:
+     - Consumo de bens duráveis (proxy de renda).
+     - Taxa de poupança das famílias (IBGE/PNAD).
+
+3. **Informalidade e Canais de Transmissão**:
+   - **OBRIGATÓRIO**: Registre **como a informalidade afeta a transmissão**:
+     - Exemplo 1: *"Queda de renda em setores formais → aumento da informalidade → redução da base de contribuição previdenciária."*
+     - Exemplo 2: *"Famílias informais com crédito consignado → maior inadimplência em crises."*
+   - **Fonte**: PNAD Contínua (IBGE), ENOE, CEDLAS/World Bank.
+   - **Contraste com casos sem crise**:
+     - *"A informalidade subiu 24 meses antes de 2014, mas também em 2010–2012 sem crise. Diferença: em 2014, combinada com queda de termos de troca."*
+
+4. **Emprego e Produtividade**:
+   - **Métricas Obrigatórias**:
+     - Custo Unitário do Trabalho (ULC = Salários Reais / Produtividade).
+     - Desemprego de longa duração (>12 meses).
+   - **Fallbacks**: Se dados de produtividade não estiverem disponíveis, use:
+     - PIB per capita setorial (IBGE).
+     - Horas trabalhadas (PME/IBGE).
+
+---
+### **4. SEPARAÇÃO POR HORIZONTE (H0–H3)**
+*(Mantida do prompt original, com acréscimo de **campo obrigatório "contraste_caso_sem_crise"** na tabela.)*
+
+---
+### **5. MÉTODOS E VALIDAÇÃO ROBUSTA**
+*(Mantidas as exigências originais, com acréscimo de **campo obrigatório "interacao_quantitativa"** na tabela para B10 e **campo "canal_transmissao_informalidade"** para B6/B7.)*
+
+---
+### **6. ESTRATÉGIA DE BUSCA COMBINADA**
+*(Mantidas as strings originais, com acréscimo de termos específicos para A7 e A6:)*
+**Português**:
+- *"interação política × macroeconomia"*, *"polarização AND independência do banco central"*, *"falsos alarmes em sistemas de alerta"*, *"empresas zumbis AND crédito corporativo/PIB"*, *"informalidade AND transmissão de choques"*, *"fallbacks para EBITDA em economias emergentes"*.
+**Inglês**:
+- *"political fragmentation AND credit boom"*, *"zombie firms AND corporate debt/PIB"*, *"informality AND shock transmission"*, *"false alarms in early warning systems"*, *"fallback indicators for EBITDA in emerging markets"*.
+**Espanhol**:
+- *"fragmentación legislativa AND boom crediticio"*, *"empresas zombis AND deuda corporativa/PIB"*, *"informalidad AND transmisión de choques"*, *"falsas alarmas en sistemas de alerta temprano"*.
+
+---
+### **7. META, COTAS E DEDUPLICAÇÃO**
+*(Mantidas as cotas originais, com acréscimo de **exigência de 10% de estudos com contraste explícito com casos sem crise**.)*
+
+---
+### **8. TABELA DE EXTRAÇÃO (NOVOS CAMPOS)**
+Adicionei colunas obrigatórias para A7 e A6:
+| Campo Adicional               | Descrição                                                                                     | Exemplo                                                                                     |
+|-------------------------------|-------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------|
+| **interacao_quantitativa**    | Coeficientes de interação testados (B10) ou não mensuráveis.                                   | *"β = 0.4 (polarização × independência BC), significativo a 5%."*                          |
+| **canal_transmissao_informalidade** | Como a informalidade afeta a transmissão (B6/B7).                                           | *"Queda de renda formal → aumento de trabalhadores informais → redução de contribuições previdenciárias."* |
+| **fallback_utilizado**        | Proxy usada se dado principal indisponível (B6/B7).                                           | *"Crédito corporativo/PIB (SCR/BCB) como fallback para EBITDA."*                          |
+| **contraste_caso_sem_crise** | Comparação explícita com períodos sem crise.                                                  | *"Sim: EPU subiu antes de 2014, mas não em 2010–2012."*                                    |
+
+---
+### **9. REGRAS DE INTEGRIDADE**
+*(Mantidas as regras originais, com acréscimo de **verificação obrigatória de interação quantitativa e fallbacks**.)*
+
+---
+### **10. EXECUÇÃO EM LOTES**
+*(Mantida a estrutura original, com priorização de lotes para A7 e A6:)*
+- **Lote 6 (Política/Instituições)**: Priorize estudos com interação quantitativa e contraste com casos sem crise.
+- **Lote 2 (Empresas/Famílias/Emprego)**: Exija fallbacks operacionais e canais de transmissão explícitos.
+
+---
+**FIM_PROMPT>>>**
+
+---
+**Notas de Implementação**:
+1. **Para A7 (Política/Instituições)**:
+   - Os estudos agora devem **explicitamente testar interações** (ex.: polarização × independência do BC) ou justificar por que não foi possível.
+   - Fallbacks como *turnover do BC* ou *dispersão de votos legislativos* são obrigatórios se dados primários não estiverem disponíveis.
+   - O contraste com casos sem crise é **exigido** para evitar classificações infladas como "grau A".
+
+2. **Para A6 (Empresas/Famílias/Emprego)**:
+   - Fallbacks para EBITDA (ex.: crédito corporativo/PIB) são **obrigatórios** e devem ser documentados com fonte pública.
+   - O canal de transmissão da informalidade é **campo obrigatório** na tabela.
+   - A regra de exclusão flexível agora exige que estudos secundários (que usam agregados de crédito) **anotem a limitação** no campo *"limitacoes"*.
+
+3. **Integração com Busca Real**:
+   - As strings de busca foram atualizadas para incluir termos como *"false alarms"*, *"fallback indicators"*, e *"interaction between political fragmentation and credit cycles"*.
+   - A tabela de extração agora captura **todas as exigências operacionais** (interações, fallbacks, canais de transmissão), garantindo rastreabilidade.

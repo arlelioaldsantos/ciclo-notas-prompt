@@ -688,3 +688,14 @@ RuntimeError: dictionary changed size during iteration
 27/12 05:32:41 rodada de fundo v022_S5: 27 avaliadores pendentes disponiveis
 27/12 05:42:41 consolidacao final concluida
 27/12 05:42:41 fim do job: teto de 1700 minutos atingido em 27/12 05:42; minutos usados 1696
+27/12 11:57:47 inicio/retomada; vigente v022_S5; pool 186; capazes 149; minutos usados 1698; cotas esgotadas ['aethercomputee', 'cheapllm', 'inferaft', 'kiosapi']
+27/12 11:57:47 gerando candidata com cohere:command-a-reasoning-08-2025, estrategia S3
+27/12 11:59:48 gerador cohere:command-a-reasoning-08-2025 falhou: HTTP 429: {"error":{"message":"You are using a Trial key, which is limited to 1000 API calls / month. You can continue to use the Trial key for free or upgrade to a Production key with higher rate lim
+27/12 11:59:48 gerando candidata com mistral:ministral-14b-latest, estrategia S3
+27/12 12:00:30 candidata de mistral:ministral-14b-latest rejeitada na validacao: ['truncada: nao termina com o fechamento esperado (consolidado ... lacunas)', 'perdeu secao obrigatoria: busca real', 'perdeu secao obrigatoria: definicao dos eventos', 'perdeu secao obrigatoria: deduplicacao', 'perdeu secao obrigatoria: tabela de extracao', 'perdeu secao obrigatoria: integridade', 'perdeu bloco B1', 'perdeu bloco B2', 'perdeu bloco B3', 'perdeu bloco B4', 'perdeu bloco B5', 'perdeu bloco B8', 'perdeu bloco B9', 'perdeu horizonte H1', 'perdeu horizonte H2', 'perdeu horizonte HX', 'perdeu colunas da tabela: id_lote, bloco_principal, blocos_secundarios, titulo, autores, veiculo', 'curta demais (1281 palavras contra 4573)', 'numeros novos (possivelmente inventados): 0.4']
+27/12 12:00:30 gerando candidata com groq:qwen/qwen3.8-27b, estrategia S3
+27/12 12:00:30 gerador groq:qwen/qwen3.8-27b falhou: contexto pequeno: HTTP 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `[org]` service tier `on_demand` on input tokens per min
+27/12 12:00:30 gerando candidata com groq:openai/gpt-oss-120b, estrategia S3
+27/12 12:00:30 gerador groq:openai/gpt-oss-120b falhou: contexto pequeno: HTTP 413: {"error":{"message":"Request too large for model `openai/gpt-oss-120b` in organization `[org]` service tier `on_demand` on tokens per minute
+27/12 12:00:30 ciclo 68: candidata rejeitada
+27/12 12:00:30 rodada de fundo v022_S5: 24 avaliadores pendentes disponiveis

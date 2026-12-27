@@ -6,7 +6,7 @@
   "v021_S4": "versoes/prompt_v021_S4.txt",
   "v022_S5": "versoes/prompt_v022_S5.txt"
  },
- "ciclo": 67,
+ "ciclo": 68,
  "fase": "inicio",
  "estrategias_anteriores": [
   "rodada anterior: revisao manual v3",
@@ -80,7 +80,8 @@
   "ciclo 64: S7 por orcarouter:deepseek/deepseek-v4.1-flash-1214-free",
   "ciclo 65: S8 por tokenharbor:deepseek-v4-flash:free",
   "ciclo 66: S1 por regolo:glm5.3",
-  "ciclo 67: S2 por orcarouter:z-ai/glm-5.3-flash-free"
+  "ciclo 67: S2 por orcarouter:z-ai/glm-5.3-flash-free",
+  "ciclo 68: S3 por mistral:ministral-14b-latest"
  ],
  "historico": [
   {
@@ -2384,14 +2385,28 @@
    "resultado": "candidata rejeitada na validação",
    "candidata": "rejeitada",
    "fim": "27/12 04:54"
+  },
+  {
+   "ciclo": 68,
+   "inicio": "27/12 11:57",
+   "vigente_antes": "v022_S5",
+   "dir": "ciclo/ciclo_068",
+   "gerador": "mistral:ministral-14b-latest",
+   "estrategia": "S3",
+   "problemas": [
+    "mistral:ministral-14b-latest: truncada: nao termina com o fechamento esperado (consolidado ... lacunas); perdeu secao obrigatoria: busca real; perdeu secao obrigatoria: definicao dos eventos; perdeu secao obrigatoria: deduplicacao; perdeu secao obrigatoria: tabela de extracao; perdeu secao obrigatoria: integridade; perdeu bloco B1; perdeu bloco B2; perdeu bloco B3; perdeu bloco B4; perdeu bloco B5; perdeu bloco B8; perdeu bloco B9; perdeu horizonte H1; perdeu horizonte H2; perdeu horizonte HX; perdeu colunas da tabela: id_lote, bloco_principal, blocos_secundarios, titulo, autores, veiculo; curta demais (1281 palavras contra 4573); numeros novos (possivelmente inventados): 0.4"
+   ],
+   "resultado": "candidata rejeitada na validação",
+   "candidata": "rejeitada",
+   "fim": "27/12 12:00"
   }
  ],
- "ger_idx": 19,
- "est_idx": 2,
+ "ger_idx": 1,
+ "est_idx": 3,
  "falhas_estrategia": {},
  "ger_falhas": {
   "groq:openai/gpt-oss-120b": "contexto pequeno: HTTP 413: {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-120b` in organization `[org]` service tier `on_demand` on tokens per minute",
-  "groq:qwen/qwen3.8-27b": "HTTP 429: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `[org]` service tier `on_demand` on output tokens per minute (OTPM): Limit 1000, Requested 14000. The requ",
+  "groq:qwen/qwen3.8-27b": "contexto pequeno: HTTP 413: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `[org]` service tier `on_demand` on input tokens per min",
   "regolo:deepseek-v4.1-flash": "cota diaria esgotada: HTTP 402: {\"error\":{\"message\":\"Daily token limit reached. Your access resets automatically tomorrow - upgrade your plan to raise the limit.\",\"type\":\"d",
   "regolo:gpt-oss-120b": "cota diaria esgotada: HTTP 402: {\"error\":{\"message\":\"Daily token limit reached. Your access resets automatically tomorrow - upgrade your plan to raise the limit.\",\"type\":\"d",
   "gemini:gemini-4-hydrogen": "watchdog 240s exceeded",
@@ -2416,11 +2431,11 @@
  },
  "inicio": "24/12 00:36",
  "github": {
-  "job_aberto": "52074249279-1-1798355994",
-  "minutos_job_parcial": 84,
-  "minutos_usados": 1696,
+  "job_aberto": "52126383116-1-1798383464",
+  "minutos_job_parcial": 7,
+  "minutos_usados": 1703,
   "teto_minutos": 1000000.0,
-  "minutos_fechados": 1612,
+  "minutos_fechados": 1696,
   "jobs": [
    {
     "job": "51576466028-1-1798112095",
@@ -2445,6 +2460,11 @@
    {
     "job": "51970148402-1-1798299897",
     "minutos": 324,
+    "fim": "interrompido"
+   },
+   {
+    "job": "52074249279-1-1798355994",
+    "minutos": 84,
     "fim": "interrompido"
    }
   ]
