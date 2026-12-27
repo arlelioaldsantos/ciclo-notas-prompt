@@ -73,12 +73,14 @@ jobs:
             val="${!v}"
             if [ -n "$val" ]; then echo "::add-mask::$val"; fi
           done
-          if [ "$PULAR_MAP" != "sim" ] || [ ! -f resultado_modelo/mapeamento_estudos.json ]; then
+          if [ ! -f resultado_modelo/mapeamento_estudos.json ] && [ ! -f resultado_modelo/v1_todas_recessoes/mapeamento_estudos.json ]; then
             python3 modelo/01_mapear_estudos.py
           fi
-          python3 modelo/02_baixar_series.py
-          python3 modelo/03_estimar_backtest.py
-          python3 modelo/04_gerar_relatorio.py
+          if [ ! -f resultado_modelo/painel_mensal.csv ]; then
+            python3 modelo/02_baixar_series.py
+          fi
+          python3 modelo/03_estimar_backtest_v2.py
+          python3 modelo/04_gerar_relatorio_v2.py
 
       - name: Verificar ausencia de chaves e publicar resultados na branch modelo
         env:
