@@ -3085,7 +3085,7 @@
    "resultado": "reavaliacao de c063_S6: vigente mantida"
   }
  ],
- "ger_idx": 2,
+ "ger_idx": 11,
  "est_idx": 0,
  "falhas_estrategia": {},
  "ger_falhas": {
@@ -3116,8 +3116,8 @@
  "inicio": "24/12 00:36",
  "github": {
   "job_aberto": "52144669193-1-1798402898",
-  "minutos_job_parcial": 47,
-  "minutos_usados": 2065,
+  "minutos_job_parcial": 52,
+  "minutos_usados": 2070,
   "teto_minutos": 1000000.0,
   "minutos_fechados": 2018,
   "jobs": [
@@ -3330,9 +3330,24 @@
  "em_curso": {
   "ciclo": 75,
   "dir": "ciclo/ciclo_075",
-  "fase": "gerando",
+  "fase": "comparando",
   "vigente_antes": "v022_S5",
-  "inicio": "27/12 18:06"
+  "inicio": "27/12 18:06",
+  "g": {
+   "gerador": "regolo:gpt-oss-120b",
+   "estrategia": "S1",
+   "estrategia_desc": "Reescrita dirigida de A6 (empresas, familias e emprego) e A7 (politica e instituicoes): para cada uma, liste variaveis observaveis, proxies, fontes publicas com frequencia e defasagem, e strings de busca booleanas em portugues, ingles e espanhol. Mantenha o resto do texto praticamente igual.",
+   "rejeitadas": [
+    {
+     "gerador": "tokenharbor:deepseek-v4.1-flash:free",
+     "estrategia": "S1",
+     "problemas": [
+      "longa demais (5541 palavras)"
+     ]
+    }
+   ]
+  },
+  "comparacao_inicio": 1798405893.8772867
  },
- "diag_idx": 3
+ "diag_idx": 4
 }
