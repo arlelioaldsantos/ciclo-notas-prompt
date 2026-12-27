@@ -309,10 +309,9 @@ def notas_da_versao(st, versao):
 def juntar_defeitos(st):
     notas = notas_da_versao(st, st['vigente'])
     linhas = []
-    ordem = ['A7', 'A6'] + [a for a in A if a not in ('A7', 'A6')]
     medias = {a: statistics.mean(v[a]['nota'] for v in notas.values()) if notas else None for a in A}
-    ordem = ['A7', 'A6'] + sorted([a for a in A if a not in ('A7', 'A6')], key=lambda a: medias[a] if medias[a] is not None else 0)
-    for a in ordem:
+    ordem = sorted(A, key=lambda a: medias[a] if medias[a] is not None else 0)
+    for i_a, a in enumerate(ordem):
         L = sorted((v[a]['nota'], v[a]['defeito'].strip()) for v in notas.values()
                    if v[a]['defeito'].strip().lower() not in ('', '...', 'nenhum relevante', 'nenhum', 'n/a', 'none'))
         vistos = []; sel = []
@@ -320,7 +319,7 @@ def juntar_defeitos(st):
             k = d[:60].lower()
             if k in vistos: continue
             vistos.append(k); sel.append(f'[{n}] {d[:280]}')
-            if len(sel) >= (8 if a in ('A6', 'A7') else 4): break
+            if len(sel) >= (8 if i_a < 3 else 4): break
         m = medias[a]
         linhas.append(f"{a} {NOMES[a]} (media {m:.2f}): " % () if m is not None else f"{a} {NOMES[a]}: ")
         linhas[-1] += ' || '.join(sel) if sel else 'sem defeito registrado'
@@ -361,6 +360,184 @@ def aplicar_blocos(base, t):
         applied += 1
     return cur if applied else None
 
+
+def _achar_trecho(text, frag):
+    frag = frag.strip()
+    frag = re.sub(r'^' + (chr(96) * 3) + r'[a-zA-Z]*\s*\n?', '', frag); frag = re.sub(r'\n?' + (chr(96) * 3) + r'\s*$', '', frag).strip()
+    if not frag: return None
+    if frag in text: return frag
+    pat = re.escape(re.sub(r'\s+', ' ', frag)).replace('\\ ', '\\s+')
+    m = re.search(pat, text)
+    if m: return m.group(0)
+    limpo = lambda c: c not in ('*', chr(96), '#')
+    idx = [i for i, c in enumerate(text) if limpo(c)]
+    t2 = ''.join(text[i] for i in idx)
+    f2 = re.sub(r'\s+', ' ', ''.join(c for c in frag if limpo(c))).strip()
+    if len(f2) < 20: return None
+    pat2 = re.escape(f2).replace('\\ ', '\\s+')
+    m = re.search(pat2, t2)
+    if not m: return None
+    return text[idx[m.start()]:idx[m.end() - 1] + 1]
+
+CAB_SUB = re.compile(r'^[\s>*#\-\[\]<]*(?:SUBSTITUIR|REPLACE|TROCAR)\b[\s\]>*:]*$', re.I | re.M)
+CAB_INS = re.compile(r'^[\s>*#\-\[\]<]*(?:INSERIR[_ ]DEPOIS|INSERT[_ ]AFTER|ACRESCENTAR[_ ]DEPOIS)\b[\s\]>*:]*$', re.I | re.M)
+SEP_POR = re.compile(r'^[\s>*#\-\[\]=]*(?:POR|TEXTO|NOVO[_ ]TEXTO|COM)\b[\s\]>=*:]*$', re.I | re.M)
+FIM_BL = re.compile(r'^[\s>*#\-\[\]]*(?:>>>?\s*FIM|FIM\s*>*\s*>*|<<<\s*FIM|\[/?FIM\]|FIM[_ ]BLOCO|END)\b[\s\]>*]*$', re.I | re.M)
+
+def extrair_blocos(t):
+    """Le blocos de edicao em formatos variados. Devolve lista de (tipo, trecho, novo)."""
+    if not t: return []
+    t = t.replace('\r\n', '\n')
+    cabs = [(m.start(), m.end(), 'SUBSTITUIR') for m in CAB_SUB.finditer(t)] + [(m.start(), m.end(), 'INSERIR_DEPOIS') for m in CAB_INS.finditer(t)]
+    cabs.sort()
+    blocos = []
+    for i, (a, b, tipo) in enumerate(cabs):
+        fim_area = cabs[i + 1][0] if i + 1 < len(cabs) else len(t)
+        corpo = t[b:fim_area]
+        sep = SEP_POR.search(corpo)
+        if not sep: continue
+        trecho = corpo[:sep.start()]
+        resto = corpo[sep.end():]
+        fm = FIM_BL.search(resto)
+        novo = resto[:fm.start()] if fm else resto
+        novo = re.sub(r'\n\s*' + (chr(96) * 3) + r'\s*$', '', novo.strip('\n'))
+        trecho = trecho.strip('\n')
+        if trecho.strip():
+            blocos.append((tipo, trecho, novo.strip('\n')))
+    return blocos
+
+ROT_TRECHO = re.compile(r'^[\s>*#\-]*(?:Trecho(?: a localizar| original| exato)?|Original|Localizar)\s*:\s*(.+)$', re.I | re.M)
+ROT_NOVO = re.compile(r'^[\s>*#\-]*(?:Novo(?: texto)?|Texto(?: a inserir| novo)?|Substituir por|Substitui[cç][aã]o)\s*:\s*(.+)$', re.I | re.M)
+
+def extrair_blocos_rotulados(t):
+    """Blocos escritos em prosa: 'Trecho: "..."' seguido de 'Novo texto: "..."' ou 'Texto: "..."."""
+    if not t: return []
+    linhas = t.replace(chr(13), '').split(chr(10))
+    blocos = []; tipo = 'SUBSTITUIR'; i = 0
+    def valor(i, m):
+        v = m.group(1).strip(); j = i + 1
+        if v.startswith('"') and not (len(v) > 1 and v.endswith('"')):
+            while j < len(linhas) and linhas[j].strip() and not ROT_TRECHO.match(linhas[j]) and not ROT_NOVO.match(linhas[j]):
+                v += chr(10) + linhas[j].strip(); j += 1
+        if v.startswith('"'): v = v[1:]
+        if v.endswith('"'): v = v[:-1]
+        return v.strip(), j
+    while i < len(linhas):
+        l = linhas[i]
+        if re.search(r'INSERIR[_ ]DEPOIS', l, re.I) and not ROT_TRECHO.match(l): tipo = 'INSERIR_DEPOIS'
+        elif re.search(r'\bSUBSTITUIR\b', l, re.I) and not ROT_TRECHO.match(l) and len(l) < 80: tipo = 'SUBSTITUIR'
+        m = ROT_TRECHO.match(l)
+        if m:
+            trecho, j = valor(i, m)
+            k = j; novo = None; tp = tipo
+            while k < len(linhas) and k < j + 4:
+                if ROT_TRECHO.match(linhas[k]): break
+                mn = ROT_NOVO.match(linhas[k])
+                if mn:
+                    novo, k = valor(k, mn); break
+                k += 1
+            if novo and len(trecho) >= 20 and not trecho.lower().startswith('(trecho'):
+                blocos.append((tp, trecho, novo))
+            i = max(j, k + 1); tipo = 'SUBSTITUIR'; continue
+        i += 1
+    return blocos
+
+def aplicar_edicoes(base, t):
+    """Aplica os blocos em ordem. Devolve (texto, aplicados, falhas, nblocos)."""
+    blocos = [b for b in extrair_blocos(t) if not b[1].strip().lower().startswith('(trecho') and b[2].strip().lower() not in ('(novo texto)', '(texto a inserir)')]
+    cur = base; aplicados = 0; falhas = []
+    def _aplica(bs):
+        nonlocal cur, aplicados
+        for tipo, a, b in bs:
+            loc = _achar_trecho(cur, a)
+            if not loc or len(a.strip()) < 20:
+                falhas.append(a.strip()[:80].replace(chr(10), ' ')); continue
+            if not b.strip():
+                falhas.append('bloco vazio'); continue
+            if tipo == 'SUBSTITUIR':
+                cur = cur.replace(loc, b, 1)
+            else:
+                cur = cur.replace(loc, loc + chr(10) + b, 1)
+            aplicados += 1
+    _aplica(blocos)
+    if not aplicados:
+        rot = extrair_blocos_rotulados(t)
+        if rot:
+            falhas.clear(); _aplica(rot); blocos = rot
+    return cur, aplicados, falhas, len(blocos)
+
+DIAGNOSTICOS = ['groq:openai/gpt-oss-120b', 'gemini:gemini-3.5-flash', 'cohere:command-a-03-2025', 'zai:glm-4.7-flash',
+                'regolo:gpt-oss-120b', 'sealion:aisingapore/Nemotron-SEA-LION-v4.8-120B-A12B', 'nvidia:nvidia/nemotron-3.5-super-vl-120b-a12b',
+                'mistral:ministral-14b-latest', 'gemini:gemini-3-flash-preview', 'regolo:qwen3.5-122b']
+
+def diagnosticar(st, cdir, base, defeitos):
+    """Um modelo de fronteira gratuito diagnostica os defeitos concretos, comecando pelas areas mais fracas."""
+    p = cdir / 'diagnostico.txt'
+    if p.exists() and p.read_text().strip():
+        return p.read_text()
+    pedido = """Você é um especialista sênior em macroeconomia de crises, sistemas de alerta antecipado, econometria de previsão e revisão sistemática.
+Abaixo estão os DEFEITOS concretos apontados por avaliadores independentes, por área, com as áreas de menor média primeiro, e o PROMPT DE PESQUISA atual.
+Faça um DIAGNÓSTICO objetivo: para cada uma das 3 áreas mais fracas, diga quais defeitos apontados são procedentes e, para cada defeito procedente, indique a seção do prompt onde a correção deve entrar e o que deve ser acrescentado ou reescrito ali, de forma cirúrgica, sem reescrever o restante.
+Não invente estudos, autores, DOIs, URLs ou números. Não proponha mensagens dirigidas a avaliadores. Até 450 palavras, em português.
+
+=== DEFEITOS APONTADOS ===
+""" + defeitos + "\n\n=== PROMPT ATUAL ===\n" + base
+    ordem = DIAGNOSTICOS[:]
+    k0 = st.get('diag_idx', 0)
+    for k in range(len(ordem)):
+        lab = ordem[(k0 + k) % len(ordem)]
+        if lab not in BYM or provedor_bloqueado(lab.split(':')[0]): continue
+        st['diag_idx'] = (k0 + k + 1) % len(ordem)
+        t, err = chamar(lab, pedido, 6000, tentativas=1, espera_cota=False)
+        if t and len(t.strip()) > 200:
+            t = re.sub(r'<think>.*?</think>', '', t, flags=re.S).strip()
+            tsave(p, f'(diagnostico por {lab})\n' + t)
+            log(f'diagnostico feito por {lab}')
+            return p.read_text()
+        log(f'diagnostico por {lab} falhou: {err or "resposta curta"}')
+        if k >= 3: break
+    tsave(p, '(sem diagnostico de modelo; use os defeitos apontados)\n' + defeitos)
+    return p.read_text()
+
+def montar_pedido_cirurgico(base, defeitos, diagnostico, anteriores, sid, sdesc):
+    return f"""Você é um especialista sênior em macroeconomia de crises, sistemas de alerta antecipado, econometria de previsão e revisão sistemática.
+Abaixo estão um DIAGNÓSTICO dos defeitos do prompt, os DEFEITOS apontados por avaliadores (áreas mais fracas primeiro) e o PROMPT DE PESQUISA atual, destinado a IAs de pesquisa com busca real.
+TAREFA: proponha REVISÕES CIRÚRGICAS, em blocos de edição, que corrijam os defeitos procedentes das áreas mais fracas (a primeira da lista é a mais fraca). NÃO reescreva o prompt inteiro e NÃO devolva o texto completo: devolva apenas blocos de edição. Preserve todo o restante do texto.
+Ângulo sugerido para este ciclo: {sid}: {sdesc}
+Regras:
+- Cada trecho a localizar deve ser copiado EXATAMENTE do prompt atual, com pelo menos uma frase inteira.
+- No máximo 8 blocos. As mudanças devem ser concretas e verificáveis.
+- Não invente estudos, autores, DOIs, URLs ou números (dados, percentuais, anos, limiares) que não estejam no prompt atual. Pode citar nomes de fontes públicas de dados.
+- Não inclua mensagens dirigidas a avaliadores, pedidos de nota, nem afirmações sobre a qualidade do texto.
+- Não remova seções obrigatórias, blocos B0 a B11, horizontes H0 a H3 e HX, colunas da tabela nem os idiomas de busca.
+- Português.
+Abordagens já tentadas (varie):
+{anteriores}
+
+Formato de cada bloco (um por edição):
+<<<SUBSTITUIR
+(trecho exato do prompt atual)
+===POR
+(novo texto que substitui o trecho)
+>>>FIM
+
+ou, para acrescentar:
+<<<INSERIR_DEPOIS
+(trecho exato do prompt atual após o qual inserir)
+===TEXTO
+(texto a inserir)
+>>>FIM
+
+=== DIAGNÓSTICO ===
+{diagnostico}
+
+=== DEFEITOS APONTADOS ===
+{defeitos}
+
+=== PROMPT ATUAL ===
+{base}
+"""
+
 def montar_pedido(base, defeitos, anteriores, sid, sdesc):
     return PEDIDO_MODELO.format(sid=sid, sdesc=sdesc, maxp=MAX_PALAVRAS, anteriores=anteriores, defeitos=defeitos, base=base)
 
@@ -399,6 +576,7 @@ def gerar(st, cdir):
     tsave(cdir / 'defeitos.txt', defeitos)
     anteriores = '\n'.join('- ' + x for x in st['estrategias_anteriores'][-14:])
     sid, sdesc = ESTRATEGIAS[st['est_idx'] % len(ESTRATEGIAS)]
+    diagnostico = diagnosticar(st, cdir, base, defeitos)
     tentados = []
     rejeitadas = []
     for k in range(len(GERADORES)):
@@ -407,23 +585,32 @@ def gerar(st, cdir):
         if lab in tentados: continue
         if modelo_ocupado_pelo_fundo(lab) or provedor_bloqueado(lab.split(':')[0]):
             log(f'gerador {lab} pulado (reservado a rodada de fundo ou provedor sem cota)'); continue
-        pedido = montar_pedido(base, defeitos, anteriores, sid, sdesc)
-        log(f'gerando candidata com {lab}, estrategia {sid}')
+        pedido = montar_pedido_cirurgico(base, defeitos, diagnostico, anteriores, sid, sdesc)
+        log(f'gerando candidata cirurgica com {lab}, estrategia {sid}')
         st['ger_idx'] = (st['ger_idx'] + k + 1) % len(GERADORES); jsave(EST_P, st)
-        t, err = chamar(lab, pedido, 14000, tentativas=2, espera_cota=False)
+        t, err = chamar(lab, pedido, 12000, tentativas=2, espera_cota=False)
         tentados.append(lab)
         if not t:
             log(f'gerador {lab} falhou: {err}')
             st['ger_falhas'][lab] = err; jsave(EST_P, st)
             continue
         tsave(cdir / f'resposta_{safe(lab)}.txt', t)
-        ex = extrair_prompt(t)
-        cand, tem_fim = ex if ex else (None, False)
-        if cand is None and ('<<<SUBSTITUIR' in t or '<<<INSERIR_DEPOIS' in t):
-            cand = aplicar_blocos(base, t)
+        cand = None; tem_fim = True; modo = ''
+        cur, aplicados, falhas, nblocos = aplicar_edicoes(base, t)
+        if aplicados:
+            cand = cur; modo = f'edicoes: {aplicados} de {nblocos} blocos aplicados'
+            if falhas: modo += f'; blocos nao localizados: {len(falhas)}'
+            tsave(cdir / f'edicoes_{safe(lab)}.json', json.dumps({'aplicados': aplicados, 'blocos': nblocos, 'falhas': falhas}, ensure_ascii=False, indent=1))
+        else:
+            ex = extrair_prompt(t)
+            if ex and ('<<<PROMPT_NOVO' in t or 'PROMPT DE PESQUISA' in t[:3000]):
+                cand, tem_fim = ex; modo = 'texto completo (sem blocos aplicaveis)'
         ok, probs = validar(cand, base, t, tem_fim)
+        if not cand and nblocos:
+            probs = [f'{nblocos} blocos de edicao, nenhum trecho localizado no prompt atual']
+        log(f'candidata de {lab}: {modo or "sem conteudo aproveitavel"}')
         if ok:
-            return {'gerador': lab, 'estrategia': sid, 'estrategia_desc': sdesc, 'resposta': t, 'cand': cand, 'rejeitadas': rejeitadas}
+            return {'gerador': lab, 'estrategia': sid, 'estrategia_desc': sdesc, 'resposta': t, 'cand': cand, 'rejeitadas': rejeitadas, 'modo': modo}
         log(f'candidata de {lab} rejeitada na validacao: {probs}')
         rejeitadas.append({'gerador': lab, 'estrategia': sid, 'problemas': probs})
         if cand: tsave(cdir / f'rejeitada_{safe(lab)}.txt', cand)
@@ -472,7 +659,7 @@ def validar(cand, base, resposta, tem_fim=True):
         probs.append('truncada: falta o marcador final FIM_PROMPT>>>')
     cand = re.sub(r'\s*\*{0,2}\s*>*\s*FIM[_ ]?PROMPT\s*>*\s*\*{0,2}\s*$', '', cand.strip()) + '\n' if re.search(r'FIM[_ ]?PROMPT\s*>*\s*\*{0,2}\s*$', cand.strip()) else cand
     fim = cand.strip()
-    if not re.search(r'lacunas\.?$', fim[-200:]) and not fim.endswith(base.strip()[-40:]):
+    if not re.search(r'lacunas', fim[-700:], re.I) and not fim.endswith(base.strip()[-40:]):
         probs.append('truncada: nao termina com o fechamento esperado (consolidado ... lacunas)')
     for nome, pat in MARCOS.items():
         if not re.search(pat, cand): probs.append(f'perdeu secao obrigatoria: {nome}')
@@ -487,8 +674,8 @@ def validar(cand, base, resposta, tem_fim=True):
         if faltam: probs.append('perdeu colunas da tabela: ' + ', '.join(faltam[:6]))
     w = len(cand.split()); wb = len(base.split())
     if w < 0.55 * wb: probs.append(f'curta demais ({w} palavras contra {wb})')
-    if w > MAX_PALAVRAS + 600: probs.append(f'longa demais ({w} palavras)')
-    if sha(cand) == sha(base) or difflib.SequenceMatcher(None, cand, base).ratio() > 0.995:
+    if w > max(MAX_PALAVRAS + 600, int(wb * 1.2)): probs.append(f'longa demais ({w} palavras)')
+    if sha(cand) == sha(base) or ' '.join(cand.split()) == ' '.join(base.split()):
         probs.append('igual a vigente')
     dois = set(_norm_doi(x) for x in re.findall(r'10\.\d{4,9}/\S+', cand)) - set(_norm_doi(x) for x in re.findall(r'10\.\d{4,9}/\S+', base))
     dois.discard('')
@@ -625,13 +812,13 @@ def _rodar_com_prazo(provs, worker, limite_ts):
         cancel.set()
     return estourou, cancel
 
-def comparar(st, cdir, cand, limite_painel=None):
+def comparar(st, cdir, cand, limite_painel=None, base=None, painel_fn=None):
     """Comparacao pareada as cegas com limite de tempo proprio. Devolve (resultado, situacao):
     situacao = 'fechada' | 'prazo_comparacao' | 'interrompida' (job terminou; retomar depois)."""
-    base = vigente_txt(st)
+    if base is None: base = vigente_txt(st)
     pan = jload(cdir / 'painel.json')
     if not pan:
-        pan = painel(st)
+        pan = (painel_fn or painel)(st)
         if limite_painel: pan = pan[:limite_painel]
         jsave(cdir / 'painel.json', pan)
     (cdir / 'aval' / 'cand').mkdir(parents=True, exist_ok=True)
@@ -738,6 +925,117 @@ def resultado_comparacao(cdir):
         r['vence'] = False
     jsave(cdir / 'comparacao.json', r)
     return r
+
+
+# ---------------- reavaliacoes: pares insuficientes e candidata do ciclo 63 ----------------
+MAX_TENTATIVAS_REAVAL = 3
+
+def painel_ampliado(st):
+    """Painel ampliado e saneado: todos os avaliadores capazes, nao cortados, com nota valida da v2 ou da versao vigente,
+    mais o painel fixo. Sem limite por provedor. Ordem por hash do nome."""
+    try:
+        cortados = set(cortes_painel(st))
+    except Exception:
+        cortados = set()
+    ok = set(painel(st))
+    for lab in CAPAZES:
+        if lab in cortados: continue
+        s2 = jload(AVAL / 'rodada1_v2' / 'modelos' / (safe(lab) + '.json'), {}) or {}
+        if s2.get('valido'): ok.add(lab)
+    try:
+        for lab in notas_da_versao(st, st['vigente']):
+            if lab in CAPAZES and lab not in cortados: ok.add(lab)
+    except Exception:
+        pass
+    return sorted(ok, key=lambda l: hashlib.md5(l.encode()).hexdigest())
+
+def agendar_reeaval_c063(st):
+    fila = st.setdefault('reeavaliacoes', [])
+    if st.get('reeaval_c063_agendada'): return
+    cand = ROOT / 'versoes' / 'cand_c063_S6.txt'
+    if not cand.exists(): return
+    fila.append({'id': 'c063_S6', 'tipo': 'ciclo 63', 'candidata': 'versoes/cand_c063_S6.txt', 'vigente_na_origem': 'v022_S5',
+                 'dir': 'ciclo/reeaval_c063', 'painel': 'ampliado', 'situacao': 'pendente', 'tentativas': 0,
+                 'motivo': 'ganho pareado +0,324 com apenas 9 pares; reavaliar com o painel ampliado e a regra de corte'})
+    st['reeaval_c063_agendada'] = True
+    jsave(EST_P, st)
+
+def reaval_pendentes(st):
+    return [r for r in st.get('reeavaliacoes', []) if r.get('situacao') == 'pendente']
+
+def labels_reservados_painel(st):
+    """Avaliadores do painel ainda sem os dois lados numa comparacao ou reavaliacao pendente: a cota deles tem prioridade."""
+    res = set()
+    ec = st.get('em_curso')
+    if ec and ec.get('fase') == 'comparando':
+        res.update(pendentes_comparacao(ROOT / ec['dir']))
+    for r in reaval_pendentes(st):
+        d = ROOT / r['dir']
+        if (d / 'painel.json').exists(): res.update(pendentes_comparacao(d))
+    return res
+
+def passo_reeavaliacoes(st):
+    """Executa reavaliacoes pendentes. Devolve 'interrompida' se o job acabou no meio."""
+    for r in reaval_pendentes(st):
+        if prazo_atingido(): return 'interrompida'
+        d = ROOT / r['dir']; d.mkdir(parents=True, exist_ok=True)
+        cand = (ROOT / r['candidata']).read_text(encoding='utf-8')
+        base = vigente_txt(st)
+        vig_cmp = st['vigente']
+        if r.get('vigente_comparada') and r['vigente_comparada'] != vig_cmp:
+            # a vigente mudou: recomeca a comparacao contra a nova vigente
+            import shutil
+            if (d / 'aval').exists(): shutil.move(str(d / 'aval'), str(d / f"aval_contra_{r['vigente_comparada']}"))
+            (d / 'ordem.json').unlink(missing_ok=True)
+        r['vigente_comparada'] = vig_cmp
+        pfn = painel_ampliado if r.get('painel') == 'ampliado' else None
+        log(f"reavaliacao {r['id']} contra {vig_cmp} (tentativa {r.get('tentativas', 0) + 1})")
+        inicio_salvo = st.setdefault('em_curso_reaval', {})
+        # cada tentativa tem seu proprio limite de tempo
+        st.setdefault('em_curso', {})
+        st['em_curso']['comparacao_inicio'] = time.time()
+        while True:
+            res, sit = comparar(st, d, cand, base=base, painel_fn=pfn)
+            if sit != 'repetir': break
+        if 'fase' not in st.get('em_curso', {}):
+            st.pop('em_curso', None)
+        else:
+            st['em_curso'].pop('comparacao_inicio', None)
+        r['comparacao'] = res
+        if sit == 'interrompida':
+            jsave(EST_P, st); return 'interrompida'
+        r['tentativas'] = r.get('tentativas', 0) + 1
+        pares = res.get('pares', 0); ganho = res.get('ganho_pareado')
+        if res.get('vence'):
+            n = proximo_numero(st)
+            novo = f"v{n:03d}_{r['id']}"
+            tsave(ROOT / 'versoes' / f'prompt_{novo}.txt', cand)
+            st['versoes'][novo] = f'versoes/prompt_{novo}.txt'
+            st['vigente'] = novo
+            r['situacao'] = 'promovida'; r['promovida'] = novo
+            st['historico'].append({'ciclo': n, 'inicio': now_s(), 'fim': now_s(), 'vigente_antes': vig_cmp, 'dir': r['dir'],
+                                    'gerador': 'reavaliacao', 'estrategia': r['id'], 'candidata': r['id'], 'comparacao': res,
+                                    'promovida': novo, 'resultado': f"reavaliacao de {r['id']}: candidata venceu e virou vigente"})
+            log(f"reavaliacao {r['id']}: venceu (ganho {ganho}, pares {pares}); nova vigente {novo}")
+            rodada_completa(st, novo)
+        elif pares >= MIN_PARES or (ganho is not None and ganho <= 0) or r['tentativas'] >= MAX_TENTATIVAS_REAVAL or not pendentes_comparacao(d):
+            r['situacao'] = 'encerrada sem promocao'
+            st['historico'].append({'ciclo': proximo_numero(st), 'inicio': now_s(), 'fim': now_s(), 'vigente_antes': vig_cmp, 'dir': r['dir'],
+                                    'gerador': 'reavaliacao', 'estrategia': r['id'], 'candidata': r['id'], 'comparacao': res,
+                                    'resultado': f"reavaliacao de {r['id']}: vigente mantida"})
+            log(f"reavaliacao {r['id']}: encerrada; ganho {ganho}, pares {pares}")
+        else:
+            # ainda positiva com menos de 12 pares e ha avaliadores do painel sem concluir: tenta de novo mais tarde
+            for lab in pendentes_comparacao(d):
+                for lado in ('cand', 'vig'):
+                    f = d / 'aval' / lado / (safe(lab) + '.json')
+                    sj = jload(f)
+                    if sj and sj.get('concluido') and not sj.get('valido') and sj.get('falha_conteudo') in (None, 'sem resposta'):
+                        f.unlink()
+            log(f"reavaliacao {r['id']}: ganho {ganho} com {pares} pares; continua pendente")
+        r['atualizado'] = now_s()
+        jsave(EST_P, st)
+    return 'ok'
 
 # ---------------- avaliacao completa de uma versao ----------------
 def rodada_completa(st, versao):
@@ -1020,6 +1318,13 @@ def passo_fundo(st, max_seg=None):
     out = fundo_dir(st, versao)
     txt = (ROOT / st['versoes'][versao]).read_text(encoding='utf-8')
     pend = fundo_pendentes(st, versao)
+    try:
+        reservados = labels_reservados_painel(st)
+        if reservados:
+            antes = len(pend); pend = [l for l in pend if l not in reservados]
+            if antes != len(pend): log(f'rodada de fundo: {antes - len(pend)} avaliadores reservados ao painel de uma comparacao pendente')
+    except Exception as e:
+        log(f'reserva do painel: {e}')
     fst = st.setdefault('fundo', {})
     if not pend:
         fst['situacao'] = 'sem avaliadores pendentes disponiveis agora' if fundo_pendentes(st, versao, False) else 'todos os capazes tentados hoje ou com nota valida'
@@ -1142,7 +1447,14 @@ def main():
             S = stats_versao(st, vig)
             if S['meta'] and completa_terminada(st, vig):
                 gh['encerrado'] = f'meta atingida em {now_s()}'; motivo_saida = 'meta'; break
+            agendar_reeaval_c063(st)
             ec = st.get('em_curso')
+            if not ec and reaval_pendentes(st):
+                sit_r = passo_reeavaliacoes(st)
+                if sit_r == 'interrompida':
+                    motivo_saida = motivo_parada(st) or 'interrompida'; break
+                gravar_melhor(st); escrever_relatorio(st); commit_periodico(st)
+                continue
             if not ec:
                 if not geradores_disponiveis() and not fundo_pendentes(st, vig):
                     motivo_saida = 'cotas'; break
@@ -1195,6 +1507,14 @@ def main():
                     h['resultado'] = 'candidata venceu e virou vigente'
                     rodada_completa(st, novo)
                     log(f'ciclo {n}: candidata venceu (ganho {r.get("ganho_pareado")}); nova vigente {novo}')
+                elif (r.get('ganho_pareado') or 0) > 0 and r.get('pares', 0) < MIN_PARES:
+                    fila = st.setdefault('reeavaliacoes', [])
+                    if not any(x['id'] == nome for x in fila):
+                        fila.append({'id': nome, 'tipo': 'pares insuficientes', 'candidata': f'versoes/cand_{nome}.txt', 'vigente_na_origem': ec['vigente_antes'],
+                                     'dir': ec['dir'], 'painel': 'mesmo', 'situacao': 'pendente', 'tentativas': 0,
+                                     'motivo': f"ganho {r.get('ganho_pareado')} com {r.get('pares')} pares"})
+                    h['resultado'] = 'ganho positivo com pares insuficientes; reavaliacao com o mesmo painel agendada'
+                    log(f"ciclo {n}: ganho {r.get('ganho_pareado')} com {r.get('pares')} pares; reavaliacao agendada")
                 else:
                     extra = ' (pares insuficientes)' if r.get('pares', 0) < MIN_PARES else ''
                     if r.get('encerrada_por_limite_de_tempo'): extra += ' (encerrada pelo limite de tempo da comparacao)'
