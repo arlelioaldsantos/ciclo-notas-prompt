@@ -79,8 +79,7 @@ jobs:
           if [ ! -f resultado_modelo/painel_mensal.csv ]; then
             python3 modelo/02_baixar_series.py
           fi
-          python3 modelo/03_estimar_backtest_v2.py
-          python3 modelo/04_gerar_relatorio_v2.py
+          python3 modelo/03_estimar_backtest_v3.py
 
       - name: Verificar ausencia de chaves e publicar resultados na branch modelo
         env:
