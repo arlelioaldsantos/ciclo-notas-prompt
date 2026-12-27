@@ -88,7 +88,8 @@
   "ciclo 72: S7 por regolo:qwen3.5-122b",
   "ciclo 73: S8 por sealion:aisingapore/Nemotron-SEA-LION-v4.8-120B-A12B",
   "ciclo 75: S1 por regolo:gpt-oss-120b",
-  "ciclo 76: S2 por requesty:google/gemma-4-31b-it"
+  "ciclo 76: S2 por requesty:google/gemma-4-31b-it",
+  "ciclo 77: S3 por regolo:glm5.3"
  ],
  "historico": [
   {
@@ -3202,10 +3203,26 @@
    "resultado": "candidata rejeitada na validação",
    "candidata": "rejeitada",
    "fim": "27/12 19:17"
+  },
+  {
+   "ciclo": 77,
+   "inicio": "27/12 19:27",
+   "vigente_antes": "v022_S5",
+   "dir": "ciclo/ciclo_077",
+   "gerador": "regolo:glm5.3",
+   "estrategia": "S3",
+   "problemas": [
+    "mistral:ministral-14b-latest: numeros novos (possivelmente inventados): 100, 50, 80",
+    "regolo:qwen3.5-122b: sem prompt na resposta",
+    "regolo:glm5.3: sem prompt na resposta"
+   ],
+   "resultado": "candidata rejeitada na validação",
+   "candidata": "rejeitada",
+   "fim": "27/12 19:35"
   }
  ],
- "ger_idx": 27,
- "est_idx": 2,
+ "ger_idx": 4,
+ "est_idx": 3,
  "falhas_estrategia": {},
  "ger_falhas": {
   "groq:openai/gpt-oss-120b": "contexto pequeno: HTTP 413: {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-120b` in organization `[org]` service tier `on_demand` on tokens per minute",
@@ -3235,8 +3252,8 @@
  "inicio": "24/12 00:36",
  "github": {
   "job_aberto": "52144669193-1-1798402898",
-  "minutos_job_parcial": 132,
-  "minutos_usados": 2150,
+  "minutos_job_parcial": 137,
+  "minutos_usados": 2155,
   "teto_minutos": 1000000.0,
   "minutos_fechados": 2018,
   "jobs": [
@@ -3446,12 +3463,5 @@
  ],
  "reeaval_c063_agendada": true,
  "em_curso_reaval": {},
- "diag_idx": 6,
- "em_curso": {
-  "ciclo": 77,
-  "dir": "ciclo/ciclo_077",
-  "fase": "gerando",
-  "vigente_antes": "v022_S5",
-  "inicio": "27/12 19:27"
- }
+ "diag_idx": 6
 }

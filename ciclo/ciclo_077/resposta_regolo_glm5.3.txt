@@ -1,0 +1,279 @@
+Let me understand the task. I need to propose surgical revisions (edit blocks) to fix defects from the weakest areas. The weakest areas in order:
+
+1. A9 — Estratégia de Busca e Cobertura 200+ (média 8.56) — weakest
+2. A2 — Macro e Ciclos (média 8.73)
+3. A5 — Externo, Câmbio e Commodities (média 8.76)
+4. A3 — Monetária, crédito e financeiro (média 8.85)
+5. A7 — Política e instituições (média 8.87)
+6. A6 — Empresas, famílias e emprego (média 8.90)
+7. A4 — Fiscal e dívida (média 8.97)
+8. A8 — Econometria e validação (média 9.06)
+9. A10 — Integridade das fontes (média 9.16)
+10. A1 — Definição do evento e horizontes (média 9.20)
+
+The suggested angle for this cycle: S3: "Prompt mestre mais módulos por bloco: um prompt mestre enxuto com as regras comuns (evento, horizonte, tabela, integridade) seguido de módulos curtos por bloco temático, com módulos próprios e detalhados para empresas/famílias/emprego e para política/instituições. Tudo em um único texto."
+
+Hmm, but the rules say: "NÃO reescreva o prompt inteiro e NÃO devolva o texto completo: devolva apenas blocos de edição. Preserve todo o restante do texto." And "No máximo 8 blocos."
+
+The suggested angle S3 is about restructuring into a master prompt plus modules. But the constraint says not to rewrite the entire prompt. So I need to interpret S3 in a surgical way: perhaps adding module structure markers/headers that organize the existing text into a master section plus thematic modules, without rewriting everything. But that's tricky with surgical edits.
+
+Wait — the angle is "sugerido" (suggested), and previous cycles have tried S1-S8 various. The instruction says "Ângulo sugerido para este ciclo: S3". So I should try to implement S3 in a surgical manner. But S3 fundamentally is about restructuring the whole prompt into master + modules. With max 8 edit blocks and no full rewrite, I can approximate S3 by:
+
+1. Adding a "ESTRUTURA DO PROMPT: MESTRE + MÓDULOS" section near the top that declares the modular architecture: the master rules (sections 1, 2, 4, 5, 7, 8, 9, 10) apply to all blocks; modules M-B1...M-B11 are the block-specific sections (3, B10, B6/B7). This gives the AI a clear map without rewriting.
+
+2. Then fix the weakest areas (A9, A2, A5) with surgical edits as per the diagnosis.
+
+Actually, let me think about what the graders would want. The task says: "proponha REVISÕES CIRÚRGICAS, em blocos de edição, que corrijam os defeitos procedentes das áreas mais fracas (a primeira da lista é a mais fraca)". So the priority is A9 (search strategy and 200+ coverage), then A2 (macro and cycles), then A5 (external/exchange/commodities). The suggested angle S3 is about master prompt + modules.
+
+I should combine: use some blocks to implement the S3 modular structure (in a surgical way — adding a structural map and module headers), and use other blocks to fix A9, A2, A5 defects.
+
+Let me plan the edit blocks (max 8):
+
+Block 1 (S3 structure): Insert after the "PAPEL" section (or after the title) a new section "ESTRUTURA MESTRE + MÓDULOS" that defines: the master rules (sections 1, 2, 4, 5, 6, 7, 8, 9, 10) apply to every study and every module; the thematic modules are: M-B1 (externo), M-B2 (fiscal), M-B3 (monetário), M-B4 (crédito/bancos), M-B5 (câmbio), M-B8 (commodities), M-B9 (ativos), M-B11 (choques globais), M-B0 (métodos), plus two detailed own modules: M-B10 (política e instituições) and M-B6/B7 (empresas, famílias e emprego). Each module inherits the master rules; when processing a lot, apply the module-specific protocol plus master rules. This is the S3 angle implemented surgically.
+
+Block 2 (A9): Replace "Meta: pelo menos 200 estudos ÚNICOS e relevantes. Cotas são MÍNIMOS ORIENTATIVOS; se um bloco tiver pouca evidência de qualidade, registre a lacuna em vez de completar com itens fracos." with a phased approach: Fase 1 (50 estudos), Fase 2 (100), Fase 3 (200), with rules about not forcing weak items, registering evidence gaps.
+
+Block 3 (A9): Insert after the PROTOCOLO DE BUSCA COM STRINGS E FILTROS section — pre-registration of strings per batch, duplicate control (raw hits, triaged, duplicates removed), and for blocks with scarce Portuguese data (B10, B6/B7), prioritize English/Spanish studies with comparable emerging samples and register the linguistic coverage gap.
+
+Block 4 (A9): Add exclusion terms to reduce noise in strings. Maybe insert into the strings section: "Aplique variações das strings..." — add NOT terms. Actually the diagnosis suggests: "Incluir termos de exclusão para ruído: NOT (case study OR 'single firm' OR 'microfinance' OR 'corporate governance' OR 'individual bankruptcy')." I can insert this after the string example or in the protocol section.
+
+Block 5 (A2): Replace the cycle durations passage: "Registre se a crise resulta do desacoplamento entre o ciclo de crédito (mais longo, 8 a 15 anos) e o ciclo de negócios (mais curto, 3 a 5 anos), gerando desaceleração severa quando a fase de desalavengagem coincide com o vale do ciclo de negócios." — make durations hypotheses to test, with calibration registration.
+
+Block 6 (A2): Insert after "Exija, quando o estudo permitir, métricas operacionais de datação de cada ciclo (ex.: hiato crédito/PIB para o ciclo de crédito; pico-vale para o ciclo de negócios; termos de troca para o ciclo de commodities; ano eleitoral e regras fiscais para o político-orçamentário)." — operational metrics for each cycle and overlap measurement.
+
+Block 7 (A2/A5): B6/B7 scope clarification. The diagnosis says: "Escopo dos blocos B6/B7 é inconsistente entre a seção 3 (empresas/famílias/emprego), as cotas da seção 7 (previsão de recessão e atividade; investimento/produtividade) e o lote 2". Add a scope note: B6 = fragilidade micro (empresas, famílias, emprego, informalidade); B7 = investimento, produtividade e agregados de atividade; no indicator overlap; Lote 2 covers both.
+
+Block 8 (A5): Replace the B8 line with a detailed block: "B8 Commodities e termos de troca: índices de commodities, termos de troca, petróleo, concentração de exportações; inclua choques de oferta e de demanda mundial e seus canais de transmissão." → expand with sources (UNCTAD, IMF, World Bank, CEPAL), frequency, lag, transformation, expected signal, horizons, mechanism.
+
+That's 8 blocks. But wait — I also want to address A5's other defects: classic EWS external indicators (real exchange rate misalignment, current account/GDP, export concentration HHI, short-term external debt/reserves), quality/liquidity of reserves, sudden stop measurement. The B1 line already includes "dívida externa de curto prazo sobre reservas, reservas em meses de importação e qualidade/liquidez das reservas internacionais" — actually B1 already has those! Let me re-check the current prompt B1: "juros e taxas longas de economias desenvolvidas, índice do dólar, aversão a risco (VIX, prêmios de risco), fluxos de capital, conta corrente, balança de pagamentos detalhada (transferências de renda, serviços, erros e omissões), dívida externa de curto prazo sobre reservas, reservas em meses de importação e qualidade/liquidez das reservas internacionais, posição de investimento internacional, EMBI e CDS soberano."
+
+So B1 already includes short-term external debt/reserves and reserve quality/liquidity. What's missing: real exchange rate misalignment is in B5 ("câmbio real e desalinhamento"). Current account/GDP — B1 has "conta corrente" but not normalized by GDP. Export concentration HHI — B8 has "concentração de exportações". Sudden stop definition — section 1g has it: "queda dos fluxos líquidos de capital acima de 2 desvios-padrão da média recente, acompanhada de queda do produto ou ajuste forte da conta corrente." So many A5 defects are partially addressed already. The main A5 gap per the diagnosis: B8 is one line, shallow; missing quantitative thresholds; mechanism 24-48m loosely defined.
+
+Given max 8 blocks, I need to prioritize. The weakest is A9 (3 blocks), then A2 (2-3 blocks), then A5 (1-2 blocks), plus the S3 angle (1 block). Let me allocate:
+
+1. S3 master+modules structure (1 block) — insert after PAPEL or at the start of section 3.
+2. A9: phased meta (1 block).
+3. A9: pre-registration + duplicate control + language scarcity (1 block).
+4. A9: noise exclusion terms (1 block) — could merge with block 3? The rules say each block is one edit. Merging into one insertion is fine if it's one contiguous insertion. Actually I could combine the NOT-terms into the same insertion as the pre-registration protocol since they'd be adjacent. Let me see: the insertion point "PROTOCOLO DE BUSCA COM STRINGS E FILTROS:" section — I can insert after the paragraph "Aplique variações das strings para incluir B10 e B6/B7..." Hmm, but the pre-registration should come before the string documentation. Let me structure:
+
+Insert after "PROTOCOLO DE BUSCA COM STRINGS E FILTROS:" heading? The exact text to locate must be copied exactly with at least one full sentence. For INSERIR_DEPOIS, I need the exact snippet after which to insert.
+
+Option: Insert after the sentence "Esse registro é obrigatório na coluna "observacoes" ou em lista anexa ao lote." — add pre-registration per batch, duplicate control, NOT filters, and language scarcity guidance. That's one block covering multiple A9 fixes.
+
+Actually, let me reconsider. The diagnosis proposes:
+- Section 7: replace meta with phased approach.
+- Section 6: insert pre-registration + duplicate control + language scarcity.
+- Section 6: add NOT exclusion terms.
+
+I can do the section 6 insertions as one or two blocks. Let me do:
+
+Block A (S3): Insert structure section. Where? After the PAPEL paragraph, before "PONTO DE PARTIDA". The exact text: the end of PAPEL: "Se NÃO houver busca real disponível, diga isso no início e não produza lista; lista só de memória é inaceitável." Insert after that a new section "ESTRUTURA DO PROMTO: MESTRE + MÓDULOS TEMÁTICOS" declaring the architecture.
+
+Hmm, but wait — does adding a structure section actually help? The S3 angle says "um prompt mestre enxuto com as regras comuns (evento, horizonte, tabela, integridade) seguido de módulos curtos por bloco temático, com módulos próprios e detalhados para empresas/famílias/emprego e para política/instituições. Tudo em um único texto." The current prompt already has detailed modules for B10 and B6/B7 (they're the "módulos próprios e detalhados"). The master rules are sections 1, 2, 4, 5, 6, 7, 8, 9, 10. So the S3 restructure would mostly reorganize. Surgically, I can:
+
+- Add a "MAPA DO PROMPT: MESTRE + MÓDULOS" section that explicitly labels which sections are master rules (apply to all modules) and which are modules (M-B1...M-B11, with M-B10 and M-B6/B7 being detailed modules), and instructs that when executing a lot, the AI applies the master rules plus the specific module(s) of that lot, and that module-specific rules never override master rules (or: in case of conflict, master integrity rules prevail).
+
+- Optionally, add module headers to section 3 blocks: e.g., prefix B1 with "MÓDULO M-B1 (EXTERNO):". But that would require many edits. Instead, I can do one edit that rewrites the intro of section 3 to declare the modular structure: "3. MÓDULOS DE INDICADORES POR BLOCO E MECANISMOS DE TRANSMISSÃO DE 24 A 48 MESES" and state that each block below is a module with its own protocol, and that B10 and B6/B7 have expanded modules.
+
+Let me think about how many blocks to allocate to S3 vs. defect fixes. The task says: "corrijam os defeitos procedentes das áreas mais fracas (a primeira da lista é a mais fraca)" — so the primary goal is fixing defects from weakest areas. The angle is suggested but the main criterion is fixing defects. I'll do:
+
+1. S3 structure map (insert after PAPEL) — 1 block.
+2. A9 phased meta (replace in section 7) — 1 block.
+3. A9 pre-registration + dedup control + language scarcity + noise filters (insert in section 6) — 1 block (maybe 2).
+4. A2 cycle durations as hypotheses (replace in section 1) — 1 block.
+5. A2 operational metrics for cycles + overlap (insert in section 1) — 1 block.
+6. A2 B6/B7 scope clarification (insert in section 3 or 7) — 1 block.
+7. A5 B8 expansion (replace) — 1 block.
+8. A5 external indicators thresholds/mechanism (insert in B1) — 1 block.
+
+That's 8. 
+
+Now, careful about the rules:
+- "Cada trecho a localizar deve ser copiado EXATAMENTE do prompt atual, com pelo menos uma frase inteira." — the located snippet must be exact, at least one full sentence.
+- "No máximo 8 blocos." — max 8.
+- "Não invente estudos, autores, DOIs, URLs ou números (dados, percentuais, anos, limiares) que não estejam no prompt atual. Pode citar nomes de fontes públicas de dados." — Don't invent numbers not in the prompt. Hmm, this is tricky: the diagnosis proposes thresholds like "dívida curta/reservas > 100%; déficit corrente/PIB < -5%". Are those "numbers not in the prompt"? The rule says don't invent numbers that aren't in the current prompt. The current prompt has: 2 or 3 desvios-padrão, 3% a 4%, 5%, 7% a 10%, 6 a 8 trimestres, 8 a 15 anos, 3 a 5 anos, 24 a 48 meses, 10%, 200 estudos, 20 a 30 estudos, 10 a 20 estudos, ICR < 1, 3 anos, 10 anos, > 12 meses, menos de 10 eventos. So thresholds like 100% or -5% would be new numbers — not allowed. I must avoid introducing new numeric thresholds. I can, however, frame things as "limiares a testar" without specific numbers, or use numbers already present (e.g., "2 desvios-padrão" for sudden stop is already in the prompt; "múltiplos do desvio-padrão" is in the prompt).
+
+Wait, but can I say "registre limiares quantitativos testados pelo estudo (ex.: razão dívida externa de curto prazo sobre reservas)" without giving a number? Yes. The rule prohibits inventing numbers not in the prompt. So I'll avoid new specific numbers. For the phased approach: Fase 1 (50), Fase 2 (100), Fase 3 (200) — 50 and 100 are new numbers... Hmm. "200" is in the prompt. 50 and 100 are not. Strictly, introducing "50" and "100" would be inventing numbers. But the diagnosis itself proposes them. The rule says "Não invente estudos, autores, DOIs, URLs ou números (dados, percentuais, anos, limiares) que não estejam no prompt atual." This is about not fabricating data/numbers that could be false claims. Phase targets are structural instructions, not empirical claims. But to be safe, I could phrase the phases without new numbers: e.g., "Fase 1: primeiro terço da meta" — hmm, that's awkward. Alternatively: "Abordagem faseada obrigatória: Fase 1 — lote inicial com os estudos de maior centralidade e contraste crise/não crise verificáveis; Fase 2 — expansão para cotas mínimas; Fase 3 — completar até a meta orientativa de 200. Se após os lotes planejados a evidência de qualidade for insuficiente, registre lacuna de evidência e não force inclusão de itens fracos."
+
+Actually, using "200" is fine since it's in the prompt. Using lotes (20 a 30) is in the prompt. I can anchor phases to the existing lot structure: "Fase 1 (Lotes 1 a 2)", "Fase 2 (Lotes 3 a 5)", "Fase 3 (Lotes 6 a 8)". That uses existing structure without new numbers. That's elegant: the phased approach maps onto the 8 lots already defined. Let me do that.
+
+Hmm wait, but is it risky to claim specific lot-phase mapping? It's an instruction, not a factual claim. It's fine.
+
+Alternatively, I can use percentages of the meta: "Fase 1: um quarto da meta" — 25% is a new number. Avoid. Use lots.
+
+Let me draft the phased meta replacement:
+
+Current text (section 7): "Meta: pelo menos 200 estudos ÚNICOS e relevantes. Cotas são MÍNIMOS ORIENTATIVOS; se um bloco tiver pouca evidência de qualidade, registre a lacuna em vez de completar com itens fracos."
+
+Replacement: "Meta orientativa (não rígida): 200 estudos ÚNICOS e relevantes, alcançada em abordagem faseada obrigatória: Fase 1 (Lotes 1 e 2) — valide o protocolo e a viabilidade das strings antes de escalar; Fase 2 (Lotes 3 a 5) — expanda priorizando blocos com maior cota; Fase 3 (Lotes 6 a 8) — complete cotas, bola de neve e lacunas. Em cada fase, registre em 'observacoes' o total acumulado de estudos únicos e a taxa de deduplicação. Cotas são MÍNIMOS ORIENTATIVOS; se um bloco tiver pouca evidência de qualidade, registre a lacuna em vez de completar com itens fracos; a meta não justifica reduzir critérios de inclusão."
+
+That's good — no new numbers (200, lotes 1-8, all in prompt).
+
+Now the A9 pre-registration block. Current text in section 6:
+
+"PROTOCOLO DE BUSCA COM STRINGS E FILTROS:
+Para cada combinação de bloco/evento/horizonto/país, documente:
+  (i) a string booleana utilizada, com aspas e operadores AND/OR, por exemplo: ("early warning" OR "leading indicators") AND ("currency crisis" OR "sudden stops") AND (Brazil OR "Latin America" OR "emerging markets") AND ("24 months" OR "48 months" OR horizon);
+  (ii) filtros aplicados (idioma, tipo de publicação, período de publicação);
+  (iii) número de resultados obtidos e quantos foram triados;
+  (iv) base consultada. Esse registro é obrigatório na coluna "observacoes" ou em lista anexa ao lote.
+Aplique variações das strings para incluir B10 e B6/B7 e o contraste com não crise, acrescentando termos como "false alarms", "missed crises", "no crisis", "successful prevention", "tranquil periods". Registre a literatura cinzenta (FMI Working Papers, BIS Papers, OCDE Economics Working Papers, CEPAL, IPEA, Banco Central do Brasil, bancos centrais latino-americanos) além das bases acadêmicas."
+
+I can insert after "Esse registro é obrigatório na coluna "observacoes" ou em lista anexa ao lote." a new paragraph:
+
+"PRÉ-REGISTRO E CONTROLE DE DUPLICATAS POR LOTE: antes de executar cada lote, registre a lista de strings que serão usadas, na ordem prevista; ao final do lote, anote quantos hits brutos cada string retornou, quantos foram triados e quantos eram duplicatas de lotes anteriores. Controle de ruído: quando uma string retornar majoritariamente itens fora do tema (estudo de caso de empresa individual, governança corporativa, microfinança, falência de firma isolada sem ligação macroeconômica), refine a string com termos de exclusão e registre a versão refinada. Escassez linguística: para blocos com pouca produção em português (B10 e B6/B7), priorize estudos em inglês ou espanhol com amostras de emergentes comparáveis e registre explicitamente a lacuna de cobertura em português em vez de forçar inclusões fracas."
+
+Wait — "microfinança" etc. — the diagnosis suggested NOT terms: "NOT (case study OR 'single firm' OR 'microfinance' OR 'corporate governance' OR 'individual bankruptcy')". These are search terms, not empirical claims, so listing them isn't "inventing numbers". Terms are fine. But I should be careful: the exclusion section already excludes "previsão de falência de empresa individual sem ligação macroeconômica". So adding NOT terms for noise is consistent.
+
+Let me refine: "refine a string com termos de exclusão (ex.: NOT ("case study" OR "single firm" OR "microfinance" OR "corporate governance" OR "individual bankruptcy")) e registre a versão refinada". That's fine — no invented numbers.
+
+Now A2 blocks.
+
+Block: cycle durations as hypotheses. Current text: "Registre se a crise resulta do desacoplamento entre o ciclo de crédito (mais longo, 8 a 15 anos) e o ciclo de negócios (mais curto, 3 a 5 anos), gerando desaceleração severa quando a fase de desalavancagem coincide com o vale do ciclo de negócios."
+
+Replacement: "Os prazos típicos dos ciclos (crédito financeiro mais longo, 8 a 15 anos; negócios mais curto, 3 a 5 anos) são HIPÓTESES A TESTAR, não dados estabelecidos: registre a calibração empírica adotada pelo estudo (ex.: filtro para hiato crédito/PIB, datação pico-vale, janela de suavização) ou anote "não calibrado por país". Registre se a crise resulta do desacoplamento entre o ciclo de crédito e o ciclo de negócios, gerando desaceleração severa quando a fase de desalavancagem coincide com o vale do ciclo de negócios."
+
+Hmm, the numbers 8-15 and 3-5 are already in the prompt, so keeping them is fine. Good.
+
+Block: operational metrics + overlap. Current text: "Exija, quando o estudo permitir, métricas operacionais de datação de cada ciclo (ex.: hiato crédito/PIB para o ciclo de crédito; pico-vale para o ciclo de negócios; termos de troca para o ciclo de commodities; ano eleitoral e regras fiscais para o político-orçamentário). Se o estudo não operacionalizar a sobreposição, registre "não mensurável" e especifique a lacuna."
+
+Insert after it (or replace to add): "Métricas operacionais de referência para registro: ciclo de crédito — hiato crédito/PIB (desvio da tendência); ciclo de negócios — datação pico-vale (Harding-Pagan ou cronologia oficial, ex.: CODACE); ciclo de commodities — termos de troca e índice de commodities (desvio da tendência); ciclo político-orçamentário — ano eleitoral, cumprimento de regras fiscais e cláusulas de escape. Sobreposição: registre se o estudo mede a coincidência de fases (ex.: correlação entre hiato crédito/PIB e hiato do PIB, ou probabilidade de crise condicional à fase de cada ciclo) e o sinal encontrado; se medir apenas um ciclo, anote quais ficaram de fora."
+
+Wait, "cláusulas de escape" is in the prompt (B10). "CODACE" is in the prompt. "Harding-Pagan" is in the prompt. "hiato crédito/PIB" in prompt. "termos de troca" in prompt. Good — no new numbers.
+
+Block: B6/B7 scope. Where to insert? The inconsistency: section 3 header "B6/B7 — EMPRESAS, FAMÍLIAS E EMPREGO", quotas in section 7: "B6 previsão de recessão e atividade/emprego 25; ... B7 investimento, produtividade e empresas 10", and Lote 2: "previsão de recessão e atividade (B6 e B7), com detalhamento de empresas, famílias e emprego". So B6 in quotas = "previsão de recessão e atividade/emprego" but in section 3 B6/B7 = empresas/famílias/emprego. The fix: add a scope note clarifying: B6 = previsão de recessão, atividade e emprego (agregados) + fragilidade micro de famílias; B7 = empresas (balanços, investimento, produtividade). Hmm, actually let me define clearly:
+
+The diagnosis proposes: "B6: Empresas, Famílias e Emprego (fragilidade micro, informalidade). B7: Investimento, Produtividade e Empresas (agregados de atividade, produtividade total dos fatores). Não há sobreposição de indicadores entre B6 e B7. Lote 2 cobre B6/B7 exclusivamente."
+
+Hmm, that seems a bit off (B7 as "agregados de atividade" while B6 is "fragilidade micro"?). Let me align with the quota labels: B6 = "previsão de recessão e atividade/emprego" (25); B7 = "investimento, produtividade e empresas" (10). And section 3's detailed module is "B6/B7 — EMPRESAS, FAMÍLIAS E EMPREGO". So the cleanest scope note:
+
+"ESCOPO E DIVISÃO ENTRE B6 E B7 (para evitar ambiguidade de alocação): B6 reúne previsão de recessão, atividade agregada, emprego, salários e informalidade, e vulnerabilidade de famílias; B7 reúne investimento, produtividade, capacidade instalada e balanços de empresas (alavancagem, cobertura de juros, empresas zumbis). Um indicador pertence a um único bloco principal; se o estudo cobrir os dois, escolha o bloco principal pelo foco e registre o outro em blocos_secundarios. O Lote 2 cobre B6 e B7 conjuntamente."
+
+Where to insert? Best right after the section 3 header line "B6/B7 — EMPRESAS, FAMÍLIAS E EMPREGO (DETALHAMENTO OBRIGATÓRIO DE FRAGILIDADE, INFORMALIDADE E FALLBACKS)" — insert after that line, before "Mecanismo de transmissão 24-48m:". The located snippet: "B6/B7 — EMPRESAS, FAMÍLIAS E EMPREGO (DETALHAMENTO OBRIGATÓRIO DE FRAGILIDADE, INFORMALIDADE E FALLBACKS)" — is that "at least one full sentence"? It's a heading. The rule says "com pelo menos uma frase inteira" — with at least one whole sentence. A heading might not count as a sentence. Safer: include the heading plus the following sentence: "B6/B7 — EMPRESAS, FAMÍLIAS E EMPREGO (DETALHAMENTO OBRIGATÓRIO DE FRAGILIDADE, INFORMALIDADE E FALLBACKS)\nMecanismo de transmissão 24-48m: A deterioração do balanço microeconômico (acúmulo de dívidas a juros altos, compressão de margens e rigidez no emprego) é um processo de gestação lenta." That includes full sentences. For INSERIR_DEPOIS, the snippet is the anchor after which to insert; I can use the heading + first sentence of the mechanism, then insert the scope note after. Hmm, but then the scope note would come after the mechanism sentence, which is fine too. Or I can use SUBSTITUIR on the heading + mechanism paragraph start, replacing with heading + scope note + mechanism. Let me do SUBSTITUIR:
+
+Locate: "B6/B7 — EMPRESAS, FAMÍLIAS E EMPREGO (DETALHAMENTO OBRIGATÓRIO DE FRAGILIDADE, INFORMALIDADE E FALLBACKS)
+Mecanismo de transmissão 24-48m: A deterioração do balanço microeconômico (acúmulo de dívidas a juros altos, compressão de margens e rigidez no emprego) é um processo de gestação lenta."
+
+Replace with: "B6/B7 — EMPRESAS, FAMÍLIAS E EMPREGO (DETALHAMENTO OBRIGATÓRIO DE FRAGILIDADE, INFORMALIDADE E FALLBACKS)
+ESCOPO E DIVISÃO ENTRE B6 E B7: B6 reúne previsão de recessão, atividade agregada, emprego, salários, informalidade e vulnerabilidade de famílias; B7 reúne investimento, produtividade, capacidade instalada e balanços de empresas (alavancagem, cobertura de juros, empresas zumbis). Não aloque o mesmo indicador nos dois blocos: escolha o bloco principal pelo foco do estudo e registre o outro em blocos_secundarios. O Lote 2 cobre B6 e B7 conjuntamente.
+Mecanismo de transmissão 24-48m: A deterioração do balanço microeconômico (acúmulo de dívidas a juros altos, compressão de margens e rigidez no emprego) é um processo de gestação lenta."
+
+Good.
+
+Now A5 blocks.
+
+Block: B8 expansion. Current: "B8 Commodities e termos de troca: índices de commodities, termos de troca, petróleo, concentração de exportações; inclua choques de oferta e de demanda mundial e seus canais de transmissão."
+
+Replace with: "B8 Commodities e termos de troca: índices de commodities, termos de troca, petróleo, concentração de exportações; inclua choques de oferta e de demanda mundial e seus canais de transmissão. Para cada indicador, registre fonte pública (ex.: UNCTAD, FMI, Banco Mundial, CEPAL), frequência (mensal para índices de preços), defasagem de publicação, transformação (variação em 12 ou 36 meses, desvio da tendência com filtro unilateral) e sinal esperado (deterioração sustentada dos termos de troca ou queda prolongada de índices de commodities na janela de 24 a 48 meses antes do evento). Mecanismo 24-48m: choques de termos de troca afetam renda nacional, conta corrente e receita fiscal com defasagem, acumulando vulnerabilidade externa e fiscal antes de se materializar em atividade. Registre a interação com B1 (parada súbita, conta corrente) e com B2 (receita fiscal), e a concentração de exportações medida pelo índice de Herfindahl-Hirschman (HHI) quando o estudo reportar."
+
+Wait — HHI is in the prompt (B10: "Índice de Herfindahl-Hirschman (HHI) de assentos"). Using HHI for export concentration is a methodological reference, not an invented number. OK. "UNCTAD" — is it in the prompt? The prompt lists bases: "Google Scholar, Semantic Scholar, OpenAlex, Crossref, RePEc/IDEAS, NBER, SSRN, SciELO, Redalyc... FMI, Banco Mundial, BIS, OCDE, Banco Central do Brasil, IPEA, FGV, CEPAL". UNCTAD is not listed. The rule: "Pode citar nomes de fontes públicas de dados." — I may cite names of public data sources. UNCTAD is a public data source. So it's allowed. IMF IFS — also public. Fine.
+
+Block: B1 external indicators — thresholds/mechanism. The diagnosis wants: real exchange rate misalignment (already in B5), current account/GDP, export concentration HHI (B8), short-term external debt/reserves (already in B1), quality/liquidity of reserves (already in B1). What's actually missing in B1: normalization of conta corrente pelo PIB; explicit requirement to record thresholds tested; sudden stop measurement protocol. Section 1g already defines sudden stop with 2 desvios-padrão. Hmm.
+
+Given limited blocks, maybe better to add to B1: "Registre limiares quantitativos testados pelo estudo para indicadores externos (ex.: conta corrente em percentagem do PIB, dívida externa de curto prazo sobre reservas, reservas em meses de importação) e o mecanismo específico que liga cada indicador à defasagem de 24 a 48 meses; se o estudo não reportar limiar, anote 'limiar não reportado'." That addresses "sem limiares quantitativos" without inventing numbers.
+
+Also A5 defect: "mecanismo de transmissão para cada indicador... poderia ser mais consistente" — B1 already asks to register the mechanism. The defect list also mentions "ausência de indicadores de vulnerabilidade cambial em economias com dívida local predominante (como o Brasil)". Hmm — B1 could add: "Para economias com dívida externa baixa e dívida local predominante, registre indicadores de vulnerabilidade cambial via setor privado e corporativa: dívida corporativa em moeda estrangeira sem hedge (B6/B7), posição de investimento internacional líquida, e exposição cambial do setor bancário." Actually B4 has "crédito em moeda estrangeira" and B6/B7 has "(d) Liquidez e Moeda Estrangeira: parcela da dívida corporativa denominada em moeda estrangeira sem hedge natural ou financeiro". So partially covered. I could add to B1 a cross-reference.
+
+Let me decide the final 8 blocks:
+
+1. SUBSTITUIR — PAPEL end → add "ESTRUTURA MESTRE + MÓDULOS" map (S3 angle). Actually, better as INSERIR_DEPOIS after the PAPEL paragraph.
+
+2. SUBSTITUIR — Section 7 meta → phased approach (A9).
+
+3. INSERIR_DEPOIS — after "Esse registro é obrigatório na coluna "observacoes" ou em lista anexa ao lote." → pre-registration per lot, duplicate control, noise refinement with NOT terms, language scarcity for B10/B6/B7 (A9).
+
+4. SUBSTITUIR — cycle durations → hypotheses to test with calibration (A2).
+
+5. INSERIR_DEPOIS — after "Se o estudo não operacionalizar a sobreposição, registre "não mensurável" e especifique a lacuna." → operational metrics per cycle + overlap measurement (A2).
+
+6. SUBSTITUIR — B6/B7 heading + mechanism → add scope/division note (A2).
+
+7. SUBSTITUIR — B8 line → expanded module (A5).
+
+8. INSERIR_DEPOIS — after B1 paragraph → thresholds registration + local-debt-economy vulnerability + sudden stop measurement cross-ref (A5).
+
+That's 8 blocks covering S3 + A9 (2 blocks) + A2 (3 blocks) + A5 (2 blocks). 
+
+Wait, should I also address A3 (monetária/crédito, 8.85) — B3/B4 less operational? With only 8 blocks, I prioritize the three weakest. The instruction: "corrijam os defeitos procedentes das áreas mais fracas (a primeira da lista é a mais fraca)". So A9, A2, A5 are the priorities. Good.
+
+But hold on — the S3 angle: is it wise to spend a block on it? The task says "Ângulo sugerido para este ciclo: S3". Previous cycles tried S1-S8 (various). The angle is suggested, and I should probably incorporate it since it's explicitly suggested for this cycle. The S3 angle is about master prompt + modules. The current prompt is already somewhat modular (B10 and B6/B7 have detailed modules). The surgical way to implement S3: add an explicit architecture map that designates master rules vs. modules, and instructs per-lot application. This also helps A9 (executability) and clarity. I'll do it as block 1.
+
+Let me now write the exact snippets carefully, copying EXACTLY from the prompt.
+
+Block 1: INSERIR_DEPOIS.
+Anchor: "Se NÃO houver busca real disponível, diga isso no início e não produza lista; lista só de memória é inaceitável."
+
+That's the last sentence of PAPEL. Insert after it:
+
+"ESTRUTURA DO PROMPT: MESTRE + MÓDULOS TEMÁTICOS
+Este prompt tem duas camadas, em um único texto:
+(1) MESTRE — regras comuns a todos os estudos e lotes: definição e hierarquia de eventos e ciclos (Seção 1), países e contraste crise/não crise (Seção 2), formato de registro por indicador (Seção 3, parágrafo de abertura), horizontes H0 a H3 e HX (Seção 4), métodos e validação (Seção 5), estratégia de busca (Seção 6), meta, cotas, inclusão, exclusão e deduplicação (Seção 7), tabela de extração (Seção 8), integridade (Seção 9) e execução em lotes (Seção 10).
+(2) MÓDULOS — um módulo por bloco temático, com protocolo próprio: M-B1 externo, M-B2 fiscal e dívida, M-B3 monetário e juros, M-B4 crédito e bancos, M-B5 câmbio, M-B8 commodities e termos de troca, M-B9 preços de ativos, M-B11 choques globais, M-B0 métodos e sistemas de alerta; e dois módulos detalhados com protocolo próprio: M-B10 política e instituições e M-B6/B7 empresas, famílias e emprego.
+Regras de uso dos módulos: ao executar um lote, aplique simultaneamente as regras do MESTRE e o módulo (ou módulos) do bloco correspondente; regras do MESTRE prevalecem sobre qualquer módulo em caso de conflito; nenhum módulo dispensa registro de horizonte, mecanismo de transmissão, fonte, verificação de DOI/URL e contraste com não crise."
+
+Hmm, this is good. It implements S3 without rewriting. It also reinforces executability.
+
+Block 2: SUBSTITUIR.
+Locate: "Meta: pelo menos 200 estudos ÚNICOS e relevantes. Cotas são MÍNIMOS ORIENTATIVOS; se um bloco tiver pouca evidência de qualidade, registre a lacuna em vez de completar com itens fracos."
+
+Replace: "Meta orientativa: 200 estudos ÚNICOS e relevantes, perseguida em abordagem FASEADA obrigatória, atrelada aos lotes: Fase 1 (Lotes 1 e 2) — valide strings, deduplicação e viabilidade das cotas antes de escalar; Fase 2 (Lotes 3 a 5) — expanda priorizando os blocos de maior cota e o contraste crise/não crise; Fase 3 (Lotes 6 a 8) — complete cotas restantes, bola de neve e lacunas. Ao fim de cada fase, registre em "observacoes" o total acumulado de estudos únicos, quantos servem para 24 a 48 meses e quantas duplicatas foram removidas. Cotas são MÍNIMOS ORIENTATIVOS; se um bloco tiver pouca evidência de qualidade, registre a lacuna em vez de completar com itens fracos; atingir a meta nunca justifica relaxar critérios de inclusão ou de verificação."
+
+Good. No new numbers (200, Lotes 1-8, all present).
+
+Block 3: INSERIR_DEPOIS.
+Anchor: "Esse registro é obrigatório na coluna "observacoes" ou em lista anexa ao lote."
+
+Insert:
+"PRÉ-REGISTRO POR LOTE: antes de executar cada lote, liste as strings previstas e os filtros; ao final, registre hits brutos, quantos foram triados e quantos eram duplicatas (de lotes anteriores ou dentro do lote). CONTROLE DE RUÍDO: se uma string retornar majoritariamente itens fora do tema, refine-a com termos de exclusão (ex.: NOT ("case study" OR "single firm" OR "microfinance" OR "corporate governance" OR "individual bankruptcy")) e registre a versão refinada em "observacoes". ESCASSEZ LINGUÍSTICA: para blocos com pouca produção em português (B10 e B6/B7), priorize estudos em inglês ou espanhol com amostras de emergentes comparáveis e registre a lacuna de cobertura em português como achado do protocolo, não como falha a mascarar."
+
+Hmm, "não como falha a mascarar" — maybe simpler: "registre a lacuna de cobertura em português em "observacoes", sem forçar inclusões fracas para preencher cota."
+
+Block 4: SUBSTITUIR.
+Locate: "Registre se a crise resulta do desacoplamento entre o ciclo de crédito (mais longo, 8 a 15 anos) e o ciclo de negócios (mais curto, 3 a 5 anos), gerando desaceleração severa quando a fase de desalavancagem coincide com o vale do ciclo de negócios."
+
+Replace: "Os prazos dos ciclos (crédito financeiro mais longo, 8 a 15 anos; ciclo de negócios mais curto, 3 a 5 anos) são HIPÓTESES A TESTAR, não parâmetros estabelecidos: registre a calibração empírica que o estudo utiliza (ex.: filtro e janela para o hiato crédito/PIB, regra de datação pico-vale, período de amostra) ou anote "não calibrado por país". Registre se a crise resulta do desacoplamento entre o ciclo de crédito e o ciclo de negócios, gerando desaceleração severa quando a fase de desalavancagem coincide com o vale do ciclo de negócios."
+
+Block 5: INSERIR_DEPOIS.
+Anchor: "Se o estudo não operacionalizar a sobreposição, registre "não mensurável" e especifique a lacuna."
+
+Insert:
+"Métricas operacionais de referência para datação de cada ciclo: ciclo de crédito — hiato crédito/PIB (desvio da tendência de longo prazo); ciclo de negócios — datação pico-vale (Harding-Pagan ou cronologia oficial, ex.: CODACE); ciclo de commodities — termos de troca e índices de commodities (desvio da tendência); ciclo político-orçamentário — ano eleitoral, cumprimento de regras fiscais e acionamentos de cláusulas de escape. Sobreposição: registre se o estudo mede a coincidência de fases entre ciclos (ex.: correlação entre hiato crédito/PIB e hiato do produto, ou probabilidade de crise condicional à fase de cada ciclo) e o sinal estimado; se medir apenas um ciclo, anote quais ciclos ficaram de fora."
+
+Block 6: SUBSTITUIR (B6/B7 scope).
+Locate: "B6/B7 — EMPRESAS, FAMÍLIAS E EMPREGO (DETALHAMENTO OBRIGATÓRIO DE FRAGILIDADE, INFORMALIDADE E FALLBACKS)
+Mecanismo de transmissão 24-48m: A deterioração do balanço microeconômico (acúmulo de dívidas a juros altos, compressão de margens e rigidez no emprego) é um processo de gestação lenta."
+
+Replace: same + inserted scope paragraph between heading and mechanism:
+
+"B6/B7 — EMPRESAS, FAMÍLIAS E EMPREGO (DETALHAMENTO OBRIGATÓRIO DE FRAGILIDADE, INFORMALIDADE E FALLBACKS)
+ESCOPO E DIVISÃO ENTRE B6 E B7 (elimina ambiguidade de alocação): B6 reúne previsão de recessão, atividade agregada, emprego, salários, informalidade e vulnerabilidade de famílias; B7 reúne investimento, produtividade, capacidade instalada e balanços de empresas (alavancagem, cobertura de juros, empresas zumbis). Não aloque o mesmo indicador como principal nos dois blocos: defina o bloco principal pelo foco do estudo e registre a cobertura do outro em blocos_secundarios. O Lote 2 cobre B6 e B7 conjuntamente, com as cotas da Seção 7.
+Mecanismo de transmissão 24-48m: A deterioração do balanço microeconômico (acúmulo de dívidas a juros altos, compressão de margens e rigidez no emprego) é um processo de gestação lenta."
+
+Block 7: SUBSTITUIR (B8).
+Locate: "B8 Commodities e termos de troca: índices de commodities, termos de troca, petróleo, concentração de exportações; inclua choques de oferta e de demanda mundial e seus canais de transmissão."
+
+Replace: "B8 Commodities e termos de troca: índices de commodities, termos de troca, petróleo, concentração de exportações; inclua choques de oferta e de demanda mundial e seus canais de transmissão. Protocolo do módulo M-B8: para cada indicador, registre fonte pública (ex.: UNCTAD, FMI, Banco Mundial, CEPAL, banco central local), frequência, defasagem de publicação, transformação (variação em 12 ou 36 meses, desvio da tendência com filtro unilateral) e sinal esperado na janela de 24 a 48 meses (ex.: deterioração sustentada dos termos de troca, queda prolongada de índices de commodities, alta da concentração de exportações medida por HHI). Mecanismo 24-48m: choques de termos de troca alteram renda nacional, conta corrente e receita fiscal com defasagem, acumulando vulnerabilidade externa e fiscal antes de afetar a atividade. Registre interações testadas pelo estudo com B1 (conta corrente, parada súbita) e B2 (receita fiscal); se o estudo não reportar limiares, anote "limiar não reportado"."
+
+Hmm, "alta da concentração de exportações medida por HHI" — HHI is in the prompt. OK.
+
+Block 8: INSERIR_DEPOIS (B1).
+Anchor: the B1 paragraph ends with: "Para cada indicador, registre o mecanismo que o liga a uma defasagem de 24 a 48 meses (ex.: aperto de liquidez global, real apreciado e deterioração de conta corrente acumulando-se antes da crise)."
+
+Insert after:
+"Protocolo adicional do módulo M-B1: (i) registre limiares quantitativos testados pelo estudo para cada indicador externo (ex.: conta corrente em relação ao PIB, dívida externa de curto prazo sobre reservas, reservas em meses de importação) e, se não houver, "limiar não reportado"; (ii) para economias com dívida soberana majoritariamente em moeda local e dívida externa baixa, registre a vulnerabilidade externa via setor privado: dívida corporativa em moeda estrangeira sem hedge, exposição cambial de bancos e posição de investimento internacional líquida; (iii) para parada súbita, registre como o estudo mede a queda dos fluxos (fonte dos fluxos, janela da média recente, critério de desvio-padrão) e se distingue parada súbita de crise cambial segundo a hierarquia da Seção 1."
+
+Wait — "critério de desvio-padrão" — the prompt has "acima de 2 desvios-padrão da média recente" in 1g. So referencing desvio-padrão is fine.
+
+Hmm, but block 8's anchor: "Para cada indicador, registre o mecanismo que o liga a uma defasagem de 24 a 48 meses (ex.: aperto de liquidez global, real apreciado e deterioração de conta corrente acumulando-se antes da crise)." — that's the full last sentence of B1. Good, exact copy.
+
+Now let me double check each located snippet against the prompt text EXACTLY.
+
+1. Anchor for block 1: "Se NÃO houver busca real disponível, diga isso no início e não produza lista; lista só de memória é inaceitável." — Yes, exact from PAPEL: "Se NÃO houver busca real disponível, diga isso no início e não produza lista; lista só de memória é inaceitável." ✓
+
+2. Locate block 2: "Meta: pelo menos 200 estudos ÚNICOS e relevantes. Cotas são MÍNIMOS ORIENTATIVOS; se um bloco tiver pouca evidência de qualidade, registre a lacuna em vez de completar com itens fracos." — From section 7: "Meta: pelo menos 200 estudos ÚNICOS e relevantes. Cotas são MÍNIMOS ORIENTATIVOS; se um bloco tiver pouca evidência de qualidade, registre a lacuna em vez de completar com itens fracos." ✓
+
+3. Anchor block 3: "Esse registro é obrigatório na coluna "observacoes" ou em lista anexa ao lote." — From section 6: "(iv) base consultada. Esse registro é obrigatório na coluna "observacoes" ou em lista anexa ao lote." ✓ (I'll use just the sentence.)
+
+4. Locate block 4: "Registre se a crise resulta do desacoplamento entre o ciclo de crédito (mais longo, 8 a 15 anos) e o ciclo de negócios (mais curto, 3 a 5 anos), gerando desaceleração severa quando a fase de desalavancagem coincide com o vale do ciclo de negócios." — From section 1 INTEGRAÇÃO DE CICLOS: "Registre se a crise resulta do desacoplamento entre o ciclo de crédito (mais longo, 8 a 15 anos) e o ciclo de negócios (mais curto, 3 a 5 anos), gerando desaceleração severa quando a fase de desalavancagem coincide com o vale do ciclo de negócios." ✓
+
+5. Anchor block 5: "Se o estudo
