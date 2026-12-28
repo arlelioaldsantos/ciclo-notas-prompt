@@ -1,0 +1,43 @@
+**AREA A2:** Definição e mensuração de ciclos macroeconômicos | Seção 1 | Inserir definição operacional clara para cada ciclo (negócios, crédito, commodities, político‑orçamentário) com métricas padronizadas (ex.: hiato crédito/PIB, z‑score de ciclo de negócios, índice de termos de troca) e indicar a frequência de cálculo.  
+
+**AREA A2:** Integração e sobreposição de ciclos | Seção 1 | Estabelecer regra explícita para quantificar a sobreposição temporal (ex.: diferença de fase em trimestres) e exigir que o estudo reporte a métrica usada ou indique “não mensurável”.  
+
+**AREA A9:** Meta de 200 estudos irrealista | Seção 7 | Redefinir a meta como “mínimo 120 estudos de qualidade comprovada” e vincular a meta a critérios de evidência (grau A/B) em vez de número absoluto.  
+
+**AREA A9:** Ausência de rastreabilidade da busca | Seção 6 | Exigir registro detalhado de cada string de busca, base consultada, filtros aplicados, número de hits e número de registros triados; incluir coluna “observações” para esse log.  
+
+**AREA A5:** Ligação genérica entre indicadores externos e crise | Seção 3 (B1) | Descrever, para cada indicador externo, o mecanismo de transmissão específico ao horizonte 24‑48 meses (ex.: “queda do índice EMBI > 2 σ → aumento do custo de financiamento → deterioração da conta corrente em 30 meses”).  
+
+**AREA A5:** Definições operacionais incompletas | Seção 3 (B1) | Adicionar critérios quantitativos para reservas (meses de importação ≥ 3 e ≤ 6) e para qualidade de reservas (percentual em ativos líquidos) e para volatilidade de preços de commodities (desvio‑padrão > 1,5 σ).  
+
+**AREA A6:** Definição rígida de “empresas zumbis” | Seção 4 (B6/B7) | Permitir uso de proxies (ex.: razão dívida/EBITDA setorial) quando dados de ICR não existirem, registrando a alternativa e a limitação.  
+
+**AREA A6:** Falta de orientação para dados incompletos | Seção 4 | Estabelecer hierarquia de fallback (dados de crédito bancário → SCR → Balanço setorial) e exigir anotação da fonte e da margem de erro estimada.  
+
+**AREA A3:** Indicadores de estabilidade financeira ausentes | Seção 3 (B4) | Incluir, além do hiato crédito/PIB, métricas de solvência bancária (CAR, provisionamento, spread interbancário) e limites críticos (ex.: CAR < 8 %).  
+
+**AREA A3:** Transformação de dados monetários insuficiente | Seção 3 (B3) | Fornecer exemplos de como converter taxa de juros e inflação em indicadores de antecipação (ex.: term spread = 10y‑2y, z‑score de 12‑meses).  
+
+**AREA A7:** Operacionalização de polarização política vaga | Seção 3 (B10) | Definir indicadores mensuráveis (ex.: diferença de voto entre partidos nos últimos 3 eleições, índice V‑Dem) e especificar frequência de atualização.  
+
+**AREA A7:** Interações quantitativas não especificadas | Seção 3 (B10) | Exigir que o estudo apresente coeficiente de interação (ex.: polarização × independência do BC) ou registre “não mensurável” com justificativa.  
+
+**AREA A8:** Critérios de validação econométrica pouco claros | Seção 5 | Listar salvaguardas obrigatórias: validação OOS (janela rolante ou leave‑one‑country‑out), controle de sobreajuste (Lasso/penalização), e reporte de métricas (AUROC, Brier).  
+
+**AREA A8:** Ausência de diretriz para tratamento de desbalanceamento | Seção 5 | Instruir a inclusão de técnicas de reamostragem ou ponderação quando eventos positivos < 10 ou proporção crise < 30 %.  
+
+**AREA A4:** Indicadores fiscais sem limites operacionais | Seção 3 (B2) | Estabelecer limiares para r‑g (r‑g < 0) e para dívida/PIB (ex.: > 80 % por 3 anos consecutivos) como critérios de alerta.  
+
+**AREA A4:** Distinção entre dívida externa e doméstica insuficiente | Seção 3 (B2) | Exigir que o estudo classifique a dívida por moeda e por prazo, indicando separadamente “deuda externa de curto prazo/ reservas” e “deuda doméstica”.  
+
+**AREA A10:** Verificação de integridade limitada a B10 | Seção 9 | Estender o protocolo de integridade a todos os blocos, exigindo registro de autoria, financiamento e conflito de interesses para cada estudo.  
+
+**AREA A10:** Ausência de checagem de versão e checksum | Seção 9 | Adicionar passo de comparação de checksum ou data de versão (v1, v2) para garantir que o documento consultado corresponde à versão citada.  
+
+**AREA A10:** Gestão de memória e deduplicação frágil | Seção 10 | Inserir comando “checkpoint” ao final de cada lote para validar a lista de DOIs já incluídos e impedir duplicações nas rodadas subsequentes.  
+
+**AREA A1:** Definição operacional do evento‑alvo ausente | Seção 1 | Especificar limites quantitativos para “grande recessão” (queda acumulada PIB ≥ 3 %/4 %/5 %) e para “colapso” (queda ≥ 7 % + crise financeira) e vincular ao horizonte de 24‑48 meses.  
+
+**AREA A1:** Ambiguidade do horizonte 24‑48 meses | Seção 4 | Clarificar que o horizonte é “previsão fixa de 24 meses ou intervalo de 24‑48 meses, a ser indicado explicitamente” e instruir a IA a descartar estudos que testem apenas < 24 meses.  
+
+**TOTAL DE DEFECTOS CONSOLIDADOS:** 20 linhas ≈ 620 palavras.
