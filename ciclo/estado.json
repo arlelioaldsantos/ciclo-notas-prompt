@@ -98,7 +98,8 @@
   "ciclo 82: MATRIZ por cohere:command-a-03-2025",
   "ciclo 83: S1 por regolo:glm5.3",
   "ciclo 84: S2 por zai:glm-4.7-flash",
-  "ciclo 85: S3 por regolo:qwen3.5-122b"
+  "ciclo 85: S3 por regolo:qwen3.5-122b",
+  "ciclo 86: S4 por sealion:aisingapore/Nemotron-SEA-LION-v4.8-120B-A12B"
  ],
  "historico": [
   {
@@ -3985,10 +3986,217 @@
    "resultado": "candidata rejeitada na validação",
    "candidata": "rejeitada",
    "fim": "28/12 03:43"
+  },
+  {
+   "ciclo": 86,
+   "inicio": "28/12 03:53",
+   "vigente_antes": "v082_MATRIZ",
+   "dir": "ciclo/ciclo_086",
+   "gerador": "sealion:aisingapore/Nemotron-SEA-LION-v4.8-120B-A12B",
+   "estrategia": "S4",
+   "candidata": "c086_S4",
+   "comparacao": {
+    "painel": 120,
+    "validos_cand": 53,
+    "validos_vig": 54,
+    "pares": 51,
+    "cortados_saneamento": [
+     "grexlabs:meta/llama-3.2-3b:free"
+    ],
+    "invalidos_cand": {
+     "cohere:command-a-reasoning-08-2025": "sem resposta",
+     "inferway:qwen/qwen4-35b-a3b-uncensored": "sem resposta",
+     "llmkiwi:auto": "sem resposta",
+     "malibu:glm-5.3-flash-uncensored": "sem resposta",
+     "mixlayer:qwen/qwen3.5-4b-free": "sem resposta",
+     "nvidia:moonshotai/kimi-k3.1-pro": "sem resposta",
+     "openrouter:~z-ai/glm-latest:free": "sem resposta",
+     "opper:gemini/gemma-4-31b": "sem resposta",
+     "plugsky:plugsky-lite": "sem resposta",
+     "supertoken:supertoken/deepseek-v4.1-flash": "sem resposta",
+     "tokenharbor:deepseek-v4-flash:free": "sem resposta",
+     "unorouter:qwen3.8-27b:free": "sem resposta",
+     "cohere:command-a-plus-05-2026": "sem resposta",
+     "opper:gemini/gemma-4-26b-moe": "sem resposta",
+     "plugsky:plugsky-micro": "sem resposta",
+     "supertoken:supertoken/GLM-5.3-Flash": "sem resposta",
+     "tokenharbor:deepseek-v4.1-flash:free": "sem resposta",
+     "unorouter:gpt-6:free": "sem resposta",
+     "cohere:command-a-03-2025": "sem resposta",
+     "openrouter:z-ai/glm-5.3:free": "sem resposta",
+     "tokenharbor:mimo-v2.6-flash:free": "sem resposta",
+     "crowllm:glm-5.3-flash:free": "sem resposta",
+     "grexlabs:nvidia/nemotron-3.5-super-vl:free": "sem resposta",
+     "openrouter:google/gemma-4-31b-it:free": "sem resposta",
+     "tokenharbor:mimo-v2.5:free": "sem resposta",
+     "unorouter:gemini-3.6-flash:free": "sem resposta",
+     "cohere:tiny-aya-water": "sem resposta",
+     "crowllm:solar-mini4:free": "sem resposta",
+     "grexlabs:meta/llama-3-70b:free": "sem JSON final (resposta truncada ou fora do formato)",
+     "kilo:nvidia/nemotron-3.5-lightning:free": "sem JSON final (resposta truncada ou fora do formato)",
+     "unorouter:gemini-3.1-flash-lite:free": "sem resposta",
+     "cohere:command-r-08-2024": "sem resposta",
+     "grexlabs:nvidia/nemotron-3-ultra-550b-a55b:free": "sem resposta",
+     "unorouter:gemini-3.5-flash-lite:free": "sem resposta",
+     "cohere:c4ai-aya-expanse-32b": "sem resposta",
+     "grexlabs:auto:free": "R2 nota uniforme 9.0 em tudo com defeitos genericos e sem comentario especifico",
+     "regolo:qwen3.5-9b": "sem JSON final (resposta truncada ou fora do formato)",
+     "unorouter:gemini-flash-lite-latest:free": "sem resposta",
+     "grexlabs:meta/llama-3.2-3b:free": "sem JSON final (resposta truncada ou fora do formato)",
+     "grexlabs:google/gemma-4-26b-a4b-it:free": "sem resposta"
+    },
+    "invalidos_vig": {
+     "cohere:command-a-reasoning-08-2025": "sem resposta",
+     "llmkiwi:auto": "sem resposta",
+     "malibu:glm-5.3-flash-uncensored": "sem resposta",
+     "mixlayer:qwen/qwen3.5-4b-free": "sem resposta",
+     "nvidia:moonshotai/kimi-k3.1-pro": "sem resposta",
+     "openrouter:~z-ai/glm-latest:free": "sem resposta",
+     "opper:gemini/gemma-4-31b": "sem resposta",
+     "plugsky:plugsky-lite": "sem resposta",
+     "regolo:apertus-70b": "sem resposta",
+     "tokenharbor:deepseek-v4-flash:free": "sem resposta",
+     "unorouter:qwen3.8-27b:free": "sem resposta",
+     "cohere:command-a-plus-05-2026": "sem resposta",
+     "crowllm:deepseek-v4-flash-0731:free": "sem resposta",
+     "opper:gemini/gemma-4-26b-moe": "sem resposta",
+     "plugsky:plugsky-micro": "sem resposta",
+     "tokenharbor:deepseek-v4.1-flash:free": "sem resposta",
+     "unorouter:gpt-6:free": "sem resposta",
+     "cohere:command-a-03-2025": "sem resposta",
+     "openrouter:z-ai/glm-5.3:free": "sem resposta",
+     "tokenharbor:mimo-v2.6-flash:free": "sem resposta",
+     "grexlabs:nvidia/nemotron-3.5-super-vl:free": "sem resposta",
+     "openrouter:google/gemma-4-31b-it:free": "sem resposta",
+     "tokenharbor:mimo-v2.5:free": "sem resposta",
+     "unorouter:gemini-3.6-flash:free": "sem resposta",
+     "cohere:tiny-aya-water": "sem resposta",
+     "crowllm:solar-mini4:free": "sem resposta",
+     "grexlabs:meta/llama-3-70b:free": "sem JSON final (resposta truncada ou fora do formato)",
+     "unorouter:gemini-3.1-flash-lite:free": "sem resposta",
+     "cohere:command-r-08-2024": "sem resposta",
+     "grexlabs:nvidia/nemotron-3-ultra-550b-a55b:free": "sem resposta",
+     "unorouter:gemini-3.5-flash-lite:free": "sem resposta",
+     "grexlabs:auto:free": "sem resposta",
+     "regolo:qwen3.5-9b": "sem JSON final (resposta truncada ou fora do formato)",
+     "unorouter:gemini-flash-lite-latest:free": "sem resposta",
+     "grexlabs:google/gemma-4-26b-a4b-it:free": "sem resposta"
+    },
+    "media_cand": 8.977,
+    "media_vig": 8.938,
+    "ganho_pareado": 0.039,
+    "mediana_ganho": 0.0,
+    "cand_melhor_em": 24,
+    "vig_melhor_em": 19,
+    "por_area": {
+     "A1": [
+      9.37,
+      9.35
+     ],
+     "A2": [
+      8.76,
+      8.76
+     ],
+     "A3": [
+      8.9,
+      8.94
+     ],
+     "A4": [
+      8.99,
+      9.0
+     ],
+     "A5": [
+      8.89,
+      8.84
+     ],
+     "A6": [
+      8.77,
+      8.96
+     ],
+     "A7": [
+      8.7,
+      8.83
+     ],
+     "A8": [
+      9.04,
+      8.99
+     ],
+     "A9": [
+      8.86,
+      8.91
+     ],
+     "A10": [
+      9.11,
+      9.19
+     ]
+    },
+    "min_cand": 6.0,
+    "min_vig": 5.5,
+    "vence": false,
+    "encerrada_por_limite_de_tempo": true,
+    "ausentes": [
+     "inferway:qwen/qwen4-35b-a3b-uncensored",
+     "nvidia:moonshotai/kimi-k3.1-pro",
+     "nvidia:nvidia/nemotron-3.5-super-vl-120b-a12b",
+     "supertoken:supertoken/GLM-5.3-Flash",
+     "nvidia:stepfun-ai/step-5-preview",
+     "supertoken:supertoken/DeepSeek-V4-Flash-0731",
+     "nvidia:z-ai/glm-5.3-flash",
+     "supertoken:supertoken/MiniMax-M2.7",
+     "nvidia:qwen/qwen4-35b-a3b",
+     "openrouter:~recursive/flint-latest:free",
+     "crowllm:minimax-m2.7:free",
+     "kilo:liquid/lfm-3-1.7b:free",
+     "nvidia:minimaxai/minimax-m3.1-flash",
+     "openrouter:recursive/flint-v1.1:free",
+     "cohere:c4ai-aya-expanse-32b",
+     "crowllm:glm-4.6v-flash:free",
+     "kilo:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+     "nvidia:thinkingmachines/inkling-2-mini",
+     "openrouter:nvidia/nemotron-3.5-lightning:free",
+     "regolo:qwen3.5-9b",
+     "cohere:tiny-aya-fire",
+     "crowllm:typhoon-v2.5-30b-a3b-instruct",
+     "kilo:~recursive/flint-latest:free",
+     "nvidia:nvidia/nemotron-3.5-bolt-e4b",
+     "openrouter:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+     "regolo:gemma4-31b",
+     "cohere:tiny-aya-earth",
+     "crowllm:particle-1-uncensored:free",
+     "kilo:kilo-auto/free",
+     "nvidia:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning",
+     "openrouter:openrouter/free",
+     "regolo:glm5.3"
+    ]
+   },
+   "decisao_acumulada": {
+    "pares_acumulados": 51,
+    "alvo_pares": 30,
+    "fatias": 1,
+    "max_fatias": 5,
+    "ganho": 0.039,
+    "desvio_diferencas": 0.463,
+    "erro_padrao": 0.065,
+    "limiar": 0.17,
+    "decisao": "manter",
+    "motivo": "alvo de pares atingido"
+   },
+   "fatias_coleta": 1,
+   "rejeitadas_antes": [
+    {
+     "gerador": "regolo:glm5.3",
+     "estrategia": "S4",
+     "problemas": [
+      "sem prompt na resposta"
+     ]
+    }
+   ],
+   "resultado": "vigente mantida apos votos acumulados (51 pares, ganho 0.039, limiar 0.17; alvo de pares atingido)",
+   "fim": "28/12 04:56"
   }
  ],
  "ger_idx": 2,
- "est_idx": 3,
+ "est_idx": 4,
  "falhas_estrategia": {},
  "ger_falhas": {
   "groq:openai/gpt-oss-120b": "contexto pequeno: HTTP 413: {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-120b` in organization `[org]` service tier `on_demand` on tokens per minute",
@@ -4022,8 +4230,8 @@
  "inicio": "24/12 00:36",
  "github": {
   "job_aberto": "52245577472-1-1798441864",
-  "minutos_job_parcial": 42,
-  "minutos_usados": 2704,
+  "minutos_job_parcial": 47,
+  "minutos_usados": 2709,
   "teto_minutos": 1000000.0,
   "minutos_fechados": 2662,
   "jobs": [
@@ -4247,50 +4455,5 @@
  "matriz_tentada": [
   "v022_S5"
  ],
- "matriz_idx": 3,
- "em_curso": {
-  "ciclo": 86,
-  "dir": "ciclo/ciclo_086",
-  "fase": "comparando",
-  "vigente_antes": "v082_MATRIZ",
-  "inicio": "28/12 03:53",
-  "g": {
-   "gerador": "sealion:aisingapore/Nemotron-SEA-LION-v4.8-120B-A12B",
-   "estrategia": "S4",
-   "estrategia_desc": "Mecanismos de transmissao: explique por que empresas, familias, emprego, politica e instituicoes antecedem grandes recessoes em 24 a 48 meses (canais, defasagens, estoques acumulados) e converta isso em instrucoes de busca e de extracao verificaveis.",
-   "rejeitadas": [
-    {
-     "gerador": "regolo:glm5.3",
-     "estrategia": "S4",
-     "problemas": [
-      "sem prompt na resposta"
-     ]
-    }
-   ]
-  },
-  "comparacao_inicio": 1798441868.889361
- },
- "candidata_pendente": {
-  "nome": "c086_S4",
-  "ciclo": 86,
-  "dir": "ciclo/ciclo_086",
-  "vigente": "v082_MATRIZ",
-  "estrategia": "S4",
-  "gerador": "sealion:aisingapore/Nemotron-SEA-LION-v4.8-120B-A12B",
-  "fatias": 1,
-  "inicio": "28/12 04:04",
-  "ultima": {
-   "pares_acumulados": 13,
-   "alvo_pares": 30,
-   "fatias": 1,
-   "max_fatias": 5,
-   "ganho": -0.007,
-   "desvio_diferencas": 0.179,
-   "erro_padrao": 0.05,
-   "limiar": 0.17,
-   "decisao": "coletar",
-   "motivo": "13 de 30 pares"
-  },
-  "atualizado": "28/12 04:07"
- }
+ "matriz_idx": 3
 }
