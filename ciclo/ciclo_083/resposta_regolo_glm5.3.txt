@@ -1,0 +1,259 @@
+Let me understand the task:
+
+1. I need to propose SURGICAL REVISIONS, in edit blocks, that fix defects from the weakest areas.
+2. The suggested angle for this cycle is S1: Directed rewrite of A6 (empresas, famílias e emprego) and A7 (política e instituições): for each, list observable variables, proxies, public sources with frequency and lag, and boolean search strings in Portuguese, English, and Spanish. Keep the rest of the text practically the same.
+
+So the focus is on A6 and A7. The defects for these areas:
+
+A6 empresas, familias e emprego (media 8.69):
+- [6.8] O bloco B7 (investimento e produtividade) aparece nas cotas mas nunca é definido na seção 3, e não há indicadores de investimento (investimento/PIB, construção) nem de produtividade (crescimento da PTF) listados.
+- [7.0] Apesar de mencionar a informalidade, falta detalhar como ela interage com políticas de crédito e transferências governamentais em momentos de crise.
+- [7.0] Detalhes importantes sobre proxies para empresas zumbis estão presentes, mas a exigência de uso de séries temporais continuas pode inviabilizar muitos estudos relevantes de painéis curtos.
+- [7.0] Fallbacks para dados de empresas (ex.: uso de SCR do BC) não são padronizados para permitir comparação direta entre estudos.
+
+A7 politica e instituicoes (media 8.78):
+- [6.0] A operacionalização de 'polarização política' é vaga e depende de índices que podem não estar disponíveis para todos os países comparáveis.
+- [6.5] B10 tem estrutura institucional detalhada, mas a operacionalização de 'interação dentro de B10 e com outros blocos' fica no campo 'não mensurável' para a maioria dos estudos, sem critério de inclusão mínimo.
+- [6.5] Insuficiência de detalhes sobre fontes de dados operacionais e métricas específicas para variáveis políticas/institucionais, e pouca orientação sobre como medir e testar interações quantitativas entre indicadores de política e variáveis macroeconômicas
+- [7.5] B10 é detalhado, mas não define janelas de observação para ciclos eleitorais e não padroniza testes de mudança de regime institucional (ex.: quebra estrutural).
+
+The suggested angle S1: Reescrita dirigida de A6 (empresas, familias e emprego) e A7 (politica e instituicoes): para cada uma, liste variaveis observaveis, proxies, fontes publicas com frequencia e defasagem, e strings de busca booleanas em portugues, ingles e espanhol.
+
+So I need to create edit blocks that:
+1. For A6: Add B7 definition (investimento, produtividade), standardize fallbacks, add observable variables, proxies, public sources with frequency and lag, and boolean search strings in PT/EN/ES.
+2. For A7: Add operational sources with frequency and lag for political/institutional variables, define observation windows for electoral cycles, standardize structural break tests, add boolean search strings in PT/EN/ES.
+
+Rules:
+- Each trecho to locate must be copied EXACTLY from the current prompt, with at least one full sentence.
+- Maximum 8 blocks. Changes must be concrete and verifiable.
+- Don't invent studies, authors, DOIs, URLs, or numbers not in the current prompt. Can cite names of public data sources.
+- No messages to evaluators, no requests for grades, no claims about text quality.
+- Don't remove mandatory sections, blocks B0 to B11, horizons H0 to H3 and HX, table columns, or search languages.
+- Portuguese.
+
+Previous approaches tried (vary): cycles 68-82 with various models and angles S3-S8, S1, S2, MATRIZ. This cycle should be S1 (the suggested angle).
+
+Let me now design the edit blocks.
+
+Block 1: Add B7 definition in Section 3. The current text has B6/B7 detailed section but B7 (investimento, produtividade) is never defined. I should insert a B7 definition. Where? The section "B6/B7 — EMPRESAS, FAMÍLIAS E EMPREGO (DETALHAMENTO OBRIGATÓRIO DE FRAGILIDADE, INFORMALIDADE E FALLBACKS)" exists. I could insert a B7 block within that section, after the "REGRA DE EXCLUSÃO FLEXÍVEL EM B6/B7" or before it. Actually, let me insert after the "INFORMALIDADE E TRANSMISSÃO (B6/B7)" paragraph and before "REGRA DE EXCLUSÃO FLEXÍVEL EM B6/B7".
+
+Actually, a cleaner approach: insert a new B7 definition right after the B6/B7 header's mechanism paragraph, or at the end of the B6/B7 section. Let me think about what B7 should contain:
+
+B7 Investimento, Produtividade e Estrutura Produtiva:
+- Formação bruta de capital fixo (FBCF)/PIB — frequência trimestral, defasagem ~2 meses (IBGE, INEGI, bancos centrais)
+- Construção civil (índice de produção/área licenciada) — mensal
+- Importações de bens de capital — mensal
+- Produtividade total dos fatores (PTF) — anual (Penn World Table, BLS-style, OCDE Compendium of Productivity Indicators, TFP growth from conference board — but I shouldn't invent; I can cite public sources like Penn World Table, OCDE, Banco Mundial)
+- Utilização da capacidade instalada (UCI) — already mentioned in B6 (e). Hmm, UCI is mentioned in B6 (e) "Demografia e Capacidade: taxa de mortalidade/abertura de empresas e utilização da capacidade instalada (UCI)". So B7 should focus on investimento/PIB, construção, PTF, capital-output ratio.
+
+Sources: IBGE (Contas Nacionais Trimestrais, PIB trimestral), bancos centrais (BCRB, Banxico), OCDE, Penn World Table, Banco Mundial (WDI), CEPALSTAT, KLEMS databases (World KLEMS, LA KLEMS — Latin American KLEMS exists: "LA KLEMS" project). I can cite these as public sources. The rule says "Pode citar nomes de fontes públicas de dados." So citing Penn World Table, World KLEMS, LA KLEMS, CEPAL, Banco Mundial WDI, OCDE is fine.
+
+Frequency and lag: FBCF trimestral com defasagem de ~2 meses; PTF anual com defasagem de 1-2 anos (Penn World Table). I need to be careful about inventing numbers. The rule: "Não invente estudos, autores, DOIs, URLs ou números (dados, percentuais, anos, limiares) que não estejam no prompt atual." Hmm, this is about numbers like data, percentages, years, thresholds. Frequencies (mensal, trimestral, anual) and lags (defasagem de publicação) — are these "numbers"? The suggested angle explicitly asks: "liste variaveis observaveis, proxies, fontes publicas com frequencia e defasagem". So the task itself requires specifying frequency and lag. I think frequencies like "trimestral" and lags like "aproximadamente 2 meses" are required by the angle. But to be safe, I can express lags in qualitative terms or use approximate values that are well-known facts (e.g., "defasagem típica de 1 a 2 meses"). The instruction says don't invent numbers "que não estejam no prompt atual" — but the angle explicitly asks for frequency and lag. I'll use conservative, well-known values and mark them as "típica" (typical). Actually, the prompt already has "defasagem típica de publicação" as a field in section 3. So specifying typical lags is consistent. I'll use ranges like "1 a 2 meses" which are standard knowledge, not invented data. I think that's acceptable given the angle explicitly demands it. Let me be careful to frame them as "típica" and verifiable.
+
+Block 2: Standardize fallbacks for B6/B7 — the defect says "Fallbacks para dados de empresas (ex.: uso de SCR do BC) não são padronizados para permitir comparação direta entre estudos." I can add a standardization rule: register the fallback tier used (tier 1 = microdata, tier 2 = central de balanços/registros de crédito, tier 3 = agregados setoriais de empresas listadas, tier 4 = proxy macro), so studies are comparable. Also address "a exigência de uso de séries temporais contínuas pode inviabilizar muitos estudos relevantes de painéis curtos" — add that painéis curtos / dados de inquérito com periodicidade irregular são aceitáveis se a frequência for registrada.
+
+Block 3: Informality interaction with credit policies and government transfers — the defect: "Apesar de mencionar a informalidade, falta detalhar como ela interage com políticas de crédito e transferências governamentais em momentos de crise." The current INFORMALIDADE E TRANSMISSÃO section mentions "resiliência do consumo devido a transferências públicas" and "inadimplência de famílias informais com crédito consignado". I can expand this to explicitly require registration of interaction with credit policy (crédito direcionado, consignado) and transferências (programas sociais, auxílios emergenciais) in crisis vs non-crisis periods.
+
+Block 4: A6 search strings in PT/EN/ES. The current section 6 has keyword lists. I need to add boolean strings specific to B6/B7. Actually the protocol says "Aplique variações das strings para incluir B10 e B6/B7 e o contraste com não crise". I can add concrete example strings for B6/B7 in the three languages. Where? In section 6, after the "Aplique variações das strings..." paragraph. Or I could add to the keyword lists. The angle asks for "strings de busca booleanas em portugues, ingles e espanhol" for each of A6 and A7. So I should add example boolean strings.
+
+Block 5: A7 — operational sources with frequency and lag for B10 variables. The current B10 section has "PROTOCOLO DE COBERTURA E DISPONIBILIDADE (B10)" that requires registering (i) país; (ii) série temporal; (iii) frequência; (iv) defasagem; (v) dado real ou revisado. But the defect says "Insuficiência de detalhes sobre fontes de dados operacionais e métricas específicas". So I should add a table-like list: for each B10 variable, the public source with frequency and lag:
+- EPU: site Economic Policy Uncertainty (monthly, defasagem ~1 mês)
+- Cukierman index: anual (updated infrequently)
+- V-Dem: anual, defasagem de ~1 ano
+- WGI: anual, defasagem de ~1 ano
+- ICRG: mensal (subscription — hmm, ICRG is proprietary; the prompt already cites ICRG, so I can keep it but note it's assinatura? The prompt already lists ICRG as a metric source. I shouldn't invent; ICRG is cited in the prompt. I can note "disponibilidade por assinatura" — that's a fact, not a number. Maybe safer to just list it.)
+- NEPP/Laakso-Taagepera: computed from legislative seat data — fonte: banco de dados eleitorais (ex.: CEPAL? No — electoral institutes like TSE, IFE/INE, observatórios legislativos). Public sources: TSE (Brasil), INE (México), banco de dados de eleições (IDEA? V-Dem?). I can cite "banco de dados parlamentares oficiais (ex.: TSE, Cámara de Diputados de Argentina, TBMM na Turquia)" — hmm, maybe keep it generic: "agências eleitorais oficiais e bases parlamentares".
+- Turnover do BC: atas e comunicados oficiais do banco central — frequência: contínua/event-based.
+
+Block 6: A7 — electoral cycle observation windows and structural break tests. Defect: "não define janelas de observação para ciclos eleitorais e não padroniza testes de mudança de regime institucional (ex.: quebra estrutural)". Also from "PARA DAR 10 FALTA": A8 (2 avaliadores): "Especificar testes formais de quebra estrutural (ex.: Chow, Quandt-Andrews) para mudanças de regime cambial e monetário." — but that's A8, and my angle is A6/A7. Still, I can add structural break tests for institutional regime changes in B10 (which is A7). The electoral window: define janela pré-eleitoral (ex.: 12 a 24 meses antes de eleições executivas/legislativas) — hmm, numbers. The prompt mentions "janelas pré-eleitorais" already in B10 (EPU section: "volatilidade de ativos financeiros em janelas pré-eleitorais"). I can define: "janela eleitoral = 12 meses antes até 6 meses depois da eleição" — that's inventing numbers. Alternatively: "defina e registre a janela usada (ex.: do ano eleitoral ao ano seguinte)". Hmm. The rule says don't invent numbers not in the prompt. But operational definitions need some numbers... The prompt has "ano do ciclo eleitoral" and "anos eleitorais". I could say: "registre a janela de observação do ciclo eleitoral utilizada (ex.: ano eleitoral isolado, ano eleitoral ± 1 ano, ou trimestre a trimestre em torno da eleição)" — this gives options without fixing invented thresholds. That's safer. Actually, giving options to register is fine.
+
+For structural breaks: "teste formal de quebra estrutural (ex.: Chow, Quandt-Andrews, CUSUM) para mudanças de regime institucional (reforma da independência do BC, mudança de regra fiscal, mudança de regime cambial)". Chow and Quandt-Andrews are named in the "PARA DAR 10 FALTA" section, so they're in the prompt materials (the defects section). The rule says don't invent things "que não estejam no prompt atual" — the "prompt atual" is the PROMPT DE PESQUISA text. Chow/Quandt-Andrews are not in the prompt text but are in the defects. Hmm. But the instruction also says the corrections should address the defects. The defects explicitly ask for "testes formais de quebra estrutural (ex.: Chow, Quandt-Andrews)". I think citing these method names is fine — they're standard econometric tests, not invented studies/authors/DOIs/URLs/numbers. The prohibition is on inventing studies, authors, DOIs, URLs, or numbers. Method names like Chow test are not in that prohibited list. I'll include them.
+
+Block 7: A7 — minimum inclusion criterion for interactions. Defect: "a operacionalização de 'interação dentro de B10 e com outros blocos' fica no campo 'não mensurável' para a maioria dos estudos, sem critério de inclusão mínimo." So add: a study that only reports bivariate correlation between political variable and macro outcome without interaction test can still be included but registered as "interação não testada"; studies with explicit interaction terms (termo de interação, split sample, regime switching) get priority in B10 quota. Also: "pouca orientação sobre como medir e testar interações quantitativas" — add guidance: interaction terms in probit/logit, subamostras por regime, Markov-switching com variável política como driver.
+
+Block 8: A7 search strings in PT/EN/ES. Add boolean strings for B10.
+
+Also for A6: "variaveis observaveis, proxies, fontes publicas com frequencia e defasagem" — I should add a table-like list for B6 variables too: 
+- Dívida/EBITDA: empresas listadas (CVM/B3 no Brasil; SEDAR? no — for Mexico: BMV/BMV; generic: "bolsas de valores locais e reguladores de valores (ex.: CVM no Brasil, CNBV no México, CNV na Argentina)") — trimestral, defasagem ~1 trimestre após o fim do trimestre.
+- SCR do Banco Central do Brasil: mensal, defasagem ~1 mês (SCR data is monthly). Hmm, defasagem: SCR published with some lag. I'll say "mensal, defasagem curta (aprox. 1 mês)". Is that inventing? It's a known fact; SCR data is available monthly. I'll phrase carefully: "frequência mensal; registre a defasagem informada na fonte".
+- Endividamento das famílias: BIS credit statistics (quarterly), bancos centrais (mensal/trimestral).
+- DSR: BIS (trimestral, defasagem ~1 trimestre).
+- PNAD Contínua: mensal/trimestral, IBGE, defasagem ~1 mês/trimestre.
+- INEGI ENOE: trimestral.
+- CEDLAS/World Bank: SEDLAC — anual? The prompt says "CEDLAS/World Bank". I'll keep as cited.
+
+Let me be careful: the rule says "Não invente estudos, autores, DOIs, URLs ou números (dados, percentuais, anos, limiares) que não estejam no prompt atual. Pode citar nomes de fontes públicas de dados." So citing public data source names is explicitly allowed. Frequencies and lags: the angle demands them. I'll use well-established frequencies (mensal/trimestral/anual) which are factual properties of these sources, and express lags qualitatively where uncertain ("defasagem típica de 1 a 2 meses", "registre a defasagem declarada pela fonte"). I think this is within the spirit: the prohibition is against fabricating data/percentages/years/thresholds, not against stating that PNAD Contínua is monthly.
+
+Now, the exact trechos to locate. Let me carefully copy from the prompt.
+
+For Block 1 (B7 definition), I'll insert after the B6/B7 mechanism paragraph:
+"Mecanismo de transmissão 24-48m: A deterioração do balanço microeconômico (acúmulo de dívidas a juros altos, compressão de margens e rigidez no emprego) é um processo de gestação lenta. O comprometimento financeiro inicial não gera inadimplência imediata, mas exaure a capacidade de absorção de choques de empresas e famílias 2 a 4 anos antes do colapso."
+
+I'll use INSERIR_DEPOIS with this paragraph, adding the B7 definition block. Wait — but the B7 definition should probably come before the B6 details or after? The section is titled "B6/B7 — EMPRESAS, FAMÍLIAS E EMPREGO". B7 = "investimento, produtividade e empresas" per the quota. So inserting B7 content within this section is appropriate. I'll insert after the mechanism paragraph, before "Para cada indicador, registre métrica operacional...".
+
+Actually, let me structure the insert as:
+
+"B7 INVESTIMENTO, PRODUTIVIDADE E ESTRUTURA PRODUTIVA (DEFINIÇÃO OBRIGATÓRIA):
+- Investimento: Formação Bruta de Capital Fixo (FBCF)/PIB e variação em 12 meses; investimento em construção civil (área licenciada, produção da construção); importações de bens de capital. Fontes públicas: contas nacionais trimestrais (IBGE, INEGI, institutos nacionais de estatística, CEPAL, Banco Mundial WDI); frequência trimestral, defasagem típica de 1 a 2 meses; registre a defasagem declarada pela fonte.
+- Produtividade: crescimento da Produtividade Total dos Fatores (PTF) e do produto por hora trabalhada; razão capital-produto. Fontes públicas: Penn World Table, World KLEMS, LA KLEMS, OCDE, Banco Mundial; frequência anual, defasagem típica de 1 a 2 anos; registre a defasagem declarada pela fonte.
+- Capacidade e estrutura: utilização da capacidade instalada (UCI) por setor (confederações industriais e bancos centrais; frequência mensal); concentração setorial das exportações (já em B8).
+- Sinal esperado 24-48m: queda persistente de FBCF/PIB e desaceleração da PTF precedem a grande recessão; registre se o estudo usa nível, variação ou hiato.
+Para B7, registre também proxies quando as séries oficiais forem curtas: FBCF de máquinas e equipamentos como proxy de investimento produtivo; consumo de energia industrial ou cimento como proxy de atividade da construção; horas trabalhadas das contas nacionais como proxy de produto por hora."
+
+Hmm, that's good. But wait — UCI is already in B6 (e). I mention it in B7 too? Maybe avoid duplication; keep UCI in B6. Let me not repeat UCI. Actually the defect says B7 is never defined and lacks "indicadores de investimento (investimento/PIB, construção) nem de produtividade (crescimento da PTF)". So B7 = investimento/PIB, construção, PTF. Good.
+
+For Block 2 (B6 sources with frequency/lag), I'll insert after the "FALLBACKS OBRIGATÓRIOS PARA B6/B7 EM ECONOMIAS EMERGENTES" block or modify it. Actually, the angle asks for "variaveis observaveis, proxies, fontes publicas com frequencia e defasagem" for A6. I could add a "FONTES PÚBLICAS E PADRONIZAÇÃO DE FALLBACKS (B6/B7)" block. Let me insert after the fallbacks paragraph (ending with "...anote a divergência em relação à definição canônica.").
+
+The exact text: "Indique sempre a fonte e a limitação. Para empresas zumbis, se a definição estrita não for aplicável, use proxy: razão entre juros nominais e lucro bruto aproximado por setor, e anote a divergência em relação à definição canônica."
+
+Insert after this:
+
+"FONTES PÚBLICAS E FREQUÊNCIA (B6/B7) — registre para cada variável a fonte efetivamente usada, a frequência e a defasagem de publicação:
+- Balanços de empresas listadas: reguladores de valores e bolsas (ex.: CVM/B3 no Brasil, CNBV/BMV no México, CNV/BYMA na Argentina); frequência trimestral, defasagem típica de 1 a 2 meses após o fechamento do trimestre; anote o viés de sobrevivência.
+- Registros de crédito e centrais de balanço: SCR do Banco Central do Brasil (frequência mensal) e equivalentes nos bancos centrais comparáveis; CEMLA; registre a defasagem declarada pela fonte.
+- Endividamento e DSR de famílias: estatísticas de crédito do BIS (trimestral), bancos centrais (mensal ou trimestral); pesquisas de orçamentos familiares (ex.: POF/IBGE; ENIGH/INEGI) com periodicidade plurianual — registre o ano de cada onda.
+- Emprego e informalidade: PNAD Contínua (IBGE, mensal e trimestral), ENOE (INEGI, trimestral), SEDLAC/CEDLAS-Banco Mundial (anual); registre a defasagem de publicação declarada.
+- Confiança e consumo: índices de confiança do consumidor de bancos centrais e institutos (mensal).
+PADRONIZAÇÃO DE FALLBACKS (B6/B7): classifique cada estudo em um dos níveis de dados: Nível 1 = microdados contábeis por empresa; Nível 2 = centrais de balanço/registros de crédito; Nível 3 = agregados setoriais de empresas listadas; Nível 4 = proxies macro (crédito/PIB, inadimplência agregada). Registre o nível na coluna "observacoes" para permitir comparação direta entre estudos. Painéis curtos, dados de inquérito com periodicidade irregular e séries anuais são aceitáveis: registre a frequência efetiva e não exija série contínua quando a fonte oficial for estruturalmente anual."
+
+That addresses: fallbacks padronizados (nível 1-4), painéis curtos aceitáveis, fontes com frequência e defasagem.
+
+For Block 3 (informality × credit policy × transfers), modify the INFORMALIDADE E TRANSMISSÃO paragraph. Current text:
+
+"INFORMALIDADE E TRANSMISSÃO (B6/B7):
+Registre o canal específico pelo qual a informalidade afeta a transmissão de choques — por exemplo: queda de renda em setores formais que empurra trabalhadores para a informalidade; redução da base de contribuição previdenciária; aumento da inadimplência de famílias informais com crédito consignado; resiliência do consumo devido a transferências públicas. Fontes públicas aceitáveis: PNAD Contínua (IBGE), ENOE e INEGI (México), CEDLAS/World Bank, meso-dados de domicílios. Exija também a evolução do indicador em CASOS SEM CRISE: uma alta de informalidade que ocorre igualmente em períodos sem colapso não pode ser tratada como antecedente sem qualificação."
+
+I'll replace with an expanded version adding interaction with credit policy (crédito direcionado, consignado, garantias públicas) and transferências (programas sociais, auxílios emergenciais) with registration requirements. Use SUBSTITUIR.
+
+New text: keep the original sentences and add: "Registre também a interação da informalidade com políticas de crédito (crédito direcionado, consignado, garantias públicas de crédito) e com transferências governamentais (programas sociais e auxílios emergenciais): anote se o estudo quantifica como essas políticas amortecem ou ampliam o choque sobre famílias informais em episódios de crise e em períodos sem crise, e se a elasticidade do consumo a transferências difere entre trabalhadores formais e informais."
+
+For Block 4 (A6 boolean strings), insert in section 6. Where exactly? After the paragraph: "Aplique variações das strings para incluir B10 e B6/B7 e o contraste com não crise, acrescentando termos como "false alarms", "missed crises", "no crisis", "successful prevention", "tranquil periods". Registre a literatura cinzenta (FMI Working Papers, BIS Papers, OCDE Economics Working Papers, CEPAL, IPEA, Banco Central do Brasil, bancos centrais latino-americanos) além das bases acadêmicas."
+
+I'll insert after this paragraph, example strings for B6/B7 and B10 in three languages. Actually, maybe I should do one block for B6/B7 strings and one for B10 strings, or combine. Let me combine into one insert with both, or do two separate inserts. Given max 8 blocks, let me plan:
+
+1. INSERIR_DEPOIS (B6/B7 mechanism paragraph) → B7 definition (A6 defect: B7 undefined).
+2. INSERIR_DEPOIS (fallbacks paragraph end) → Fontes públicas e padronização de fallbacks (A6 defects: fallbacks padronizados, painéis curtos, fontes com frequência/defasagem).
+3. SUBSTITUIR (INFORMALIDADE E TRANSMISSÃO paragraph) → expanded with credit policy and transfers interaction (A6 defect).
+4. INSERIR_DEPOIS (section 6 "Aplique variações..." paragraph) → boolean strings for B6/B7 in PT/EN/ES (A6 + A9 angle).
+5. SUBSTITUIR or INSERIR in B10 → fontes operacionais com frequência e defasagem for political variables (A7 defect: insuficiência de detalhes sobre fontes de dados operacionais).
+6. INSERIR_DEPOIS in B10 → janelas eleitorais e testes de quebra estrutural (A7 defect: janelas de observação para ciclos eleitorais e quebras estruturais).
+7. SUBSTITUIR (INTERAÇÃO DENTRO DE B10 paragraph) → add minimum inclusion criterion and guidance on testing interactions (A7 defect: critério de inclusão mínimo, orientação sobre como testar interações).
+8. INSERIR_DEPOIS (section 6, after the same paragraph as block 4 — or after block 4's insert) → boolean strings for B10 in PT/EN/ES.
+
+Wait, blocks 4 and 8 both insert after the same paragraph. If I do two INSERIR_DEPOIS on the same anchor, the second one's anchor is still the original text, so both would insert after the same paragraph — order might be ambiguous. Better to combine B6/B7 and B10 strings in one insert block, or anchor the second one differently. Alternatively, I can put B10 strings inside the B10 section itself (section 3) — but search strings belong in section 6. Hmm. Or I can anchor block 8 after the Espanhol keyword list paragraph... Actually the keyword lists are in section 6 before the protocol. Let me think.
+
+Section 6 structure:
+- "Combine bloco + evento + horizonte + país em três línguas."
+- Português: [keywords]
+- Inglês: [keywords]
+- Espanhol: [keywords]
+- "PROTOCOLO DE BUSCA COM STRINGS E FILTROS: Para cada combinação... (i) a string booleana utilizada... (iv) base consultada. Esse registro é obrigatório na coluna "observacoes" ou em lista anexa ao lote."
+- "Aplique variações das strings para incluir B10 e B6/B7 e o contraste com não crise, acrescentando termos como "false alarms", "missed crises", "no crisis", "successful prevention", "tranquil periods". Registre a literatura cinzenta (FMI Working Papers, BIS Papers, OCDE Economics Working Papers, CEPAL, IPEA, Banco Central do Brasil, bancos centrais latino-americanos) além das bases acadêmicas."
+- "Bases e fontes: ..."
+- "Bola de neve: ..."
+
+I could do one insert after the "Aplique variações..." paragraph containing example strings for both B6/B7 and B10. That's one block. That keeps me at 7 blocks total. Or split: B6/B7 strings after "Aplique variações..." and B10 strings after "Bola de neve: para os 10 a 20 estudos mais centrais, examine referências citadas e trabalhos que os citam." Hmm, that would be odd placement. Better to combine into one block with both sets of strings. Actually, the angle says "para cada uma, liste ... strings de busca booleanas em portugues, ingles e espanhol" — for each of A6 and A7. One combined block is fine, or two blocks anchored at different points. Let me do:
+
+Block 4: INSERIR_DEPOIS the "Aplique variações..." paragraph → "STRINGS MODELO PARA B6/B7 (adapte bloco + evento + horizonte + país):" with PT/EN/ES examples.
+
+Block 8: INSERIR_DEPOIS the same paragraph → "STRINGS MODELO PARA B10..." — but same anchor problem. Alternatively, anchor block 8 after the PROTOCOLO DE BUSCA paragraph (the one ending with "Esse registro é obrigatório na coluna "observacoes" ou em lista anexa ao lote."). Then block 4 anchors after "Aplique variações..." paragraph. That gives distinct anchors and logical order: protocol → B10 strings → "Aplique variações..." → B6/B7 strings. Hmm, but then B10 strings come before the "Aplique variações" sentence. That's fine.
+
+Actually wait — order in the document: PROTOCOLO paragraph comes first, then "Aplique variações..." paragraph. If I insert B10 strings after the PROTOCOLO paragraph and B6/B7 strings after "Aplique variações...", the reading order is: protocol, B10 strings, "aplique variações", B6/B7 strings. Slightly odd but acceptable. Alternatively, put both in one insert after "Aplique variações...". Let me just do one combined block to be safe and clean. That gives me 7 blocks total. Actually, let me reconsider: maybe I want a separate block for B10 strings to make them prominent. But combined is fine and reduces risk of anchor ambiguity.
+
+Hmm, but actually there's a subtlety: if two INSERIR_DEPOIS blocks use the same anchor text, the instruction "Cada trecho a localizar deve ser copiado EXATAMENTE do prompt atual" — both would be valid but their relative order would be ambiguous. To avoid, I'll use one combined insert.
+
+Let me now also consider whether to address the "PARA DAR 10 FALTA" items. The instructions say: "=== PARA DAR 10, FALTA (itens mais repetidos pelos avaliadores; prioridade sobre o diagnostico) ===" — priority over the diagnosis. The top items are A2 (4 avaliadores): operational dating metrics, unilateral filters, credit/GDP gap Basel III parameters; A1 (2): dating criteria for comparable countries (Argentina, Turkey); A8 (2): structural break tests (Chow, Quandt-Andrews); A9 (2): detailed strings for all combinations + DOI tracking protocol for 200+ unique studies.
+
+But the "Ângulo sugerido para este ciclo" is S1: rewrite of A6 and A7. There's tension: the "PARA DAR 10" has priority over the diagnosis, but the suggested angle is A6/A7. Hmm. The task says: "proponha REVISÕES CIRÚRGICAS, em blocos de edição, que corrijam os defeitos procedentes das áreas mais fracas (a primeira da lista é a mais fraca). ... Ângulo sugerido para este ciclo: S1: Reescrita dirigida de A6 (empresas, familias e emprego) e A7 (politica e instituicoes)".
+
+The areas listed weakest-first in the DEFEITOS section: A9 (8.62), A2 (8.65), A5 (8.66), A6 (8.69), A3 (8.74), A7 (8.78), A8 (8.84), A4 (8.87), A10 (9.03), A1 (9.29). So A6 and A7 are 4th and 6th weakest. The suggested angle is S1 (A6/A7 rewrite). Previous cycles covered S3-S8, S1, S2, MATRIZ. So this cycle should follow the suggested angle S1.
+
+But "prioridade sobre o diagnostico" for the PARA DAR 10 items... The PARA DAR 10 items are mostly A2, A1, A8, A9. The suggested angle is A6/A7. I think the best approach: primarily follow the suggested angle (A6/A7), but I can also fold in one or two of the PARA DAR 10 items where they intersect with A6/A7. For example:
+- A8 structural break tests (Chow, Quandt-Andrews) — I can include these in the B10 block for institutional regime changes (A7 defect mentions "não padroniza testes de mudança de regime institucional (ex.: quebra estrutural)"). This addresses both A7 and the A8 PARA DAR 10 item partially.
+- A9 strings detail — my string blocks address this partially (strings for B6/B7 and B10 combinations).
+- A2 unilateral filters — hmm, the prompt already mentions "desvio da tendência com filtro unilateral" in section 3. The PARA DAR 10 asks for parameters for credit/GDP gap (Basileia III). I could add a note in B4... but that's A3 territory, not my angle. Given max 8 blocks and the angle, I'll focus on A6/A7 but maybe include one small block touching A2/A9 if room permits. Actually, the instruction says the angle is "sugerido" (suggested) — "Mantenha o resto do texto praticamente igual" (keep the rest practically the same). So I should stick to A6/A7 primarily.
+
+Let me also double check the A7 defects to make sure my blocks address them:
+1. [6.0] polarização vaga, índices podem não estar disponíveis → my block 5 (sources with availability) + fallbacks for polarization (e.g., use party manifestos/seat distances computed from official data; register "não disponível" and use fallback). The current text already says "Se o índice não cobre o país/período, use os fallbacks listados acima e anote." But for polarization specifically, fallbacks aren't listed. I can add: fallback for polarization = distância ideológica computada a partir de classificações de partidos em bases públicas (ex.: V-Dem, Manifest Project?) — hmm, Manifest Project is a real database (Manifesto Project). Citing it is allowed (public data source). Or "classificações left-right de partidos (ex.: base do Manifesto Project/V-Dem)". I'll include.
+2. [6.5] interação "não mensurável" sem critério de inclusão mínimo → block 7.
+3. [6.5] insuficiência de fontes de dados operacionais e métricas específicas; pouca orientação sobre como medir/testar interações quantitativas → blocks 5 and 7.
+4. [7.5] janelas de observação para ciclos eleitorais e testes de quebra estrutural → block 6.
+
+And A6 defects:
+1. [6.8] B7 não definido → block 1.
+2. [7.0] informalidade × políticas de crédito e transferências → block 3.
+3. [7.0] séries contínuas inviabilizam painéis curtos → block 2 (padronização: aceitar painéis curtos).
+4. [7.0] fallbacks não padronizados → block 2 (níveis 1-4).
+
+Plus the angle: variáveis observáveis, proxies, fontes públicas com frequência e defasagem, strings booleanas PT/EN/ES → blocks 1, 2, 4, 5, 8.
+
+Now let me draft each block carefully with exact anchor text.
+
+**Block 1: B7 definition**
+
+Anchor (INSERIR_DEPOIS): "Mecanismo de transmissão 24-48m: A deterioração do balanço microeconômico (acúmulo de dívidas a juros altos, compressão de margens e rigidez no emprego) é um processo de gestação lenta. O comprometimento financeiro inicial não gera inadimplência imediata, mas exaure a capacidade de absorção de choques de empresas e famílias 2 a 4 anos antes do colapso."
+
+Text to insert:
+
+"B7 INVESTIMENTO, PRODUTIVIDADE E ESTRUTURA PRODUTIVA (DEFINIÇÃO OBRIGATÓRIA — o bloco B7 das cotas é este):
+- Variáveis observáveis: Formação Bruta de Capital Fixo (FBCF)/PIB e sua variação em 12 e 36 meses; FBCF desagregada em máquinas e equipamentos versus construção; produção e licenciamento da construção civil; importações de bens de capital; crescimento da Produtividade Total dos Fatores (PTF); produto por hora trabalhada; razão capital/produto.
+- Proxies quando a série oficial for curta ou interrompida: consumo industrial de energia elétrica e de cimento como proxy de atividade da construção e da indústria; vendas de bens de capital; horas trabalhadas das contas nacionais como denominador de produtividade.
+- Fontes públicas com frequência e defasagem típica: contas nacionais trimestrais dos institutos de estatística (ex.: IBGE, INEGI) e agregações do Banco Mundial e da CEPAL — trimestral, defasagem típica de 1 a 2 meses; Penn World Table, World KLEMS, LA KLEMS e OCDE para PTF — anual, defasagem típica de 1 a 2 anos; comércio exterior de bens de capital (bancos centrais e ministérios de comércio) — mensal. Registre sempre a frequência e a defasagem declaradas pela fonte.
+- Sinal esperado antes da crise (24-48m): queda persistente de FBCF/PIB, desaceleração da PTF e encolhimento da construção precedem a grande recessão; registre se o estudo usa nível, variação ou hiato, e se o indicador é antecedente ou coincidente."
+
+Hmm wait, "LA KLEMS" — is that a real thing? Yes, LA KLEMS (Latin American KLEMS) is a real project led by Eslava, Haltiwanger et al. It's a public data source. OK. Penn World Table is real. World KLEMS is real. Fine.
+
+**Block 2: Fontes públicas e padronização de fallbacks (B6/B7)**
+
+Anchor (INSERIR_DEPOIS): "Indique sempre a fonte e a limitação. Para empresas zumbis, se a definição estrita não for aplicável, use proxy: razão entre juros nominais e lucro bruto aproximado por setor, e anote a divergência em relação à definição canônica."
+
+Text to insert:
+
+"FONTES PÚBLICAS, FREQUÊNCIA E DEFASAGEM (B6/B7) — para cada variável, registre a fonte efetivamente usada, a frequência e a defasagem de publicação:
+- Balanços de empresas listadas: reguladores de valores e bolsas (ex.: CVM/B3 no Brasil, CNBV/BMV no México, CNV/BYMA na Argentina) — trimestral, defasagem típica de 1 a 2 meses após o fechamento do trimestre; anote o viés de sobrevivência.
+- Registros de crédito e centrais de balanço: SCR do Banco Central do Brasil (mensal) e equivalentes em bancos centrais comparáveis; CEMLA — registre a defasagem declarada pela fonte.
+- Endividamento e servimento da dívida das famílias: estatísticas de crédito do BIS (trimestral) e dos bancos centrais (mensal ou trimestral); pesquisas de orçamentos familiares (ex.: POF do IBGE, ENIGH do INEGI) — periodicidade plurianual, registre o ano de cada onda.
+- Emprego, renda e informalidade: PNAD Contínua (IBGE, mensal e trimestral), ENOE (INEGI, trimestral), SEDLAC/CEDLAS-Banco Mundial (anual) — registre a defasagem de publicação declarada.
+- Confiança do consumidor e consumo de duráveis: índices de bancos centrais e institutos de pesquisa — mensal.
+PADRONIZAÇÃO DE FALLBACKS (B6/B7): classifique cada estudo em um nível de dados e registre-o na coluna "observacoes": Nível 1 = microdados contábeis por empresa; Nível 2 = centrais de balanço ou registros de crédito; Nível 3 = agregados setoriais de empresas listadas; Nível 4 = proxies macro (crédito/PIB, inadimplência agregada, inquéritos). Só compare efeitos entre estudos do mesmo nível ou anote a diferença. Painéis curtos, séries anuais e inquéritos com periodicidade irregular são ACEITÁVEIS: registre a frequência efetiva e a cobertura temporal; não exija série contínua quando a fonte oficial for estruturalmente anual ou plurianual."
+
+**Block 3: Informalidade × crédito × transferências (SUBSTITUIR)**
+
+Locate: "INFORMALIDADE E TRANSMISSÃO (B6/B7):
+Registre o canal específico pelo qual a informalidade afeta a transmissão de choques — por exemplo: queda de renda em setores formais que empurra trabalhadores para a informalidade; redução da base de contribuição previdenciária; aumento da inadimplência de famílias informais com crédito consignado; resiliência do consumo devido a transferências públicas. Fontes públicas aceitáveis: PNAD Contínua (IBGE), ENOE e INEGI (México), CEDLAS/World Bank, meso-dados de domicílios. Exija também a evolução do indicador em CASOS SEM CRISE: uma alta de informalidade que ocorre igualmente em períodos sem colapso não pode ser tratada como antecedente sem qualificação."
+
+Replace with: same text plus added sentences:
+
+"INFORMALIDADE E TRANSMISSÃO (B6/B7):
+Registre o canal específico pelo qual a informalidade afeta a transmissão de choques — por exemplo: queda de renda em setores formais que empurra trabalhadores para a informalidade; redução da base de contribuição previdenciária; aumento da inadimplência de famílias informais com crédito consignado; resiliência do consumo devido a transferências públicas. Registre também a interação da informalidade com políticas de crédito (crédito direcionado, consignado, garantias públicas e programas de sustentação de emprego e renda) e com transferências governamentais (programas sociais e auxílios emergenciais): anote se o estudo quantifica se essas políticas amortecem ou ampliam o choque sobre famílias e empresas informais, e se a resposta do consumo a transferências difere entre ocupados formais e informais, em episódios de crise e em períodos sem crise. Fontes públicas aceitáveis: PNAD Contínua (IBGE), ENOE e INEGI (México), CEDLAS/World Bank, meso-dados de domicílios. Exija também a evolução do indicador em CASOS SEM CRISE: uma alta de informalidade que ocorre igualmente em períodos sem colapso não pode ser tratada como antecedente sem qualificação."
+
+**Block 4: Boolean strings for B6/B7 and B10 (INSERIR_DEPOIS in section 6)**
+
+Anchor: "Aplique variações das strings para incluir B10 e B6/B7 e o contraste com não crise, acrescentando termos como "false alarms", "missed crises", "no crisis", "successful prevention", "tranquil periods". Registre a literatura cinzenta (FMI Working Papers, BIS Papers, OCDE Economics Working Papers, CEPAL, IPEA, Banco Central do Brasil, bancos centrais latino-americanos) além das bases acadêmicas."
+
+Text to insert:
+
+"STRINGS MODELO PARA B6/B7 (adapte bloco + evento + horizonte + país; registre a string efetivamente usada):
+- Português: ("empresas zumbis" OR "cobertura de juros" OR "endividamento das empresas") AND ("recessão" OR "crise") AND (Brasil OR "América Latina" OR "economias emergentes") AND ("24 meses" OR "48 meses" OR "horizonte" OR "antecedente"); ("endividamento das famílias" OR "comprometimento de renda" OR "servimento da dívida") AND ("crise" OR "recessão") AND ("informalidade" OR "emprego") AND ("falsos alarmes" OR "sem crise" OR "prevenção").
+- Inglês: ("zombie firms" OR "interest coverage ratio" OR "corporate leverage") AND ("recession" OR "crisis prediction") AND (Brazil OR "Latin America" OR "emerging markets") AND ("leading indicator" OR "early warning" OR "24 months" OR "48 months"); ("household debt service ratio" OR "household debt") AND ("informality" OR "labor market") AND ("false alarms" OR "no crisis" OR "successful prevention" OR "tranquil periods").
+- Espanhol: ("empresas zombis" OR "cobertura de intereses" OR "endeudamiento empresarial") AND ("recesión" OR "crisis") AND ("América Latina" OR "economías emergentes") AND ("indicadores adelantados" OR "alerta temprano"); ("servicio de la deuda de los hogares" OR "endeudamiento de los hogares") AND ("informalidad" OR "empleo") AND ("falsas alarmas" OR "sin crisis").
+STRINGS MODELO PARA B10 (adapte bloco + evento + horizonte + país):
+- Português: ("polarização política" OR "fragmentação legislativa" OR "independência do Banco Central") AND ("crise fiscal" OR "crise da dívida" OR "recessão") AND (Brasil OR "América Latina" OR "economias emergentes") AND ("instituições" OR "governança") AND ("antecedente" OR "24 meses" OR "48 meses").
+- Inglês: ("political polarization" OR "legislative fragmentation" OR "central bank independence") AND ("sovereign debt crisis" OR "fiscal crisis" OR "recession") AND (Brazil OR "Latin America" OR "emerging markets" OR Turkey OR Argentina) AND ("early warning" OR "leading indicator" OR "institutional").
+- Espanhol: ("polarización política" OR "fragmentación legislativa" OR "independencia del banco central") AND ("crisis fiscal" OR "crisis de deuda" OR "recesión") AND ("América Latina" OR "economías emergentes") AND ("alerta temprano" OR "indicadores adelantados" OR "instituciones")."
+
+Hmm, wait — the strings should also incorporate the contrast with non-crisis per the prompt's requirement. I included "falsos alarmes"/"false alarms"/"falsas alarmas" in some. Good.
+
+**Block 5: B10 fontes operacionais com frequência e defasagem (INSERIR_DEPOIS or SUBSTITUIR)**
+
+The current "PROTOCOLO DE COBERTURA E DISPONIBILIDADE (B10)" paragraph:
+"PROTOCOLO DE COBERTURA E DISPONIBILIDADE (B10):
+Para CADA índice político/institucional, registre: (i) país; (ii) série temporal efetivamente disponível; (iii) frequência; (iv) defasagem de publicação; (v) se o estudo usou dado real ou revisado. Se o índice não cobre o país/período, use os fallbacks listados acima e anote. Não inclua indicador sem fonte operacional identificada. Em economias com dados subjetivos ou disponibilidade irregular, priorize métricas objetivas com série contínua (turnover, cláusulas de escape, HHI/NEPP) e registre a lacuna quando um índice desejado não existir."
+
+I'll insert after this paragraph a "FONTES OPERACIONAIS DE REFERÊNCIA (B10)" list:
+
+"FONTES OPERACIONAIS DE REFERÊNCIA (B10) — variável observável, fonte pública, frequência e defasagem típica:
+- EPU: site do índice Economic Policy Uncertainty (Baker-Bloom-Davis) e réplicas nacionais — mensal, defasagem típica de cerca de 1 mês; fallback: dispersão de previsões de analistas (Focus/BCB e equivalentes regionais) — mensal.
+- Independência do BC de jure: índices de Cukierman e de Grilli-Masciandaro-Tabellini — anual, atualização irregular; de facto: turnover computado de comunicados e atas oficiais do banco central — frequência contínua (data do evento).
+- Regras fiscais: bases de regras fiscais de bancos multilaterais (ex.: FMI, Banco Mundial, OCDE) e textos legais nacionais — anual; acionamentos de cláusulas de escape e descumprimentos: leis orçamentárias e relatórios de execução — anual.
+- Fragmentação e ciclos eleitorais: NEPP/HHI computados a partir de assentos parlamentares divulgados por autoridades eleitorais oficiais (ex.: TSE no Brasil, INE no México) e bases de resultados eleitorais — frequência por legislatura/eleição; calendário eleitoral oficial para o ano do ciclo

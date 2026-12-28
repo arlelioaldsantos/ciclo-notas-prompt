@@ -95,7 +95,8 @@
   "ciclo 79: S5 por orcarouter:z-ai/glm-5.3-flash-free",
   "ciclo 80: S6 por vaaya:openai/gpt-oss-120b:free",
   "ciclo 81: S7 por nvidia:nvidia/nemotron-3.5-super-vl-120b-a12b",
-  "ciclo 82: MATRIZ por cohere:command-a-03-2025"
+  "ciclo 82: MATRIZ por cohere:command-a-03-2025",
+  "ciclo 83: S1 por regolo:glm5.3"
  ],
  "historico": [
   {
@@ -3810,10 +3811,24 @@
    "promovida": "v082_MATRIZ",
    "resultado": "candidata venceu com votos acumulados (38 pares, ganho 0.211, limiar 0.17) e virou vigente",
    "fim": "28/12 00:28"
+  },
+  {
+   "ciclo": 83,
+   "inicio": "28/12 00:38",
+   "vigente_antes": "v082_MATRIZ",
+   "dir": "ciclo/ciclo_083",
+   "gerador": "regolo:glm5.3",
+   "estrategia": "S1",
+   "problemas": [
+    "regolo:glm5.3: sem prompt na resposta"
+   ],
+   "resultado": "candidata rejeitada na validação",
+   "candidata": "rejeitada",
+   "fim": "28/12 01:26"
   }
  ],
- "ger_idx": 21,
- "est_idx": 0,
+ "ger_idx": 27,
+ "est_idx": 1,
  "falhas_estrategia": {},
  "ger_falhas": {
   "groq:openai/gpt-oss-120b": "contexto pequeno: HTTP 413: {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-120b` in organization `[org]` service tier `on_demand` on tokens per minute",
@@ -3833,7 +3848,8 @@
   "vaaya:openai/gpt-oss-120b:free": "watchdog 240s exceeded",
   "inferaft:deepseek-v4.1-flash": "cota diaria esgotada: HTTP 429: {\"error\":{\"message\":\"Free tier is busy. Try again shortly.\",\"type\":\"rate_limit_error\",\"code\":\"free_daily_busy\"},\"request_id\":\"9abf4ca4-0a91-",
   "regolo:qwen3.8-27b": "watchdog 240s exceeded",
-  "tokenharbor:deepseek-v4-flash:free": "watchdog 240s exceeded"
+  "tokenharbor:deepseek-v4-flash:free": "watchdog 240s exceeded",
+  "requesty:google/gemma-4-31b-it": "HTTP 429: {\"error\":{\"origin\":\"provider\",\"message\":\"The provider is rate-limiting requests for this model. All fallbacks were exhausted, retry shortly or add more providers/models to your routing polic"
  },
  "avaliacoes_completas": {
   "v2": "rodada1_v2",
@@ -3845,8 +3861,8 @@
  "inicio": "24/12 00:36",
  "github": {
   "job_aberto": "52184574582-1-1798422476",
-  "minutos_job_parcial": 157,
-  "minutos_usados": 2497,
+  "minutos_job_parcial": 162,
+  "minutos_usados": 2502,
   "teto_minutos": 1000000.0,
   "minutos_fechados": 2340,
   "jobs": [
@@ -4065,12 +4081,5 @@
  "matriz_tentada": [
   "v022_S5"
  ],
- "matriz_idx": 3,
- "em_curso": {
-  "ciclo": 83,
-  "dir": "ciclo/ciclo_083",
-  "fase": "gerando",
-  "vigente_antes": "v082_MATRIZ",
-  "inicio": "28/12 00:38"
- }
+ "matriz_idx": 3
 }
