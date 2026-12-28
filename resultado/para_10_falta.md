@@ -1,6 +1,6 @@
 # Para dar 10, falta
 
-Atualizado em 28/12 11:31 (horario de Brasilia). Versao vigente: v082_MATRIZ.
+Atualizado em 28/12 11:50 (horario de Brasilia). Versao vigente: v082_MATRIZ.
 Avaliadores com linha "para dar 10 falta": 94. Complemento pelo defeito registrado na pior area: 6.
 
 ## Itens mais repetidos (agrupados por semelhanca)
