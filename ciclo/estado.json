@@ -104,7 +104,8 @@
   "ciclo 88: S6 por gemini:gemini-3.8-flash",
   "ciclo 89: S7 por sealion:aisingapore/Qwen-SEA-LION-v5-397B-A17B-Plus-NVFP4",
   "ciclo 90: S8 por mistral:ministral-14b-latest",
-  "ciclo 91: PACOTE_10 por requesty:google/gemma-4-31b-it"
+  "ciclo 91: PACOTE_10 por requesty:google/gemma-4-31b-it",
+  "ciclo 92: PACOTE_10 por requesty:google/gemma-4-31b-it"
  ],
  "historico": [
   {
@@ -4604,10 +4605,146 @@
    "fatias_coleta": 1,
    "resultado": "vigente mantida apos votos acumulados (31 pares, ganho -0.073, limiar 0.177; alvo de pares atingido)",
    "fim": "28/12 10:23"
+  },
+  {
+   "ciclo": 92,
+   "inicio": "28/12 10:33",
+   "vigente_antes": "v082_MATRIZ",
+   "dir": "ciclo/ciclo_092",
+   "gerador": "requesty:google/gemma-4-31b-it",
+   "estrategia": "PACOTE_10",
+   "candidata": "c092_PACOTE_10",
+   "comparacao": {
+    "painel": 60,
+    "validos_cand": 35,
+    "validos_vig": 36,
+    "pares": 33,
+    "cortados_saneamento": [],
+    "invalidos_cand": {
+     "cohere:tiny-aya-water": "sem resposta",
+     "grexlabs:auto:free": "sem resposta",
+     "llmkiwi:auto": "sem resposta",
+     "meganova:BruhzWater/Sapphira-L3.3-70b-0.1": "sem resposta",
+     "nvidia:moonshotai/kimi-k3.1-pro": "sem resposta",
+     "tokenharbor:mimo-v2.6-flash:free": "sem resposta",
+     "unorouter:gemini-3.6-flash:free": "sem resposta",
+     "cohere:command-r-08-2024": "sem resposta",
+     "crowllm:deepseek-v4-flash-0731:free": "sem resposta",
+     "grexlabs:meta/llama-3.2-3b:free": "sem JSON final (resposta truncada ou fora do formato)",
+     "openrouter:google/gemma-4-31b-it:free": "sem resposta",
+     "tokenharbor:mimo-v2.5:free": "sem resposta",
+     "unorouter:gemini-3.1-flash-lite:free": "sem resposta",
+     "cohere:c4ai-aya-expanse-32b": "sem resposta",
+     "grexlabs:google/gemma-4-26b-a4b-it:free": "sem resposta",
+     "requesty:nvidia/nemotron-3.5-lightning-30b-a3b": "sem resposta",
+     "unorouter:gemini-3.5-flash-lite:free": "sem resposta",
+     "cohere:tiny-aya-fire": "sem resposta",
+     "crowllm:glm-5.3-flash:free": "sem resposta",
+     "unorouter:gemini-flash-lite-latest:free": "sem resposta",
+     "cohere:tiny-aya-earth": "sem resposta"
+    },
+    "invalidos_vig": {
+     "cohere:tiny-aya-water": "sem resposta",
+     "crowllm:nemotron-3.5-super-vl-120b-a12b:free": "sem resposta",
+     "grexlabs:auto:free": "R2 nota uniforme 9.0 em tudo com defeitos genericos e sem comentario especifico",
+     "llmkiwi:auto": "sem resposta",
+     "nvidia:moonshotai/kimi-k3.1-pro": "sem resposta",
+     "tokenharbor:mimo-v2.6-flash:free": "sem resposta",
+     "unorouter:gemini-3.6-flash:free": "sem resposta",
+     "cohere:command-r-08-2024": "sem resposta",
+     "crowllm:deepseek-v4-flash-0731:free": "sem resposta",
+     "grexlabs:meta/llama-3.2-3b:free": "sem JSON final (resposta truncada ou fora do formato)",
+     "openrouter:google/gemma-4-31b-it:free": "sem resposta",
+     "tokenharbor:mimo-v2.5:free": "sem resposta",
+     "unorouter:gemini-3.1-flash-lite:free": "sem resposta",
+     "cohere:c4ai-aya-expanse-32b": "sem resposta",
+     "grexlabs:google/gemma-4-26b-a4b-it:free": "sem resposta",
+     "requesty:nvidia/nemotron-3.5-lightning-30b-a3b": "sem resposta",
+     "unorouter:gemini-3.5-flash-lite:free": "sem resposta",
+     "cohere:tiny-aya-fire": "sem resposta",
+     "grexlabs:baidu/ernie-5.5-flash-preview:free": "sem JSON final (resposta truncada ou fora do formato)",
+     "unorouter:gemini-flash-lite-latest:free": "sem resposta"
+    },
+    "media_cand": 8.912,
+    "media_vig": 8.954,
+    "ganho_pareado": -0.042,
+    "mediana_ganho": -0.03,
+    "cand_melhor_em": 14,
+    "vig_melhor_em": 17,
+    "por_area": {
+     "A1": [
+      9.26,
+      9.32
+     ],
+     "A2": [
+      8.81,
+      8.83
+     ],
+     "A3": [
+      8.95,
+      8.85
+     ],
+     "A4": [
+      8.99,
+      8.9
+     ],
+     "A5": [
+      8.91,
+      8.92
+     ],
+     "A6": [
+      8.88,
+      8.88
+     ],
+     "A7": [
+      9.03,
+      8.81
+     ],
+     "A8": [
+      8.91,
+      8.94
+     ],
+     "A9": [
+      8.68,
+      8.58
+     ],
+     "A10": [
+      9.11,
+      9.08
+     ]
+    },
+    "min_cand": 6.0,
+    "min_vig": 5.5,
+    "vence": false,
+    "encerrada_por_limite_de_tempo": true,
+    "ausentes": [
+     "nvidia:moonshotai/kimi-k3.1-pro",
+     "nvidia:nvidia/nemotron-3.5-super-vl-120b-a12b",
+     "nvidia:stepfun-ai/step-5-preview",
+     "nvidia:z-ai/glm-5.3-flash",
+     "openrouter:recursive/flint-v1.1:free",
+     "cohere:tiny-aya-earth"
+    ]
+   },
+   "decisao_acumulada": {
+    "pares_acumulados": 33,
+    "alvo_pares": 30,
+    "fatias": 1,
+    "max_fatias": 5,
+    "ganho": -0.042,
+    "desvio_diferencas": 0.561,
+    "erro_padrao": 0.098,
+    "limiar": 0.195,
+    "decisao": "manter",
+    "motivo": "alvo de pares atingido"
+   },
+   "fatias_coleta": 1,
+   "resultado": "vigente mantida apos votos acumulados (33 pares, ganho -0.042, limiar 0.195; alvo de pares atingido)",
+   "fim": "28/12 11:21"
   }
  ],
  "ger_idx": 7,
- "est_idx": 1,
+ "est_idx": 2,
  "falhas_estrategia": {},
  "ger_falhas": {
   "groq:openai/gpt-oss-120b": "contexto pequeno: HTTP 413: {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-120b` in organization `[org]` service tier `on_demand` on tokens per minute",
@@ -4643,8 +4780,8 @@
  "inicio": "24/12 00:36",
  "github": {
   "job_aberto": "52295982734-1-1798461272",
-  "minutos_job_parcial": 107,
-  "minutos_usados": 3091,
+  "minutos_job_parcial": 112,
+  "minutos_usados": 3096,
   "teto_minutos": 1000000.0,
   "minutos_fechados": 2984,
   "jobs": [
@@ -4875,29 +5012,5 @@
  ],
  "matriz_idx": 3,
  "pacote_para": "v082_MATRIZ",
- "pacote_ultimo_ciclo": 92,
- "em_curso": {
-  "ciclo": 92,
-  "dir": "ciclo/ciclo_092",
-  "fase": "comparando",
-  "vigente_antes": "v082_MATRIZ",
-  "inicio": "28/12 10:33",
-  "g": {
-   "gerador": "requesty:google/gemma-4-31b-it",
-   "estrategia": "PACOTE_10",
-   "estrategia_desc": "Pacote dos itens mais repetidos do para dar 10 falta nas duas areas mais fracas",
-   "rejeitadas": []
-  },
-  "comparacao_inicio": 1798464993.903266
- },
- "candidata_pendente": {
-  "nome": "c092_PACOTE_10",
-  "ciclo": 92,
-  "dir": "ciclo/ciclo_092",
-  "vigente": "v082_MATRIZ",
-  "estrategia": "PACOTE_10",
-  "gerador": "requesty:google/gemma-4-31b-it",
-  "fatias": 1,
-  "inicio": "28/12 10:36"
- }
+ "pacote_ultimo_ciclo": 92
 }
