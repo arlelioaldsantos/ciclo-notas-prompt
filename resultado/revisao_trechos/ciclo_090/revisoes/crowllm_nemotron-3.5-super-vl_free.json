@@ -1,0 +1,32 @@
+{
+ "label": "crowllm:nemotron-3.5-super-vl:free",
+ "tipo": "longo",
+ "trecho": 2,
+ "n_trechos": 5,
+ "ok": true,
+ "defeitos": [
+  {
+   "area": "geral",
+   "problema": "Deveria acrescentar um bloco com indicadores de emprego, renda, inadimplência familiar e investimento empresarial, com mecanismo e defasagem de 24 a 48 meses.",
+   "falta": ""
+  },
+  {
+   "area": "A9",
+   "problema": "Não especifica estratégia de busca (bancos de dados, palavras-chave, idiomas, período, critérios de inclusão/exclusão) nem a meta de cobertura de 200+ estudos, tornando a coleta não verificável.",
+   "falta": "Deveria incluir protocolo de busca com fontes, strings de busca, recortes temporais e geográficos, e critérios de elegibilidade para atingir a cobertura exigida."
+  },
+  {
+   "area": "A8",
+   "problema": "Exige registro de mecanismos e sinais, mas não pede validação econométrica do poder preditivo dos indicadores no horizonte 24-48 meses (precisão, excedente, falsos positivos).",
+   "falta": "Deveria exigir que os estudos reportem métricas de desempenho preditivo (ex.: acurácia, excedente, AUC, teste de Granger ou similar) para o horizonte especificado."
+  },
+  {
+   "area": "A10",
+   "problema": "A exigência de fonte pública, defasagem e dado real vs revisado está detalhada apenas para B10, não se estendendo aos demais blocos, comprometendo a integridade e replicabilidade",
+   "falta": ""
+  }
+ ],
+ "erro": null,
+ "resposta": " e mercado de trabalho (desemprego, inadimplência, investimento, renda), embora sejam canais centrais de transmissão para recessão. | Deveria acrescentar um bloco com indicadores de emprego, renda, inadimplência familiar e investimento empresarial, com mecanismo e defasagem de 24 a 48 meses.\n\n3. A9 | Não especifica estratégia de busca (bancos de dados, palavras-chave, idiomas, período, critérios de inclusão/exclusão) nem a meta de cobertura de 200+ estudos, tornando a coleta não verificável. | Deveria incluir protocolo de busca com fontes, strings de busca, recortes temporais e geográficos, e critérios de elegibilidade para atingir a cobertura exigida.\n\n4. A8 | Exige registro de mecanismos e sinais, mas não pede validação econométrica do poder preditivo dos indicadores no horizonte 24-48 meses (precisão, excedente, falsos positivos). | Deveria exigir que os estudos reportem métricas de desempenho preditivo (ex.: acurácia, excedente, AUC, teste de Granger ou similar) para o horizonte especificado.\n\n5. A10 | A exigência de fonte pública, defasagem e dado real vs revisado está detalhada apenas para B10, não se estendendo aos demais blocos, comprometendo a integridade e replicabilidade",
+ "quando": "28/12 09:08"
+}

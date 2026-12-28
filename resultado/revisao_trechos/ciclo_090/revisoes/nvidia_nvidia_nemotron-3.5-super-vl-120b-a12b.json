@@ -1,0 +1,37 @@
+{
+ "label": "nvidia:nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "tipo": "longo",
+ "trecho": 3,
+ "n_trechos": 5,
+ "ok": true,
+ "defeitos": [
+  {
+   "area": "geral",
+   "problema": "Deveria acrescentar definição do evento (ex.: contração acumulada do PIB, crise bancária, colapso cambial), fonte da data de início e regra para contagem dos 24-48 meses a partir da disponibilidade do indicador.",
+   "falta": ""
+  },
+  {
+   "area": "geral",
+   "problema": "Deveria acrescentar bases (Scopus, Web of Science, IDEAS/RePEc, SSRN, bancos centrais), strings de busca, idiomas, janela temporal e regras de triagem (PRISMA ou similar).",
+   "falta": ""
+  },
+  {
+   "area": "geral",
+   "problema": "Deveria acrescentar modelo de extração (tabela de campos obrigatórios), regras de codificação para ausência de OOS, vintages e tamanho da amostra, e critério de qualidade mínima.",
+   "falta": ""
+  },
+  {
+   "area": "geral",
+   "problema": "Deveria acrescentar seção dedicada a indicadores macro e financeiros agregados com métricas, transformações e sinais esperados para o horizonte alvo.",
+   "falta": ""
+  },
+  {
+   "area": "geral",
+   "problema": "Deveria acrescentar checklist de integridade da fonte (tipo de publicação, instituição, disponibilidade de dados/replicação) e campo obrigatório de",
+   "falta": ""
+  }
+ ],
+ "erro": null,
+ "resposta": "O usuário quer que eu revise um trecho de prompt de pesquisa destinado a IAs com busca real, que coletam estudos sobre indicadores antecedentes de grande recessão ou colapso com 24 a 48 meses de antecedência em economia parecida com a brasileira.\n\nDevo apontar defeitos concretos deste trecho e o que falta nele para orientar bem a coleta (clareza, verificabilidade, cobertura, coerência com o objetivo).\n\nRestrições:\n- Até 5 defeitos\n- Uma linha por defeito\n- Exatamente neste formato: DEFEITO | area | problema concreto | o que falta ou deveria ser acrescentado\n- Áreas: A1 a A10 (listadas)\n- Não de nota\n- Não invente estudos, autores, DOIs ou números\n- Responder apenas com as linhas no formato\n\nVou analisar o trecho fornecido (TRECHO 3 de 5, que parece conter partes B6/B7, seção 4 e seção 5).\n\nDefeitos concretos que identifico:\n\n1. **Coerência com o objetivo / horizonte**: O treço fala muito em \"colapso\" e \"grande recessão\" mas não define claramente o que constitui o evento (grande recessão vs colapso) nem como datar o início do evento para calcular os 24-48 meses. A seção 4 define horizontes H0-H3 mas não vincula claramente à definição do evento (A1). Falta definição operacional do evento e da data de início.\n\n2. **Cobertura / estratégia de busca**: O trecho lista muitos indicadores micro (B6/B7) mas não especifica a estratégia de busca para coletar 200+ estudos (A9). Não há termos de busca, bases de dados, idiomas, período de publicação, ou critérios de inclusão/exclusão além da regra flexível mencionada. Falta estratégia de busca e cobertura.\n\n3. **Verificabilidade / integridade das fontes**: O trecho menciona fontes como SCR do Banco Central do Brasil, CEMLA, PNAD Contínua, ENOE, INEGI, CEDLAS/World Bank, mas não especifica como verificar a integridade das fontes, como acessar os dados, ou critérios para avaliar qualidade dos estudos primários (revisão por pares, instituição, etc.). Falta integridade das fontes e clareza de execução (A10).\n\n4. **Econometria e validação**: A seção 5 lista muitos métodos mas não diz como extrair esses dados dos estudos (o que registrar exatamente), nem como classificar a qualidade quando o estudo não reporta métricas específicas. Também não há critério claro para quando um estudo é \"válido\" para o objetivo de 24-48 meses além do serve_24_48m. Faltam campos de extração e regras de codificação (A8).\n\n5. **Macro e ciclos / contexto**: O trecho foca muito em micro (empresas, famílias) e não conecta com ciclo macro, indicadores antecedentes agregados (PIB, investimento, crédito agregado, spreads, curva de juros) que são essenciais para prever recessão/colapso 24-48 meses antes. Falta cobertura macro e ciclos (A2).\n\n6. **Monetária, crédito e financeiro**: Não há menção a agregados monetários, política monetária, spreads de crédito, preços de ativos, etc. Faltam indicadores financeiros macro (A3).\n\n7. **Fiscal e dívida**: Não há menção a dívida pública, déficit primário, spreads soberanos. Faltam (A4).\n\n8. **Externo, câmbio e commodities**: Não há menção a balanço de pagamentos, termos de troca, preço de commodities, fluxos de capital. Faltam (A5).\n\n9. **Política e instituições**: Não há menção a regras fiscais, independência do BC, qualidade institucional. Faltam (A7).\n\nPreciso escolher até 5 defeitos, uma linha cada, no formato exato.\n\nVou selecionar os 5 mais críticos e concretos:\n\nDEFEITO 1: A1 | O trecho não define operacionalmente o evento (grande recessão ou colapso) nem a data de início usada para calcular o horizonte de 24 a 48 meses, tornando impossível classificar se um indicador é realmente antecedente nesse intervalo. | Deveria acrescentar definição do evento (ex.: contração acumulada do PIB, crise bancária, colapso cambial), fonte da data de início e regra para contagem dos 24-48 meses a partir da disponibilidade do indicador.\n\nDEFEITO 2: A9 | Não há estratégia de busca especificada (bases de dados, termos, idiomas, período, critérios de inclusão/exclusão) para atingir a cobertura de 200+",
+ "quando": "28/12 09:11"
+}
