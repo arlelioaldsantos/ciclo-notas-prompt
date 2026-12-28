@@ -4022,8 +4022,8 @@
  "inicio": "24/12 00:36",
  "github": {
   "job_aberto": "52184574582-1-1798422476",
-  "minutos_job_parcial": 318,
-  "minutos_usados": 2658,
+  "minutos_job_parcial": 322,
+  "minutos_usados": 2662,
   "teto_minutos": 1000000.0,
   "minutos_fechados": 2340,
   "jobs": [
@@ -4075,7 +4075,7 @@
  },
  "ultima_saida": {
   "motivo": "fim do tempo deste job",
-  "quando": "27/12 22:41"
+  "quando": "28/12 04:07"
  },
  "reeavaliacoes": [
   {
@@ -4246,8 +4246,46 @@
  "em_curso": {
   "ciclo": 86,
   "dir": "ciclo/ciclo_086",
-  "fase": "gerando",
+  "fase": "comparando",
   "vigente_antes": "v082_MATRIZ",
-  "inicio": "28/12 03:53"
+  "inicio": "28/12 03:53",
+  "g": {
+   "gerador": "sealion:aisingapore/Nemotron-SEA-LION-v4.8-120B-A12B",
+   "estrategia": "S4",
+   "estrategia_desc": "Mecanismos de transmissao: explique por que empresas, familias, emprego, politica e instituicoes antecedem grandes recessoes em 24 a 48 meses (canais, defasagens, estoques acumulados) e converta isso em instrucoes de busca e de extracao verificaveis.",
+   "rejeitadas": [
+    {
+     "gerador": "regolo:glm5.3",
+     "estrategia": "S4",
+     "problemas": [
+      "sem prompt na resposta"
+     ]
+    }
+   ]
+  },
+  "comparacao_inicio": 1798441497.7360013
+ },
+ "candidata_pendente": {
+  "nome": "c086_S4",
+  "ciclo": 86,
+  "dir": "ciclo/ciclo_086",
+  "vigente": "v082_MATRIZ",
+  "estrategia": "S4",
+  "gerador": "sealion:aisingapore/Nemotron-SEA-LION-v4.8-120B-A12B",
+  "fatias": 0,
+  "inicio": "28/12 04:04",
+  "ultima": {
+   "pares_acumulados": 13,
+   "alvo_pares": 30,
+   "fatias": 1,
+   "max_fatias": 5,
+   "ganho": -0.007,
+   "desvio_diferencas": 0.179,
+   "erro_padrao": 0.05,
+   "limiar": 0.17,
+   "decisao": "coletar",
+   "motivo": "13 de 30 pares"
+  },
+  "atualizado": "28/12 04:07"
  }
 }
