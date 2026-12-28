@@ -1,0 +1,54 @@
+{
+ "label": "inferway:qwen/qwen4-35b-a3b-uncensored",
+ "tentativas": [
+  {
+   "t": "28/12 10:50:34",
+   "texto": "{\"A1\": {\"nota\": 8.8, \"defeito\": \"As definições de 'grande recessão' são disjuntivas (queda acumulada de 3-5%, PIB per capita ou duração de 6-8 trimestres) sem critério primário nem regra de agregação quando estudos usam limiares distintos; falta também tratar recessões de dois picos (double-dip) e fixar qual fonte prevalece quando CODACE e Harding-Pagan divergirem na datação.\"}, \"A2\": {\"nota\": 7.4, \"defeito\": \"A 'integração de ciclos' é apresentada como eixo analítico central mas fica genérica: não especifica método de datação/filtragem (HP, band-pass, Drehmann-Juselius), limiares de amplitude e duração de cada ciclo, nem exige registrar a fase do ciclo de crédito e de commodities na data de início do evento; o ciclo político-orçamentário é citado mas não operacionalizado dentro da seção.\"}, \"A3\": {\"nota\": 7.7, \"defeito\": \"B3 e B4 são listas curtas sem o detalhamento obrigatório dado a B6/B7 e B10: faltam indicadores nucleares do sistema financeiro (inadimplência/NPL, provisionamento, rentabilidade, capital adequacy, crédito PJ vs PF, prazo do crédito bancário, estresse interbancário) e a regra de cálculo da taxa de juros real (deflator escolhido).\"}, \"A4\": {\"nota\": 7.9, \"defeito\": \"B2 omite dimensões centrais da dívida em economia parecida com a brasileira: composição cambial da dívida, passivo previdenciário, dívida de entes subnacionais e estatais, taxa implícita da dívida, metodologia de análise de sustentabilidade (DSA) e o mecanismo de dominância fiscal.\"}, \"A5\": {\"nota\": 7.8, \"defeito\": \"A exigência de registrar mecanismo de transmissão de 24-48m é feita só para B1; B5 e B8 ficam como listas enxutas e omitem o ciclo financeiro global (dilema de Rey), a metodologia de mensuração do desalinhamento cambial (FW/EBA) e a estrutura de prazos e moedas da dívida externa.\"}, \"A6\": {\"nota\": 8.8, \"defeito\": \"Falta o lado de fluxo do mercado de trabalho (taxas de contratação e demissão, vagas-desemprego/curva de Beveridge, participação) e indicadores de solvência corporativa (insolvências/bankruptcies, lucratividade, crédito a PMEs), além do horizonte 24-48m explicitado indicador a indicador.\"}, \"A7\": {\"nota\": 8.7, \"defeito\": \"Falta o ciclo fiscal-eleitoral como variável testável (viés procíclico em anos eleitorais), risco de expropriação e política comercial, capacidade estatal, e a exigência de registrar estratégia de identificação para a endogeneidade política em vez de apenas marcar 'não tratada'.\"}, \"A8\": {\"nota\": 8.2, \"defeito\": \"Faltam padrões de comparação obrigatórios: benchmark climatológico/ingênuo para Brier e AUROC, função de custo de falsos alarmes, correções para amostra pequena em logit (parâmetros de Heinrich) e tratamento de crises sobrepostas ou correlacionadas na avaliação fora da amostra.\"}, \"A9\": {\"nota\": 8.4, \"defeito\": \"As cotas somam 199 contra a meta de 200 estudos únicos; faltam strings com sintaxe de campo para Scopus/WoS (TITLE-ABS-KEY), critério de profundidade da bola de neve e regra para incluir estudos localizados só por citação que não casam com as strings declaradas.\"}, \"A10\": {\"nota\": 8.3, \"defeito\": \"Faltam regras operacionais de verificação: data de acesso para URLs, política para artigos atrás de paywall (resumo vs texto completo), tratamento de divergência preprint vs versão publicada; a 'Matriz de conformidade' final é autoavaliação circular que apenas mapeia seções sem teste crítico.\"}}\n\nPARA_10_FALTA | A2 | Especificar método de datação de cada ciclo (HP/band-pass para negócios, Drehmann-Juselius para crédito, filtro Hodrick-Prescott para termos de troca), limiares de amplitude e duração, e exigir o registro da fase de cada ciclo na data de início do evento.\nPARA_10_FALTA | A2 | Exigir que cada estudo reporte a sobreposição de forma mensurada (dummy de coincidência entre vale do ciclo de negócios e fase de desalavancagem do ciclo de crédito, ou coeficiente de interação) e não apenas a descrição qualitativa da interação.\nPARA_10_FALTA | A3 | Dar a B3 e B4 a mesma seção de detalhamento obrigatório de B6/B7 e B10, incluindo NPL, provisionamento, capital adequacy, rentabilidade, crédito PJ vs PF, prazo do crédito e estresse interbancário, mais a regra de deflator para a taxa de juros real.\nPARA_10_FALTA | A5 | Exigir mecanismo de transmissão 24-48m também em B5 e B8, acrescentar o ciclo financeiro global (dilema de Rey), a metodologia de desalinhamento cambial (FW/EBA) e a composição de prazo e moeda da dívida externa.\nPARA_10_FALTA | A4 | Incluir em B2 a composição cambial da dívida, o passivo previdenciário, a dívida subnacional e de estatais, a taxa implícita da dívida e uma metodologia explícita de análise de sustentabilidade fiscal com teste de dominância fiscal.\nPARA_10_FALTA | A8 | Adicionar benchmark climatológico/ingênuo obrigatório para Brier e AUROC, função de custo de falsos alarmes, correções para amostra pequena em logit e regra de tratamento de crises sobrepostas na validação fora da amostra.\nPARA_10_FALTA | A10 | Definir data de acesso para URLs, política para artigos com paywall (resumo vs texto completo), regra de arbitragem entre preprint e versão publicada, e substituir a matriz de conformidade circular por um checklist de verificação auditável.\nPARA_10_FALTA | A9 | Ajustar as cotas para somar ao menos 200 estudos únicos, acrescentar strings com sintaxe de campo para Scopus e Web of Science e definir profundidade mínima da bola de neve (ex.: 2 gerações de citações).\nPARA_10_FALTA | A1 | Definir critério primário para 'grande recessão' quando os três critérios divergirem, tratar recessões de dois picos e fixar a fonte de datação prevalente em caso de divergência entre CODACE e Harding-Pagan.\nPARA_10_FALTA | A6 | Acrescentar indicadores de fluxo do mercado de trabalho (contratação, demissão, vagas-desemprego, participação) e de solvência corporativa (insolvências, lucratividade, crédito a PMEs), com horizonte 24-48m explícito por indicador.\nPARA_10_FALTA | A7 | Incluir o ciclo fiscal-eleitoral como variável testável, risco de expropriação e política comercial, e exigir registro da estratégia de identificação usada para a causalidade política-macroeconômica.\nPARA_10_FALTA | A2 | Pedir o registro da duração e amplitude de cada ciclo no episódio e a comparação cross-country da sobreposição de ciclos, para permitir testar se a coincidência crédito-negócios antecede a crise com 24-48 meses.",
+   "status": "recebida"
+  }
+ ],
+ "valido": true,
+ "concluido": true,
+ "notas": {
+  "A1": {
+   "nota": 8.8,
+   "defeito": "As definições de 'grande recessão' são disjuntivas (queda acumulada de 3-5%, PIB per capita ou duração de 6-8 trimestres) sem critério primário nem regra de agregação quando estudos usam limiares distintos; falta também tratar recessões de dois picos (double-dip) e fixar qual fonte prevalece quando CODACE e Harding-Pagan divergirem na datação."
+  },
+  "A2": {
+   "nota": 7.4,
+   "defeito": "A 'integração de ciclos' é apresentada como eixo analítico central mas fica genérica: não especifica método de datação/filtragem (HP, band-pass, Drehmann-Juselius), limiares de amplitude e duração de cada ciclo, nem exige registrar a fase do ciclo de crédito e de commodities na data de início do evento; o ciclo político-orçamentário é citado mas não operacionalizado dentro da seção."
+  },
+  "A3": {
+   "nota": 7.7,
+   "defeito": "B3 e B4 são listas curtas sem o detalhamento obrigatório dado a B6/B7 e B10: faltam indicadores nucleares do sistema financeiro (inadimplência/NPL, provisionamento, rentabilidade, capital adequacy, crédito PJ vs PF, prazo do crédito bancário, estresse interbancário) e a regra de cálculo da taxa de juros real (deflator escolhido)."
+  },
+  "A4": {
+   "nota": 7.9,
+   "defeito": "B2 omite dimensões centrais da dívida em economia parecida com a brasileira: composição cambial da dívida, passivo previdenciário, dívida de entes subnacionais e estatais, taxa implícita da dívida, metodologia de análise de sustentabilidade (DSA) e o mecanismo de dominância fiscal."
+  },
+  "A5": {
+   "nota": 7.8,
+   "defeito": "A exigência de registrar mecanismo de transmissão de 24-48m é feita só para B1; B5 e B8 ficam como listas enxutas e omitem o ciclo financeiro global (dilema de Rey), a metodologia de mensuração do desalinhamento cambial (FW/EBA) e a estrutura de prazos e moedas da dívida externa."
+  },
+  "A6": {
+   "nota": 8.8,
+   "defeito": "Falta o lado de fluxo do mercado de trabalho (taxas de contratação e demissão, vagas-desemprego/curva de Beveridge, participação) e indicadores de solvência corporativa (insolvências/bankruptcies, lucratividade, crédito a PMEs), além do horizonte 24-48m explicitado indicador a indicador."
+  },
+  "A7": {
+   "nota": 8.7,
+   "defeito": "Falta o ciclo fiscal-eleitoral como variável testável (viés procíclico em anos eleitorais), risco de expropriação e política comercial, capacidade estatal, e a exigência de registrar estratégia de identificação para a endogeneidade política em vez de apenas marcar 'não tratada'."
+  },
+  "A8": {
+   "nota": 8.2,
+   "defeito": "Faltam padrões de comparação obrigatórios: benchmark climatológico/ingênuo para Brier e AUROC, função de custo de falsos alarmes, correções para amostra pequena em logit (parâmetros de Heinrich) e tratamento de crises sobrepostas ou correlacionadas na avaliação fora da amostra."
+  },
+  "A9": {
+   "nota": 8.4,
+   "defeito": "As cotas somam 199 contra a meta de 200 estudos únicos; faltam strings com sintaxe de campo para Scopus/WoS (TITLE-ABS-KEY), critério de profundidade da bola de neve e regra para incluir estudos localizados só por citação que não casam com as strings declaradas."
+  },
+  "A10": {
+   "nota": 8.3,
+   "defeito": "Faltam regras operacionais de verificação: data de acesso para URLs, política para artigos atrás de paywall (resumo vs texto completo), tratamento de divergência preprint vs versão publicada; a 'Matriz de conformidade' final é autoavaliação circular que apenas mapeia seções sem teste crítico."
+  }
+ }
+}
