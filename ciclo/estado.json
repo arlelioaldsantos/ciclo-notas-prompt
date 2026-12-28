@@ -101,7 +101,8 @@
   "ciclo 85: S3 por regolo:qwen3.5-122b",
   "ciclo 86: S4 por sealion:aisingapore/Nemotron-SEA-LION-v4.8-120B-A12B",
   "ciclo 87: S5 por gemini:gemini-3.5-flash",
-  "ciclo 88: S6 por gemini:gemini-3.8-flash"
+  "ciclo 88: S6 por gemini:gemini-3.8-flash",
+  "ciclo 89: S7 por sealion:aisingapore/Qwen-SEA-LION-v5-397B-A17B-Plus-NVFP4"
  ],
  "historico": [
   {
@@ -4422,10 +4423,24 @@
    ],
    "resultado": "vigente mantida apos votos acumulados (52 pares, ganho -0.008, limiar 0.17; alvo de pares atingido)",
    "fim": "28/12 07:53"
+  },
+  {
+   "ciclo": 89,
+   "inicio": "28/12 08:42",
+   "vigente_antes": "v082_MATRIZ",
+   "dir": "ciclo/ciclo_089",
+   "gerador": "sealion:aisingapore/Qwen-SEA-LION-v5-397B-A17B-Plus-NVFP4",
+   "estrategia": "S7",
+   "problemas": [
+    "sealion:aisingapore/Qwen-SEA-LION-v5-397B-A17B-Plus-NVFP4: numeros novos (possivelmente inventados): 100"
+   ],
+   "resultado": "candidata rejeitada na validação",
+   "candidata": "rejeitada",
+   "fim": "28/12 08:51"
   }
  ],
- "ger_idx": 17,
- "est_idx": 6,
+ "ger_idx": 21,
+ "est_idx": 7,
  "falhas_estrategia": {},
  "ger_falhas": {
   "groq:openai/gpt-oss-120b": "contexto pequeno: HTTP 413: {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-120b` in organization `[org]` service tier `on_demand` on tokens per minute",
@@ -4461,8 +4476,8 @@
  "inicio": "24/12 00:36",
  "github": {
   "job_aberto": "52245577472-1-1798441864",
-  "minutos_job_parcial": 278,
-  "minutos_usados": 2940,
+  "minutos_job_parcial": 283,
+  "minutos_usados": 2945,
   "teto_minutos": 1000000.0,
   "minutos_fechados": 2662,
   "jobs": [
@@ -4686,12 +4701,5 @@
  "matriz_tentada": [
   "v022_S5"
  ],
- "matriz_idx": 3,
- "em_curso": {
-  "ciclo": 89,
-  "dir": "ciclo/ciclo_089",
-  "fase": "gerando",
-  "vigente_antes": "v082_MATRIZ",
-  "inicio": "28/12 08:42"
- }
+ "matriz_idx": 3
 }
