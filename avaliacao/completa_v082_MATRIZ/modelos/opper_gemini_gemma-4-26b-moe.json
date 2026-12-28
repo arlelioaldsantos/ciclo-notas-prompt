@@ -1,0 +1,27 @@
+{
+ "label": "opper:gemini/gemma-4-26b-moe",
+ "tentativas": [
+  {
+   "t": "28/12 00:30:18",
+   "status": "erro",
+   "erro": "HTTP 400: {\"error\":{\"code\":\"invalid_request_error\",\"message\":\"This request exceeds the model's per-minute input budget. Shorten the input or choose a fallback model.\"}}\n",
+   "classe": "outro erro"
+  },
+  {
+   "t": "28/12 00:32:19",
+   "status": "erro",
+   "erro": "HTTP 429: {\"error\":{\"code\":\"rate_limit_error\",\"message\":\"Free models are capped at 50 requests a day for accounts without a card. Retry after 00:00 UTC (in 20h 29m), or add a card to lift the cap: htt",
+   "classe": "limite de taxa (429)"
+  },
+  {
+   "t": "28/12 00:34:24",
+   "status": "erro",
+   "erro": "HTTP 429: {\"error\":{\"code\":\"rate_limit_error\",\"message\":\"Free models are capped at 50 requests a day for accounts without a card. Retry after 00:00 UTC (in 20h 26m), or add a card to lift the cap: htt",
+   "classe": "limite de taxa (429)"
+  }
+ ],
+ "fundo": {
+  "dia": "2026-12-28",
+  "rodadas": 1
+ }
+}
