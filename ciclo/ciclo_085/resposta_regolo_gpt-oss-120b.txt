@@ -1,0 +1,73 @@
+<<<SUBSTITUIR
+O estudo deve especificar como diferentes ciclos (ciclo de negócios, ciclo de crédito financeiro, ciclo de commodities e ciclo político‑orçamentário) se sobrepõem e interagem. Registre se a crise resulta do desacoplamento entre o ciclo de crédito (mais longo, 8 a 15 anos) e o ciclo de negócios (mais curto, 3 a 5 anos), gerando desaceleração severa quando a fase de desalavancagem coincide com o vale do ciclo de negócios. Exija, quando o estudo permitir, métricas operacionais de datação de cada ciclo (ex.: hiato crédito/PIB para o ciclo de crédito; pico‑vale para o ciclo de negócios; termos de troca para o ciclo de commodities; ano eleitoral e regras fiscais para o político‑orçamentário). Se o estudo não operacionalizar a sobreposição, registre "não mensurável" e especifique a lacuna.
+===POR
+O estudo deve aplicar um **framework quantitativo** para mensurar os quatro ciclos macro‑econômicos (negócios, crédito, commodities e político‑orçamentário) e a sua sobreposição temporal. 
+1. **Filtragem e datação** – use filtros de ciclo padrão (Baxter‑King ou Christiano‑Fitzgerald) para identificar picos e vales de cada série. Registre a data de pico/vale, a amplitude e a duração. 
+2. **Indicadores operacionais** –  
+   - *Ciclo de crédito*: hiato crédito‑/PIB = (crédito real / PIB) − tendência de longo prazo (HP‑filter 100 trimestres).   
+   - *Ciclo de negócios*: pico‑vale obtido pelo algoritmo Harding‑Pagan sobre o PIB real sazonalizado.   
+   - *Ciclo de commodities*: termos de troca (índice exportação / importação) e variação do índice de preços de commodities (separando energia e não‑energia).   
+   - *Ciclo político‑orçamentário*: ano eleitoral, índice de rigidez fiscal (ratio de despesa cíclica / PIB) e existência de tetos de gasto. 
+3. **Métricas de sobreposição e defasagem** – calcule a diferença de tempo (em meses) entre o pico do ciclo de crédito e o vale do ciclo de negócios; registre também a correlação cruzada (lag 0‑24 meses) entre hiato crédito/PIB e índice de atividade (PMI, produção industrial). 
+4. **Regra de decisão** – classifique a interação como *necessária* (defasagem ≤ 12 meses) ou *suficiente* (defasagem > 12 meses) para a ocorrência de crise, conforme evidência empírica. 
+5. **Registro obrigatório** – para cada estudo, indique a fase (expansão ou contração) do ciclo de crédito e do ciclo de negócios no momento do sinal, bem como a métrica de defasagem calculada. Se o estudo não mensurar essas variáveis, registre “não mensurável” e descreva a lacuna metodológica.  
+>>>FIM
+
+<<<SUBSTITUIR
+c) Colapso (Crise Sistêmica): grande recessão acompanhada de ao menos uma crise financeira sistêmica (cambial, bancária, de dívida ou parada súbita), ou queda acumulada do PIB acima de 7% a 10%. Diferencie com precisão recessão cíclica de crise sistêmica estrutural.
+===POR
+c) **Colapso (Crise Sistêmica)** – defina três limiares numéricos claros, todos a serem testados:  
+   - *Queda acumulada do PIB*: ≥ 7 % (ponto de corte primário) e ≥ 10 % (ponto de corte secundário) a partir do pico.  
+   - *Duração da recessão*: ≥ 12 trimestres consecutivos de PIB negativo.  
+   - *Presença de crise financeira*: ocorrência simultânea de **pelo menos um** dos seguintes indicadores: (i) EMBI spread > 200 bps por ≥ 6 meses, (ii) desvalorização cambial > 3 σ da média histórica, (iii) índice de inadimplência bancária > 5 % por ≥ 4 meses.  
+**Exemplo numérico** – Na crise argentina 2001‑02, o PIB real caiu 11,5 % em 24 meses, o EMBI spread ultrapassou 300 bps por 8 meses e a taxa de inadimplência bancária chegou a 6,2 %; esses valores atendem simultaneamente os três limiares acima.  
+**Critério de datação para o Brasil** – use a data oficial do início da recessão publicada pelo IBGE (mes/trim) e, quando houver divergência entre fontes (IBGE × Banco Central), adote a data mais conservadora (início mais precoce). Registre a data de início, o trimestre de pico e o trimestre de vale, bem como a fonte (IBGE, CODACE ou algoritmo Harding‑Pagan).  
+>>>FIM
+
+<<<INSERIR_DEPOIS
+Horizonte = distância temporal entre a disponibilidade do indicador (data de referência + defasagem de publicação oficial) e o mês/trimestre de início datado do evento.
+===TEXTO
+**Detalhamento da defasagem de publicação** – para cada indicador, indique explicitamente (i) a frequência de divulgação (mensal, trimestral, anual); (ii) o “lag de publicação” típico (ex.: dados de PIB real disponíveis com atraso de 2 trimestres, índices de confiança do consumidor com atraso de 1 mês); (iii) a data de “vintage” utilizada (versão de dados disponível na data da previsão). O horizonte 24‑48 meses deve ser calculado a partir da **data de referência** (última data de publicação considerada) subtraindo a defasagem de publicação e comparando com a data de início do evento. Caso o estudo não informe a defasagem de publicação, registre “defasagem não informada” e classifique o horizonte como HX.  
+>>>FIM
+
+<<<SUBSTITUIR
+Meta: pelo menos 200 estudos ÚNICOS e relevantes. Cotas são MÍNIMOS ORIENTATIVOS; se um bloco tiver pouca evidência de qualidade, registre a lacuna em vez de completar com itens fracos.
+===POR
+Meta: **meta orientativa de 150‑180 estudos ÚNICOS** de qualidade, priorizando evidência robusta para o horizonte 24‑48 meses. As cotas mínimas por bloco permanecem, mas **não se deve forçar o preenchimento** quando a literatura disponível é insuficiente; nesses casos registre “lacuna de evidência” no relatório. Caso o total de estudos únicos não alcance 150, indique explicitamente a razão (ex.: escassez de estudos com horizonte 24‑48 meses em economias emergentes) em vez de incluir itens marginalmente relevantes.  
+>>>FIM
+
+<<<INSERIR_DEPOIS
+Bases e fontes: Google Scholar, Semantic Scholar, OpenAlex, Crossref, RePEc/IDEAS, NBER, SSRN, SciELO, Redalyc, repositórios de teses; documentos de trabalho e relatórios de FMI, Banco Mundial, BIS, OCDE, Banco Central do Brasil, IPEA, FGV, CEPAL e bancos centrais latino‑americanos.
+===TEXTO
+**Período de cobertura e critérios de relevância** – limitar a busca a publicações entre **1990‑2024** (inclusive trabalhos de 2025 que já estejam disponíveis em repositórios). Para cada string de busca, exigir **mínimo de 30 hits** em bases principais (Google Scholar, Semantic Scholar, OpenAlex) antes de iniciar a triagem; se o número de hits for inferior, ampliar a string com sinônimos ou reduzir o escopo temporal, mas sempre registrar o número final de resultados.  
+**Critério de parada** – interromper a revisão de resultados após a terceira página de resultados relevantes ou quando a taxa de novos estudos relevantes cair abaixo de 5 % por página adicional.  
+>>>FIM
+
+<<<SUBSTITUIR
+Cubra: sinais (limiares, razão ruído‑sinal, EWS não paramétrico), probit/logit (painel, multinomial, efeitos fixos), análise de sobrevivência e duração (hazard rates, Cox), Markov‑switching, VAR estrutural e fatores dinâmicos (DFM), growth‑at‑risk (GaR) e regressões quantílicas, aprendizado de máquina (Random Forest, Gradient Boosting, XGBoost, Redes Neurais).
+===POR
+Cubra: sinais (limiares, razão ruído‑sinal, EWS não paramétrico), probit/logit (painel, multinomial, efeitos fixos), análise de sobrevivência e duração (hazard rates, Cox), Markov‑switching, VAR estrutural e fatores dinâmicos (DFM), growth‑at‑risk (GaR) e regressões quantílicas, **aprendizado de máquina (Random Forest, Gradient Boosting, XGBoost, Redes Neurais)**.  
+**Testes de quebras estruturais** – exija que todo modelo que inclua variáveis macro‑financeiras reporte ao menos um teste de mudança de regime (ex.: teste de Chow, Quandt‑Andrews ou Bai‑Perron) para identificar alterações no regime cambial ou monetário. O estudo deve indicar a data da quebra, o método usado e a significância estatística.  
+>>>FIM
+
+<<<INSERIR_DEPOIS
+Métricas Reportadas: Registre AUROC, AUPRC, Precisão, Revocação (Recall), Taxa de Falsos Alarmes (False Positive Rate), Alarmes Perdidos (Type II Error), Razão Ruído‑Signal (Noise‑to‑Signal Ratio), Brier Score ou Valor de Utilidade do Formulador de Política.
+===TEXTO
+**Custo dos falsos alarmes** – além das métricas acima, exija que o estudo apresente uma estimativa do custo econômico dos falsos positivos (ex.: custo de políticas preventivas acionadas sem crise, medido em pontos percentuais do PIB ou em termos de gastos fiscais). Quando o estudo não fornecer essa estimativa, registre “custo de falsos alarmes não reportado”.  
+>>>FIM
+
+<<<SUBSTITUIR
+B1 Externo: juros e taxas longas de economias desenvolvidas, índice do dólar, aversão a risco (VIX, prêmios de risco), fluxos de capital, conta corrente, balança de pagamentos detalhada (transferências de renda, serviços, erros e omissões), dívida externa de curto prazo sobre reservas, reservas em meses de importação e qualidade/liquidez das reservas internacionais, posição de investimento internacional, EMBI e CDS soberano. Para cada indicador, registre o mecanismo que o liga a uma defasagem de 24 a 48 meses (ex.: aperto de liquidez global, real apreciado e deterioração de conta corrente acumulando‑se antes da crise).
+===POR
+B1 Externo:  
+- **Juros e taxas longas** de economias desenvolvidas (US 10y, Euro 10y).  
+- **Índice do dólar** (USDX) e **prêmios de risco** (VIX, EMBI spread).  
+- **Fluxos de capital** (entrada líquida de capital de curto prazo, FDI, portfolio) e **conta corrente** (saldo, componentes).  
+- **Dívida externa de curto prazo sobre reservas** – calcular **meses de reservas** = reservas / importações mensais; registrar também **dívida externa de curto prazo / PIB**.  
+- **Reservas em meses de importação** e **qualidade/liquidez** – proporção de reservas em moedas de reserva (USD, EUR, JPY) e participação de ativos de alta liquidez (gold, títulos do tesouro).  
+- **Posição de investimento internacional** (exposição líquida de ativos externos).  
+- **EMBI e CDS soberano** – spread em bps, evolução mensal.  
+- **Termos de troca** – índice exportação / importação, variação anual.  
+- **Preços de commodities** – índices separados (energia, metais, agrícolas) e volatilidade 30‑dias.  
+Para cada indicador, **descreva explicitamente o mecanismo de transmissão** que liga o sinal ao horizonte 24‑48 meses, por exemplo: (i) aumento do EMBI spread > 200 bps → elevação do custo de rolagem da dívida → pressão sobre reservas → risco cambial; (ii) queda das reservas abaixo de 3 meses de importação combinada com saída de capital de curto prazo > 2 σ → desvalorização cambial acumulada; (iii) deterioração dos termos de troca > 1 σ → queda de receitas de exportação → déficit da conta corrente → vulnerabilidade externa.  
+>>>FIM

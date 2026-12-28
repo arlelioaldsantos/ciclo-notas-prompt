@@ -1,0 +1,34 @@
+
+
+<<<SUBSTITUIR
+Meta: pelo menos 200 estudos ÚNICOS e relevantes. Cotas são MÍNIMOS ORIENTATIVOS; se um bloco tiver pouca evidência de qualidade, registre a lacuna em vez de completar com itens fracos.
+===POR
+Meta orientativa de 150–180 estudos únicos, priorizando qualidade e horizonte 24–48m; se um bloco não atingir cota mínima por falta de evidência robusta, registrar lacuna em vez de completar com itens fracos. Definir datas de corte de publicação (ex.: 1990–2024) e período de cobertura dos dados (ex.: 1970–2023).
+>>>FIM
+
+<<<SUBSTITUIR
+Bases e fontes: Google Scholar, Semantic Scholar, OpenAlex, Crossref, RePEc/IDEAS, NBER, SSRN, SciELO, Redalyc, repositórios de teses; documentos de trabalho e relatórios de FMI, Banco Mundial, BIS, OCDE, Banco Central do Brasil, IPEA, FGV, CEPAL e bancos centrais latino-americanos.
+===POR
+Bases e fontes: Google Scholar, Semantic Scholar, OpenAlex, Crossref, RePEc/IDEAS, NBER, SSRN, SciELO, Redalyc, repositórios de teses; documentos de trabalho e relatórios de FMI, Banco Mundial, BIS, OCDE, Banco Central do Brasil, IPEA, FGV, CEPAL e bancos centrais latino-americanos. Definir datas de corte de publicação (ex.: 1990–2024) e período de cobertura dos dados (ex.: 1970–2023). Para cada string, registrar número mínimo de hits por base (ex.: ≥50 hits no Google Scholar) e critério de parada (ex.: esgotamento de hits relevantes após 3 páginas). Operacionalizar duplicados: considerar estudo único se DOI normalizado coincidir; sem DOI, título normalizado + primeiro autor + ano. Para versões múltiplas (working paper/publicado), manter a publicada e anotar a outra na coluna 'observacoes'. Gestão de bola de neve: limitar a 2 níveis de profundidade e registrar critério de inclusão (ex.: citações ≥10 ou relevância temática explícita).
+>>>FIM
+
+<<<SUBSTITUIR
+b) Grande recessão: queda acumulada do PIB real do pico ao vale de pelo menos 3% a 4% (testar 3%, 4% e 5%), queda relevante do PIB per capita, ou duração de pelo menos 6 a 8 trimestres. Inclui grandes recessões sem crise financeira aguda (recessão cíclica profunda).
+===POR
+b) Grande recessão: queda acumulada do PIB real do pico ao vale de pelo menos 3% a 4% (testar 3%, 4% e 5%), queda relevante do PIB per capita, ou duração de pelo menos 6 a 8 trimestres. Exemplos numéricos concretos: Brasil 2015 (-3,5% acumulado), Argentina 2002 (-10,9%), Rússia 1998 (-5,3%). Inclui grandes recessões sem crise financeira aguda (recessão cíclica profunda).
+>>>FIM
+
+<<<SUBSTITUIR
+INTEGRAÇÃO DE CICLOS ECONÔMICOS E FINANCEIROS: O estudo deve especificar como diferentes ciclos (ciclo de negócios, ciclo de crédito financeiro, ciclo de commodities e ciclo político-orçamentário) se sobrepõem e interagem. Registre se a crise resulta do desacoplamento entre o ciclo de crédito (mais longo, 8 a 15 anos) e o ciclo de negócios (mais curto, 3 a 5 anos), gerando desaceleração severa quando a fase de desalavancagem coincide com o vale do ciclo de negócios. Exija, quando o estudo permitir, métricas operacionais de datação de cada ciclo (ex.: hiato crédito/PIB para o ciclo de crédito; pico-vale para o ciclo de negócios; termos de troca para o ciclo de commodities; ano eleitoral e regras fiscais para o político-orçamentário). Se o estudo não operacionalizar a sobreposição, registre "não mensurável" e especifique a lacuna.
+===POR
+INTEGRAÇÃO DE CICLOS ECONÔMICOS E FINANCEIROS: O estudo deve especificar como diferentes ciclos (ciclo de negócios, ciclo de crédito financeiro, ciclo de commodities e ciclo político-orçamentário) se sobrepõem e interagem. Registre se a crise resulta do desacoplamento entre o ciclo de crédito (mais longo, 8 a 15 anos) e o ciclo de negócios (mais curto, 3 a 5 anos), gerando desaceleração severa quando a fase de desalavancagem coincide com o vale do ciclo de negócios. Exija, quando o estudo permitir, métricas operacionais de datação de cada ciclo (ex.: hiato crédito/PIB para o ciclo de crédito; pico-vale para o ciclo de negócios; termos de troca para o ciclo de commodities; ano eleitoral e regras fiscais para o político-orçamentário). Se o estudo não operacionalizar a sobreposição, registre "não mensurável" e especifique a lacuna. Definir cálculo padrão: hiato = (crédito-real/PIB) − tendência de longo prazo (filtro Baxter-King ou Christiano-Fitzgerald); pico-vale = algoritmo Harding-Pagan. Exigir registro da fase (expansão/contração) do ciclo de crédito e do ciclo de negócios no momento do sinal, com métrica operacional de defasagem entre fases (ex.: lag de 0‑24 meses entre pico de crédito e vale de negócios).
+>>>FIM
+
+<<<SUBSTITUIR
+Estabilidade Cross-Country e Quebras Estruturais: Registre se o modelo foi testado em mudanças de regime cambial/monetário e se os parâmetros se mantêm estáveis entre economias emergentes comparáveis.
+===POR
+Estabilidade Cross-Country e Quebras Estruturais: Registre se o modelo foi testado em mudanças de regime cambial/monetário usando testes formais de quebra estrutural (ex.: Chow, Quandt-Andrews). Discuta a aplicação de métodos de aprendizado de máquina (Random Forest, XGBoost, Redes Neurais) na previsão de recessões e crises financeiras, comparando performance com modelos lineares. Se os parâmetros se mantêm estáveis entre economias emergentes comparáveis, registre o teste de estabilidade.
+>>>FIM
+
+<<<SUBSTITUIR
+B1 Externo: juros e taxas longas de economias desenvolvidas, índice do dólar, aversão a risco (VIX, prêmios de risco), fluxos de capital, conta corrente, balança de pagamentos detalhada (transferências de renda, serviços, erros e omissões), dívida externa de curto prazo sobre reservas, reservas em meses de importação e qualidade/liquidez das reservas internacionais, posição de investimento internacional, EMBI e CDS soberano. Para cada indicador, registre o mecanismo que o liga a uma defasagem de 24 a 48 meses (ex.: aperto de liquidez global, real apreciado e deterioração de conta corrente acumulando-se antes da crise).

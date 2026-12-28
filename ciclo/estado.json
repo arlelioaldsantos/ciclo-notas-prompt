@@ -97,7 +97,8 @@
   "ciclo 81: S7 por nvidia:nvidia/nemotron-3.5-super-vl-120b-a12b",
   "ciclo 82: MATRIZ por cohere:command-a-03-2025",
   "ciclo 83: S1 por regolo:glm5.3",
-  "ciclo 84: S2 por zai:glm-4.7-flash"
+  "ciclo 84: S2 por zai:glm-4.7-flash",
+  "ciclo 85: S3 por regolo:qwen3.5-122b"
  ],
  "historico": [
   {
@@ -3968,10 +3969,26 @@
    "fatias_coleta": 1,
    "resultado": "vigente mantida apos votos acumulados (30 pares, ganho -0.053, limiar 0.17; alvo de pares atingido)",
    "fim": "28/12 03:05"
+  },
+  {
+   "ciclo": 85,
+   "inicio": "28/12 03:15",
+   "vigente_antes": "v082_MATRIZ",
+   "dir": "ciclo/ciclo_085",
+   "gerador": "regolo:qwen3.5-122b",
+   "estrategia": "S3",
+   "problemas": [
+    "regolo:deepseek-v4.1-flash: sem prompt na resposta",
+    "regolo:gpt-oss-120b: numeros novos (possivelmente inventados): 11,5, 150, 180, 300, 6,2",
+    "regolo:qwen3.5-122b: numeros novos (possivelmente inventados): 10,9, 150, 180, 3,5, 5,3, 50"
+   ],
+   "resultado": "candidata rejeitada na validação",
+   "candidata": "rejeitada",
+   "fim": "28/12 03:43"
   }
  ],
- "ger_idx": 6,
- "est_idx": 2,
+ "ger_idx": 24,
+ "est_idx": 3,
  "falhas_estrategia": {},
  "ger_falhas": {
   "groq:openai/gpt-oss-120b": "contexto pequeno: HTTP 413: {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-120b` in organization `[org]` service tier `on_demand` on tokens per minute",
@@ -3991,7 +4008,7 @@
   "vaaya:openai/gpt-oss-120b:free": "watchdog 240s exceeded",
   "inferaft:deepseek-v4.1-flash": "cota diaria esgotada: HTTP 429: {\"error\":{\"message\":\"Free tier is busy. Try again shortly.\",\"type\":\"rate_limit_error\",\"code\":\"free_daily_busy\"},\"request_id\":\"9abf4ca4-0a91-",
   "regolo:qwen3.8-27b": "watchdog 240s exceeded",
-  "tokenharbor:deepseek-v4-flash:free": "watchdog 240s exceeded",
+  "tokenharbor:deepseek-v4-flash:free": "HTTP 429: {\"error\":{\"message\":\"You've used this period's free allowance. Your next rolling 7-day period starts on 29 Dec 2026 at 14:32 UTC. Use the paid model 'deepseek-v4-flash' to keep going, or sub",
   "requesty:google/gemma-4-31b-it": "HTTP 429: {\"error\":{\"origin\":\"provider\",\"message\":\"The provider is rate-limiting requests for this model. All fallbacks were exhausted, retry shortly or add more providers/models to your routing polic",
   "sealion:aisingapore/Nemotron-SEA-LION-v4.8-120B-A12B": "watchdog 240s exceeded"
  },
@@ -4005,8 +4022,8 @@
  "inicio": "24/12 00:36",
  "github": {
   "job_aberto": "52184574582-1-1798422476",
-  "minutos_job_parcial": 293,
-  "minutos_usados": 2633,
+  "minutos_job_parcial": 298,
+  "minutos_usados": 2638,
   "teto_minutos": 1000000.0,
   "minutos_fechados": 2340,
   "jobs": [
@@ -4225,12 +4242,5 @@
  "matriz_tentada": [
   "v022_S5"
  ],
- "matriz_idx": 3,
- "em_curso": {
-  "ciclo": 85,
-  "dir": "ciclo/ciclo_085",
-  "fase": "gerando",
-  "vigente_antes": "v082_MATRIZ",
-  "inicio": "28/12 03:15"
- }
+ "matriz_idx": 3
 }

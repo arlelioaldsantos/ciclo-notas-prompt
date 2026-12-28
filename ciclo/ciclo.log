@@ -849,3 +849,18 @@ RuntimeError: dictionary changed size during iteration
 28/12 03:37:41 consolidacao da revisao por trechos por zai:glm-4.7-flash falhou: HTTP 429: {"error":{"code":"1305","message":"The service may be temporarily overloaded, please try again later"}}
 28/12 03:38:00 revisao por trechos: 51 modelos participantes (1 de memoria curta); consolidado por regolo:gpt-oss-120b
 28/12 03:38:00 gerando candidata cirurgica com regolo:deepseek-v4.1-flash, estrategia S3
+28/12 03:39:32 candidata de regolo:deepseek-v4.1-flash: sem conteudo aproveitavel
+28/12 03:39:32 candidata de regolo:deepseek-v4.1-flash rejeitada na validacao: ['sem prompt na resposta']
+28/12 03:39:32 gerador gemini:gemini-3-flash-preview pulado (reservado a rodada de fundo ou provedor sem cota)
+28/12 03:39:32 gerador orcarouter:z-ai/glm-5.3-flash-free pulado (reservado a rodada de fundo ou provedor sem cota)
+28/12 03:39:32 gerador vaaya:openai/gpt-oss-120b:free pulado (reservado a rodada de fundo ou provedor sem cota)
+28/12 03:39:32 gerando candidata cirurgica com regolo:gpt-oss-120b, estrategia S3
+28/12 03:39:52 candidata de regolo:gpt-oss-120b: edicoes: 3 de 8 blocos aplicados; blocos nao localizados: 5
+28/12 03:39:52 candidata de regolo:gpt-oss-120b rejeitada na validacao: ['numeros novos (possivelmente inventados): 11,5, 150, 180, 300, 6,2']
+28/12 03:39:52 gerando candidata cirurgica com tokenharbor:deepseek-v4-flash:free, estrategia S3
+28/12 03:41:53 gerador tokenharbor:deepseek-v4-flash:free falhou: HTTP 429: {"error":{"message":"You've used this period's free allowance. Your next rolling 7-day period starts on 29 Dec 2026 at 14:32 UTC. Use the paid model 'deepseek-v4-flash' to keep going, or sub
+28/12 03:41:53 gerando candidata cirurgica com regolo:qwen3.5-122b, estrategia S3
+28/12 03:43:16 candidata de regolo:qwen3.5-122b: edicoes: 5 de 5 blocos aplicados
+28/12 03:43:16 candidata de regolo:qwen3.5-122b rejeitada na validacao: ['numeros novos (possivelmente inventados): 10,9, 150, 180, 3,5, 5,3, 50']
+28/12 03:43:16 ciclo 85: candidata rejeitada
+28/12 03:43:16 rodada de fundo v082_MATRIZ: 52 avaliadores pendentes disponiveis
