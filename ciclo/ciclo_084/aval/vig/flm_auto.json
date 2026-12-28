@@ -1,0 +1,54 @@
+{
+ "label": "flm:auto",
+ "tentativas": [
+  {
+   "t": "28/12 02:21:10",
+   "texto": "{\"A1\": {\"nota\": 9.5, \"defeito\": \"Definições de eventos (colapso, crise cambial, etc.) são extremamente detalhadas e hierarquizadas, mas dependem de escolhas de limiares que ainda não foram testadas empiricamente no prompt. A integração de ciclos é bem estruturada, mas a operacionalização prática dos múltiplos de desvio-padrão como regra fixa ainda carece de validação em estudos reais.\"}, \"A2\": {\"nota\": 8.5, \"defeito\": \"A seção de integração de ciclos é robusta ao mencionar o desacoplamento entre ciclo de crédito e ciclo de negócios, mas a lista de episódios comparáveis, embora extensa, não garante que todos atendam aos critérios de comparabilidade exigidos (moeda local, abertura de conta de capital etc.) de forma sistemática.\"}, \"A3\": {\"nota\": 8.0, \"defeito\": \"Blocos B3 e B4 estão bem definidos com indicadores operacionais (juro básico, inclinação da curva, crescimento de crédito), mas a interação entre política monetária e composição da dívida pública (post-fixada vs prefixada) é mencionada mas não operacionalizada com métricas específicas de transmissão para o horizonte 24-48m.\"}, \"A4\": {\"nota\": 7.5, \"defeito\": \"Bloco B2 (Fiscal e dívida) tem boas variáveis (déficit, dívida/PID, r-g), mas a distinção entre estresse doméstico de rolagem e crise de dívida externa para dívida em moeda local está descrita teoricamente; faltam regras operacionais claras de limiares para sinais de alerta em 24-48m.\"}, \"A5\": {\"nota\": 8.5, \"defeito\": \"Blocos B1 e B8 cobrem bem externo, commodities e termos de troca, com mecanismos de transmissão detalhados (juros globais, EMBI, CDS). A cobertura de qualidade/liquidez das reservas e posição de investimento internacional poderia ter mais especificidade operacional para o horizonte brasileiro.\"}, \"A6\": {\"nota\": 7.0, \"defeito\": \"Bloco B6/B7 tem definições rigorosas de empresas zumbis e vulnerabilidade familiar, mas a regra de exclusão flexível e os fallbacks para dados de EBITDA/despesas financeiras são complexos e podem gerar inconsistências na classificação de estudos que usam proxies diferentes.\"}, \"A7\": {\"nota\": 6.5, \"defeito\": \"B10 está extremamente detalhado em índices e protocolos, mas a exigência de métricas operacionais cross-country para cada indicador (EPU, IBC, regras fiscais) cria uma carga burocrática alta; muitos estudos reais podem não ter todos esses dados disponíveis, limitando a aplicabilidade prática.\"}, \"A8\": {\"nota\": 9.0, \"defeito\": \"Seção de métodos e validação é exemplar, cobrindo OOS, dados de tempo real, overfitting e métricas. O único ponto fraco é a regra de amostra mínima (menos de 10 eventos positivos), que, se aplicada rigorosamente, excluiria grande parte da literatura histórica sobre crises.\"}, \"A9\": {\"nota\": 8.0, \"defeito\": \"Estratégia de busca em três línguas e protocolo de strings são completos, mas a meta de 200+ estudos únicos, somada às cotas por bloco, pode ser inalcançável sem acesso a bases pagas ou scraping sistemático; o prompt assume disponibilidade total de dados que pode não existir para todos os blocos.\"}, \"A10\": {\"nota\": 7.0, \"defeito\": \"Regras de honestidade e integridade são claras, mas a execução em lotes planejados e a verificação bibliográfica exigida para cada linha podem reduzir a velocidade de coleta, criando um gargalo entre a ambição da meta (200 estudos) e a realidade de verificação DOI/URL para cada um.\"}}PARA_10_FALTA | A7 | O texto não especifica como os estudos devem operacionalizar a interação quantitativa entre as variáveis políticas (ex.: polarização × independência do BC) quando os dados de polarização ou turnover do BC não estão disponíveis em série histórica contínua para todos os países comparáveis, ficando \"não mensurável\" como padrão sem um protocolo de fallback robusto que permita comparabilidade entre economias emergentes com diferentes qualidades de dados institucionais.",
+   "status": "recebida"
+  }
+ ],
+ "valido": true,
+ "concluido": true,
+ "notas": {
+  "A1": {
+   "nota": 9.5,
+   "defeito": "Definições de eventos (colapso, crise cambial, etc.) são extremamente detalhadas e hierarquizadas, mas dependem de escolhas de limiares que ainda não foram testadas empiricamente no prompt. A integração de ciclos é bem estruturada, mas a operacionalização prática dos múltiplos de desvio-padrão como regra fixa ainda carece de validação em estudos reais."
+  },
+  "A2": {
+   "nota": 8.5,
+   "defeito": "A seção de integração de ciclos é robusta ao mencionar o desacoplamento entre ciclo de crédito e ciclo de negócios, mas a lista de episódios comparáveis, embora extensa, não garante que todos atendam aos critérios de comparabilidade exigidos (moeda local, abertura de conta de capital etc.) de forma sistemática."
+  },
+  "A3": {
+   "nota": 8.0,
+   "defeito": "Blocos B3 e B4 estão bem definidos com indicadores operacionais (juro básico, inclinação da curva, crescimento de crédito), mas a interação entre política monetária e composição da dívida pública (post-fixada vs prefixada) é mencionada mas não operacionalizada com métricas específicas de transmissão para o horizonte 24-48m."
+  },
+  "A4": {
+   "nota": 7.5,
+   "defeito": "Bloco B2 (Fiscal e dívida) tem boas variáveis (déficit, dívida/PID, r-g), mas a distinção entre estresse doméstico de rolagem e crise de dívida externa para dívida em moeda local está descrita teoricamente; faltam regras operacionais claras de limiares para sinais de alerta em 24-48m."
+  },
+  "A5": {
+   "nota": 8.5,
+   "defeito": "Blocos B1 e B8 cobrem bem externo, commodities e termos de troca, com mecanismos de transmissão detalhados (juros globais, EMBI, CDS). A cobertura de qualidade/liquidez das reservas e posição de investimento internacional poderia ter mais especificidade operacional para o horizonte brasileiro."
+  },
+  "A6": {
+   "nota": 7.0,
+   "defeito": "Bloco B6/B7 tem definições rigorosas de empresas zumbis e vulnerabilidade familiar, mas a regra de exclusão flexível e os fallbacks para dados de EBITDA/despesas financeiras são complexos e podem gerar inconsistências na classificação de estudos que usam proxies diferentes."
+  },
+  "A7": {
+   "nota": 6.5,
+   "defeito": "B10 está extremamente detalhado em índices e protocolos, mas a exigência de métricas operacionais cross-country para cada indicador (EPU, IBC, regras fiscais) cria uma carga burocrática alta; muitos estudos reais podem não ter todos esses dados disponíveis, limitando a aplicabilidade prática."
+  },
+  "A8": {
+   "nota": 9.0,
+   "defeito": "Seção de métodos e validação é exemplar, cobrindo OOS, dados de tempo real, overfitting e métricas. O único ponto fraco é a regra de amostra mínima (menos de 10 eventos positivos), que, se aplicada rigorosamente, excluiria grande parte da literatura histórica sobre crises."
+  },
+  "A9": {
+   "nota": 8.0,
+   "defeito": "Estratégia de busca em três línguas e protocolo de strings são completos, mas a meta de 200+ estudos únicos, somada às cotas por bloco, pode ser inalcançável sem acesso a bases pagas ou scraping sistemático; o prompt assume disponibilidade total de dados que pode não existir para todos os blocos."
+  },
+  "A10": {
+   "nota": 7.0,
+   "defeito": "Regras de honestidade e integridade são claras, mas a execução em lotes planejados e a verificação bibliográfica exigida para cada linha podem reduzir a velocidade de coleta, criando um gargalo entre a ambição da meta (200 estudos) e a realidade de verificação DOI/URL para cada um."
+  }
+ }
+}
