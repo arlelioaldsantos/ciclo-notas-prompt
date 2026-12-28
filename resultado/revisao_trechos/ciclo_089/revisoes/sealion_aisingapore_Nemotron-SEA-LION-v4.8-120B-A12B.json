@@ -1,0 +1,37 @@
+{
+ "label": "sealion:aisingapore/Nemotron-SEA-LION-v4.8-120B-A12B",
+ "tipo": "longo",
+ "trecho": 4,
+ "n_trechos": 5,
+ "ok": true,
+ "defeitos": [
+  {
+   "area": "A1",
+   "problema": "O trecho não define operacionalmente o que constitui \"grande recessão\" ou \"colapso\" (ex.: queda de PIB, duração, profundidade) nem especifica se o horizonte 24-48 meses é relativo ao pico, início ou fundo da crise, gerando ambiguidade na seleção de estudos",
+   "falta": "Definir critérios quantitativos de evento (ex.: recessão técnica, queda cumulativa >X%, duração >Y trimestres) e esclarecer se o horizonte mede antecedência ao pico, início ou fundo da crise"
+  },
+  {
+   "area": "A2",
+   "problema": "A lista de termos de busca inclui \"ciclo de crédito\" e \"hiato crédito-PIB\" mas omite termos centrais de ciclos financeiros como \"financial cycle\", \"debt service ratio\", \"leverage cycle\" e \"debt overhang\", limitando a cobertura de indicadores de vulnerabilidade de balanço",
+   "falta": "Acrescentar termos de busca específicos para ciclos financeiros e vulnerabilidade de balanço (ex.: \"financial cycle\", \"debt service ratio\", \"leverage\", \"debt overhang\", \"balance sheet recession\")"
+  },
+  {
+   "area": "A3",
+   "problema": "Não há menção a indicadores de política monetária não convencional (ex.: balanço do BC, yield curve control, forward guidance) nem a indicadores de risco de crédito soberano (ex.: CDS spreads, EMBI, spreads de juros reais), críticos para economias emergentes",
+   "falta": "Incluir termos de busca para política monetária não convencional e spreads de risco soberano (ex.: \"balance sheet\", \"quantitative easing\", \"forward guidance\", \"CDS spreads\", \"EMBI\", \"real interest rate spreads\")"
+  },
+  {
+   "area": "A9",
+   "problema": "A estratégia de busca exige strings por combinação bloco/evento/horizonte/país mas não especifica como lidar com a combinação \"Brasil + 24-48 meses + emergentes comparáveis\" de forma sistemática, risco de sobreposição ou lacunas na cobertura",
+   "falta": "Definir matriz de busca explícita (ex.: matriz de blocos x países x horizontes) e exigir registro de strings por combinação única, com controle de sobreposição e lacunas"
+  },
+  {
+   "area": "A10",
+   "problema": "O protocolo exige registro de strings e filtros na coluna \"observacoes\" mas não define formato padronizado para esse registro (ex.: JSON, CSV, campos separados), dificultando auditoria e replicação",
+   "falta": "Estabelecer formato padronizado para registro de strings, filtros, contagem e base (ex.: campos separados: string_booleana, filtros, hits_totais, hits_triados, base_consultada)"
+  }
+ ],
+ "erro": null,
+ "resposta": "DEFEITO | A1 | O trecho não define operacionalmente o que constitui \"grande recessão\" ou \"colapso\" (ex.: queda de PIB, duração, profundidade) nem especifica se o horizonte 24-48 meses é relativo ao pico, início ou fundo da crise, gerando ambiguidade na seleção de estudos | Definir critérios quantitativos de evento (ex.: recessão técnica, queda cumulativa >X%, duração >Y trimestres) e esclarecer se o horizonte mede antecedência ao pico, início ou fundo da crise\nDEFEITO | A2 | A lista de termos de busca inclui \"ciclo de crédito\" e \"hiato crédito-PIB\" mas omite termos centrais de ciclos financeiros como \"financial cycle\", \"debt service ratio\", \"leverage cycle\" e \"debt overhang\", limitando a cobertura de indicadores de vulnerabilidade de balanço | Acrescentar termos de busca específicos para ciclos financeiros e vulnerabilidade de balanço (ex.: \"financial cycle\", \"debt service ratio\", \"leverage\", \"debt overhang\", \"balance sheet recession\")\nDEFEITO | A3 | Não há menção a indicadores de política monetária não convencional (ex.: balanço do BC, yield curve control, forward guidance) nem a indicadores de risco de crédito soberano (ex.: CDS spreads, EMBI, spreads de juros reais), críticos para economias emergentes | Incluir termos de busca para política monetária não convencional e spreads de risco soberano (ex.: \"balance sheet\", \"quantitative easing\", \"forward guidance\", \"CDS spreads\", \"EMBI\", \"real interest rate spreads\")\nDEFEITO | A9 | A estratégia de busca exige strings por combinação bloco/evento/horizonte/país mas não especifica como lidar com a combinação \"Brasil + 24-48 meses + emergentes comparáveis\" de forma sistemática, risco de sobreposição ou lacunas na cobertura | Definir matriz de busca explícita (ex.: matriz de blocos x países x horizontes) e exigir registro de strings por combinação única, com controle de sobreposição e lacunas\nDEFEITO | A10 | O protocolo exige registro de strings e filtros na coluna \"observacoes\" mas não define formato padronizado para esse registro (ex.: JSON, CSV, campos separados), dificultando auditoria e replicação | Estabelecer formato padronizado para registro de strings, filtros, contagem e base (ex.: campos separados: string_booleana, filtros, hits_totais, hits_triados, base_consultada)",
+ "quando": "28/12 08:07"
+}
