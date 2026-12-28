@@ -1,0 +1,57 @@
+{
+ "label": "nvidia:z-ai/glm-5.3-flash",
+ "tentativas": [
+  {
+   "t": "28/12 13:34:37",
+   "texto": "{\"A1\": {\"nota\": 9.5, \"defeito\": \"Não define como datar o início do evento quando eventos sobrepostos têm inícios distintos (ex.: crise cambial antes da recessão) nem o tratamento de crises longas com múltiplos picos e vales.\"}, \"A2\": {\"nota\": 8.5, \"defeito\": \"A seção 3 não tem bloco dedicado a indicadores antecedentes de atividade real (PMI, produção industrial, pesquisa de investimento, confiança empresarial, horas trabalhadas), apesar da cota B6 de previsão de recessão; a integração de ciclos é bem coberta, mas a extração de variáveis de atividade fica sem orientação.\"}, \"A3\": {\"nota\": 9.0, \"defeito\": \"B4 não exige explicitamente inadimplência bancária, capitalização e estrutura de funding/depósitos como antecedentes, ficando restrito a alavancagem, crédito e interconexão.\"}, \"A4\": {\"nota\": 9.3, \"defeito\": \"Não pede ativos líquidos do setor público nem composição do gasto (obrigatório vs. discricionário), relevantes para avaliar capacidade de rolagem da dívida em moeda local.\"}, \"A5\": {\"nota\": 9.0, \"defeito\": \"Não menciona derivativos cambiais e posições de não residentes (canal relevante no Brasil em 2008 e 2014-16) nem a decomposição dos fluxos de capital por tipo (IDE, portfólio, outro investimento).\"}, \"A6\": {\"nota\": 9.3, \"defeito\": \"Não exige distribuição por faixa de renda do endividamento e servimento das famílias nem séries de falências e recuperações judiciais como antecedentes.\"}, \"A7\": {\"nota\": 9.5, \"defeito\": \"Não inclui rotatividade de ministros da área econômica nem medidas objetivas de expansão discricionária do gasto em ano eleitoral.\"}, \"A8\": {\"nota\": 8.8, \"defeito\": \"Não exige tratamento da dependência temporal de janelas sobrepostas (erros padrão clusterizados ou bootstrap em blocos) nem avaliação de calibração das probabilidades previstas, armadilhas clássicas de EWS.\"}, \"A9\": {\"nota\": 9.0, \"defeito\": \"Inconsistência de rótulos B6/B7 entre as cotas da seção 7 e os blocos da seção 3, e ausência de critério operacional de triagem para quando as buscas retornam excesso de resultados.\"}, \"A10\": {\"nota\": 9.3, \"defeito\": \"Não exige registro de data de acesso ou arquivamento das URLs (risco de link rot) e a matriz de conformidade final é redundante em relação ao corpo do prompt.\"}}\nPARA_10_FALTA | A2 | Acrescentar na seção 3 um bloco dedicado a indicadores antecedentes de atividade real (PMI, produção industrial, pesquisa de investimento, confiança empresarial, horas trabalhadas, consumo de duráveis) com fonte pública, frequência, transformação, sinal esperado e horizonte, alinhando os rótulos dos blocos aos das cotas B6/B7 da seção 7.",
+   "status": "recebida"
+  }
+ ],
+ "valido": true,
+ "notas": {
+  "A1": {
+   "nota": 9.5,
+   "defeito": "Não define como datar o início do evento quando eventos sobrepostos têm inícios distintos (ex.: crise cambial antes da recessão) nem o tratamento de crises longas com múltiplos picos e vales."
+  },
+  "A2": {
+   "nota": 8.5,
+   "defeito": "A seção 3 não tem bloco dedicado a indicadores antecedentes de atividade real (PMI, produção industrial, pesquisa de investimento, confiança empresarial, horas trabalhadas), apesar da cota B6 de previsão de recessão; a integração de ciclos é bem coberta, mas a extração de variáveis de atividade fica sem orientação."
+  },
+  "A3": {
+   "nota": 9.0,
+   "defeito": "B4 não exige explicitamente inadimplência bancária, capitalização e estrutura de funding/depósitos como antecedentes, ficando restrito a alavancagem, crédito e interconexão."
+  },
+  "A4": {
+   "nota": 9.3,
+   "defeito": "Não pede ativos líquidos do setor público nem composição do gasto (obrigatório vs. discricionário), relevantes para avaliar capacidade de rolagem da dívida em moeda local."
+  },
+  "A5": {
+   "nota": 9.0,
+   "defeito": "Não menciona derivativos cambiais e posições de não residentes (canal relevante no Brasil em 2008 e 2014-16) nem a decomposição dos fluxos de capital por tipo (IDE, portfólio, outro investimento)."
+  },
+  "A6": {
+   "nota": 9.3,
+   "defeito": "Não exige distribuição por faixa de renda do endividamento e servimento das famílias nem séries de falências e recuperações judiciais como antecedentes."
+  },
+  "A7": {
+   "nota": 9.5,
+   "defeito": "Não inclui rotatividade de ministros da área econômica nem medidas objetivas de expansão discricionária do gasto em ano eleitoral."
+  },
+  "A8": {
+   "nota": 8.8,
+   "defeito": "Não exige tratamento da dependência temporal de janelas sobrepostas (erros padrão clusterizados ou bootstrap em blocos) nem avaliação de calibração das probabilidades previstas, armadilhas clássicas de EWS."
+  },
+  "A9": {
+   "nota": 9.0,
+   "defeito": "Inconsistência de rótulos B6/B7 entre as cotas da seção 7 e os blocos da seção 3, e ausência de critério operacional de triagem para quando as buscas retornam excesso de resultados."
+  },
+  "A10": {
+   "nota": 9.3,
+   "defeito": "Não exige registro de data de acesso ou arquivamento das URLs (risco de link rot) e a matriz de conformidade final é redundante em relação ao corpo do prompt."
+  }
+ },
+ "fundo": {
+  "dia": "2026-12-28",
+  "rodadas": 1
+ }
+}

@@ -1,0 +1,57 @@
+{
+ "label": "nvidia:qwen/qwen4-35b-a3b",
+ "tentativas": [
+  {
+   "t": "28/12 13:31:10",
+   "texto": "{\"A1\": {\"nota\": 9.2, \"defeito\": \"Falta regra de 'janela de alarme' e 'período silencioso' (quantos meses antes do evento o sinal deve disparar e por quanto tempo não pode re-disparar) e não especifica se o horizonte é medido até o início ou até o vale do evento; os limiares de 3/4/5% de queda acumulada não são ancorados em benchmarks da literatura (NBER, rombos de recessão emergentes).\"}, \"A2\": {\"nota\": 8.4, \"defeito\": \"Não há bloco de indicadores de atividade real de alta frequência (produção industrial, vendas, PMIs, consumo de energia, importações de bens de capital), que são os antecedentes clássicos de 24-48m; faltam também as autoridade de datação dos demais países (NBER, CEPR/FMLCD) e a escolha explícita de filtro (HP unilateral, produção potencial) para hiato.\"}, \"A3\": {\"nota\": 8.0, \"defeito\": \"Faltam limiares operacionais consagrados de boom de crédito (crescimento real do crédito > 2 desvios-padrão, hiato de crédito do BIS) e fragilidade do sistema bancário (inadimplência, Z-score bancário, spread interbancário, CDS de bancos); não há variável de dominância fiscal-monetária nem de credibilidade da meta de inflação.\"}, \"A4\": {\"nota\": 8.2, \"defeito\": \"Não trata passivos implícitos (previdência, garantias a estatais), dívida subnacional/parafiscal e off-budget, nem limiares de análise de sustentabilidade da dívida (DSA) ou função de reação fiscal; r-g aparece sem fonte de cálculo nem tratamento de viés de mensuração.\"}, \"A5\": {\"nota\": 8.3, \"defeito\": \"Não nomeia medidas de desalinhamento cambial da literatura (EBA/Lux Gap, CGER, FMI ERM) nem inclui variáveis do ciclo financeiro global (dilema de Rey, spillovers de política monetária americana) nem decomposição da composição de fluxos (FDI vs. dívida de curto prazo vs. derivativos) e choque chinês de commodities.\"}, \"A6\": {\"nota\": 8.6, \"defeito\": \"Falta endividamento das famílias em moeda estrangeira, prazo médio e serviço da dívida corporativo (não só alavancagem/ICR), além de indicadores de realocação de trabalho (vagas, horas trabalhadas, rotatividade) e de crédito a PMEs; a definição de zumbi (ICR<1 por 3 anos) não considera a queda de juros no ciclo, o que inflama o indicador.\"}, \"A7\": {\"nota\": 8.4, \"defeito\": \"Não especifica estratégia de identificação para a causalidade reversa (variáveis instrumentais, estudos de evento, choques eleitorais exógenos) nem resolve o problema de frequência anual e cobertura parcial de WGI/ICRG; faltam medidas da lógica brasileira (coalizão presidencial, índice de apoio do Congresso, 'grampo').\"}, \"A8\": {\"nota\": 8.1, \"defeito\": \"Não exige a escolha de limiar por função de custo/perda assimétrica (Brier skill score vs. climatologia, custo relativo de alarme perdido vs. falso alarme), nem nomeia correções de múltiplos testes (White, Romano-Wolf, Harvey-Liu-Zhu), nem convenções de início da amostra pseudo-fora-da-amostra e comparação com benchmarks (curva de juros).\"}, \"A9\": {\"nota\": 8.5, \"defeito\": \"Não há fluxo PRISMA com contagens por base (identificados/triados/excluídos/incluídos), strings com sintaxe de campo para Scopus/WoS, nem busca manual em periódicos-seminais e autores-canônicos (Kaminsky-Reinhart-Vegh, Drehmann, Borio, Manasse-Roubini); as cotas de B6/B7 contradizem a nomenclatura da seção 3.\"}, \"A10\": {\"nota\": 7.6, \"defeito\": \"Inconsistências internas e lacunas operacionais: âncora em artigo de opinião datado no futuro (23/12/2026), rótulo B7 ambíguo, ausência de regras de contingência para falha de ferramenta/paywall/limite de tokens, de formato de saída do prerregistro e de critério de desempate quando um estudo serve a dois blocos.\"}}\n\nPARA_10_FALTA | A10 | Corrigir a âncora hipotética (substituir o artigo datado no futuro por referência neutra e sem data futura) e eliminar a contradição de rótulos B6/B7 entre a seção 3 e as cotas da seção 7.\nPARA_10_FALTA | A10 | Incluir regras de contingência explícitas: o que fazer quando a busca falhar, quando o texto completo estiver atrás de paywall, quando a ferramenta não guardar memória entre lotes e quando o limite de saída for atingido.\nPARA_10_FALTA | A10 | Definir formato exato e exemplo preenchido do PRERREGISTRO (data, bases, strings, elegibilidade, deduplicação) e do registro de desvios, para que seja auditável.\nPARA_10_FALTA | A10 | Especificar critério de desempate de bloco_principal quando um estudo se enquadra em dois blocos (regra de prioridade escrita) e como isso afeta as cotas e o total de 200 únicos.\nPARA_10_FALTA | A10 | Fixar limites práticos de execução (número máximo de lotes, estudos por lote, orçamento de chamadas de busca) e ordem de prioridade dos blocos se o tempo acabar.\nPARA_10_FALTA | A10 | Padronizar o formato de citação/identificação de cada estudo (autores-ano completo, DOI como chave primária, URL de acesso) e o idioma de preenchimento dos campos textuais.\nPARA_10_FALTA | A10 | Remover ou rebaixar a 'Matriz de conformidade' final (autobarreamento) e substituí-la por checklist verificável de conformidade preenchido pelo executor, com evidência por seção.\nPARA_10_FALTA | A10 | Explicitar como preencher grau_evidencia em casos-limite (24-48m mas só in-sample; fora da amostra mas só desenvolvidos; dados revisados) com exemplos resolvidos.",
+   "status": "recebida"
+  }
+ ],
+ "valido": true,
+ "notas": {
+  "A1": {
+   "nota": 9.2,
+   "defeito": "Falta regra de 'janela de alarme' e 'período silencioso' (quantos meses antes do evento o sinal deve disparar e por quanto tempo não pode re-disparar) e não especifica se o horizonte é medido até o início ou até o vale do evento; os limiares de 3/4/5% de queda acumulada não são ancorados em benchmarks da literatura (NBER, rombos de recessão emergentes)."
+  },
+  "A2": {
+   "nota": 8.4,
+   "defeito": "Não há bloco de indicadores de atividade real de alta frequência (produção industrial, vendas, PMIs, consumo de energia, importações de bens de capital), que são os antecedentes clássicos de 24-48m; faltam também as autoridade de datação dos demais países (NBER, CEPR/FMLCD) e a escolha explícita de filtro (HP unilateral, produção potencial) para hiato."
+  },
+  "A3": {
+   "nota": 8.0,
+   "defeito": "Faltam limiares operacionais consagrados de boom de crédito (crescimento real do crédito > 2 desvios-padrão, hiato de crédito do BIS) e fragilidade do sistema bancário (inadimplência, Z-score bancário, spread interbancário, CDS de bancos); não há variável de dominância fiscal-monetária nem de credibilidade da meta de inflação."
+  },
+  "A4": {
+   "nota": 8.2,
+   "defeito": "Não trata passivos implícitos (previdência, garantias a estatais), dívida subnacional/parafiscal e off-budget, nem limiares de análise de sustentabilidade da dívida (DSA) ou função de reação fiscal; r-g aparece sem fonte de cálculo nem tratamento de viés de mensuração."
+  },
+  "A5": {
+   "nota": 8.3,
+   "defeito": "Não nomeia medidas de desalinhamento cambial da literatura (EBA/Lux Gap, CGER, FMI ERM) nem inclui variáveis do ciclo financeiro global (dilema de Rey, spillovers de política monetária americana) nem decomposição da composição de fluxos (FDI vs. dívida de curto prazo vs. derivativos) e choque chinês de commodities."
+  },
+  "A6": {
+   "nota": 8.6,
+   "defeito": "Falta endividamento das famílias em moeda estrangeira, prazo médio e serviço da dívida corporativo (não só alavancagem/ICR), além de indicadores de realocação de trabalho (vagas, horas trabalhadas, rotatividade) e de crédito a PMEs; a definição de zumbi (ICR<1 por 3 anos) não considera a queda de juros no ciclo, o que inflama o indicador."
+  },
+  "A7": {
+   "nota": 8.4,
+   "defeito": "Não especifica estratégia de identificação para a causalidade reversa (variáveis instrumentais, estudos de evento, choques eleitorais exógenos) nem resolve o problema de frequência anual e cobertura parcial de WGI/ICRG; faltam medidas da lógica brasileira (coalizão presidencial, índice de apoio do Congresso, 'grampo')."
+  },
+  "A8": {
+   "nota": 8.1,
+   "defeito": "Não exige a escolha de limiar por função de custo/perda assimétrica (Brier skill score vs. climatologia, custo relativo de alarme perdido vs. falso alarme), nem nomeia correções de múltiplos testes (White, Romano-Wolf, Harvey-Liu-Zhu), nem convenções de início da amostra pseudo-fora-da-amostra e comparação com benchmarks (curva de juros)."
+  },
+  "A9": {
+   "nota": 8.5,
+   "defeito": "Não há fluxo PRISMA com contagens por base (identificados/triados/excluídos/incluídos), strings com sintaxe de campo para Scopus/WoS, nem busca manual em periódicos-seminais e autores-canônicos (Kaminsky-Reinhart-Vegh, Drehmann, Borio, Manasse-Roubini); as cotas de B6/B7 contradizem a nomenclatura da seção 3."
+  },
+  "A10": {
+   "nota": 7.6,
+   "defeito": "Inconsistências internas e lacunas operacionais: âncora em artigo de opinião datado no futuro (23/12/2026), rótulo B7 ambíguo, ausência de regras de contingência para falha de ferramenta/paywall/limite de tokens, de formato de saída do prerregistro e de critério de desempate quando um estudo serve a dois blocos."
+  }
+ },
+ "fundo": {
+  "dia": "2026-12-28",
+  "rodadas": 1
+ }
+}
