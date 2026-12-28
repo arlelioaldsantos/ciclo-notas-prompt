@@ -1,0 +1,54 @@
+{
+ "label": "inferway:qwen/qwen4-35b-a3b-uncensored",
+ "tentativas": [
+  {
+   "t": "28/12 09:44:38",
+   "texto": "{\"A1\": {\"nota\": 9.3, \"defeito\": \"Não define se o horizonte é contado até o pico ou até o vale do evento, nem como classificar estudos que reportam lead time médio/ótimo em vez de horizonte fixo testado.\"}, \"A2\": {\"nota\": 8.5, \"defeito\": \"Exige filtro HP para datar ciclos sem exigir filtro unilateral/tempo real (viés de ponto final) nem regra de datação de picos e vales para os países comparáveis (só cita CODACE e Harding-Pagan para o Brasil).\"}, \"A3\": {\"nota\": 8.0, \"defeito\": \"Os blocos B3/B4 omitem indicadores macroprudenciais (capital contíclico, LTV/LTI) e métricas de solvência bancária (CET1, NPL, provisões), além de não darem limiar operacional para 'boom de crédito'.\"}, \"A4\": {\"nota\": 8.4, \"defeito\": \"B2 não cobre dívida subnacional e de estatais/bancos públicos nem exige registro da metodologia de análise de sustentabilidade da dívida (DSA) e de seus limiares.\"}, \"A5\": {\"nota\": 8.2, \"defeito\": \"Não especifica método para medir desalinhamento cambial (BEER, PCIPS/ERP) nem canais de commodities específicos do Brasil (termos de troca por produto, volatilidade de preços, concentração setorial).\"}, \"A6\": {\"nota\": 8.6, \"defeito\": \"Faltam fontes brasileiras concretas para zumbis/insolvência (Serasa, CNAE, Inevest, SCR) e métricas de desajuste laboral (taxa de vagas, curva de Beveridge, realocação de emprego).\"}, \"A7\": {\"nota\": 8.8, \"defeito\": \"Não exige registro do horizonte testado por indicador de B10 e omite riscos institucionais típicos de emergentes (controle de preços administrados, expropriação, risco regulatório, frequência de greves).\"}, \"A8\": {\"nota\": 8.9, \"defeito\": \"Não exige registro da função de perda/assimetria de custos (crise perdida vs falso alarme), de benchmarks ingênuos nem de teste de significância de sinais (KLR/bootstrap de Harvey).\"}, \"A9\": {\"nota\": 8.3, \"defeito\": \"As cotas somam 207, mas cada estudo conta uma vez pelo bloco principal, sem regra para reconciliar déficit de cota; falta fluxo tipo PRISMA e registro de data de busca por string.\"}, \"A10\": {\"nota\": 9.0, \"defeito\": \"Não define como tratar textos com acesso pago (além de 'não lido') nem exige registro de data/ferramenta de busca por lote e formato de citação normalizado.\"}}\n\nPARA_10_FALTA | A1 | Adicionar regra explícita de que o horizonte é medido da data de disponibilidade do indicador até o trimestre de início (pico) do evento e instrução para converter lead time médio/ótimo em classe H0-H3.\nPARA_10_FALTA | A2 | Exigir datação de ciclos com filtro unilateral (HP de ponta única ou média móvel de Spencer) e regra algorítmica de picos e vales para cada país comparável, não só CODACE/Harding-Pagan brasileiro.\nPARA_10_FALTA | A3 | Incluir no prompt os indicadores macroprudenciais e de solvência bancária (capital contíclico, LTV/LTI, CET1, NPL, provisões) e um limiar operacional de boom de crédito (ex.: hiato crédito/PIB > 2-4 p.p.).\nPARA_10_FALTA | A4 | Acrescentar dívida subnacional e de estatais/bancos públicos, passivos previdenciários e a exigência de registrar a DSA (limiar de dívida estabilizante) em cada estudo incluído.\nPARA_10_FALTA | A5 | Especificar métodos de desalinhamento cambial (BEER, PCIPS/ERP) e indicadores de commodities específicos do Brasil (termos de troca por produto, volatilidade de preço, participação setorial nas exportações).\nPARA_10_FALTA | A6 | Nomear fontes brasileiras de balanços e insolvência (Serasa/INEP/CNAE, SCR, B3) e incluir métricas de desajuste laboral (taxa de vagas, curva de Beveridge, realocação de emprego).\nPARA_10_FALTA | A7 | Obrigar o campo \"horizonte_testado\" por indicador de B10 e adicionar riscos institucionais de emergentes (controle de preços, expropriação, risco regulatório, greves e manifestações).\nPARA_10_FALTA | A8 | Exigir registro da função de perda assimétrica e de benchmarks ingênuos, além do teste de significância de sinais (KLR/bootstrap de Harvey) e de calibração (Brier decomposto).\nPARA_10_FALTA | A9 | Definir regra de reconciliação quando as cotas por bloco principal não fecham (207 > 200) e exigir fluxo PRISMA com data de busca, hits e taxa de triagem por string.\nPARA_10_FALTA | A10 | Definir protocolo para textos com acesso restrito (quais campos podem ser preenchidos só com resumo) e exigir registro de data/ferramenta de busca e citação normalizada por linha.",
+   "status": "recebida"
+  }
+ ],
+ "valido": true,
+ "concluido": true,
+ "notas": {
+  "A1": {
+   "nota": 9.3,
+   "defeito": "Não define se o horizonte é contado até o pico ou até o vale do evento, nem como classificar estudos que reportam lead time médio/ótimo em vez de horizonte fixo testado."
+  },
+  "A2": {
+   "nota": 8.5,
+   "defeito": "Exige filtro HP para datar ciclos sem exigir filtro unilateral/tempo real (viés de ponto final) nem regra de datação de picos e vales para os países comparáveis (só cita CODACE e Harding-Pagan para o Brasil)."
+  },
+  "A3": {
+   "nota": 8.0,
+   "defeito": "Os blocos B3/B4 omitem indicadores macroprudenciais (capital contíclico, LTV/LTI) e métricas de solvência bancária (CET1, NPL, provisões), além de não darem limiar operacional para 'boom de crédito'."
+  },
+  "A4": {
+   "nota": 8.4,
+   "defeito": "B2 não cobre dívida subnacional e de estatais/bancos públicos nem exige registro da metodologia de análise de sustentabilidade da dívida (DSA) e de seus limiares."
+  },
+  "A5": {
+   "nota": 8.2,
+   "defeito": "Não especifica método para medir desalinhamento cambial (BEER, PCIPS/ERP) nem canais de commodities específicos do Brasil (termos de troca por produto, volatilidade de preços, concentração setorial)."
+  },
+  "A6": {
+   "nota": 8.6,
+   "defeito": "Faltam fontes brasileiras concretas para zumbis/insolvência (Serasa, CNAE, Inevest, SCR) e métricas de desajuste laboral (taxa de vagas, curva de Beveridge, realocação de emprego)."
+  },
+  "A7": {
+   "nota": 8.8,
+   "defeito": "Não exige registro do horizonte testado por indicador de B10 e omite riscos institucionais típicos de emergentes (controle de preços administrados, expropriação, risco regulatório, frequência de greves)."
+  },
+  "A8": {
+   "nota": 8.9,
+   "defeito": "Não exige registro da função de perda/assimetria de custos (crise perdida vs falso alarme), de benchmarks ingênuos nem de teste de significância de sinais (KLR/bootstrap de Harvey)."
+  },
+  "A9": {
+   "nota": 8.3,
+   "defeito": "As cotas somam 207, mas cada estudo conta uma vez pelo bloco principal, sem regra para reconciliar déficit de cota; falta fluxo tipo PRISMA e registro de data de busca por string."
+  },
+  "A10": {
+   "nota": 9.0,
+   "defeito": "Não define como tratar textos com acesso pago (além de 'não lido') nem exige registro de data/ferramenta de busca por lote e formato de citação normalizado."
+  }
+ }
+}
