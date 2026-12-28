@@ -1,0 +1,69 @@
+{
+ "label": "crowllm:glm-5.3-flash:free",
+ "tentativas": [
+  {
+   "t": "28/12 08:36:43",
+   "status": "erro",
+   "erro": "HTTP 429: {\"error\":{\"message\":\"The model is currently experiencing high demand or rate limits. Please try again in a few moments. (request id: 202612281135158859931398268d9d6upA1tsXk)\",\"type\":\"rate_li",
+   "classe": "limite de taxa (429)"
+  },
+  {
+   "t": "28/12 08:42:20",
+   "status": "erro",
+   "erro": "watchdog 240s exceeded",
+   "classe": "outro erro"
+  },
+  {
+   "t": "28/12 08:43:52",
+   "texto": "{\n  \"A1\": {\"nota\": 9.0, \"defeito\": \"Definições operacionais detalhadas e hierarquia de eventos, mas a datação de início do evento poderia exigir explicitamente a data de disponibilidade do dado (vintage) para o cálculo do horizonte, e não apenas a data de referência.\"},\n  \"A2\": {\"nota\": 8.5, \"defeito\": \"Boa integração de ciclos, mas falta especificar métricas de datação para o ciclo político-orçamentário além de ano eleitoral e regras fiscais, e não exige testes de robustez da sobreposição de ciclos.\"},\n  \"A3\": {\"nota\": 8.5, \"defeito\": \"Cobertura ampla de monetária, crédito e financeiro, mas não menciona explicitamente indicadores de estresse de funding bancário (ex.: dependência de funding externo de curto prazo) nem a interação entre política monetária e repasse cambial.\"},\n  \"A4\": {\"nota\": 8.5, \"defeito\": \"Bom detalhamento de dívida e estresse doméstico, mas não exige a separação entre dívida mobiliária e dívida bancária do setor público, nem a análise de passivos contingentes com métricas de probabilidade.\"},\n  \"A5\": {\"nota\": 8.0, \"defeito\": \"Cobertura externa e de commodities é boa, mas falta incluir indicadores de integração financeira global (ex.: posição externa líquida por instrumento, exposição a derivativos) e a distinção entre choques de oferta e demanda de commodities com métricas operacionais.\"},\n  \"A6\": {\"nota\": 8.5, \"defeito\": \"Detalhamento forte com fallbacks, mas a definição de empresas zumbis exige idade > 10 anos e ICR < 1 por 3 anos, o que pode ser rígido demais para emergentes; seria melhor permitir variações registradas como sensibilidade.\"},\n  \"A7\": {\"nota\": 8.5, \"defeito\": \"Operacionalização de B10 é excelente, mas não exige explicitamente a análise de interação entre polarização e fragmentação com testes de mediação, nem a consideração de crises políticas não-eleitorais (ex.: impeachment) como eventos de estresse.\"},\n  \"A8\": {\"nota\": 8.0, \"defeito\": \"Boa cobertura de métodos e validação, mas não exige explicitamente a comparação de desempenho entre modelos (testes de Diebold-Mariano, etc.) nem a calibração de limiares com custos assimétricos de falso alarme vs. crise perdida.\"},\n  \"A9\": {\"nota\": 8.0, \"defeito\": \"Estratégia de busca é ampla, mas a meta de 200 estudos não é justificada por estimativa de viabilidade e não há plano de saturação ou critério formal de parada; a cota de 15 para Brasil/comparáveis parece baixa para o objetivo central.\"},\n  \"A10\": {\"nota\": 8.5, \"defeito\": \"Regras de integridade e lotes são claras, mas falta um plano de auditoria independente ou dupla verificação das extrações, e a matriz de conformidade no final é meramente declarativa, sem evidência de checagem real.\"}\n}\nPARA_10_FALTA | A5 | Falta incluir métricas operacionais de integração financeira global (posição externa líquida por instrumento, exposição a derivativos) e distinguir choques de oferta vs. demanda de commodities com regras de datação explícitas.",
+   "status": "recebida"
+  }
+ ],
+ "valido": true,
+ "notas": {
+  "A1": {
+   "nota": 9.0,
+   "defeito": "Definições operacionais detalhadas e hierarquia de eventos, mas a datação de início do evento poderia exigir explicitamente a data de disponibilidade do dado (vintage) para o cálculo do horizonte, e não apenas a data de referência."
+  },
+  "A2": {
+   "nota": 8.5,
+   "defeito": "Boa integração de ciclos, mas falta especificar métricas de datação para o ciclo político-orçamentário além de ano eleitoral e regras fiscais, e não exige testes de robustez da sobreposição de ciclos."
+  },
+  "A3": {
+   "nota": 8.5,
+   "defeito": "Cobertura ampla de monetária, crédito e financeiro, mas não menciona explicitamente indicadores de estresse de funding bancário (ex.: dependência de funding externo de curto prazo) nem a interação entre política monetária e repasse cambial."
+  },
+  "A4": {
+   "nota": 8.5,
+   "defeito": "Bom detalhamento de dívida e estresse doméstico, mas não exige a separação entre dívida mobiliária e dívida bancária do setor público, nem a análise de passivos contingentes com métricas de probabilidade."
+  },
+  "A5": {
+   "nota": 8.0,
+   "defeito": "Cobertura externa e de commodities é boa, mas falta incluir indicadores de integração financeira global (ex.: posição externa líquida por instrumento, exposição a derivativos) e a distinção entre choques de oferta e demanda de commodities com métricas operacionais."
+  },
+  "A6": {
+   "nota": 8.5,
+   "defeito": "Detalhamento forte com fallbacks, mas a definição de empresas zumbis exige idade > 10 anos e ICR < 1 por 3 anos, o que pode ser rígido demais para emergentes; seria melhor permitir variações registradas como sensibilidade."
+  },
+  "A7": {
+   "nota": 8.5,
+   "defeito": "Operacionalização de B10 é excelente, mas não exige explicitamente a análise de interação entre polarização e fragmentação com testes de mediação, nem a consideração de crises políticas não-eleitorais (ex.: impeachment) como eventos de estresse."
+  },
+  "A8": {
+   "nota": 8.0,
+   "defeito": "Boa cobertura de métodos e validação, mas não exige explicitamente a comparação de desempenho entre modelos (testes de Diebold-Mariano, etc.) nem a calibração de limiares com custos assimétricos de falso alarme vs. crise perdida."
+  },
+  "A9": {
+   "nota": 8.0,
+   "defeito": "Estratégia de busca é ampla, mas a meta de 200 estudos não é justificada por estimativa de viabilidade e não há plano de saturação ou critério formal de parada; a cota de 15 para Brasil/comparáveis parece baixa para o objetivo central."
+  },
+  "A10": {
+   "nota": 8.5,
+   "defeito": "Regras de integridade e lotes são claras, mas falta um plano de auditoria independente ou dupla verificação das extrações, e a matriz de conformidade no final é meramente declarativa, sem evidência de checagem real."
+  }
+ },
+ "fundo": {
+  "dia": "2026-12-28",
+  "rodadas": 1
+ }
+}
