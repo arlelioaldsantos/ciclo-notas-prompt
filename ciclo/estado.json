@@ -96,7 +96,8 @@
   "ciclo 80: S6 por vaaya:openai/gpt-oss-120b:free",
   "ciclo 81: S7 por nvidia:nvidia/nemotron-3.5-super-vl-120b-a12b",
   "ciclo 82: MATRIZ por cohere:command-a-03-2025",
-  "ciclo 83: S1 por regolo:glm5.3"
+  "ciclo 83: S1 por regolo:glm5.3",
+  "ciclo 84: S2 por zai:glm-4.7-flash"
  ],
  "historico": [
   {
@@ -3825,10 +3826,152 @@
    "resultado": "candidata rejeitada na validação",
    "candidata": "rejeitada",
    "fim": "28/12 01:26"
+  },
+  {
+   "ciclo": 84,
+   "inicio": "28/12 01:36",
+   "vigente_antes": "v082_MATRIZ",
+   "dir": "ciclo/ciclo_084",
+   "gerador": "zai:glm-4.7-flash",
+   "estrategia": "S2",
+   "candidata": "c084_S2",
+   "comparacao": {
+    "painel": 60,
+    "validos_cand": 33,
+    "validos_vig": 33,
+    "pares": 30,
+    "cortados_saneamento": [
+     "kenari:lfm-3-1-7b:free"
+    ],
+    "invalidos_cand": {
+     "cohere:command-a-reasoning-08-2025": "sem resposta",
+     "kenari:nemotron-3-5-lightning:free": "sem resposta",
+     "llmkiwi:auto": "sem resposta",
+     "malibu:glm-5.3-flash-uncensored": "sem resposta",
+     "meganova:BruhzWater/Sapphira-L3.3-70b-0.1": "sem resposta",
+     "mixlayer:qwen/qwen3.5-4b-free": "sem resposta",
+     "nvidia:moonshotai/kimi-k3.1-pro": "sem resposta",
+     "openrouter:~z-ai/glm-latest:free": "sem JSON final (resposta truncada ou fora do formato)",
+     "opper:gemini/gemma-4-31b": "sem resposta",
+     "plugsky:plugsky-lite": "sem resposta",
+     "regolo:apertus-70b": "sem resposta",
+     "tokenharbor:deepseek-v4-flash:free": "sem resposta",
+     "unorouter:qwen3.8-27b:free": "sem resposta",
+     "cohere:command-a-plus-05-2026": "sem resposta",
+     "opper:gemini/gemma-4-26b-moe": "sem resposta",
+     "plugsky:plugsky-micro": "sem resposta",
+     "tokenharbor:deepseek-v4.1-flash:free": "sem resposta",
+     "unorouter:gpt-6:free": "sem resposta",
+     "cohere:command-a-03-2025": "sem resposta",
+     "kenari:glm-4-7-flash:free": "sem JSON final (resposta truncada ou fora do formato)",
+     "openrouter:z-ai/glm-5.3:free": "sem resposta",
+     "requesty:nvidia/nemotron-3.5-lightning-30b-a3b": "sem JSON final (resposta truncada ou fora do formato)"
+    },
+    "invalidos_vig": {
+     "cohere:command-a-reasoning-08-2025": "sem resposta",
+     "flopmesh:qwen/qwen3-4b": "sem resposta",
+     "llmkiwi:auto": "sem resposta",
+     "malibu:glm-5.3-flash-uncensored": "sem resposta",
+     "mixlayer:qwen/qwen3.5-4b-free": "sem resposta",
+     "nvidia:moonshotai/kimi-k3.1-pro": "sem resposta",
+     "openrouter:~z-ai/glm-latest:free": "sem resposta",
+     "opper:gemini/gemma-4-31b": "sem resposta",
+     "plugsky:plugsky-lite": "sem resposta",
+     "regolo:apertus-70b": "sem resposta",
+     "tokenharbor:deepseek-v4-flash:free": "sem resposta",
+     "unorouter:qwen3.8-27b:free": "sem resposta",
+     "cohere:command-a-plus-05-2026": "sem resposta",
+     "crowllm:deepseek-v4-flash-0731:free": "sem resposta",
+     "opper:gemini/gemma-4-26b-moe": "sem resposta",
+     "plugsky:plugsky-micro": "sem resposta",
+     "supertoken:supertoken/GLM-5.3-Flash": "sem resposta",
+     "tokenharbor:deepseek-v4.1-flash:free": "sem resposta",
+     "unorouter:gpt-6:free": "sem resposta",
+     "cohere:command-a-03-2025": "sem resposta",
+     "kenari:glm-4-7-flash:free": "sem JSON final (resposta truncada ou fora do formato)",
+     "openrouter:z-ai/glm-5.3:free": "sem resposta"
+    },
+    "media_cand": 8.885,
+    "media_vig": 8.937,
+    "ganho_pareado": -0.053,
+    "mediana_ganho": -0.05,
+    "cand_melhor_em": 10,
+    "vig_melhor_em": 17,
+    "por_area": {
+     "A1": [
+      9.29,
+      9.35
+     ],
+     "A2": [
+      8.64,
+      8.72
+     ],
+     "A3": [
+      8.92,
+      8.83
+     ],
+     "A4": [
+      8.89,
+      8.86
+     ],
+     "A5": [
+      8.83,
+      8.77
+     ],
+     "A6": [
+      8.86,
+      8.86
+     ],
+     "A7": [
+      8.95,
+      8.7
+     ],
+     "A8": [
+      8.92,
+      8.9
+     ],
+     "A9": [
+      8.94,
+      8.69
+     ],
+     "A10": [
+      9.14,
+      9.16
+     ]
+    },
+    "min_cand": 6.5,
+    "min_vig": 6.5,
+    "vence": false,
+    "encerrada_por_limite_de_tempo": true,
+    "ausentes": [
+     "nvidia:moonshotai/kimi-k3.1-pro",
+     "regolo:apertus-70b",
+     "nvidia:nvidia/nemotron-3.5-super-vl-120b-a12b",
+     "regolo:qwen3.8-27b",
+     "kenari:glm-4-7-flash:free",
+     "nvidia:stepfun-ai/step-5-preview",
+     "regolo:deepseek-v4.1-flash"
+    ]
+   },
+   "decisao_acumulada": {
+    "pares_acumulados": 30,
+    "alvo_pares": 30,
+    "fatias": 1,
+    "max_fatias": 5,
+    "ganho": -0.053,
+    "desvio_diferencas": 0.462,
+    "erro_padrao": 0.084,
+    "limiar": 0.17,
+    "decisao": "manter",
+    "motivo": "alvo de pares atingido"
+   },
+   "fatias_coleta": 1,
+   "resultado": "vigente mantida apos votos acumulados (30 pares, ganho -0.053, limiar 0.17; alvo de pares atingido)",
+   "fim": "28/12 03:05"
   }
  ],
  "ger_idx": 5,
- "est_idx": 1,
+ "est_idx": 2,
  "falhas_estrategia": {},
  "ger_falhas": {
   "groq:openai/gpt-oss-120b": "contexto pequeno: HTTP 413: {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-120b` in organization `[org]` service tier `on_demand` on tokens per minute",
@@ -3862,8 +4005,8 @@
  "inicio": "24/12 00:36",
  "github": {
   "job_aberto": "52184574582-1-1798422476",
-  "minutos_job_parcial": 258,
-  "minutos_usados": 2598,
+  "minutos_job_parcial": 263,
+  "minutos_usados": 2603,
   "teto_minutos": 1000000.0,
   "minutos_fechados": 2340,
   "jobs": [
@@ -4082,29 +4225,5 @@
  "matriz_tentada": [
   "v022_S5"
  ],
- "matriz_idx": 3,
- "em_curso": {
-  "ciclo": 84,
-  "dir": "ciclo/ciclo_084",
-  "fase": "comparando",
-  "vigente_antes": "v082_MATRIZ",
-  "inicio": "28/12 01:36",
-  "g": {
-   "gerador": "zai:glm-4.7-flash",
-   "estrategia": "S2",
-   "estrategia_desc": "Estrutura mais curta e operacional: transforme instrucoes longas em regras de decisao diretas e passos executaveis, elimine repeticoes, e use o espaco ganho para detalhar A6 e A7. O texto final deve ser igual ou menor que o atual.",
-   "rejeitadas": []
-  },
-  "comparacao_inicio": 1798435236.4919708
- },
- "candidata_pendente": {
-  "nome": "c084_S2",
-  "ciclo": 84,
-  "dir": "ciclo/ciclo_084",
-  "vigente": "v082_MATRIZ",
-  "estrategia": "S2",
-  "gerador": "zai:glm-4.7-flash",
-  "fatias": 1,
-  "inicio": "28/12 02:20"
- }
+ "matriz_idx": 3
 }
