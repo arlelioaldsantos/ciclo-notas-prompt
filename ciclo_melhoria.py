@@ -660,6 +660,23 @@ def revisao_trechos(st, cdir, base, defeitos):
     cons_p = saida / 'consolidado.txt'
     if cons_p.exists():
         return cons_p.read_text(encoding='utf-8')
+    # desde 28/12/2026: revisao por trechos so quando a versao vigente mudou desde a ultima revisao
+    cache_p = REVISAO_DIR / 'ultima_revisao.json'
+    cache = jload(cache_p, {}) or {}
+    if cache.get('versao') == st['vigente'] and cache.get('dir'):
+        pc = ROOT / cache['dir'] / 'consolidado.txt'
+        if pc.exists() and pc.read_text(encoding='utf-8').strip():
+            log(f"revisao por trechos reaproveitada de {cache.get('dir')} (versao {st['vigente']} ja revisada)")
+            return pc.read_text(encoding='utf-8')
+    if not cache:
+        # primeira vez: procura a revisao mais recente da versao vigente ja gravada
+        for rj in sorted(REVISAO_DIR.glob('ciclo_*/resumo.json'), reverse=True):
+            r_ = jload(rj, {}) or {}
+            pc = rj.parent / 'consolidado.txt'
+            if r_.get('versao') == st['vigente'] and pc.exists() and pc.read_text(encoding='utf-8').strip():
+                jsave(cache_p, {'versao': st['vigente'], 'dir': str(rj.parent.relative_to(ROOT)), 'quando': r_.get('quando')})
+                log(f"revisao por trechos reaproveitada de {rj.parent.name} (versao {st['vigente']} ja revisada)")
+                return pc.read_text(encoding='utf-8')
     if os.environ.get('CICLO_SEM_REVISAO_TRECHOS') == '1':
         return ''
     saida.mkdir(parents=True, exist_ok=True)
@@ -753,6 +770,8 @@ def revisao_trechos(st, cdir, base, defeitos):
               'trechos_curtos': len(curtos), 'trechos_longos': len(longos), 'consolidador': consolidador,
               'lista_participantes': sorted(participantes), 'duracao_seg': int(time.time() - t0)}
     jsave(saida / 'resumo.json', resumo)
+    if participantes:
+        jsave(REVISAO_DIR / 'ultima_revisao.json', {'versao': st['vigente'], 'dir': str(saida.relative_to(ROOT)), 'quando': now_s()})
     log(f"revisao por trechos: {len(participantes)} modelos participantes ({len(curtos_ok)} de memoria curta); consolidado por {consolidador}")
     return consolidado
 
@@ -771,9 +790,17 @@ def gerar(st, cdir):
         diagnostico = diagnostico + chr(10) + chr(10) + '=== REVISAO POR TRECHOS CONSOLIDADA (todos os modelos, inclusive os de memoria curta) ===' + chr(10) + rev
     tentados = []
     rejeitadas = []
-    for k in range(len(GERADORES)):
+    ordem_ger = None
+    try:
+        import estrategia_saida as _ES2
+        ordem_ger = _ES2.ordem_geradores(sys.modules[__name__], st)
+    except Exception as e:
+        log(f'ordem de geradores padrao: {e}')
+    if not ordem_ger:
+        ordem_ger = [GERADORES[(st['ger_idx'] + k) % len(GERADORES)] for k in range(len(GERADORES))]
+    for k in range(len(ordem_ger)):
         if len(tentados) >= 4 or prazo_atingido(): break
-        lab = GERADORES[(st['ger_idx'] + k) % len(GERADORES)]
+        lab = ordem_ger[k]
         if lab in tentados: continue
         if modelo_ocupado_pelo_fundo(lab) or provedor_bloqueado(lab.split(':')[0]):
             log(f'gerador {lab} pulado (reservado a rodada de fundo ou provedor sem cota)'); continue

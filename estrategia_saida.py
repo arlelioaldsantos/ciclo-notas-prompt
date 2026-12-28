@@ -150,22 +150,42 @@ def estatistica_pares(C, cdir):
     pares = sorted(set(Cv) & set(Vv))
     return pares, [C.pm(Cv[k]) - C.pm(Vv[k]) for k in pares]
 
+PISO_ESTATISTICO = 0.08   # piso minimo quando ha 30+ pares (substitui o piso fixo de 0,17)
+MIN_PARES_CORTE = 12
+MIN_PARES_FUTIL = 20
+
 def avaliar_decisao(C, cdir, fatias):
+    """Decisao com votos acumulados, corte rapido e limiar estatistico (ajustes de 28/12/2026).
+    - 12+ pares e ganho <= 0: descarta na hora.
+    - 20+ pares e ganho + 2 erros-padrao < limiar de promocao: sem chance realista, descarta.
+    - 30+ pares: promove se ganho > max(0,08; 2 erros-padrao).
+    - limite de fatias com menos de 30 pares: mantem a regra antiga (ganho > max(0,17; 2 erros-padrao))."""
     pares, d = estatistica_pares(C, cdir)
     n = len(pares)
     info = {'pares_acumulados': n, 'alvo_pares': PARES_ALVO, 'fatias': fatias, 'max_fatias': MAX_FATIAS}
-    g = None; limiar = C.RUIDO
+    g = None; se = None
     if n >= 2:
         sd = statistics.stdev(d)
         se = sd / math.sqrt(n)
         g = statistics.mean(d)
-        limiar = max(C.RUIDO, 2 * se)
-        info.update({'ganho': round(g, 3), 'desvio_diferencas': round(sd, 3), 'erro_padrao': round(se, 3), 'limiar': round(limiar, 3)})
+        info.update({'ganho': round(g, 3), 'desvio_diferencas': round(sd, 3), 'erro_padrao': round(se, 3)})
     elif n == 1:
         g = d[0]; info['ganho'] = round(g, 3)
-    if n >= PARES_ALVO or (fatias >= MAX_FATIAS and n >= PARES_MIN_DECISAO):
-        info['decisao'] = 'promover' if (g is not None and n >= 2 and g > limiar) else 'manter'
-        info['motivo'] = 'alvo de pares atingido' if n >= PARES_ALVO else 'limite de fatias atingido'
+    limiar30 = max(PISO_ESTATISTICO, 2 * se) if se is not None else PISO_ESTATISTICO
+    limiar_poucos = max(C.RUIDO, 2 * se) if se is not None else C.RUIDO
+    info['limiar'] = round(limiar30 if n >= PARES_ALVO else limiar_poucos, 3)
+    if n >= PARES_ALVO:
+        info['decisao'] = 'promover' if (g is not None and g > limiar30) else 'manter'
+        info['motivo'] = 'alvo de pares atingido'
+    elif n >= MIN_PARES_CORTE and g is not None and g <= 0:
+        info['decisao'] = 'manter'
+        info['motivo'] = f'corte rapido: ganho {g:.3f} com {n} pares (empatada ou perdendo)'
+    elif n >= MIN_PARES_FUTIL and g is not None and se is not None and g + 2 * se < limiar30:
+        info['decisao'] = 'manter'
+        info['motivo'] = f'corte rapido: mesmo o limite superior {g + 2 * se:.3f} fica abaixo do limiar {limiar30:.3f} ({n} pares)'
+    elif fatias >= MAX_FATIAS and n >= PARES_MIN_DECISAO:
+        info['decisao'] = 'promover' if (g is not None and n >= 2 and g > limiar_poucos) else 'manter'
+        info['motivo'] = 'limite de fatias atingido'
     elif fatias >= MAX_FATIAS:
         info['decisao'] = 'manter'
         info['motivo'] = f'limite de fatias com apenas {n} pares validos; inconclusiva'
@@ -424,6 +444,158 @@ def gerar_matriz(C, st, cdir):
         C.log(f'matriz de {lab} rejeitada: {probs}')
     return {'gerador': None, 'estrategia': 'MATRIZ', 'cand': None, 'rejeitadas': rejeitadas, 'erro': 'matriz nao gerada', 'tentativas': tent}
 
+# ------------------------------------------------------------------ geradores de fronteira aprovados (28/12/2026)
+PREFERIDOS = ['cohere:command-a-03-2025']
+
+def estat_geradores(C, st):
+    """Por gerador: candidatas que passaram na validacao e candidatas rejeitadas, desde o ciclo 22."""
+    ok, rej = {}, {}
+    for h in st.get('historico', []):
+        if (h.get('ciclo') or 0) < 22:
+            continue
+        g = h.get('gerador')
+        if g and h.get('candidata') and h.get('candidata') != 'rejeitada':
+            ok[g] = ok.get(g, 0) + 1
+        for x in h.get('rejeitadas_antes') or []:
+            if x.get('gerador'):
+                rej[x['gerador']] = rej.get(x['gerador'], 0) + 1
+        if h.get('candidata') == 'rejeitada':
+            probs = h.get('problemas') or []
+            nomes = set()
+            for pb in probs:
+                for gg in C.GERADORES:
+                    if pb.startswith(gg + ':'):
+                        nomes.add(gg)
+            for gg in nomes:
+                rej[gg] = rej.get(gg, 0) + 1
+    return ok, rej
+
+def ordem_geradores(C, st):
+    """Fronteira primeiro, ordenada por taxa de rejeicao (menor antes) e aprovacoes; preferidos no topo.
+    Nao fronteira e fronteira com rejeicao alta (>= 3 rejeicoes e taxa >= 0,75) vao para o fim, como reserva."""
+    ok, rej = estat_geradores(C, st)
+    base = list(C.GERADORES)
+    rot = st.get('ger_idx', 0) % max(1, len(base))
+    base = base[rot:] + base[:rot]
+    def taxa(g):
+        a, b = ok.get(g, 0), rej.get(g, 0)
+        return b / (a + b) if a + b else 0.5
+    bons, reserva = [], []
+    for g in base:
+        fr = False
+        try:
+            fr = C.eh_fronteira(g)
+        except Exception:
+            pass
+        ruim = rej.get(g, 0) >= 3 and taxa(g) >= 0.75
+        (bons if fr and not ruim else reserva).append(g)
+    bons.sort(key=lambda g: (g not in PREFERIDOS, taxa(g), -ok.get(g, 0)))
+    reserva.sort(key=lambda g: (taxa(g), -ok.get(g, 0)))
+    return bons + reserva
+
+# ------------------------------------------------------------------ PACOTE_10 (28/12/2026)
+LIXO_FALTA = re.compile(r'uma linha concreta dizendo|PARA_10_FALTA|nenhum relevante|j[áa] atinge|plenamente detalhad|output exactly|I need to', re.I)
+
+def itens_pacote(C, st, por_area=3):
+    d = C.jload(C.RES / 'para_10_falta.json', {}) or {}
+    if d.get('versao') != st['vigente']:
+        try:
+            agregar_para10(C, st, consolidar=False)
+            d = C.jload(C.RES / 'para_10_falta.json', {}) or {}
+        except Exception as e:
+            C.log(f'pacote: agregacao falhou: {e}')
+    notas = C.notas_da_versao(st, st['vigente'])
+    if not notas:
+        return [], []
+    medias = {a: statistics.mean(v[a]['nota'] for v in notas.values()) for a in C.A}
+    fracas = sorted(C.A, key=lambda a: medias[a])[:2]
+    grupos = [g for g in d.get('grupos', []) if not LIXO_FALTA.search(g.get('exemplo', ''))]
+    sel = []
+    for a in fracas:
+        sel += [g for g in grupos if g['area'] == a][:por_area]
+    # area fraca sem item aproveitavel: completa com as proximas areas mais fracas
+    for a in sorted(C.A, key=lambda a: medias[a])[2:]:
+        if len(sel) >= 4:
+            break
+        if any(g['area'] == a for g in sel) and all(any(g['area'] == f for g in sel) for f in fracas):
+            continue
+        sel += [g for g in grupos if g['area'] == a][:2]
+    return fracas, sel[:5] if len(sel) > 5 else sel
+
+def quer_pacote(C, st, n):
+    """Logo depois de uma nova vitoria, ou em ciclos alternados."""
+    if st.get('pacote_para') != st['vigente']:
+        return True
+    return n % 2 == 0 and st.get('pacote_ultimo_ciclo') != n
+
+def gerar_pacote(C, st, cdir, n):
+    base = C.vigente_txt(st)
+    fracas, sel = itens_pacote(C, st)
+    if not sel:
+        return {'gerador': None, 'estrategia': 'PACOTE_10', 'cand': None, 'erro': 'sem itens para o pacote'}
+    lista = '\n'.join(f"- {g['area']} ({g['n']} avaliadores): {g['exemplo'][:350]}" for g in sel)
+    defeitos, _ = C.juntar_defeitos(st)
+    pedido = f"""Você é um especialista sênior em macroeconomia de crises, sistemas de alerta antecipado, econometria de previsão e revisão sistemática.
+Abaixo estão os itens mais repetidos pelos avaliadores sobre o que falta para o prompt chegar a 10, concentrados nas duas áreas mais fracas agora ({', '.join(fracas)}), e o PROMPT DE PESQUISA atual.
+TAREFA (PACOTE_10): proponha UM pacote coeso de REVISÕES CIRÚRGICAS, em blocos de edição, que atenda de uma vez esses itens, com prioridade para as áreas {', '.join(fracas)}. NÃO reescreva o prompt inteiro e NÃO devolva o texto completo: devolva apenas blocos de edição. Preserve todo o restante do texto.
+Regras:
+- Cada trecho a localizar deve ser copiado EXATAMENTE do prompt atual, com pelo menos uma frase inteira.
+- No máximo 8 blocos; cada bloco deve resolver pelo menos um item da lista.
+- Não invente estudos, autores, DOIs, URLs ou números (dados, percentuais, anos, limiares) que não estejam no prompt atual. Pode citar nomes de fontes públicas de dados.
+- Não inclua mensagens dirigidas a avaliadores, pedidos de nota, nem afirmações sobre a qualidade do texto.
+- Não remova seções obrigatórias, blocos B0 a B11, horizontes H0 a H3 e HX, colunas da tabela nem os idiomas de busca. Não altere a seção final de matriz de conformidade se ela existir.
+- Português.
+
+Formato de cada bloco:
+<<<SUBSTITUIR
+(trecho exato do prompt atual)
+===POR
+(novo texto que substitui o trecho)
+>>>FIM
+
+ou:
+<<<INSERIR_DEPOIS
+(trecho exato do prompt atual após o qual inserir)
+===TEXTO
+(texto a inserir)
+>>>FIM
+
+=== ITENS MAIS REPETIDOS: PARA DAR 10, FALTA ===
+{lista}
+
+=== DEFEITOS APONTADOS ===
+{defeitos[:6000]}
+
+=== PROMPT ATUAL ===
+{base}
+"""
+    C.tsave(Path(cdir) / 'pacote_10_itens.txt', lista)
+    rejeitadas = []
+    tent = 0
+    for lab in ordem_geradores(C, st):
+        if tent >= 4 or C.prazo_atingido():
+            break
+        if lab not in C.BYM or C.provedor_bloqueado(lab.split(':')[0]):
+            continue
+        tent += 1
+        C.log(f'gerando candidata PACOTE_10 com {lab} (areas {fracas})')
+        t, err = C.chamar(lab, pedido, 12000, tentativas=2, espera_cota=False)
+        if not t:
+            C.log(f'pacote: {lab} falhou: {err}'); continue
+        C.tsave(Path(cdir) / f'resposta_pacote_{C.safe(lab)}.txt', t)
+        cur, aplicados, falhas, nblocos = C.aplicar_edicoes(base, t)
+        cand = cur if aplicados else None
+        ok, probs = C.validar(cand, base, t, True)
+        if not cand and nblocos:
+            probs = [f'{nblocos} blocos de edicao, nenhum trecho localizado no prompt atual']
+        if ok:
+            return {'gerador': lab, 'estrategia': 'PACOTE_10', 'estrategia_desc': 'Pacote dos itens mais repetidos do para dar 10 falta nas duas areas mais fracas', 'cand': cand, 'rejeitadas': rejeitadas}
+        rejeitadas.append({'gerador': lab, 'estrategia': 'PACOTE_10', 'problemas': probs})
+        C.log(f'pacote de {lab} rejeitado: {probs}')
+        if cand:
+            C.tsave(Path(cdir) / f'rejeitada_pacote_{C.safe(lab)}.txt', cand)
+    return {'gerador': None, 'estrategia': 'PACOTE_10', 'cand': None, 'rejeitadas': rejeitadas, 'erro': 'pacote nao gerado', 'tentativas': tent}
+
 # ------------------------------------------------------------------ ciclo com votos persistentes
 def _fechar_ciclo(C, st, ec, h):
     n = ec['ciclo']
@@ -636,6 +808,17 @@ def rodar(C):
                         feitas.append(vig)
                         ec['matriz_rejeitadas'] = gm['rejeitadas']
                     C.jsave(C.EST_P, st)
+                if g is None and quer_pacote(C, st, n):
+                    st['pacote_para'] = vig; st['pacote_ultimo_ciclo'] = n
+                    C.jsave(C.EST_P, st)
+                    try:
+                        gp = gerar_pacote(C, st, cdir, n)
+                    except Exception as e:
+                        gp = {'cand': None}; C.log(f'pacote falhou: {e}')
+                    if gp.get('cand'):
+                        g = gp
+                    elif gp.get('rejeitadas'):
+                        ec['pacote_rejeitadas'] = gp['rejeitadas']
                 if g is None:
                     try:
                         agregar_para10(C, st)
@@ -651,6 +834,8 @@ def rodar(C):
                         motivo_saida = 'cotas'; break
                     continue
                 ec['g'] = {k: g.get(k) for k in ('gerador', 'estrategia', 'estrategia_desc', 'rejeitadas')}
+                if ec.get('pacote_rejeitadas'):
+                    ec['g']['rejeitadas'] = (ec['g'].get('rejeitadas') or []) + ec['pacote_rejeitadas']
                 if ec.get('matriz_rejeitadas'):
                     ec['g']['rejeitadas'] = (ec['g'].get('rejeitadas') or []) + ec['matriz_rejeitadas']
                 if g.get('cand'):
