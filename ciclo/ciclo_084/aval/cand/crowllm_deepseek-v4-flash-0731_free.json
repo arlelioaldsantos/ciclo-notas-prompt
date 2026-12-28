@@ -1,0 +1,54 @@
+{
+ "label": "crowllm:deepseek-v4-flash-0731:free",
+ "tentativas": [
+  {
+   "t": "28/12 02:29:32",
+   "texto": "{\"A1\": {\"nota\": 9.0, \"defeito\": \"Limiares fixos para 'grande recessão' (3-5%) podem não capturar adequadamente recessões profundas em emergentes com alta volatilidade; falta teste estatístico para limiares ótimos.\"}, \"A2\": {\"nota\": 8.5, \"defeito\": \"Não especifica como medir hiato do produto em emergentes com dados imperfeitos; datação de ciclos em países de alta volatilidade pode gerar falsos positivos.\"}, \"A3\": {\"nota\": 8.0, \"defeito\": \"Não menciona sistema financeiro informal, fintechs ou bancos digitais, que podem ser fontes relevantes de vulnerabilidade em economias emergentes.\"}, \"A4\": {\"nota\": 8.5, \"defeito\": \"Passivos contingentes e exposição de governos subnacionais merecem aprofundamento; não distingue claramente dívida mobiliária de dívida bancária.\"}, \"A5\": {\"nota\": 8.0, \"defeito\": \"Mecanismos de transmissão de choques de commodities para a economia real são genéricos; falta especificação de defasagens diferenciadas por tipo de commodity.\"}, \"A6\": {\"nota\": 8.5, \"defeito\": \"Definição de 'empresas zumbis' pode ser problemática em emergentes com alta rotatividade empresarial e informalidade; fallbacks são práticos mas introduzem viés.\"}, \"A7\": {\"nota\": 8.0, \"defeito\": \"Endogeneidade entre instabilidade política e deterioração macro é tratada de forma superficial ('não tratada' ou 'máximo C'); falta especificação de métodos econométricos para causalidade reversa.\"}, \"A8\": {\"nota\": 9.0, \"defeito\": \"Não menciona análise de sensibilidade a especificações alternativas nem testes de robustez a diferentes definições de crise dentro do mesmo estudo.\"}, \"A9\": {\"nota\": 9.5, \"defeito\": \"Meta de 200 estudos pode gerar pressão para incluir estudos marginais; não estabelece mecanismo claro para parar busca quando saturação for atingida.\"}, \"A10\": {\"nota\": 9.0, \"defeito\": \"Não especifica como lidar com estudos que usam dados proprietários ou restritos; protocolo de pré-registro é mencionado mas não detalhado operacionalmente.\"}}\n\nPARA_10_FALTA | A7 | Especificar métodos econométricos explícitos para tratar endogeneidade (variáveis instrumentais, diferença-em-diferenças, variáveis defasadas, controle por choques exógenos) e classificar estudos pelo tratamento adequado em vez de apenas marcar 'não tratada'.\nPARA_10_FALTA | A7 | Incluir protocolo de teste de causalidade de Granger com defasagens longas (24-48m) para variáveis políticas, com controle de estacionariedade e cointegração em painel de emergentes.\nPARA_10_FALTA | A7 | Definir critérios mínimos de qualidade para métricas de jure versus de facto, incluindo testes de divergência e penalização quando estudos usam apenas uma sem validação cruzada.\nPARA_10_FALTA | A7 | Especificar como usar eventos exógenos (eleições inesperadas, mortes de líderes, mudanças constitucionais) como fontes de variação exógena para identificar efeito causal de variáveis políticas.\nPARA_10_FALTA | A7 | Incluir seção dedicada a estudos que usam natural experiments ou quasi-experimentos para isolar efeito de instituições políticas sobre vulnerabilidade macroeconômica.\nPARA_10_FALTA | A7 | Definir protocolo para testar se resultados de interação política-macro são robustos a diferentes especificações de defasagens (12, 24, 36 meses) e janelas de evento.\nPARA_10_FALTA | A7 | Especificar como tratar o viés de simultaneidade quando variáveis de polarização e fragilidade fiscal são observadas no mesmo período.\nPARA_10_FALTA | A7 | Incluir exigência de reportar coeficientes de interação com erros-padrão robustos e intervalos de confiança, não apenas significância estatística.\nPARA_10_FALTA | A7 | Definir como usar dados de eventos políticos de alta frequência (greves, impeachment, mudanças de gabinete) como controles para variações de curto prazo em estudos de horizonte longo.\nPARA_10_FALTA | A7 | Especificar protocolo para validar se métricas de incerteza política (EPU) são realmente antecedentes e não contemporâneos ou consequência de deterioração macroeconômica.\nPARA_10_FALTA | A7 | Incluir lista de estudos que usaram designs experimentais ou quasi-experimentais para identificar causalidade entre instituições e crises em emergentes.\nPARA_10_FALTA | A7 | Definir como combinar múltiplas métricas de institucionalidade (ICRG, WGI, V-Dem) quando divergem, incluindo teste de sensibilidade e ponderação baseada em validação out-of-sample.\nPARA_10_FALTA | A7 | Especificar como usar variáveis de controle de segunda ordem (ex.: qualidade burocrática como moderador do efeito de incerteza sobre investimento) com fundamentação teórica explícita.\nPARA_10_FALTA | A7 | Incluir protocolo para testar se resultados de interação política são específicos a episódios de crise ou generalizam para períodos de estresse moderado.\nPARA_10_FALTA | A7 | Definir critérios mínimos para estudos que tratam endogeneidade: tamanho de amostra, poder estatístico, e nível de evidência máximo (A ou B) quando métodos apropriados são usados.\nPARA_10_FALTA | A7 | Especificar como usar análise de eventos (event study) com múltiplos episódios de crise para isolar efeito de variáveis políticas de fatores confundidores.\nPARA_10_FALTA | A7 | Incluir exigência de reportar testes de estacionariedade e raízes unitárias para séries políticas em painel de emergentes antes de usar em modelos de previsão.\nPARA_10_FALTA | A7 | Definir como tratar dados de percepção (ex.: índices de confiança institucional) que podem ter viés de resposta em períodos de crise.\nPARA_10_FALTA | A7 | Especificar protocolo para validar se métricas de fragmentação legislativa capturam realmente instabilidade política ou apenas pluralidade partidária normal.\nPARA_10_FALTA | A7 | Incluir seção sobre limitações Known de dados políticos em emergentes (survivorship bias em índices, dados faltantes, revisões políticas) e como mitigá-los.",
+   "status": "recebida"
+  }
+ ],
+ "valido": true,
+ "concluido": true,
+ "notas": {
+  "A1": {
+   "nota": 9.0,
+   "defeito": "Limiares fixos para 'grande recessão' (3-5%) podem não capturar adequadamente recessões profundas em emergentes com alta volatilidade; falta teste estatístico para limiares ótimos."
+  },
+  "A2": {
+   "nota": 8.5,
+   "defeito": "Não especifica como medir hiato do produto em emergentes com dados imperfeitos; datação de ciclos em países de alta volatilidade pode gerar falsos positivos."
+  },
+  "A3": {
+   "nota": 8.0,
+   "defeito": "Não menciona sistema financeiro informal, fintechs ou bancos digitais, que podem ser fontes relevantes de vulnerabilidade em economias emergentes."
+  },
+  "A4": {
+   "nota": 8.5,
+   "defeito": "Passivos contingentes e exposição de governos subnacionais merecem aprofundamento; não distingue claramente dívida mobiliária de dívida bancária."
+  },
+  "A5": {
+   "nota": 8.0,
+   "defeito": "Mecanismos de transmissão de choques de commodities para a economia real são genéricos; falta especificação de defasagens diferenciadas por tipo de commodity."
+  },
+  "A6": {
+   "nota": 8.5,
+   "defeito": "Definição de 'empresas zumbis' pode ser problemática em emergentes com alta rotatividade empresarial e informalidade; fallbacks são práticos mas introduzem viés."
+  },
+  "A7": {
+   "nota": 8.0,
+   "defeito": "Endogeneidade entre instabilidade política e deterioração macro é tratada de forma superficial ('não tratada' ou 'máximo C'); falta especificação de métodos econométricos para causalidade reversa."
+  },
+  "A8": {
+   "nota": 9.0,
+   "defeito": "Não menciona análise de sensibilidade a especificações alternativas nem testes de robustez a diferentes definições de crise dentro do mesmo estudo."
+  },
+  "A9": {
+   "nota": 9.5,
+   "defeito": "Meta de 200 estudos pode gerar pressão para incluir estudos marginais; não estabelece mecanismo claro para parar busca quando saturação for atingida."
+  },
+  "A10": {
+   "nota": 9.0,
+   "defeito": "Não especifica como lidar com estudos que usam dados proprietários ou restritos; protocolo de pré-registro é mencionado mas não detalhado operacionalmente."
+  }
+ }
+}
