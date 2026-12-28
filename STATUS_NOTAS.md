@@ -1,6 +1,6 @@
 # Status das notas do prompt de coleta de estudos
 
-Atualizado em 27/12/2026 22:46 (horário de Brasília). Este resumo é gerado automaticamente pelo GitHub a cada 12 horas, sem custo.
+Atualizado em 27/12/2026 22:58 (horário de Brasília). Este resumo é gerado automaticamente pelo GitHub a cada 12 horas, sem custo.
 
 Metas: nota mínima 9,5 e média 9,9 em cada área. Os avaliadores não conhecem as metas.
 
@@ -36,23 +36,23 @@ Metas: nota mínima 9,5 e média 9,9 em cada área. Os avaliadores não conhecem
 
 ## Tendência em relação ao status anterior
 
-Status anterior: 27/12/2026 14:29 (Brasília), ciclo 71, versão v022_S5.
+Status anterior: 27/12/2026 22:46 (Brasília), ciclo 81, versão v022_S5.
 
 | Indicador | anterior | atual | diferença |
 |---|---|---|---|
-| média geral | 8,89 | 8,86 | -0,03 |
-| mínima geral | 5,50 | 4,50 | -1,00 |
-| avaliadores válidos | 100 | 178 | +78 |
-| média A1 | 9,17 | 9,16 | -0,01 |
-| média A2 | 8,75 | 8,70 | -0,05 |
-| média A3 | 8,84 | 8,80 | -0,04 |
-| média A4 | 8,94 | 8,91 | -0,03 |
-| média A5 | 8,75 | 8,71 | -0,04 |
-| média A6 | 8,85 | 8,83 | -0,03 |
-| média A7 | 8,91 | 8,80 | -0,10 |
-| média A8 | 8,99 | 9,03 | +0,03 |
-| média A9 | 8,59 | 8,54 | -0,05 |
-| média A10 | 9,11 | 9,12 | +0,01 |
+| média geral | 8,86 | 8,86 | 0,00 |
+| mínima geral | 4,50 | 4,50 | 0,00 |
+| avaliadores válidos | 178 | 178 | +0 |
+| média A1 | 9,16 | 9,16 | 0,00 |
+| média A2 | 8,70 | 8,70 | 0,00 |
+| média A3 | 8,80 | 8,80 | 0,00 |
+| média A4 | 8,91 | 8,91 | 0,00 |
+| média A5 | 8,71 | 8,71 | 0,00 |
+| média A6 | 8,83 | 8,83 | 0,00 |
+| média A7 | 8,80 | 8,80 | 0,00 |
+| média A8 | 9,03 | 9,03 | 0,00 |
+| média A9 | 8,54 | 8,54 | 0,00 |
+| média A10 | 9,12 | 9,12 | 0,00 |
 
 ## Comparações pareadas recentes (candidata contra vigente, às cegas)
 
@@ -73,7 +73,9 @@ Versões promovidas: v019_S2 (ciclo 19, ganho pareado +0,470); v021_S4 (ciclo 21
 
 ## Estratégia de saída do platô: candidata pendente e "para dar 10, falta"
 
-- Nenhuma candidata pendente juntando votos agora.
+- Candidata pendente: **c081_S7** (estratégia S7, gerada por nvidia:nvidia/nemotron-3.5-super-vl-120b-a12b), comparada contra v022_S5
+- Pares válidos acumulados: **0** de 30; fatias de coleta: 1 de 5
+- Enquanto a candidata junta votos, nenhuma candidata nova é gerada: a cota gratuita vai para completar os pares.
 
 'Para dar 10, falta': ainda não agregado.
 
@@ -135,3 +137,4 @@ Comentário complementar de uma IA gratuita (regolo:gpt-oss-120b), sem números:
 | 27/12/2026 14:16 | 71 | v022_S5 | 104 | 8,72 | 9,00 | 0,00 |
 | 27/12/2026 14:29 | 71 | v022_S5 | 100 | 8,89 | 9,00 | 5,50 |
 | 27/12/2026 22:46 | 81 | v022_S5 | 178 | 8,86 | 9,00 | 4,50 |
+| 27/12/2026 22:58 | 81 | v022_S5 | 178 | 8,86 | 9,00 | 4,50 |
