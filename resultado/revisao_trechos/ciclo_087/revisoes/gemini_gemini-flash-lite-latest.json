@@ -1,0 +1,37 @@
+{
+ "label": "gemini:gemini-flash-lite-latest",
+ "tipo": "longo",
+ "trecho": 4,
+ "n_trechos": 5,
+ "ok": true,
+ "defeitos": [
+  {
+   "area": "A9",
+   "problema": "As strings de busca listadas no texto são longas e desconectadas, sem os operadores lógicos (AND/OR) estruturados por blocos exigidos pelo próprio protocolo logo abaixo.",
+   "falta": "É preciso fornecer strings booleanas completas por bloco de pesquisa combinando os termos temáticos com o horizonte temporal e o filtro de país."
+  },
+  {
+   "area": "A1",
+   "problema": "O exemplo de string booleana fornecido no protocolo usa termos genéricos ou curtos como `(\"24 months\" OR \"48 months\" OR horizon)` em vez de cobrir o horizonte analítico de 24 a 48 meses de forma robusta na literatura.",
+   "falta": "Ajustar o operador de horizonte nas strings de exemplo para incluir termos equivalentes como \"medium-term\", \"leading horizon\", \"2-year\", \"4-year\" ou lags equivalentes."
+  },
+  {
+   "area": "A10",
+   "problema": "A exigência de documentar a contagem de resultados, strings e bases aplicadas para cada combinação gera uma carga operacional excessiva e inviável de executar manualmente ou via IA sem automação.",
+   "falta": "Simplificar o requisito de registro para consolidação por lote ou por base de dados principal, em vez de exigir o log exato por cada cruzamento isolado de blocos."
+  },
+  {
+   "area": "A8",
+   "problema": "A tabela de extração e as regras de preenchimento exigem campos analíticos complexos (`validacao_fora_amostra`, `dados_tempo_real`, `metricas_reportadas`) que não podem ser extraídos de forma confiável apenas a partir de metadados ou resumos.",
+   "falta": "Estabelecer claramente que tais campos devem constar como \"não lido\" ou \"não reportado\" quando o texto completo não estiver disponível na fase inicial de triagem."
+  },
+  {
+   "area": "A9",
+   "problema": "A regra de deduplicação prioriza manter a versão publicada e descartar a versão working paper, mas bases como NBER e SSRN contêm majoritariamente working papers cujos DOIs podem diferir ou estar ausentes no momento da busca inicial.",
+   "falta": "Ajustar a regra de deduplicação para aceitar o DOI do working paper e registrar o vínculo com a versão publicada quando esta última for identificada posteriormente."
+  }
+ ],
+ "erro": null,
+ "resposta": "DEFEITO | A9 estrategia de busca e cobertura 200+ | As strings de busca listadas no texto são longas e desconectadas, sem os operadores lógicos (AND/OR) estruturados por blocos exigidos pelo próprio protocolo logo abaixo. | É preciso fornecer strings booleanas completas por bloco de pesquisa combinando os termos temáticos com o horizonte temporal e o filtro de país.\nDEFEITO | A1 definicao do evento e horizontes 24-48 meses | O exemplo de string booleana fornecido no protocolo usa termos genéricos ou curtos como `(\"24 months\" OR \"48 months\" OR horizon)` em vez de cobrir o horizonte analítico de 24 a 48 meses de forma robusta na literatura. | Ajustar o operador de horizonte nas strings de exemplo para incluir termos equivalentes como \"medium-term\", \"leading horizon\", \"2-year\", \"4-year\" ou lags equivalentes.\nDEFEITO | A10 integridade das fontes e clareza de execucao | A exigência de documentar a contagem de resultados, strings e bases aplicadas para cada combinação gera uma carga operacional excessiva e inviável de executar manualmente ou via IA sem automação. | Simplificar o requisito de registro para consolidação por lote ou por base de dados principal, em vez de exigir o log exato por cada cruzamento isolado de blocos.\nDEFEITO | A8 econometria e validacao | A tabela de extração e as regras de preenchimento exigem campos analíticos complexos (`validacao_fora_amostra`, `dados_tempo_real`, `metricas_reportadas`) que não podem ser extraídos de forma confiável apenas a partir de metadados ou resumos. | Estabelecer claramente que tais campos devem constar como \"não lido\" ou \"não reportado\" quando o texto completo não estiver disponível na fase inicial de triagem.\nDEFEITO | A9 estrategia de busca e cobertura 200+ | A regra de deduplicação prioriza manter a versão publicada e descartar a versão working paper, mas bases como NBER e SSRN contêm majoritariamente working papers cujos DOIs podem diferir ou estar ausentes no momento da busca inicial. | Ajustar a regra de deduplicação para aceitar o DOI do working paper e registrar o vínculo com a versão publicada quando esta última for identificada posteriormente.",
+ "quando": "28/12 05:12"
+}
