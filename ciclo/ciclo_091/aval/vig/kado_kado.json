@@ -1,0 +1,54 @@
+{
+ "label": "kado:kado",
+ "tentativas": [
+  {
+   "t": "28/12 09:38:05",
+   "texto": "{\"A1\": {\"nota\": 8.5, \"defeito\": \"A hierarquia de eventos sobrepostos e a regra de janela acumulada são boas, mas falta regra explícita para datar o 'início' quando o evento é definido por pico-vale (o início é o pico, não o vale) e não há exigência de registrar a data de disponibilidade do dado versus a data do pico de forma padronizada.\"}, \"A2\": {\"nota\": 8.0, \"defeito\": \"Exige integração de ciclos e métricas operacionais, mas não define qual filtro (HP unilateral, Baxter-King, Hamilton) nem parâmetros para extrair o ciclo de negócios, deixando a datação do ciclo sujeita a escolhas arbitrárias não registradas.\"}, \"A3\": {\"nota\": 8.5, \"defeito\": \"B3 e B4 são detalhados, mas falta exigir registro da distinção entre crédito doméstico e externo e da composição cambial do crédito bancário, além de não especificar tratamento de quebras regulatórias (Basileia, macroprudencial) que afetam a série de crédito.\"}, \"A4\": {\"nota\": 8.5, \"defeito\": \"B2 cobre composição, prazo e estresse doméstico, mas não exige registro da distinção entre dívida bruta e líquida de forma consistente entre países nem da metodologia (FMI vs. BCB) usada, o que impede comparação cross-country.\"}, \"A5\": {\"nota\": 8.0, \"defeito\": \"B1 e B8 são amplos, mas falta exigir registro da qualidade/liquidez das reservas com métrica específica (ex.: reservas de curto prazo vs. métrica de adequação do FMI) e não há menção a controles de capital como variável de estado.\"}, \"A6\": {\"nota\": 8.5, \"defeito\": \"Fallbacks e definição de zumbis são rigorosos, mas falta exigir registro da cobertura temporal das PNADs/ENOE (quebras de série) e não há exigência de distinguir informalidade estrutural de cíclica, o que pode gerar falso antecedente.\"}, \"A7\": {\"nota\": 8.5, \"defeito\": \"B10 é o mais detalhado, mas falta exigir registro explícito de que índices subjetivos (V-Dem, ICRG) têm revisões retroativas que introduzem look-ahead bias, e não há regra para tratar a endogeneidade entre polarização e crise fiscal além de marcar 'não tratada'.\"}, \"A8\": {\"nota\": 8.5, \"defeito\": \"Cobre OOS, vintages, overfitting e desbalanceamento, mas não exige registro do esquema exato de validação temporal (datas de corte, tamanho da janela) nem da métrica de calibração (Brier, reliability diagram) de forma padronizada por estudo.\"}, \"A9\": {\"nota\": 8.0, \"defeito\": \"Strings, bases e cotas são bem especificadas, mas falta exigir registro do número de resultados por string e da taxa de triagem (PRISMA-like) de forma auditável, e não há regra para busca em repositórios de teses além de menção genérica.\"}, \"A10\": {\"nota\": 8.5, \"defeito\": \"Regras de integridade e execução em lotes são fortes, mas falta exigir que o pré-registro inclua a data-hora de início e que cada lote reporte desvios em relação ao protocolo de forma versionada, além de não prever tratamento de retratações.\"}}\nPARA_10_FALTA | A2 | Definir explicitamente o filtro e os parâmetros de extração do ciclo de negócios (ex.: HP unilateral com lambda, Baxter-King, Hamilton) e exigir que cada estudo registre o método de datação do ciclo usado, para tornar a integração de ciclos auditável e comparável.",
+   "status": "recebida"
+  }
+ ],
+ "valido": true,
+ "concluido": true,
+ "notas": {
+  "A1": {
+   "nota": 8.5,
+   "defeito": "A hierarquia de eventos sobrepostos e a regra de janela acumulada são boas, mas falta regra explícita para datar o 'início' quando o evento é definido por pico-vale (o início é o pico, não o vale) e não há exigência de registrar a data de disponibilidade do dado versus a data do pico de forma padronizada."
+  },
+  "A2": {
+   "nota": 8.0,
+   "defeito": "Exige integração de ciclos e métricas operacionais, mas não define qual filtro (HP unilateral, Baxter-King, Hamilton) nem parâmetros para extrair o ciclo de negócios, deixando a datação do ciclo sujeita a escolhas arbitrárias não registradas."
+  },
+  "A3": {
+   "nota": 8.5,
+   "defeito": "B3 e B4 são detalhados, mas falta exigir registro da distinção entre crédito doméstico e externo e da composição cambial do crédito bancário, além de não especificar tratamento de quebras regulatórias (Basileia, macroprudencial) que afetam a série de crédito."
+  },
+  "A4": {
+   "nota": 8.5,
+   "defeito": "B2 cobre composição, prazo e estresse doméstico, mas não exige registro da distinção entre dívida bruta e líquida de forma consistente entre países nem da metodologia (FMI vs. BCB) usada, o que impede comparação cross-country."
+  },
+  "A5": {
+   "nota": 8.0,
+   "defeito": "B1 e B8 são amplos, mas falta exigir registro da qualidade/liquidez das reservas com métrica específica (ex.: reservas de curto prazo vs. métrica de adequação do FMI) e não há menção a controles de capital como variável de estado."
+  },
+  "A6": {
+   "nota": 8.5,
+   "defeito": "Fallbacks e definição de zumbis são rigorosos, mas falta exigir registro da cobertura temporal das PNADs/ENOE (quebras de série) e não há exigência de distinguir informalidade estrutural de cíclica, o que pode gerar falso antecedente."
+  },
+  "A7": {
+   "nota": 8.5,
+   "defeito": "B10 é o mais detalhado, mas falta exigir registro explícito de que índices subjetivos (V-Dem, ICRG) têm revisões retroativas que introduzem look-ahead bias, e não há regra para tratar a endogeneidade entre polarização e crise fiscal além de marcar 'não tratada'."
+  },
+  "A8": {
+   "nota": 8.5,
+   "defeito": "Cobre OOS, vintages, overfitting e desbalanceamento, mas não exige registro do esquema exato de validação temporal (datas de corte, tamanho da janela) nem da métrica de calibração (Brier, reliability diagram) de forma padronizada por estudo."
+  },
+  "A9": {
+   "nota": 8.0,
+   "defeito": "Strings, bases e cotas são bem especificadas, mas falta exigir registro do número de resultados por string e da taxa de triagem (PRISMA-like) de forma auditável, e não há regra para busca em repositórios de teses além de menção genérica."
+  },
+  "A10": {
+   "nota": 8.5,
+   "defeito": "Regras de integridade e execução em lotes são fortes, mas falta exigir que o pré-registro inclua a data-hora de início e que cada lote reporte desvios em relação ao protocolo de forma versionada, além de não prever tratamento de retratações."
+  }
+ }
+}

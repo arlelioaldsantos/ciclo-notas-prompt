@@ -7,7 +7,7 @@
   "v022_S5": "versoes/prompt_v022_S5.txt",
   "v082_MATRIZ": "versoes/prompt_v082_MATRIZ.txt"
  },
- "ciclo": 90,
+ "ciclo": 91,
  "fase": "inicio",
  "estrategias_anteriores": [
   "rodada anterior: revisao manual v3",
@@ -4490,11 +4490,11 @@
  },
  "inicio": "24/12 00:36",
  "github": {
-  "job_aberto": "52245577472-1-1798441864",
-  "minutos_job_parcial": 322,
-  "minutos_usados": 2984,
+  "job_aberto": "52295982734-1-1798461272",
+  "minutos_job_parcial": 7,
+  "minutos_usados": 2991,
   "teto_minutos": 1000000.0,
-  "minutos_fechados": 2662,
+  "minutos_fechados": 2984,
   "jobs": [
    {
     "job": "51576466028-1-1798112095",
@@ -4538,6 +4538,11 @@
    },
    {
     "job": "52184574582-1-1798422476",
+    "minutos": 322,
+    "fim": "interrompido"
+   },
+   {
+    "job": "52245577472-1-1798441864",
     "minutos": 322,
     "fim": "interrompido"
    }
@@ -4716,5 +4721,31 @@
  "matriz_tentada": [
   "v022_S5"
  ],
- "matriz_idx": 3
+ "matriz_idx": 3,
+ "em_curso": {
+  "ciclo": 91,
+  "dir": "ciclo/ciclo_091",
+  "fase": "comparando",
+  "vigente_antes": "v082_MATRIZ",
+  "inicio": "28/12 09:34",
+  "g": {
+   "gerador": "requesty:google/gemma-4-31b-it",
+   "estrategia": "PACOTE_10",
+   "estrategia_desc": "Pacote dos itens mais repetidos do para dar 10 falta nas duas areas mais fracas",
+   "rejeitadas": []
+  },
+  "comparacao_inicio": 1798461476.7248805
+ },
+ "pacote_para": "v082_MATRIZ",
+ "pacote_ultimo_ciclo": 91,
+ "candidata_pendente": {
+  "nome": "c091_PACOTE_10",
+  "ciclo": 91,
+  "dir": "ciclo/ciclo_091",
+  "vigente": "v082_MATRIZ",
+  "estrategia": "PACOTE_10",
+  "gerador": "requesty:google/gemma-4-31b-it",
+  "fatias": 1,
+  "inicio": "28/12 09:37"
+ }
 }

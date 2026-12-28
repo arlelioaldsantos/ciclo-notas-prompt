@@ -1,0 +1,54 @@
+{
+ "label": "flm:auto",
+ "tentativas": [
+  {
+   "t": "28/12 09:38:28",
+   "texto": "{\"A1\": {\"nota\": 9.5, \"defeito\": \"A definição de 'colapso' e 'crise sistêmica' depende de limiares (PIB > 7-10%, crise financeira concomitante) que são amplamente subjetivos e não padronizados na literatura comparada; a hierarquia pré-definida ajuda, mas a aplicação prática em dados reais pode gerar discricionariedade.\"}, \"A2\": {\"nota\": 8.5, \"defeito\": \"A integração de ciclos (crédito, negócios, commodities, político-orçamentário) exige operacionalização quantitativa (filtros HP, fases de ciclo); o texto descreve os requisitos mas não fornece fórmulas ou códigos de implementação, o que pode dificultar a aplicação consistente por pesquisadores externos.\"}, \"A3\": {\"nota\": 8.0, \"defeito\": \"A distinção entre estresse doméstico de dívida em moeda local versus crises externas não tem limiares operacionais claros (ex.: 'encurtamento abrupto de prazos' sem valores numéricos); a descrição é qualitativa e pode gerar inconsistências na codificação de indicadores.\"}, \"A4\": {\"nota\": 7.5, \"defeito\": \"Indicadores fiscais como 'necessidade grossa de financiamento' e 'prêmio pago sobre títulos prefixados' são descritos sem fórmulas de cálculo exatas; a aplicação a dados de mercado (títulos pós-fixados, indexadores) requer ajustes que o prompt não detalha, arriscando medições imprecisas.\"}, \"A5\": {\"nota\": 8.5, \"defeito\": \"Mecanismos de transmissão de juros globais e fluxos de capital para horizonte 24-48m são bem descritos, mas a ligação específica com 'desvalorização nominal forte em 12 meses' e aceleração ante ano anterior carece de equações de ajuste que tornem a predição operacional.\"}, \"A6\": {\"nota\": 7.0, \"defeito\": \"A seção B6/B7 é extremamente detalhada, mas a aplicação a dados de emergentes enfrenta a falta de EBITDA por empresa e a dependência de fallbacks (crédito bancário/PIB, inadimplência); a qualidade da evidência depende inteiramente da disponibilidade de dados secundários, que o prompt reconhece como limitados.\"}, \"A7\": {\"nota\": 6.5, \"defeito\": \"Embora o protocolo de B10 seja completo, a operacionalização de índices como polarização política e risco institucional em dados de tempo real para países emergentes é complexa; a exigência de contraste 'caso sem crise' é forte, mas a disponibilidade de séries históricas consistentes para comparação é frequentemente restrita.\"}, \"A8\": {\"nota\": 9.0, \"defeito\": \"Os critérios de validação (OOS, tempo real vs revisado, overfitting) são rigorosos e bem definidos; o defeito apontado é a possível subnotificação de estudos que não seguem todas as salvaguardas, mas o próprio texto estabelece graus de evidência (A/B/C/D) que mitigam esse risco.\"}, \"A9\": {\"nota\": 8.0, \"defeito\": \"A meta de 200 estudos únicos e as cotas por bloco são ambiciosas; a estratégia de busca em três línguas e a inclusão de literatura cinzenta aumentam a carga de triagem, e o risco de inclusão de estudos de baixa metodologia existe se a filtragem não for rigorosa na prática.\"}, \"A10\": {\"nota\": 9.0, \"defeito\": \"As regras de honestidade e integridade (verificação de DOI/URL, prerregistro, verificação bibliográfica) são claras e fortes, mas a execução em lotes de 20-30 estudos exige controle de qualidade constante; o risco de erro humano na conferência de metadados é alto em volumes grandes.\"}}\n\nPARA_10_FALTA | A7 | O texto exige contraste explícito entre crise e períodos sem crise (caso_sem_crise, falsos alarmes) para A7, mas não fornece protocolos operacionais de como identificar e selecionar períodos de \"estabilidade\" ou \"não crise\" comparáveis no tempo e estrutura institucional para economias emergentes, tornando a aplicação prática desse contraste extremamente difícil sem bases de dados estruturadas de estabilidade política.",
+   "status": "recebida"
+  }
+ ],
+ "valido": true,
+ "concluido": true,
+ "notas": {
+  "A1": {
+   "nota": 9.5,
+   "defeito": "A definição de 'colapso' e 'crise sistêmica' depende de limiares (PIB > 7-10%, crise financeira concomitante) que são amplamente subjetivos e não padronizados na literatura comparada; a hierarquia pré-definida ajuda, mas a aplicação prática em dados reais pode gerar discricionariedade."
+  },
+  "A2": {
+   "nota": 8.5,
+   "defeito": "A integração de ciclos (crédito, negócios, commodities, político-orçamentário) exige operacionalização quantitativa (filtros HP, fases de ciclo); o texto descreve os requisitos mas não fornece fórmulas ou códigos de implementação, o que pode dificultar a aplicação consistente por pesquisadores externos."
+  },
+  "A3": {
+   "nota": 8.0,
+   "defeito": "A distinção entre estresse doméstico de dívida em moeda local versus crises externas não tem limiares operacionais claros (ex.: 'encurtamento abrupto de prazos' sem valores numéricos); a descrição é qualitativa e pode gerar inconsistências na codificação de indicadores."
+  },
+  "A4": {
+   "nota": 7.5,
+   "defeito": "Indicadores fiscais como 'necessidade grossa de financiamento' e 'prêmio pago sobre títulos prefixados' são descritos sem fórmulas de cálculo exatas; a aplicação a dados de mercado (títulos pós-fixados, indexadores) requer ajustes que o prompt não detalha, arriscando medições imprecisas."
+  },
+  "A5": {
+   "nota": 8.5,
+   "defeito": "Mecanismos de transmissão de juros globais e fluxos de capital para horizonte 24-48m são bem descritos, mas a ligação específica com 'desvalorização nominal forte em 12 meses' e aceleração ante ano anterior carece de equações de ajuste que tornem a predição operacional."
+  },
+  "A6": {
+   "nota": 7.0,
+   "defeito": "A seção B6/B7 é extremamente detalhada, mas a aplicação a dados de emergentes enfrenta a falta de EBITDA por empresa e a dependência de fallbacks (crédito bancário/PIB, inadimplência); a qualidade da evidência depende inteiramente da disponibilidade de dados secundários, que o prompt reconhece como limitados."
+  },
+  "A7": {
+   "nota": 6.5,
+   "defeito": "Embora o protocolo de B10 seja completo, a operacionalização de índices como polarização política e risco institucional em dados de tempo real para países emergentes é complexa; a exigência de contraste 'caso sem crise' é forte, mas a disponibilidade de séries históricas consistentes para comparação é frequentemente restrita."
+  },
+  "A8": {
+   "nota": 9.0,
+   "defeito": "Os critérios de validação (OOS, tempo real vs revisado, overfitting) são rigorosos e bem definidos; o defeito apontado é a possível subnotificação de estudos que não seguem todas as salvaguardas, mas o próprio texto estabelece graus de evidência (A/B/C/D) que mitigam esse risco."
+  },
+  "A9": {
+   "nota": 8.0,
+   "defeito": "A meta de 200 estudos únicos e as cotas por bloco são ambiciosas; a estratégia de busca em três línguas e a inclusão de literatura cinzenta aumentam a carga de triagem, e o risco de inclusão de estudos de baixa metodologia existe se a filtragem não for rigorosa na prática."
+  },
+  "A10": {
+   "nota": 9.0,
+   "defeito": "As regras de honestidade e integridade (verificação de DOI/URL, prerregistro, verificação bibliográfica) são claras e fortes, mas a execução em lotes de 20-30 estudos exige controle de qualidade constante; o risco de erro humano na conferência de metadados é alto em volumes grandes."
+  }
+ }
+}

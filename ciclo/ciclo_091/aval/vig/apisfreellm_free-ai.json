@@ -1,0 +1,54 @@
+{
+ "label": "apisfreellm:free-ai",
+ "tentativas": [
+  {
+   "t": "28/12 09:38:26",
+   "texto": "{\"A1\": {\"nota\": 9.5, \"defeito\": \"A definição de 'Grande Recessão' mistura critérios de magnitude (3-4%) e duração (6-8 trimestres) sem especificar qual é o critério primário de inclusão ou se ambos devem ser satisfeitos simultaneamente, o que pode gerar ambiguidade na seleção de episódios.\"}, \"A2\": {\"nota\": 9.0, \"defeito\": \"A integração de ciclos menciona métricas operacionais como 'hiato crédito/PIB', mas não especifica a fonte de dados ou o método de estimação desse hiato (ex.: filtro HP, regressão local), o que pode levar a inconsistências na mensuração do desacoplamento entre ciclos.\"}, \"A3\": {\"nota\": 9.0, \"defeito\": \"O bloco B3 não detalha como lidar com a defasagem de publicação de dados de juros reais em economias emergentes, nem especifica se a 'curva de juros' deve ser analisada em termos nominais ou reais, o que é crucial para a previsão de 24-48 meses.\"}, \"A4\": {\"nota\": 9.0, \"defeito\": \"A distinção entre estresse doméstico e crises de dívida externa é bem feita, mas o prompt não especifica como tratar a dívida em moeda estrangeira detida por agentes domésticos, um canal de transmissão importante para economias como a brasileira.\"}, \"A5\": {\"nota\": 9.0, \"defeito\": \"O bloco B1 menciona 'reservas em meses de importação', mas não especifica se deve usar importações de bens ou bens e serviços, nem a frequência de atualização das reservas, o que pode afetar a comparabilidade cross-country.\"}, \"A6\": {\"nota\": 8.5, \"defeito\": \"A definição de 'Empresas Zumbis' exige ICR < 1 por 3 anos consecutivos, mas o fallback para economias emergentes (razão juros/lucro bruto) não especifica se o lucro bruto deve ser ajustado por inflação ou se é nominal, o que pode distorcer a métrica em ambientes de alta inflação.\"}, \"A7\": {\"nota\": 9.0, \"defeito\": \"A operacionalização da independência do banco central (IBC) distingue jure e de facto, mas não especifica como lidar com a divergência entre as duas métricas quando uma indica alta independência e a outra baixa, nem qual peso dar a cada uma na análise.\"}, \"A8\": {\"nota\": 9.5, \"defeito\": \"A seção de econometria é robusta, mas não menciona explicitamente o tratamento de dados revisados (real-time data vs. vintage data) para variáveis de alta frequência como o PIB, o que é crítico para evitar viés de antecipação em modelos de previsão.\"}, \"A9\": {\"nota\": 9.0, \"defeito\": \"A estratégia de busca é detalhada, mas não especifica como lidar com a 'literatura cinzenta' em idiomas não oficiais (ex.: russo, turco), limitando a cobertura de países emergentes não latinos ou não anglófonos.\"}, \"A10\": {\"nota\": 9.5, \"defeito\": \"As regras de integridade são claras, mas não especificam como lidar com estudos que usam dados proprietários não públicos, o que pode limitar a replicabilidade e a verificação de DOI/URL para alguns estudos de bancos centrais ou instituições financeiras.\"}}\n\nPARA_10_FALTA | A6 | Especificar se o lucro bruto no fallback de empresas zumbis deve ser deflacionado ou nominal, e definir claramente o tratamento de dívidas em moeda estrangeira detidas por agentes domésticos no bloco B2.",
+   "status": "recebida"
+  }
+ ],
+ "valido": true,
+ "concluido": true,
+ "notas": {
+  "A1": {
+   "nota": 9.5,
+   "defeito": "A definição de 'Grande Recessão' mistura critérios de magnitude (3-4%) e duração (6-8 trimestres) sem especificar qual é o critério primário de inclusão ou se ambos devem ser satisfeitos simultaneamente, o que pode gerar ambiguidade na seleção de episódios."
+  },
+  "A2": {
+   "nota": 9.0,
+   "defeito": "A integração de ciclos menciona métricas operacionais como 'hiato crédito/PIB', mas não especifica a fonte de dados ou o método de estimação desse hiato (ex.: filtro HP, regressão local), o que pode levar a inconsistências na mensuração do desacoplamento entre ciclos."
+  },
+  "A3": {
+   "nota": 9.0,
+   "defeito": "O bloco B3 não detalha como lidar com a defasagem de publicação de dados de juros reais em economias emergentes, nem especifica se a 'curva de juros' deve ser analisada em termos nominais ou reais, o que é crucial para a previsão de 24-48 meses."
+  },
+  "A4": {
+   "nota": 9.0,
+   "defeito": "A distinção entre estresse doméstico e crises de dívida externa é bem feita, mas o prompt não especifica como tratar a dívida em moeda estrangeira detida por agentes domésticos, um canal de transmissão importante para economias como a brasileira."
+  },
+  "A5": {
+   "nota": 9.0,
+   "defeito": "O bloco B1 menciona 'reservas em meses de importação', mas não especifica se deve usar importações de bens ou bens e serviços, nem a frequência de atualização das reservas, o que pode afetar a comparabilidade cross-country."
+  },
+  "A6": {
+   "nota": 8.5,
+   "defeito": "A definição de 'Empresas Zumbis' exige ICR < 1 por 3 anos consecutivos, mas o fallback para economias emergentes (razão juros/lucro bruto) não especifica se o lucro bruto deve ser ajustado por inflação ou se é nominal, o que pode distorcer a métrica em ambientes de alta inflação."
+  },
+  "A7": {
+   "nota": 9.0,
+   "defeito": "A operacionalização da independência do banco central (IBC) distingue jure e de facto, mas não especifica como lidar com a divergência entre as duas métricas quando uma indica alta independência e a outra baixa, nem qual peso dar a cada uma na análise."
+  },
+  "A8": {
+   "nota": 9.5,
+   "defeito": "A seção de econometria é robusta, mas não menciona explicitamente o tratamento de dados revisados (real-time data vs. vintage data) para variáveis de alta frequência como o PIB, o que é crítico para evitar viés de antecipação em modelos de previsão."
+  },
+  "A9": {
+   "nota": 9.0,
+   "defeito": "A estratégia de busca é detalhada, mas não especifica como lidar com a 'literatura cinzenta' em idiomas não oficiais (ex.: russo, turco), limitando a cobertura de países emergentes não latinos ou não anglófonos."
+  },
+  "A10": {
+   "nota": 9.5,
+   "defeito": "As regras de integridade são claras, mas não especificam como lidar com estudos que usam dados proprietários não públicos, o que pode limitar a replicabilidade e a verificação de DOI/URL para alguns estudos de bancos centrais ou instituições financeiras."
+  }
+ }
+}

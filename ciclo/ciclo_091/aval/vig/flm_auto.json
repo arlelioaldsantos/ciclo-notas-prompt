@@ -1,0 +1,54 @@
+{
+ "label": "flm:auto",
+ "tentativas": [
+  {
+   "t": "28/12 09:39:11",
+   "texto": "{\"A1\": {\"nota\": 9.5, \"defeito\": \"A definição de 'colapso' como 'queda acumulada do PIB acima de 7% a 10%' é ampla e pode sobrepor-se a recessões cíclicas profundas sem crise sistêmica; a hierarquia de classificação (colapso > crise de dívida > etc.) é robusta, mas os limiares percentuais sugeridos poderiam ser mais precisos ou ancorados em episódios históricos específicos para evitar subjetividade.\"}, \"A2\": {\"nota\": 9.0, \"defeito\": \"A integração de ciclos (crédito vs. negócios vs. commodities vs. político-orçamentário) é bem descrita, mas o texto não fornece métricas operacionais prontas para datação desses ciclos em dados brasileiros (ex.: não define exatamente como calcular o 'hiato crédito/PIB' ou os picos-vales do ciclo de commodities usando bases disponíveis).\"}, \"A3\": {\"nota\": 8.5, \"defeito\": \"O bloco B3 cobre juro básico, inclinação da curva e inflação, mas a interação específica com a composição da dívida pública (pós-fixada vs. prefixada) e os indicadores de estresse doméstico na rolagem (leilões desertos, encurtamento de prazo) poderiam ter exemplos operacionais ou fórmulas de cálculo mais detalhadas para aplicação imediata.\"}, \"A4\": {\"nota\": 8.0, \"defeito\": \"O bloco B2 discute bem dívida bruta/liquida, composição e (r-g), mas a distinção entre 'estresse doméstico' e 'crise de dívida externa' para países com dívida majoritariamente em moeda local poderia incluir mais indicadores operacionais concretos (ex.: frequência de leilões, margem de underwriting de títulos) e menos conceitos gerais.\"}, \"A5\": {\"nota\": 9.2, \"defeito\": \"A cobertura de B1 (externo) e B8 (commodities) é completa, com mecanismos de transmissão claros (juros globais, termos de troca). No entanto, a relação entre posição de investimento internacional, EMBI/CDS e a defasagem de 24-48 meses poderia ter exemplos numéricos ou estudos de caso ilustrativos de como esses indicadores se comportaram antes de crises em economias comparáveis.\"}, \"A6\": {\"nota\": 7.5, \"defeito\": \"A seção B6/B7 é extremamente detalhada teóricamente, mas os 'fallbacks obrigatórios' para dados de EBITDA/empresas zumbis são descritivos e não fornecem fórmulas de cálculo ou fontes de dados específicas (ex.: qual exatamente o índice SCR do BC do Brasil a ser usado ou a composição exata da dívida corporativa em moeda estrangeira). A regra de exclusão flexível é boa, mas a prática de mapear vulnerabilidade sem os dados padrão deixa lacunas operacionais.\"}, \"A7\": {\"nota\": 8.8, \"defeito\": \"O bloco B10 tem ótima operacionalização de índices (EPU, IBC de jure/de facto, regras fiscais, polarização), mas a seção de 'interação dentro de B10 e com outros blocos' é muito genérica ('registre se o estudo avalia a interação quantitativa'). Não há exemplos de como testar estatisticamente polarização × independência do BC ou fragmentação × cumprimento de regras fiscais, o que inviabiliza a aplicação prática imediata.\"}, \"A8\": {\"nota\": 9.8, \"defeito\": \"Nenhum relevante. A seção 5 cobre validação OOS, tempo real vs revisado, sobreajuste, métricas e estabilidade cross-country com precisão cirúrgica. Todos os critérios essenciais para revisão sistemática de modelos de previsão estão explicitamente definidos e são operacionalizáveis.\"}, \"A9\": {\"nota\": 8.2, \"defeito\": \"A estratégia de busca combina blocos + evento + horizonte + país em três línguas e usa strings booleanas exemplificadas, mas o protocolo não inclui uma lista de strings prontas para as diversas combinações (ex.: não há strings prontas para 'polarização × não crise' ou 'empresas zumbis × falso alarme'). A meta de 200+ estudos é clara, mas a execução prática de cobertura sistemática por strings faltaria um roteiro de busca mais granular por bloco.\"}, \"A10\": {\"nota\": 9.0, \"defeito\": \"A seção 9 (honestidade e integridade) e 10 (execução em lotes) são muito fortes em regras de conduta, mas o protocolo de cobertura e disponibilidade (B10) para índices políticos tem fallbacks complexos e a regra de 'não inclua indicador sem fonte operacional identificada' poderia gerar exclusões automáticas de indicadores relevantes se a fonte não for encontrada rapidamente, dificultando a cobertura completa de B10 em um primeiro levantamento.\"}}",
+   "status": "recebida"
+  }
+ ],
+ "valido": true,
+ "concluido": true,
+ "notas": {
+  "A1": {
+   "nota": 9.5,
+   "defeito": "A definição de 'colapso' como 'queda acumulada do PIB acima de 7% a 10%' é ampla e pode sobrepor-se a recessões cíclicas profundas sem crise sistêmica; a hierarquia de classificação (colapso > crise de dívida > etc.) é robusta, mas os limiares percentuais sugeridos poderiam ser mais precisos ou ancorados em episódios históricos específicos para evitar subjetividade."
+  },
+  "A2": {
+   "nota": 9.0,
+   "defeito": "A integração de ciclos (crédito vs. negócios vs. commodities vs. político-orçamentário) é bem descrita, mas o texto não fornece métricas operacionais prontas para datação desses ciclos em dados brasileiros (ex.: não define exatamente como calcular o 'hiato crédito/PIB' ou os picos-vales do ciclo de commodities usando bases disponíveis)."
+  },
+  "A3": {
+   "nota": 8.5,
+   "defeito": "O bloco B3 cobre juro básico, inclinação da curva e inflação, mas a interação específica com a composição da dívida pública (pós-fixada vs. prefixada) e os indicadores de estresse doméstico na rolagem (leilões desertos, encurtamento de prazo) poderiam ter exemplos operacionais ou fórmulas de cálculo mais detalhadas para aplicação imediata."
+  },
+  "A4": {
+   "nota": 8.0,
+   "defeito": "O bloco B2 discute bem dívida bruta/liquida, composição e (r-g), mas a distinção entre 'estresse doméstico' e 'crise de dívida externa' para países com dívida majoritariamente em moeda local poderia incluir mais indicadores operacionais concretos (ex.: frequência de leilões, margem de underwriting de títulos) e menos conceitos gerais."
+  },
+  "A5": {
+   "nota": 9.2,
+   "defeito": "A cobertura de B1 (externo) e B8 (commodities) é completa, com mecanismos de transmissão claros (juros globais, termos de troca). No entanto, a relação entre posição de investimento internacional, EMBI/CDS e a defasagem de 24-48 meses poderia ter exemplos numéricos ou estudos de caso ilustrativos de como esses indicadores se comportaram antes de crises em economias comparáveis."
+  },
+  "A6": {
+   "nota": 7.5,
+   "defeito": "A seção B6/B7 é extremamente detalhada teóricamente, mas os 'fallbacks obrigatórios' para dados de EBITDA/empresas zumbis são descritivos e não fornecem fórmulas de cálculo ou fontes de dados específicas (ex.: qual exatamente o índice SCR do BC do Brasil a ser usado ou a composição exata da dívida corporativa em moeda estrangeira). A regra de exclusão flexível é boa, mas a prática de mapear vulnerabilidade sem os dados padrão deixa lacunas operacionais."
+  },
+  "A7": {
+   "nota": 8.8,
+   "defeito": "O bloco B10 tem ótima operacionalização de índices (EPU, IBC de jure/de facto, regras fiscais, polarização), mas a seção de 'interação dentro de B10 e com outros blocos' é muito genérica ('registre se o estudo avalia a interação quantitativa'). Não há exemplos de como testar estatisticamente polarização × independência do BC ou fragmentação × cumprimento de regras fiscais, o que inviabiliza a aplicação prática imediata."
+  },
+  "A8": {
+   "nota": 9.8,
+   "defeito": "Nenhum relevante. A seção 5 cobre validação OOS, tempo real vs revisado, sobreajuste, métricas e estabilidade cross-country com precisão cirúrgica. Todos os critérios essenciais para revisão sistemática de modelos de previsão estão explicitamente definidos e são operacionalizáveis."
+  },
+  "A9": {
+   "nota": 8.2,
+   "defeito": "A estratégia de busca combina blocos + evento + horizonte + país em três línguas e usa strings booleanas exemplificadas, mas o protocolo não inclui uma lista de strings prontas para as diversas combinações (ex.: não há strings prontas para 'polarização × não crise' ou 'empresas zumbis × falso alarme'). A meta de 200+ estudos é clara, mas a execução prática de cobertura sistemática por strings faltaria um roteiro de busca mais granular por bloco."
+  },
+  "A10": {
+   "nota": 9.0,
+   "defeito": "A seção 9 (honestidade e integridade) e 10 (execução em lotes) são muito fortes em regras de conduta, mas o protocolo de cobertura e disponibilidade (B10) para índices políticos tem fallbacks complexos e a regra de 'não inclua indicador sem fonte operacional identificada' poderia gerar exclusões automáticas de indicadores relevantes se a fonte não for encontrada rapidamente, dificultando a cobertura completa de B10 em um primeiro levantamento."
+  }
+ }
+}
