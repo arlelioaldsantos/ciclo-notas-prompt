@@ -1,6 +1,6 @@
 # Relatório do ciclo de melhoria do prompt de coleta de estudos
 
-Atualizado em 28/12/2026 10:33 (horário de Brasília). Em andamento; o ciclo segue até a meta ou até o teto de minutos do GitHub.
+Atualizado em 28/12/2026 11:31 (horário de Brasília). Em andamento; o ciclo segue até a meta ou até o teto de minutos do GitHub.
 
 Meta pedida: nota mínima 9,5 e média 9,9 em cada área. A meta não é informada aos avaliadores.
 
@@ -124,6 +124,7 @@ Regra de troca: ganho pareado médio por avaliador acima do ruído medido (0,17)
 | 89 | S7 | sealion:aisingapore/Qwen-SEA-LION-v5-397B-A17B-Plus-NVFP4 | rejeitada | - | - | - | - | candidata rejeitada na validação |
 | 90 | S8 | mistral:ministral-14b-latest | rejeitada | - | - | - | - | candidata rejeitada na validação |
 | 91 | PACOTE_10 | requesty:google/gemma-4-31b-it | c091_PACOTE_10 | 31 | 8,94 | 8,87 | -0,07 | vigente mantida apos votos acumulados (31 pares, ganho -0.073, limiar 0.177; alvo de pares atingido) |
+| 92 | PACOTE_10 | requesty:google/gemma-4-31b-it | c092_PACOTE_10 | 33 | 8,95 | 8,91 | -0,04 | vigente mantida apos votos acumulados (33 pares, ganho -0.042, limiar 0.195; alvo de pares atingido) |
 
 Candidatas rejeitadas na validação:
 
@@ -186,7 +187,7 @@ Candidatas rejeitadas na validação:
 - ciclo 89 (sealion:aisingapore/Qwen-SEA-LION-v5-397B-A17B-Plus-NVFP4, S7): sealion:aisingapore/Qwen-SEA-LION-v5-397B-A17B-Plus-NVFP4: numeros novos (possivelmente inventados): 100
 - ciclo 90 (mistral:ministral-14b-latest, S8): mistral:ministral-14b-latest: longa demais (6572 palavras); numeros novos (possivelmente inventados): 0.05, 0.10, 0.3, 0.4, 0.5, 1.1, 1.2, 1.5
 
-Estratégias já tentadas: ciclo 71: S6 por requesty:google/gemma-4-31b-it; ciclo 72: S7 por regolo:qwen3.5-122b; ciclo 73: S8 por sealion:aisingapore/Nemotron-SEA-LION-v4.8-120B-A12B; ciclo 75: S1 por regolo:gpt-oss-120b; ciclo 76: S2 por requesty:google/gemma-4-31b-it; ciclo 77: S3 por regolo:glm5.3; ciclo 78: S4 por tokenharbor:deepseek-v4.1-flash:free; ciclo 79: S5 por orcarouter:z-ai/glm-5.3-flash-free; ciclo 80: S6 por vaaya:openai/gpt-oss-120b:free; ciclo 81: S7 por nvidia:nvidia/nemotron-3.5-super-vl-120b-a12b; ciclo 82: MATRIZ por cohere:command-a-03-2025; ciclo 83: S1 por regolo:glm5.3; ciclo 84: S2 por zai:glm-4.7-flash; ciclo 85: S3 por regolo:qwen3.5-122b; ciclo 86: S4 por sealion:aisingapore/Nemotron-SEA-LION-v4.8-120B-A12B; ciclo 87: S5 por gemini:gemini-3.5-flash; ciclo 88: S6 por gemini:gemini-3.8-flash; ciclo 89: S7 por sealion:aisingapore/Qwen-SEA-LION-v5-397B-A17B-Plus-NVFP4; ciclo 90: S8 por mistral:ministral-14b-latest; ciclo 91: PACOTE_10 por requesty:google/gemma-4-31b-it
+Estratégias já tentadas: ciclo 72: S7 por regolo:qwen3.5-122b; ciclo 73: S8 por sealion:aisingapore/Nemotron-SEA-LION-v4.8-120B-A12B; ciclo 75: S1 por regolo:gpt-oss-120b; ciclo 76: S2 por requesty:google/gemma-4-31b-it; ciclo 77: S3 por regolo:glm5.3; ciclo 78: S4 por tokenharbor:deepseek-v4.1-flash:free; ciclo 79: S5 por orcarouter:z-ai/glm-5.3-flash-free; ciclo 80: S6 por vaaya:openai/gpt-oss-120b:free; ciclo 81: S7 por nvidia:nvidia/nemotron-3.5-super-vl-120b-a12b; ciclo 82: MATRIZ por cohere:command-a-03-2025; ciclo 83: S1 por regolo:glm5.3; ciclo 84: S2 por zai:glm-4.7-flash; ciclo 85: S3 por regolo:qwen3.5-122b; ciclo 86: S4 por sealion:aisingapore/Nemotron-SEA-LION-v4.8-120B-A12B; ciclo 87: S5 por gemini:gemini-3.5-flash; ciclo 88: S6 por gemini:gemini-3.8-flash; ciclo 89: S7 por sealion:aisingapore/Qwen-SEA-LION-v5-397B-A17B-Plus-NVFP4; ciclo 90: S8 por mistral:ministral-14b-latest; ciclo 91: PACOTE_10 por requesty:google/gemma-4-31b-it; ciclo 92: PACOTE_10 por requesty:google/gemma-4-31b-it
 
 ## Participantes da vigente (94)
 
@@ -234,7 +235,7 @@ gemini:gemini-3.5-flash-lite, gemini:gemini-flash-lite-latest, openrouter:nvidia
 - nvidia:nvidia/nemotron-3.5-bolt-e4b: outro erro
 - nvidia:stepfun-ai/step-5-preview: outro erro
 - nvidia:minimaxai/minimax-m3.1-flash: outro erro
-- nvidia:moonshotai/kimi-k3.1-pro: ainda nao chamado
+- nvidia:moonshotai/kimi-k3.1-pro: outro erro
 - nvidia:thinkingmachines/inkling-2-mini: ainda nao chamado
 - nvidia:thinkingmachines/inkling-2-small: ainda nao chamado
 - nvidia:qwen/qwen4-35b-a3b: ainda nao chamado
@@ -249,7 +250,7 @@ gemini:gemini-3.5-flash-lite, gemini:gemini-flash-lite-latest, openrouter:nvidia
 - cohere:tiny-aya-global: limite de taxa (429)
 - cohere:tiny-aya-earth: limite de taxa (429)
 - cohere:tiny-aya-fire: limite de taxa (429)
-- cohere:tiny-aya-water: ainda nao chamado
+- cohere:tiny-aya-water: limite de taxa (429)
 - kilo:recursive/flint-v1.1:free: outro erro
 - kilo:~recursive/flint-latest:free: outro erro
 - aihorde:koboldcpp/gemma-4-31B-it-heretic: incapaz de ler o prompt inteiro: AI Horde: o pool envia max_context_length=1024; nao le o prompt inteiro (~2.700 palavras)
@@ -406,7 +407,7 @@ gemini:gemini-3.5-flash-lite, gemini:gemini-flash-lite-latest, openrouter:nvidia
 - grexlabs:inclusionai/ling-3.2-flash:free: sem JSON final (resposta truncada ou fora do formato)
 - grexlabs:recursive/flint-v1.0:free: sem JSON final (resposta truncada ou fora do formato)
 - grexlabs:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free: sem JSON final (resposta truncada ou fora do formato)
-- grexlabs:google/gemma-4-31b-it:free: contexto pequeno
+- grexlabs:google/gemma-4-31b-it:free: sem JSON final (resposta truncada ou fora do formato)
 - grexlabs:google/gemma-4-26b-a4b-it:free: limite de taxa (429)
 - malibu:glm-5.3-flash-uncensored: limite de taxa (429)
 - tensornet:qwen/qwen3-14b: contexto pequeno
@@ -423,8 +424,8 @@ gemini:gemini-3.5-flash-lite, gemini:gemini-flash-lite-latest, openrouter:nvidia
 
 Modelos no pool atual: 314. Capazes de ler o prompt inteiro: 265. Incapazes: 49.
 
-Rodada de fundo da versão vigente (incorporada a este processo): em andamento; ultima fatia em 28/12 10:33.
+Rodada de fundo da versão vigente (incorporada a este processo): em andamento; ultima fatia em 28/12 11:31.
 
-Minutos do GitHub usados (acumulado, com preparo, arredondado para cima): 3044 de 1000000.
+Minutos do GitHub usados (acumulado, com preparo, arredondado para cima): 3103 de 1000000.
 
 Provedores com cota diária esgotada agora: aethercomputee, bazaarlink, cheapllm, cloudflare, freeai, gemini, inferaft, inferall, kenari, kiosapi, malibu, orcarouter, regolo, supertoken, synap, vaaya, xkiro
