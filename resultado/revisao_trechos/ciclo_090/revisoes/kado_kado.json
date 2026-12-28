@@ -1,0 +1,37 @@
+{
+ "label": "kado:kado",
+ "tipo": "longo",
+ "trecho": 4,
+ "n_trechos": 5,
+ "ok": true,
+ "defeitos": [
+  {
+   "area": "A9",
+   "problema": "A lista de termos mistura blocos (externo, fiscal, monetário, crédito, câmbio, empresas, política) sem mapear cada termo ao bloco/cota correspondente, impedindo verificar se as cotas mínimas (B1–B11) serão cobertas",
+   "falta": "Falta uma matriz termo→bloco→cota que garanta cobertura explícita de cada bloco e permita auditar lacunas por bloco"
+  },
+  {
+   "area": "A1",
+   "problema": "O trecho não define operacionalmente \"grande recessão\" ou \"colapso\" (critério de profundidade/duração, datação, fonte do episódio) nem como o horizonte 24–48 meses será medido (antecedência do pico, do início ou da datação ex-post)",
+   "falta": "Falta definição operacional do evento-alvo e regra de contagem do horizonte, com fontes de datação aceitas"
+  },
+  {
+   "area": "A9",
+   "problema": "As strings de exemplo usam \"24 months\"/\"48 months\" como termos de busca textual, o que raramente aparece nos resumos e produzirá baixa recuperação; não há orientação para buscar por horizonte via método (out-of-sample, h=24, h=48) nem para separar buscas por bloco",
+   "falta": "Falta orientação de que o horizonte deve ser filtrado na triagem/extração, não na string, e strings específicas por bloco"
+  },
+  {
+   "area": "A10",
+   "problema": "O protocolo exige registrar strings, filtros, hits e base, mas não define critério de suficiência (quantos hits mínimos, o que fazer se a string retornar zero/poucos), nem ordem/padronização dos filtros (idioma, período, tipo), gerando registros incomparáveis entre lotes",
+   "falta": "Falta regra de suficiência e padronização de filtros e de registro por base, com procedimento para strings com baixa recuperação"
+  },
+  {
+   "area": "A8",
+   "problema": "A estratégia não orienta a busca por estudos com validação fora da amostra, dados em tempo real/vintage e avaliação de falsos alarmes de forma sistemática (apenas cita termos), apesar de o grau_evidencia depender disso; também não há instrução para buscar o contraste \"não crise\" além de termos soltos",
+   "falta": "Falta exigir, na string e na triagem, recuperação sistemática de estudos com validação out-of-sample, vintage/real-time e avaliação de falsos alarmes, com termos e filtros dedicados"
+  }
+ ],
+ "erro": null,
+ "resposta": "DEFEITO | A9 estratégia de busca e cobertura 200+ | A lista de termos mistura blocos (externo, fiscal, monetário, crédito, câmbio, empresas, política) sem mapear cada termo ao bloco/cota correspondente, impedindo verificar se as cotas mínimas (B1–B11) serão cobertas | Falta uma matriz termo→bloco→cota que garanta cobertura explícita de cada bloco e permita auditar lacunas por bloco\nDEFEITO | A1 definição do evento e horizontes 24-48 meses | O trecho não define operacionalmente \"grande recessão\" ou \"colapso\" (critério de profundidade/duração, datação, fonte do episódio) nem como o horizonte 24–48 meses será medido (antecedência do pico, do início ou da datação ex-post) | Falta definição operacional do evento-alvo e regra de contagem do horizonte, com fontes de datação aceitas\nDEFEITO | A9 estratégia de busca e cobertura 200+ | As strings de exemplo usam \"24 months\"/\"48 months\" como termos de busca textual, o que raramente aparece nos resumos e produzirá baixa recuperação; não há orientação para buscar por horizonte via método (out-of-sample, h=24, h=48) nem para separar buscas por bloco | Falta orientação de que o horizonte deve ser filtrado na triagem/extração, não na string, e strings específicas por bloco\nDEFEITO | A10 integridade das fontes e clareza de execução | O protocolo exige registrar strings, filtros, hits e base, mas não define critério de suficiência (quantos hits mínimos, o que fazer se a string retornar zero/poucos), nem ordem/padronização dos filtros (idioma, período, tipo), gerando registros incomparáveis entre lotes | Falta regra de suficiência e padronização de filtros e de registro por base, com procedimento para strings com baixa recuperação\nDEFEITO | A8 econometria e validação | A estratégia não orienta a busca por estudos com validação fora da amostra, dados em tempo real/vintage e avaliação de falsos alarmes de forma sistemática (apenas cita termos), apesar de o grau_evidencia depender disso; também não há instrução para buscar o contraste \"não crise\" além de termos soltos | Falta exigir, na string e na triagem, recuperação sistemática de estudos com validação out-of-sample, vintage/real-time e avaliação de falsos alarmes, com termos e filtros dedicados",
+ "quando": "28/12 09:01"
+}

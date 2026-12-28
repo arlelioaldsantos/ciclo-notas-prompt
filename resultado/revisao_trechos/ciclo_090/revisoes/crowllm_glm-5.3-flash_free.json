@@ -1,0 +1,32 @@
+{
+ "label": "crowllm:glm-5.3-flash:free",
+ "tipo": "longo",
+ "trecho": 5,
+ "n_trechos": 5,
+ "ok": true,
+ "defeitos": [
+  {
+   "area": "A1",
+   "problema": "O trecho 5 não contém a definição operacional do evento-alvo nem a especificação dos horizontes H0-H3; apenas repete \"24 a 48 meses\" sem critérios de datagem, limiar de queda do PIB, definição de \"grande recessão\" ou \"colapso\" para o caso brasileiro",
+   "falta": "Faltam os critérios de elegibilidade temporal e a matriz de correspondência entre eventos históricos brasileiros e horizontes de antecedência"
+  },
+  {
+   "area": "A9",
+   "problema": "A seção 10 lista lotes temáticos mas não fornece strings de busca, operadores booleanos, filtros de idioma/período, nem lógica de combinação entre bases",
+   "falta": "Faltam as strings concretas (ex.: \"early warning indicators\", \"leading indicators recession\", \"credit crunch prediction\") e a lista de bases prioritárias (EconLit, Web of Science, Scopus, RePEc)"
+  },
+  {
+   "area": "A8",
+   "problema": "O trecho menciona \"comparações com períodos sem crise\" e \"fallbacks de dados\" mas não especifica métodos econométricos, critérios de validação (ex.: out-of-sample, rolling windows), nem armadilhas a evitar (ex.: overfitting, look-ahead bias)",
+   "falta": "Faltam os critérios metodológicos mínimos: quais modelos (Probit/Tobit, ML, DSGE), janelas de estimação, métricas de acurácia e thresholds de desempenho"
+  },
+  {
+   "area": "A9",
+   "problema": "A meta de \"200+",
+   "falta": ""
+  }
+ ],
+ "erro": null,
+ "resposta": "DEFEITO | A1 | O trecho 5 não contém a definição operacional do evento-alvo nem a especificação dos horizontes H0-H3; apenas repete \"24 a 48 meses\" sem critérios de datagem, limiar de queda do PIB, definição de \"grande recessão\" ou \"colapso\" para o caso brasileiro | Faltam os critérios de elegibilidade temporal e a matriz de correspondência entre eventos históricos brasileiros e horizontes de antecedência\nDEFEITO | A9 | A seção 10 lista lotes temáticos mas não fornece strings de busca, operadores booleanos, filtros de idioma/período, nem lógica de combinação entre bases | Faltam as strings concretas (ex.: \"early warning indicators\", \"leading indicators recession\", \"credit crunch prediction\") e a lista de bases prioritárias (EconLit, Web of Science, Scopus, RePEc)\nDEFEITO | A8 | O trecho menciona \"comparações com períodos sem crise\" e \"fallbacks de dados\" mas não especifica métodos econométricos, critérios de validação (ex.: out-of-sample, rolling windows), nem armadilhas a evitar (ex.: overfitting, look-ahead bias) | Faltam os critérios metodológicos mínimos: quais modelos (Probit/Tobit, ML, DSGE), janelas de estimação, métricas de acurácia e thresholds de desempenho\nDEFEITO | A9 | A meta de \"200+",
+ "quando": "28/12 09:02"
+}

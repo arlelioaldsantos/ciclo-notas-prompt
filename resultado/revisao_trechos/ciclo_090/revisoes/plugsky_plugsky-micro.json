@@ -1,0 +1,37 @@
+{
+ "label": "plugsky:plugsky-micro",
+ "tipo": "longo",
+ "trecho": 1,
+ "n_trechos": 5,
+ "ok": true,
+ "defeitos": [
+  {
+   "area": "A9",
+   "problema": "O trecho solicita \"busca real na web e em bases acadêmicas\" mas não define estratégias concretas de busca (palavras-chave, operadores booleanos, filtros de data, idiomas ou fontes específicas), o que torna a execução prática impossível de padronizar.",
+   "falta": "Falta especificar strings de busca, filtros de período (últimos X anos), operadores (AND/OR/NOT) e fontes prioritárias (Scopus, Web of Science, JSTOR, RePEc, FRED, Banco Mundial) para garantir cobertura de 200+ estudos."
+  },
+  {
+   "area": "A1",
+   "problema": "A definição de \"grande recessão\" usa limiares percentuais (3% a 4% ou 7% a 10%) sem ancoragem em dados históricos brasileiros, tornando a aplicação prática dependente de escolhas arbitrárias do pesquisador.",
+   "falta": "Deveria ancorar os limiares percentuais à distribuição histórica do PIB brasileiro (ex.: queda acima do percentil 90 ou 95 da série histórica de contrações trimestrais) e especificar se usa dados dessazonalizados ou brutos."
+  },
+  {
+   "area": "A8",
+   "problema": "A seção de \"economiaometria e validacao\" é extremamente genérica, exigindo apenas que o estudo \"especifique sobreposição de ciclos\" sem definir métricas de validade estatística, testes de out-of-sample ou robustez dos modelos.",
+   "falta": "Falha em exigir critérios mínimos de validade: testes de significância estatística, validação fora da amostra (out-of-sample), testes de quebra de estrutura ou comparação com modelos de referência (ex.: probit/logit de recessão)."
+  },
+  {
+   "area": "A5",
+   "problema": "A categoria \"externo, cambio e commodities\" trata apenas de variáveis isoladas (pressão cambial, desvalorização), ignorando a interação crítica com preços de commodities e termos de troca em economias emergentes exportadoras.",
+   "falta": "Deveria incluir indicadores de termos de troca (preço de exportações/importações), preços de commodities específicas (petróleo, minério) e o mecanismo de transmissão da volatilidade externa para o balanço de pagamentos interno."
+  },
+  {
+   "area": "A6",
+   "problema": "A descrição de \"empresas, familias e emprego\" foca em agregados macroeconômicos e não define indicadores microfundamentais (desemprego, inadimplência, quebra de empresas) com frequência mensal/trimestral para o horizonte de 24-48 meses.",
+   "falta": "Falta especificar indicadores de frequência adequada (PNAD, CAGED, SPC/Serasa para crédito/desemprego) e como esses variáveis se comportam nos 24-48 meses anteriores ao evento, diferenciando antecipação de consequência."
+  }
+ ],
+ "erro": null,
+ "resposta": "DEFEITO | A9 | O trecho solicita \"busca real na web e em bases acadêmicas\" mas não define estratégias concretas de busca (palavras-chave, operadores booleanos, filtros de data, idiomas ou fontes específicas), o que torna a execução prática impossível de padronizar. | Falta especificar strings de busca, filtros de período (últimos X anos), operadores (AND/OR/NOT) e fontes prioritárias (Scopus, Web of Science, JSTOR, RePEc, FRED, Banco Mundial) para garantir cobertura de 200+ estudos. |\nDEFEITO | A1 | A definição de \"grande recessão\" usa limiares percentuais (3% a 4% ou 7% a 10%) sem ancoragem em dados históricos brasileiros, tornando a aplicação prática dependente de escolhas arbitrárias do pesquisador. | Deveria ancorar os limiares percentuais à distribuição histórica do PIB brasileiro (ex.: queda acima do percentil 90 ou 95 da série histórica de contrações trimestrais) e especificar se usa dados dessazonalizados ou brutos. |\nDEFEITO | A8 | A seção de \"economiaometria e validacao\" é extremamente genérica, exigindo apenas que o estudo \"especifique sobreposição de ciclos\" sem definir métricas de validade estatística, testes de out-of-sample ou robustez dos modelos. | Falha em exigir critérios mínimos de validade: testes de significância estatística, validação fora da amostra (out-of-sample), testes de quebra de estrutura ou comparação com modelos de referência (ex.: probit/logit de recessão). |\nDEFEITO | A5 | A categoria \"externo, cambio e commodities\" trata apenas de variáveis isoladas (pressão cambial, desvalorização), ignorando a interação crítica com preços de commodities e termos de troca em economias emergentes exportadoras. | Deveria incluir indicadores de termos de troca (preço de exportações/importações), preços de commodities específicas (petróleo, minério) e o mecanismo de transmissão da volatilidade externa para o balanço de pagamentos interno. |\nDEFEITO | A6 | A descrição de \"empresas, familias e emprego\" foca em agregados macroeconômicos e não define indicadores microfundamentais (desemprego, inadimplência, quebra de empresas) com frequência mensal/trimestral para o horizonte de 24-48 meses. | Falta especificar indicadores de frequência adequada (PNAD, CAGED, SPC/Serasa para crédito/desemprego) e como esses variáveis se comportam nos 24-48 meses anteriores ao evento, diferenciando antecipação de consequência.",
+ "quando": "28/12 09:02"
+}

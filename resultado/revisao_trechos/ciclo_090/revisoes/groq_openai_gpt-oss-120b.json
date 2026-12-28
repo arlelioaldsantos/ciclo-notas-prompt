@@ -1,0 +1,37 @@
+{
+ "label": "groq:openai/gpt-oss-120b",
+ "tipo": "longo",
+ "trecho": 4,
+ "n_trechos": 5,
+ "ok": true,
+ "defeitos": [
+  {
+   "area": "A1",
+   "problema": "O trecho não fornece definição operacional clara do “evento” (recessão ou crise) nem critérios específicos para o horizonte de 24‑48 meses, gerando ambiguidade na seleção dos estudos.",
+   "falta": "Incluir definição explícita do evento (ex.: queda do PIB ≥ X % por dois trimestres consecutivos) e delimitação precisa do horizonte (ex.: indicadores medidos 24‑48 meses antes do início da recessão)."
+  },
+  {
+   "area": "A9",
+   "problema": "As strings de busca listadas carecem de operadores de proximidade e de sinônimos adicionais em português, como “queda do PIB”, “contração econômica” ou “estouro de crédito”.",
+   "falta": "Expandir as strings com operadores de proximidade (NEAR/5) e acrescentar termos sinônimos relevantes para melhorar a abrangência e a recall."
+  },
+  {
+   "area": "A8",
+   "problema": "Não há critérios explícitos para validar a robustez metodológica dos estudos (ex.: validação fora‑da‑amostra, testes de estabilidade, controle de endogeneidade).",
+   "falta": "Inserir checklist de validação econométrica (out‑of‑sample, cross‑validation, testes de sensibilidade) como requisito de inclusão."
+  },
+  {
+   "area": "A9",
+   "problema": "A lista de bases de busca omite repositórios regionais e bases de séries temporais macroeconômicas (ex.: BCB Data, IPEA Data, dados do Banco Central da Argentina, dados da Comissão de Valores Mobiliários).",
+   "falta": "Acrescentar essas fontes de dados macro e bases de repositórios institucionais para garantir cobertura completa de literatura emergente e de dados reais."
+  },
+  {
+   "area": "A10",
+   "problema": "O protocolo de deduplicação considera apenas DOI ou título normalizado, ignorando preprints ou versões com DOI diferente (ex.: arXiv, SSRN) que podem representar a mesma obra.",
+   "falta": "Implementar deduplicação baseada em combinação de título, autores, ano e verificação de versões (preprint vs. publicação) usando identificadores adicionais (arXiv ID, SSRN ID)."
+  }
+ ],
+ "erro": null,
+ "resposta": "DEFEITO | A1 | O trecho não fornece definição operacional clara do “evento” (recessão ou crise) nem critérios específicos para o horizonte de 24‑48 meses, gerando ambiguidade na seleção dos estudos. | Incluir definição explícita do evento (ex.: queda do PIB ≥ X % por dois trimestres consecutivos) e delimitação precisa do horizonte (ex.: indicadores medidos 24‑48 meses antes do início da recessão).  \n\nDEFEITO | A9 | As strings de busca listadas carecem de operadores de proximidade e de sinônimos adicionais em português, como “queda do PIB”, “contração econômica” ou “estouro de crédito”. | Expandir as strings com operadores de proximidade (NEAR/5) e acrescentar termos sinônimos relevantes para melhorar a abrangência e a recall.  \n\nDEFEITO | A8 | Não há critérios explícitos para validar a robustez metodológica dos estudos (ex.: validação fora‑da‑amostra, testes de estabilidade, controle de endogeneidade). | Inserir checklist de validação econométrica (out‑of‑sample, cross‑validation, testes de sensibilidade) como requisito de inclusão.  \n\nDEFEITO | A9 | A lista de bases de busca omite repositórios regionais e bases de séries temporais macroeconômicas (ex.: BCB Data, IPEA Data, dados do Banco Central da Argentina, dados da Comissão de Valores Mobiliários). | Acrescentar essas fontes de dados macro e bases de repositórios institucionais para garantir cobertura completa de literatura emergente e de dados reais.  \n\nDEFEITO | A10 | O protocolo de deduplicação considera apenas DOI ou título normalizado, ignorando preprints ou versões com DOI diferente (ex.: arXiv, SSRN) que podem representar a mesma obra. | Implementar deduplicação baseada em combinação de título, autores, ano e verificação de versões (preprint vs. publicação) usando identificadores adicionais (arXiv ID, SSRN ID).",
+ "quando": "28/12 09:01"
+}

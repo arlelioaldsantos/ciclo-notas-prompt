@@ -1,0 +1,37 @@
+{
+ "label": "groq:openai/gpt-oss-20b",
+ "tipo": "longo",
+ "trecho": 3,
+ "n_trechos": 5,
+ "ok": true,
+ "defeitos": [
+  {
+   "area": "A1",
+   "problema": "Falta definição explícita do evento de recessão ou colapso e dos critérios de diagnóstico; o trecho não especifica se se trata de queda de PIB, desemprego, ou outro indicador macro.",
+   "falta": "Incluir uma definição operacional do evento (ex.: queda de PIB real > X% em dois trimestres consecutivos ou aumento de desemprego > Y%) e os critérios de confirmação."
+  },
+  {
+   "area": "A1",
+   "problema": "Inconsistência nos horizontes de antecedência: o texto menciona “24‑48 m” e “2‑4 anos” de forma intercambiável, gerando ambiguidade na interpretação dos períodos de alerta.",
+   "falta": "Padronizar os horizontes em meses (ex.: 24‑36 m como H2) e esclarecer que “2‑4 anos” corresponde a 24‑48 m."
+  },
+  {
+   "area": "A8",
+   "problema": "Ausência de instruções claras sobre a verificação da qualidade e consistência dos dados (ex.: fontes, vintages, revisões) para cada indicador listado.",
+   "falta": "Adicionar requisitos de verificação de dados (ex.: usar vintages originais, documentar revisões, validar com múltiplas fontes) e critérios de aceitação."
+  },
+  {
+   "area": "A6",
+   "problema": "Falta de definição e operacionalização da “informalidade” em diferentes contextos nacionais, o que dificulta a comparação e a aplicação dos indicadores.",
+   "falta": "Incluir uma definição padronizada de informalidade (ex.: trabalhadores sem carteira assinada ou registro fiscal) e instruções sobre como adaptar a métrica a cada país."
+  },
+  {
+   "area": "A8",
+   "problema": "Não há orientação prática sobre como extrair e classificar o horizonte de cada estudo (H0‑H3‑HX) a partir dos dados apresentados nos artigos.",
+   "falta": "Fornecer um procedimento passo‑a‑passo (ex.: identificar data de referência, calcular defasagem, mapear para o horizonte mais longo) e exemplos de aplicação."
+  }
+ ],
+ "erro": null,
+ "resposta": "DEFEITO | A1 | Falta definição explícita do evento de recessão ou colapso e dos critérios de diagnóstico; o trecho não especifica se se trata de queda de PIB, desemprego, ou outro indicador macro. | Incluir uma definição operacional do evento (ex.: queda de PIB real > X% em dois trimestres consecutivos ou aumento de desemprego > Y%) e os critérios de confirmação.  \nDEFEITO | A1 | Inconsistência nos horizontes de antecedência: o texto menciona “24‑48 m” e “2‑4 anos” de forma intercambiável, gerando ambiguidade na interpretação dos períodos de alerta. | Padronizar os horizontes em meses (ex.: 24‑36 m como H2) e esclarecer que “2‑4 anos” corresponde a 24‑48 m.  \nDEFEITO | A8 | Ausência de instruções claras sobre a verificação da qualidade e consistência dos dados (ex.: fontes, vintages, revisões) para cada indicador listado. | Adicionar requisitos de verificação de dados (ex.: usar vintages originais, documentar revisões, validar com múltiplas fontes) e critérios de aceitação.  \nDEFEITO | A6 | Falta de definição e operacionalização da “informalidade” em diferentes contextos nacionais, o que dificulta a comparação e a aplicação dos indicadores. | Incluir uma definição padronizada de informalidade (ex.: trabalhadores sem carteira assinada ou registro fiscal) e instruções sobre como adaptar a métrica a cada país.  \nDEFEITO | A8 | Não há orientação prática sobre como extrair e classificar o horizonte de cada estudo (H0‑H3‑HX) a partir dos dados apresentados nos artigos. | Fornecer um procedimento passo‑a‑passo (ex.: identificar data de referência, calcular defasagem, mapear para o horizonte mais longo) e exemplos de aplicação.",
+ "quando": "28/12 09:01"
+}

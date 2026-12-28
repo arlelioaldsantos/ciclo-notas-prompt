@@ -1,0 +1,37 @@
+{
+ "label": "mistral:mistral-code-fim-latest",
+ "tipo": "longo",
+ "trecho": 1,
+ "n_trechos": 5,
+ "ok": true,
+ "defeitos": [
+  {
+   "area": "A1",
+   "problema": "A definição de \"grande recessão\" mistura critérios de magnitude (PIB) e duração sem clarificar se são alternativas ou complementares.",
+   "falta": "Adicione uma hierarquia explícita entre critérios de magnitude e duração (ex.: \"se a duração for 6-8 trimestres, a magnitude mínima é 3%\")."
+  },
+  {
+   "area": "A1",
+   "problema": "A definição de \"colapso\" não diferencia claramente entre crise sistêmica (ex.: bancária) e recessão profunda com choques externos (ex.: guerra).",
+   "falta": "Separe explicitamente \"colapso\" em crises sistêmicas (ex.: bancária) e recessões profundas com choques externos (ex.: guerra), com critérios operacionais distintos."
+  },
+  {
+   "area": "A2",
+   "problema": "A integração de ciclos não especifica métricas para medir desacoplamento entre ciclos de crédito e negócios.",
+   "falta": "Inclua métricas como hiato crédito/PIB, variação do crédito privado e prazos médios de crédito para quantificar desacoplamento."
+  },
+  {
+   "area": "A9",
+   "problema": "A lista de países comparáveis não prioriza explicitamente casos com dívida majoritariamente em moeda local.",
+   "falta": "Adicione um filtro explícito para países com dívida pública >50% em moeda local e mercado doméstico de títulos."
+  },
+  {
+   "area": "A10",
+   "problema": "O eixo de contraste não exige que os casos sem crise sejam comparáveis em vulnerabilidade (ex.: mesmo nível de dívida, inflação, juros).",
+   "falta": "Inclua critérios de seleção para casos sem crise (ex.: \"mesmo nível de dívida pública, inflação e juros\"), evitando comparações não equivalentes."
+  }
+ ],
+ "erro": null,
+ "resposta": "DEFEITO | A1 | A definição de \"grande recessão\" mistura critérios de magnitude (PIB) e duração sem clarificar se são alternativas ou complementares. | Adicione uma hierarquia explícita entre critérios de magnitude e duração (ex.: \"se a duração for 6-8 trimestres, a magnitude mínima é 3%\").\nDEFEITO | A1 | A definição de \"colapso\" não diferencia claramente entre crise sistêmica (ex.: bancária) e recessão profunda com choques externos (ex.: guerra). | Separe explicitamente \"colapso\" em crises sistêmicas (ex.: bancária) e recessões profundas com choques externos (ex.: guerra), com critérios operacionais distintos.\nDEFEITO | A2 | A integração de ciclos não especifica métricas para medir desacoplamento entre ciclos de crédito e negócios. | Inclua métricas como hiato crédito/PIB, variação do crédito privado e prazos médios de crédito para quantificar desacoplamento.\nDEFEITO | A9 | A lista de países comparáveis não prioriza explicitamente casos com dívida majoritariamente em moeda local. | Adicione um filtro explícito para países com dívida pública >50% em moeda local e mercado doméstico de títulos.\nDEFEITO | A10 | O eixo de contraste não exige que os casos sem crise sejam comparáveis em vulnerabilidade (ex.: mesmo nível de dívida, inflação, juros). | Inclua critérios de seleção para casos sem crise (ex.: \"mesmo nível de dívida pública, inflação e juros\"), evitando comparações não equivalentes.",
+ "quando": "28/12 09:02"
+}

@@ -1,0 +1,37 @@
+{
+ "label": "apisfreellm:free-ai",
+ "tipo": "longo",
+ "trecho": 4,
+ "n_trechos": 5,
+ "ok": true,
+ "defeitos": [
+  {
+   "area": "A9",
+   "problema": "A estratégia de busca não especifica os operadores booleanos exatos ou a lógica de combinação entre os blocos (ex: AND/OR entre blocos), apenas dá um exemplo genérico, o que gera inconsistência na execução prática.",
+   "falta": "Definir a lógica de combinação entre blocos (ex: \"B1 AND B2\" ou \"B1 OR B2\") e os operadores padrão para a busca combinada."
+  },
+  {
+   "area": "A10",
+   "problema": "O protocolo de busca não define um critério claro de \"limiar de relevância\" ou \"qualidade mínima\" para aceitar um estudo, dependendo apenas da presença de método explícito.",
+   "falta": "Estabelecer um critério objetivo de qualidade (ex: tamanho da amostra, robustez da validação) para filtrar estudos com método explícito mas fraco."
+  },
+  {
+   "area": "A9",
+   "problema": "A estratégia de busca não especifica como lidar com a variação de termos em português (ex: \"recessão\" vs \"crise\") dentro da mesma string, podendo gerar ruído ou perda de dados.",
+   "falta": "Definir a lista exata de sinônimos e variações morfológicas para cada termo em cada língua, incluindo operadores de truncamento."
+  },
+  {
+   "area": "A10",
+   "problema": "A deduplicação por DOI normalizado não cobre o caso de estudos sem DOI que têm títulos muito similares, podendo deixar duplicatas passar.",
+   "falta": "Adicionar um critério de similaridade de título (ex: coeficiente de Jaccard ou edição) para identificar potenciais duplicatas sem DOI."
+  },
+  {
+   "area": "A9",
+   "problema": "A estratégia de busca não especifica a ordem de prioridade das bases de dados, o que pode levar a retrabalho ou perda de tempo em bases menos relevantes.",
+   "falta": "Definir uma ordem de prioridade para a consulta das bases (ex: Crossref primeiro, depois Google Scholar, etc.) para otimizar a coleta."
+  }
+ ],
+ "erro": null,
+ "resposta": "DEFEITO | A9 | A estratégia de busca não especifica os operadores booleanos exatos ou a lógica de combinação entre os blocos (ex: AND/OR entre blocos), apenas dá um exemplo genérico, o que gera inconsistência na execução prática. | Definir a lógica de combinação entre blocos (ex: \"B1 AND B2\" ou \"B1 OR B2\") e os operadores padrão para a busca combinada.\nDEFEITO | A10 | O protocolo de busca não define um critério claro de \"limiar de relevância\" ou \"qualidade mínima\" para aceitar um estudo, dependendo apenas da presença de método explícito. | Estabelecer um critério objetivo de qualidade (ex: tamanho da amostra, robustez da validação) para filtrar estudos com método explícito mas fraco.\nDEFEITO | A9 | A estratégia de busca não especifica como lidar com a variação de termos em português (ex: \"recessão\" vs \"crise\") dentro da mesma string, podendo gerar ruído ou perda de dados. | Definir a lista exata de sinônimos e variações morfológicas para cada termo em cada língua, incluindo operadores de truncamento.\nDEFEITO | A10 | A deduplicação por DOI normalizado não cobre o caso de estudos sem DOI que têm títulos muito similares, podendo deixar duplicatas passar. | Adicionar um critério de similaridade de título (ex: coeficiente de Jaccard ou edição) para identificar potenciais duplicatas sem DOI.\nDEFEITO | A9 | A estratégia de busca não especifica a ordem de prioridade das bases de dados, o que pode levar a retrabalho ou perda de tempo em bases menos relevantes. | Definir uma ordem de prioridade para a consulta das bases (ex: Crossref primeiro, depois Google Scholar, etc.) para otimizar a coleta.",
+ "quando": "28/12 09:02"
+}

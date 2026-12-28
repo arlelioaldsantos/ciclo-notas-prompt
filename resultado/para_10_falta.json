@@ -1,8 +1,8 @@
 {
  "versao": "v082_MATRIZ",
- "quando": "28/12 08:42",
- "diretas": 93,
- "total": 99,
+ "quando": "28/12 09:01",
+ "diretas": 94,
+ "total": 100,
  "grupos": [
   {
    "area": "A2",
@@ -74,6 +74,15 @@
     "requesty:nvidia/nemotron-3.5-lightning-30b-a3b"
    ],
    "diretas": 2
+  },
+  {
+   "area": "A1",
+   "n": 1,
+   "exemplo": "O texto define com rigor o evento de grande recessão ou colapso e os horizontes de 24 a 48 meses, mas não especifica claramente como será operacionalizado o \"evento previsto\" em estudos que não tenham datação oficial, exigindo uma definição implícita de \"colapso\" com base em múltiplos indicadores, o que pode gerar inconsistência na extração.",
+   "avaliadores": [
+    "crowllm:typhoon-v2.5-30b-a3b-instruct"
+   ],
+   "diretas": 1
   },
   {
    "area": "A1",
@@ -272,16 +281,7 @@
     "kilo:openrouter/free"
    ],
    "diretas": 0
-  },
-  {
-   "area": "A2",
-   "n": 1,
-   "exemplo": "Criar um bloco B12 explícito de indicadores macro agregados (PIB por componente, FBCF, produção industrial, PMI, indicadores compostos antecedentes, hiato do produto e do investimento) com fonte, transformação e sinal esperado, e exigir datação de ciclos por Bry-Boschan/QMHP e Markov-switching, citando a literatura que fundamenta a duração de 8-15 anos do ciclo de crédito.",
-   "avaliadores": [
-    "kilo:particle-ai/particle-1:free"
-   ],
-   "diretas": 1
   }
  ],
- "consolidado": "**Consolidação das demandas (do mais citado ao menos citado)**  \n\n| # | Área | Nº de avaliadores | Correção concreta e cirúrgica sugerida |\n|---|------|-------------------|----------------------------------------|\n| 1 | **A2** | **12** | Inserir **métricas operacionais detalhadas** para a datação de ciclos: definir filtros (HP unilateral ou band‑pass), frequência de observação, critérios de hiato crédito/PIB, e **quantificar o desacoplamento e a sobreposição** entre ciclo de negócios, ciclo de crédito e ciclo de commodities. Apresentar um exemplo numérico (ex.: uso de filtro HP λ = 100 para países emergentes) que mostre como identificar pico e vale e calcular a extensão da sobreposição temporal. |\n| 2 | **A1** | **5** | Incluir **exemplos numéricos concretos de limiares** para definição de eventos: por exemplo, “queda de **≥ 3 % do PIB real** em **6 trimestres consecutivos** = recessão; queda de **≥ 5 %** em 6‑8 trimestres = grande recessão; queda de **≥ 8 %** em 8‑12 trimestres = colapso”. Mostrar o cálculo passo‑a‑passo. |\n| 3 | **A2** | **3** | Criar um **bloco de indicadores macro** (PIB por componente,"
+ "consolidado": "**Consolidação das demandas (do mais frequente ao menos frequente)**  \n\n| # | Área | Nº de avaliadores | Correção concreta e cirúrgica |\n|---|------|-------------------|--------------------------------|\n| 1 | **A2** | **≈12** | Inserir no prompt um bloco padronizado que, para cada país, liste: <br>• indicadores macro (PIB real, hiato crédito/PIB, atividade, confiança); <br>• filtro de datação a ser usado (HP unilateral, band‑pass ou Markov‑switching) e frequência de observação; <br>• critérios de hiato e limites numéricos; <br>• métricas quantitativas que quantifiquem o grau de desacoplamento entre ciclos de negócios, crédito e commodities (ex.: % de sobreposição de picos/vales, defasagem média em trimestres). <br>Exigir que cada estudo reporte esses valores para permitir comparação direta entre ciclos. |\n| 2 | **A1** | **≈5** | Acrescentar exemplos numéricos de aplicação dos limiares, por exemplo: <br>– Recessão: queda de **3 %** do PIB real em **6** trimestres consecutivos; <br>– Grande recessão: queda de **6 %** em **8** trimestres; <br>– Colapso: queda de **9 %** em **12** trimestres. <br>Mostrar o cálculo passo a passo para que o leitor veja a operacionalização imediata. |\n| 3 | **A1** | **2** | Para cada indicador usado na datação, especificar a **defasagem típica de publicação** (ex.: PIB trimestral disponível 45 dias após o trimestre; hiato crédito/PIB com lag de 2‑3 meses) e definir **janelas de observação** (ex.: –6 a +12 meses em relação ao ponto de datação). |\n| 4 | **A2** | **1** | Indicar explicitamente a janela de publicação e a defasagem esperada para cada indicador de ciclo (ex.: hiato crédito/PIB publicado 2 meses após o trimestre) e exigir que a datação dos ciclos respeite essa lag, garantindo causalidade dentro do horizonte de **24‑48 meses**. |\n| 5 | **A1** | **2** | Refinar a definição de"
 }

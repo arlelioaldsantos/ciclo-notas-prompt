@@ -1,0 +1,37 @@
+{
+ "label": "groq:qwen/qwen3.8-27b",
+ "tipo": "longo",
+ "trecho": 5,
+ "n_trechos": 5,
+ "ok": true,
+ "defeitos": [
+  {
+   "area": "A10",
+   "problema": "O trecho não define critérios objetivos para o \"grau de evidência\" nem para o \"nível de leitura\", tornando a classificação subjetiva e inconsistente entre lotes",
+   "falta": "Definir escalas claras (ex: 1-5) para evidência e leitura, com exemplos concretos de o que enquadra em cada nível"
+  },
+  {
+   "area": "A9",
+   "problema": "A estratégia de busca não especifica as bases de dados, idiomas ou critérios de relevância além dos blocos, dificultando a reprodutibilidade e a cobertura real de 200+ estudos",
+   "falta": "Listar explicitamente as bases (Scopus, Web of Science, etc.), idiomas aceitos e termos-chave por bloco para garantir a exaustividade"
+  },
+  {
+   "area": "A8",
+   "problema": "A validação econométrica é mencionada apenas como \"atendida\" em outro trecho, sem exigir que os estudos selecionados demonstrem robustez ou testes de sensibilidade específicos para o horizonte de 24-48 meses",
+   "falta": "Exigir que cada estudo incluído reporte testes de robustez, out-of-sample ou validação cruzada específica para o horizonte de interesse"
+  },
+  {
+   "area": "A10",
+   "problema": "A regra de \"não inventar\" é genérica e não impede a inclusão de estudos que tenham DOI válido mas conteúdo irrelevante ou fora do escopo temporal/temático definido",
+   "falta": "Adicionar um filtro de elegibilidade pós-verificação do DOI, exigindo confirmação de que o conteúdo atende aos critérios de horizonte e tema antes da inclusão"
+  },
+  {
+   "area": "A9",
+   "problema": "A deduplicação depende de \"colar a lista acumulada\", o que é frágil em ferramentas com memória limitada e não garante a remoção de variações de título ou autores",
+   "falta": "Implementar um algoritmo de deduplicação baseado em hash de DOI ou similaridade de título/autor, não apenas em lista manual"
+  }
+ ],
+ "erro": null,
+ "resposta": "DEFEITO | A10 | O trecho não define critérios objetivos para o \"grau de evidência\" nem para o \"nível de leitura\", tornando a classificação subjetiva e inconsistente entre lotes | Definir escalas claras (ex: 1-5) para evidência e leitura, com exemplos concretos de o que enquadra em cada nível\nDEFEITO | A9 | A estratégia de busca não especifica as bases de dados, idiomas ou critérios de relevância além dos blocos, dificultando a reprodutibilidade e a cobertura real de 200+ estudos | Listar explicitamente as bases (Scopus, Web of Science, etc.), idiomas aceitos e termos-chave por bloco para garantir a exaustividade\nDEFEITO | A8 | A validação econométrica é mencionada apenas como \"atendida\" em outro trecho, sem exigir que os estudos selecionados demonstrem robustez ou testes de sensibilidade específicos para o horizonte de 24-48 meses | Exigir que cada estudo incluído reporte testes de robustez, out-of-sample ou validação cruzada específica para o horizonte de interesse\nDEFEITO | A10 | A regra de \"não inventar\" é genérica e não impede a inclusão de estudos que tenham DOI válido mas conteúdo irrelevante ou fora do escopo temporal/temático definido | Adicionar um filtro de elegibilidade pós-verificação do DOI, exigindo confirmação de que o conteúdo atende aos critérios de horizonte e tema antes da inclusão\nDEFEITO | A9 | A deduplicação depende de \"colar a lista acumulada\", o que é frágil em ferramentas com memória limitada e não garante a remoção de variações de título ou autores | Implementar um algoritmo de deduplicação baseado em hash de DOI ou similaridade de título/autor, não apenas em lista manual",
+ "quando": "28/12 09:01"
+}

@@ -1,0 +1,37 @@
+{
+ "label": "mistral:ministral-14b-latest",
+ "tipo": "longo",
+ "trecho": 2,
+ "n_trechos": 5,
+ "ok": true,
+ "defeitos": [
+  {
+   "area": "A1",
+   "problema": "Falta **definição explícita do evento-alvo** (ex.: recessão ≥X% de queda no PIB por Y trimestres consecutivos, ou colapso financeiro com default soberano/ilíquidez sistêmica) e **critério de severidade** para diferenciar crises leves de grandes recessões.",
+   "falta": "Acrescentar: *\"Defina o evento-alvo como [X] (ex.: queda do PIB real ≥2% por 2 trimestres consecutivos + aumento do desemprego ≥3 p.p. em 12 meses) ou [Y] (ex.: default soberano ou intervenção do FMI). Justifique a escolha e registre se o estudo usa critérios alternativos.\""
+  },
+  {
+   "area": "A9",
+   "problema": "**Ausência de critérios para seleção de estudos** (ex.: amostra mínima de crises, países comparáveis à Brasil, ou período histórico relevante).",
+   "falta": "Acrescentar: *\"Priorize estudos que analisem (i) crises em economias emergentes com perfil similar ao Brasil (ex.: alta dívida externa, dependência de commodities, câmbio flutuante), (ii) amostra ≥3 crises com horizonte 24–48m, ou (iii) séries temporais ≥1990. Registre se o estudo atende a esses critérios ou justifique exceções.\""
+  },
+  {
+   "area": "A8",
+   "problema": "**Falta de padronização para avaliar robustez metodológica** dos indicadores (ex.: como são testados falsos positivos/negativos, ou se há validação fora da amostra).",
+   "falta": "Acrescentar: *\"Para cada indicador, registre: (i) método de validação (ex.: janela de previsão rolling, teste de estabilidade, backtesting), (ii) taxa de acerto em falsos positivos (FP) e falsos negativos (FN) se reportada, e (iii) se o estudo controla por endogeneidade (ex.: VAR, IV, instrumentalização). Classifique a evidência como A/B/C conforme rigor (A = validação fora da amostra + ajustes po"
+  },
+  {
+   "area": "A3",
+   "problema": "**Overlap entre blocos monetário (B3) e fiscal (B2)** sem distinção clara de **mecanismos de transmissão distintos** (ex.: dívida indexada a juros vs. dívida em moeda estrangeira).",
+   "falta": "Acrescentar: *\"Em B2 (Fiscal), destaque indicadores de **sustentabilidade da dívida em moeda local** (ex.: *r-g*, necessidade bruta de financiamento em % do PIB). Em B3 (Monetário), priorize **canais de transmissão via taxa de juros e inflação** (ex.: term spread, expectativas de inflação). Registre se o estudo separa esses efeitos ou os confunde.\""
+  },
+  {
+   "area": "A10",
+   "problema": "**Falta de protocolo para lidar com dados faltantes ou revisões** em séries históricas (ex.: como são tratados *breaks* estruturais ou revisões do PIB/balança comercial).",
+   "falta": "Acrescentar: *\"Para séries com revisões (ex.: contas nacionais, balança de pagamentos), registre: (i) se o estudo usa dados **revisados ou originais**, (ii) método de ajuste para *breaks* (ex.: Chow test, dummy de quebra), e (iii) impacto da revisão na significância dos resultados. Priorize estudos que documentem a estabilidade das séries no período 24–48m.\""
+  }
+ ],
+ "erro": null,
+ "resposta": "DEFEITO | **A1** | Falta **definição explícita do evento-alvo** (ex.: recessão ≥X% de queda no PIB por Y trimestres consecutivos, ou colapso financeiro com default soberano/ilíquidez sistêmica) e **critério de severidade** para diferenciar crises leves de grandes recessões. | Acrescentar: *\"Defina o evento-alvo como [X] (ex.: queda do PIB real ≥2% por 2 trimestres consecutivos + aumento do desemprego ≥3 p.p. em 12 meses) ou [Y] (ex.: default soberano ou intervenção do FMI). Justifique a escolha e registre se o estudo usa critérios alternativos.\"*\n\n---\nDEFEITO | **A9** | **Ausência de critérios para seleção de estudos** (ex.: amostra mínima de crises, países comparáveis à Brasil, ou período histórico relevante). | Acrescentar: *\"Priorize estudos que analisem (i) crises em economias emergentes com perfil similar ao Brasil (ex.: alta dívida externa, dependência de commodities, câmbio flutuante), (ii) amostra ≥3 crises com horizonte 24–48m, ou (iii) séries temporais ≥1990. Registre se o estudo atende a esses critérios ou justifique exceções.\"*\n\n---\nDEFEITO | **A8** | **Falta de padronização para avaliar robustez metodológica** dos indicadores (ex.: como são testados falsos positivos/negativos, ou se há validação fora da amostra). | Acrescentar: *\"Para cada indicador, registre: (i) método de validação (ex.: janela de previsão rolling, teste de estabilidade, backtesting), (ii) taxa de acerto em falsos positivos (FP) e falsos negativos (FN) se reportada, e (iii) se o estudo controla por endogeneidade (ex.: VAR, IV, instrumentalização). Classifique a evidência como A/B/C conforme rigor (A = validação fora da amostra + ajustes por FP/FN).\"*\n\n---\nDEFEITO | **A3/A4** | **Overlap entre blocos monetário (B3) e fiscal (B2)** sem distinção clara de **mecanismos de transmissão distintos** (ex.: dívida indexada a juros vs. dívida em moeda estrangeira). | Acrescentar: *\"Em B2 (Fiscal), destaque indicadores de **sustentabilidade da dívida em moeda local** (ex.: *r-g*, necessidade bruta de financiamento em % do PIB). Em B3 (Monetário), priorize **canais de transmissão via taxa de juros e inflação** (ex.: term spread, expectativas de inflação). Registre se o estudo separa esses efeitos ou os confunde.\"*\n\n---\nDEFEITO | **A10** | **Falta de protocolo para lidar com dados faltantes ou revisões** em séries históricas (ex.: como são tratados *breaks* estruturais ou revisões do PIB/balança comercial). | Acrescentar: *\"Para séries com revisões (ex.: contas nacionais, balança de pagamentos), registre: (i) se o estudo usa dados **revisados ou originais**, (ii) método de ajuste para *breaks* (ex.: Chow test, dummy de quebra), e (iii) impacto da revisão na significância dos resultados. Priorize estudos que documentem a estabilidade das séries no período 24–48m.\"*",
+ "quando": "28/12 09:02"
+}
