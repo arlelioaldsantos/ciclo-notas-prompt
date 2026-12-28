@@ -1,6 +1,6 @@
 # Relatório do ciclo de melhoria do prompt de coleta de estudos
 
-Atualizado em 27/12/2026 22:18 (horário de Brasília). Em andamento; o ciclo segue até a meta ou até o teto de minutos do GitHub.
+Atualizado em 27/12/2026 22:41 (horário de Brasília). Em andamento; o ciclo segue até a meta ou até o teto de minutos do GitHub.
 
 Meta pedida: nota mínima 9,5 e média 9,9 em cada área. A meta não é informada aos avaliadores.
 
@@ -260,7 +260,7 @@ gemini:gemini-3.5-flash-lite, gemini:gemini-flash-lite-latest, gemini:gemini-3.8
 - kiosapi:aisingapore/sea-lion-27b: contexto pequeno
 - unorouter:gpt-6:free: limite de taxa (429)
 - unorouter:gemini-3.1-flash-lite:free: descontinuado ou 404
-- unorouter:qwen3.8-27b:free: limite de taxa (429)
+- unorouter:qwen3.8-27b:free: descontinuado ou 404
 - unorouter:gemini-flash-lite-latest:free: descontinuado ou 404
 - unorouter:gemini-3.6-flash:free: limite de taxa (429)
 - unorouter:gemini-3.5-flash-lite:free: contexto pequeno
@@ -316,6 +316,6 @@ Modelos no pool atual: 314. Capazes de ler o prompt inteiro: 265. Incapazes: 49.
 
 Rodada de fundo da versão vigente (incorporada a este processo): em andamento; ultima fatia em 27/12 22:18.
 
-Minutos do GitHub usados (acumulado, com preparo, arredondado para cima): 2316 de 1000000.
+Minutos do GitHub usados (acumulado, com preparo, arredondado para cima): 2340 de 1000000.
 
 Provedores com cota diária esgotada agora: aethercomputee, cheapllm, cloudflare, gemini
