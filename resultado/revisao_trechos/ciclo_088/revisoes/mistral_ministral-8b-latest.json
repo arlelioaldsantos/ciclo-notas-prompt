@@ -1,0 +1,37 @@
+{
+ "label": "mistral:ministral-8b-latest",
+ "tipo": "longo",
+ "trecho": 4,
+ "n_trechos": 5,
+ "ok": true,
+ "defeitos": [
+  {
+   "area": "A9",
+   "problema": "**Falta especificação clara de como serão combinados os blocos (evento, horizonte, país) com as línguas**",
+   "falta": "O trecho não define se a combinação deve ser **exclusiva por língua** (ex.: \"indicadores antecedentes\" em PT + \"leading indicators\" em EN + \"indicadores adelantados\" em ES) ou **sinergística** (ex.: mesclar termos em uma mesma string multilingue com operadores como `OR` entre línguas). Também não esclarece se haverá **priorização de línguas** (ex.: PT como principal para Brasil, EN para emergentes"
+  },
+  {
+   "area": "A9",
+   "problema": "**Strings de busca não distinguem explicitamente entre \"antecedentes de crise\" e \"antecedentes de recuperação\"**",
+   "falta": "Ausência de termos como *\"recovery predictors\"*, *\"post-crisis indicators\"*, ou *\"boom-bust cycles\"* para capturar estudos que avaliam **falsos alarmes por excesso de otimismo** (ex.: alertas em expansões que não levam a crise) ou **falhas em detectar recuperações após recessões**."
+  },
+  {
+   "area": "A8",
+   "problema": "**Critério de \"validacao_fora_amostra\" não abrange avaliação de robustez em contextos institucionais específicos**",
+   "falta": "O campo não exige que se registre se o estudo testou a **transferibilidade da metodologia para economias com instituições frágeis** (ex.: polarização política alta, regra fiscal flexível, ou câmbio flutuante com intervenções). Isso é crítico para emergentes como o Brasil, onde **heterogeneidade institucional** pode invalidar modelos de países desenvolvidos."
+  },
+  {
+   "area": "A10",
+   "problema": "**Falta clareza sobre como lidar com estudos que usam dados \"vintage\" ou \"real-time\" como variáveis**",
+   "falta": "O protocolo menciona *\"real-time data\"* e *\"vintage data\"*, mas não define se:"
+  },
+  {
+   "area": "A7",
+   "problema": "**Termos políticos/institucionais não contemplam dinâmicas de \"feedback loops\" com crises**",
+   "falta": "Falta inclusão de conceitos como:"
+  }
+ ],
+ "erro": null,
+ "resposta": "DEFEITO | A9 | **Falta especificação clara de como serão combinados os blocos (evento, horizonte, país) com as línguas** | O trecho não define se a combinação deve ser **exclusiva por língua** (ex.: \"indicadores antecedentes\" em PT + \"leading indicators\" em EN + \"indicadores adelantados\" em ES) ou **sinergística** (ex.: mesclar termos em uma mesma string multilingue com operadores como `OR` entre línguas). Também não esclarece se haverá **priorização de línguas** (ex.: PT como principal para Brasil, EN para emergentes) ou **peso igualitário**.\n\n---\nDEFEITO | A9 | **Strings de busca não distinguem explicitamente entre \"antecedentes de crise\" e \"antecedentes de recuperação\"** | Ausência de termos como *\"recovery predictors\"*, *\"post-crisis indicators\"*, ou *\"boom-bust cycles\"* para capturar estudos que avaliam **falsos alarmes por excesso de otimismo** (ex.: alertas em expansões que não levam a crise) ou **falhas em detectar recuperações após recessões**.\n\n---\nDEFEITO | A8 | **Critério de \"validacao_fora_amostra\" não abrange avaliação de robustez em contextos institucionais específicos** | O campo não exige que se registre se o estudo testou a **transferibilidade da metodologia para economias com instituições frágeis** (ex.: polarização política alta, regra fiscal flexível, ou câmbio flutuante com intervenções). Isso é crítico para emergentes como o Brasil, onde **heterogeneidade institucional** pode invalidar modelos de países desenvolvidos.\n\n---\nDEFEITO | A10 | **Falta clareza sobre como lidar com estudos que usam dados \"vintage\" ou \"real-time\" como variáveis** | O protocolo menciona *\"real-time data\"* e *\"vintage data\"*, mas não define se:\n   - Os estudos devem **explicitamente usar dados em tempo real** (ex.: séries atualizadas mensalmente) **ou** dados históricos com ajustes para viés de informação (ex.: *revision bias*).\n   - Como distinguir **simulações ex-ante** (dados não observados no momento do alerta) de **análises ex-post** (dados conhecidos na época da crise).\n   - Se a **datação do evento** (ex.: início da recessão) deve ser **objetiva** (ex.: NBER) ou **subjetiva** (ex.: governo declarar emergência).\n\n---\nDEFEITO | A7 | **Termos políticos/institucionais não contemplam dinâmicas de \"feedback loops\" com crises** | Falta inclusão de conceitos como:\n   - *\"political business cycles\"* (ciclos eleitorais acelerando desequilíbrios fiscais),\n   - *\"credibility shocks\"* (perda de confiança em BC ou regras fiscais durante crises),\n   - *\"policy misalignment\"* (desajustes entre políticas monetária/fiscal em crises cambiais),\n   para capturar estudos que analisam **como instituições se deterioram *antes* da crise** (ex.: turnover de BC + inflação alta → crise de 2014-16).",
+ "quando": "28/12 05:43"
+}

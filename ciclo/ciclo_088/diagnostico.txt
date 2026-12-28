@@ -1,0 +1,31 @@
+(diagnostico por gemini:gemini-3-flash-preview)
+Abaixo, o diagnóstico técnico e as correções cirúrgicas para as três áreas com menores médias.
+
+### DIAGNÓSTICO E CORREÇÕES
+
+#### 1. A2 Macro e Ciclos (Média 8.63)
+**Defeitos Procedentes:** A integração de ciclos é tratada de forma descritiva, sem exigir que a fase do ciclo seja variável preditiva, e carece de métricas de sincronização/sobreposição.
+*   **Correção (Seção 1 - Subseção "Integração de Ciclos"):**
+    *   **Onde:** Após "...especificar a lacuna."
+    *   **Acrescentar:** "O estudo deve obrigatoriamente tratar a fase do ciclo (ex: distância do pico de crédito) como **variável preditiva (regressor)** para o horizonte 24-48m, e não apenas como contexto. Exija métricas de sincronização (correlação cruzada de fases) e o registro da defasagem temporal (lead/lag) entre o pico do ciclo de crédito e o início da recessão."
+
+#### 2. A9 Estratégia de Busca e Cobertura (Média 8.64)
+**Defeitos Procedentes:** A meta de 200+ estudos é excessiva para o nicho (24-48m em emergentes), induzindo baixa qualidade. Faltam bases de dados de alto impacto e janelas temporais de busca.
+*   **Correção (Seção 7):**
+    *   **Onde:** Em "Meta: pelo menos 200 estudos..."
+    *   **Reescrever:** "Meta: localizar o maior número possível de estudos de alta qualidade, com teto de 200. Priorize rigor metodológico (Grau A e B) sobre volume. Se a literatura específica de 24-48m para emergentes for escassa, reporte a lacuna em vez de incluir estudos tangenciais."
+*   **Correção (Seção 6 - Subseção "Bases e fontes"):**
+    *   **Onde:** No início da lista de bases.
+    *   **Acrescentar:** "Bases prioritárias: Scopus, Web of Science e ScienceDirect. Período de cobertura: 1990 a 2024. Documente o número de 'hits' por string e a taxa de seleção (PRISMA flow)."
+
+#### 3. A5 Externo, Câmbio e Commodities (Média 8.76)
+**Defeitos Procedentes:** Faltam mecanismos de transmissão específicos (Original Sin, desalinhamento REER) e a distinção entre choques de oferta e demanda em commodities.
+*   **Correção (Seção 3 - Bloco B1):**
+    *   **Onde:** Após "...posição de investimento internacional."
+    *   **Acrescentar:** "Inclua indicadores de 'Original Sin' (incapacidade de endividamento externo em moeda local) e descasamento de moedas no balanço agregado."
+*   **Correção (Seção 3 - Bloco B5):**
+    *   **Onde:** Após "...desalinhamento e volatilidade."
+    *   **Acrescentar:** "Especifique a metodologia de desalinhamento do câmbio real (REER), priorizando modelos BEER ou FEER."
+*   **Correção (Seção 3 - Bloco B8):**
+    *   **Onde:** Após "...termos de troca."
+    *   **Acrescentar:** "Diferencie obrigatoriamente choques de commodities de **oferta** (ex: guerras) vs. **demanda** (ex: desaceleração global), detalhando o canal de transmissão fiscal e cambial para o horizonte de 24-48m."

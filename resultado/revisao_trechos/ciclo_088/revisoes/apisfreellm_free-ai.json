@@ -1,0 +1,37 @@
+{
+ "label": "apisfreellm:free-ai",
+ "tipo": "longo",
+ "trecho": 4,
+ "n_trechos": 5,
+ "ok": true,
+ "defeitos": [
+  {
+   "area": "A9",
+   "problema": "As strings de busca não especificam operadores de proximidade ou truncamento para capturar variações morfológicas (ex: \"predict*\" ou \"forecast*\"), limitando a recuperação de estudos com terminologia variada.",
+   "falta": "Adicionar operadores de truncamento (*) e campos de proximidade (NEAR/ADJ) nas strings booleanas para garantir a captura de variações linguísticas e relações semânticas próximas."
+  },
+  {
+   "area": "A10",
+   "problema": "O protocolo não define um critério explícito para a verificação cruzada de DOIs entre bases diferentes (ex: Crossref vs. Google Scholar), o que pode gerar duplicatas ou registros inválidos não capturados pela deduplicação simples.",
+   "falta": "Estabelecer um protocolo de validação cruzada automática ou manual entre as bases de dados para confirmar a unicidade do DOI antes da contagem final."
+  },
+  {
+   "area": "A9",
+   "problema": "A estratégia de busca não especifica a ordem de prioridade ou o limite de páginas/resultados para cada base, o que pode levar a inconsistências na cobertura de 200+ estudos devido a diferenças de algoritmo de ranking entre as fontes.",
+   "falta": "Definir um limite máximo de páginas ou resultados por string de busca em cada base para garantir consistência e exaustividade controlada na coleta."
+  },
+  {
+   "area": "A8",
+   "problema": "A tabela de extração não inclui um campo para registrar a data exata da execução da busca, dificultando a rastreabilidade da atualização dos dados e a replicabilidade do protocolo ao longo do tempo.",
+   "falta": "Adicionar uma coluna \"data_da_busca\" na tabela de extração ou no registro de protocolo para documentar o momento exato da coleta de cada lote."
+  },
+  {
+   "area": "A1",
+   "problema": "O critério de exclusão para \"estudos apenas de mercados desenvolvidos\" é ambíguo quanto à aplicabilidade a emergentes, podendo levar à inclusão indevida de estudos não generalizáveis ou à exclusão de métodos transferíveis.",
+   "falta": "Esclarecer o critério de aplicabilidade, exigindo que estudos de mercados desenvolvidos justifiquem explicitamente a transferência do método para economias emergentes para serem incluídos."
+  }
+ ],
+ "erro": null,
+ "resposta": "DEFEITO | A9 | As strings de busca não especificam operadores de proximidade ou truncamento para capturar variações morfológicas (ex: \"predict*\" ou \"forecast*\"), limitando a recuperação de estudos com terminologia variada. | Adicionar operadores de truncamento (*) e campos de proximidade (NEAR/ADJ) nas strings booleanas para garantir a captura de variações linguísticas e relações semânticas próximas.\nDEFEITO | A10 | O protocolo não define um critério explícito para a verificação cruzada de DOIs entre bases diferentes (ex: Crossref vs. Google Scholar), o que pode gerar duplicatas ou registros inválidos não capturados pela deduplicação simples. | Estabelecer um protocolo de validação cruzada automática ou manual entre as bases de dados para confirmar a unicidade do DOI antes da contagem final.\nDEFEITO | A9 | A estratégia de busca não especifica a ordem de prioridade ou o limite de páginas/resultados para cada base, o que pode levar a inconsistências na cobertura de 200+ estudos devido a diferenças de algoritmo de ranking entre as fontes. | Definir um limite máximo de páginas ou resultados por string de busca em cada base para garantir consistência e exaustividade controlada na coleta.\nDEFEITO | A8 | A tabela de extração não inclui um campo para registrar a data exata da execução da busca, dificultando a rastreabilidade da atualização dos dados e a replicabilidade do protocolo ao longo do tempo. | Adicionar uma coluna \"data_da_busca\" na tabela de extração ou no registro de protocolo para documentar o momento exato da coleta de cada lote.\nDEFEITO | A1 | O critério de exclusão para \"estudos apenas de mercados desenvolvidos\" é ambíguo quanto à aplicabilidade a emergentes, podendo levar à inclusão indevida de estudos não generalizáveis ou à exclusão de métodos transferíveis. | Esclarecer o critério de aplicabilidade, exigindo que estudos de mercados desenvolvidos justifiquem explicitamente a transferência do método para economias emergentes para serem incluídos.",
+ "quando": "28/12 05:43"
+}

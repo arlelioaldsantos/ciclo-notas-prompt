@@ -1,0 +1,37 @@
+{
+ "label": "mistral:ministral-14b-latest",
+ "tipo": "longo",
+ "trecho": 2,
+ "n_trechos": 5,
+ "ok": true,
+ "defeitos": [
+  {
+   "area": "A1",
+   "problema": "Falta **definição explícita do evento-alvo** (ex.: recessão ≥X% de queda no PIB por Y trimestres consecutivos, ou colapso financeiro com quitações de dívida >Z%) e **critério de severidade** para diferenciar crises de ajustes cíclicos normais.",
+   "falta": "Acrescentar: *\"Defina o evento-alvo (ex.: recessão ≥2% do PIB por 2 trimestres consecutivos, com queda no investimento >5%) e o limiar de severidade usado no estudo (ex.: top 10% das crises históricas da região).\""
+  },
+  {
+   "area": "A9",
+   "problema": "**Ausência de critérios para seleção de estudos** (ex.: priorizar papers com amostra ≥3 crises, janela de 24–48m *antes* do pico da crise, não depois).",
+   "falta": "Acrescentar: *\"Filtro obrigatório: estudos devem cobrir **pelo menos 3 crises** na amostra, com janela de análise **24–48 meses *antes* do pico da recessão/colapso** (definido pelo critério em A1), e não apenas períodos de recuperação ou ex-post.\""
+  },
+  {
+   "area": "A8",
+   "problema": "**Falta de exigência de validação econométrica** para os mecanismos de transmissão (ex.: testes de causalidade, robustez a diferentes especificações).",
+   "falta": "Acrescentar: *\"Para cada mecanismo de transmissão, registre: (i) método de teste (ex.: VAR, probit dinâmico, matching), (ii) variáveis de controle usadas, (iii) se há teste de falsificação (ex.: placebo out-of-sample). Estudos sem validação recebem grau de evidência máximo C.\""
+  },
+  {
+   "area": "A10",
+   "problema": "**Falta de protocolo para fontes \"cinzas\" ou não-peer-reviewed** (ex.: relatórios de bancos centrais, dados de agências sem DOI).",
+   "falta": "Acrescentar: *\"Para fontes não-peer-reviewed (ex.: BCs, FMI, CEPAL), registre: (i) versão da base de dados usada (ex.: 'FMI WEO April 2023'), (ii) data de extração, (iii) grau de revisão (ex.: 'dados preliminares' vs. 'série histórica consolidada'). Priorize estudos que usem fontes primárias com transparência em A10.\""
+  },
+  {
+   "area": "A3",
+   "problema": "**Overlap entre blocos monetário (B3) e fiscal (B2)** sem distinção clara de **canais de transmissão específicos** (ex.: como a composição da dívida pública afeta a curva de juros vs. como o juro real afeta a dívida líquida).",
+   "falta": "Acrescentar: *\"Para indicadores compartilhados (ex.: taxa de juros, inflação), especifique **o canal de transmissão testado** (ex.: 'B3: impacto da taxa real sobre o custo de rolagem da dívida (B2)'; 'B2: efeito da dívida indexada ao câmbio sobre a vulnerabilidade externa (B1)').\""
+  }
+ ],
+ "erro": null,
+ "resposta": "DEFEITO | **A1** | Falta **definição explícita do evento-alvo** (ex.: recessão ≥X% de queda no PIB por Y trimestres consecutivos, ou colapso financeiro com quitações de dívida >Z%) e **critério de severidade** para diferenciar crises de ajustes cíclicos normais. | Acrescentar: *\"Defina o evento-alvo (ex.: recessão ≥2% do PIB por 2 trimestres consecutivos, com queda no investimento >5%) e o limiar de severidade usado no estudo (ex.: top 10% das crises históricas da região).\"*\n\n---\nDEFEITO | **A9** | **Ausência de critérios para seleção de estudos** (ex.: priorizar papers com amostra ≥3 crises, janela de 24–48m *antes* do pico da crise, não depois). | Acrescentar: *\"Filtro obrigatório: estudos devem cobrir **pelo menos 3 crises** na amostra, com janela de análise **24–48 meses *antes* do pico da recessão/colapso** (definido pelo critério em A1), e não apenas períodos de recuperação ou ex-post.\"*\n\n---\nDEFEITO | **A8** | **Falta de exigência de validação econométrica** para os mecanismos de transmissão (ex.: testes de causalidade, robustez a diferentes especificações). | Acrescentar: *\"Para cada mecanismo de transmissão, registre: (i) método de teste (ex.: VAR, probit dinâmico, matching), (ii) variáveis de controle usadas, (iii) se há teste de falsificação (ex.: placebo out-of-sample). Estudos sem validação recebem grau de evidência máximo C.\"*\n\n---\nDEFEITO | **A10** | **Falta de protocolo para fontes \"cinzas\" ou não-peer-reviewed** (ex.: relatórios de bancos centrais, dados de agências sem DOI). | Acrescentar: *\"Para fontes não-peer-reviewed (ex.: BCs, FMI, CEPAL), registre: (i) versão da base de dados usada (ex.: 'FMI WEO April 2023'), (ii) data de extração, (iii) grau de revisão (ex.: 'dados preliminares' vs. 'série histórica consolidada'). Priorize estudos que usem fontes primárias com transparência em A10.\"*\n\n---\nDEFEITO | **A3/A4** | **Overlap entre blocos monetário (B3) e fiscal (B2)** sem distinção clara de **canais de transmissão específicos** (ex.: como a composição da dívida pública afeta a curva de juros vs. como o juro real afeta a dívida líquida). | Acrescentar: *\"Para indicadores compartilhados (ex.: taxa de juros, inflação), especifique **o canal de transmissão testado** (ex.: 'B3: impacto da taxa real sobre o custo de rolagem da dívida (B2)'; 'B2: efeito da dívida indexada ao câmbio sobre a vulnerabilidade externa (B1)').\"*",
+ "quando": "28/12 05:43"
+}

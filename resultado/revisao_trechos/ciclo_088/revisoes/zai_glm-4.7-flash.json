@@ -1,0 +1,37 @@
+{
+ "label": "zai:glm-4.7-flash",
+ "tipo": "longo",
+ "trecho": 3,
+ "n_trechos": 5,
+ "ok": true,
+ "defeitos": [
+  {
+   "area": "A1",
+   "problema": "O trecho define o horizonte de 24-48 meses apenas na seção 4, mas a seção 3 (B6/B7) foca na \"gestação lenta\" de 2 a 4 anos, criando ambiguidade sobre se o objetivo é capturar o início ou o fim desse período de gestação.",
+   "falta": "Definir explicitamente se o foco é a \"geração do risco\" (início do período de gestação) ou o \"colapso final\" (fim do período de gestação) para alinhar a classificação H0-H3."
+  },
+  {
+   "area": "A9",
+   "problema": "A instrução exige \"transformação, sinal esperado e horizonte\" para cada indicador, mas a seção 4 exige separação rigorosa por horizonte H0-H3, o que gera conflito de execução: a IA deve decidir se o indicador é um antecedente de curto ou longo prazo.",
+   "falta": "Clarificar se a IA deve classificar o indicador como antecedente de curto ou longo prazo (H0 ou H2) ou se deve registrar múltiplos horizontes para o mesmo indicador."
+  },
+  {
+   "area": "A10",
+   "problema": "A regra de \"exclusão flexível\" permite incluir estudos focados em variáveis macro apenas como controle, mas não fornece critérios objetivos para distinguir quando o foco principal é macro versus micro, aumentando o risco de coleta de estudos irrelevantes.",
+   "falta": "Definir um critério quantitativo ou hierárquico para avaliar o \"foco principal\" (ex: peso da variável na equação, análise de causalidade, ou presença de gráficos de evolução do indicador)."
+  },
+  {
+   "area": "A8",
+   "problema": "A seção 5 lista métodos avançados (VAR, ML, etc.) mas não exige que a IA verifique se o estudo aplicou esses métodos especificamente para prever o evento de 24-48 meses ou apenas para explicar o passado, o que é crucial para a validação.",
+   "falta": "Exigir que a IA verifique se o estudo utiliza os métodos listados para *previsão* (out-of-sample) e não apenas para *diagnóstico* ou *estimação de parâmetros*."
+  },
+  {
+   "area": "A5",
+   "problema": "A seção 3 foca em indicadores internos (dívida, margens) mas ignora a importância crítica do câmbio e das commodities para a transmissão de choques em economias emergentes, o que pode gerar lacunas na cobertura.",
+   "falta": "Incluir indicadores específicos de vulnerabilidade externa (ex: spread de risco, reservas em moeda forte, sensibilidade do PIB a choques externos) na seção B6/B7 ou criar uma seção B8 dedicada."
+  }
+ ],
+ "erro": null,
+ "resposta": "DEFEITO | area | problema concreto | o que falta ou deveria ser acrescentado\nDEFEITO | A1 | O trecho define o horizonte de 24-48 meses apenas na seção 4, mas a seção 3 (B6/B7) foca na \"gestação lenta\" de 2 a 4 anos, criando ambiguidade sobre se o objetivo é capturar o início ou o fim desse período de gestação. | Definir explicitamente se o foco é a \"geração do risco\" (início do período de gestação) ou o \"colapso final\" (fim do período de gestação) para alinhar a classificação H0-H3.\nDEFEITO | A9 | A instrução exige \"transformação, sinal esperado e horizonte\" para cada indicador, mas a seção 4 exige separação rigorosa por horizonte H0-H3, o que gera conflito de execução: a IA deve decidir se o indicador é um antecedente de curto ou longo prazo. | Clarificar se a IA deve classificar o indicador como antecedente de curto ou longo prazo (H0 ou H2) ou se deve registrar múltiplos horizontes para o mesmo indicador.\nDEFEITO | A10 | A regra de \"exclusão flexível\" permite incluir estudos focados em variáveis macro apenas como controle, mas não fornece critérios objetivos para distinguir quando o foco principal é macro versus micro, aumentando o risco de coleta de estudos irrelevantes. | Definir um critério quantitativo ou hierárquico para avaliar o \"foco principal\" (ex: peso da variável na equação, análise de causalidade, ou presença de gráficos de evolução do indicador).\nDEFEITO | A8 | A seção 5 lista métodos avançados (VAR, ML, etc.) mas não exige que a IA verifique se o estudo aplicou esses métodos especificamente para prever o evento de 24-48 meses ou apenas para explicar o passado, o que é crucial para a validação. | Exigir que a IA verifique se o estudo utiliza os métodos listados para *previsão* (out-of-sample) e não apenas para *diagnóstico* ou *estimação de parâmetros*.\nDEFEITO | A5 | A seção 3 foca em indicadores internos (dívida, margens) mas ignora a importância crítica do câmbio e das commodities para a transmissão de choques em economias emergentes, o que pode gerar lacunas na cobertura. | Incluir indicadores específicos de vulnerabilidade externa (ex: spread de risco, reservas em moeda forte, sensibilidade do PIB a choques externos) na seção B6/B7 ou criar uma seção B8 dedicada.",
+ "quando": "28/12 05:44"
+}

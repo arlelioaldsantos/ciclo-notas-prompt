@@ -1,0 +1,37 @@
+{
+ "label": "blockrun:nvidia/nemotron-3.5-lightning",
+ "tipo": "longo",
+ "trecho": 1,
+ "n_trechos": 5,
+ "ok": true,
+ "defeitos": [
+  {
+   "area": "A9",
+   "problema": "Falta especificar operadores de busca, bases de dados e filtros temporais para garantir coleta real de 24–48 meses; o prompt pede \"busca real\" mas não define como converter o horizonte de antecedência em query (ex.: \"leading indicators 24 months\", \"predictors of recession t-24 to t-48\", filtros de data de publicação, janelas de observação).",
+   "falta": "Incluir exemplos de estruturas de query (Boolean, campo de data, citações de horizonte), listar bases recomendadas (Web of Science, Scopus, JSTOR, RePEc, FRED, BIS, IMF) e exigir que a IA registre termos usados, filtros aplicados e motivo de exclusão por falta de dados de tempo adequado."
+  },
+  {
+   "area": "A1",
+   "problema": "Definição de \"economia parecida com a brasileira\" é ambígua e não operacionalizada para filtragem de estudos; não há critérios claros de comparabilidade (PIB per capita, estrutura setorial, regime cambial, profundidade de mercado de títulos) que a IA possa usar para selecionar ou pesocar episódios relevantes.",
+   "falta": "Adicionar um checklist de características obrigatórias (ex.: emergente, dívida em moeda local, inflação alta histórica, abertura de conta de capital moderada) e permitir que a IA classifique cada estudo como \"compatível\" ou \"fora do escopo\" com justificativa curta."
+  },
+  {
+   "area": "A8",
+   "problema": "Não há roteiro de validação ou verificação cruzada dos indicadores extraídos; o prompt coleta estudos mas não define como a IA deve checar consistência, superposição de ciclos ou qualidade metodológica, riscoando extrair achados de baixa validade ou amostra enviesada.",
+   "falta": "Exigir que, para cada estudo, a IA registre métricas de validade (ex.: out-of-sample test, pseudo-out-of-sample, falsos alarmes), grau de significância estatística e se o horizonte 24–48 meses foi testado ou apenas afirmado; marcar como \"não validado\" se faltar."
+  },
+  {
+   "area": "A5",
+   "problema": "O eixo de contraste entre crise e não-crise (obrigatório na área A7/A6) não foi estendido para as áreas macro como A5 (externo, cambio, commodities); falta instrução de como coletar e registrar episódios de estresse externo sem crise para garantir cobertura balanceada.",
+   "falta": "Incluir na estrutura de registro de cada estudo os campos \"caso_sem_crise_A5\", \"falsos_alarmes_A5\" e \"principais_achados_A5\", com orientação de que, se o estudo não comparar um período vulnerável sem crise, ele deve ser anotado como \"contraste inexistente\" e ponderado na análise final."
+  },
+  {
+   "area": "A2",
+   "problema": "O horizonte de 24 a 48 meses não está vinculado a ciclos econômicos específicos (ciclo de negócios, ciclo de crédito); o prompt lista episódios candidatos mas não orienta a IA a filtrá-los por antecedência real, podendo incluir crises onde os indicadores antecederam em 6 meses ou 5 anos, descumprindo o objetivo.",
+   "falta": "Exigir que cada estudo registrado indique o horizonte de teste empírico (ex.: \"indicadores"
+  }
+ ],
+ "erro": null,
+ "resposta": "DEFEITO | A9 | Falta especificar operadores de busca, bases de dados e filtros temporais para garantir coleta real de 24–48 meses; o prompt pede \"busca real\" mas não define como converter o horizonte de antecedência em query (ex.: \"leading indicators 24 months\", \"predictors of recession t-24 to t-48\", filtros de data de publicação, janelas de observação). | Incluir exemplos de estruturas de query (Boolean, campo de data, citações de horizonte), listar bases recomendadas (Web of Science, Scopus, JSTOR, RePEc, FRED, BIS, IMF) e exigir que a IA registre termos usados, filtros aplicados e motivo de exclusão por falta de dados de tempo adequado.  \nDEFEITO | A1 | Definição de \"economia parecida com a brasileira\" é ambígua e não operacionalizada para filtragem de estudos; não há critérios claros de comparabilidade (PIB per capita, estrutura setorial, regime cambial, profundidade de mercado de títulos) que a IA possa usar para selecionar ou pesocar episódios relevantes. | Adicionar um checklist de características obrigatórias (ex.: emergente, dívida em moeda local, inflação alta histórica, abertura de conta de capital moderada) e permitir que a IA classifique cada estudo como \"compatível\" ou \"fora do escopo\" com justificativa curta.  \nDEFEITO | A8 | Não há roteiro de validação ou verificação cruzada dos indicadores extraídos; o prompt coleta estudos mas não define como a IA deve checar consistência, superposição de ciclos ou qualidade metodológica, riscoando extrair achados de baixa validade ou amostra enviesada. | Exigir que, para cada estudo, a IA registre métricas de validade (ex.: out-of-sample test, pseudo-out-of-sample, falsos alarmes), grau de significância estatística e se o horizonte 24–48 meses foi testado ou apenas afirmado; marcar como \"não validado\" se faltar.  \nDEFEITO | A5 | O eixo de contraste entre crise e não-crise (obrigatório na área A7/A6) não foi estendido para as áreas macro como A5 (externo, cambio, commodities); falta instrução de como coletar e registrar episódios de estresse externo sem crise para garantir cobertura balanceada. | Incluir na estrutura de registro de cada estudo os campos \"caso_sem_crise_A5\", \"falsos_alarmes_A5\" e \"principais_achados_A5\", com orientação de que, se o estudo não comparar um período vulnerável sem crise, ele deve ser anotado como \"contraste inexistente\" e ponderado na análise final.  \nDEFEITO | A2 | O horizonte de 24 a 48 meses não está vinculado a ciclos econômicos específicos (ciclo de negócios, ciclo de crédito); o prompt lista episódios candidatos mas não orienta a IA a filtrá-los por antecedência real, podendo incluir crises onde os indicadores antecederam em 6 meses ou 5 anos, descumprindo o objetivo. | Exigir que cada estudo registrado indique o horizonte de teste empírico (ex.: \"indicadores",
+ "quando": "28/12 05:44"
+}

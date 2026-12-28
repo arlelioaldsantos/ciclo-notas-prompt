@@ -1,0 +1,37 @@
+{
+ "label": "groq:openai/gpt-oss-20b",
+ "tipo": "longo",
+ "trecho": 3,
+ "n_trechos": 5,
+ "ok": true,
+ "defeitos": [
+  {
+   "area": "A1",
+   "problema": "Falta definição explícita do evento de recessão ou colapso que será monitorado, incluindo critérios quantitativos e qualitativos.",
+   "falta": "Incluir uma definição clara do evento (ex.: queda de X% no PIB real em dois trimestres consecutivos ou aumento de Y% na taxa de desemprego) e os indicadores que o caracterizam."
+  },
+  {
+   "area": "A1",
+   "problema": "Inconsistência entre os horizontes de transmissão (24‑48 meses) e a descrição de “2 a 4 anos antes do colapso”.",
+   "falta": "Uniformizar a terminologia, especificar que 24‑48 meses equivalem a 2‑4 anos e usar apenas um padrão de horizonte ao longo do prompt."
+  },
+  {
+   "area": "A10",
+   "problema": "Ausência de exigência de citação de fontes e DOIs para cada indicador e fallback utilizado.",
+   "falta": "Exigir que cada métrica, fallback e proxy seja acompanhado de referência bibliográfica ou código de fonte, incluindo data de acesso e versão."
+  },
+  {
+   "area": "A8",
+   "problema": "Falta de instruções para validar a aplicação de definições (ex.: empresas zumbis) em diferentes economias emergentes.",
+   "falta": "Incluir um procedimento de verificação cruzada, comparando a definição com bases de dados locais e ajustando parâmetros quando necessário, além de registrar divergências."
+  },
+  {
+   "area": "A9",
+   "problema": "Ausência de critérios de inclusão/exclusão claros para estudos que utilizam apenas variáveis macro e agregados de crédito/desemprego como controle.",
+   "falta": "Definir explicitamente que tais estudos são aceitos se apresentarem foco principal em indicadores microeconômicos, e que a presença de variáveis macro apenas como controle não exclui o estudo; registrar a cobertura secundária de balan"
+  }
+ ],
+ "erro": null,
+ "resposta": "DEFEITO | A1 | Falta definição explícita do evento de recessão ou colapso que será monitorado, incluindo critérios quantitativos e qualitativos. | Incluir uma definição clara do evento (ex.: queda de X% no PIB real em dois trimestres consecutivos ou aumento de Y% na taxa de desemprego) e os indicadores que o caracterizam.  \n\nDEFEITO | A1 | Inconsistência entre os horizontes de transmissão (24‑48 meses) e a descrição de “2 a 4 anos antes do colapso”. | Uniformizar a terminologia, especificar que 24‑48 meses equivalem a 2‑4 anos e usar apenas um padrão de horizonte ao longo do prompt.  \n\nDEFEITO | A10 | Ausência de exigência de citação de fontes e DOIs para cada indicador e fallback utilizado. | Exigir que cada métrica, fallback e proxy seja acompanhado de referência bibliográfica ou código de fonte, incluindo data de acesso e versão.  \n\nDEFEITO | A8 | Falta de instruções para validar a aplicação de definições (ex.: empresas zumbis) em diferentes economias emergentes. | Incluir um procedimento de verificação cruzada, comparando a definição com bases de dados locais e ajustando parâmetros quando necessário, além de registrar divergências.  \n\nDEFEITO | A9 | Ausência de critérios de inclusão/exclusão claros para estudos que utilizam apenas variáveis macro e agregados de crédito/desemprego como controle. | Definir explicitamente que tais estudos são aceitos se apresentarem foco principal em indicadores microeconômicos, e que a presença de variáveis macro apenas como controle não exclui o estudo; registrar a cobertura secundária de balan",
+ "quando": "28/12 05:43"
+}

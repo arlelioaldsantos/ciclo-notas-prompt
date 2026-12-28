@@ -1,0 +1,37 @@
+{
+ "label": "clod:clod/gemma-4-31b-it",
+ "tipo": "longo",
+ "trecho": 5,
+ "n_trechos": 5,
+ "ok": true,
+ "defeitos": [
+  {
+   "area": "A1",
+   "problema": "Ausência de filtro temporal rigoroso nos lotes",
+   "falta": "Falta instruir a IA a descartar estudos com horizonte < 24 meses durante a triagem de cada lote."
+  },
+  {
+   "area": "A9",
+   "problema": "Risco de redundância entre Lote 7 e lotes B1-B11",
+   "falta": "Falta definir se o Lote 7 é uma revisão de país ou se a busca por país deve ser transversal a todos os lotes."
+  },
+  {
+   "area": "A10",
+   "problema": "Ambiguidade no \"grau de evidência\"",
+   "falta": "Falta a definição técnica ou escala do que constitui cada nível de \"grau de evidência\" para a extração."
+  },
+  {
+   "area": "A10",
+   "problema": "Fragilidade na gestão de memória de contexto",
+   "falta": "Falta um comando explícito de \"checkpoint\" para evitar que a IA ignore a lista de DOIs em lotes avançados."
+  },
+  {
+   "area": "A8",
+   "problema": "Falta de critério de validação para \"casos sem crise\"",
+   "falta": "Falta especificar se a comparação com períodos sem crise deve ser quantitativa (estatística) ou qualitativa."
+  }
+ ],
+ "erro": null,
+ "resposta": "DEFEITO | A1 | Ausência de filtro temporal rigoroso nos lotes | Falta instruir a IA a descartar estudos com horizonte < 24 meses durante a triagem de cada lote.\nDEFEITO | A9 | Risco de redundância entre Lote 7 e lotes B1-B11 | Falta definir se o Lote 7 é uma revisão de país ou se a busca por país deve ser transversal a todos os lotes.\nDEFEITO | A10 | Ambiguidade no \"grau de evidência\" | Falta a definição técnica ou escala do que constitui cada nível de \"grau de evidência\" para a extração.\nDEFEITO | A10 | Fragilidade na gestão de memória de contexto | Falta um comando explícito de \"checkpoint\" para evitar que a IA ignore a lista de DOIs em lotes avançados.\nDEFEITO | A8 | Falta de critério de validação para \"casos sem crise\" | Falta especificar se a comparação com períodos sem crise deve ser quantitativa (estatística) ou qualitativa.",
+ "quando": "28/12 05:43"
+}

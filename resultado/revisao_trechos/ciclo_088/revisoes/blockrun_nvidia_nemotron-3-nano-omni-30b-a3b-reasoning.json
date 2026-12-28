@@ -1,0 +1,27 @@
+{
+ "label": "blockrun:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning",
+ "tipo": "longo",
+ "trecho": 3,
+ "n_trechos": 5,
+ "ok": true,
+ "defeitos": [
+  {
+   "area": "A1",
+   "problema": "Definição vaga do evento \"colapso/recessão\" e do horizonte de 24–48 meses como ponto de corte único: o texto trata o horizonte como janela acumulada classificada pelo limite superior, mas não especifica como o \"mês/trimestre de início datado do evento\" será identificado para fins de busca real (ex.: data de pico do PIB, quebra de crédito, aumento sustentado do desemprego). Isso dificulta a verific",
+   "falta": "Especificar, para cada estudo, qual variável ou data de referência define o \"início do evento\" (ex.: contração trimestral do PIB por 2 trimestres consecutivos, pico e recuo do índice de atividade econômica, ou marco legal de recessão) e exigir que o horizonte seja medido como o período imediatamente anterior a essa data, com janela de 24–48 meses, não acumulada ou ambígua."
+  },
+  {
+   "area": "A9",
+   "problema": "Ausência de critérios concretos de cobertura de busca para garantir 200+ estudos relevantes ou viabilidade de coleta em tempo real: o prompt lista indicadores e metodologias, mas não define estratégias de busca (palavras-chave, filtros de idioma, período, bancos de dados), não menciona como lidar com a saturação de resultados, estudos duplicados ou a exclusão de estudos que não têm dados de horizo",
+   "falta": "Incluir um bloco de \"Estratégia de Busca e Cobertura\" com: lista de palavras-chave em português/inglês por área (ex.: \"leading indicators recession Brazil\", \"early warning signals financial crisis\", \"corporate leverage early warning\"), filtros por período (últimos 20 anos), exclusão de nowcasting/coincidentes, e critério mínimo de estudos recuperados (ex.: ao menos 50 estudos com horizonte H2/H3 r"
+  },
+  {
+   "area": "A6",
+   "problema": "Instrução de registro de indicadores sem critério de \"sinal esperado\" consistente com o objetivo de antecipação de colapso: o texto pede registrar \"sinal esperado e horizonte\" para cada indicador, mas muitos indicadores listados (ex.: informalidade, transição formal-informal, custos laborais) podem mover na mesma direção em períodos de expansão ou estabilidade, sem relação comprovada como antecede",
+   "falta": "Exigir, para cada indicador, a especificação do sinal teórico de antecipação (ex.: aumento de dívida/EBITDA → colapso em 24–48m; queda de confiança do consumidor → contração em 6–18m) e um filtro de validação cruzada: se o estudo não reportar a direção do efeito no horizonte 24–"
+  }
+ ],
+ "erro": null,
+ "resposta": "DEFEITO | A1 | Definição vaga do evento \"colapso/recessão\" e do horizonte de 24–48 meses como ponto de corte único: o texto trata o horizonte como janela acumulada classificada pelo limite superior, mas não especifica como o \"mês/trimestre de início datado do evento\" será identificado para fins de busca real (ex.: data de pico do PIB, quebra de crédito, aumento sustentado do desemprego). Isso dificulta a verificação automática se um estudo cobre realmente o período antecedente de 24 a 48 meses antes desse ponto de início concreto. | Especificar, para cada estudo, qual variável ou data de referência define o \"início do evento\" (ex.: contração trimestral do PIB por 2 trimestres consecutivos, pico e recuo do índice de atividade econômica, ou marco legal de recessão) e exigir que o horizonte seja medido como o período imediatamente anterior a essa data, com janela de 24–48 meses, não acumulada ou ambígua. |\nDEFEITO | A9 | Ausência de critérios concretos de cobertura de busca para garantir 200+ estudos relevantes ou viabilidade de coleta em tempo real: o prompt lista indicadores e metodologias, mas não define estratégias de busca (palavras-chave, filtros de idioma, período, bancos de dados), não menciona como lidar com a saturação de resultados, estudos duplicados ou a exclusão de estudos que não têm dados de horizonte 24–48 meses claramente rotulados. Isso gera risco de coleta parcial, viés de disponibilidade ou desperdício de chamadas de busca em ruídos. | Incluir um bloco de \"Estratégia de Busca e Cobertura\" com: lista de palavras-chave em português/inglês por área (ex.: \"leading indicators recession Brazil\", \"early warning signals financial crisis\", \"corporate leverage early warning\"), filtros por período (últimos 20 anos), exclusão de nowcasting/coincidentes, e critério mínimo de estudos recuperados (ex.: ao menos 50 estudos com horizonte H2/H3 reportado) para orientar a IA na iteração e refinamento da busca. |\nDEFEITO | A6 | Instrução de registro de indicadores sem critério de \"sinal esperado\" consistente com o objetivo de antecipação de colapso: o texto pede registrar \"sinal esperado e horizonte\" para cada indicador, mas muitos indicadores listados (ex.: informalidade, transição formal-informal, custos laborais) podem mover na mesma direção em períodos de expansão ou estabilidade, sem relação comprovada como antecedente de 24–48 meses de colapso em economias brasileiras. Isso leva a estudos irrelevantes serem mantidos na coleta por falta de filtro de direção de efeito específica para o horizonte alvo. | Exigir, para cada indicador, a especificação do sinal teórico de antecipação (ex.: aumento de dívida/EBITDA → colapso em 24–48m; queda de confiança do consumidor → contração em 6–18m) e um filtro de validação cruzada: se o estudo não reportar a direção do efeito no horizonte 24–",
+ "quando": "28/12 05:45"
+}

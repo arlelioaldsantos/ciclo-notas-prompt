@@ -1,0 +1,37 @@
+{
+ "label": "kado:kado",
+ "tipo": "longo",
+ "trecho": 4,
+ "n_trechos": 5,
+ "ok": true,
+ "defeitos": [
+  {
+   "area": "A9",
+   "problema": "A lista de termos mistura blocos (B1–B11) sem mapear cada termo ao bloco correspondente, impedindo verificar se as cotas mínimas por bloco serão atingidas",
+   "falta": "Falta uma matriz termo→bloco e uma checagem de cobertura por bloco antes de rodar as strings"
+  },
+  {
+   "area": "A9",
+   "problema": "A string-exemplo usa \"24 months\" OR \"48 months\" OR horizon, mas horizontes 24–48 meses raramente aparecem como termos indexados; a busca retornará poucos itens por horizonte e não garante cobertura do intervalo",
+   "falta": "Falta instrução para buscar por horizonte via termos metodológicos (out-of-sample, h-step-ahead, forecasting horizon) e para registrar horizonte só na triagem, não na string"
+  },
+  {
+   "area": "A10",
+   "problema": "O protocolo exige registrar \"número de resultados e quantos foram triados\" e \"base consultada\", mas não define critério de parada, nem o que fazer quando a string retorna centenas/milhares de hits (ordenar por quê, limitar a quantos, usar snowball)",
+   "falta": "Falta regra de saturação/limite por string e ordem de triagem (título→resumo→texto) com contagem em cada etapa"
+  },
+  {
+   "area": "A9",
+   "problema": "As bases listadas incluem Google Scholar e SSRN sem distinguir acesso a texto completo vs. só metadados, e não há instrução sobre como lidar com duplicatas entre bases antes da deduplicação final",
+   "falta": "Falta indicar quais bases permitem exportação em lote (BibTeX/RIS) e ordem de deduplicação entre bases antes da checagem por DOI/título"
+  },
+  {
+   "area": "A10",
+   "problema": "A \"bola de neve\" é limitada a \"10 a 20 estudos mais centrais\" sem critério objetivo de centralidade nem registro obrigatório das referências/citações examinadas, tornando a cobertura não auditável",
+   "falta": "Falta definir critério de centralidade (ex.: maior grau_evidencia, maior n_eventos_crise) e campo para registrar quantas referências/citações foram checadas por estudo-semente"
+  }
+ ],
+ "erro": null,
+ "resposta": "DEFEITO | A9 estratégia de busca e cobertura 200+ | A lista de termos mistura blocos (B1–B11) sem mapear cada termo ao bloco correspondente, impedindo verificar se as cotas mínimas por bloco serão atingidas | Falta uma matriz termo→bloco e uma checagem de cobertura por bloco antes de rodar as strings\nDEFEITO | A9 estratégia de busca e cobertura 200+ | A string-exemplo usa \"24 months\" OR \"48 months\" OR horizon, mas horizontes 24–48 meses raramente aparecem como termos indexados; a busca retornará poucos itens por horizonte e não garante cobertura do intervalo | Falta instrução para buscar por horizonte via termos metodológicos (out-of-sample, h-step-ahead, forecasting horizon) e para registrar horizonte só na triagem, não na string\nDEFEITO | A10 integridade das fontes e clareza de execução | O protocolo exige registrar \"número de resultados e quantos foram triados\" e \"base consultada\", mas não define critério de parada, nem o que fazer quando a string retorna centenas/milhares de hits (ordenar por quê, limitar a quantos, usar snowball) | Falta regra de saturação/limite por string e ordem de triagem (título→resumo→texto) com contagem em cada etapa\nDEFEITO | A9 estratégia de busca e cobertura 200+ | As bases listadas incluem Google Scholar e SSRN sem distinguir acesso a texto completo vs. só metadados, e não há instrução sobre como lidar com duplicatas entre bases antes da deduplicação final | Falta indicar quais bases permitem exportação em lote (BibTeX/RIS) e ordem de deduplicação entre bases antes da checagem por DOI/título\nDEFEITO | A10 integridade das fontes e clareza de execução | A \"bola de neve\" é limitada a \"10 a 20 estudos mais centrais\" sem critério objetivo de centralidade nem registro obrigatório das referências/citações examinadas, tornando a cobertura não auditável | Falta definir critério de centralidade (ex.: maior grau_evidencia, maior n_eventos_crise) e campo para registrar quantas referências/citações foram checadas por estudo-semente",
+ "quando": "28/12 05:43"
+}
