@@ -1,0 +1,37 @@
+{
+ "label": "sealion:aisingapore/Nemotron-SEA-LION-v4.8-120B-A12B",
+ "tipo": "longo",
+ "trecho": 4,
+ "n_trechos": 5,
+ "ok": true,
+ "defeitos": [
+  {
+   "area": "A1",
+   "problema": "O trecho não define operacionalmente o \"evento\" (recessão/colapso) nem o horizonte 24-48 meses como critério de inclusão/exclusão, apenas lista termos genéricos",
+   "falta": "Definir critérios de datação de ciclos (ex: BCB, CEPR, NBER) e exigir que o estudo teste explicitamente horizonte 24-48 meses (não apenas \"leading indicators\" genéricos)"
+  },
+  {
+   "area": "A2",
+   "problema": "A lista de termos não distingue entre indicadores de ciclo de negócios (recessão) e indicadores de crise financeira (bancária/cambial), misturando horizontes diferentes",
+   "falta": "Separar blocos por tipo de evento (recessão real vs crise financeira) e especificar se o horizonte 24-48m se aplica a ambos ou apenas a recessões"
+  },
+  {
+   "area": "A3",
+   "problema": "Não há termos específicos para \"credit-to-GDP gap\" em português/espanhol (aparece só em inglês) e falta \"debt service ratio\" em português",
+   "falta": "Incluir \"hiato crédito-PIB\" e \"razão de serviço da dívida\" nas listas de termos em português e espanhol"
+  },
+  {
+   "area": "A8",
+   "problema": "O protocolo de busca não exige validação fora da amostra (out-of-sample) como critério de qualidade, apenas menciona como opcional no campo \"validacao_fora_amostra\"",
+   "falta": "Exigir que a string de busca inclua termos como \"out-of-sample\", \"pseudo-real-time\", \"real-time data\", \"vintage data\" e que o campo \"validacao_fora_amostra\" seja obrigatório para grau de evidência A"
+  },
+  {
+   "area": "A9",
+   "problema": "A estratégia de busca não especifica como combinar \"horizonte 24-48 meses\" nas strings booleanas (exemplo genérico \"horizonte\" é vago) e não cobre variações de idioma para \"24 months\"",
+   "falta": "Incluir variações explícitas nas strings: (\"24 months\" OR \"48 months\" OR \"two years\" OR \"four years\" OR \"24 meses\" OR \"48 meses\" OR \"dos años\" OR \"cuatro años\") e exigir que o horizonte seja testado no estudo, não apenas mencionado"
+  }
+ ],
+ "erro": null,
+ "resposta": "DEFEITO | A1 | O trecho não define operacionalmente o \"evento\" (recessão/colapso) nem o horizonte 24-48 meses como critério de inclusão/exclusão, apenas lista termos genéricos | Definir critérios de datação de ciclos (ex: BCB, CEPR, NBER) e exigir que o estudo teste explicitamente horizonte 24-48 meses (não apenas \"leading indicators\" genéricos)\nDEFEITO | A2 | A lista de termos não distingue entre indicadores de ciclo de negócios (recessão) e indicadores de crise financeira (bancária/cambial), misturando horizontes diferentes | Separar blocos por tipo de evento (recessão real vs crise financeira) e especificar se o horizonte 24-48m se aplica a ambos ou apenas a recessões\nDEFEITO | A3 | Não há termos específicos para \"credit-to-GDP gap\" em português/espanhol (aparece só em inglês) e falta \"debt service ratio\" em português | Incluir \"hiato crédito-PIB\" e \"razão de serviço da dívida\" nas listas de termos em português e espanhol\nDEFEITO | A8 | O protocolo de busca não exige validação fora da amostra (out-of-sample) como critério de qualidade, apenas menciona como opcional no campo \"validacao_fora_amostra\" | Exigir que a string de busca inclua termos como \"out-of-sample\", \"pseudo-real-time\", \"real-time data\", \"vintage data\" e que o campo \"validacao_fora_amostra\" seja obrigatório para grau de evidência A\nDEFEITO | A9 | A estratégia de busca não especifica como combinar \"horizonte 24-48 meses\" nas strings booleanas (exemplo genérico \"horizonte\" é vago) e não cobre variações de idioma para \"24 months\" | Incluir variações explícitas nas strings: (\"24 months\" OR \"48 months\" OR \"two years\" OR \"four years\" OR \"24 meses\" OR \"48 meses\" OR \"dos años\" OR \"cuatro años\") e exigir que o horizonte seja testado no estudo, não apenas mencionado",
+ "quando": "28/12 09:05"
+}

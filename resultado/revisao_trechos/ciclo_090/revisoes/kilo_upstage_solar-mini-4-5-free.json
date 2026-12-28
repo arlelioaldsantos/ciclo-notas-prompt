@@ -1,0 +1,42 @@
+{
+ "label": "kilo:upstage/solar-mini-4-5-free",
+ "tipo": "longo",
+ "trecho": 3,
+ "n_trechos": 5,
+ "ok": true,
+ "defeitos": [
+  {
+   "area": "A1",
+   "problema": "O trecho define bem H0-H3/HX e a regra de não dedução de horizonte, mas não define o evento-alvo (recessão vs. colapso), o critério de início/fim, a frequência e a janela de antecedência exata, nem como tratar eventos que se sobrepõem ou recaídas",
+   "falta": "Acrescentar definição operacional do evento (ex.: queda de PIB/recessão técnica vs. colapso), data de referência do início, frequência, tratamento de sobreposição/recaída e regra explícita de qual horizonte conta como \"24-48 meses\""
+  },
+  {
+   "area": "A2",
+   "problema": "O trecho foca em balanço micro, crédito, emprego e informalidade, mas não especifica quais indicadores macro/cíclicos entram como antecedentes ou como controles (PIB, atividade, inflação, câmbio, choques de demanda/oferta) nem como separar ciclo normal de crise",
+   "falta": "Acrescentar lista mínima de indicadores macro/cíclicos, papel de controles vs. antecedentes, tratamento de ciclos e choques exógenos, e critério para não confundir deterioração cíclica com fragilidade estrutural"
+  },
+  {
+   "area": "A3",
+   "problema": "A cobertura é razoável (dívida/PIB, inadimplência, crédito/PIB, moeda estrangeira), mas falta explicitar prazos/maturity, estrutura de funding, liquidez bancária, spread de crédito, acesso a crédito e canais de transmissão monetária/financeira, além de como tratar dados de crédito agregado vs. micro",
+   "falta": "Acrescentar indicadores de prazo e composição do passivo, liquidez/funding, spreads e acesso a crédito, e definir como agregados bancários são usados como proxy sem perder a distinção entre nível, variação e risco de inadimplência"
+  },
+  {
+   "area": "A4",
+   "problema": "Não há nenhum indicador fiscal ou de dívida no trecho, apesar de fragilidade fiscal e dívida serem candidatos plausíveis de antecedente em economias parecidas com a brasileira",
+   "falta": "Acrescentar indicadores de dívida pública/PIB, resultado fiscal primário, gastos/receitas, passivos contingentes e dependência de financiamento externo, com definição de dívida (bruta/neta, geral/governamental) e tratamento de dados consolidados"
+  },
+  {
+   "area": "A5",
+   "problema": "O trecho menciona apenas dívida em moeda estrangeira de empresas, sem cobertura de balanço de pagamentos, reservas, dependência de commodities, volatilidade do câmbio, choques de termos de troca e financiamento externo",
+   "falta": "Acrescentar indicadores externos (reservas, importação de serviços/bens, dívida externa, choques de commodities, volatilidade cambial) e explicar como eles interagem com fragilidade doméstica e com o horizonte de 24-48 meses"
+  },
+  {
+   "area": "A6",
+   "problema": "A seção é detalhada, mas mistura indicadores de nível, variação e composição; não define unidades, base de cálculo, tratamento de setores/tamanho/idade, nem como informalidade e transição formal-informal entram como antecedente e não como consequência",
+   "falta": "Acrescentar definições operacionais e bases de cada métrica, recorte por setor/tamanho/idade, separação entre nível e variação, e regra clara para tratar informalidade como canal de transmissão versus variável de controle/consequência"
+  }
+ ],
+ "erro": null,
+ "resposta": "DEFEITO | A1 definição do evento e horizontes 24-48 meses | O trecho define bem H0-H3/HX e a regra de não dedução de horizonte, mas não define o evento-alvo (recessão vs. colapso), o critério de início/fim, a frequência e a janela de antecedência exata, nem como tratar eventos que se sobrepõem ou recaídas | Acrescentar definição operacional do evento (ex.: queda de PIB/recessão técnica vs. colapso), data de referência do início, frequência, tratamento de sobreposição/recaída e regra explícita de qual horizonte conta como \"24-48 meses\"\nDEFEITO | A2 macro e ciclos | O trecho foca em balanço micro, crédito, emprego e informalidade, mas não especifica quais indicadores macro/cíclicos entram como antecedentes ou como controles (PIB, atividade, inflação, câmbio, choques de demanda/oferta) nem como separar ciclo normal de crise | Acrescentar lista mínima de indicadores macro/cíclicos, papel de controles vs. antecedentes, tratamento de ciclos e choques exógenos, e critério para não confundir deterioração cíclica com fragilidade estrutural\nDEFEITO | A3 monetaria, credito e financeiro | A cobertura é razoável (dívida/PIB, inadimplência, crédito/PIB, moeda estrangeira), mas falta explicitar prazos/maturity, estrutura de funding, liquidez bancária, spread de crédito, acesso a crédito e canais de transmissão monetária/financeira, além de como tratar dados de crédito agregado vs. micro | Acrescentar indicadores de prazo e composição do passivo, liquidez/funding, spreads e acesso a crédito, e definir como agregados bancários são usados como proxy sem perder a distinção entre nível, variação e risco de inadimplência\nDEFEITO | A4 fiscal e divida | Não há nenhum indicador fiscal ou de dívida no trecho, apesar de fragilidade fiscal e dívida serem candidatos plausíveis de antecedente em economias parecidas com a brasileira | Acrescentar indicadores de dívida pública/PIB, resultado fiscal primário, gastos/receitas, passivos contingentes e dependência de financiamento externo, com definição de dívida (bruta/neta, geral/governamental) e tratamento de dados consolidados\nDEFEITO | A5 externo, cambio e commodities | O trecho menciona apenas dívida em moeda estrangeira de empresas, sem cobertura de balanço de pagamentos, reservas, dependência de commodities, volatilidade do câmbio, choques de termos de troca e financiamento externo | Acrescentar indicadores externos (reservas, importação de serviços/bens, dívida externa, choques de commodities, volatilidade cambial) e explicar como eles interagem com fragilidade doméstica e com o horizonte de 24-48 meses\nDEFEITO | A6 empresas, familias e emprego | A seção é detalhada, mas mistura indicadores de nível, variação e composição; não define unidades, base de cálculo, tratamento de setores/tamanho/idade, nem como informalidade e transição formal-informal entram como antecedente e não como consequência | Acrescentar definições operacionais e bases de cada métrica, recorte por setor/tamanho/idade, separação entre nível e variação, e regra clara para tratar informalidade como canal de transmissão versus variável de controle/consequência\nDEFEITO | A7 politica e instituicoes | Não há cobertura de variáveis políticas/institucionais (estabilidade governamental, política monetária, regulação, risco país, qualidade institucional, choques políticos), que podem ser antecedentes ou moderação do risco | Acrescentar indicadores institucionais/políticos relevantes, definição de medição, e papel como antecedente, moderador ou controle, com cuidado para não atribuir a crise a causas mal identificadas\nDEFEITO | A8 econometria e validacao | O trecho lista métodos e critérios de validação, mas não define como comparar modelos, como tratar múltiplos testes, como avaliar calibração e utilidade de política, nem como reportar desempenho por horizonte e por subamostra; também falta regra para evidência fraca quando há poucos eventos | Acrescentar critérios de comparação entre estudos, relato por horizonte e subamostra, tratamento de m",
+ "quando": "28/12 09:04"
+}

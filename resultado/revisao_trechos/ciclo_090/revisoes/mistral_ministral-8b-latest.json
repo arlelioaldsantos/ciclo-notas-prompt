@@ -1,0 +1,37 @@
+{
+ "label": "mistral:ministral-8b-latest",
+ "tipo": "longo",
+ "trecho": 4,
+ "n_trechos": 5,
+ "ok": true,
+ "defeitos": [
+  {
+   "area": "A9",
+   "problema": "**Falta especificação clara de como combinar os blocos (evento + horizonte + país) nas strings booleanas**",
+   "falta": "**Deve detalhar a lógica de agrupamento (ex.: \"B6 previsão de recessão\" + \"horizonte 24-48m\" + \"Brasil/LatAm\" como bloco único) e exemplificar strings híbridas (ex.: \"leading indicators\" AND \"Brazil\" AND (\"24 months\" OR \"48 months\") AND (\"false alarms\" OR \"successful prevention\")) para evitar sobreposições ou exclusões acidentais."
+  },
+  {
+   "area": "A9",
+   "problema": "**Ausência de estratégia para evitar redundância entre línguas (PT/EN/ES) em termos equivalentes**",
+   "falta": "**Deve incluir sinônimos cruzados (ex.: \"credit boom\" em EN ↔ \"boom do crédito\" em PT) e priorizar a busca em inglês como base, com validação manual de traduções para não perder estudos em PT/ES por termos mal alinhados."
+  },
+  {
+   "area": "A8",
+   "problema": "**Critério de \"validacao_fora_amostra\" não operacionalizado na coleta**",
+   "falta": "**Deve exigir, nas strings, filtros explícitos por \"out-of-sample forecasting\", \"real-time data\" ou \"emerging markets\" para garantir que estudos não sejam incluídos apenas por metodologia teórica ou amostra restrita a desenvolvidos."
+  },
+  {
+   "area": "A10",
+   "problema": "**Falta clareza sobre como garantir integridade das fontes de literatura cinzenta (FMI, BIS, etc.)**",
+   "falta": "**Deve especificar que as buscas em repositórios institucionais (ex.: NBER Working Papers) devem incluir operadores como \"filetype:pdf\" + \"working paper\" + \"FMI\" para evitar links quebrados ou versões não oficiais, além de validar URLs em tempo real."
+  },
+  {
+   "area": "A9",
+   "problema": "**Protocolo de \"bola de neve\" não vincula explicitamente à meta de 200 estudos únicos**",
+   "falta": "**Deve definir que, após triagem inicial, os 10-20 estudos mais relevantes por bloco (ex.: B6 ou B10) devem ser expandidos por referências, mas com cota máxima de 30% do total (≈60 estudos) para evitar saturação de duplicatas ou viés de citações recíprocas."
+  }
+ ],
+ "erro": null,
+ "resposta": "DEFEITO | **A9** | **Falta especificação clara de como combinar os blocos (evento + horizonte + país) nas strings booleanas** | **Deve detalhar a lógica de agrupamento (ex.: \"B6 previsão de recessão\" + \"horizonte 24-48m\" + \"Brasil/LatAm\" como bloco único) e exemplificar strings híbridas (ex.: \"leading indicators\" AND \"Brazil\" AND (\"24 months\" OR \"48 months\") AND (\"false alarms\" OR \"successful prevention\")) para evitar sobreposições ou exclusões acidentais.**\n\nDEFEITO | **A9** | **Ausência de estratégia para evitar redundância entre línguas (PT/EN/ES) em termos equivalentes** | **Deve incluir sinônimos cruzados (ex.: \"credit boom\" em EN ↔ \"boom do crédito\" em PT) e priorizar a busca em inglês como base, com validação manual de traduções para não perder estudos em PT/ES por termos mal alinhados.**\n\nDEFEITO | **A8** | **Critério de \"validacao_fora_amostra\" não operacionalizado na coleta** | **Deve exigir, nas strings, filtros explícitos por \"out-of-sample forecasting\", \"real-time data\" ou \"emerging markets\" para garantir que estudos não sejam incluídos apenas por metodologia teórica ou amostra restrita a desenvolvidos.**\n\nDEFEITO | **A10** | **Falta clareza sobre como garantir integridade das fontes de literatura cinzenta (FMI, BIS, etc.)** | **Deve especificar que as buscas em repositórios institucionais (ex.: NBER Working Papers) devem incluir operadores como \"filetype:pdf\" + \"working paper\" + \"FMI\" para evitar links quebrados ou versões não oficiais, além de validar URLs em tempo real.**\n\nDEFEITO | **A9** | **Protocolo de \"bola de neve\" não vincula explicitamente à meta de 200 estudos únicos** | **Deve definir que, após triagem inicial, os 10-20 estudos mais relevantes por bloco (ex.: B6 ou B10) devem ser expandidos por referências, mas com cota máxima de 30% do total (≈60 estudos) para evitar saturação de duplicatas ou viés de citações recíprocas.**",
+ "quando": "28/12 09:02"
+}
