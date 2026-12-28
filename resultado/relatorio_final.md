@@ -1,6 +1,6 @@
 # Relatório do ciclo de melhoria do prompt de coleta de estudos
 
-Atualizado em 28/12/2026 09:34 (horário de Brasília). Em andamento; o ciclo segue até a meta ou até o teto de minutos do GitHub.
+Atualizado em 28/12/2026 10:33 (horário de Brasília). Em andamento; o ciclo segue até a meta ou até o teto de minutos do GitHub.
 
 Meta pedida: nota mínima 9,5 e média 9,9 em cada área. A meta não é informada aos avaliadores.
 
@@ -123,6 +123,7 @@ Regra de troca: ganho pareado médio por avaliador acima do ruído medido (0,17)
 | 88 | S6 | gemini:gemini-3.8-flash | c088_S6 | 52 | 8,88 | 8,87 | -0,01 | vigente mantida apos votos acumulados (52 pares, ganho -0.008, limiar 0.17; alvo de pares atingido) |
 | 89 | S7 | sealion:aisingapore/Qwen-SEA-LION-v5-397B-A17B-Plus-NVFP4 | rejeitada | - | - | - | - | candidata rejeitada na validação |
 | 90 | S8 | mistral:ministral-14b-latest | rejeitada | - | - | - | - | candidata rejeitada na validação |
+| 91 | PACOTE_10 | requesty:google/gemma-4-31b-it | c091_PACOTE_10 | 31 | 8,94 | 8,87 | -0,07 | vigente mantida apos votos acumulados (31 pares, ganho -0.073, limiar 0.177; alvo de pares atingido) |
 
 Candidatas rejeitadas na validação:
 
@@ -185,7 +186,7 @@ Candidatas rejeitadas na validação:
 - ciclo 89 (sealion:aisingapore/Qwen-SEA-LION-v5-397B-A17B-Plus-NVFP4, S7): sealion:aisingapore/Qwen-SEA-LION-v5-397B-A17B-Plus-NVFP4: numeros novos (possivelmente inventados): 100
 - ciclo 90 (mistral:ministral-14b-latest, S8): mistral:ministral-14b-latest: longa demais (6572 palavras); numeros novos (possivelmente inventados): 0.05, 0.10, 0.3, 0.4, 0.5, 1.1, 1.2, 1.5
 
-Estratégias já tentadas: ciclo 70: S5 por regolo:gpt-oss-120b; ciclo 71: S6 por requesty:google/gemma-4-31b-it; ciclo 72: S7 por regolo:qwen3.5-122b; ciclo 73: S8 por sealion:aisingapore/Nemotron-SEA-LION-v4.8-120B-A12B; ciclo 75: S1 por regolo:gpt-oss-120b; ciclo 76: S2 por requesty:google/gemma-4-31b-it; ciclo 77: S3 por regolo:glm5.3; ciclo 78: S4 por tokenharbor:deepseek-v4.1-flash:free; ciclo 79: S5 por orcarouter:z-ai/glm-5.3-flash-free; ciclo 80: S6 por vaaya:openai/gpt-oss-120b:free; ciclo 81: S7 por nvidia:nvidia/nemotron-3.5-super-vl-120b-a12b; ciclo 82: MATRIZ por cohere:command-a-03-2025; ciclo 83: S1 por regolo:glm5.3; ciclo 84: S2 por zai:glm-4.7-flash; ciclo 85: S3 por regolo:qwen3.5-122b; ciclo 86: S4 por sealion:aisingapore/Nemotron-SEA-LION-v4.8-120B-A12B; ciclo 87: S5 por gemini:gemini-3.5-flash; ciclo 88: S6 por gemini:gemini-3.8-flash; ciclo 89: S7 por sealion:aisingapore/Qwen-SEA-LION-v5-397B-A17B-Plus-NVFP4; ciclo 90: S8 por mistral:ministral-14b-latest
+Estratégias já tentadas: ciclo 71: S6 por requesty:google/gemma-4-31b-it; ciclo 72: S7 por regolo:qwen3.5-122b; ciclo 73: S8 por sealion:aisingapore/Nemotron-SEA-LION-v4.8-120B-A12B; ciclo 75: S1 por regolo:gpt-oss-120b; ciclo 76: S2 por requesty:google/gemma-4-31b-it; ciclo 77: S3 por regolo:glm5.3; ciclo 78: S4 por tokenharbor:deepseek-v4.1-flash:free; ciclo 79: S5 por orcarouter:z-ai/glm-5.3-flash-free; ciclo 80: S6 por vaaya:openai/gpt-oss-120b:free; ciclo 81: S7 por nvidia:nvidia/nemotron-3.5-super-vl-120b-a12b; ciclo 82: MATRIZ por cohere:command-a-03-2025; ciclo 83: S1 por regolo:glm5.3; ciclo 84: S2 por zai:glm-4.7-flash; ciclo 85: S3 por regolo:qwen3.5-122b; ciclo 86: S4 por sealion:aisingapore/Nemotron-SEA-LION-v4.8-120B-A12B; ciclo 87: S5 por gemini:gemini-3.5-flash; ciclo 88: S6 por gemini:gemini-3.8-flash; ciclo 89: S7 por sealion:aisingapore/Qwen-SEA-LION-v5-397B-A17B-Plus-NVFP4; ciclo 90: S8 por mistral:ministral-14b-latest; ciclo 91: PACOTE_10 por requesty:google/gemma-4-31b-it
 
 ## Participantes da vigente (94)
 
@@ -400,13 +401,13 @@ gemini:gemini-3.5-flash-lite, gemini:gemini-flash-lite-latest, openrouter:nvidia
 - grexlabs:nvidia/nemotron-3-ultra-550b-a55b:free: contexto pequeno
 - grexlabs:baidu/ernie-5.5-flash-preview:free: sem JSON final (resposta truncada ou fora do formato)
 - grexlabs:nvidia/nemotron-3.5-super-vl:free: outro erro
-- grexlabs:nvidia/nemotron-3.5-lightning:free: ainda nao chamado
-- grexlabs:particle-ai/particle-1:free: ainda nao chamado
-- grexlabs:inclusionai/ling-3.2-flash:free: ainda nao chamado
-- grexlabs:recursive/flint-v1.0:free: ainda nao chamado
-- grexlabs:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free: ainda nao chamado
-- grexlabs:google/gemma-4-31b-it:free: ainda nao chamado
-- grexlabs:google/gemma-4-26b-a4b-it:free: ainda nao chamado
+- grexlabs:nvidia/nemotron-3.5-lightning:free: contexto pequeno
+- grexlabs:particle-ai/particle-1:free: contexto pequeno
+- grexlabs:inclusionai/ling-3.2-flash:free: sem JSON final (resposta truncada ou fora do formato)
+- grexlabs:recursive/flint-v1.0:free: sem JSON final (resposta truncada ou fora do formato)
+- grexlabs:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free: sem JSON final (resposta truncada ou fora do formato)
+- grexlabs:google/gemma-4-31b-it:free: contexto pequeno
+- grexlabs:google/gemma-4-26b-a4b-it:free: limite de taxa (429)
 - malibu:glm-5.3-flash-uncensored: limite de taxa (429)
 - tensornet:qwen/qwen3-14b: contexto pequeno
 - supertoken:supertoken/GLM-5.3-Flash: outro erro
@@ -422,8 +423,8 @@ gemini:gemini-3.5-flash-lite, gemini:gemini-flash-lite-latest, openrouter:nvidia
 
 Modelos no pool atual: 314. Capazes de ler o prompt inteiro: 265. Incapazes: 49.
 
-Rodada de fundo da versão vigente (incorporada a este processo): em andamento; ultima fatia em 28/12 09:31.
+Rodada de fundo da versão vigente (incorporada a este processo): em andamento; ultima fatia em 28/12 10:33.
 
-Minutos do GitHub usados (acumulado, com preparo, arredondado para cima): 2984 de 1000000.
+Minutos do GitHub usados (acumulado, com preparo, arredondado para cima): 3044 de 1000000.
 
-Provedores com cota diária esgotada agora: aethercomputee, bazaarlink, cheapllm, cloudflare, freeai, gemini, inferaft, kenari, kiosapi, malibu, orcarouter, synap, vaaya, xkiro
+Provedores com cota diária esgotada agora: aethercomputee, bazaarlink, cheapllm, cloudflare, freeai, gemini, inferaft, inferall, kenari, kiosapi, malibu, orcarouter, regolo, supertoken, synap, vaaya, xkiro
