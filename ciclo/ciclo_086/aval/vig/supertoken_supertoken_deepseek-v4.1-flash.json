@@ -12,7 +12,55 @@
    "status": "erro",
    "erro": "watchdog 240s exceeded",
    "classe": "outro erro"
+  },
+  {
+   "t": "28/12 04:27:42",
+   "texto": "{\n  \"A1\": {\"nota\": 9.0, \"defeito\": \"Definições operacionais e hierarquia de eventos excelentes; falta explicitar como datar o início do evento quando há múltiplas datas concorrentes (ex.: pico do PIB vs. mês do crash cambial) e como tratar revisões do PIB na datação.\"},\n  \"A2\": {\"nota\": 8.5, \"defeito\": \"Integração de ciclos bem especificada, mas não define métrica de datação do ciclo político-orçamentário além de ano eleitoral e regras fiscais, nem como testar a sobreposição de ciclos empiricamente.\"},\n  \"A3\": {\"nota\": 8.5, \"defeito\": \"Blocos B3/B4 completos, mas falta indicador de estresse de funding bancário (ex.: dependência de funding externo de curto prazo, razão empréstimos/depósitos) e menção a moedas digitais/stablecoins como canal novo de dolarização.\"},\n  \"A4\": {\"nota\": 8.5, \"defeito\": \"B2 muito bom em dívida local; falta métrica de sustentabilidade com choques de juros/câmbio (análise de estresse da dívida) e indicador de ativos públicos (privatizações, vendas de estatais) como sinal de estresse fiscal.\"},\n  \"A5\": {\"nota\": 8.0, \"defeito\": \"B1/B8 cobrem bem fluxos e preços; falta especificar métricas de integração financeira global (ex.: índice de condições financeiras globais, spillovers de política monetária do Fed) e tratamento de choque de termos de troca com persistência/volatilidade.\"},\n  \"A6\": {\"nota\": 9.0, \"defeito\": \"B6/B7 detalhado com fallbacks; falta métrica de concentração de crédito por setor/empresa e indicador de descasamento de moeda/prazo no balanço das famílias (ex.: dívida em moeda estrangeira das famílias).\"},\n  \"A7\": {\"nota\": 9.0, \"defeito\": \"B10 excepcionalmente operacionalizado; falta métrica de qualidade regulatória/ambiente de negócios (ex.: Doing Business, custo de compliance) e de captura do Estado (V-Dem, variáveis de corrupção já citadas, mas sem métrica de captura).\"},\n  \"A8\": {\"nota\": 8.5, \"defeito\": \"Métodos e validação muito completos; falta exigir calibração de limiares com custo de erro (função de perda do formulador de política) e testes de robustez a definições alternativas de evento (análise de sensibilidade).\"},\n  \"A9\": {\"nota\": 8.0, \"defeito\": \"Estratégia de busca ampla e multilíngue, mas sem strings booleanas completas para B10/B6-B7 (só termos soltos), sem critério de saturação da busca e sem plano de busca em bases específicas de literatura cinzenta latino-americana (ex.: repositórios CEPAL, BID).\"},\n  \"A10\": {\"nota\": 8.5, \"defeito\": \"Integridade e execução em lotes bem definidas; falta especificar como auditar a consistência entre lotes (dupla extração, verificação por segundo revisor) e como reportar divergências entre DOI e URL quando ambos existem.\"}\n}\nPARA_10_FALTA | A9 | Falta incluir strings booleanas completas e testáveis para cada bloco (especialmente B10 e B6/B7), critério explícito de saturação da busca e plano de busca em repositórios de literatura cinzenta latino-americana (CEPAL, BID, repositórios nacionais).",
+   "status": "recebida"
   }
  ],
- "valido": false
+ "valido": true,
+ "concluido": true,
+ "notas": {
+  "A1": {
+   "nota": 9.0,
+   "defeito": "Definições operacionais e hierarquia de eventos excelentes; falta explicitar como datar o início do evento quando há múltiplas datas concorrentes (ex.: pico do PIB vs. mês do crash cambial) e como tratar revisões do PIB na datação."
+  },
+  "A2": {
+   "nota": 8.5,
+   "defeito": "Integração de ciclos bem especificada, mas não define métrica de datação do ciclo político-orçamentário além de ano eleitoral e regras fiscais, nem como testar a sobreposição de ciclos empiricamente."
+  },
+  "A3": {
+   "nota": 8.5,
+   "defeito": "Blocos B3/B4 completos, mas falta indicador de estresse de funding bancário (ex.: dependência de funding externo de curto prazo, razão empréstimos/depósitos) e menção a moedas digitais/stablecoins como canal novo de dolarização."
+  },
+  "A4": {
+   "nota": 8.5,
+   "defeito": "B2 muito bom em dívida local; falta métrica de sustentabilidade com choques de juros/câmbio (análise de estresse da dívida) e indicador de ativos públicos (privatizações, vendas de estatais) como sinal de estresse fiscal."
+  },
+  "A5": {
+   "nota": 8.0,
+   "defeito": "B1/B8 cobrem bem fluxos e preços; falta especificar métricas de integração financeira global (ex.: índice de condições financeiras globais, spillovers de política monetária do Fed) e tratamento de choque de termos de troca com persistência/volatilidade."
+  },
+  "A6": {
+   "nota": 9.0,
+   "defeito": "B6/B7 detalhado com fallbacks; falta métrica de concentração de crédito por setor/empresa e indicador de descasamento de moeda/prazo no balanço das famílias (ex.: dívida em moeda estrangeira das famílias)."
+  },
+  "A7": {
+   "nota": 9.0,
+   "defeito": "B10 excepcionalmente operacionalizado; falta métrica de qualidade regulatória/ambiente de negócios (ex.: Doing Business, custo de compliance) e de captura do Estado (V-Dem, variáveis de corrupção já citadas, mas sem métrica de captura)."
+  },
+  "A8": {
+   "nota": 8.5,
+   "defeito": "Métodos e validação muito completos; falta exigir calibração de limiares com custo de erro (função de perda do formulador de política) e testes de robustez a definições alternativas de evento (análise de sensibilidade)."
+  },
+  "A9": {
+   "nota": 8.0,
+   "defeito": "Estratégia de busca ampla e multilíngue, mas sem strings booleanas completas para B10/B6-B7 (só termos soltos), sem critério de saturação da busca e sem plano de busca em bases específicas de literatura cinzenta latino-americana (ex.: repositórios CEPAL, BID)."
+  },
+  "A10": {
+   "nota": 8.5,
+   "defeito": "Integridade e execução em lotes bem definidas; falta especificar como auditar a consistência entre lotes (dupla extração, verificação por segundo revisor) e como reportar divergências entre DOI e URL quando ambos existem."
+  }
+ }
 }
