@@ -1,0 +1,236 @@
+Aqui estão os blocos de edição cirúrgicos priorizados para corrigir os defeitos mais críticos (A2, A1 e A5), seguindo a ordem de prioridade do diagnóstico e consolidando as demandas dos avaliadores:
+
+---
+
+### **Bloco 1: Operacionalização de ciclos (A2) - Métricas concretas para datação**
+<<<SUBSTITUIR
+"INTEGRAÇÃO DE CICLOS ECONÔMICOS E FINANCEIROS:
+O estudo deve especificar como diferentes ciclos (ciclo de negócios, ciclo de crédito financeiro, ciclo de commodities e ciclo político-orçamentário) se sobrepõem e interagem. Registre se a crise resulta do desacoplamento entre o ciclo de crédito (mais longo, 8 a 15 anos) e o ciclo de negócios (mais curto, 3 a 5 anos), gerando desaceleração severa quando a fase de desalavancagem coincide com o vale do ciclo de negócios. Exija, quando o estudo permitir, métricas operacionais de datação de cada ciclo (ex.: hiato crédito/PIB para o ciclo de crédito; pico-vale para o ciclo de negócios; termos de troca para o ciclo de commodities; ano eleitoral e regras fiscais para o político-orçamentário). Se o estudo não operacionalizar a sobreposição, registre "não mensurável" e especifique a lacuna."
+===POR
+"INTEGRAÇÃO DE CICLOS ECONÔMICOS E FINANCEIROS (MÉTRICAS OBRIGATÓRIAS):
+**1. Datação operacional de ciclos (para todos os países da amostra):**
+   - **Ciclo de negócios:** Use obrigatoriamente **um dos métodos** abaixo, com registro explícito do limiar de pico/vale e frequência de observação:
+     - Filtro **Harding-Pagan** (com limiar de 2% para variação trimestral do PIB real dessazonalizado).
+     - **CODACE** (para Brasil) ou equivalente nacional (ex.: NBER para EUA, CEPAL para América Latina).
+     - Filtro **HP-unilateral** (com banda de 2 desvios-padrão da tendência).
+     *Exemplo numérico:* "Pico em Q3-2010 (PIB +3.2% a.a.), vale em Q1-2011 (PIB -1.8% a.a.)".
+   - **Ciclo de crédito:** Calcule o **hiato crédito/PIB** (diferença entre crédito/PIB e sua tendência de longo prazo, com filtro HP de 12 meses). Limiar de boom: hiato > 10% do PIB por 24 meses consecutivos.
+   - **Ciclo de commodities:** Use **variação acumulada em 12 meses** do índice de commodities (ex.: CRB, Bloomberg Commodity Index) ou termos de troca, com desvio > 1.5σ da média histórica.
+   - **Ciclo político-orçamentário:** Ano eleitoral (dummy = 1), déficit primário/PIB > média histórica + 1σ, ou acionamento de cláusulas de escape fiscais.
+
+**2. Métricas de sincronização e desacoplamento:**
+   - **Sobreposição temporal:** Calcule a **correlação móvel de 12 meses** entre picos do ciclo de crédito e ciclo de negócios. Limiar de desacoplamento crítico: correlação < 0.3 ou defasagem > 12 meses.
+   - **Índice de desacoplamento:** `(1 - |correlação entre ciclos|) * 100`. Registre se > 30% (sinal de risco).
+   - **Defasagem lead/lag:** Exija registro da defasagem média entre o pico do ciclo de crédito e o início da recessão (ex.: "pico de crédito em Q4-2017 → recessão em Q2-2019 [lag de 16 meses]").
+
+**3. Regras de combinação:**
+   Priorize o ciclo de negócios como variável principal, mas penalize estudos que não quantifiquem o desacoplamento. Se o estudo não fornecer métricas, registre:
+   - **Lacuna:** "Falta datação operacional de ciclos (método não especificado)".
+   - **Alternativa:** Use dados do **Banco Mundial (World Development Indicators)** ou **FMI (IFS)** para reconstruir ciclos com fallbacks, anotando a fonte.
+   *Exemplo de registro obrigatório:*
+   | Ciclo          | Método          | Pico/Vale (Data)       | Hiato/Desvio (Valor) | Desacoplamento (%) |
+   |----------------|-----------------|------------------------|----------------------|--------------------|
+   | Negócios       | Harding-Pagan   | Q3-2010 (pico)         | -1.8% (vale)         | 25% (vs. crédito)  |
+   | Crédito        | Hiato crédito/PIB | Q4-2017 (boom)        | +12%                 |                    |
+"
+>>>FIM
+
+---
+
+### **Bloco 2: Definição operacional de eventos (A1) - Limiares numéricos concretos**
+<<<SUBSTITUIR
+"a) Recessão: dois ou mais trimestres consecutivos de queda do PIB real dessazonalizado; alternativas: cronologias oficiais de ciclos (no Brasil, o comitê de datação de ciclos - CODACE) e regras algorítmicas de picos e vales (Harding-Pagan)."
+===POR
+"a) **Recessão:**
+   - **Definição operacional:** **Dois trimestres consecutivos** de queda do PIB real dessazonalizado (frequência trimestral) **ou** queda acumulada ≥ **1.5%** em 4 trimestres (frequência mensal, ajustada por filtro HP).
+   - **Métodos obrigatórios:** Use **CODACE** (Brasil) ou equivalente nacional (ex.: NBER para EUA, CEPAL para América Latina). Se não disponível, aplique **filtro Harding-Pagan** com limiar de **2% para variação trimestral**.
+   - **Exemplo numérico:**
+     - *Brasil 2014-2016:* PIB caiu de **3.3% (Q3-2014)** para **-3.8% (Q1-2015)**, totalizando **-7.1%** em 6 trimestres (classificado como **grande recessão**).
+     - *México 1994-95:* PIB mensal caiu **1.8%** em 4 meses consecutivos (frequência mensal, filtro HP).
+   - **Frequência de observação:** Trimestral (padrão) ou mensal (se série ajustada disponível). Registre a fonte e o ajuste sazonal."
+>>>FIM
+
+---
+
+### **Bloco 3: Limiares para "grande recessão" e "colapso" (A1)**
+<<<SUBSTITUIR
+"b) Grande recessão: queda acumulada do PIB real do pico ao vale de pelo menos 3% a 4% (testar 3%, 4% e 5%), queda relevante do PIB per capita, ou duração de pelo menos 6 a 8 trimestres. Inclui grandes recessões sem crise financeira aguda (recessão cíclica profunda)."
+===POR
+"b) **Grande recessão:**
+   - **Limiares obrigatórios (testar todos):**
+     - **Queda acumulada do PIB real (pico ao vale):**
+       - **≥ 3%** em **6 trimestres consecutivos** (ex.: Brasil 2014-2016: -7.1% em 6 trimestres).
+       - **≥ 4%** em **4-6 trimestres** (ex.: Argentina 2001-02: -11% em 4 trimestres).
+       - **≥ 5%** em **3-5 trimestres** (ex.: Turquia 2018: -5.2% em 4 trimestres).
+     - **Queda do PIB per capita:** ≥ **2%** em 6 trimestres (ajustado por inflação).
+     - **Duração:** ≥ **6 trimestres** de crescimento negativo (método CODACE/Harding-Pagan).
+   - **Exemplo de registro:**
+     | País       | Período       | Queda PIB (%) | Trimestres | Classificação       |
+     |------------|---------------|----------------|-------------|---------------------|
+     | Brasil     | 2014-2016     | -7.1           | 6           | Grande recessão     |
+     | Argentina  | 2001-2002     | -11.0          | 4           | Colapso             |
+   - **Notas:**
+     - Se a queda for **≥ 7%**, classifique como **colapso** (veja item c).
+     - Para frequência **mensal**, use queda acumulada ≥ **2%** em 12 meses (ajustada por filtro HP)."
+>>>FIM
+
+---
+
+### **Bloco 4: Colapso sistêmico (A1) - Critérios quantitativos**
+<<<SUBSTITUIR
+"c) Colapso (Crise Sistêmica): grande recessão acompanhada de ao menos uma crise financeira sistêmica (cambial, bancária, de dívida ou parada súbita), ou queda acumulada do PIB acima de 7% a 10%. Diferencie com precisão recessão cíclica de crise sistêmica estrutural."
+===POR
+"c) **Colapso (Crise Sistêmica):**
+   - **Critérios obrigatórios (um ou mais):**
+     1. **Queda acumulada do PIB real:**
+        - **≥ 7%** em **≤ 12 trimestres** (ex.: Brasil 1980-83: -9.3% em 10 trimestres).
+        - **≥ 10%** em **≤ 8 trimestres** (ex.: Argentina 2001-02: -11% em 4 trimestres).
+     2. **Crise financeira sistêmica + recessão profunda:**
+        - **Crise cambial** (item d) **E** queda do PIB ≥ **5%** em 6 trimestres.
+        - **Crise bancária** (item e) **E** inadimplência bancária ≥ **15%** do crédito total.
+        - **Crise de dívida soberana** (item f) **E** spread soberano (EMBI) ≥ **1,000 pb** por 12 meses.
+        - **Parada súbita** (item g) **E** queda do PIB ≥ **3%** em 4 trimestres.
+   - **Diferenciação de recessão cíclica:**
+     - **Recessão cíclica:** Queda do PIB < 7% **sem** crise financeira sistêmica (ex.: Brasil 2014-16).
+     - **Colapso:** Queda do PIB ≥ 7% **ou** crise financeira sistêmica **mesmo com queda menor** (ex.: Turquia 2018: -5.2% + crise cambial).
+   - **Exemplo de registro:**
+     | País       | Período       | Queda PIB (%) | Crise Financeira | Classificação       |
+     |------------|---------------|----------------|------------------|---------------------|
+     | Brasil     | 1980-1983     | -9.3           | Bancária + Cambial | Colapso             |
+     | Argentina  | 2001-2002     | -11.0          | Dívida + Cambial  | Colapso             |
+     | Turquia    | 2018          | -5.2           | Cambial          | Colapso (critério 2)|
+"
+>>>FIM
+
+---
+
+### **Bloco 5: Original Sin e descasamento cambial (A5)**
+<<<SUBSTITUIR
+"B1 Externo: juros e taxas longas de economias desenvolvidas, índice do dólar, aversão a risco (VIX, prêmios de risco), fluxos de capital, conta corrente, balança de pagamentos detalhada (transferências de renda, serviços, erros e omissões), dívida externa de curto prazo sobre reservas, reservas em meses de importação e qualidade/liquidez das reservas internacionais, posição de investimento internacional, EMBI e CDS soberano."
+===POR
+"B1 Externo:
+   - **Original Sin (Incapacidade de endividamento externo em moeda local):**
+     - **Dívida externa de curto prazo / Reservas internacionais** > **1.5** (limiar crítico).
+     - **Dívida em moeda estrangeira / PIB** > **30%** (para economias com dívida majoritariamente local).
+     - **Descasamento de moedas no balanço agregado:** Parcela da dívida corporativa/soberana **não coberta por hedge natural ou financeiro** (ex.: dívida em USD de empresas brasileiras sem hedge).
+     - *Fonte:* Banco Central do país ou **BIS (International Banking Statistics)**.
+   - **Desalinhamento cambial (REER):**
+     - Calcule o **Real Effective Exchange Rate (REER)** usando modelo **BEER** (Behavioral Equilibrium Exchange Rate) ou **FEER** (Fundamental Equilibrium Exchange Rate).
+     - **Limiar de desalinhamento:** REER > **±10%** da média de longo prazo (ajustado por inflação e termos de troca).
+     - *Exemplo:* "REER do Brasil em 2015: +15% acima da média (2000-2014) → desalinhamento superavaliado".
+   - **Qualidade/liquidez das reservas:**
+     - **Composição:** Parcela em moedas fortes (USD, EUR) vs. moedas emergentes.
+     - **Prazos:** Meses de importação cobertos por reservas **líquidas** (excluindo ativos ilíquidos como ouro).
+     - **Liquidez:** Índice de **reservas líquidas / dívida externa de curto prazo** > 1.0 (limiar mínimo).
+   - **Mecanismo de transmissão 24-48m:**
+     - **Original Sin:** Aumento do **spread soberano (EMBI)** e **prêmio de risco cambial** quando reservas caem abaixo de 3 meses de importação.
+     - **Desalinhamento:** Apreciação real do câmbio → **deterioração da conta corrente** (acumulada em 24-48 meses) → ajuste abrupto.
+     - *Exemplo:* "Desalinhamento REER +12% em 2010 → conta corrente deteriorou -2.5% do PIB em 36 meses → crise cambial em 2013".
+"
+>>>FIM
+
+---
+
+### **Bloco 6: Choques de commodities (A5) - Oferta vs. demanda**
+<<<SUBSTITUIR
+"B8 Commodities e termos de troca: índices de commodities, termos de troca, petróleo, concentração de exportações; inclua choques de oferta e de demanda mundial e seus canais de transmissão."
+===POR
+"B8 Commodities e termos de troca:
+   - **Diferenciação obrigatória de choques:**
+     - **Choque de oferta mundial:**
+       - **Eventos:** Guerras (ex.: Guerra do Golfo 1990), desastres climáticos, embargo (ex.: petróleo russo 2022).
+       - **Indicadores:**
+         - **Preço do petróleo (Brent/Dubai):** Variação > **30%** em 6 meses (ex.: +50% em 2022).
+         - **Índice de commodities (CRB):** Variação > **20%** em 12 meses.
+         - **Termos de troca:** Queda > **15%** em 24 meses (ex.: Brasil 2014-16).
+       - **Canal de transmissão 24-48m:**
+         - **Fiscal:** Queda da receita primária (ex.: -2% do PIB em 2 anos).
+         - **Cambial:** Apreciação real do câmbio → deterioração da conta corrente.
+         - *Exemplo:* "Choque de oferta de petróleo (2008: +70%) → termos de troca caíram 25% em 36 meses → recessão em 2009".
+     - **Choque de demanda mundial:**
+       - **Eventos:** Recessão global (ex.: 2008-09), desaceleração da China.
+       - **Indicadores:**
+         - **Índice de PMI global (JPMorgan):** Queda > **5 pontos** em 12 meses.
+         - **Demanda por commodities:** Variação do **Índice de Commodities de Demanda (ex.: Bloomberg Commodity Demand Index)** > -15% em 24 meses.
+         - **Preços de commodities não-energéticas:** Queda > **10%** em 12 meses (ex.: minério de ferro 2014-15).
+       - **Canal de transmissão 24-48m:**
+         - **Comércio exterior:** Queda das exportações > **10%** do PIB em 2 anos.
+         - **Confiança:** Índice de confiança do consumidor cai > **20 pontos** (ex.: Brasil 2014).
+         - *Exemplo:* "Desaceleração da China (2014-15) → preço do minério de ferro caiu 40% em 24 meses → recessão no Brasil em 2015".
+   - **Concentração de exportações:**
+     - **Top 3 commodities / Exportações totais** > **50%** (risco de choque setorial).
+     - **Volatilidade dos preços:** Desvio-padrão anual > **20%** (ex.: petróleo, soja).
+   - **Mecanismo de transmissão acumulado:**
+     - **Fiscal:** Queda da receita primária > **1.5% do PIB** em 24 meses.
+     - **Cambial:** Desvalorização nominal > **20%** em 12 meses (resposta ao choque).
+     - **Ciclo de crédito:** Aumento do **hiato crédito/PIB** > **5%** em 36 meses (efeito balanço)."
+>>>FIM
+
+---
+
+### **Bloco 7: Interação entre ciclos e regimes (S6 - Comparabilidade)**
+<<<INSERIR_DEPOIS
+"INTEGRAÇÃO DE CICLOS ECONÔMICOS E FINANCEIROS (MÉTRICAS OBRIGATÓRIAS):
+[...] (texto existente até aqui) [...]"
+===TEXTO
+"**Comparabilidade entre regimes cambiais, fiscais e institucionais:**
+Para estudos em economias comparáveis ao Brasil, registre obrigatoriamente:
+1. **Regime cambial:**
+   - **Flutuante:** Exija análise de **desalinhamento REER** (BEER/FEER) e **volatilidade do câmbio nominal** (> 10% a.a.).
+   - **Administrado/Fixo:** Registre **intervenções oficiais** (US$ milhões/mês) e **bandas de flutuação** (ex.: ±2% do valor central).
+   - *Fallback:* Use dados do **FMI (IFS)** ou **Banco Central do país**.
+
+2. **Regime fiscal:**
+   - **Teto de gastos:** Dummy = 1 se houver regra formal (ex.: Brasil 2016-2023).
+   - **Meta de superávit primário:** Valor alvo vs. resultado real (desvio > 1% do PIB = sinal de risco).
+   - **Flexibilidade:** Número de acionamentos de cláusulas de escape (escape clauses) em 5 anos.
+
+3. **Regime monetário:**
+   - **Inflation targeting:** Dummy = 1 se o BC tem meta explícita de inflação.
+   - **Independência do BC:** Índice de Cukierman (de jure) e turnover do presidente (de facto).
+   - **Transmissão da política monetária:** Variação da taxa de juros real vs. inflação (gap de Taylor).
+
+**Teste de robustez dos indicadores A6 e A7 em regimes diferentes:**
+- **A6 (Empresas/Famílias):** Verifique se os limiares de **alavancagem (dívida/EBITDA > 3)** ou **cobertura de juros (ICR < 1)** funcionam igualmente em:
+  - Economias com **câmbio flutuante** vs. **administrado**.
+  - Países com **sistemas bancários dominantes** vs. **shadow banking**.
+  - *Exemplo:* "No Brasil (câmbio flutuante), ICR < 1 em 2014-15 precedeu colapso; na Argentina (câmbio fixo), o limiar foi ICR < 0.8 devido à repressão financeira".
+- **A7 (Política/Instituições):** Teste se indicadores como **EPU (incerteza política)** ou **polarização (V-Dem)** têm poder preditivo em:
+  - Regimes com **eleições frequentes** (ex.: Brasil, México) vs. **autoritários** (ex.: Turquia, Rússia).
+  - Países com **BC independente** vs. **subordinado ao governo**.
+  - *Exemplo:* "EPU > 1.5σ em 2018 precedeu crise na Turquia (BC não independente); no Brasil, o limiar foi EPU > 2.0σ devido à fragmentação política".
+- **Fallback para regimes não comparáveis:**
+  Se o estudo não cobrir regimes similares ao Brasil, registre:
+  - **Lacuna:** "Indicador não testado em regime cambial flutuante com dívida majoritariamente local".
+  - **Alternativa:** Use **dados de painel regional** (ex.: América Latina) para testar robustez, anotando a fonte (ex.: **CEPAL, BID**).
+"
+>>>FIM
+
+---
+
+### **Bloco 8: Tabela de extração - Campos obrigatórios para regimes e comparabilidade (A10)**
+<<<SUBSTITUIR
+"8. TABELA DE EXTRAÇÃO (uma linha por estudo; mesmas colunas e ordem em todos os lotes)
+id_lote | bloco_principal | blocos_secundarios | titulo | autores | ano | veiculo | tipo | DOI | URL | idioma | paises_amostra | periodo_amostra | evento_previsto | definicao_do_evento | regime_cambial | horizonte_testado | serve_24_48m | justificativa_horizonte | indicadores_testados | metodo | validacao_fora_amostra | dados_tempo_real | n_eventos_crise | metricas_reportadas | falsos_alarmes | caso_sem_crise | principais_achados | limitacoes | nivel_leitura | grau_evidencia | verificacao_DOI_URL | observacoes"
+===POR
+"8. TABELA DE EXTRAÇÃO (campos obrigatórios para regimes e comparabilidade)
+id_lote | bloco_principal | blocos_secundarios | titulo | autores | ano | veiculo | tipo | DOI | URL | idioma | paises_amostra | periodo_amostra | evento_previsto | definicao_do_evento |
+**regime_cambial** | regime_fiscal | regime_monetario | regime_institucional | **comparabilidade_brasil** | horizonte_testado | serve_24_48m | justificativa_horizonte | indicadores_testados | metodo | validacao_fora_amostra | dados_tempo_real | n_eventos_crise | metricas_reportadas | falsos_alarmes | caso_sem_crise | principais_achados | limitacoes | nivel_leitura | grau_evidencia | verificacao_DOI_URL | observacoes
+
+**Campos novos obrigatórios:**
+- **regime_cambial:** "flutuante", "administrado", "fixo", ou "híbrido" (com bandas).
+- **regime_fiscal:** "teto de gastos", "meta de superávit", "flexível", ou "sem regra".
+- **regime_monetario:** "inflation targeting", "taxa de juros administrada", ou "outro".
+- **regime_institucional:** "BC independente", "subordinado", ou "misto".
+- **comparabilidade_brasil:** "sim" (atende ≥3 critérios: emergente, dívida local, câmbio flutuante), "parcial", ou "não" (com justificativa).
+- **observacoes:** Inclua strings de busca, bases consultadas, e notas sobre regimes não comparáveis (ex.: "Estudo em Argentina 2001: regime cambial fixo não comparável ao Brasil 2014-16").
+"
+>>>FIM
+
+---
+**Notas sobre os blocos:**
+1. **Bloco 1 (A2):** Resolve a falta de métricas operacionais para ciclos, incluindo protocolos replicáveis e exemplos numéricos.
+2. **Blocos 2-4 (A1):** Operacionalizam limiares concretos para eventos, com exemplos de cálculos e frequências.
+3. **Blocos 5-6 (A5):** Detalham mecanismos de transmissão para Original Sin, desalinhamento cambial e choques de commodities (oferta vs. demanda).
+4. **Bloco 7 (S6):** Adiciona exigência de teste de robustez dos indicadores A6/A7 em regimes diferentes, com fallbacks para economias não comparáveis.
+5. **Bloco 8 (A10):** Expande a tabela para registrar regimes e comparabilidade, evitando lacunas em estudos fora do escopo brasileiro.
