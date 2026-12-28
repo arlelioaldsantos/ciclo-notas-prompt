@@ -1,0 +1,54 @@
+{
+ "label": "apisfreellm:free-ai",
+ "tentativas": [
+  {
+   "t": "27/12 23:43:53",
+   "texto": "{\n  \"A1\": {\n    \"nota\": 9.5,\n    \"defeito\": \"A definição de 'Grande Recessão' mistura critérios de magnitude (3-4%) e duração (6-8 trimestres) sem especificar qual critério é primário para a classificação binária, o que pode gerar ambiguidade na seleção de episódios.\"\n  },\n  \"A2\": {\n    \"nota\": 9.0,\n    \"defeito\": \"A integração de ciclos menciona 'hiato crédito/PIB' e 'pico-vale', mas não especifica a fonte de dados ou o método de filtragem (ex: filtro Hodrick-Prescott) para operacionalizar esses ciclos, deixando a reprodutibilidade dependente do estudo original.\"\n  },\n  \"A3\": {\n    \"nota\": 9.5,\n    \"defeito\": \"Nenhum defeito relevante; a distinção entre estoque e fluxo e a especificação de mecanismos de transmissão são claras.\"\n  },\n  \"A4\": {\n    \"nota\": 9.0,\n    \"defeito\": \"A definição de 'estresse doméstico' na dívida inclui 'leilões desertos', mas não especifica o limiar quantitativo (ex: taxa de lances/obras) para classificar um leilão como 'deserto', o que pode levar a interpretações subjetivas.\"\n  },\n  \"A5\": {\n    \"nota\": 9.0,\n    \"defeito\": \"O índice de pressão cambial é definido como 'acima de 2 ou 3 desvios-padrão', mas não especifica a janela de tempo para o cálculo da média e do desvio-padrão, o que afeta a comparabilidade entre países.\"\n  },\n  \"A6\": {\n    \"nota\": 9.5,\n    \"defeito\": \"Nenhum defeito relevante; os fallbacks para dados de empresas e famílias são bem detalhados e práticos para economias emergentes.\"\n  },\n  \"A7\": {\n    \"nota\": 9.0,\n    \"defeito\": \"A métrica de 'independência do Banco Central' de jure cita Cukierman, mas não especifica a versão do índice (ex: Cukierman 1996 ou 2008) ou a fonte de dados específica, o que pode levar a inconsistências na coleta.\"\n  },\n  \"A8\": {\n    \"nota\": 9.5,\n    \"defeito\": \"Nenhum defeito relevante; os critérios de validação (OOS, real-time data) e armadilhas econométricas são abrangentes.\"\n  },\n  \"A9\": {\n    \"nota\": 9.0,\n    \"defeito\": \"A estratégia de busca lista muitas strings, mas não especifica um protocolo de priorização de bases (ex: qual base consultar primeiro se houver sobreposição), o que pode levar a duplicação ou perda de eficiência na coleta.\"\n  },\n  \"A10\": {\n    \"nota\": 9.5,\n    \"defeito\": \"Nenhum defeito relevante; as regras de integridade e execução em lotes são claras e robustas.\"\n  }\n}\n\nPARA_10_FALTA | A1 | Especificar um critério primário (magnitude ou duração) para a definição de 'Grande Recessão' e definir se a classificação é binária ou múltipla.\n\nPARA_10_FALTA | A2 | Definir o método de filtragem (ex: HP) e a fonte de dados para a operacionalização dos ciclos econômicos e financeiros.\n\nPARA_10_FALTA | A3 | Nenhum defeito relevante.\n\nPARA_10_FALTA | A4 | Definir o limiar quantitativo para classificar um leilão de títulos como 'deserto'.\n\nPARA_10_FALTA | A5 | Especificar a janela de tempo para o cálculo da média e do desvio-padrão no índice de pressão cambial.\n\nPARA_10_FALTA | A6 | Nenhum defeito relevante.\n\nPARA_10_FALTA | A7 | Especificar a versão do índice de independência do Banco Central e a fonte de dados para métricas de jure.\n\nPARA_10_FALTA | A8 | Nenhum defeito relevante.\n\nPARA_10_FALTA | A9 | Definir um protocolo de priorização de bases de dados para evitar duplicação e otimizar a coleta.\n\nPARA_10_FALTA | A10 | Nenhum defeito relevante.",
+   "status": "recebida"
+  }
+ ],
+ "valido": true,
+ "concluido": true,
+ "notas": {
+  "A1": {
+   "nota": 9.5,
+   "defeito": "A definição de 'Grande Recessão' mistura critérios de magnitude (3-4%) e duração (6-8 trimestres) sem especificar qual critério é primário para a classificação binária, o que pode gerar ambiguidade na seleção de episódios."
+  },
+  "A2": {
+   "nota": 9.0,
+   "defeito": "A integração de ciclos menciona 'hiato crédito/PIB' e 'pico-vale', mas não especifica a fonte de dados ou o método de filtragem (ex: filtro Hodrick-Prescott) para operacionalizar esses ciclos, deixando a reprodutibilidade dependente do estudo original."
+  },
+  "A3": {
+   "nota": 9.5,
+   "defeito": "Nenhum defeito relevante; a distinção entre estoque e fluxo e a especificação de mecanismos de transmissão são claras."
+  },
+  "A4": {
+   "nota": 9.0,
+   "defeito": "A definição de 'estresse doméstico' na dívida inclui 'leilões desertos', mas não especifica o limiar quantitativo (ex: taxa de lances/obras) para classificar um leilão como 'deserto', o que pode levar a interpretações subjetivas."
+  },
+  "A5": {
+   "nota": 9.0,
+   "defeito": "O índice de pressão cambial é definido como 'acima de 2 ou 3 desvios-padrão', mas não especifica a janela de tempo para o cálculo da média e do desvio-padrão, o que afeta a comparabilidade entre países."
+  },
+  "A6": {
+   "nota": 9.5,
+   "defeito": "Nenhum defeito relevante; os fallbacks para dados de empresas e famílias são bem detalhados e práticos para economias emergentes."
+  },
+  "A7": {
+   "nota": 9.0,
+   "defeito": "A métrica de 'independência do Banco Central' de jure cita Cukierman, mas não especifica a versão do índice (ex: Cukierman 1996 ou 2008) ou a fonte de dados específica, o que pode levar a inconsistências na coleta."
+  },
+  "A8": {
+   "nota": 9.5,
+   "defeito": "Nenhum defeito relevante; os critérios de validação (OOS, real-time data) e armadilhas econométricas são abrangentes."
+  },
+  "A9": {
+   "nota": 9.0,
+   "defeito": "A estratégia de busca lista muitas strings, mas não especifica um protocolo de priorização de bases (ex: qual base consultar primeiro se houver sobreposição), o que pode levar a duplicação ou perda de eficiência na coleta."
+  },
+  "A10": {
+   "nota": 9.5,
+   "defeito": "Nenhum defeito relevante; as regras de integridade e execução em lotes são claras e robustas."
+  }
+ }
+}

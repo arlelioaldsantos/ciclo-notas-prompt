@@ -1,0 +1,54 @@
+{
+ "label": "inferall:nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "tentativas": [
+  {
+   "t": "27/12 23:45:11",
+   "texto": "{\"A1\": {\"nota\": 9.0, \"defeito\": \"Falta clareza na forma de registrar e aplicar a hierarquia de eventos quando um mesmo episódio preenche múltiplos critérios, embora a ordem seja indicada, não há orientação detalhada para evitar contagem dupla ou para tratar eventos sobrepostos em diferentes blocos.\"}, \"A2\": {\"nota\": 8.5, \"defeito\": \"Embora os ciclos sejam mencionados, não há orientação explícita sobre quais métricas operacionais devem ser usadas para datação de cada ciclo (ex.: hiato crédito/PIB, termos de troca) e como avaliar sua sobreposição de forma mensurável.\"}, \"A3\": {\"nota\": 8.5, \"defeito\": \"As definições de indicadores monetários e de crédito são genéricas; faltam detalhes sobre como medir a inclinação da curva de juros, a composição indexada dos títulos e o mecanismo de transmissão entre juros e dívida em moeda local.\"}, \"A4\": {\"nota\": 8.5, \"defeito\": \"Embora a dívida bruta e líquida sejam definidas, não há orientação clara sobre como mensurar o estresse doméstico na rolagem da dívida (ex.: leilões desertos, encurtamento de prazo) e como distinguir sustentabilidade fiscal de crises de dívida externa.\"}, \"A5\": {\"nota\": 8.5, \"defeito\": \"Os indicadores externos e cambiais são citados, mas faltam regras específicas para o cálculo do índice de pressão cambial, para a definição de desvalorização forte e para a relação entre reservas e dívida externa de curto prazo.\"}, \"A6\": {\"nota\": 8.5, \"defeito\": \"As métricas de fragilidade de empresas e vulnerabilidade de famílias são amplas, porém não há critérios claros para a aplicação de fallbacks quando dados de EBITDA ou despesas financeiras não estão disponíveis, nem orientação sobre a mensuração de informalidade e sua relação com a transmissão de choques.\"}, \"A7\": {\"nota\": 8.5, \"defeito\": \"Embora os índices de incerteza, independência do BC e governança sejam listados, falta orientação prática sobre como calcular e validar esses indicadores em diferentes países, especialmente em economias com dados subjetivos ou falta de série temporal contínua.\"}, \"A8\": {\"nota\": 9.0, \"defeito\": \"A descrição dos métodos e critérios de validação é robusta, mas não inclui orientações específicas para validar modelos de machine learning (ex.: divisão de dados, validação cruzada temporal) e para garantir estabilidade cross-country em regimes estruturais.\"}, \"A9\": {\"nota\": 8.5, \"defeito\": \"A estratégia de busca é detalhada, porém não especifica como garantir a cobertura de 200+ estudos únicos, como lidar com duplicatas não detectadas pelas regras de DOI/título, nem como monitorar o progresso para evitar desvios do plano.\"}, \"A10\": {\"nota\": 8.0, \"defeito\": \"Falta um protocolo explícito e verificável para registrar a conferência de DOI/URL, a documentação de desvios do prerregistro e a auditoria de integridade das fontes ao longo da coleta, o que compromete a clareza e a reproducibilidade da execução.\"}}\n\nPARA_10_FALTA | A10 | Precisa incluir um registro obrigatório de auditoria de fontes (planilha ou log) que registre data da verificação, status (ok/não verificado), DOI/URL testado, e notas de desvios do protocolo pré‑definido, garantindo transparência e reprodutibilidade.",
+   "status": "recebida"
+  }
+ ],
+ "valido": true,
+ "concluido": true,
+ "notas": {
+  "A1": {
+   "nota": 9.0,
+   "defeito": "Falta clareza na forma de registrar e aplicar a hierarquia de eventos quando um mesmo episódio preenche múltiplos critérios, embora a ordem seja indicada, não há orientação detalhada para evitar contagem dupla ou para tratar eventos sobrepostos em diferentes blocos."
+  },
+  "A2": {
+   "nota": 8.5,
+   "defeito": "Embora os ciclos sejam mencionados, não há orientação explícita sobre quais métricas operacionais devem ser usadas para datação de cada ciclo (ex.: hiato crédito/PIB, termos de troca) e como avaliar sua sobreposição de forma mensurável."
+  },
+  "A3": {
+   "nota": 8.5,
+   "defeito": "As definições de indicadores monetários e de crédito são genéricas; faltam detalhes sobre como medir a inclinação da curva de juros, a composição indexada dos títulos e o mecanismo de transmissão entre juros e dívida em moeda local."
+  },
+  "A4": {
+   "nota": 8.5,
+   "defeito": "Embora a dívida bruta e líquida sejam definidas, não há orientação clara sobre como mensurar o estresse doméstico na rolagem da dívida (ex.: leilões desertos, encurtamento de prazo) e como distinguir sustentabilidade fiscal de crises de dívida externa."
+  },
+  "A5": {
+   "nota": 8.5,
+   "defeito": "Os indicadores externos e cambiais são citados, mas faltam regras específicas para o cálculo do índice de pressão cambial, para a definição de desvalorização forte e para a relação entre reservas e dívida externa de curto prazo."
+  },
+  "A6": {
+   "nota": 8.5,
+   "defeito": "As métricas de fragilidade de empresas e vulnerabilidade de famílias são amplas, porém não há critérios claros para a aplicação de fallbacks quando dados de EBITDA ou despesas financeiras não estão disponíveis, nem orientação sobre a mensuração de informalidade e sua relação com a transmissão de choques."
+  },
+  "A7": {
+   "nota": 8.5,
+   "defeito": "Embora os índices de incerteza, independência do BC e governança sejam listados, falta orientação prática sobre como calcular e validar esses indicadores em diferentes países, especialmente em economias com dados subjetivos ou falta de série temporal contínua."
+  },
+  "A8": {
+   "nota": 9.0,
+   "defeito": "A descrição dos métodos e critérios de validação é robusta, mas não inclui orientações específicas para validar modelos de machine learning (ex.: divisão de dados, validação cruzada temporal) e para garantir estabilidade cross-country em regimes estruturais."
+  },
+  "A9": {
+   "nota": 8.5,
+   "defeito": "A estratégia de busca é detalhada, porém não especifica como garantir a cobertura de 200+ estudos únicos, como lidar com duplicatas não detectadas pelas regras de DOI/título, nem como monitorar o progresso para evitar desvios do plano."
+  },
+  "A10": {
+   "nota": 8.0,
+   "defeito": "Falta um protocolo explícito e verificável para registrar a conferência de DOI/URL, a documentação de desvios do prerregistro e a auditoria de integridade das fontes ao longo da coleta, o que compromete a clareza e a reproducibilidade da execução."
+  }
+ }
+}
