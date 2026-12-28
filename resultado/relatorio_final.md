@@ -1,6 +1,6 @@
 # Relatório do ciclo de melhoria do prompt de coleta de estudos
 
-Atualizado em 28/12/2026 04:07 (horário de Brasília). Em andamento; o ciclo segue até a meta ou até o teto de minutos do GitHub.
+Atualizado em 28/12/2026 04:11 (horário de Brasília). Em andamento; o ciclo segue até a meta ou até o teto de minutos do GitHub.
 
 Meta pedida: nota mínima 9,5 e média 9,9 em cada área. A meta não é informada aos avaliadores.
 
@@ -228,7 +228,7 @@ openrouter:nvidia/nemotron-3.5-lightning:free, openrouter:openrouter/free, openr
 - cloudflare:@cf/qwen/qwen2.5-coder-32b-instruct: ainda nao chamado
 - cloudflare:@cf/daily-co/phonellm-mini-alpha-2: ainda nao chamado
 - nvidia:nvidia/nemotron-3.5-bolt-e4b: outro erro
-- nvidia:stepfun-ai/step-5-preview: ainda nao chamado
+- nvidia:stepfun-ai/step-5-preview: outro erro
 - nvidia:minimaxai/minimax-m3.1-flash: ainda nao chamado
 - nvidia:moonshotai/kimi-k3.1-pro: ainda nao chamado
 - nvidia:thinkingmachines/inkling-2-mini: ainda nao chamado
@@ -435,4 +435,4 @@ Rodada de fundo da versão vigente (incorporada a este processo): em andamento; 
 
 Minutos do GitHub usados (acumulado, com preparo, arredondado para cima): 2662 de 1000000.
 
-Provedores com cota diária esgotada agora: aethercomputee, bazaarlink, cheapllm, cloudflare, freeai, gemini, grexlabs, inferaft, inferall, kenari, kiosapi, orcarouter, synap, vaaya, xkiro
+Provedores com cota diária esgotada agora: aethercomputee, bazaarlink, cheapllm, cloudflare, freeai, gemini, inferaft, kenari, kiosapi, orcarouter, synap, vaaya, xkiro

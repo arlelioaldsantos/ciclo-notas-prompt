@@ -1,0 +1,54 @@
+{
+ "label": "sealion:aisingapore/Qwen-SEA-LION-v5-397B-A17B-Plus-NVFP4",
+ "tentativas": [
+  {
+   "t": "28/12 04:13:26",
+   "texto": "\n\n{\"A1\": {\"nota\": 9.5, \"defeito\": \"Não especifica como tratar revisões de dados no cálculo do horizonte, apenas menciona dados de tempo real na validação.\"}, \"A2\": {\"nota\": 9.0, \"defeito\": \"Não exige que os estudos quantifiquem a interação entre ciclos com modelos específicos (ex.: decomposição de frequência), apenas pede para registrar se a sobreposição é mensurável.\"}, \"A3\": {\"nota\": 9.0, \"defeito\": \"Não inclui indicadores de liquidez do mercado interbancário ou medidas de estresse de funding bancário (ex.: TED spread) como obrigatórios.\"}, \"A4\": {\"nota\": 9.5, \"defeito\": \"Não menciona explicitamente a dívida líquida do setor público (DLSP) como alternativa à dívida bruta, embora mencione dívida bruta e líquida.\"}, \"A5\": {\"nota\": 9.0, \"defeito\": \"Não exige a inclusão de indicadores de vulnerabilidade externa como a razão entre dívida externa de curto prazo e reservas internacionais como obrigatória, apenas lista como candidato.\"}, \"A6\": {\"nota\": 9.5, \"defeito\": \"Não especifica como tratar a informalidade em países sem pesquisas domiciliares frequentes, apenas lista fontes aceitáveis.\"}, \"A7\": {\"nota\": 9.5, \"defeito\": \"Não inclui indicadores de qualidade regulatória ou burocrática além dos índices gerais (ICRG, WGI, V-Dem), como tempo para abrir empresas ou cumprir contratos.\"}, \"A8\": {\"nota\": 9.5, \"defeito\": \"Não exige a reportação de intervalos de confiança para as métricas de desempenho (ex.: AUROC com bootstrap), apenas lista as métricas.\"}, \"A9\": {\"nota\": 9.0, \"defeito\": \"As cotas mínimas por bloco somam mais de 200 (207), criando ambiguidade na alocação de estudos multibloco para cumprir o total de 200 únicos.\"}, \"A10\": {\"nota\": 9.5, \"defeito\": \"Não especifica como lidar com estudos que têm DOI mas o link está quebrado ou requer paywall, apenas diz para confirmar se DOI/URL existe e corresponde.\"}}\nPARA_10_FALTA | A9 | Explicitar que as cotas são orientativas e que a soma pode exceder 200 devido a estudos multibloco, mas o total único deve ser 200.\nPARA_10_FALTA | A9 | Fornecer uma fórmula de alocação prioritária quando um estudo se encaixa em múltiplos blocos.\nPARA_10_FALTA | A9 | Incluir uma regra de que, se um bloco não atingir a cota, não se deve forçar a inclusão de estudos fracos, mas registrar a lacuna.\nPARA_10_FALTA | A9 | Especificar que a contagem de estudos por bloco é para fins de cobertura temática, não para soma total.\nPARA_10_FALTA | A9 | Adicionar uma coluna na tabela de extração para \"bloco_principal\" e \"blocos_secundarios\" e usar o bloco principal para a cota.\nPARA_10_FALTA | A9 | Revisar as cotas para que a soma das cotas mínimas não exceda 200, ajustando para 190 e deixando 10 para flexibilidade.\nPARA_10_FALTA | A9 | Incluir uma instrução de que, ao final, o consolidado deve mostrar a distribuição por bloco principal, não por todos os blocos.\nPARA_10_FALTA | A9 | Exigir que, na deduplicação, o estudo seja atribuído a um único bloco principal para contagem.\nPARA_10_FALTA | A9 | Adicionar uma nota de que as cotas são mínimas por bloco, mas o total de estudos únicos é 200, e um estudo pode contar para múltiplas cotas temáticas.\nPARA_10_FALTA | A9 | Incluir um exemplo de como alocar um estudo que cobre fiscal e externo: atribuir ao bloco principal baseado no foco do estudo.",
+   "status": "recebida"
+  }
+ ],
+ "valido": true,
+ "concluido": true,
+ "notas": {
+  "A1": {
+   "nota": 9.5,
+   "defeito": "Não especifica como tratar revisões de dados no cálculo do horizonte, apenas menciona dados de tempo real na validação."
+  },
+  "A2": {
+   "nota": 9.0,
+   "defeito": "Não exige que os estudos quantifiquem a interação entre ciclos com modelos específicos (ex.: decomposição de frequência), apenas pede para registrar se a sobreposição é mensurável."
+  },
+  "A3": {
+   "nota": 9.0,
+   "defeito": "Não inclui indicadores de liquidez do mercado interbancário ou medidas de estresse de funding bancário (ex.: TED spread) como obrigatórios."
+  },
+  "A4": {
+   "nota": 9.5,
+   "defeito": "Não menciona explicitamente a dívida líquida do setor público (DLSP) como alternativa à dívida bruta, embora mencione dívida bruta e líquida."
+  },
+  "A5": {
+   "nota": 9.0,
+   "defeito": "Não exige a inclusão de indicadores de vulnerabilidade externa como a razão entre dívida externa de curto prazo e reservas internacionais como obrigatória, apenas lista como candidato."
+  },
+  "A6": {
+   "nota": 9.5,
+   "defeito": "Não especifica como tratar a informalidade em países sem pesquisas domiciliares frequentes, apenas lista fontes aceitáveis."
+  },
+  "A7": {
+   "nota": 9.5,
+   "defeito": "Não inclui indicadores de qualidade regulatória ou burocrática além dos índices gerais (ICRG, WGI, V-Dem), como tempo para abrir empresas ou cumprir contratos."
+  },
+  "A8": {
+   "nota": 9.5,
+   "defeito": "Não exige a reportação de intervalos de confiança para as métricas de desempenho (ex.: AUROC com bootstrap), apenas lista as métricas."
+  },
+  "A9": {
+   "nota": 9.0,
+   "defeito": "As cotas mínimas por bloco somam mais de 200 (207), criando ambiguidade na alocação de estudos multibloco para cumprir o total de 200 únicos."
+  },
+  "A10": {
+   "nota": 9.5,
+   "defeito": "Não especifica como lidar com estudos que têm DOI mas o link está quebrado ou requer paywall, apenas diz para confirmar se DOI/URL existe e corresponde."
+  }
+ }
+}

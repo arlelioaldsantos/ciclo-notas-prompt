@@ -6,7 +6,55 @@
    "status": "erro",
    "erro": "limite de taxa (429): HTTP 429: {\"error\":{\"message\":\"Free model capacity exhausted — retry shortly, or use a paid model (from $0.002/request). Email hello@blockrun.ai for h",
    "classe": "limite de taxa (429)"
+  },
+  {
+   "t": "28/12 04:15:48",
+   "texto": "{\"A1\": {\"nota\": 8.7, \"defeito\": \"Horizon classification rules lack explicit handling for studies reporting overlapping or ambiguous time windows; cycle-dating operationalization provides no concrete metrics beyond naming Harding-Pagan.\"}, \"A2\": {\"nota\": 8.3, \"defeito\": \"Prescribes cycle overlap operationalization but offers no concrete formulas or data sources for emerging market cycle dating, making the requirement potentially unfeasible.\"}, \"A3\": {\"nota\": 8.5, \"defeito\": \"Fallback methods for missing microdata (zombie firms, interest coverage) are qualitatively described but lack quantitative adjustment rules, risking biased extractions.\"}, \"A4\": {\"nota\": 8.2, \"defeito\": \"Operational criteria to automatically distinguish domestic from external debt stress are absent; separation relies on qualitative assessment.\"}, \"A5\": {\"nota\": 7.8, \"defeito\": \" 'Recent mean' for sudden stop not defined; transmission mechanisms for 24-48 months are generic without concrete lag specifications for Brazil-like economies.\"}, \"A6\": {\"nota\": 8.0, \"defeito\": \"No quantitative thresholds for qualifying informality and firm-level vulnerability as crisis antecedents; relies on qualitative qualification; fallback proxies noted but not standardized.\"}, \"A7\": {\"nota\": 8.0, \"defeito\": \"Insufficient protocol for handling missing de jure/de facto central bank independence data and interaction terms at scale; 'non mensurável' catch-all without guidance on impact on meta.\"}, \"A8\": {\"nota\": 7.9, \"defeito\": \"No default practical OOS validation method for very small sample sizes of crisis events; downgrade rule clear but replacement guidance absent.\"}, \"A9\": {\"nota\": 7.7, \"defeito\": \"The 200+ study target is orientative without resource estimation or feasibility guarantees; search strings may yield unpredictable hit rates; dedup protocol may conflict with DOI-based deduplication.\"}, \"A10\": {\"nota\": 7.5, \"defeito\": \"No specified backup procedure for DOI/URL verification failures; execution relies on manual tracking without tool support, risking incomplete verification.\"}PARA_10_FALTA | A10 | O texto não especifica procedimento de backup quando tanto o DOI quanto o URL falham na verificação; a execução depende de rastreamento manual sem suporte de ferramenta, risco de verificação incompleta. Para chegar a 10, é necessário adicionar um fluxo alternativo de validação (ex.: busca por identificadores cruzados, repositórios institucionais, contato com autores) e registrar o resultado como \"não verificado\" com justificativa documentada, além de incluir um modelo de rastreio de DOI/URL quebrados no protocolo de lotes.",
+   "status": "recebida"
   }
  ],
- "valido": false
+ "valido": true,
+ "concluido": true,
+ "notas": {
+  "A1": {
+   "nota": 8.7,
+   "defeito": "Horizon classification rules lack explicit handling for studies reporting overlapping or ambiguous time windows; cycle-dating operationalization provides no concrete metrics beyond naming Harding-Pagan."
+  },
+  "A2": {
+   "nota": 8.3,
+   "defeito": "Prescribes cycle overlap operationalization but offers no concrete formulas or data sources for emerging market cycle dating, making the requirement potentially unfeasible."
+  },
+  "A3": {
+   "nota": 8.5,
+   "defeito": "Fallback methods for missing microdata (zombie firms, interest coverage) are qualitatively described but lack quantitative adjustment rules, risking biased extractions."
+  },
+  "A4": {
+   "nota": 8.2,
+   "defeito": "Operational criteria to automatically distinguish domestic from external debt stress are absent; separation relies on qualitative assessment."
+  },
+  "A5": {
+   "nota": 7.8,
+   "defeito": " 'Recent mean' for sudden stop not defined; transmission mechanisms for 24-48 months are generic without concrete lag specifications for Brazil-like economies."
+  },
+  "A6": {
+   "nota": 8.0,
+   "defeito": "No quantitative thresholds for qualifying informality and firm-level vulnerability as crisis antecedents; relies on qualitative qualification; fallback proxies noted but not standardized."
+  },
+  "A7": {
+   "nota": 8.0,
+   "defeito": "Insufficient protocol for handling missing de jure/de facto central bank independence data and interaction terms at scale; 'non mensurável' catch-all without guidance on impact on meta."
+  },
+  "A8": {
+   "nota": 7.9,
+   "defeito": "No default practical OOS validation method for very small sample sizes of crisis events; downgrade rule clear but replacement guidance absent."
+  },
+  "A9": {
+   "nota": 7.7,
+   "defeito": "The 200+ study target is orientative without resource estimation or feasibility guarantees; search strings may yield unpredictable hit rates; dedup protocol may conflict with DOI-based deduplication."
+  },
+  "A10": {
+   "nota": 7.5,
+   "defeito": "No specified backup procedure for DOI/URL verification failures; execution relies on manual tracking without tool support, risking incomplete verification."
+  }
+ }
 }
