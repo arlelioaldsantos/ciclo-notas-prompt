@@ -1,0 +1,54 @@
+{
+ "label": "crowllm:glm-5.3-flash:free",
+ "tentativas": [
+  {
+   "t": "28/12 07:21:57",
+   "texto": "{\n  \"A1\": {\"nota\": 9.2, \"defeito\": \"Definições de eventos são detalhadas e datáveis, mas a hierarquia de eventos sobrepostos e a integração de ciclos, embora presentes, não especificam como lidar com eventos que começam em horizontes diferentes dentro da janela de 24-48 meses (ex.: crise cambial precede bancária).\"},\n  \"A2\": {\"nota\": 8.5, \"defeito\": \"A integração de ciclos é bem desenhada, mas falta explicitar métricas de datação para o ciclo político-orçamentário além de 'ano eleitoral e regras fiscais', e não há exigência de testes de robustez para a sobreposição de ciclos.\"},\n  \"A3\": {\"nota\": 9.0, \"defeito\": \"Blocos monetário, crédito e financeiro são abrangentes, mas a interação entre B3 e B4 (ex.: transmissão da curva de juros para o crédito) não é operacionalizada como mecanismo de transmissão de 24-48 meses.\"},\n  \"A4\": {\"nota\": 9.3, \"defeito\": \"Cobertura fiscal é excelente, incluindo estresse doméstico da dívida, mas não exige distinguir claramente entre choques de juros e choques de prêmio de risco na sustentabilidade da dívida.\"},\n  \"A5\": {\"nota\": 8.8, \"defeito\": \"Blocos externo, câmbio e commodities são completos, mas falta especificar como medir o desalinhamento cambial (ex.: modelos de BEER/PEER) e como tratar a endogeneidade entre termos de troca e fluxos de capital.\"},\n  \"A6\": {\"nota\": 9.1, \"defeito\": \"Detalhamento de empresas, famílias e emprego é robusto com fallbacks, mas a exigência de contraste com casos sem crise poderia ser mais explícita para cada indicador micro, não apenas para informalidade.\"},\n  \"A7\": {\"nota\": 9.4, \"defeito\": \"B10 é o bloco mais operacionalizado, com métricas e protocolo de dados; defeito menor: não exige testes de robustez para a escolha entre métricas de jure e de facto de independência do BC.\"},\n  \"A8\": {\"nota\": 8.2, \"defeito\": \"A seção econométrica cobre muitos métodos e validação, mas não exige explicitamente a comparação entre modelos (benchmarks) nem a calibração de limiares para uso prático em 24-48 meses.\"},\n  \"A9\": {\"nota\": 8.0, \"defeito\": \"Estratégia de busca é diversificada e com strings, mas a meta de 200+ estudos não é justificada por estimativa de viabilidade (ex.: número esperado de estudos por bloco) e não há plano de gestão do volume de triagem.\"},\n  \"A10\": {\"nota\": 9.0, \"defeito\": \"Regras de integridade e execução em lotes são claras, mas falta um plano de auditoria externa ou dupla verificação independente da extração para garantir consistência entre lotes.\"}\n}\nPARA_10_FALTA | A9 | Falta incluir uma estimativa de viabilidade por bloco (quantos estudos existem na literatura para cada combinação de bloco/evento/horizonte) e um fluxo de triagem com contagem de exclusões por motivo, para demonstrar que a meta de 200+ é alcançável e auditável.",
+   "status": "recebida"
+  }
+ ],
+ "valido": true,
+ "concluido": true,
+ "notas": {
+  "A1": {
+   "nota": 9.2,
+   "defeito": "Definições de eventos são detalhadas e datáveis, mas a hierarquia de eventos sobrepostos e a integração de ciclos, embora presentes, não especificam como lidar com eventos que começam em horizontes diferentes dentro da janela de 24-48 meses (ex.: crise cambial precede bancária)."
+  },
+  "A2": {
+   "nota": 8.5,
+   "defeito": "A integração de ciclos é bem desenhada, mas falta explicitar métricas de datação para o ciclo político-orçamentário além de 'ano eleitoral e regras fiscais', e não há exigência de testes de robustez para a sobreposição de ciclos."
+  },
+  "A3": {
+   "nota": 9.0,
+   "defeito": "Blocos monetário, crédito e financeiro são abrangentes, mas a interação entre B3 e B4 (ex.: transmissão da curva de juros para o crédito) não é operacionalizada como mecanismo de transmissão de 24-48 meses."
+  },
+  "A4": {
+   "nota": 9.3,
+   "defeito": "Cobertura fiscal é excelente, incluindo estresse doméstico da dívida, mas não exige distinguir claramente entre choques de juros e choques de prêmio de risco na sustentabilidade da dívida."
+  },
+  "A5": {
+   "nota": 8.8,
+   "defeito": "Blocos externo, câmbio e commodities são completos, mas falta especificar como medir o desalinhamento cambial (ex.: modelos de BEER/PEER) e como tratar a endogeneidade entre termos de troca e fluxos de capital."
+  },
+  "A6": {
+   "nota": 9.1,
+   "defeito": "Detalhamento de empresas, famílias e emprego é robusto com fallbacks, mas a exigência de contraste com casos sem crise poderia ser mais explícita para cada indicador micro, não apenas para informalidade."
+  },
+  "A7": {
+   "nota": 9.4,
+   "defeito": "B10 é o bloco mais operacionalizado, com métricas e protocolo de dados; defeito menor: não exige testes de robustez para a escolha entre métricas de jure e de facto de independência do BC."
+  },
+  "A8": {
+   "nota": 8.2,
+   "defeito": "A seção econométrica cobre muitos métodos e validação, mas não exige explicitamente a comparação entre modelos (benchmarks) nem a calibração de limiares para uso prático em 24-48 meses."
+  },
+  "A9": {
+   "nota": 8.0,
+   "defeito": "Estratégia de busca é diversificada e com strings, mas a meta de 200+ estudos não é justificada por estimativa de viabilidade (ex.: número esperado de estudos por bloco) e não há plano de gestão do volume de triagem."
+  },
+  "A10": {
+   "nota": 9.0,
+   "defeito": "Regras de integridade e execução em lotes são claras, mas falta um plano de auditoria externa ou dupla verificação independente da extração para garantir consistência entre lotes."
+  }
+ }
+}
