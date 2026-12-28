@@ -1,0 +1,27 @@
+{
+ "label": "kilo:recursive/flint-v1.1:free",
+ "tipo": "longo",
+ "trecho": 5,
+ "n_trechos": 5,
+ "ok": true,
+ "defeitos": [
+  {
+   "area": "A9",
+   "problema": "estratégia de busca e cobertura 200+",
+   "falta": "meta de 200+ não operacionalizada; falta especificar bases, strings, critérios de elegibilidade, deduplicação e como contar 200 únicos."
+  },
+  {
+   "area": "A1",
+   "problema": "definição do evento e horizontes 24-48 meses",
+   "falta": "O trecho não define operacionalmente o evento (grande recessão ou colapso) nem os critérios de data/horizonte para os 24 a 48 meses"
+  },
+  {
+   "area": "A9",
+   "problema": "estratégia de busca e cobertura 200+",
+   "falta": "A meta de 200+ não está operacionalizada; não há bases, strings, critérios de elegibilidade, deduplicação ou contagem de estudos únicos"
+  }
+ ],
+ "erro": null,
+ "resposta": "We need answer only lines format. Need parse user request. They ask: \"Voce revisa um TRECHO de um prompt de pesquisa destinado a IAs com busca real, que coletam estudos sobre indicadores antecedentes de grande recessao ou colapso com 24 a 48 meses de antecedencia em economia parecida com a brasileira. Aponte os defeitos concretos deste trecho e o que falta nele para orientar bem a coleta (clareza, verificabilidade, cobertura, coerencia com o objetivo). Ate 5 defeitos, uma linha por defeito, exatamente neste formato:\nDEFEITO | area | problema concreto | o que falta ou deveria ser acrescentado\nAreas: A1 definicao do evento e horizontes 24-48 meses; A2 macro e ciclos; A3 monetaria, credito e financeiro; A4 fiscal e divida; A5 externo, cambio e commodities; A6 empresas, familias e emprego; A7 politica e instituicoes; A8 econometria e validacao; A9 estrategia de busca e cobertura 200+; A10 integridade das fontes e clareza de execucao\nNao de nota, nao invente estudos, autores, DOIs ou numeros. Responda apenas com as linhas no formato.\"\n\nWe need identify up to 5 defects in the provided excerpt. Need output only lines in exact format. Need not include matrix. Need choose defects concrete. Need map to areas. Need ensure no invented studies etc. We can mention missing definitions, inconsistencies, unclear execution, etc. Need only lines. Need at most 5. Need exactly format: DEFEITO | area | problema concreto | o que falta ou deveria ser acrescentado\n\nNeed analyze excerpt. It's a chunk of prompt. It has sections 9 and 10. Defects:\n1. A1? Definition of event and horizons 24-48 months. The excerpt mentions \"horizonte\" in rules but not explicit operational definition of event (grande recessão ou colapso) and 24-48 months. It says \"Sem evidência para bloco, horizonte ou país: escreva 'não encontrado'...\" but no criteria for what counts as event, what counts as 24-48 months, comparability with Brazilian economy. Missing operational definition and date criteria.\n2. A9 strategy and coverage 200+. It says \"Não complete a meta com itens fracos, repetidos ou fora do tema; menos estudos reais vale mais que 200 duvidosos.\" But no explicit search strategy, databases, strings, eligibility criteria, deduplication, coverage target 200+ maybe not defined. Also \"PREREGISTRO\" mentions protocol but not details. Need defect: A9 | estratégia de busca e cobertura 200+ | meta de 200+ não operacionalizada; falta especificar bases, strings, critérios de elegibilidade, deduplicação e como contar 200 únicos. \n3. A10 integrity and execution clarity. The excerpt has rules but execution section has issues: \"Trabalhe em lotes estruturados de 20 a 30 estudos\" but then lists Lote 1..8 with no clear mapping to blocks? It says \"Lote 1: B0 métodos...\" but B0 not in areas? Also \"id_lote no formato L<número>-<sequência> (ex.: L3-07)\" but sequence? It says \"ao iniciar um lote, consulte a lista acumulada de DOIs e títulos já entregues (se a ferramenta não guardar memória, cole essa lista no prompt) e não repita itens.\" This is unclear: how to provide list? Also \"Ao final de cada lote entregue: (i) tabela em CSV com separador ';' ou Markdown com as mesmas colunas; (ii) contagem...\" but no columns specified. Missing same header and order of columns. Also \"Lote 8: bola de neve e lacunas dos lotes anteriores\" vague.\n4. A2/A5 etc? The excerpt mentions \"choques globais\" in Lote 6, but objective is economia parecida com brasileira. External, exchange, commodities maybe relevant. But defect: lack of explicit country/economy comparability criteria; \"países comparáveis\" not defined. Also \"Brasil e países comparáveis\" but no definition of comparability. Could be A1 or A5? Need map to area. Maybe A1? But we need up to 5. \n5. A8 econometria e validacao: The excerpt says \"Diferencie sempre metadados verificados, resumo lido e texto completo lido.\" But no criteria for what counts as econometric validation, robustness, identification, etc. Also \"estudos sobre falhas de previsão e falsos alarme",
+ "quando": "28/12 05:50"
+}

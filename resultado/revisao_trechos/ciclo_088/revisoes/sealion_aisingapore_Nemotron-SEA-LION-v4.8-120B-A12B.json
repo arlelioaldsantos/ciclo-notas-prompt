@@ -1,0 +1,37 @@
+{
+ "label": "sealion:aisingapore/Nemotron-SEA-LION-v4.8-120B-A12B",
+ "tipo": "longo",
+ "trecho": 4,
+ "n_trechos": 5,
+ "ok": true,
+ "defeitos": [
+  {
+   "area": "A1",
+   "problema": "Não define operacionalmente \"grande recessão\" ou \"colapso\" (ex.: queda de PIB, duração, profundidade) nem o critério de datação de ciclos para o Brasil/emergentes",
+   "falta": "Incluir definição quantitativa do evento-alvo (ex.: recessão técnica, queda >X% do PIB, datação do Comitê de Datação do IBRE/FGV) e horizonte exato (24-48 meses antes do pico ou do fundo)"
+  },
+  {
+   "area": "A2",
+   "problema": "Não especifica se o horizonte 24-48m é relativo ao pico, fundo ou início da recessão, nem se considera janelas móveis ou fixas",
+   "falta": "Definir ponto de referência do horizonte (pico do ciclo, início da recessão, fundo) e se a janela é fixa ou móvel por episódio"
+  },
+  {
+   "area": "A3",
+   "problema": "A lista de termos de crédito/financeiro omite indicadores de risco de liquidez de mercado (ex.: spreads de crédito, VIX, CDS, funding stress) e métricas de alavancagem setorial",
+   "falta": "Acrescentar termos como \"funding liquidity stress\", \"credit spreads\", \"CDS spreads\", \"market liquidity indicators\", \"sectoral leverage\", \"debt-at-risk\""
+  },
+  {
+   "area": "A5",
+   "problema": "Não inclui indicadores de vulnerabilidade externa específicos para emergentes (ex.: reservas/importações, dívida externa/exportações, passivo em moeda estrangeira, maturidade da dívida)",
+   "falta": "Incluir termos como \"reserves-to-imports\", \"external debt-to-exports\", \"foreign currency debt share\", \"debt maturity profile\", \"sudden stop probability\""
+  },
+  {
+   "area": "A9",
+   "problema": "A estratégia de busca não especifica como combinar \"horizonte 24-48 meses\" nas strings (ex.: \"24 months\" é muito genérico, pode capturar estudos de 24 meses de dados, não de antecedência)",
+   "falta": "Definir strings específicas para horizonte de antecedência (ex.: \"24 months ahead\", \"48 months ahead\", \"2-year lead\", \"4-year lead\", \"out-of-sample 24-48m\") e testar variações por base"
+  }
+ ],
+ "erro": null,
+ "resposta": "DEFEITO | A1 | Não define operacionalmente \"grande recessão\" ou \"colapso\" (ex.: queda de PIB, duração, profundidade) nem o critério de datação de ciclos para o Brasil/emergentes | Incluir definição quantitativa do evento-alvo (ex.: recessão técnica, queda >X% do PIB, datação do Comitê de Datação do IBRE/FGV) e horizonte exato (24-48 meses antes do pico ou do fundo)\nDEFEITO | A2 | Não especifica se o horizonte 24-48m é relativo ao pico, fundo ou início da recessão, nem se considera janelas móveis ou fixas | Definir ponto de referência do horizonte (pico do ciclo, início da recessão, fundo) e se a janela é fixa ou móvel por episódio\nDEFEITO | A3 | A lista de termos de crédito/financeiro omite indicadores de risco de liquidez de mercado (ex.: spreads de crédito, VIX, CDS, funding stress) e métricas de alavancagem setorial | Acrescentar termos como \"funding liquidity stress\", \"credit spreads\", \"CDS spreads\", \"market liquidity indicators\", \"sectoral leverage\", \"debt-at-risk\"\nDEFEITO | A5 | Não inclui indicadores de vulnerabilidade externa específicos para emergentes (ex.: reservas/importações, dívida externa/exportações, passivo em moeda estrangeira, maturidade da dívida) | Incluir termos como \"reserves-to-imports\", \"external debt-to-exports\", \"foreign currency debt share\", \"debt maturity profile\", \"sudden stop probability\"\nDEFEITO | A9 | A estratégia de busca não especifica como combinar \"horizonte 24-48 meses\" nas strings (ex.: \"24 months\" é muito genérico, pode capturar estudos de 24 meses de dados, não de antecedência) | Definir strings específicas para horizonte de antecedência (ex.: \"24 months ahead\", \"48 months ahead\", \"2-year lead\", \"4-year lead\", \"out-of-sample 24-48m\") e testar variações por base",
+ "quando": "28/12 05:47"
+}
