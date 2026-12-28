@@ -1,0 +1,37 @@
+{
+ "label": "nvidia:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning",
+ "tipo": "longo",
+ "trecho": 4,
+ "n_trechos": 5,
+ "ok": true,
+ "defeitos": [
+  {
+   "area": "A1",
+   "problema": "horizonte 24-48 meses e definição do evento não são especificados nas strings de busca, permitindo captura de estudos com períodos diferentes ou sem foco em recessão/crise; falta definir explicitamente o horizonte (ex.: \"AND (24 months OR 36 months OR 48 months)\") e o critério operacional do evento (ex.: queda de PIB > X% por Y meses).",
+   "falta": ""
+  },
+  {
+   "area": "A9",
+   "problema": "strings combinadas não garantem que os indicadores sejam realmente antecedentes dentro do horizonte de 24-48 meses, nem que haja contraste com períodos sem crise; falta incluir termos que fixem o lead time (ex.: \"preceding 24-48 months\", \"lead time\") e termos de contraste (\"no crisis\", \"successful prevention\").",
+   "falta": ""
+  },
+  {
+   "area": "A10",
+   "problema": "ausência de procedimento de verificação de DOI/URL e de controle de duplicatas; não há registro obrigatório de observações com número de hits, filtros e critério de verificação do DOI (minúsculas, sem prefixo); falta estabelecer protocolo de verificação e anotar observações.",
+   "falta": ""
+  },
+  {
+   "area": "A6",
+   "problema": "termos específicos para blocos B6/B7 (ex.: \"zombie firms\", \"household debt service ratio\", \"policy uncertainty\", \"central bank governor turnover\") não aparecem nas strings, limitando a cobertura das cotas mínimas; falta acrescentar esses termos nas combinações de busca.",
+   "falta": ""
+  },
+  {
+   "area": "A8",
+   "problema": "falta clareza sobre método de validação fora da amostra",
+   "falta": ""
+  }
+ ],
+ "erro": null,
+ "resposta": "We need to output up to 5 defects, each line in format:\n\nDEFEITO | area | problema concreto | o que falta ou deveria ser acrescentado\n\nAreas: list A1-A10. Need to map each defect to an area.\n\nWe need to examine the provided snippet (TRECHO 4 de 5) and identify concrete defects: clarity, verifiability, coverage, coherence with objective.\n\nPotential defects:\n\n1. Definição de horizonte 24-48 meses não especificada claramente; strings include \"24 months\" OR \"48 months\" but not explicit that horizon must be exactly 24-48 months; need explicit condition.\n\n2. Falta de critério de exclusão de estudos que não realmente têm dados de 24-48 meses antecedentes; strings may capture any horizon.\n\n3. Cobertura insuficiente de fontes de literatura cinzenta e de bases específicas (ex.: B10, B6/B7) – strings include many terms but not explicit inclusion of policy/institutional variables (B10) and firm/employment (B6/B7). Also need to ensure contrast with non-crisis (false alarms) included.\n\n4. Falta de clareza na definição de \"evento\" (recessão, crise) – strings include many crisis types but not a clear operational definition; need explicit event criteria (e.g., GDP decline > X% for Y months, or crisis indicators). Also need to ensure that studies actually focus on antecedents within 24-48 months, not just any prediction.\n\n5. Falta de verificação de DOI/URL – strings may retrieve many irrelevant results; need explicit verification step and criteria for inclusion (e.g., DOI must resolve to relevant title). Also need to ensure that duplicates are handled.\n\nWe need up to 5 defects, each line.\n\nLet's craft each line:\n\nDefeito 1: Área A1 (definição do evento e horizontes). Problema: ausência de definição operacional clara do horizonte 24-48 meses e do evento (recessão/crise) nas strings de busca. O que falta: inclusão de critérios explícitos de horizonte (ex.: \"AND (24 months OR 36 months OR 48 months) AND (GDP decline > X% for Y months)\").\n\nDefeito 2: Área A9 (estratégia de busca e cobertura). Problema: strings combinadas não garantem que os estudos analisem especificamente indicadores antecedentes dentro do horizonte de 24-48 meses; falta de filtros que restrinjam a análise a períodos antecedentes e não a previsões posteriores. O que falta: inclusão de termos que garantam a temporalidade (ex.: \"preceding 24-48 months\", \"lead time\").\n\nDefeito 3: Área A10 (integridade das fontes e clareza de execução). Problema: ausência de critério de verificação de DOI/URL e de exclusão de duplicatas; strings podem capturar múltiplas versões (working paper vs published) sem consolidar. O que falta: procedimento de verificação de DOI (minúsculas, sem prefixo) e registro de observações com número de hits e filtros.\n\nDefeito 4: Área A6 (empresas, famílias e emprego) / A7 (política e instituições). Problema: ausência de termos específicos para B6/B7 (ex.: \"zombie firms\", \"household debt service ratio\", \"policy uncertainty\", \"central bank governor turnover\") nas strings de busca, limitando a cobertura dos blocos solicitados. O que falta: inclusão desses termos nas strings para garantir cobertura mínima das cotas.\n\nDefeito 5: Área A8 (econometria e validação). Problema: falta de clareza sobre o método de validação fora da amostra (out-of-sample, vintage data) e métricas de falsos alarmes; strings não exigem que o estudo reporte essas métricas. O que falta: exigência de que o protocolo registre métricas de falsos alarmes e validação fora da amostra, e critério de aceitação.\n\nWe need exactly 5 lines, each with area, concrete problem, and what should be added.\n\nMake sure format: DEFEITO | area | problema concreto | o que falta ou deveria ser acrescentado\n\nArea codes: A1, A2, A3, A4, A5, A6, A7, A8, A9, A10.\n\nLet's assign:\n\n1. A1\n2. A9\n3. A10\n4. A6 (or A7) – maybe A6 (empresas, famílias e emprego) but also B6/B7; maybe A6 covers firms and households, but also B6 is external; maybe A7 (política e instituições) for policy terms. Let's choose A6 for firms/households terms missi",
+ "quando": "28/12 06:03"
+}
