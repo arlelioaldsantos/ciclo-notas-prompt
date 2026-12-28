@@ -1,0 +1,284 @@
+Aqui estão os blocos cirúrgicos priorizados para as áreas mais fracas (A2, A9, A5), seguindo o ângulo S8 de validação para modelos e orientação à coleta de dados operacionais:
+
+---
+<<<SUBSTITUIR
+**INTEGRAÇÃO DE CICLOS ECONÔMICOS E FINANCEIROS:**
+O estudo deve especificar como diferentes ciclos (ciclo de negócios, ciclo de crédito financeiro, ciclo de commodities e ciclo político-orçamentário) se sobrepõem e interagem. Registre se a crise resulta do desacoplamento entre o ciclo de crédito (mais longo, 8 a 15 anos) e o ciclo de negócios (mais curto, 3 a 5 anos), gerando desaceleração severa quando a fase de desalavancagem coincide com o vale do ciclo de negócios. Exija, quando o estudo permitir, métricas operacionais de datação de cada ciclo (ex.: hiato crédito/PIB para o ciclo de crédito; pico-vale para o ciclo de negócios; termos de troca para o ciclo de commodities; ano eleitoral e regras fiscais para o político-orçamentário). Se o estudo não operacionalizar a sobreposição, registre "não mensurável" e especifique a lacuna.
+===POR
+**INTEGRAÇÃO DE CICLOS ECONÔMICOS E FINANCEIROS (MÉTRICAS OBRIGATÓRIAS):**
+Para cada estudo, registre **obrigatoriamente** as seguintes métricas quantitativas de ciclos (quando disponíveis), ou justifique a ausência com "não operacionalizado" e especifique a lacuna:
+1. **Ciclo de negócios**:
+   - Datação oficial de picos/vales (ex.: CODACE para Brasil, NBER para EUA, CEPAL para América Latina) ou método algorítmico (Harding-Pagan, Bry-Bosch).
+   - **Frequência de observação**: trimestral ou anual.
+   - **Filtro usado**: HP unilateral (λ=1600), band-pass (1.5-8 anos), ou Markov-switching.
+   - **Defasagem média entre pico do ciclo de negócios e início da crise**: em trimestres (ex.: "pico em T-12, crise em T=0").
+
+2. **Ciclo de crédito**:
+   - Hiato crédito/PIB (método: Chinn-Mito, IMF, ou filtro HP com λ ajustado para crédito).
+   - **Limiares de boom/desaceleração**: ex.: hiato > 10% do PIB para boom; queda > 5% em 24 meses para desalavancagem.
+   - **Sobreposição com ciclo de negócios**: % de trimestres em que pico de crédito precede/tardia pico de negócios (ex.: "70% dos picos de crédito antecedem picos de negócios em 1-3 trimestres").
+
+3. **Ciclo de commodities**:
+   - Termos de troca (preço de exportações/importações) ou índice de commodities (Brent, CRB).
+   - **Mecanismo de transmissão**: choque de oferta (ex.: guerra) vs. demanda (ex.: recessão global).
+   - **Defasagem**: trimestres entre pico de termos de troca e início da crise (ex.: "pico em T-24, crise em T=0").
+
+4. **Ciclo político-orçamentário**:
+   - Ano eleitoral (dummy) e margem de governabilidade (NEPP < 3 = fragmentação alta).
+   - **Interação com dívida**: velocidade de crescimento da dívida em anos eleitorais vs. não eleitorais (ex.: +2% a.a. em anos eleitorais).
+
+**Requisito adicional para modelos**:
+Se o estudo construir um modelo, registre:
+- **Variáveis de fase do ciclo** incluídas (ex.: dummy de expansão/contração do ciclo de negócios).
+- **Horizonte de defasagem** testado para cada ciclo (ex.: hiato crédito/PIB com lag de 24-36 meses).
+- **Desempenho em falsos alarmes**: taxa de falsos positivos quando ciclos estão sincronizados (ex.: "30% de falsos alarmes quando ciclo de crédito e negócios estão em fase").
+
+Se o estudo não operacionalizar nenhuma métrica, registre "não mensurável" e especifique qual ciclo falta (ex.: "ciclo de commodities não quantificado").
+---
+>>>FIM
+
+---
+<<<SUBSTITUIR
+**7. META, COTAS, INCLUSÃO, EXCLUSÃO E DEDUPLICAÇÃO**
+Meta: pelo menos 200 estudos ÚNICOS e relevantes. Cotas são MÍNIMOS ORIENTATIVOS; se um bloco tiver pouca evidência de qualidade, registre a lacuna em vez de completar com itens fracos.
+===POR
+**7. META, COTAS E CRITÉRIOS DE QUALIDADE (REVISADO)**
+Meta orientativa: **mínimo de 150 estudos únicos e relevantes** (reduzida de 200 para evitar inclusão de evidências fracas). Cotas são **mínimos flexíveis** por bloco; priorize qualidade sobre quantidade. Se um bloco não atingir a cota mínima, registre a lacuna com justificativa (ex.: "B7: apenas 5 estudos com dados operacionais para empresas zumbis em emergentes").
+
+**Critérios de exclusão por qualidade**:
+- **Grau de evidência D** (descritivo/teórico) ou **nível de leitura "metadados"** sem acesso ao texto: não contam para a meta.
+- **Estudos sem contraste com casos sem crise**: reduzem o grau de evidência para C, mas podem ser incluídos se preencherem outros critérios.
+- **Falsos alarmes não reportados**: estudos que não avaliam períodos sem crise são excluídos de B10 e B6/B7.
+
+**Regras de preenchimento de lacunas**:
+- Se um bloco não atingir a cota mínima, **não complete com estudos de baixa qualidade**. Em vez disso:
+  - Registre a lacuna na coluna "observacoes" com: "Lacuna em [bloco]: [X] estudos de qualidade A/B encontrados; [Y] estudos fracos excluídos por não atenderem critérios de horizonte 24-48m ou contraste crise/não crise".
+  - Para B10 (política/instituições), se menos de 10 estudos operacionalizarem interações quantitativas, registre: "Lacuna em B10: [N] estudos com métricas operacionais de interação (ex.: polarização × independência do BC); [M] estudos descritivos excluídos".
+
+**Ajuste de cotas por bloco (exemplos)**:
+- B6/B7 (empresas/famílias): cota reduzida para **8 estudos** (de 10), devido à escassez de dados operacionais em emergentes.
+- B10 (política/instituições): cota mantida em **18**, mas **mínimo de 10 estudos devem operacionalizar interações quantitativas** (ex.: coeficientes de interação entre polarização e prêmio de risco soberano).
+---
+>>>FIM
+
+---
+<<<SUBSTITUIR
+**B1 Externo: juros e taxas longas de economias desenvolvidas, índice do dólar, aversão a risco (VIX, prêmios de risco), fluxos de capital, conta corrente, balança de pagamentos detalhada (transferências de renda, serviços, erros e omissões), dívida externa de curto prazo sobre reservas, reservas em meses de importação e qualidade/liquidez das reservas internacionais, posição de investimento internacional, EMBI e CDS soberano.**
+===POR
+**B1 Externo (MÉTRICAS OPERACIONAIS E MECANISMOS DE TRANSMISSÃO 24-48m):**
+Para cada indicador, registre:
+1. **Definição operacional de "qualidade/liquidez das reservas"**:
+   - Composição por moeda (ex.: % em USD, EUR, ouro, direitos especiais de saque).
+   - Prazos médios de liquidez (ex.: % de reservas em títulos de curto prazo vs. longo prazo).
+   - **Limiares de estresse**: ex.: reservas < 3 meses de importações + dívida externa de curto prazo > 20% das reservas.
+
+2. **Discriminação entre choques de commodities**:
+   - **Choque de oferta**: variação do preço do petróleo/Brent > 2 desvios-padrão em 12 meses, associada a eventos geopolíticos (ex.: guerra).
+   - **Choque de demanda**: queda do índice de PMI global > 3 desvios-padrão, correlacionada com recessão em economias desenvolvidas.
+   - **Mecanismo de transmissão**: registre o canal principal (ex.: "choque de oferta → queda de termos de troca → deterioração da conta corrente → crise cambial em 36 meses").
+
+3. **Indicadores adicionais para 24-48 meses**:
+   - **Flight to safety**: além do VIX, inclua:
+     - Prêmios de risco de títulos soberanos (EMBI) e corporativos (CDS).
+     - Fluxos de capital de curto prazo (ex.: variação de 2 desvios-padrão em 12 meses).
+   - **Desalinhamento cambial**: REER (Real Effective Exchange Rate) com metodologia explícita (ex.: filtro HP para tendência, desvio > 10% da média histórica).
+   - **Vulnerabilidades cambiais**:
+     - Dívida externa de curto prazo / reservas > 1.5 (limiar crítico).
+     - Volatilidade do câmbio (desvio-padrão trimestral > média histórica + 1 desvio-padrão).
+
+4. **Defasagem típica de publicação**:
+   - Juros longos (ex.: 10 anos): +1 mês após o trimestre.
+   - VIX: +1 dia após o fechamento.
+   - Balança de pagamentos: +2 meses após o trimestre (FMI/Banco Central).
+   - **Janelas de observação**: registre a janela temporal usada para acumular o indicador (ex.: "variação acumulada em 24 meses até T-12").
+
+**Exemplo de registro obrigatório**:
+| Indicador               | Fonte Pública       | Frequência | Defasagem Pub. | Transformação          | Sinal Esperado | Horizonte Testado | Mecanismo de Transmissão                     |
+|-------------------------|---------------------|------------|-----------------|------------------------|-----------------|-------------------|---------------------------------------------|
+| Dívida externa curto/res | FMI IFS             | Trimestral | +2 meses       | Razão > 1.5           | Aumento         | 36 meses          | Pressão sobre reservas → crise cambial       |
+| REER                    | Banco Central       | Mensal     | +1 mês          | Desvio > 10% da média | Desalinhamento   | 24 meses          | Apreciação real → deterioração conta corrente|
+---
+>>>FIM
+
+---
+<<<INSERIR_DEPOIS
+**B1 Externo: juros e taxas longas de economias desenvolvidas, índice do dólar, aversão a risco (VIX, prêmios de risco), fluxos de capital, conta corrente, balança de pagamentos detalhada (transferências de renda, serviços, erros e omissões), dívida externa de curto prazo sobre reservas, reservas em meses de importação e qualidade/liquidez das reservas internacionais, posição de investimento internacional, EMBI e CDS soberano.**
+===TEXTO
+**TESTES FORMAIS DE QUEBRA ESTRUTURAL (OBRIGATÓRIO PARA B1 E B8):**
+Para estudos que analisam indicadores externos (B1) ou commodities (B8) com horizonte 24-48 meses, registre se foram aplicados testes formais de quebra estrutural e, se sim, quais:
+- **Teste de Chow**: para detectar mudanças no coeficiente de um indicador (ex.: EMBI) antes/after de um ponto de quebra (ex.: início de uma crise).
+- **Teste de Quandt-Andrews**: para identificar pontos de quebra ótimos em séries temporais.
+- **Teste de Bai-Perron**: para detectar múltiplas quebras estruturais (ex.: mudanças no regime cambial ou de preços de commodities).
+
+**Requisito mínimo**:
+Se o estudo não aplicar nenhum teste formal, registre:
+- "Não testado: [razão, ex.: 'amostra pequena', 'ausência de variação exógena']".
+- **Alternativa aceitável**: análise gráfica de quebras visíveis (ex.: "quebra visual em 2008 no EMBI, mas não testada formalmente").
+
+**Exemplo de registro**:
+| Indicador       | Teste de Quebra Estrutural | Resultado                     | Ponto de Quebra | Impacto na Previsão          |
+|-----------------|----------------------------|-------------------------------|-----------------|------------------------------|
+| EMBI            | Chow (F=12.5, p<0.01)      | Mudança no coeficiente em 2008 | 2008:Q3        | Aumento da sensibilidade em 36 meses |
+| Termos de troca | Bai-Perron (3 quebras)     | 1998, 2008, 2020             | -               | Regime de alta volatilidade após 2008 |
+---
+>>>FIM
+
+---
+<<<SUBSTITUIR
+**B10 POLÍTICA E INSTITUIÇÕES — OPERACIONALIZAÇÃO, INTERAÇÃO E PROTOCOLO DE DADOS (DETALHAMENTO OBRIGATÓRIO)**
+Mecanismo de transmissão 24-48m: Deteriorações institucionais e instabilidade política corroem a capacidade de resposta a choques fiscais e macroeconômicos, afetam o horizonte de investimento produtivo e desancoram expectativas antes que a crise produtiva se materialize.
+===POR
+**B10 POLÍTICA E INSTITUIÇÕES (MÉTRICAS OBRIGATÓRIAS PARA MODELOS E INTERAÇÕES):**
+**1. Operacionalização mínima obrigatória**:
+Para cada indicador de B10, registre **obrigatoriamente**:
+- **Métrica operacional**: ex.: "EPU (Baker-Bloom-Davis) para incerteza política".
+- **Transformação**: ex.: "z-score com janela móvel de 5 anos" ou "dummy para anos eleitorais".
+- **Fonte e defasagem de publicação**: ex.: "EPU: +1 mês após o trimestre; NEPP: anual, +3 meses".
+- **Limiares de estresse**: ex.: "EPU > 1.5 desvios-padrão por 24 meses consecutivos".
+
+**2. Interações quantitativas (OBRIGATÓRIO PARA GRAU DE EVIDÊNCIA A/B)**:
+Se o estudo avaliar interações entre B10 e outros blocos, registre:
+- **Coeficientes de interação**: ex.: "polarização × independência do BC: coeficiente = -0.4 (p<0.05)".
+- **Sinal esperado**: ex.: "interação positiva entre fragmentação legislativa e prêmio de risco soberano".
+- **Mecanismo**: ex.: "fragmentação → dificuldade de aprovar reformas fiscais → aumento do prêmio de risco em 36 meses".
+
+**3. Fallbacks aceitáveis para dados indisponíveis**:
+| Índice Original       | Fallback Aceitável                          | Fonte Alternativa               | Limitação Anotada                     |
+|-----------------------|--------------------------------------------|---------------------------------|---------------------------------------|
+| EPU (Incerteza)      | Volatilidade do VIX ou spreads de juros    | Banco Central/FMI               | Proxy indireto de incerteza política  |
+| IBC (Independência BC)| Turnover do presidente do BC               | Banco Central                   | Medida de facto, não de jure         |
+| NEPP (Fragmentação)   | Número de partidos na coalizão             | Câmara dos Deputados           | Simplificação da medida de Laakso     |
+
+**4. Requisito para grau de evidência A**:
+- **Mínimo de 2 interações quantitativas** operacionalizadas (ex.: polarização × dívida; fragmentação × taxa de juros).
+- **Contraste com casos sem crise**: ex.: "polarização alta em 2014-16 associada a crise, mas não em 2010-12 (sem crise)".
+
+**Exemplo de registro obrigatório**:
+| Indicador               | Métrica Operacional       | Transformação          | Fonte          | Defasagem Pub. | Limiar de Estresse       | Interação com Bloco | Coeficiente/Resultado |
+|-------------------------|---------------------------|------------------------|-----------------|-----------------|--------------------------|----------------------|------------------------|
+| Polarização política    | V-Dem Polarization Index  | z-score (5 anos)       | V-Dem           | +6 meses        | > 1.5 por 24 meses      | B2 (Dívida)          | +0.3 (p<0.10)          |
+| Independência do BC     | Turnover do presidente    | Dummy (turnover=1)    | Banco Central   | Anual           | > 1 turnover em 4 anos  | B3 (Juros)           | -0.5 (p<0.05)          |
+---
+>>>FIM
+
+---
+<<<SUBSTITUIR
+**B6/B7 — EMPRESAS, FAMÍLIAS E EMPREGO (DETALHAMENTO OBRIGATÓRIO DE FRAGILIDADE, INFORMALIDADE E FALLBACKS)**
+Mecanismo de transmissão 24-48m: A deterioração do balanço microeconômico (acúmulo de dívidas a juros altos, compressão de margens e rigidez no emprego) é um processo de gestação lenta. O comprometimento financeiro inicial não gera inadimplência imediata, mas exaure a capacidade de absorção de choques de empresas e famílias 2 a 4 anos antes do colapso.
+===POR
+**B6/B7 — EMPRESAS, FAMÍLIAS E EMPREGO (MÉTRICAS OPERACIONAIS E HORIZONTE 24-48m):**
+**1. Definições operacionais obrigatórias**:
+- **Empresas zumbis**:
+  - Definição estrita: ICR < 1 por **3 anos consecutivos** + idade > 10 anos.
+  - **Fallback para dados limitados**: razão juros nominais / lucro bruto por setor (ex.: > 1.2 em 24 meses).
+  - **Fonte**: centrais de balanço (ex.: SCR do BCB), pesquisas do BIS, ou dados de listagens (com viés de sobrevivência anotado).
+
+- **Cobertura de juros (ICR)**:
+  - **Transformação**: (EBITDA / Despesa Financeira) ou (EBIT / Juros).
+  - **Limiar crítico**: ICR < 1.1 por 12 meses consecutivos.
+  - **Defasagem**: dados trimestrais com publicação em +2 meses.
+
+**2. Indicadores adicionais para 24-48 meses**:
+- **Investimento e produtividade (B7)**:
+  - **Investimento/PIB**: variação acumulada em 36 meses > -5% (sinal de recessão iminente).
+  - **Produtividade**: crescimento da PTF (Fatores de Produção) < 1% a.a. por 24 meses.
+  - **Fallback**: taxa de utilização da capacidade instalada (UCI) < 75% por 12 meses consecutivos.
+
+- **Informalidade**:
+  - **Mecanismo de transmissão**: informalidade → queda de renda → redução de consumo → crise de demanda.
+  - **Métrica operacional**: proporção de trabalhadores informais / total de ocupados (fonte: PNAD Contínua, ENOE).
+  - **Limiar de estresse**: aumento > 5% em 24 meses em setores formais.
+
+**3. Requisito para grau de evidência A**:
+- **Mínimo de 2 indicadores microeconômicos** com horizonte 24-48 meses (ex.: ICR + informalidade).
+- **Contraste com casos sem crise**: ex.: "ICR < 1.1 em 2014-16 associado a crise, mas não em 2010-12 (sem crise)".
+
+**Exemplo de registro obrigatório**:
+| Indicador               | Métrica Operacional       | Transformação          | Fonte          | Defasagem Pub. | Limiar de Estresse       | Horizonte Testado | Mecanismo de Transmissão          |
+|-------------------------|---------------------------|------------------------|-----------------|-----------------|--------------------------|-------------------|------------------------------------|
+| ICR (Empresas)         | EBITDA / Despesa Financeira | < 1.1 por 12 meses    | SCR/BCB         | +2 meses        | < 1.1                 | 36 meses          | Comprometimento de caixa → falências |
+| Informalidade           | % Informais / Ocupados     | Variação > +5% em 24m  | PNAD Contínua   | +3 meses        | > +5%                 | 24 meses          | Queda de renda → crise de demanda  |
+| Investimento/PIB       | Variação acumulada        | < -5% em 36 meses     | IBGE            | +1 mês          | < -5%                 | 36 meses          | Redução de capacidade produtiva    |
+---
+>>>FIM
+
+---
+<<<SUBSTITUIR
+**5. MÉTODOS, VALIDAÇÃO ROBUSTA E ARMADILHAS ECONOMÉTRICAS**
+Critérios de Validação e Controle de Qualidade Econométrica:
+- Validação Fora da Amostra (Out-of-Sample - OOS): Diferencie estritamente desempenho dentro da amostra (in-sample fit) de validação OOS (janela expansiva, janela rolante, validação cruzada temporal ou leave-one-country-out).
+===POR
+**5. MÉTODOS, VALIDAÇÃO E MÉTRICAS DE DESEMPENHO (OBRIGATÓRIO PARA MODELOS):**
+**1. Validação fora da amostra (OOS) obrigatória**:
+- **Método**: janela rolante (ex.: 10 anos de treinamento, 2 anos de teste) ou leave-one-country-out.
+- **Requisito mínimo**: pelo menos **1 período de teste fora da amostra** com horizonte 24-48 meses.
+- **Registro obrigatório**:
+  - "Validação OOS: janela rolante de 10 anos (treino) + 2 anos (teste), com eventos de crise em [anos]".
+
+**2. Métricas de desempenho obrigatórias**:
+Para estudos que constroem modelos, registre **obrigatoriamente**:
+- **AUROC** (Área sob a curva ROC): > 0.7 para ser considerado robusto.
+- **AUPRC** (Área sob a curva Precision-Recall): > 0.3 (importante para desbalanceamento de crises).
+- **Taxa de falsos alarmes**: % de alertas falsos em períodos sem crise (ex.: "30% de falsos alarmes em 2010-12").
+- **Custo de oportunidade**: valor estimado de políticas preventivas desnecessárias (ex.: "custo estimado em 0.5% do PIB por falso alarme").
+
+**3. Testes de robustez obrigatórios**:
+- **Estabilidade cross-country**: teste de homogeneidade de coeficientes entre países (ex.: teste de Chow por país).
+- **Quebras estruturais**: aplicação de **pelo menos um teste formal** (Chow, Quandt-Andrews, Bai-Perron) para indicadores críticos (ex.: EMBI, hiato crédito/PIB).
+- **Sensibilidade a dados revisados**: comparação entre resultados com dados de tempo real (vintages) vs. dados revisados.
+
+**4. Grau de evidência e métodos**:
+| Grau de Evidência | Método Requerido                                                                 | Métricas Mínimas                     |
+|--------------------|---------------------------------------------------------------------------------|---------------------------------------|
+| A                  | Validação OOS + testes de robustez (quebras, cross-country)                     | AUROC > 0.7, AUPRC > 0.3             |
+| B                  | Validação OOS parcial ou dentro da amostra com testes de robustez               | AUROC > 0.6, ou coeficientes estáveis |
+| C                  | Análise descritiva ou dentro da amostra sem validação OOS                       | -                                     |
+| D                  | Teórico ou sem dados empíricos                                                | -                                     |
+
+**Exemplo de registro obrigatório**:
+| Método               | Validação OOS          | Métricas Reportadas               | Testes de Robustez               | Grau de Evidência |
+|----------------------|-----------------------|------------------------------------|----------------------------------|--------------------|
+| Probit multinomial   | Janela rolante (10+2) | AUROC=0.78, AUPRC=0.42, FPR=25%   | Chow por país, Bai-Perron (2008) | A                  |
+| EWS não paramétrico  | Leave-one-country-out| AUROC=0.65, Brier=0.18             | Estabilidade cross-country       | B                  |
+---
+>>>FIM
+
+---
+<<<INSERIR_DEPOIS
+**4. SEPARAÇÃO RIGOROSA POR HORIZONTE (H0 A H3 E HX)**
+Classifique cada estudo e cada resultado em:
+- H0: 0 a 12 meses (curto prazo, coincidentes, nowcasting).
+- H1: 12 a 24 meses (médio prazo inicial).
+- H2: 24 a 36 meses (horizonte alvo preferencial).
+- H3: 36 a 48 meses (horizonte longo).
+- HX: não informado, genérico ou ambíguo.
+===TEXTO
+**REGRAS ADICIONAIS PARA HORIZONTE 24-48 MESES (H2/H3):**
+1. **Defasagem de publicação**:
+   - Para cada indicador usado no estudo, registre a **defasagem típica de publicação** (ex.: "PIB trimestral: +45 dias após o trimestre; hiato crédito/PIB: +2 meses").
+   - **Janelas de observação**: ex.: "acumulado em 24 meses até T-12" (para H2) ou "acumulado em 36 meses até T-18" (para H3).
+
+2. **Critério de elegibilidade para H2/H3**:
+   - O estudo **deve testar explicitamente** um horizonte de 24-48 meses, não apenas incluir variáveis com defasagens longas.
+   - **Exemplo aceitável**:
+     - "Modelo estima probabilidade de crise com dados até T-24 e prevê para T=0 (horizonte de 24 meses)".
+   - **Exemplo não aceitável**:
+     - "Usa hiato crédito/PIB como variável, mas não testa horizonte específico" → marque como HX.
+
+3. **Falsos alarmes e casos sem crise**:
+   - Para estudos em H2/H3, registre:
+     - **Taxa de falsos alarmes**: % de alertas emitidos em períodos sem crise (ex.: "40% de falsos alarmes em 2010-12").
+     - **Episódios de sucesso preventivo**: ex.: "política de ajuste fiscal em 2011 evitou crise projetada para 2014".
+
+4. **Transformações obrigatórias para H2/H3**:
+   - **Estoque vs. fluxo**: priorize indicadores de estoque (ex.: dívida/PIB, alavancagem) sobre fluxos (ex.: variação do crédito).
+   - **Desvio da tendência**: use filtro HP unilateral (λ=1600) ou band-pass para isolar ciclos de 24-48 meses.
+   - **Acumulado**: ex.: "variação acumulada do hiato crédito/PIB em 36 meses".
+
+**Exemplo de registro**:
+| Indicador               | Horizonte Testado | Defasagem Pub. | Transformação               | Sinal Esperado | Caso Sem Crise Avaliado? |
+|-------------------------|-------------------|-----------------|-----------------------------|-----------------|---------------------------|
+| Hiato crédito/PIB       | H2 (24-36 meses)  | +2 meses        | Filtro HP (λ=1600)          | Aumento         | Sim (2010-12)             |
+| Termos de troca         | H3 (36-48 meses)  | +1 mês          | Variação acumulada em 36m   | Queda           | Não                       |
+---
+>>>FIM
