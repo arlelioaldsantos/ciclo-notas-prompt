@@ -1,0 +1,37 @@
+{
+ "label": "crowllm:laguna-xs-2.1:free",
+ "tipo": "longo",
+ "trecho": 4,
+ "n_trechos": 5,
+ "ok": true,
+ "defeitos": [
+  {
+   "area": "A1",
+   "problema": "o trecho não define claramente o que constitui \"recessão\" ou \"colapso\" nem estabelece critérios objetivos para diferenciar eventos reais de falsos alarmes",
+   "falta": "acrescentar definição operacional de recessão/colapso, critérios de datação (PIB, emprego, dívida, etc.) e threshold para classificação de crises"
+  },
+  {
+   "area": "A9",
+   "problema": "a estratégia menciona \"variações das strings\" mas não especifica como sistematicamente testar termos de B10 e B6/B7 nem como contrastar com períodos sem crise",
+   "falta": "detalhar protocolo de variações de strings, incluir grid de testes e critérios para seleção de termos alternativos"
+  },
+  {
+   "area": "A8",
+   "problema": "falta explicar como validar economicamente os indicadores encontrados (testes estatísticos, robustez, comparação com benchmarks) nem como tratar dados de baixa frequência típicos de países emergentes",
+   "falta": "acrescentar diretrizes para validação econométrica, testes de robustez e tratamento de dados em amostras pequenas"
+  },
+  {
+   "area": "A3",
+   "problema": "a lista inclui termos monetários mas não distingue claramente entre indicadores de crédito monetário versus políticas monetárias antecipativas",
+   "falta": "separar indicadores de política monetária (taxas, regulação) de indicadores de estresse financeiro (crédito, liquidez)"
+  },
+  {
+   "area": "A1",
+   "problema": "não há orientação sobre como tratar conflitos entre diferentes definições de horizonte temporal (24 vs 48 meses) nem como validar se o horizonte é realmente previsto vs observado retroativamente",
+   "falta": "especificar critérios para seleção e validação de horizontes temporais, incluindo testes de out-of-sample"
+  }
+ ],
+ "erro": null,
+ "resposta": "DEFEITO | A1 | o trecho não define claramente o que constitui \"recessão\" ou \"colapso\" nem estabelece critérios objetivos para diferenciar eventos reais de falsos alarmes | acrescentar definição operacional de recessão/colapso, critérios de datação (PIB, emprego, dívida, etc.) e threshold para classificação de crises\nDEFEITO | A9 | a estratégia menciona \"variações das strings\" mas não especifica como sistematicamente testar termos de B10 e B6/B7 nem como contrastar com períodos sem crise | detalhar protocolo de variações de strings, incluir grid de testes e critérios para seleção de termos alternativos\nDEFEITO | A8 | falta explicar como validar economicamente os indicadores encontrados (testes estatísticos, robustez, comparação com benchmarks) nem como tratar dados de baixa frequência típicos de países emergentes | acrescentar diretrizes para validação econométrica, testes de robustez e tratamento de dados em amostras pequenas\nDEFEITO | A3 | a lista inclui termos monetários mas não distingue claramente entre indicadores de crédito monetário versus políticas monetárias antecipativas | separar indicadores de política monetária (taxas, regulação) de indicadores de estresse financeiro (crédito, liquidez)\nDEFEITO | A1 | não há orientação sobre como tratar conflitos entre diferentes definições de horizonte temporal (24 vs 48 meses) nem como validar se o horizonte é realmente previsto vs observado retroativamente | especificar critérios para seleção e validação de horizontes temporais, incluindo testes de out-of-sample",
+ "quando": "28/12 08:16"
+}
