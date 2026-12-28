@@ -1,0 +1,17 @@
+{
+ "label": "crowllm:nemotron-3.5-lightning-30b-a3b-uncensored:free",
+ "tipo": "longo",
+ "trecho": 4,
+ "n_trechos": 5,
+ "ok": true,
+ "defeitos": [
+  {
+   "area": "geral",
+   "problema": "bloco_principal",
+   "falta": "blocos_secundarios"
+  }
+ ],
+ "erro": null,
+ "resposta": "and opinion texts; texts without method; bankruptcy prediction of individual firm without macro linkage; studies only of developed markets without possible application to emergents (can enter B0 if methodologically central, marked); duplicates.\n   - Deduplication: by normalized DOI (lowercase, without \"https://doi.org/\"); without DOI, by normalized title (lowercase, without accents and punctuation) + first author surname + year. Working paper and published version count as one study: keep published and note the other.\n\n   Section 8: \"TABELA DE EXTRAÇÃO (uma linha por estudo; mesmas colunas e ordem em todos os lotes)\"\n   - id_lote | bloco_principal | blocos_secundarios | titulo | autores | ano | veiculo | tipo | DOI | URL | idioma | paises_amostra | periodo_amostra | evento_previsto | definicao_do_evento | regime_cambial | horizonte_testado | serve_24_48m | justificativa_horizonte | indicadores_testados | metodo | validacao_fora_amostra | dados_tempo_real | n_eventos_crise | metricas_reportadas | falsos_alarmes | caso_sem_crise | principais_achados | limitacoes | nivel_leitura | grau_evidencia | verificacao_DOI_URL | observacoes\n   - Filling rules:\n     - nivel_leitura: \"metadados\",",
+ "quando": "28/12 01:43"
+}
