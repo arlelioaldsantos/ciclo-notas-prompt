@@ -1,0 +1,11 @@
+{
+ "label": "crowllm:nemotron-3.5-super-vl:free",
+ "tipo": "longo",
+ "trecho": 2,
+ "n_trechos": 5,
+ "ok": false,
+ "defeitos": [],
+ "erro": "resposta sem linhas no formato",
+ "resposta": "sure data integrity. Area: A10 (integridade das fontes e clareza de execução) or A8 (econometria e validação). Let's use A10. Problema: não há instruções de verificação das fontes públicas, tratamento de divergências entre dados revisados e em tempo real, nem protocolo de rastreabilidade das extrações. O que falta: exigir URL/DOI da fonte, data de acesso, versão do dado (real vs revisado) e procedimento de checagem cruzada.\n\n6. Missing A4? It has B2 fiscal. A5 externo has B1, B5, B8. A3 monetário/financeiro has B3, B4, B9. A7 política has B10. A8 econometria has B0 partially but no validation metrics (out-of-sample, false alarms, etc.). Actually B0 mentions sistemas de alerta e falhas de previsão but doesn't specify validation metrics (AUC, precision, recall, out-of-sample performance). Could be another defect but I'm limited to 5.\n\nLet's pick the 5 most concrete and impactful:\n\n1. A1 - missing event definition and horizon operationalization.\n2. A6 - missing block for companies, households, employment (B6 absent).\n3. A9 - missing search strategy/coverage protocol for 200+ studies.\n4. A10 - missing source integrity/verification protocol (URLs, data vintage, cross-checks).\n5. A9 or A",
+ "quando": "28/12 00:43"
+}

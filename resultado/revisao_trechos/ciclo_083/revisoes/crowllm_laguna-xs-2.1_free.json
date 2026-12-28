@@ -1,0 +1,37 @@
+{
+ "label": "crowllm:laguna-xs-2.1:free",
+ "tipo": "longo",
+ "trecho": 4,
+ "n_trechos": 5,
+ "ok": true,
+ "defeitos": [
+  {
+   "area": "A1",
+   "problema": "Ausência de definição clara do que constitui \"recessão\" ou \"colapso\" no contexto brasileiro, sem especificar critérios (PIB, desemprego, índices de atividade)",
+   "falta": "Deve incluir definição operacional do evento (ex: queda de PIB > X%, aumento de desemprego > Y%) e critérios de classificação de crises"
+  },
+  {
+   "area": "A9",
+   "problema": "Estratégia de busca não especifica como priorizar ou validar os 200+ estudos únicos, nem critérios para substituir itens fracos por lacunas",
+   "falta": "Falta diretriz para substituição de estudos de baixa qualidade e critérios de representatividade por bloco"
+  },
+  {
+   "area": "A8",
+   "problema": "Protocolo de busca não define critérios de avaliação de qualidade metodológica para selecionar entre múltiplas strings que retornam o mesmo estudo",
+   "falta": "Precisa de rubrica para comparar estudos com diferentes métodos ou horizontes temporais"
+  },
+  {
+   "area": "A1",
+   "problema": "Não há distinção explícita entre horizontes de 24-48 meses e outros períodos na estratégia, dificultando filtragem automática",
+   "falta": "Deve incluir operadores booleanos específicos para filtrar por horizonte temporal nos resultados"
+  },
+  {
+   "area": "A10",
+   "problema": "Ausência de procedimento para verificação cruzada de resultados entre as três línguas, podendo gerar duplicação não detectada",
+   "falta": "Falta etapa obrigatória de reconciliação de resultados multilíngues antes da deduplicação"
+  }
+ ],
+ "erro": null,
+ "resposta": "DEFEITO | A1 | Ausência de definição clara do que constitui \"recessão\" ou \"colapso\" no contexto brasileiro, sem especificar critérios (PIB, desemprego, índices de atividade) | Deve incluir definição operacional do evento (ex: queda de PIB > X%, aumento de desemprego > Y%) e critérios de classificação de crises\nDEFEITO | A9 | Estratégia de busca não especifica como priorizar ou validar os 200+ estudos únicos, nem critérios para substituir itens fracos por lacunas | Falta diretriz para substituição de estudos de baixa qualidade e critérios de representatividade por bloco\nDEFEITO | A8 | Protocolo de busca não define critérios de avaliação de qualidade metodológica para selecionar entre múltiplas strings que retornam o mesmo estudo | Precisa de rubrica para comparar estudos com diferentes métodos ou horizontes temporais\nDEFEITO | A1 | Não há distinção explícita entre horizontes de 24-48 meses e outros períodos na estratégia, dificultando filtragem automática | Deve incluir operadores booleanos específicos para filtrar por horizonte temporal nos resultados\nDEFEITO | A10 | Ausência de procedimento para verificação cruzada de resultados entre as três línguas, podendo gerar duplicação não detectada | Falta etapa obrigatória de reconciliação de resultados multilíngues antes da deduplicação",
+ "quando": "28/12 00:44"
+}
