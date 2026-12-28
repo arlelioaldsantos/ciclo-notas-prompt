@@ -1,0 +1,37 @@
+{
+ "label": "mistral:ministral-14b-latest",
+ "tipo": "longo",
+ "trecho": 2,
+ "n_trechos": 5,
+ "ok": true,
+ "defeitos": [
+  {
+   "area": "A1",
+   "problema": "Falta **definição explícita do evento-alvo** (ex.: \"grande recessão\" = queda do PIB > X% por Y trimestres consecutivos, com colapso fiscal/financeiro ou default soberano) e **critério de severidade** para diferenciar crises menores, o que prejudica a comparabilidade entre estudos e a validação dos indicadores.",
+   "falta": ""
+  },
+  {
+   "area": "A9",
+   "problema": "**Ausência de critérios de seleção de estudos** por qualidade metodológica (ex.: uso de *horse races* entre modelos, ajuste por endogeneidade, testes de robustez) ou cobertura geográfica (ex.: priorizar economias emergentes com estruturas similares à brasileira, como México, Turquia ou África do Sul), resultando em coleta não direcionada.",
+   "falta": ""
+  },
+  {
+   "area": "A8",
+   "problema": "**Falta de exigência de validação econométrica** para os mecanismos de transmissão (ex.: testes de Granger, VARs, ou análise de *lead-lag* com significância estatística), o que permite incluir estudos meramente descritivos ou baseados em correlações espúrias sem causalidade comprovada.",
+   "falta": ""
+  },
+  {
+   "area": "A10",
+   "problema": "**Protocolo de integridade das fontes é ambíguo**: não especifica como lidar com **revisões ex-post de dados** (ex.: PIB, dívida) ou **lacunas em séries temporais** (ex.: dados fiscais descontinuados), o que pode levar a inclusão de estudos com *data mining* ou viés de sobrevivência.",
+   "falta": ""
+  },
+  {
+   "area": "A3",
+   "problema": "**Desbalanceamento entre blocos monetário/creditício e fiscal**: o **B3 (Monetário)** é superficial (falta menção a *money multiplier*, *broad money growth* ou *credit-to-deposit ratios*), enquanto o **B2 (Fiscal)** prioriza dívida mas ignora **indicadores de iliquidez fiscal** (ex.: *debt service ratios*, *rollover risk* em moeda estrangeira) críticos para crises em economias com dívida indexada ",
+   "falta": ""
+  }
+ ],
+ "erro": null,
+ "resposta": "DEFEITO | **A1** | Falta **definição explícita do evento-alvo** (ex.: \"grande recessão\" = queda do PIB > X% por Y trimestres consecutivos, com colapso fiscal/financeiro ou default soberano) e **critério de severidade** para diferenciar crises menores, o que prejudica a comparabilidade entre estudos e a validação dos indicadores.\n\n---\nDEFEITO | **A9** | **Ausência de critérios de seleção de estudos** por qualidade metodológica (ex.: uso de *horse races* entre modelos, ajuste por endogeneidade, testes de robustez) ou cobertura geográfica (ex.: priorizar economias emergentes com estruturas similares à brasileira, como México, Turquia ou África do Sul), resultando em coleta não direcionada.\n\n---\nDEFEITO | **A8** | **Falta de exigência de validação econométrica** para os mecanismos de transmissão (ex.: testes de Granger, VARs, ou análise de *lead-lag* com significância estatística), o que permite incluir estudos meramente descritivos ou baseados em correlações espúrias sem causalidade comprovada.\n\n---\nDEFEITO | **A10** | **Protocolo de integridade das fontes é ambíguo**: não especifica como lidar com **revisões ex-post de dados** (ex.: PIB, dívida) ou **lacunas em séries temporais** (ex.: dados fiscais descontinuados), o que pode levar a inclusão de estudos com *data mining* ou viés de sobrevivência.\n\n---\nDEFEITO | **A3/A4** | **Desbalanceamento entre blocos monetário/creditício e fiscal**: o **B3 (Monetário)** é superficial (falta menção a *money multiplier*, *broad money growth* ou *credit-to-deposit ratios*), enquanto o **B2 (Fiscal)** prioriza dívida mas ignora **indicadores de iliquidez fiscal** (ex.: *debt service ratios*, *rollover risk* em moeda estrangeira) críticos para crises em economias com dívida indexada ao câmbio.",
+ "quando": "28/12 03:55"
+}

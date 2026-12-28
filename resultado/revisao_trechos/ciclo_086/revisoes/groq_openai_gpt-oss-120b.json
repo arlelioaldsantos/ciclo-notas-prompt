@@ -1,0 +1,37 @@
+{
+ "label": "groq:openai/gpt-oss-120b",
+ "tipo": "longo",
+ "trecho": 4,
+ "n_trechos": 5,
+ "ok": true,
+ "defeitos": [
+  {
+   "area": "A1",
+   "problema": "O termo “horizonte” aparece nas strings de busca sem garantir que os indicadores sejam medidos 24‑48 meses antes do evento, permitindo estudos que apenas descrevem correlações contemporâneas.",
+   "falta": "Incluir critério explícito de lead‑time (ex.: “indicator measured ≥24 meses antes da recessão”) e excluir resultados que não atendam ao intervalo 24‑48 meses."
+  },
+  {
+   "area": "A9",
+   "problema": "A lista de bases omite importantes repositórios acadêmicos (Web of Science, Scopus, EconLit, bases regionais) e não define limites temporais ou estratégia de busca por citações.",
+   "falta": "Acrescentar essas bases, especificar período de cobertura (ex.: até 31/12/2024) e detalhar procedimentos de snowballing e busca por citações."
+  },
+  {
+   "area": "A8",
+   "problema": "O protocolo não descreve como validar as strings de busca nem como registrar versões das bases, datas de extração ou auditoria da deduplicação, comprometendo a reproducibilidade.",
+   "falta": "Inserir registro de data/versionamento da API, teste de sensibilidade das strings e plano de auditoria independente (ex.: revisão por segundo pesquisador)."
+  },
+  {
+   "area": "A2",
+   "problema": "As cotas referem‑se a blocos B0‑B11 que nunca foram definidos nem mapeados às áreas macroeconômicas, gerando ambiguidade na alocação dos estudos.",
+   "falta": "Fornecer tabela de mapeamento bloco → área (ex.: B1 = A2 externo/parada súbita, B3 = A3 monetário/juros) e critérios claros de classificação."
+  },
+  {
+   "area": "A10",
+   "problema": "A deduplicação baseia‑se apenas em DOI normalizado, ignorando working papers sem DOI e não prevê verificação de URLs ou de identificadores alternativos.",
+   "falta": "Incluir procedimentos de deduplicação por título fuzzy, arXiv/ISBN/handle e checagem de disponibilidade do documento (URL acessível e título conferido)."
+  }
+ ],
+ "erro": null,
+ "resposta": "DEFEITO | A1 | O termo “horizonte” aparece nas strings de busca sem garantir que os indicadores sejam medidos 24‑48 meses antes do evento, permitindo estudos que apenas descrevem correlações contemporâneas. | Incluir critério explícito de lead‑time (ex.: “indicator measured ≥24 meses antes da recessão”) e excluir resultados que não atendam ao intervalo 24‑48 meses.  \n\nDEFEITO | A9 | A lista de bases omite importantes repositórios acadêmicos (Web of Science, Scopus, EconLit, bases regionais) e não define limites temporais ou estratégia de busca por citações. | Acrescentar essas bases, especificar período de cobertura (ex.: até 31/12/2024) e detalhar procedimentos de snowballing e busca por citações.  \n\nDEFEITO | A8 | O protocolo não descreve como validar as strings de busca nem como registrar versões das bases, datas de extração ou auditoria da deduplicação, comprometendo a reproducibilidade. | Inserir registro de data/versionamento da API, teste de sensibilidade das strings e plano de auditoria independente (ex.: revisão por segundo pesquisador).  \n\nDEFEITO | A2 | As cotas referem‑se a blocos B0‑B11 que nunca foram definidos nem mapeados às áreas macroeconômicas, gerando ambiguidade na alocação dos estudos. | Fornecer tabela de mapeamento bloco → área (ex.: B1 = A2 externo/parada súbita, B3 = A3 monetário/juros) e critérios claros de classificação.  \n\nDEFEITO | A10 | A deduplicação baseia‑se apenas em DOI normalizado, ignorando working papers sem DOI e não prevê verificação de URLs ou de identificadores alternativos. | Incluir procedimentos de deduplicação por título fuzzy, arXiv/ISBN/handle e checagem de disponibilidade do documento (URL acessível e título conferido).",
+ "quando": "28/12 03:54"
+}

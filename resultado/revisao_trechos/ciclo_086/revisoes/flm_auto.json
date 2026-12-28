@@ -1,0 +1,42 @@
+{
+ "label": "flm:auto",
+ "tipo": "longo",
+ "trecho": 5,
+ "n_trechos": 5,
+ "ok": true,
+ "defeitos": [
+  {
+   "area": "A1",
+   "problema": "definicao do evento e horizontes 24-48 meses",
+   "falta": "O trecho não define o que constitui \"grande recessão\" ou \"colapso\" nem como o horizonte de 24-48 meses é contado (a partir do pico, do sinal inicial, do fundo?)."
+  },
+  {
+   "area": "A2",
+   "problema": "macro e ciclos",
+   "falta": "O trecho menciona ciclos econômicos de forma genérica, sem especificar qual framework (Kondratieff, Juglar, Minsky) ou qual a taxa de crescimento potencial considerada para o Brasil."
+  },
+  {
+   "area": "A3",
+   "problema": "monetaria, credito e financeiro",
+   "falta": "Faltam critérios para selecionar estudos sobre transmissão monetária e crédito que efetivamente tenham 24-48 meses de antecedência para o evento definido."
+  },
+  {
+   "area": "A4",
+   "problema": "fiscal e divida",
+   "falta": "Não há menção a como a dívida pública ou déficit fiscal serão filtrados ou ponderados nos estudos de 24-48 meses."
+  },
+  {
+   "area": "A5",
+   "problema": "externo, cambio e commodities",
+   "falta": "O trecho não delimita como choques externos, câmbio ou commodities serão vinculados ao horizonte de 24-48 meses no contexto brasileiro."
+  },
+  {
+   "area": "A6",
+   "problema": "empresas, familias e emprego",
+   "falta": "Ausência de parâmetros para selecionar indicadores de empresas, famílias e emprego que antecedam o evento nos próximos 24-48 meses."
+  }
+ ],
+ "erro": null,
+ "resposta": "DEFEITO | area | problema concreto | o que falta ou deveria ser acrescentado\nA1 | definicao do evento e horizontes 24-48 meses | O trecho não define o que constitui \"grande recessão\" ou \"colapso\" nem como o horizonte de 24-48 meses é contado (a partir do pico, do sinal inicial, do fundo?). | Definir operacionalmente \"grande recessão/colapso\" (ex.: queda do PIB real > X% ou desemprego > Y%) e fixar o ponto de partida do horizonte (ex.: a partir do pico do ciclo ou do mês de início do sinal de alerta).\nA2 | macro e ciclos | O trecho menciona ciclos econômicos de forma genérica, sem especificar qual framework (Kondratieff, Juglar, Minsky) ou qual a taxa de crescimento potencial considerada para o Brasil. | Especificar o framework de ciclo a ser usado e a taxa de crescimento potencial ou tendencial do PIB brasileiro para classificar o que é \"anormal\" dentro do horizonte 24-48 meses.\nA3 | monetaria, credito e financeiro | Faltam critérios para selecionar estudos sobre transmissão monetária e crédito que efetivamente tenham 24-48 meses de antecedência para o evento definido. | Definir variáveis monetárias e de crédito (taxa Selic, spread, crédito real) e o atraso esperado (lags) entre a mudança nessas variáveis e o evento de recessão/colapso no horizonte 24-48 meses.\nA4 | fiscal e divida | Não há menção a como a dívida pública ou déficit fiscal serão filtrados ou ponderados nos estudos de 24-48 meses. | Estabelecer critérios de inclusão para estudos que relacionem posição da dívida/deficit ao horizonte de 24-48 meses (ex.: estudos sobre crises de soberania ou ajuste fiscal pré-recessão).\nA5 | externo, cambio e commodities | O trecho não delimita como choques externos, câmbio ou commodities serão vinculados ao horizonte de 24-48 meses no contexto brasileiro. | Definir o tipo de choque externos (preço de commodities, taxa de cambio real) e o mecanismo de transmissão para o Brasil nos próximos 24-48 meses (ex.: impacto with a lag de 12-18 meses).\nA6 | empresas, familias e emprego | Ausência de parâmetros para selecionar indicadores de empresas, famílias e emprego que antecedam o evento nos próximos 24-48 meses. | Especificar quais indicadores de emprego, renda ou informalidade serão monitorados e o atraso típico entre a deterioração desses indicadores e o evento de recessão/colapso.\nA7 | politica e instituicoes | Não há critério de como fatores políticos e institucionais serão avaliados no horizonte de 24-48 meses. | Definir variáveis políticas (eleições, mudanças de governo, índices de institucionalidade) e como elas interagem com o horizonte de 24-48 meses para o caso brasileiro.\nA8 | econometria e validacao | O trecho lista métodos, mas não especifica os critérios de validade estatística ou robustness checks exigidos para estudos com 24-48 meses de antecedência. | Estabelecer requisitos mínimos de validade (ex.: out-of-sample testing, correção de endogeneidade, testes de quebra de estrutura) para estudos que afirmam antecedentes de 24-48 meses.\nA9 | estrategia de busca e cobertura 200+ | O trecho foca em \"não inventar\" mas não define strings de busca, operadores booleanos ou critérios de inclusão/exclusão para atingir 200+ estudos relevantes. | Criar strings de busca padronizadas (por horizonte, por país, por indicadores) e um plano de cobertura que garanta 200+ estudos elegíveis, com log de bases usadas e filtros aplicados.\nA10 | integridade das fontes e clareza de execução | O trecho tem regras de verificação pós-busca, mas não define um protocolo de execução inicial (pré-registro de bases, strings e critérios) antes de coletar. | Exigir o pré-registro do protocolo de busca (data, bases, strings principais, critérios de elegibilidade e deduplicação) antes do início da coleta, conforme a regra 9 do trecho.",
+ "quando": "28/12 03:54"
+}

@@ -1,0 +1,37 @@
+{
+ "label": "apisfreellm:free-ai",
+ "tipo": "longo",
+ "trecho": 4,
+ "n_trechos": 5,
+ "ok": true,
+ "defeitos": [
+  {
+   "area": "A9",
+   "problema": "A estratégia de busca não especifica os operadores booleanos exatos ou a lógica de combinação entre os blocos (B0-B11) e os países, limitando-se a exemplos genéricos, o que impede a replicabilidade exata da coleta.",
+   "falta": "Definir a lógica booleana precisa para a interseção dos blocos temáticos com os filtros de país e horizonte temporal."
+  },
+  {
+   "area": "A9",
+   "problema": "A meta de 200 estudos é apresentada sem uma estratégia clara de como alcançar essa quantidade considerando a natureza específica de \"indicadores antecedentes\" e \"horizonte 24-48 meses\", que tende a ser mais restritiva.",
+   "falta": "Especificar critérios de expansão ou redução de strings para garantir a cobertura mínima de 200 estudos únicos e relevantes."
+  },
+  {
+   "area": "A10",
+   "problema": "O protocolo de busca não detalha como lidar com a variação de terminologia entre línguas (Português, Inglês, Espanhol) além da lista de palavras-chave, o que pode gerar inconsistências na identificação de estudos equivalentes.",
+   "falta": "Definir um mapeamento ou regras de tradução/normalização de termos para garantir a equivalência conceitual entre as strings em diferentes idiomas."
+  },
+  {
+   "area": "A8",
+   "problema": "A validação \"fora da amostra\" (out-of-sample) é citada como critério de classificação (Grau A), mas não há instrução explícita sobre como verificar essa característica nos metadados ou resumos, que muitas vezes não detalham o período de teste.",
+   "falta": "Estabelecer um método claro para identificar e confirmar a existência de validação out-of-sample nos estudos selecionados."
+  },
+  {
+   "area": "A9",
+   "problema": "A estratégia de busca não especifica como lidar com a \"literatura cinzenta\" (FMI, BIS, etc.) em termos de critérios de qualidade ou filtragem, que podem ter metodologias diferentes das bases acadêmicas tradicionais.",
+   "falta": "Definir critérios de inclusão específicos para literatura cinzenta, garantindo que os documentos atendam aos padrões de rigor metodológico exigidos."
+  }
+ ],
+ "erro": null,
+ "resposta": "DEFEITO | A9 | A estratégia de busca não especifica os operadores booleanos exatos ou a lógica de combinação entre os blocos (B0-B11) e os países, limitando-se a exemplos genéricos, o que impede a replicabilidade exata da coleta. | Definir a lógica booleana precisa para a interseção dos blocos temáticos com os filtros de país e horizonte temporal.\nDEFEITO | A9 | A meta de 200 estudos é apresentada sem uma estratégia clara de como alcançar essa quantidade considerando a natureza específica de \"indicadores antecedentes\" e \"horizonte 24-48 meses\", que tende a ser mais restritiva. | Especificar critérios de expansão ou redução de strings para garantir a cobertura mínima de 200 estudos únicos e relevantes.\nDEFEITO | A10 | O protocolo de busca não detalha como lidar com a variação de terminologia entre línguas (Português, Inglês, Espanhol) além da lista de palavras-chave, o que pode gerar inconsistências na identificação de estudos equivalentes. | Definir um mapeamento ou regras de tradução/normalização de termos para garantir a equivalência conceitual entre as strings em diferentes idiomas.\nDEFEITO | A8 | A validação \"fora da amostra\" (out-of-sample) é citada como critério de classificação (Grau A), mas não há instrução explícita sobre como verificar essa característica nos metadados ou resumos, que muitas vezes não detalham o período de teste. | Estabelecer um método claro para identificar e confirmar a existência de validação out-of-sample nos estudos selecionados.\nDEFEITO | A9 | A estratégia de busca não especifica como lidar com a \"literatura cinzenta\" (FMI, BIS, etc.) em termos de critérios de qualidade ou filtragem, que podem ter metodologias diferentes das bases acadêmicas tradicionais. | Definir critérios de inclusão específicos para literatura cinzenta, garantindo que os documentos atendam aos padrões de rigor metodológico exigidos.",
+ "quando": "28/12 03:54"
+}

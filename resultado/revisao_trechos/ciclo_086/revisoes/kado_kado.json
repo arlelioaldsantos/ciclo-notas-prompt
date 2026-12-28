@@ -1,0 +1,37 @@
+{
+ "label": "kado:kado",
+ "tipo": "longo",
+ "trecho": 4,
+ "n_trechos": 5,
+ "ok": true,
+ "defeitos": [
+  {
+   "area": "A9",
+   "problema": "A lista de termos mistura blocos (B1–B11) sem mapear cada termo ao bloco correspondente, impedindo verificar se as cotas por bloco serão atingidas",
+   "falta": "Associar explicitamente cada termo/bloco (B0–B11) e indicar sinônimos por bloco, com contagem esperada por bloco"
+  },
+  {
+   "area": "A1",
+   "problema": "O exemplo de string usa \"24 months\" OR \"48 months\" OR horizon, mas \"horizon\" é vago e não há operador para faixa (ex.: 2 a 4 anos), permitindo recuperar estudos de horizonte curto",
+   "falta": "Definir sintaxe para faixa de horizonte (ex.: \"2-year\" OR \"3-year\" OR \"4-year\" OR \"24-48 months\") e exigir que o horizonte seja campo filtrável na triagem"
+  },
+  {
+   "area": "A10",
+   "problema": "O protocolo pede registrar \"número de resultados e quantos foram triados\", mas não define critério de parada, limite por base, nem como lidar com saturação ou bases que não suportam string booleana completa",
+   "falta": "Estabelecer regra de parada (ex.: saturação por bloco), limite de hits por base e adaptação de string por base (Sintaxe diferente em SciELO, Redalyc, Google Scholar)"
+  },
+  {
+   "area": "A8",
+   "problema": "A estratégia não exige termos que garantam recuperação de estudos com validação fora da amostra, dados em tempo real/vintage e comparação com não crise, apesar de esses serem critérios de grau de evidência A/B",
+   "falta": "Incluir termos obrigatórios por bloco de validação (\"out-of-sample\", \"real-time\", \"vintage\", \"pseudo-out-of-sample\", \"ROC\", \"AUROC\") e exigir que ao menos parte da cota de cada bloco os contenha"
+  },
+  {
+   "area": "A9",
+   "problema": "A bola de neve é limitada a \"10 a 20 estudos mais centrais\" sem critério de seleção nem registro do que foi encontrado, e não há previsão de busca por autores-chave ou periódicos específicos, o que compromete cobertura e verificabilidade",
+   "falta": "Definir critério objetivo para escolher os estudos-semente, registrar citações/referências examinadas e incluir busca dirigida por autores e periódicos centrais de previsão de crises"
+  }
+ ],
+ "erro": null,
+ "resposta": "DEFEITO | A9 estratégia de busca e cobertura 200+ | A lista de termos mistura blocos (B1–B11) sem mapear cada termo ao bloco correspondente, impedindo verificar se as cotas por bloco serão atingidas | Associar explicitamente cada termo/bloco (B0–B11) e indicar sinônimos por bloco, com contagem esperada por bloco\nDEFEITO | A1 definição do evento e horizontes 24-48 meses | O exemplo de string usa \"24 months\" OR \"48 months\" OR horizon, mas \"horizon\" é vago e não há operador para faixa (ex.: 2 a 4 anos), permitindo recuperar estudos de horizonte curto | Definir sintaxe para faixa de horizonte (ex.: \"2-year\" OR \"3-year\" OR \"4-year\" OR \"24-48 months\") e exigir que o horizonte seja campo filtrável na triagem\nDEFEITO | A10 integridade das fontes e clareza de execução | O protocolo pede registrar \"número de resultados e quantos foram triados\", mas não define critério de parada, limite por base, nem como lidar com saturação ou bases que não suportam string booleana completa | Estabelecer regra de parada (ex.: saturação por bloco), limite de hits por base e adaptação de string por base (Sintaxe diferente em SciELO, Redalyc, Google Scholar)\nDEFEITO | A8 econometria e validação | A estratégia não exige termos que garantam recuperação de estudos com validação fora da amostra, dados em tempo real/vintage e comparação com não crise, apesar de esses serem critérios de grau de evidência A/B | Incluir termos obrigatórios por bloco de validação (\"out-of-sample\", \"real-time\", \"vintage\", \"pseudo-out-of-sample\", \"ROC\", \"AUROC\") e exigir que ao menos parte da cota de cada bloco os contenha\nDEFEITO | A9 estratégia de busca e cobertura 200+ | A bola de neve é limitada a \"10 a 20 estudos mais centrais\" sem critério de seleção nem registro do que foi encontrado, e não há previsão de busca por autores-chave ou periódicos específicos, o que compromete cobertura e verificabilidade | Definir critério objetivo para escolher os estudos-semente, registrar citações/referências examinadas e incluir busca dirigida por autores e periódicos centrais de previsão de crises",
+ "quando": "28/12 03:54"
+}

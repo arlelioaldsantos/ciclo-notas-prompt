@@ -1,0 +1,37 @@
+{
+ "label": "mistral:ministral-8b-latest",
+ "tipo": "longo",
+ "trecho": 4,
+ "n_trechos": 5,
+ "ok": true,
+ "defeitos": [
+  {
+   "area": "A9",
+   "problema": "**Falta especificação clara de como serão combinados os blocos (evento, horizonte, país) nas strings booleanas**",
+   "falta": "**Deve detalhar a lógica de agrupamento (ex.: \"B6 recessão\" AND \"horizonte 24-48m\" AND \"Brasil/LatAm\") e evitar sobreposições redundantes entre línguas (ex.: \"indicadores líderes\" em PT/EN/ES como sinônimos obrigatórios)."
+  },
+  {
+   "area": "A9",
+   "problema": "**Ausência de operadores booleanos explícitos para contrastar crises vs. não-crises em todas as línguas**",
+   "falta": "**Acrescentar termos como \"no crisis\" ou \"tranquil periods\" em todas as strings (ex.: \"currency crisis\" OR \"sudden stops\" OR \"no crisis\") e padronizar a inclusão de \"false alarms\" em inglês/espanhol (falta em PT)."
+  },
+  {
+   "area": "A8",
+   "problema": "**Critério de \"validacao_fora_amostra\" não operacionalizado na busca**",
+   "falta": "**Incluir filtros como \"out-of-sample forecasting\" ou \"real-time data\" nas strings (ex.: \"leading indicators\" AND \"out-of-sample\") e exigir que os estudos explicitamente testem generalização para emergentes (ex.: \"emerging markets\" AND \"cross-country\")."
+  },
+  {
+   "area": "A10",
+   "problema": "**Falta de garantia de integridade das fontes para literatura cinzenta (ex.: FMI, BIS)**",
+   "falta": "**Especificar que as strings para documentos institucionais devem incluir operadores como \"FMI Working Paper\" OR \"BIS Quarterly Review\" + título/autor, e exigir verificação manual de URLs/DOIs para esses tipos (ex.: \"https://www.imf.org/en/Publications/WP\")."
+  },
+  {
+   "area": "A9",
+   "problema": "**Bola de neve não abrange estratégias para evitar viés de linguagem ou base**",
+   "falta": "**Definir que, após extrair 10-20 estudos por bloco, as referências citadas devem ser buscadas nas **mesmas bases** (ex.: RePEc para working papers, SciELO para PT) e em **três línguas**, com strings adaptadas (ex.: \"citar [título em EN]\")."
+  }
+ ],
+ "erro": null,
+ "resposta": "DEFEITO | **A9** | **Falta especificação clara de como serão combinados os blocos (evento, horizonte, país) nas strings booleanas** | **Deve detalhar a lógica de agrupamento (ex.: \"B6 recessão\" AND \"horizonte 24-48m\" AND \"Brasil/LatAm\") e evitar sobreposições redundantes entre línguas (ex.: \"indicadores líderes\" em PT/EN/ES como sinônimos obrigatórios).**\n\nDEFEITO | **A9** | **Ausência de operadores booleanos explícitos para contrastar crises vs. não-crises em todas as línguas** | **Acrescentar termos como \"no crisis\" ou \"tranquil periods\" em todas as strings (ex.: \"currency crisis\" OR \"sudden stops\" OR \"no crisis\") e padronizar a inclusão de \"false alarms\" em inglês/espanhol (falta em PT).**\n\nDEFEITO | **A8** | **Critério de \"validacao_fora_amostra\" não operacionalizado na busca** | **Incluir filtros como \"out-of-sample forecasting\" ou \"real-time data\" nas strings (ex.: \"leading indicators\" AND \"out-of-sample\") e exigir que os estudos explicitamente testem generalização para emergentes (ex.: \"emerging markets\" AND \"cross-country\").**\n\nDEFEITO | **A10** | **Falta de garantia de integridade das fontes para literatura cinzenta (ex.: FMI, BIS)** | **Especificar que as strings para documentos institucionais devem incluir operadores como \"FMI Working Paper\" OR \"BIS Quarterly Review\" + título/autor, e exigir verificação manual de URLs/DOIs para esses tipos (ex.: \"https://www.imf.org/en/Publications/WP\").**\n\nDEFEITO | **A9** | **Bola de neve não abrange estratégias para evitar viés de linguagem ou base** | **Definir que, após extrair 10-20 estudos por bloco, as referências citadas devem ser buscadas nas **mesmas bases** (ex.: RePEc para working papers, SciELO para PT) e em **três línguas**, com strings adaptadas (ex.: \"citar [título em EN]\").**",
+ "quando": "28/12 03:55"
+}

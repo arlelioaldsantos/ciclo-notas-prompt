@@ -1,0 +1,37 @@
+{
+ "label": "zai:glm-4.7-flash",
+ "tipo": "longo",
+ "trecho": 3,
+ "n_trechos": 5,
+ "ok": true,
+ "defeitos": [
+  {
+   "area": "A1",
+   "problema": "A1 definicao do evento e horizontes 24-48 meses",
+   "falta": "A definição de \"colapso\" e \"recessão\" é implícita e inconsistente (recessão vs. colapso sistêmico), e a distinção entre H2 (24-36m) e H3 (36-48m) não é clara o suficiente para filtrar estudos que cobrem apenas 24-36m como \"24-48m\"."
+  },
+  {
+   "area": "A2",
+   "problema": "A2 macro e ciclos",
+   "falta": "A seção 4 (Separação Rígida) foca apenas na classificação temporal, ignorando a necessidade de filtrar estudos que usam indicadores macroeconômicos (PIB, inflação) apenas como variáveis de controle e não como foco principal da análise de antecedentes."
+  },
+  {
+   "area": "A3",
+   "problema": "A3 monetaria, credito e financeiro",
+   "falta": "A seção 3 (B6/B7) foca excessivamente na dívida corporativa e familiar, negligenciando a importância de indicadores de stress no sistema financeiro (ex.: spreads, volatilidade de ativos, risco sistêmico) como antecedentes de colapso."
+  },
+  {
+   "area": "A5",
+   "problema": "A5 externo, cambio e commodities",
+   "falta": "A seção 3 (B6/B7) não menciona a importância de indicadores de vulnerabilidade externa (ex.: reservas, dívida externa, conta corrente) como antecedentes de colapso, especialmente em economias emergentes."
+  },
+  {
+   "area": "A9",
+   "problema": "A9 estrategia de busca e cobertura 200+",
+   "falta": "A seção 3 (B6/B7) não fornece instruções claras sobre como lidar com estudos que focam em economias desenvolvidas (ex.: EUA, Europa) e extrapolam resultados para economias emergentes sem validação específica."
+  }
+ ],
+ "erro": null,
+ "resposta": "DEFEITO | area | problema concreto | o que falta ou deveria ser acrescentado\nA1 | A1 definicao do evento e horizontes 24-48 meses | A definição de \"colapso\" e \"recessão\" é implícita e inconsistente (recessão vs. colapso sistêmico), e a distinção entre H2 (24-36m) e H3 (36-48m) não é clara o suficiente para filtrar estudos que cobrem apenas 24-36m como \"24-48m\". | Definir explicitamente o evento (ex.: recessão profunda > 2 anos ou colapso sistêmico) e criar regras de exclusão rígidas para estudos que validam apenas até 24 ou 36 meses, exigindo evidência explícita para o intervalo fechado de 24 a 48 meses.\nA2 | A2 macro e ciclos | A seção 4 (Separação Rígida) foca apenas na classificação temporal, ignorando a necessidade de filtrar estudos que usam indicadores macroeconômicos (PIB, inflação) apenas como variáveis de controle e não como foco principal da análise de antecedentes. | Adicionar regra de inclusão/exclusão para estudos que utilizam indicadores macroeconômicos como variáveis de controle, exigindo que o foco principal da análise seja a fragilidade de balanços (B6/B7) ou indicadores específicos de stress.\nA3 | A3 monetaria, credito e financeiro | A seção 3 (B6/B7) foca excessivamente na dívida corporativa e familiar, negligenciando a importância de indicadores de stress no sistema financeiro (ex.: spreads, volatilidade de ativos, risco sistêmico) como antecedentes de colapso. | Incluir indicadores específicos de stress financeiro e risco sistêmico (ex.: spreads de crédito, volatilidade de ativos, índices de risco sistêmico) na seção B6/B7 ou criar uma subseção dedicada para indicadores de fragilidade do sistema financeiro.\nA5 | A5 externo, cambio e commodities | A seção 3 (B6/B7) não menciona a importância de indicadores de vulnerabilidade externa (ex.: reservas, dívida externa, conta corrente) como antecedentes de colapso, especialmente em economias emergentes. | Incluir indicadores de vulnerabilidade externa (ex.: reservas internacionais, dívida externa, conta corrente, risco soberano) na seção B6/B7 ou criar uma subseção dedicada para indicadores de fragilidade externa.\nA9 | A9 estrategia de busca e cobertura 200+ | A seção 3 (B6/B7) não fornece instruções claras sobre como lidar com estudos que focam em economias desenvolvidas (ex.: EUA, Europa) e extrapolam resultados para economias emergentes sem validação específica. | Adicionar regra de inclusão/exclusão para estudos que focam em economias desenvolvidas, exigindo que o estudo demonstre validação específica para economias emergentes ou que o indicador seja robusto a diferentes regimes econômicos.",
+ "quando": "28/12 03:55"
+}

@@ -1,0 +1,37 @@
+{
+ "label": "blockrun:nvidia/nemotron-3.5-lightning",
+ "tipo": "longo",
+ "trecho": 1,
+ "n_trechos": 5,
+ "ok": true,
+ "defeitos": [
+  {
+   "area": "A1",
+   "problema": "Falta explicitamente ligar as definições operacionais de evento ao horizonte de 24 a 48 meses de antecedência. O texto define o que constitui recessão/crise, mas não especifica como os indicadores devem ser medidos ou selecionados para cumprir esse prazo de lead time, tornando a tarefa ambígua para a IA.",
+   "falta": "Incluir, na seção de definição operacional, requisitos claros de que cada indicador ou conjunto de indicadores deve ser capaz de sinalizar o evento com antecedência de 24 a 48 meses, com regra de \"gatilho\" (trigger) e janela de observação explícita."
+  },
+  {
+   "area": "A9",
+   "problema": "A estratégia de busca é descrita de forma genérica (\"busca real na web e em bases acadêmicas\") sem strings de busca, filtros de período, critérios de inclusão por horizonte de lead ou operadores booleanos. Isso inviabiliza a coleta reprodutiva e verificável, correndo o risco de listas de memória ou resultados incompletos.",
+   "falta": "Fornecer exemplos de strings de busca (por exemplo, combinações de \"leading indicators\", \"recession prediction\", \"24 months\", \"emerging markets\", \"Brazil comparatives\") e filtros obrigatórios (período 1980–2024, horizonte de 24–48 meses, tipos de evento definidos)."
+  },
+  {
+   "area": "A8",
+   "problema": "Não há exigência explícita de validação econométrica ou teste de out-of-sample para os indicadores. O prompt pede \"localizar e extrair estudos\", mas não define quais métricas de validade (ROC, out-of-sample accuracy, falsification periods) devem ser reportadas, comprometendo a coerência com o objetivo de indicadores confiáveis.",
+   "falta": "Especificar que cada estudo extraído deve reportar, no mínimo, validação in-sample e um teste de out-of-sample ou falsification window, além de métricas de acerto/erro para o horizonte de 24–48 meses."
+  },
+  {
+   "area": "A5",
+   "problema": "A categoria de \"crise cambial\" e \"commodities\" não estabelece relação quantitativa clara com o horizonte de 24 a 48 meses. Os limiares (ex.: 2 ou 3 desvios-padrão) são definidos, mas não há como a IA saber se esses sinais são esperados para anteceder o evento nesse prazo específico ou se são apenas correlatos simultâneos.",
+   "falta": "Definir, para cada tipo de crise (cambial, de commodities, etc.), o atraso médio esperado entre o sinal de alerta e o evento, ou exigir que os estudos incluídos demonstrem esse atraso no horizonte 24–48 meses."
+  },
+  {
+   "area": "A10",
+   "problema": "Não há critérios de integridade ou clareza de execução para as fontes. O prompt menciona \"integridade das fontes\" na área A10, mas não traz regras sobre como avaliar a credibilidade, atualização ou consistência dos bancos de dados e artigos coletados, o que pode introduzir viés ou dados desatualizados.",
+   "falta": "Incluir checklist de integridade de fontes: verificação de datação, atualização dos dados, fonte primária vs. secundária, consistência metodológica entre estudos e exclusão"
+  }
+ ],
+ "erro": null,
+ "resposta": "DEFEITO | A1 | Falta explicitamente ligar as definições operacionais de evento ao horizonte de 24 a 48 meses de antecedência. O texto define o que constitui recessão/crise, mas não especifica como os indicadores devem ser medidos ou selecionados para cumprir esse prazo de lead time, tornando a tarefa ambígua para a IA. | Incluir, na seção de definição operacional, requisitos claros de que cada indicador ou conjunto de indicadores deve ser capaz de sinalizar o evento com antecedência de 24 a 48 meses, com regra de \"gatilho\" (trigger) e janela de observação explícita. |\nDEFEITO | A9 | A estratégia de busca é descrita de forma genérica (\"busca real na web e em bases acadêmicas\") sem strings de busca, filtros de período, critérios de inclusão por horizonte de lead ou operadores booleanos. Isso inviabiliza a coleta reprodutiva e verificável, correndo o risco de listas de memória ou resultados incompletos. | Fornecer exemplos de strings de busca (por exemplo, combinações de \"leading indicators\", \"recession prediction\", \"24 months\", \"emerging markets\", \"Brazil comparatives\") e filtros obrigatórios (período 1980–2024, horizonte de 24–48 meses, tipos de evento definidos). |\nDEFEITO | A8 | Não há exigência explícita de validação econométrica ou teste de out-of-sample para os indicadores. O prompt pede \"localizar e extrair estudos\", mas não define quais métricas de validade (ROC, out-of-sample accuracy, falsification periods) devem ser reportadas, comprometendo a coerência com o objetivo de indicadores confiáveis. | Especificar que cada estudo extraído deve reportar, no mínimo, validação in-sample e um teste de out-of-sample ou falsification window, além de métricas de acerto/erro para o horizonte de 24–48 meses. |\nDEFEITO | A5 | A categoria de \"crise cambial\" e \"commodities\" não estabelece relação quantitativa clara com o horizonte de 24 a 48 meses. Os limiares (ex.: 2 ou 3 desvios-padrão) são definidos, mas não há como a IA saber se esses sinais são esperados para anteceder o evento nesse prazo específico ou se são apenas correlatos simultâneos. | Definir, para cada tipo de crise (cambial, de commodities, etc.), o atraso médio esperado entre o sinal de alerta e o evento, ou exigir que os estudos incluídos demonstrem esse atraso no horizonte 24–48 meses. |\nDEFEITO | A10 | Não há critérios de integridade ou clareza de execução para as fontes. O prompt menciona \"integridade das fontes\" na área A10, mas não traz regras sobre como avaliar a credibilidade, atualização ou consistência dos bancos de dados e artigos coletados, o que pode introduzir viés ou dados desatualizados. | Incluir checklist de integridade de fontes: verificação de datação, atualização dos dados, fonte primária vs. secundária, consistência metodológica entre estudos e exclusão",
+ "quando": "28/12 03:55"
+}

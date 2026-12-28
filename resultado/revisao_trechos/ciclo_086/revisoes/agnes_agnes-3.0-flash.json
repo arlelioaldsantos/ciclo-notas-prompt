@@ -1,0 +1,37 @@
+{
+ "label": "agnes:agnes-3.0-flash",
+ "tipo": "longo",
+ "trecho": 2,
+ "n_trechos": 5,
+ "ok": true,
+ "defeitos": [
+  {
+   "area": "A1",
+   "problema": "O trecho define os blocos de indicadores e protocolos, mas não delimita explicitamente quais são os eventos-alvo (crises soberanas, colapsos bancários, recessões) nem os países ou períodos de estudo, impossibilitando a validação do horizonte de 24-48 meses.",
+   "falta": "Falta uma seção de escopo que liste os eventos específicos (ex.: crises soberanas emergentes 1990-2020) e os países comparáveis, além da definição precisa da data da \"crise\" usada para calcular a defasagem."
+  },
+  {
+   "area": "A8",
+   "problema": "Embora exija registro de \"sinal esperado\", o trecho não especifica critérios estatísticos mínimos (limiar de significância, métricas de desempenho como precisão/recall) para classificar a validade dos indicadores.",
+   "falta": "Falta a exigência de registrar os testes de validação temporal (out-of-sample) e as métricas de qualidade preditiva dos sinais, não apenas a direção do sinal."
+  },
+  {
+   "area": "A9",
+   "problema": "O trecho foca no detalhamento das métricas (B1-B11), mas não define a estratégia de busca em bases de dados específicas nem a forma de garantir a cobertura de \"200+\" estudos mencionada no objetivo global.",
+   "falta": "Falta uma seção de metodologia de pesquisa com listas de palavras-chave, bases de dados (NBER, CEPR, RePEc) e critérios de inclusão/exclusão para atingir a meta quantitativa."
+  },
+  {
+   "area": "A10",
+   "problema": "O protocolo exige registro de fontes para B10 e \"fonte pública\" genérica para outros blocos, mas não exige metadados completos (DOI, ano, título) para os estudos que geram os indicadores, dificultando a rastreabilidade.",
+   "falta": "Falta a exigência de um padrão de citação completo (Autor, Ano, Título, Fonte) para cada artigo estudado, além de um checklist de integridade para evitar duplicatas ou fontes de baixa qualidade."
+  },
+  {
+   "area": "A3",
+   "problema": "O bloco B4 menciona \"shadow banking\" e interconexão, mas não detalha como capturar indicadores de crédito de 24-48 meses em economias com dados limitados, além de ignorar a especificidade do crédito habitacional.",
+   "falta": "Falta a inclusão de indicadores específicos de crédito residencial e a definição de proxies para mercados de crédito não tradicionais quando dados diretos não existem na economia-alvo."
+  }
+ ],
+ "erro": null,
+ "resposta": "DEFEITO | A1 | O trecho define os blocos de indicadores e protocolos, mas não delimita explicitamente quais são os eventos-alvo (crises soberanas, colapsos bancários, recessões) nem os países ou períodos de estudo, impossibilitando a validação do horizonte de 24-48 meses. | Falta uma seção de escopo que liste os eventos específicos (ex.: crises soberanas emergentes 1990-2020) e os países comparáveis, além da definição precisa da data da \"crise\" usada para calcular a defasagem.\nDEFEITO | A8 | Embora exija registro de \"sinal esperado\", o trecho não especifica critérios estatísticos mínimos (limiar de significância, métricas de desempenho como precisão/recall) para classificar a validade dos indicadores. | Falta a exigência de registrar os testes de validação temporal (out-of-sample) e as métricas de qualidade preditiva dos sinais, não apenas a direção do sinal.\nDEFEITO | A9 | O trecho foca no detalhamento das métricas (B1-B11), mas não define a estratégia de busca em bases de dados específicas nem a forma de garantir a cobertura de \"200+\" estudos mencionada no objetivo global. | Falta uma seção de metodologia de pesquisa com listas de palavras-chave, bases de dados (NBER, CEPR, RePEc) e critérios de inclusão/exclusão para atingir a meta quantitativa.\nDEFEITO | A10 | O protocolo exige registro de fontes para B10 e \"fonte pública\" genérica para outros blocos, mas não exige metadados completos (DOI, ano, título) para os estudos que geram os indicadores, dificultando a rastreabilidade. | Falta a exigência de um padrão de citação completo (Autor, Ano, Título, Fonte) para cada artigo estudado, além de um checklist de integridade para evitar duplicatas ou fontes de baixa qualidade.\nDEFEITO | A3 | O bloco B4 menciona \"shadow banking\" e interconexão, mas não detalha como capturar indicadores de crédito de 24-48 meses em economias com dados limitados, além de ignorar a especificidade do crédito habitacional. | Falta a inclusão de indicadores específicos de crédito residencial e a definição de proxies para mercados de crédito não tradicionais quando dados diretos não existem na economia-alvo.",
+ "quando": "28/12 03:54"
+}

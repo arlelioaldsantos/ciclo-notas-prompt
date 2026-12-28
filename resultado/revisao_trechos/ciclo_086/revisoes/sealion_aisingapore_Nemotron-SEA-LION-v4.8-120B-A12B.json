@@ -1,0 +1,37 @@
+{
+ "label": "sealion:aisingapore/Nemotron-SEA-LION-v4.8-120B-A12B",
+ "tipo": "longo",
+ "trecho": 4,
+ "n_trechos": 5,
+ "ok": true,
+ "defeitos": [
+  {
+   "area": "A1",
+   "problema": "O trecho não define operacionalmente o \"evento\" (recessão/colapso) nem o horizonte 24-48 meses como critério de inclusão/exclusão, apenas lista termos genéricos",
+   "falta": "Incluir definição explícita de recessão (ex: 2 trimestres de queda do PIB, datação do IBRE/FGV, NBER-like) e exigir que o estudo teste/relate horizonte específico de 24-48 meses, não apenas \"leading indicators\" genéricos"
+  },
+  {
+   "area": "A9",
+   "problema": "A estratégia de busca lista termos soltos sem combinar blocos temáticos (B0-B11) com horizontes e países de forma estruturada, gerando strings vagas e duplicidade",
+   "falta": "Criar matriz de busca por bloco (B1-B11) x horizonte (24m, 36m, 48m) x país (Brasil, emergentes comparáveis) com strings booleanas pré-definidas por combinação, não lista única de termos"
+  },
+  {
+   "area": "A8",
+   "problema": "O protocolo exige validação fora da amostra e dados em tempo real, mas não especifica métricas mínimas de performance (AUC, AUROC, hit rate, false alarm rate) para classificar \"grau de evidência A\"",
+   "falta": "Definir limiares quantitativos mínimos para grau A (ex: AUROC > 0.75, hit rate > 60%, false alarm rate < 30% em out-of-sample) e exigir relatório explícito dessas métricas na extração"
+  },
+  {
+   "area": "A10",
+   "problema": "A dedup por DOI/título+autor+ano ignora versões de working paper vs publicado com mudanças metodológicas significativas (ex: inclusão de horizonte 24-48m apenas na versão final)",
+   "falta": "Exigir comparação de metodologia/horizonte entre versões e registrar se a versão publicada altera o teste de 24-48m; manter a versão com teste de horizonte longo mesmo que não seja a publicada"
+  },
+  {
+   "area": "A2",
+   "problema": "A lista de termos omite indicadores de ciclo financeiro (financial cycle) e crédito agregado não bancário (shadow banking, mercado de capitais) relevantes para emergentes",
+   "falta": "Acrescentar termos como \"financial cycle\", \"non-bank credit\", \"shadow banking\", \"debt service ratio aggregate\", \"household debt-to-income\", \"corporate leverage\" nas strings em 3 línguas"
+  }
+ ],
+ "erro": null,
+ "resposta": "DEFEITO | A1 | O trecho não define operacionalmente o \"evento\" (recessão/colapso) nem o horizonte 24-48 meses como critério de inclusão/exclusão, apenas lista termos genéricos | Incluir definição explícita de recessão (ex: 2 trimestres de queda do PIB, datação do IBRE/FGV, NBER-like) e exigir que o estudo teste/relate horizonte específico de 24-48 meses, não apenas \"leading indicators\" genéricos\nDEFEITO | A9 | A estratégia de busca lista termos soltos sem combinar blocos temáticos (B0-B11) com horizontes e países de forma estruturada, gerando strings vagas e duplicidade | Criar matriz de busca por bloco (B1-B11) x horizonte (24m, 36m, 48m) x país (Brasil, emergentes comparáveis) com strings booleanas pré-definidas por combinação, não lista única de termos\nDEFEITO | A8 | O protocolo exige validação fora da amostra e dados em tempo real, mas não especifica métricas mínimas de performance (AUC, AUROC, hit rate, false alarm rate) para classificar \"grau de evidência A\" | Definir limiares quantitativos mínimos para grau A (ex: AUROC > 0.75, hit rate > 60%, false alarm rate < 30% em out-of-sample) e exigir relatório explícito dessas métricas na extração\nDEFEITO | A10 | A dedup por DOI/título+autor+ano ignora versões de working paper vs publicado com mudanças metodológicas significativas (ex: inclusão de horizonte 24-48m apenas na versão final) | Exigir comparação de metodologia/horizonte entre versões e registrar se a versão publicada altera o teste de 24-48m; manter a versão com teste de horizonte longo mesmo que não seja a publicada\nDEFEITO | A2 | A lista de termos omite indicadores de ciclo financeiro (financial cycle) e crédito agregado não bancário (shadow banking, mercado de capitais) relevantes para emergentes | Acrescentar termos como \"financial cycle\", \"non-bank credit\", \"shadow banking\", \"debt service ratio aggregate\", \"household debt-to-income\", \"corporate leverage\" nas strings em 3 línguas",
+ "quando": "28/12 03:56"
+}

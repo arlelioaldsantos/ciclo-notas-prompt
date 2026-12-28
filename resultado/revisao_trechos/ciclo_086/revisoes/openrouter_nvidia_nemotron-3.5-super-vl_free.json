@@ -1,0 +1,37 @@
+{
+ "label": "openrouter:nvidia/nemotron-3.5-super-vl:free",
+ "tipo": "longo",
+ "trecho": 1,
+ "n_trechos": 5,
+ "ok": true,
+ "defeitos": [
+  {
+   "area": "A10",
+   "problema": "O ponto de partida usa dados específicos de um artigo de opinião (Selic, dívida bruta, data futura) como hipótese sem indicar fontes verificáveis nem critérios para excluir fontes não acadêmicas",
+   "falta": "Deveria especificar bases acadêmicas, termos de busca, período, idiomas e critérios de inclusão/exclusão de fontes, separando evidência empírica de opinião"
+  },
+  {
+   "area": "A1",
+   "problema": "Define limiares de grande recessão e colapso (3%-4%, 7%-10%) sem vinculá-los ao horizonte de 24 a 48 meses de antecedência nem justificar a escolha dos cortes",
+   "falta": "Deveria exigir que os estudos testem explicitamente a capacidade preditiva dos indicadores em janelas de 24, 36 e 48 meses antes do evento"
+  },
+  {
+   "area": "A9",
+   "problema": "Não lista bases de dados, strings de busca, idiomas, período de publicação ou critérios de cobertura sistemática (ex.: 200+ estudos)",
+   "falta": "Deveria incluir protocolo de busca com bases (ex.: SciELO, Google Scholar, RePEc), termos em português/inglês/espanhol e fluxo de triagem"
+  },
+  {
+   "area": "A8",
+   "problema": "Exige contraste crise/não-crise e falsos alarmes, mas não define como extrair, codificar ou tratar estudos que não apresentam essa comparação",
+   "falta": "Deveria criar campos obrigatórios de extração (ex.: variáveis testadas, janela de antecipação, estatísticas de acerto/erro, fora de amostra) e regra para estudos sem contraste"
+  },
+  {
+   "area": "A2",
+   "problema": "Lista países e episódios candidatos sem critérios operacionais de similaridade estrutural com o Brasil nem procedimento para selecionar episódios dentro de cada país",
+   "falta": "Deveria definir variáveis de comparabilidade (abertura comercial, regime cambial, dívida em moeda local, dependência de commodities) e regra de seleção de episódios"
+  }
+ ],
+ "erro": null,
+ "resposta": "O usuário quer que eu revise um trecho de prompt de pesquisa destinado a IAs com busca real, que coletam estudos sobre indicadores antecedentes de grande recessão ou colapso com 24 a 48 meses de antecedência em economia parecida com a brasileira.\n\nDevo apontar defeitos concretos deste trecho e o que falta nele para orientar bem a coleta (clareza, verificabilidade, cobertura, coerência com o objetivo).\n\nRestrições:\n- Até 5 defeitos\n- Uma linha por defeito\n- Exatamente neste formato: DEFEITO | area | problema concreto | o que falta ou deveria ser acrescentado\n- Áreas: A1 a A10 (listadas)\n- Não de nota\n- Não invente estudos, autores, DOIs ou números\n- Responder apenas com as linhas no formato\n\nVou analisar o trecho fornecido (TRECHO 1 de 5) e identificar até 5 defeitos concretos.\n\nAnálise do trecho:\n\n1. O trecho menciona um artigo de opinião do Poder360 datado de 23/12/2026 (futuro, se a data atual é anterior, mas isso é um detalhe). O problema é que ele usa uma hipótese de um artigo de opinião como ponto de partida, o que pode viésar a busca. Mas o treço diz para tratar como hipótese testável. O defeito concreto pode ser: não especifica fontes acadêmicas confiáveis para validar a hipótese, nem critérios de exclusão de fontes de opinião. Área A10 (integridade das fontes e clareza de execução) ou A9 (estratégia de busca e cobertura).\n\n2. O trecho define eventos com limiares arbitrários (3% a 4%, 7% a 10%, 2 ou 3 desvios-padrão) mas não especifica como esses limiares devem ser testados ou justificados na literatura. Falta coerência com o objetivo de 24-48 meses: não vincula os limiares ao horizonte de antecipação. Área A1 (definição do evento e horizontes 24-48 meses) ou A8 (econometria e validação).\n\n3. O trecho pede busca real na web e bases acadêmicas, mas não especifica bases de dados, termos de busca, idiomas, período de publicação, ou critérios de inclusão/exclusão de estudos. Não há estratégia de busca sistemática (PRISMA, etc.). Área A9 (estratégia de busca e cobertura 200+). O \"200+\" na área sugere que deveria haver cobertura de 200+ estudos ou fontes.\n\n4. O trecho menciona \"economia parecida com a brasileira\" e lista países comparáveis, mas não define critérios operacionais de similaridade econômica (estrutura produtiva, abertura comercial, regime cambial, etc.) nem como selecionar episódios dentro desses países. Também não especifica o horizonte de 24-48 meses na seleção de estudos (estudos que modelam antecedência nesse horizonte específico). Área A2 (macro e ciclos) ou A1.\n\n5. O trecho exige contraste crise/não-crise e falsos alarmes, mas não especifica como extrair ou codificar essa informação dos estudos, nem o que fazer quando o estudo não traz essa comparação (além de registrar \"não mensurável\"). Falta protocolo de extração de dados e campos obrigatórios. Área A8 (econometria e validação) ou A10.\n\n6. O trecho mistura definições de eventos com hierarquia pré-definida, mas não explica como lidar com estudos que usam definições diferentes ou como harmonizá-las para meta-análise. Falta protocolo de harmonização de definições. Área A8.\n\n7. O trecho cita dados específicos (Selic 13,75%, dívida bruta 83,7% do PIB, outubro de 2026) que parecem inventados ou futuros, e o usuário disse não inventar números. Mas eu não devo inventar, apenas apontar defeito. O defeito é que o prompt usa dados específicos não verificáveis no trecho como ponto de partida, comprometendo a verificabilidade. Área A10.\n\nVou selecionar até 5 defeitos, um por linha, no formato exato.\n\nVamos estruturar:\n\nDEFEITO | A10 | O ponto de partida usa dados específicos de um artigo de opinião (Selic, dívida bruta, data futura) como hipótese sem indicar fontes verificáveis nem critérios para excluir fontes não acadêmicas | Deveria especificar bases acadêmicas, termos de busca, período, idiomas e critérios de inclusão/exclusão de fontes, separando evidência empírica de opinião\n\nDEFEITO | A1 | Define limiares de grande recessão e colapso (3%-4%, 7%-10%) sem vincul",
+ "quando": "28/12 03:57"
+}
