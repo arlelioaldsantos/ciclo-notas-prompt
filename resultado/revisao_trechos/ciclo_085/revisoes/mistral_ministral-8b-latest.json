@@ -1,0 +1,37 @@
+{
+ "label": "mistral:ministral-8b-latest",
+ "tipo": "longo",
+ "trecho": 4,
+ "n_trechos": 5,
+ "ok": true,
+ "defeitos": [
+  {
+   "area": "A9",
+   "problema": "**Falta especificação clara de como serão combinados os blocos (evento/horizonte/país) com as línguas**",
+   "falta": "**Deve detalhar a lógica de combinação (ex.: \"OR\" entre línguas para cada bloco, ou priorização de idiomas por relevância regional) e se haverá sobreposição ou exclusão mútua entre termos traduzidos."
+  },
+  {
+   "area": "A9",
+   "problema": "**Ausência de estratégia para evitar redundância entre termos em diferentes línguas**",
+   "falta": "**Acrescentar critério de exclusão de termos duplicados (ex.: \"leading indicators\" em inglês vs. \"indicadores adelantados\" em espanhol) ou priorizar versões mais específicas por idioma."
+  },
+  {
+   "area": "A9",
+   "problema": "**Falta de cobertura explícita para estudos que avaliam *falta* de crise (controle)**",
+   "falta": "**Incluir termos como \"non-crisis periods\", \"stable growth\", \"no recession episodes\" em todas as línguas para garantir comparações robustas."
+  },
+  {
+   "area": "A8",
+   "problema": "**Critério de \"validacao_fora_amostra\" não operacionalizado na busca**",
+   "falta": "**Acrescentar filtros para strings que explicitamente mencionem \"out-of-sample\", \"real-time forecasting\", \"ex-ante validation\" ou \"emerging markets\" nos títulos/resumos."
+  },
+  {
+   "area": "A10",
+   "problema": "**Falta de garantia de integridade das fontes para literatura cinzenta**",
+   "falta": "**Especificar que documentos de trabalho do FMI/BIS devem ser buscados em repositórios oficiais (ex.: FMI eLibrary, BIS Working Papers) e não apenas por título, além de validar URLs/DOIs em tempo real."
+  }
+ ],
+ "erro": null,
+ "resposta": "DEFEITO | **A9** | **Falta especificação clara de como serão combinados os blocos (evento/horizonte/país) com as línguas** | **Deve detalhar a lógica de combinação (ex.: \"OR\" entre línguas para cada bloco, ou priorização de idiomas por relevância regional) e se haverá sobreposição ou exclusão mútua entre termos traduzidos.**\n\nDEFEITO | **A9** | **Ausência de estratégia para evitar redundância entre termos em diferentes línguas** | **Acrescentar critério de exclusão de termos duplicados (ex.: \"leading indicators\" em inglês vs. \"indicadores adelantados\" em espanhol) ou priorizar versões mais específicas por idioma.**\n\nDEFEITO | **A9** | **Falta de cobertura explícita para estudos que avaliam *falta* de crise (controle)** | **Incluir termos como \"non-crisis periods\", \"stable growth\", \"no recession episodes\" em todas as línguas para garantir comparações robustas.**\n\nDEFEITO | **A8** | **Critério de \"validacao_fora_amostra\" não operacionalizado na busca** | **Acrescentar filtros para strings que explicitamente mencionem \"out-of-sample\", \"real-time forecasting\", \"ex-ante validation\" ou \"emerging markets\" nos títulos/resumos.**\n\nDEFEITO | **A10** | **Falta de garantia de integridade das fontes para literatura cinzenta** | **Especificar que documentos de trabalho do FMI/BIS devem ser buscados em repositórios oficiais (ex.: FMI eLibrary, BIS Working Papers) e não apenas por título, além de validar URLs/DOIs em tempo real.**",
+ "quando": "28/12 03:16"
+}

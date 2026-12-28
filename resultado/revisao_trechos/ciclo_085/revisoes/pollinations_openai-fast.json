@@ -1,0 +1,37 @@
+{
+ "label": "pollinations:openai-fast",
+ "tipo": "longo",
+ "trecho": 4,
+ "n_trechos": 5,
+ "ok": true,
+ "defeitos": [
+  {
+   "area": "A1",
+   "problema": "O trecho define \"24 a 48 meses\" apenas como um horizonte genérico de busca, sem especificar se o estudo deve validar previsões *dentro* desse período ou apenas coletar indicadores que antecedem o evento. Falta delimitar se o horizonte é de *antecedência* (indicadores levam ao evento) ou de *duração* do ciclo pós-evento.",
+   "falta": "Definir claramente se o horizonte de 24-48 meses refere-se ao tempo de antecedência dos indicadores ao início da recessão/colapso, ou se é o período de observação pós-datado. Exigir validação *out-of-sample* nesse intervalo específico."
+  },
+  {
+   "area": "A2",
+   "problema": "A inclusão de \"ciclos econômicos\" e \"datação de ciclos\" é vaga. Não há distinção entre a datação de picos/troughs (Bry-Bosch) e a previsão de recessão *antecipada*. A busca por \"Latin America\" como bloco único mascara a heterogeneidade entre Brasil, México, Argentina, etc., com ciclos e choques distintos.",
+   "falta": "Especificar se o foco é datação de ciclos (identificar quando ocorreu) ou previsão antecipada (alertar antes). Separar os critérios de amostra por país ou região (ex: \"Brasil\" vs \"Mercados Emergentes\" vs \"LatAm heterogênea\")."
+  },
+  {
+   "area": "A3",
+   "problema": "A menção a \"curva de juros\" e \"juros\" está desconectada da realidade da taxa de juros real vs nominal no Brasil, além de não considerar o ciclo de crédito específico de economias com alta informalidade. Não há menção à taxa de juros real ex-post ou ao spread de crédito, essenciais para indicar recessão em ambientes de alta taxa de juros.",
+   "falta": "Incluir parâmetros sobre taxa de juros real, spread de crédito e condições de financiamento. Distinguir entre política monetária restritiva (aquece) e expansiva (estimula), e exigir menção ao ciclo de crédito (boom/bust) como indicador antecedente."
+  },
+  {
+   "area": "A4",
+   "problema": "\"Crise fiscal\" e \"regra fiscal\" são tratados como blocos isolados, mas no Brasil a dívida pública e o déficit primário têm interação direta com expectativas de mercado e câmbio. O trecho não especifica se estuda o impacto do ajuste fiscal *antes* da recessão ou apenas a relação pós-evento.",
+   "falta": "Definir se o foco é a trajetória da dívida/deficit como indicador antecedente (ex: deterioração de 2 anos antes) ou a resposta fiscal à crise. Incluir parâmetros de sustentabilidade da dívida e espaço de manobra política."
+  },
+  {
+   "area": "A5",
+   "problema": "\"Termos de troca\" e \"vulnerabilidade externa\" são listados, mas não há parâmetros para distinguir choques de oferta (commodities) de choques de demanda ou de política. Faltam variáveis como reservas internacionais em meses de importação, posição líquida externa e taxa de variação do câmbio real como gatilhos de parada súbita no Brasil.",
+   "falta": "Especificar indicadores de vulnerabilidade externa (reservas/IMP, posição líquida externa) e parâmetros de choque de commodities. Distinguir entre recessão causada por choque externo vs. interna, e exigir análise de taxa de variação cambial real."
+  }
+ ],
+ "erro": null,
+ "resposta": "DEFEITO | A1 | O trecho define \"24 a 48 meses\" apenas como um horizonte genérico de busca, sem especificar se o estudo deve validar previsões *dentro* desse período ou apenas coletar indicadores que antecedem o evento. Falta delimitar se o horizonte é de *antecedência* (indicadores levam ao evento) ou de *duração* do ciclo pós-evento. | Definir claramente se o horizonte de 24-48 meses refere-se ao tempo de antecedência dos indicadores ao início da recessão/colapso, ou se é o período de observação pós-datado. Exigir validação *out-of-sample* nesse intervalo específico. |\nDEFEITO | A2 | A inclusão de \"ciclos econômicos\" e \"datação de ciclos\" é vaga. Não há distinção entre a datação de picos/troughs (Bry-Bosch) e a previsão de recessão *antecipada*. A busca por \"Latin America\" como bloco único mascara a heterogeneidade entre Brasil, México, Argentina, etc., com ciclos e choques distintos. | Especificar se o foco é datação de ciclos (identificar quando ocorreu) ou previsão antecipada (alertar antes). Separar os critérios de amostra por país ou região (ex: \"Brasil\" vs \"Mercados Emergentes\" vs \"LatAm heterogênea\"). |\nDEFEITO | A3 | A menção a \"curva de juros\" e \"juros\" está desconectada da realidade da taxa de juros real vs nominal no Brasil, além de não considerar o ciclo de crédito específico de economias com alta informalidade. Não há menção à taxa de juros real ex-post ou ao spread de crédito, essenciais para indicar recessão em ambientes de alta taxa de juros. | Incluir parâmetros sobre taxa de juros real, spread de crédito e condições de financiamento. Distinguir entre política monetária restritiva (aquece) e expansiva (estimula), e exigir menção ao ciclo de crédito (boom/bust) como indicador antecedente. |\nDEFEITO | A4 | \"Crise fiscal\" e \"regra fiscal\" são tratados como blocos isolados, mas no Brasil a dívida pública e o déficit primário têm interação direta com expectativas de mercado e câmbio. O trecho não especifica se estuda o impacto do ajuste fiscal *antes* da recessão ou apenas a relação pós-evento. | Definir se o foco é a trajetória da dívida/deficit como indicador antecedente (ex: deterioração de 2 anos antes) ou a resposta fiscal à crise. Incluir parâmetros de sustentabilidade da dívida e espaço de manobra política. |\nDEFEITO | A5 | \"Termos de troca\" e \"vulnerabilidade externa\" são listados, mas não há parâmetros para distinguir choques de oferta (commodities) de choques de demanda ou de política. Faltam variáveis como reservas internacionais em meses de importação, posição líquida externa e taxa de variação do câmbio real como gatilhos de parada súbita no Brasil. | Especificar indicadores de vulnerabilidade externa (reservas/IMP, posição líquida externa) e parâmetros de choque de commodities. Distinguir entre recessão causada por choque externo vs. interna, e exigir análise de taxa de variação cambial real.",
+ "quando": "28/12 03:16"
+}

@@ -1,0 +1,37 @@
+{
+ "label": "mistral:ministral-14b-latest",
+ "tipo": "longo",
+ "trecho": 2,
+ "n_trechos": 5,
+ "ok": true,
+ "defeitos": [
+  {
+   "area": "A1",
+   "problema": "Falta **definição explícita de \"grande recessão/colapso\"** (ex.: queda do PIB ≥X%, aumento do desemprego ≥Y%, crise financeira sistêmica) para padronizar critérios de identificação dos estudos.",
+   "falta": "Acrescentar critérios quantitativos ou qualitativos (ex.: \"crise com queda do PIB ≥2% por dois trimestres consecutivos + colapso bancário ou default soberano\")."
+  },
+  {
+   "area": "A9",
+   "problema": "**Ausência de critérios para seleção de estudos** (ex.: priorizar papers com amostra ≥20 países emergentes, período ≥1980, ou metodologias robustas como VARs estruturais).",
+   "falta": "Definir filtros mínimos de cobertura geográfica, período e rigor metodológico (ex.: \"excluir estudos com <10 observações para Brasil ou países similares\")."
+  },
+  {
+   "area": "A8",
+   "problema": "**Falta de exigência de validação econométrica** (ex.: testes de estabilidade, falsificação, ou comparação com outros sistemas de alerta).",
+   "falta": "Obrigar registro de: (i) método de validação (ex.: *out-of-sample*, *horse race* com outros indicadores); (ii) métricas de acurácia (ex.: *hit rate*, *false alarm rate*); (iii) período de teste."
+  },
+  {
+   "area": "A10",
+   "problema": "**Risco de duplicação ou sobreposição de indicadores** entre blocos (ex.: \"dívida externa\" em B1 e B4; \"juros\" em B2 e B3).",
+   "falta": "Padronizar **uma fonte primária por indicador** (ex.: \"se dívida externa aparecer em B1, B4 deve citar o mesmo estudo/fonte\") e exigir justificativa para inclusão redundante."
+  },
+  {
+   "area": "A7",
+   "problema": "**B10 (Política/Instituições) não vincula indicadores a mecanismos de transmissão específicos** (ex.: como a polarização afeta o câmbio em 24–48m via confiança ou fuga de capital).",
+   "falta": "Para cada indicador político, obrigar descrição do **canal de transmissão macro** (ex.: \"polarização → incerteza → redução de IDE → desalinhamento cambial\") com evidência empírica citada."
+  }
+ ],
+ "erro": null,
+ "resposta": "DEFEITO | **A1** | Falta **definição explícita de \"grande recessão/colapso\"** (ex.: queda do PIB ≥X%, aumento do desemprego ≥Y%, crise financeira sistêmica) para padronizar critérios de identificação dos estudos. | Acrescentar critérios quantitativos ou qualitativos (ex.: \"crise com queda do PIB ≥2% por dois trimestres consecutivos + colapso bancário ou default soberano\").\n\n---\nDEFEITO | **A9** | **Ausência de critérios para seleção de estudos** (ex.: priorizar papers com amostra ≥20 países emergentes, período ≥1980, ou metodologias robustas como VARs estruturais). | Definir filtros mínimos de cobertura geográfica, período e rigor metodológico (ex.: \"excluir estudos com <10 observações para Brasil ou países similares\").\n\n---\nDEFEITO | **A8** | **Falta de exigência de validação econométrica** (ex.: testes de estabilidade, falsificação, ou comparação com outros sistemas de alerta). | Obrigar registro de: (i) método de validação (ex.: *out-of-sample*, *horse race* com outros indicadores); (ii) métricas de acurácia (ex.: *hit rate*, *false alarm rate*); (iii) período de teste.\n\n---\nDEFEITO | **A10** | **Risco de duplicação ou sobreposição de indicadores** entre blocos (ex.: \"dívida externa\" em B1 e B4; \"juros\" em B2 e B3). | Padronizar **uma fonte primária por indicador** (ex.: \"se dívida externa aparecer em B1, B4 deve citar o mesmo estudo/fonte\") e exigir justificativa para inclusão redundante.\n\n---\nDEFEITO | **A7** | **B10 (Política/Instituições) não vincula indicadores a mecanismos de transmissão específicos** (ex.: como a polarização afeta o câmbio em 24–48m via confiança ou fuga de capital). | Para cada indicador político, obrigar descrição do **canal de transmissão macro** (ex.: \"polarização → incerteza → redução de IDE → desalinhamento cambial\") com evidência empírica citada.",
+ "quando": "28/12 03:16"
+}

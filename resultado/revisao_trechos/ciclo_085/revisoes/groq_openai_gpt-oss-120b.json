@@ -1,0 +1,37 @@
+{
+ "label": "groq:openai/gpt-oss-120b",
+ "tipo": "longo",
+ "trecho": 4,
+ "n_trechos": 5,
+ "ok": true,
+ "defeitos": [
+  {
+   "area": "A1",
+   "problema": "O trecho não define de forma operativa o que constitui “evento” (recessão, crise cambial, etc.) nem especifica critérios claros para o horizonte de 24‑48 meses",
+   "falta": "Inserir definições precisas (ex.: queda do PIB ≥ 1,5 % em dois trimestres consecutivos) e indicar como validar que o horizonte analisado cobre exatamente 24‑48 meses antes do evento"
+  },
+  {
+   "area": "A9",
+   "problema": "As strings de busca apresentam termos genéricos (“24 months” OR “48 months” OR horizon) sem incluir sinônimos, variações numéricas ou intervalos (ex.: “two years”, “2‑yr”, “< 2 years”) e não especificam filtros de data de publicação alinhados ao horizonte estudado",
+   "falta": "Expandir as strings com sinônimos numéricos, usar operadores de intervalo (e.g., “[24 TO 48] months”) e definir filtros de período que garantam a captura de estudos que analisam o horizonte desejado"
+  },
+  {
+   "area": "A8",
+   "problema": "O protocolo menciona “qualidade” para cumprir cotas, mas não fornece métricas ou checklist de avaliação (risco de viés, robustez metodológica, validação externa) para classificar a evidência",
+   "falta": "Incluir um esquema de avaliação (ex.: escala de 0‑5 para método, dados, validação fora‑amostra) que permita julgar a qualidade antes de aceitar um estudo nas cotas"
+  },
+  {
+   "area": "A8",
+   "problema": "A regra de deduplicação considera apenas DOI normalizado ou título + primeiro autor + ano, ignorando casos de preprint vs. versão publicada, traduções ou pequenas variações de título, o que pode gerar duplicatas não detectadas",
+   "falta": "Adotar algoritmo de deduplicação fuzzy (ex.: Levenshtein) e cruzar metadados adicionais (ISSN, número de relatório) para identificar versões diferentes do mesmo estudo"
+  },
+  {
+   "area": "A9",
+   "problema": "A lista de bases omite repositórios regionais relevantes (ex.: LILACS, BVRJ, SciELO Brasil) e fontes de literatura cinzenta locais (relatórios de agências estaduais, universidades brasileiras), comprometendo a cobertura completa do tema",
+   "falta": "Expandir a estratégia de busca incluindo bases regionais e repositórios de literatura cinzenta nacionais, com instruções específicas de acesso e extração de metadados."
+  }
+ ],
+ "erro": null,
+ "resposta": "DEFEITO | A1 | O trecho não define de forma operativa o que constitui “evento” (recessão, crise cambial, etc.) nem especifica critérios claros para o horizonte de 24‑48 meses | Inserir definições precisas (ex.: queda do PIB ≥ 1,5 % em dois trimestres consecutivos) e indicar como validar que o horizonte analisado cobre exatamente 24‑48 meses antes do evento  \n\nDEFEITO | A9 | As strings de busca apresentam termos genéricos (“24 months” OR “48 months” OR horizon) sem incluir sinônimos, variações numéricas ou intervalos (ex.: “two years”, “2‑yr”, “< 2 years”) e não especificam filtros de data de publicação alinhados ao horizonte estudado | Expandir as strings com sinônimos numéricos, usar operadores de intervalo (e.g., “[24 TO 48] months”) e definir filtros de período que garantam a captura de estudos que analisam o horizonte desejado  \n\nDEFEITO | A8 | O protocolo menciona “qualidade” para cumprir cotas, mas não fornece métricas ou checklist de avaliação (risco de viés, robustez metodológica, validação externa) para classificar a evidência | Incluir um esquema de avaliação (ex.: escala de 0‑5 para método, dados, validação fora‑amostra) que permita julgar a qualidade antes de aceitar um estudo nas cotas  \n\nDEFEITO | A8 | A regra de deduplicação considera apenas DOI normalizado ou título + primeiro autor + ano, ignorando casos de preprint vs. versão publicada, traduções ou pequenas variações de título, o que pode gerar duplicatas não detectadas | Adotar algoritmo de deduplicação fuzzy (ex.: Levenshtein) e cruzar metadados adicionais (ISSN, número de relatório) para identificar versões diferentes do mesmo estudo  \n\nDEFEITO | A9 | A lista de bases omite repositórios regionais relevantes (ex.: LILACS, BVRJ, SciELO Brasil) e fontes de literatura cinzenta locais (relatórios de agências estaduais, universidades brasileiras), comprometendo a cobertura completa do tema | Expandir a estratégia de busca incluindo bases regionais e repositórios de literatura cinzenta nacionais, com instruções específicas de acesso e extração de metadados.",
+ "quando": "28/12 03:16"
+}

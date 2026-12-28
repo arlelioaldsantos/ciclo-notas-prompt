@@ -1,0 +1,37 @@
+{
+ "label": "agnes:agnes-3.0-flash",
+ "tipo": "longo",
+ "trecho": 2,
+ "n_trechos": 5,
+ "ok": true,
+ "defeitos": [
+  {
+   "area": "A1",
+   "problema": "O trecho define o mecanismo geral (estoque/desequilíbrio) mas não fornece critérios explícitos para o recorte temporal estrito de 24-48 meses, permitindo que indicadores com defasagens mais curtas ou longas contaminem a seleção.",
+   "falta": "Adicionar um filtro de inclusão/exclusão explícito baseado na defasagem histórica de reação ou no horizonte de previsão validado dos estudos selecionados, garantindo que apenas sinais com antecedência mínima de 24 meses sejam coletados."
+  },
+  {
+   "area": "A9",
+   "problema": "A instrução exige cobertura de 200+ estudos mas não especifica a distribuição mínima por bloco temático (B1 a B11) ou por região geográfica/economia emergente, criando risco de viés de amostragem.",
+   "falta": "Estabelecer quotas ou percentuais mínimos de estudos por bloco (ex.: no mínimo X estudos por categoria B) e por tipo de economia (emerging markets vs. developed) para garantir representatividade."
+  },
+  {
+   "area": "A10",
+   "problema": "O protocolo de dados de B10 exige registro de defasagem de publicação, mas não define como lidar com revisões de séries temporais (vintage data), crucial para validar a viabilidade da previsão em tempo real.",
+   "falta": "Incluir campo obrigatório para distinguir dados em tempo real (vintages) de dados revisados, especificando a data limite da informação disponível no momento da previsão teórica."
+  },
+  {
+   "area": "A8",
+   "problema": "A seção de endogeneidade e interação limita a análise a \"não mensurável\" ou \"não tratada\", sem exigir o registro do método de identificação causal utilizado nos estudos que tratam a relação (ex.: IV, diff-in-diff, DSGE).",
+   "falta": "Acrescentar um campo obrigatório para registrar a estratégia de identificação causal ou método econométrico específico utilizado para validar a relação antecedente-crise, distinguindo correlação de causalidade."
+  },
+  {
+   "area": "A1",
+   "problema": "A definição de \"colapso\" ou \"grande recessão\" não é operacionalizada com métricas quantitativas (ex.: queda de PIB > 2% ou -3%) para uniformizar a classificação dos eventos-alvo.",
+   "falta": "Definir explicitamente a regra de classificação de evento macroeconômico grave (ex.: recessão técnica, colapso financeiro ou estagnação) com limiares numéricos de variação do PIB ou crédito, permitindo a verificação objetiva."
+  }
+ ],
+ "erro": null,
+ "resposta": "DEFEITO | A1 | O trecho define o mecanismo geral (estoque/desequilíbrio) mas não fornece critérios explícitos para o recorte temporal estrito de 24-48 meses, permitindo que indicadores com defasagens mais curtas ou longas contaminem a seleção. | Adicionar um filtro de inclusão/exclusão explícito baseado na defasagem histórica de reação ou no horizonte de previsão validado dos estudos selecionados, garantindo que apenas sinais com antecedência mínima de 24 meses sejam coletados.\nDEFEITO | A9 | A instrução exige cobertura de 200+ estudos mas não especifica a distribuição mínima por bloco temático (B1 a B11) ou por região geográfica/economia emergente, criando risco de viés de amostragem. | Estabelecer quotas ou percentuais mínimos de estudos por bloco (ex.: no mínimo X estudos por categoria B) e por tipo de economia (emerging markets vs. developed) para garantir representatividade.\nDEFEITO | A10 | O protocolo de dados de B10 exige registro de defasagem de publicação, mas não define como lidar com revisões de séries temporais (vintage data), crucial para validar a viabilidade da previsão em tempo real. | Incluir campo obrigatório para distinguir dados em tempo real (vintages) de dados revisados, especificando a data limite da informação disponível no momento da previsão teórica.\nDEFEITO | A8 | A seção de endogeneidade e interação limita a análise a \"não mensurável\" ou \"não tratada\", sem exigir o registro do método de identificação causal utilizado nos estudos que tratam a relação (ex.: IV, diff-in-diff, DSGE). | Acrescentar um campo obrigatório para registrar a estratégia de identificação causal ou método econométrico específico utilizado para validar a relação antecedente-crise, distinguindo correlação de causalidade.\nDEFEITO | A1 | A definição de \"colapso\" ou \"grande recessão\" não é operacionalizada com métricas quantitativas (ex.: queda de PIB > 2% ou -3%) para uniformizar a classificação dos eventos-alvo. | Definir explicitamente a regra de classificação de evento macroeconômico grave (ex.: recessão técnica, colapso financeiro ou estagnação) com limiares numéricos de variação do PIB ou crédito, permitindo a verificação objetiva.",
+ "quando": "28/12 03:16"
+}

@@ -1,0 +1,37 @@
+{
+ "label": "vireonix:auto",
+ "tipo": "longo",
+ "trecho": 2,
+ "n_trechos": 5,
+ "ok": true,
+ "defeitos": [
+  {
+   "area": "A1",
+   "problema": "O horizonte de 24-48 meses aparece como rótulo recorrente mas nunca é operacionalizado como critério de inclusão: não se define se o estudo deve testar predição a 24, 36 ou 48 meses, nem se intervalos de confiança ou janelas deslizantes são exigidos",
+   "falta": "Especificar que cada indicador deve reportar o horizonte exato testado (ou intervalo), o método de definição da data de início da recessão (pico do ciclo, NBER, Fitch, autoridade local) e se o teste é out-of-sample ou apenas amostra completa"
+  },
+  {
+   "area": "A2",
+   "problema": "Faltam blocos de atividade real e ciclo produtivo (PIB setorial, capacidade instalada, estoques, índice de difusão, consumo de energia, indicadores de liderança como pedidos e estoques) que são antecedentes clássicos com defasagem dentro da janela",
+   "falta": "Acrescentar bloco explícito de atividade real e ciclo com indicadores de antecedência comprovada (ex.: curva de yield em nível de setor industrial, estoques/vendas, horas trabalhadas, difusão de PMI) e seus mecanismos de transmissão"
+  },
+  {
+   "area": "A8",
+   "problema": "Não há critério mínimo de validação estatística: o trecho pede \"sinal esperado\" e \"mecanismo\" mas não exige que o estudo reporte taxa de acerto, falsos positivos, área sob curva ROC, teste de robustez ou comparação com benchmark ingênuo (random walk, média histórica)",
+   "falta": "Exigir que cada estudo registre métricas de desempenho preditivo (hit rate, sinal/ruído, probabilidade de falso positivo por horizonte), comparação com benchmark e teste de estabilidade fora da amostra"
+  },
+  {
+   "area": "A9",
+   "problema": "O trecho lista 12 blocos temáticos mas não define estratégia de busca (bases, descritores, critérios de elegibilidade temporal e geográfica), nem meta quantitativa de estudos por bloco, tornando impossível verificar cobertura mínima de 200+ estudos",
+   "falta": "Inserir seção de estratégia de busca com bases (Scopus, Web of Science, NBER, BIS, FMI, BCE), termos de busca em inglês/português, janela temporal de publicação, critério de similaridade econômica com o Brasil (renda per capita, estrutura exportadora, nível de desenvolvimento financeiro) e meta mínima de estudos por bloco"
+  },
+  {
+   "area": "A10",
+   "problema": "O protocolo de B10 exige fonte operacional identificada e fallbacks, mas os demais blocos (B1–B11) não possuem protocolo equivalente de verificação de fonte, série disponível ou critério de exclusão quando o dado não cobre o país-alvo",
+   "falta": "Estender o protocolo de cobertura e disponibilidade (país, série, frequência, defasagem, dado real vs. revisado, fallback) a todos os blocos, não apenas B10, e definir critério explícito de exclusão quando nenhum indicador do bloco tiver fonte operacional para a economia de referência"
+  }
+ ],
+ "erro": null,
+ "resposta": "DEFEITO | A1 | O horizonte de 24-48 meses aparece como rótulo recorrente mas nunca é operacionalizado como critério de inclusão: não se define se o estudo deve testar predição a 24, 36 ou 48 meses, nem se intervalos de confiança ou janelas deslizantes são exigidos | Especificar que cada indicador deve reportar o horizonte exato testado (ou intervalo), o método de definição da data de início da recessão (pico do ciclo, NBER, Fitch, autoridade local) e se o teste é out-of-sample ou apenas amostra completa\nDEFEITO | A2 | Faltam blocos de atividade real e ciclo produtivo (PIB setorial, capacidade instalada, estoques, índice de difusão, consumo de energia, indicadores de liderança como pedidos e estoques) que são antecedentes clássicos com defasagem dentro da janela | Acrescentar bloco explícito de atividade real e ciclo com indicadores de antecedência comprovada (ex.: curva de yield em nível de setor industrial, estoques/vendas, horas trabalhadas, difusão de PMI) e seus mecanismos de transmissão\nDEFEITO | A8 | Não há critério mínimo de validação estatística: o trecho pede \"sinal esperado\" e \"mecanismo\" mas não exige que o estudo reporte taxa de acerto, falsos positivos, área sob curva ROC, teste de robustez ou comparação com benchmark ingênuo (random walk, média histórica) | Exigir que cada estudo registre métricas de desempenho preditivo (hit rate, sinal/ruído, probabilidade de falso positivo por horizonte), comparação com benchmark e teste de estabilidade fora da amostra\nDEFEITO | A9 | O trecho lista 12 blocos temáticos mas não define estratégia de busca (bases, descritores, critérios de elegibilidade temporal e geográfica), nem meta quantitativa de estudos por bloco, tornando impossível verificar cobertura mínima de 200+ estudos | Inserir seção de estratégia de busca com bases (Scopus, Web of Science, NBER, BIS, FMI, BCE), termos de busca em inglês/português, janela temporal de publicação, critério de similaridade econômica com o Brasil (renda per capita, estrutura exportadora, nível de desenvolvimento financeiro) e meta mínima de estudos por bloco\nDEFEITO | A10 | O protocolo de B10 exige fonte operacional identificada e fallbacks, mas os demais blocos (B1–B11) não possuem protocolo equivalente de verificação de fonte, série disponível ou critério de exclusão quando o dado não cobre o país-alvo | Estender o protocolo de cobertura e disponibilidade (país, série, frequência, defasagem, dado real vs. revisado, fallback) a todos os blocos, não apenas B10, e definir critério explícito de exclusão quando nenhum indicador do bloco tiver fonte operacional para a economia de referência",
+ "quando": "28/12 03:16"
+}

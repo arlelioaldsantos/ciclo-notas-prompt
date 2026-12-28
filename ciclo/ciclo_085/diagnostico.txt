@@ -1,0 +1,44 @@
+(diagnostico por sealion:aisingapore/Nemotron-SEA-LION-v4.8-120B-A12B)
+**DIAGNÓSTICO OBJETIVO**
+
+---
+
+### 1. A9 – Estratégia de busca e cobertura 200+ (Média 8.64)
+**Defeitos procedentes:**
+- **[6.0] Meta de 200 estudos irrealista para horizonte 24–48m em economias comparáveis ao Brasil** → incentiva preenchimento com evidências fracas/fora do escopo.
+- **[7.0] Não especifica bases de dados, períodos de cobertura, janelas temporais nem número mínimo de hits por string** → busca não replicável.
+- **[7.5] Não define datas de corte, operacionalização de duplicados em múltiplas bases e gestão de bola de neve por critérios objetivos**.
+- **[7.5] Não define como contar 'estudo único' quando há múltiplas versões/âncoras** (working paper vs. publicado).
+
+**Correções cirúrgicas:**
+- **Seção 7 (Meta, cotas, inclusão, exclusão e deduplicação):** Substituir a meta "pelo menos 200 estudos ÚNICOS" por **"meta orientativa de 150–180 estudos únicos, com prioridade a qualidade e horizonte 24–48m; se um bloco não atingir cota mínima por falta de evidência robusta, registrar lacuna em vez de completar com itens fracos"**.
+- **Seção 6 (Estratégia de busca combinada e diversificada):** Acrescentar após "Bases e fontes": **"Definir datas de corte de publicação (ex.: 1990–2024) e período de cobertura dos dados (ex.: 1970–2023). Para cada string, registrar número mínimo de hits por base (ex.: ≥50 hits no Google Scholar) e critério de parada (ex.: esgotamento de hits relevantes após 3 páginas)."**
+- **Seção 6:** Inserir após "Bola de neve": **"Operacionalizar duplicados: considerar estudo único se DOI normalizado coincidir; sem DOI, título normalizado + primeiro autor + ano. Para versões múltiplas (working paper/publicado), manter a publicada e anotar a outra na coluna 'observacoes'. Gestão de bola de neve: limitar a 2 níveis de profundidade e registrar critério de inclusão (ex.: citações ≥10 ou relevância temática explícita)."**
+
+---
+
+### 2. A2 – Macro e ciclos (Média 8.66)
+**Defeitos procedentes:**
+- **[7.0] Falta protocolo quantitativo para sobreposição de ciclos, nem métricas de sincronização entre países ou choques comuns**.
+- **[7.0] Não exige que o estudo utilize a fase do ciclo (ex.: pico de crédito) como variável preditiva com horizonte 24–48m, apenas como contexto descritivo**.
+- **[7.4] B7 (investimento, produtividade e empresas) tem cota de 10 estudos mas nenhum indicador operacionalizado no texto (sem capex/taxa de investimento, PTF, hiato do produto ou índices líderes compostos)**.
+- **[7.5] Integração de ciclos está presente, mas o mecanismo macro completo que conecta variáveis isoladas a uma recessão 24–48m depois é fragmentado entre os blocos B1–B11, sem um quadro macroeconômico coerente que especifique a cadeia causal de transmissão**.
+
+**Correções cirúrgicas:**
+- **Seção 1 (Integração de ciclos econômicos e financeiros):** Substituir o parágrafo atual por: **"O estudo deve especificar, com métricas operacionais, a sobreposição temporal entre ciclos (crédito 8–15a, negócios 3–5a, commodities, político-orçamentário). Registrar: (i) datação de cada ciclo (hiato crédito/PIB, pico-vale PIB, termos de troca, ano eleitoral); (ii) defasagem entre fases (ex.: desalavancagem coincidindo com vale do ciclo de negócios); (iii) métricas de sincronização cross-country (correlação de hiato crédito/PIB entre pares de emergentes). Se não operacionalizar, registrar 'não mensurável' e especificar lacuna."**
+- **Seção 3 (Blocos de indicadores):** Inserir **B7 (Investimento, produtividade e empresas)** com indicadores operacionais obrigatórios: **"Taxa de investimento (FBCF/PIB), crescimento da PTF (ou proxy: crescimento do PIB per capita ajustado por capital), hiato do produto (filtro unilateral HP/Baxter-King), índice líder composto (CLI/IBC-Br). Sinal esperado: queda sustentada 24–48m antes. Mecanismo: acumulação de capacidade ociosa e desalavancagem forçada."**
+- **Seção 3 (B0 Métodos e sistemas de alerta):** Acrescentar: **"Estudos que testam modelos de transmissão macro (ex.: VAR estrutural, DSGE, DFM) com choques de ciclo de crédito e negócios devem ser priorizados em B0. Registrar se o modelo estima a cadeia causal completa (choque → ciclo de crédito → ciclo de negócios → recessão) com defasagem 24–48m."**
+
+---
+
+### 3. A5 – Externo, cambio e commodities (Média 8.73)
+**Defeitos procedentes:**
+- **[7.0] Ligação explícita entre 'dívida externa de curto prazo sobre reservas' e colapso cambial em 24–48m é genérica; faltam mecanismos de transmissão detalhados para EMBI/CDS**.
+- **[7.5] Falta definição operacional de 'qualidade/liquidez das reservas' e discriminação entre choques de commodities de oferta vs demanda**.
+- **[7.6] Faltam variáveis de original sin e descasamento em moeda estrangeira, composição dos fluxos (FDI versus capital de curto prazo), metodologia explícita de desalinhamento cambial (REER) e volatilidade, não só nível, de preços de commodities**.
+- **[8.0] Falta abordar a interação entre câmbio e termos de troca em economias com exportações de commodities**.
+
+**Correções cirúrgicas:**
+- **Seção 3 (B1 Externo):** Substituir a lista de indicadores por: **"Dívida externa de curto prazo sobre reservas (mês de importação), reservas líquidas (excluindo ouro e posições ilíquidas), qualidade/liquidez das reservas (participação de moedas de reserva, duração média), EMBI/CDS soberano, fluxos de capital por tipo (FDI, portfólio, outros investimentos), conta corrente, termos de troca (índice de preços de exportação/importação), preços de commodities (separar choques de oferta vs demanda via índice de preços de commodities não energéticas e energéticas), REER (desalinhamento e volatilidade 12m), prêmio de risco cambial (spread de juros reais)."**
+- **Seção 3 (B5 Câmbio):** Acrescentar: **"Mecanismo de transmissão 24–48m: desalinhamento cambial acumulado (REER > desvio-padrão histórico) + deterioração da conta corrente + saída de capital de curto prazo → pressão sobre reservas. Registrar se o estudo testa interação REER × termos de troca (ex.: REER apreciado + queda de termos de troca = vulnerabilidade externa agravada)."**
+- **Seção 3 (B8 Commodities e termos de troca):** Inserir: **"Indicadores obrigatórios: índice de preços de commodities (separar energéticas e não energéticas), termos de troca, concentração de exportações (HHI de exportações), choques de oferta (ex.: OPEC, clima) vs demanda (PIB global). Mecanismo: choque de oferta → termos de troca → receita fiscal/câmbio → déficit conta corrente → pressão cambial 24–48m. Registrar se o estudo discrimina choques de oferta vs demanda."**

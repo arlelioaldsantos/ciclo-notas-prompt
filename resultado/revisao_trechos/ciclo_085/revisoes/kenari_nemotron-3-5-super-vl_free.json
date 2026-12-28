@@ -1,0 +1,42 @@
+{
+ "label": "kenari:nemotron-3-5-super-vl:free",
+ "tipo": "longo",
+ "trecho": 3,
+ "n_trechos": 5,
+ "ok": true,
+ "defeitos": [
+  {
+   "area": "A1",
+   "problema": "O trecho não define o evento “grande recessão ou colapso” nem critério para datar seu início, tornando impossível verificar a antecedência de 24 a 48 meses.",
+   "falta": "Incluir definição operacional do evento (ex.: contração do PIB, crise bancária, colapso cambial) e regra de datação do mês/trimestre inicial para cálculo do horizonte."
+  },
+  {
+   "area": "A9",
+   "problema": "Não há estratégia de busca, bases de dados, termos, idiomas, período ou critério de cobertura mínima (200+ estudos), prejudicando a recuperação sistemática de evidências.",
+   "falta": "Acrescentar plano de busca com repositórios, strings de busca, filtros de idioma/período e meta de cobertura de pelo menos 200 estudos."
+  },
+  {
+   "area": "A8",
+   "problema": "A seção de métodos lista técnicas mas não exige que a validação fora da amostra seja feita especificamente no horizonte 24-48 meses nem define desempenho mínimo para considerar o indicador antecedente válido.",
+   "falta": "Especificar que a validação OOS deve ser reportada para janelas de 24-48m e estabelecer critério de aceitação (ex.: AUROC, sinal-ruído) para esse horizonte."
+  },
+  {
+   "area": "A10",
+   "problema": "As fallbacks permitem proxies de balanço sem exigir comprovação de que o proxy está disponível em tempo real na origem da previsão, gerando viés de antecipação.",
+   "falta": "Exigir registro da defasagem de publicação e disponibilidade em tempo real (vintage) de cada proxy alternativo usado no horizonte 24-48m."
+  },
+  {
+   "area": "A2",
+   "problema": "O trecho trata de indicadores micro (empresas/famílias) mas não vincula esses indicadores ao ciclo macro nem especifica quais economias emergentes são “parecidas com a brasileira” para elegibilidade dos estudos.",
+   "falta": "Definir critério de seleção de países comparáveis (ex.: inflação, regime cambial, abertura comercial) e exigir que o estudo relacione o indicador micro ao ciclo agregado."
+  },
+  {
+   "area": "A1",
+   "problema": "Não define o evento “grande recessão ou colapso” nem critério de datação do início, inviabilizando a verificação da antecedência de 24 a 48 meses.",
+   "falta": ""
+  }
+ ],
+ "erro": null,
+ "resposta": "The user wants me to review a specific excerpt (TRECHO 3 of 5) of a research prompt for AIs with real search capabilities. The goal is to collect studies on leading indicators of great recession or collapse with 24-48 months advance in an economy similar to Brazil's.\n\nI need to point out concrete defects (up to 5) in this excerpt and what's missing to guide collection well (clarity, verifiability, coverage, coherence with objective).\n\nFormat exactly:\nDEFEITO | area | problema concreto | o que falta ou deveria ser acrescentado\n\nAreas: A1 to A10 as listed.\n\nConstraints:\n- Up to 5 defects\n- One line per defect\n- Exactly the format\n- No notes\n- Do not invent studies, authors, DOIs, or numbers\n- Respond only with the lines in the format\n\nLet me analyze the excerpt carefully.\n\nThe excerpt covers:\n- B6/B7: Companies, families, employment (detail mandatory on fragility, informality, fallbacks)\n- Mechanism of transmission 24-48m\n- Indicators for corporate financial fragility (leverage, interest coverage, zombie firms, liquidity/FX, demography/capacity)\n- Fallbacks for emerging markets when EBITDA data missing\n- Family vulnerability (debt, DSR, default/savings, confidence/consumption)\n- Employment, wages, informality\n- Informality and transmission channel\n- Flexible exclusion rule\n- 4. Separation by horizon (H0-H3, HX)\n- 5. Methods, validation, econometric traps\n\nNow, what are concrete defects relative to the objective (collect studies on leading indicators 24-48 months ahead in Brazil-like economy)?\n\nDefect 1: The excerpt mixes B6/B7 labeling but the user said \"TRECHO 3 de 5\". The areas are A1-A10. I need to map defects to areas.\n\nPossible defects:\n\n1. Area A1 (definição do evento e horizontes 24-48 meses): The excerpt defines horizons H0-H3 but does not define what constitutes the \"grande recessão ou colapso\" event itself (e.g., GDP contraction threshold, banking crisis, sovereign default). Without event definition, horizon dating is meaningless. Also, the horizon calculation depends on \"mês/trimestre de início datado do evento\" but no criteria for dating the event start. What's missing: definição explícita do evento (recessão grande/colapso) e critério de datação do início para calcular o horizonte 24-48m.\n\n2. Area A9 (estratégia de busca e cobertura 200+): The excerpt lists many indicators and methods but gives no search strategy, databases, keywords, language restrictions, or coverage target (200+ studies). It doesn't say how to find studies, where to search, or how to ensure coverage of 200+. What's missing: estratégia de busca (bases de dados, termos, idiomas, período, critério de cobertura mínima de 200+ estudos).\n\n3. Area A8 (econometria e validação): Section 5 lists many methods but doesn't specify which are appropriate for leading indicators at 24-48m vs coincident, nor how to handle studies that mix horizons. It also doesn't define what constitutes \"evidence\" for 24-48m beyond serve_24_48m flag. But more concretely: it doesn't require reporting of the specific lead time tested (e.g., indicator at t predicting event at t+24 to t+48) and doesn't demand that the predictor be pre-determined. However, the excerpt does have horizon separation. Maybe defect: lacks requirement that studies must use out-of-sample validation specifically at the 24-48m horizon, not just any OOS. But section 5 does mention OOS.\n\nLet's think about what is missing for the specific objective: \"indicadores antecedentes de grande recessao ou colapso com 24 a 48 meses de antecedencia em economia parecida com a brasileira.\"\n\nDefects in the excerpt:\n\n- It does not define the target event (grande recessão/colapso) nor how to date its start, making the 24-48m lead unverifiable. (A1)\n- It does not specify a search strategy or coverage target (200+ studies), databases, keywords, languages, or inclusion/exclusion at the search level. (A9)\n- It focuses heavily on corporate/family balance sheets but omits key Brazil-relevant leading indicators like fiscal slippage, pr",
+ "quando": "28/12 03:17"
+}

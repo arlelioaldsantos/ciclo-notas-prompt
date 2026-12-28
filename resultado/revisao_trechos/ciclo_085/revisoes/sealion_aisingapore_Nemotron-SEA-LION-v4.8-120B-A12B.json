@@ -1,0 +1,37 @@
+{
+ "label": "sealion:aisingapore/Nemotron-SEA-LION-v4.8-120B-A12B",
+ "tipo": "longo",
+ "trecho": 4,
+ "n_trechos": 5,
+ "ok": true,
+ "defeitos": [
+  {
+   "area": "A1",
+   "problema": "O trecho não define operacionalmente o \"evento\" (recessão/colapso) nem o horizonte 24-48 meses como critério de inclusão/exclusão, apenas lista termos genéricos",
+   "falta": "Incluir definição explícita de recessão (ex: 2 trimestres consecutivos de queda do PIB, datação do IBRE/FGV, NBER-like) e exigir que o estudo teste/relate horizonte específico de 24-48 meses, não apenas \"antecedentes\" genéricos"
+  },
+  {
+   "area": "A2",
+   "problema": "A lista de termos de busca mistura conceitos de ciclo de negócios, crédito e financeiro sem separar blocos temáticos claros, gerando ruído e sobreposição",
+   "falta": "Estruturar a lista por blocos (B0-B11) com termos exclusivos por bloco, evitando duplicidade (ex: \"curva de juros\" aparece em B3 e B5) e garantindo cobertura de indicadores de atividade real (PIB, emprego, investimento) além de financeiros"
+  },
+  {
+   "area": "A3",
+   "problema": "Não há exigência de que os estudos relatem métricas de performance específicas para o horizonte 24-48 meses (ex: AUROC, acurácia, taxa de falsos positivos) nem validação fora da amostra",
+   "falta": "Acrescentar na extração campos obrigatórios de métricas de performance por horizonte (24m, 36m, 48m) e validação out-of-sample, com regra de exclusão se ausentes"
+  },
+  {
+   "area": "A9",
+   "problema": "A estratégia de busca usa strings genéricas sem operadores de proximidade, truncamento ou variações de sinônimos por bloco, e não especifica limites de data (ex: últimos 30 anos) nem filtros de idioma por base",
+   "falta": "Definir strings por bloco com operadores NEAR/ADJ, truncamento (*), e filtros de período (ex: 1990-2024) e idioma (pt/en/es) por base, além de registrar limites de data aplicados"
+  },
+  {
+   "area": "A10",
+   "problema": "O protocolo não exige verificação de integridade das fontes (ex: versão final vs working paper, correção de erros, retrações) nem rastreamento de citações para validar impacto",
+   "falta": "Acrescentar campo de verificação de versão (working paper vs publicada), data de acesso, e exigir bola de neve para os 20 centrais com registro de citações e correções/retrações"
+  }
+ ],
+ "erro": null,
+ "resposta": "DEFEITO | A1 | O trecho não define operacionalmente o \"evento\" (recessão/colapso) nem o horizonte 24-48 meses como critério de inclusão/exclusão, apenas lista termos genéricos | Incluir definição explícita de recessão (ex: 2 trimestres consecutivos de queda do PIB, datação do IBRE/FGV, NBER-like) e exigir que o estudo teste/relate horizonte específico de 24-48 meses, não apenas \"antecedentes\" genéricos\nDEFEITO | A2 | A lista de termos de busca mistura conceitos de ciclo de negócios, crédito e financeiro sem separar blocos temáticos claros, gerando ruído e sobreposição | Estruturar a lista por blocos (B0-B11) com termos exclusivos por bloco, evitando duplicidade (ex: \"curva de juros\" aparece em B3 e B5) e garantindo cobertura de indicadores de atividade real (PIB, emprego, investimento) além de financeiros\nDEFEITO | A3 | Não há exigência de que os estudos relatem métricas de performance específicas para o horizonte 24-48 meses (ex: AUROC, acurácia, taxa de falsos positivos) nem validação fora da amostra | Acrescentar na extração campos obrigatórios de métricas de performance por horizonte (24m, 36m, 48m) e validação out-of-sample, com regra de exclusão se ausentes\nDEFEITO | A9 | A estratégia de busca usa strings genéricas sem operadores de proximidade, truncamento ou variações de sinônimos por bloco, e não especifica limites de data (ex: últimos 30 anos) nem filtros de idioma por base | Definir strings por bloco com operadores NEAR/ADJ, truncamento (*), e filtros de período (ex: 1990-2024) e idioma (pt/en/es) por base, além de registrar limites de data aplicados\nDEFEITO | A10 | O protocolo não exige verificação de integridade das fontes (ex: versão final vs working paper, correção de erros, retrações) nem rastreamento de citações para validar impacto | Acrescentar campo de verificação de versão (working paper vs publicada), data de acesso, e exigir bola de neve para os 20 centrais com registro de citações e correções/retrações |",
+ "quando": "28/12 03:18"
+}

@@ -1,0 +1,37 @@
+{
+ "label": "apisfreellm:free-ai",
+ "tipo": "longo",
+ "trecho": 4,
+ "n_trechos": 5,
+ "ok": true,
+ "defeitos": [
+  {
+   "area": "A9",
+   "problema": "A estratégia de busca não especifica os operadores booleanos exatos ou a lógica de combinação entre os blocos (ex: AND/OR entre blocos), apenas menciona \"combinação\" de forma genérica, o que gera ambiguidade na execução.",
+   "falta": "Definir a lógica exata de combinação entre blocos (ex: interseção ou união) e os operadores booleanos padrão para cada string."
+  },
+  {
+   "area": "A9",
+   "problema": "A meta de 200 estudos é apresentada como um mínimo orientativo, mas não há um critério claro de parada ou ajuste de estratégia caso a cobertura seja insuficiente após as variações de strings.",
+   "falta": "Estabelecer um critério de parada claro ou um plano de contingência para expansão da busca se o número de estudos relevantes for baixo."
+  },
+  {
+   "area": "A10",
+   "problema": "A verificação de DOI/URL é feita apenas como \"ok\" ou \"não verificado\", sem especificar o método de verificação (ex: uso de API, verificação manual, ou ferramenta específica), o que compromete a reprodutibilidade.",
+   "falta": "Especificar o método ou ferramenta de verificação de DOI/URL para garantir a integridade e a rastreabilidade das fontes."
+  },
+  {
+   "area": "A9",
+   "problema": "A estratégia de busca não define claramente como lidar com a sobreposição de blocos na contagem de estudos únicos, podendo levar a duplicação ou subcontagem se não houver uma regra de prioridade clara.",
+   "falta": "Definir uma regra de prioridade clara para a atribuição de blocos principais quando um estudo se enquadra em múltiplas categorias."
+  },
+  {
+   "area": "A10",
+   "problema": "A tabela de extração não inclui um campo para registrar a data exata da busca e os parâmetros específicos usados em cada lote, o que dificulta a auditoria e a atualização futura da revisão.",
+   "falta": "Adicionar campos para data da busca e parâmetros específicos de cada lote para garantir a rastreabilidade e a auditoria do processo."
+  }
+ ],
+ "erro": null,
+ "resposta": "DEFEITO | A9 | A estratégia de busca não especifica os operadores booleanos exatos ou a lógica de combinação entre os blocos (ex: AND/OR entre blocos), apenas menciona \"combinação\" de forma genérica, o que gera ambiguidade na execução. | Definir a lógica exata de combinação entre blocos (ex: interseção ou união) e os operadores booleanos padrão para cada string.\nDEFEITO | A9 | A meta de 200 estudos é apresentada como um mínimo orientativo, mas não há um critério claro de parada ou ajuste de estratégia caso a cobertura seja insuficiente após as variações de strings. | Estabelecer um critério de parada claro ou um plano de contingência para expansão da busca se o número de estudos relevantes for baixo.\nDEFEITO | A10 | A verificação de DOI/URL é feita apenas como \"ok\" ou \"não verificado\", sem especificar o método de verificação (ex: uso de API, verificação manual, ou ferramenta específica), o que compromete a reprodutibilidade. | Especificar o método ou ferramenta de verificação de DOI/URL para garantir a integridade e a rastreabilidade das fontes.\nDEFEITO | A9 | A estratégia de busca não define claramente como lidar com a sobreposição de blocos na contagem de estudos únicos, podendo levar a duplicação ou subcontagem se não houver uma regra de prioridade clara. | Definir uma regra de prioridade clara para a atribuição de blocos principais quando um estudo se enquadra em múltiplas categorias.\nDEFEITO | A10 | A tabela de extração não inclui um campo para registrar a data exata da busca e os parâmetros específicos usados em cada lote, o que dificulta a auditoria e a atualização futura da revisão. | Adicionar campos para data da busca e parâmetros específicos de cada lote para garantir a rastreabilidade e a auditoria do processo.",
+ "quando": "28/12 03:16"
+}

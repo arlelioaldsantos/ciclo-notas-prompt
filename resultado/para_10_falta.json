@@ -1,38 +1,16 @@
 {
  "versao": "v082_MATRIZ",
- "quando": "28/12 01:36",
- "diretas": 60,
- "total": 72,
+ "quando": "28/12 03:15",
+ "diretas": 72,
+ "total": 79,
  "grupos": [
   {
    "area": "A2",
-   "n": 4,
-   "exemplo": "Exige métricas operacionais de datação dos ciclos, mas não especifica filtros unilaterais nem parâmetros para o hiato crédito/PIB (Basileia III) ou para o ciclo de negócios, deixando a operacionalização em aberto.",
-   "avaliadores": [
-    "crowllm:nemotron-3.5-super-vl:free",
-    "kilo:nvidia/nemotron-3.5-super-vl:free",
-    "openrouter:nvidia/nemotron-3.5-super-vl:free",
-    "vaaya:deepseek/deepseek-v4.1-flash:free"
-   ],
-   "diretas": 0
-  },
-  {
-   "area": "A1",
    "n": 2,
-   "exemplo": "Incluir critérios operacionais para a datação de eventos em países comparáveis ao Brasil, como a Argentina ou a Turquia, usando definições da literatura local.",
+   "exemplo": "Exigir que cada estudo extraído registre a fase do ciclo de crédito e do ciclo de negócios no momento do sinal, com métrica operacional de defasagem entre fases, para permitir testar a hipótese de desacoplamento entre ciclos.",
    "avaliadores": [
-    "mistral:codestral-latest",
-    "mistral:mistral-code-fim-latest"
-   ],
-   "diretas": 2
-  },
-  {
-   "area": "A2",
-   "n": 2,
-   "exemplo": "Aprofundar a discussão sobre a integração de ciclos econômicos e financeiros, incluindo a interação entre o ciclo de crédito e o ciclo de negócios.",
-   "avaliadores": [
-    "flopmesh:qwen/qwen2.5-14b-instruct",
-    "meganova:BruhzWater/Sapphira-L3.3-70b-0.1"
+    "kado:kado",
+    "supertoken:supertoken/deepseek-v4.1-flash"
    ],
    "diretas": 2
   },
@@ -43,6 +21,16 @@
    "avaliadores": [
     "kilo:kilo-auto/free",
     "openrouter:openrouter/free"
+   ],
+   "diretas": 2
+  },
+  {
+   "area": "A8",
+   "n": 2,
+   "exemplo": "Incluir métodos de aprendizado de máquina como Random Forest, Gradient Boosting, XGBoost e Redes Neurais, e discutir sua aplicação em previsão de recessões e crises financeiras.",
+   "avaliadores": [
+    "meganova:BruhzWater/Sapphira-L3.3-70b-0.1",
+    "mistral:voxtral-small-latest"
    ],
    "diretas": 2
   },
@@ -67,9 +55,9 @@
   {
    "area": "A1",
    "n": 1,
-   "exemplo": "Ancorar grande recessão e colapso em desvio do produto potencial/tendência e adicionar regra para horizontes acima de 48 meses e conversão anos para trimestres.",
+   "exemplo": "O texto não especifica os limiares numéricos (ex.: % queda PIB, trimestres) para definir recessão, grande recessão e colapso, apenas menciona que serão escolhidos.",
    "avaliadores": [
-    "inferway:qwen/qwen4-35b-a3b-uncensored"
+    "kenari:lfm-3-1-7b:free"
    ],
    "diretas": 1
   },
@@ -85,6 +73,24 @@
   {
    "area": "A1",
    "n": 1,
+   "exemplo": "Especificar critérios operacionais para a datação de eventos em economias emergentes, como o Brasil, incluindo regras de datação específicas para recessões e crises sistêmicas.",
+   "avaliadores": [
+    "mistral:codestral-latest"
+   ],
+   "diretas": 1
+  },
+  {
+   "area": "A1",
+   "n": 1,
+   "exemplo": "Incluir critérios operacionais para datação de eventos em países comparáveis, considerando diferenças institucionais e contextos econômicos específicos.",
+   "avaliadores": [
+    "mistral:mistral-code-fim-latest"
+   ],
+   "diretas": 1
+  },
+  {
+   "area": "A1",
+   "n": 1,
    "exemplo": "Nenhum, a área já atinge a nota máxima.",
    "avaliadores": [
     "sealion:aisingapore/Nemotron-SEA-LION-v4.8-120B-A12B"
@@ -94,7 +100,7 @@
   {
    "area": "A1",
    "n": 1,
-   "exemplo": "O texto define com rigor o evento e os horizontes de 24 a 48 meses, mas não especifica claramente como será operacionalizada a distinção entre \"grande recessão\" e \"colapso\" em termos de dados empíricos, especialmente em economias emergentes com séries temporais truncadas ou com revisões frequentes, o que pode comprometer a replicabilidade da datação.",
+   "exemplo": "O texto define com rigor o evento de grande recessão ou colapso e os horizontes de 24 a 48 meses, mas não especifica claramente como será operacionalizada a distinção entre \"grande recessão\" e \"colapso sistêmico\" em termos de dados empíricos, especialmente em economias emergentes com instituições frágeis, o que pode gerar ambiguidade na classificação dos eventos.",
    "avaliadores": [
     "typhoon:typhoon-v2.5-30b-a3b-instruct"
    ],
@@ -106,6 +112,15 @@
    "exemplo": "Definir critérios de datação de recessão que sejam aplicáveis a economias emergentes sem comitês de datação oficial (ex: regras algorítmicas Harding-Pagan) para evitar exclusão de estudos relevantes.",
    "avaliadores": [
     "zai:glm-4.7-flash"
+   ],
+   "diretas": 1
+  },
+  {
+   "area": "A10",
+   "n": 1,
+   "exemplo": "Detalhar melhor o plano de execução em lotes, incluindo critérios de avaliação e revisão contínua para garantir a qualidade e integridade dos estudos coletados.",
+   "avaliadores": [
+    "meganova:Steelskull/L3.3-MS-Nevoria-70b"
    ],
    "diretas": 1
   },
@@ -139,24 +154,6 @@
   {
    "area": "A2",
    "n": 1,
-   "exemplo": "Definir a relação temporal exata entre o pico do ciclo de crédito e o início da recessão para que o horizonte de 24-48 meses não seja tratado como uma variável contínua genérica, mas como uma janela específica de defasagem entre ciclos.",
-   "avaliadores": [
-    "agnes:agnes-3.0-flash"
-   ],
-   "diretas": 1
-  },
-  {
-   "area": "A2",
-   "n": 1,
-   "exemplo": "Adicionar um campo na tabela de extração para a correlação entre os ciclos de crédito e negócios, permitindo a quantificação da interação entre esses ciclos nos estudos incluídos.",
-   "avaliadores": [
-    "apisfreellm:free-ai"
-   ],
-   "diretas": 1
-  },
-  {
-   "area": "A2",
-   "n": 1,
    "exemplo": "lack of explicit quantitative framework linking business, credit, commodity and political cycles; only requires studies to specify interaction without providing a systematic model in the prompt",
    "avaliadores": [
     "cohere:command-a-plus-05-2026"
@@ -175,9 +172,90 @@
   {
    "area": "A2",
    "n": 1,
-   "exemplo": "Incluir protocolo explícito para filtros unilaterais vs. bilaterais e para tratamento de revisões de séries de PIB na datação de ciclos, evitando viés de antecipação em horizontes de 24-48 meses.",
+   "exemplo": "não especifica modelo ou regra de decisão para classificar a interação entre ciclos (ex.: desalavancagem coincidindo com vale do ciclo de negócios) como condição necessária ou suficiente",
    "avaliadores": [
-    "kado:kado"
+    "crowllm:nemotron-3.5-super-vl-120b-a12b:free"
+   ],
+   "diretas": 1
+  },
+  {
+   "area": "A2",
+   "n": 1,
+   "exemplo": "Definição explícita de ciclo de crédito com filtro unidirecional e parâmetros fixos para datação de picos e vales.",
+   "avaliadores": [
+    "crowllm:nemotron-3.5-super-vl:free"
+   ],
+   "diretas": 1
+  },
+  {
+   "area": "A2",
+   "n": 1,
+   "exemplo": "A discussão sobre a integração de ciclos econômicos e financeiros poderia incluir mais detalhes sobre a sobreposição e interação entre esses ciclos, especificando como diferentes ciclos (ciclo de negócios, ciclo de crédito financeiro, ciclo de commodities e ciclo político-orçamentário) interagem em diferentes horizontes de tempo e como isso afeta a previsão de recessões e crises financeiras.",
+   "avaliadores": [
+    "flopmesh:qwen/qwen2.5-14b-instruct"
+   ],
+   "diretas": 1
+  },
+  {
+   "area": "A2",
+   "n": 1,
+   "exemplo": "A menção explícita a como os ciclos de commodities e políticos-orçamentários interagem com os ciclos de negócios e crédito em economias emergentes.",
+   "avaliadores": [
+    "flopmesh:qwen/qwen3-14b"
+   ],
+   "diretas": 1
+  },
+  {
+   "area": "A2",
+   "n": 1,
+   "exemplo": "Incluir um bloco explícito de atividade real (produção industrial, vendas no varejo, PMI, consumo de energia, hiato do produto, crescimento potencial) com métrica, transformação e sinal esperado.",
+   "avaliadores": [
+    "inferway:qwen/qwen4-35b-a3b-uncensored"
+   ],
+   "diretas": 1
+  },
+  {
+   "area": "A2",
+   "n": 1,
+   "exemplo": "uma linha concreta dizendo o que falta no texto para a area A2 (a area em que voce deu a sua menor nota) chegar a 10PARA_10_FALTA | A2 | uma linha concreta dizendo o que falta no texto para a area A2 (a area em que voce deu a sua menor nota) chegar a 10PARA_10_FALTA | A2 | uma linha concreta dizendo o que falta no texto para a area A2 (a area em que voce deu a sua menor nota) chegar a 10PARA_10_FA",
+   "avaliadores": [
+    "kenari:nemotron-3-5-lightning:free"
+   ],
+   "diretas": 1
+  },
+  {
+   "area": "A2",
+   "n": 1,
+   "exemplo": "Especificar filtros estatisticos (ex: Baxter-King ou Christiano-Fitzgerald) e procedimento de dataacao de picos e vales para ciclos de commodities e politico-orcamentario, com metrica unificada de sobreposicao entre ciclos.",
+   "avaliadores": [
+    "kilo:nvidia/nemotron-3.5-super-vl:free"
+   ],
+   "diretas": 1
+  },
+  {
+   "area": "A2",
+   "n": 1,
+   "exemplo": "Operacionalizar a interação dos ciclos em indicadores ou equações testáveis, com defasagens, critérios de identificação e regra de sobreposição mensurável, em vez de apenas exigir que o estudo a descreva.",
+   "avaliadores": [
+    "kilo:particle-ai/particle-1:free"
+   ],
+   "diretas": 1
+  },
+  {
+   "area": "A2",
+   "n": 1,
+   "exemplo": "Incluir definições operacionais e métricas específicas para ciclos macroeconômicos (ex.: gap crédito‑PIB, termos de troca, calendário eleitoral) e orientações claras para sua integração e datação dentro do horizonte de 24‑48 meses.",
+   "avaliadores": [
+    "nvidia:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+   ],
+   "diretas": 1
+  },
+  {
+   "area": "A2",
+   "n": 1,
+   "exemplo": "Criar lista operacional explícita para B7 (taxa de investimento/capex, formação bruta de capital fixo, PTF, hiato do produto, índices líderes compostos tipo CLI/IBC-Br) e converter as durações fixas dos ciclos (3-5 e 8-15 anos) em parâmetros estimados por país.",
+   "avaliadores": [
+    "regolo:glm5.3"
    ],
    "diretas": 1
   },
@@ -193,93 +271,12 @@
   {
    "area": "A2",
    "n": 1,
-   "exemplo": "falta uma seção com operacionalização quantitativa da sobreposição de ciclos (ex.: coincidência de picos/vales por correlação, análise de fase ou regras de combinação de hiatos) e tratamento de sincronização internacional, com exemplos de estudos que a utilizem.",
+   "exemplo": "Incluir métricas operacionais refinadas para o ciclo político-orçamentário, como hiato fiscal estrutural, desvio cumulativo de regras fiscais e índice de rigidez orçamentária dinâmica, além de ano eleitoral e regras fiscais.",
    "avaliadores": [
-    "tokenharbor:deepseek-v4-flash:free"
-   ],
-   "diretas": 1
-  },
-  {
-   "area": "A2",
-   "n": 1,
-   "exemplo": "Adicionar bloco operacional de atividade e demanda (PIB desagregado, produção industrial, PMI, confiança, estoques, investimento e hiato do produto) com transformações, defasagens de publicação, regras de agregação/datação e fallbacks para dados faltantes.",
-   "avaliadores": [
-    "tokenharbor:deepseek-v4.1-flash:free"
-   ],
-   "diretas": 1
-  },
-  {
-   "area": "A2",
-   "n": 1,
-   "exemplo": "Consolidar num quadro único os indicadores macro por fase de ciclo (expansão/pico/contração/vale) com métricas operacionais de datação e protocolo de registro de sobreposição entre ciclo de crédito e ciclo de negócios, análogo ao detalhamento do B10.",
-   "avaliadores": [
-    "tokenharbor:mimo-v2.5:free"
-   ],
-   "diretas": 1
-  },
-  {
-   "area": "A2",
-   "n": 1,
-   "exemplo": "Inserir um quadro macroeconômico integrado de transmissão 24-48 meses que especifique cadeias causais completas (ex.: aperto monetário global + aperto doméstico + choque de commodities → deterioração do balanço das famílias/empresas 6-12m → queda do consumo e investimento 12-24m → recessão 24-36m) com defasagens empíricas documentadas e interação entre ciclos quantificada.",
-   "avaliadores": [
-    "tokenharbor:mimo-v2.6-flash:free"
-   ],
-   "diretas": 1
-  },
-  {
-   "area": "A2",
-   "n": 1,
-   "exemplo": "detalhar a dinâmica de transmissão entre o ciclo de negócios e o ciclo de crédito nos blocos de indicadores macro.",
-   "avaliadores": [
-    "vaaya:google/gemma-4-26b-a4b-it:free"
-   ],
-   "diretas": 1
-  },
-  {
-   "area": "A2",
-   "n": 1,
-   "exemplo": "Relaxar a exigência de métricas operacionais para todos os ciclos, permitindo a inclusão de estudos qualitativamente importantes que não mensuram cada ciclo de forma detalhada.",
-   "avaliadores": [
-    "zai:glm-4.5-flash"
-   ],
-   "diretas": 1
-  },
-  {
-   "area": "A3",
-   "n": 1,
-   "exemplo": "Incluir indicadores de estabilidade financeira mais amplos (ex.: NPLs, LCR, resultados de testes de estresse), detalhar fontes de dados, frequência e tratamento de ausências, e fornecer protocolos de validação específicos para métricas de crédito.",
-   "avaliadores": [
-    "regolo:gpt-oss-120b"
-   ],
-   "diretas": 1
-  },
-  {
-   "area": "A3",
-   "n": 1,
-   "exemplo": "Incluir métricas de crédito shadow banking e sua defasagem de 24‑48 meses, com fontes e transformações operacionais.",
-   "avaliadores": [
-    "regolo:gpt-oss-20b"
-   ],
-   "diretas": 1
-  },
-  {
-   "area": "A3",
-   "n": 1,
-   "exemplo": "Incluir a exigência de indicadores de estresse de liquidez no mercado interbancário e spreads de crédito de curto prazo (equivalentes ao TED spread) para capturar a paralisia financeira imediata.",
-   "avaliadores": [
-    "requesty:google/gemma-4-31b-it"
-   ],
-   "diretas": 1
-  },
-  {
-   "area": "A3",
-   "n": 1,
-   "exemplo": "Incluir indicadores de estresse de liquidez interbancária, spread de funding bancário, sensores de crédito do BC brasileiro e loan officers survey do BIS com a mesma profundidade de detalhamento dos blocos B2 e B10.",
-   "avaliadores": [
-    "vireonix:auto"
+    "sealion:aisingapore/Qwen-SEA-LION-v5-397B-A17B-Plus-NVFP4"
    ],
    "diretas": 1
   }
  ],
- "consolidado": "**Consolidação das demandas dos avaliadores (do mais citado ao menos citado)**  \n\n| # | Área demandada | Nº de avaliadores | Correção concreta e cirúrgica a ser inserida no prompt |\n|---|----------------|-------------------|--------------------------------------------------------|\n| 1 | **Operacionalização quantitativa da interação entre ciclos de crédito e de negócios** (inclui filtros unilaterais/bilaterais, definição de hiatos, sobreposição temporal, protocolos de registro e quadros resumidos) | **18** | • Criar um **quadro único** que liste, para cada fase (expansão, pico, contração, vale), os indicadores macro‑econômicos (PIB, produção industrial, PMI, confiança, estoques, investimento, hiato do produto) e os indicadores de crédito (nível de crédito, spread, LCR, NPLs, etc.). <br>• Definir **protocolos de datação**: <br> – Filtro unilateral vs. bilateral; <br> – Regra de revisão de séries de PIB (revisões trimestrais, defasagem de publicação). <br>• Exigir **cálculo de correlação/defasagem** entre o pico do ciclo de crédito e o início da recessão (ex.: correlação‑lag 0‑12 meses). <br>• Incluir campo na tabela de extração para a **métrica de sobreposição** (ex.: coincidência de picos/vales, análise de fase). <br>• Documentar **cadeias causais** com defasagens empíricas (ex.: aperto monetário → deterioração de balanços 6‑12 m → queda de consumo 12‑24 m → recessão 24‑36 m). <br>• Fornecer **exemplos de estudos** que aplicam esse modelo (sem citar fontes novas). |\n| 2 | **Indicadores de estabilidade financeira e de crédito** (NPLs, LCR, testes de estresse, shadow banking, spreads interbancários, sensores BIS/BCB) | **4** | • Acrescentar uma **seção “Indicadores de estabilidade financeira”** contendo: <br> – NPLs (non‑performing loans) – fonte: relatórios do Banco Central; <br> – LCR (Liquidity Coverage Ratio) – frequência mensal; <br> – Resultados de testes de estresse macro‑financeiro; <br> – Indicadores de shadow banking (ex.: volume de crédito fora do sistema bancário) com defasagem de 24‑48 meses; <br> – Spreads de crédito de curto prazo (TED spread, spread de funding bancário). <br>• Definir **tratamento de ausências** (imputação por média móvel ou exclusão controlada). <br>• Estabelecer **protocolos de validação** (limite de cobertura de dados ≥ 80 %, consistência entre fontes). |\n| 3 | **Referências, fontes verificáveis e descarte de material fictício** | **3** | • Inserir regra **“Proibição de citações a datas futuras ou personagens fictícios”**; caso apareça, o trecho deve ser removido. <br>• Exigir **bibliografia completa** com links públicos (URL ou DOI) para todas as fontes citadas. <br>• Quando houver **place‑holder hipotético**, marcá‑lo explicitamente como “*placeholder – evidência não verificada*” e aplicar regra de descarte se a fonte for impossível ou conflitar com interesses. |\n| 4 | **Critérios operacionais para datação de recessões em países comparáveis e em economias emergentes sem comitê oficial** | **3** | • Definir **regras algorítmicas** (ex.: método Harding‑Pagan) para identificar recessões quando não há comitê de datação. <br>• Incluir **exemplos de aplicação** em Argentina e Turquia, usando definições da literatura local. <br>• Especificar como tratar **séries truncadas ou revisões frequentes** (usar versão final revisada, aplicar lag de 3 meses). |\n| 5 | **Detalhamento do horizonte de 24‑48 meses e regras de conversão** | **3** | • Especificar **defasagem de publicação** dos indicadores (ex.: PIB real divulgado com lag de 2 meses). <br>• Definir **transformações** (log‑diferença anual, sazonalização). <br>• Criar regra para **horizontes > 48 meses** (ex.: converter anos em"
+ "consolidado": "**Consolidação das demandas dos avaliadores (do mais frequente ao menos frequente)**  \n\n| # | Área | Nº de avaliadores que pedem | Correção concreta e cirúrgica sugerida |\n|---|------|----------------------------|----------------------------------------|\n| 1 | **A2** – Integração e mensuração dos ciclos macro‑econômicos | **14** | • Definir, no prompt, um **framework quantitativo** que torne operacionais os quatro ciclos (negócios, crédito, commodities e político‑orçamentário). <br>• Especificar **filtros estatísticos** (ex.: Baxter‑King ou Christiano‑Fitzgerald) e o procedimento de datação de picos/vales para cada ciclo. <br>• Listar **indicadores reais** a serem extraídos (PMI, produção industrial, vendas no varejo, consumo de energia, hiato do produto, crescimento potencial, taxa de investimento/capex, formação bruta de capital fixo, índice de rigidez fiscal, calendário eleitoral etc.), indicando a métrica, a transformação (log, taxa de variação) e o sinal esperado. <br>• Criar **métricas de sobreposição e defasagem** entre ciclos (ex.: lag de 0‑24 meses entre pico de crédito e vale de negócios) e uma **regra de decisão** que classifique a interação como condição necessária ou suficiente para crises. <br>• Exigir que cada estudo registre a fase (expansão/contração) do ciclo de crédito e do ciclo de negócios no momento do sinal, com a métrica operacional de defasagem. |\n| 2 | **A1** – Definição de limiares, horizontes e regras de datação | **8** | • Fixar **limiares numéricos** para: <br> – Recessão: queda ≥ 3"
 }

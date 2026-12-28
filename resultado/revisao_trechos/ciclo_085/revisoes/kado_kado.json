@@ -1,0 +1,37 @@
+{
+ "label": "kado:kado",
+ "tipo": "longo",
+ "trecho": 4,
+ "n_trechos": 5,
+ "ok": true,
+ "defeitos": [
+  {
+   "area": "A9",
+   "problema": "A lista de termos mistura blocos (B1–B11) sem mapear cada termo ao bloco correspondente, impedindo verificar se as cotas mínimas por bloco são alcançáveis com as strings propostas",
+   "falta": "Falta uma matriz termo→bloco e uma checagem de que cada bloco tem termos suficientes em PT/EN/ES para atingir a cota mínima"
+  },
+  {
+   "area": "A1",
+   "problema": "O exemplo de string usa \"24 months\" OR \"48 months\" OR horizon, mas \"horizon\" é vago e não há operador que force a janela 24–48 meses nem termos como \"two to four years\" ou \"2-4 year horizon\"",
+   "falta": "Falta string-modelo que ancore explicitamente a janela 24–48 meses (ex.: \"24-48 months\", \"two to four years ahead\") e instrução para não confundir horizonte de previsão com horizonte de amostra"
+  },
+  {
+   "area": "A10",
+   "problema": "O protocolo exige registrar string, filtros, hits e base, mas não define formato mínimo do registro nem o que fazer quando a base não suporta a string completa (ex.: Semantic Scholar e OpenAlex têm sintaxe diferente de Google Scholar)",
+   "falta": "Falta especificar sintaxe por base, limite de hits por string, e regra de parada/refinamento quando a contagem for excessiva ou nula"
+  },
+  {
+   "area": "A9",
+   "problema": "A bola de neve é limitada a \"10 a 20 estudos mais centrais\" sem critério de seleção desses estudos nem registro obrigatório das referências/citações examinadas",
+   "falta": "Falta critério objetivo para escolher os estudos-semente e campo obrigatório para registrar citações/referências verificadas na bola de neve"
+  },
+  {
+   "area": "A8",
+   "problema": "A seção de busca não menciona termos metodológicos essenciais para verificabilidade (ex.: \"ROC\", \"AUROC\", \"signal-to-noise\", \"pseudo-out-of-sample\", \"real-time vintage\", \"recession dating algorithm\"), embora a tabela de extração exija métricas de falsos alarmes e validação fora da amostra",
+   "falta": "Falta incluir termos de avaliação preditiva e datação de ciclos nas strings, para que a coleta traga estudos com métricas comparáveis e não apenas narrativas"
+  }
+ ],
+ "erro": null,
+ "resposta": "DEFEITO | A9 estratégia de busca e cobertura 200+ | A lista de termos mistura blocos (B1–B11) sem mapear cada termo ao bloco correspondente, impedindo verificar se as cotas mínimas por bloco são alcançáveis com as strings propostas | Falta uma matriz termo→bloco e uma checagem de que cada bloco tem termos suficientes em PT/EN/ES para atingir a cota mínima\nDEFEITO | A1 definição do evento e horizontes 24-48 meses | O exemplo de string usa \"24 months\" OR \"48 months\" OR horizon, mas \"horizon\" é vago e não há operador que force a janela 24–48 meses nem termos como \"two to four years\" ou \"2-4 year horizon\" | Falta string-modelo que ancore explicitamente a janela 24–48 meses (ex.: \"24-48 months\", \"two to four years ahead\") e instrução para não confundir horizonte de previsão com horizonte de amostra\nDEFEITO | A10 integridade das fontes e clareza de execução | O protocolo exige registrar string, filtros, hits e base, mas não define formato mínimo do registro nem o que fazer quando a base não suporta a string completa (ex.: Semantic Scholar e OpenAlex têm sintaxe diferente de Google Scholar) | Falta especificar sintaxe por base, limite de hits por string, e regra de parada/refinamento quando a contagem for excessiva ou nula\nDEFEITO | A9 estratégia de busca e cobertura 200+ | A bola de neve é limitada a \"10 a 20 estudos mais centrais\" sem critério de seleção desses estudos nem registro obrigatório das referências/citações examinadas | Falta critério objetivo para escolher os estudos-semente e campo obrigatório para registrar citações/referências verificadas na bola de neve\nDEFEITO | A8 econometria e validação | A seção de busca não menciona termos metodológicos essenciais para verificabilidade (ex.: \"ROC\", \"AUROC\", \"signal-to-noise\", \"pseudo-out-of-sample\", \"real-time vintage\", \"recession dating algorithm\"), embora a tabela de extração exija métricas de falsos alarmes e validação fora da amostra | Falta incluir termos de avaliação preditiva e datação de ciclos nas strings, para que a coleta traga estudos com métricas comparáveis e não apenas narrativas",
+ "quando": "28/12 03:16"
+}
