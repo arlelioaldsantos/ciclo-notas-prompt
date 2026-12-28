@@ -1,6 +1,6 @@
 # Relatório do ciclo de melhoria do prompt de coleta de estudos
 
-Atualizado em 28/12/2026 14:55 (horário de Brasília). Em andamento; o ciclo segue até a meta ou até o teto de minutos do GitHub.
+Atualizado em 28/12/2026 20:16 (horário de Brasília). Em andamento; o ciclo segue até a meta ou até o teto de minutos do GitHub.
 
 Meta pedida: nota mínima 9,5 e média 9,9 em cada área. A meta não é informada aos avaliadores.
 
@@ -423,6 +423,6 @@ Modelos no pool atual: 314. Capazes de ler o prompt inteiro: 265. Incapazes: 49.
 
 Rodada de fundo da versão vigente (incorporada a este processo): sem avaliadores pendentes disponiveis agora.
 
-Minutos do GitHub usados (acumulado, com preparo, arredondado para cima): 3306 de 1000000.
+Minutos do GitHub usados (acumulado, com preparo, arredondado para cima): 3629 de 1000000.
 
 Provedores com cota diária esgotada agora: aethercomputee, bazaarlink, cheapllm, cloudflare, freeai, gemini, inferaft, inferall, kenari, kiosapi, malibu, orcarouter, regolo, supertoken, synap, vaaya, xkiro
