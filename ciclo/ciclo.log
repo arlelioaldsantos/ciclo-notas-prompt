@@ -884,3 +884,16 @@ RuntimeError: dictionary changed size during iteration
 28/12 04:56:13 votos acumulados c086_S4: {'pares_acumulados': 51, 'alvo_pares': 30, 'fatias': 1, 'max_fatias': 5, 'ganho': 0.039, 'desvio_diferencas': 0.463, 'erro_padrao': 0.065, 'limiar': 0.17, 'decisao': 'manter', 'motivo': 'alvo de pares atingido'}
 28/12 04:56:13 ciclo 86: decisao acumulada manter; vigente mantida apos votos acumulados (51 pares, ganho 0.039, limiar 0.17; alvo de pares atingido)
 28/12 04:56:13 rodada de fundo v082_MATRIZ: 59 avaliadores pendentes disponiveis
+28/12 05:06:18 erro no ciclo (estrategia de saida): dictionary changed size during iteration
+Traceback (most recent call last):
+  File "/home/runner/work/ciclo-notas-prompt/ciclo-notas-prompt/estrategia_saida.py", line 605, in rodar
+    C.gravar_melhor(st); C.escrever_relatorio(st); C.commit_periodico(st)
+                         ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/ciclo-notas-prompt/ciclo-notas-prompt/ciclo_melhoria.py", line 1392, in escrever_relatorio
+    L.append('Provedores com cota diária esgotada agora: ' + ', '.join(sorted(p for p in COTAS if provedor_bloqueado(p))) + '\n')
+                                                                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/ciclo-notas-prompt/ciclo-notas-prompt/ciclo_melhoria.py", line 1392, in <genexpr>
+    L.append('Provedores com cota diária esgotada agora: ' + ', '.join(sorted(p for p in COTAS if provedor_bloqueado(p))) + '\n')
+                                                                                         ^^^^^
+RuntimeError: dictionary changed size during iteration
+
