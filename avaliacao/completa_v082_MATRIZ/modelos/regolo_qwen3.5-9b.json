@@ -1,0 +1,57 @@
+{
+ "label": "regolo:qwen3.5-9b",
+ "tentativas": [
+  {
+   "t": "28/12 01:30:32",
+   "texto": "\n\n{\"A1\": {\"nota\": 9.0, \"defeito\": \"Definição de 'Grande Recessão' (3-4% queda) pode ser inconsistente com a literatura global (ex: NBER), gerando viés na seleção de estudos comparáveis.\"}, \"A2\": {\"nota\": 7.0, \"defeito\": \"Não exige explicitamente que o estudo utilize a fase do ciclo (ex: pico de crédito) como variável preditiva com horizonte de 24-48 meses, apenas como contexto descritivo.\"}, \"A3\": {\"nota\": 8.5, \"defeito\": \"Falta ênfase na qualidade do balanço bancário (NPLs, provisionamentos) como antecedente de 24-48 meses, focando mais no crescimento do crédito.\"}, \"A4\": {\"nota\": 8.5, \"defeito\": \"Não exige explicitamente a análise da sustentabilidade fiscal de longo prazo (solvência vs liquidez) como antecedente distinto.\"}, \"A5\": {\"nota\": 8.5, \"defeito\": \"Falta especificidade sobre a qualidade das reservas (liquidez vs quantidade) como antecedente de 24-48 meses.\"}, \"A6\": {\"nota\": 9.0, \"defeito\": \"A definição de 'Zombie Firms' é muito específica (ICR < 1 por 3 anos), o que pode excluir estudos que usam proxies mais amplas.\"}, \"A7\": {\"nota\": 8.5, \"defeito\": \"Falta exigir a análise de 'confiança institucional' (survey data) como antecedente de 24-48 meses, que é crucial para crises de confiança.\"}, \"A8\": {\"nota\": 9.0, \"defeito\": \"A exigência de métricas como Brier Score é boa, mas falta exigir a análise de 'estabilidade temporal' dos coeficientes (rolling window) para garantir que o modelo não quebra em regimes diferentes.\"}, \"A9\": {\"nota\": 8.0, \"defeito\": \"A meta de 200 estudos pode ser irrealista para uma IA com busca real, levando a tentativas de preenchimento com baixa qualidade.\"}, \"A10\": {\"nota\": 8.5, \"defeito\": \"A verificação de DOI é boa, mas falta exigir a verificação da 'data de publicação' vs 'data de evento' para garantir que o estudo não usa dados futuros (look-ahead bias).\"}}\nPARA_10_FALTA | A2 | Adicionar exigência de que o estudo identifique a fase do ciclo de crédito (expansão/contração) 24-48 meses antes da crise.\nPARA_10_FALTA | A2 | Exigir que o estudo teste a relação entre a fase do ciclo de negócios e a crise com horizonte de 24-48 meses.\nPARA_10_FALTA | A2 | Adicionar critério de elegibilidade para estudos que utilizem modelos de ciclo de crédito como preditores.\nPARA_10_FALTA | A2 | Exigir que o estudo compare a performance de indicadores de ciclo de crédito em períodos de crise e sem crise.\nPARA_10_FALTA | A2 | Adicionar exigência de que o estudo meça a duração da fase de expansão do crédito antes da crise.\nPARA_10_FALTA | A2 | Exigir que o estudo avalie a interação entre o ciclo de crédito e o ciclo de negócios como antecedente.\nPARA_10_FALTA | A2 | Adicionar exigência de que o estudo utilize dados de tempo real para identificar a fase do ciclo.\nPARA_10_FALTA | A2 | Exigir que o estudo teste a robustez dos indicadores de ciclo em diferentes regimes de política monetária.\nPARA_10_FALTA | A2 | Adicionar exigência de que o estudo identifique o ponto de virada do ciclo de crédito como antecedente.\nPARA_10_FALTA | A2 | Exigir que o estudo compare a performance de indicadores de ciclo de crédito em economias emergentes e desenvolvidas.\nPARA_10_FALTA | A2 | Adicionar exigência de que o estudo avalie a defasagem exata entre a fase do ciclo e o evento de crise.\nPARA_10_FALTA | A2 | Exigir que o estudo teste a relação entre a volatilidade do ciclo de crédito e a crise.\nPARA_10_FALTA | A2 | Adicionar exigência de que o estudo utilize proxies de ciclo de crédito além do hiato crédito/PIB.\nPARA_10_FALTA | A2 | Exigir que o estudo avalie a interação entre o ciclo de crédito e a política fiscal como antecedente.\nPARA_10_FALTA | A2 | Adicionar exigência de que o estudo identifique a fase do ciclo de commodities como antecedente.\nPARA_10_FALTA | A2 | Exigir que o estudo teste a relação entre o ciclo de crédito e a crise cambial.\nPARA_10_FALTA | A2 | Adicionar exigência de que o estudo avalie a estabilidade do ciclo de crédito em períodos de estresse.\nPARA_10_FALTA | A2 | Exigir que o estudo compare a performance de indicadores de ciclo de crédito em diferentes fases do ciclo político.\nPARA_10_FALTA | A2 | Adicionar exigência de que o estudo utilize dados de alta frequência para identificar a fase do ciclo.\nPARA_10_FALTA | A2 | Exigir que o estudo avalie a relação entre a alavancagem do ciclo de crédito e a crise.",
+   "status": "recebida"
+  }
+ ],
+ "valido": true,
+ "notas": {
+  "A1": {
+   "nota": 9.0,
+   "defeito": "Definição de 'Grande Recessão' (3-4% queda) pode ser inconsistente com a literatura global (ex: NBER), gerando viés na seleção de estudos comparáveis."
+  },
+  "A2": {
+   "nota": 7.0,
+   "defeito": "Não exige explicitamente que o estudo utilize a fase do ciclo (ex: pico de crédito) como variável preditiva com horizonte de 24-48 meses, apenas como contexto descritivo."
+  },
+  "A3": {
+   "nota": 8.5,
+   "defeito": "Falta ênfase na qualidade do balanço bancário (NPLs, provisionamentos) como antecedente de 24-48 meses, focando mais no crescimento do crédito."
+  },
+  "A4": {
+   "nota": 8.5,
+   "defeito": "Não exige explicitamente a análise da sustentabilidade fiscal de longo prazo (solvência vs liquidez) como antecedente distinto."
+  },
+  "A5": {
+   "nota": 8.5,
+   "defeito": "Falta especificidade sobre a qualidade das reservas (liquidez vs quantidade) como antecedente de 24-48 meses."
+  },
+  "A6": {
+   "nota": 9.0,
+   "defeito": "A definição de 'Zombie Firms' é muito específica (ICR < 1 por 3 anos), o que pode excluir estudos que usam proxies mais amplas."
+  },
+  "A7": {
+   "nota": 8.5,
+   "defeito": "Falta exigir a análise de 'confiança institucional' (survey data) como antecedente de 24-48 meses, que é crucial para crises de confiança."
+  },
+  "A8": {
+   "nota": 9.0,
+   "defeito": "A exigência de métricas como Brier Score é boa, mas falta exigir a análise de 'estabilidade temporal' dos coeficientes (rolling window) para garantir que o modelo não quebra em regimes diferentes."
+  },
+  "A9": {
+   "nota": 8.0,
+   "defeito": "A meta de 200 estudos pode ser irrealista para uma IA com busca real, levando a tentativas de preenchimento com baixa qualidade."
+  },
+  "A10": {
+   "nota": 8.5,
+   "defeito": "A verificação de DOI é boa, mas falta exigir a verificação da 'data de publicação' vs 'data de evento' para garantir que o estudo não usa dados futuros (look-ahead bias)."
+  }
+ },
+ "fundo": {
+  "dia": "2026-12-28",
+  "rodadas": 1
+ }
+}
