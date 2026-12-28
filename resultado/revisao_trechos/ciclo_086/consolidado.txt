@@ -1,0 +1,109 @@
+A1: Falta definição operacional clara e quantitativa para "grande recessão" e "colapso", além de critérios de severidade (ex.: queda de X% no PIB) e vinculação explícita ao horizonte de 24-48 meses. | 1. Definição operacional e datável dos eventos e integração de ciclos | Definir "grande recessão" como queda acumulada do PIB real > 3% a 4% por pelo menos 6 a 8 trimestres e "colapso" como crise sistêmica (bancária/cambial) ou queda > 7% a 10%, vinculando explicitamente o horizonte de antecedência (24-48 meses) aos critérios de início do evento.
+
+A2: Falta operacionalização clara de ciclos econômicos (crédito, negócios, commodities, político-orçamentário) e métricas para medir sobreposição e desacoplamento, além de mapeamento de variáveis macro-cíclicas como antecedentes ou controles. | 1. Definição operacional e datável dos eventos e integração de ciclos | Especificar métricas operacionais para cada ciclo (ex.: hiato crédito/PIB, pico-vale, termos de troca) e regras para distinguir antecedência de coincidência com o ciclo, além de listar variáveis macro-cíclicas e sua função (exposição, controle, desfecho).
+
+A10: Falta protocolo de evidência (campos obrigatórios de localização exata, vintage, definição usada, proxy e divergência) e regras para lidar com revisões ex-post de dados, lacunas em séries temporais e estudos sem DOI formal. | 3. Blocos de indicadores e mecanismos de transmissão de 24 a 48 meses | Incluir campos obrigatórios de rastreabilidade (ID do estudo, versão/vintage, trecho citado, tabela/figura, data de acesso) e regras para tratamento de dados revisados, fontes secundárias e estudos em português ou com dados brasileiros sem DOI formal.
+
+A9: Meta de 200 estudos únicos é irrealista para o nicho específico (24-48m, economias tipo Brasil), incentivando inclusão de estudos fracos ou fora do escopo, e não especifica bases de dados, períodos de cobertura ou número mínimo de hits por string. | 6. Estratégia de busca combinada e diversificada | Revisar meta para um número mais realista ou definir critérios de corte de qualidade explícitos, além de especificar bases de dados, períodos de cobertura, janelas temporais e número mínimo de hits por string booleana.
+
+A5: Falta definição operacional de "qualidade/liquidez das reservas" e discriminação entre choques de commodities de oferta vs. demanda, além de métricas de original sin e descasamento em moeda estrangeira e composição de fluxos (FDI vs. capital de curto prazo). | 3. Blocos de indicadores e mecanismos de transmissão de 24 a 48 meses | Definir indicadores de qualidade/liquidez das reservas e métricas de desalinhamento cambial (REER) e volatilidade, além de discriminar choques de commodities e composição de fluxos de capital.
+
+A6: Falta detalhamento sobre como lidar com dados incompletos em economias emergentes (ex.: estimar ICR por setor a partir de listagens) e como a informalidade interage com políticas de crédito e transferências em momentos de crise. | 3. Blocos de indicadores e mecanismos de transmissão de 24 a 48 meses | Especificar procedimentos para estimar proxies quando dados de EBITDA/financeiras não existem e detalhar o canal específico pelo qual a informalidade afeta a transmissão de choques (ex.: queda de renda em setores formais empurra para informalidade).
+
+A3: Falta indicadores de solidez e estresse financeiro (lucratividade bancária, capital adequacy, spreads interbancários) e orientação sobre como transformar indicadores monetários e de crédito em estoques/desequilíbrios com defasagem de 24-48 meses. | 3. Blocos de indicadores e mecanismos de transmissão de 24 a 48 meses | Incluir indicadores de estresse financeiro (lucratividade, capital adequacy, spreads) e exigir transformação dos indicadores monetários e de crédito em estoques/desequilíbrios acumulados com horizonte de 24-48 meses.
+
+A7: Falta operacionalização quantitativa de interações políticas/institucionais (ex.: polarização × independência do BC) e métricas específicas para variáveis políticas/institucionais, além de critérios de inclusão mínimo para interações mensuráveis. | 3. Blocos de indicadores e mecanismos de transmissão de 24 a 48 meses | Definir métricas operacionais para interações quantitativas (ex.: polarização × independência do BC) e exigir exemplos de estudos que mensurem essas interações, além de criar um esquema de avaliação de fontes (nível de revisão, tipo de publicação, conflitos de interesse).
+
+A2: Falta mapeamento de variáveis macro-cíclicas e de como elas são usadas (exposição, controle, desfecho), com critério para não confundir movimento cíclico normal com sinal antecedente de 24-48 meses. | 3. Blocos de indicadores e mecanismos de transmissão de 24 a 48 meses | Fornecer tabela de mapeamento bloco → área (ex.: B1 = A5 externo/parada súbita, B3 = A3 monetário/juros) e regras claras de classificação, além de distinguir antecedência de coincidência com o ciclo.
+
+A10: Falta um comando explícito para a IA resumir a lista de DOIs em formato compactado para evitar estouro de tokens entre lotes e um procedimento de deduplicação por título fuzzy, arXiv/ISBN/handle e checagem de disponibilidade do documento. | 10. Execução em lotes planejada | Incluir comando explícito de "checkpoint" para validar a deduplicação antes de iniciar o lote seguinte e procedimentos de deduplicação por título fuzzy, arXiv/ISBN/handle e checagem de disponibilidade do documento.
+
+A9: Estratégia de busca não define operacionalização de resultados duplicados em múltiplas bases e gestão de bola de neve por critérios objetivos, além de não especificar datas de corte. | 6. Estratégia de busca combinada e diversificada | Definir regras de parada (ex.: saturação por bloco), limite de hits por base e adaptação de sintaxe por base (SciELO, Redalyc, Google Scholar), além de especificar datas de corte e operacionalização de resultados duplicados.
+
+A10: Falta um esquema de avaliação de fontes (nível de revisão, tipo de publicação, declaração de conflitos) e registro desses metadados para cada documento coletado. | 7. Meta, cotas, inclusão, exclusão e deduplicação | Criar um esquema de avaliação de fontes (nível de revisão, tipo de publicação, conflitos) e registrar esses metadados para cada documento coletado.
+
+A2: Falta orientação para filtrar a similaridade estrutural (ex: emergentes) durante a coleta dos lotes 1 a 6. | 2. Países comparáveis, episódios e casos sem crise | Incluir orientação para filtrar a similaridade estrutural (ex: emergentes) durante a coleta dos lotes 1 a 6.
+
+A2: Falta especificação de quais ciclos econômicos (ex.: ciclos de negócios, ciclos financeiros) são relevantes. | 1. Definição operacional e datável dos eventos e integração de ciclos | Especificar quais ciclos econômicos (ex.: ciclos de negócios, ciclos financeiros) são relevantes e como eles se r
+
+A10: Falta definir uma estratégia para lidar com estudos em idiomas diferentes do inglês. | 6. Estratégia de busca combinada e diversificada | Definir uma estratégia para lidar com estudos em idiomas diferentes do inglês (ex.: tradução, filtragem).
+
+A10: Falta definir quais fontes são elegíveis (ex: "focar em revisões sistemáticas, working papers do NBER, FMI/BCB e artigos de economia emergente", excluindo opiniões de mídia e blogs não-peer-reviewed) e critérios de exclusão por viés. | 6. Estratégia de busca combinada e diversificada | Definir quais fontes são elegíveis (ex: "focar em revisões sistemáticas, working papers do NBER, FMI/BCB e artigos de economia emergente", excluindo opiniões de mídia e blogs não-peer-reviewed) e critérios de exclusão por viés.
+
+A2: Falta explicitar a necessidade de considerar a estrutura cíclica específica da economia brasileira. | 2. Países comparáveis, episódios e casos sem crise | Incluir a necessidade de considerar a história de ciclos econômicos do Brasil e possíveis particularidades na relação entre indicadores e crises.
+
+A10: Falta estabelecer regras para inclusão de estudos em português, relatórios de bancos centrais brasileiros ou dados do BCB/IBGE sem DOI formal. | 7. Meta, cotas, inclusão, exclusão e deduplicação | Estabelecer regras para inclusão de estudos em português, relatórios de bancos centrais brasileiros ou dados do BCB/IBGE sem DOI formal.
+
+A10: Falta um protocolo de evidência (campos obrigatórios de localização exata, vintage/tempo real, definição usada, proxy e divergência, qualidade da fonte) e regra de execução para o que fazer quando a fonte é secundária, o dado é revisado ou a definição do estudo diverge da proposta. | 3. Blocos de indicadores e mecanismos de transmissão de 24 a 48 meses | Criar um protocolo de evidência (campos obrigatórios de localização exata, vintage/tempo real, definição usada, proxy e divergência, qualidade da fonte) e regra de execução para o que fazer quando a fonte é secundária, o dado é revisado ou a definição do estudo diverge da proposta.
+
+A2: Falta detalhar como a sobreposição de ciclos é tratada se houver conflito de datas. | 1. Definição operacional e datável dos eventos e integração de ciclos | Detalhar como a sobreposição de ciclos é tratada se houver conflito de datas.
+
+A2: Falta explicitar a necessidade de considerar a estrutura cíclica específica da economia brasileira. | 2. Países comparáveis, episódios e casos sem crise | Incluir a necessidade de considerar a história de ciclos econômicos do Brasil e possíveis particularidades na relação entre indicadores e crises.
+
+A2: Falta especificar se o foco é datação de ciclos (identificar quando ocorreu) ou previsão antecipada (alertar antes). Separar os critérios de amostra por país ou região (ex: "Brasil" vs "Mercados Emergentes" vs "LatAm heterogênea"). | 2. Países comparáveis, episódios e casos sem crise | Especificar se o foco é datação de ciclos (identificar quando ocorreu) ou previsão antecipada (alertar antes). Separar os critérios de amostra por país ou região (ex: "Brasil" vs "Mercados Emergentes" vs "LatAm heterogênea").
+
+A2: Falta de especificação sobre como os diferentes ciclos econômicos (de negócios, crédito, commodities, político-orçamentário) serão integrados e mensurados. | 1. Definição operacional e datável dos eventos e integração de ciclos | Incluir exemplos de métricas operacionais para cada ciclo (ex: hiato crédito/PIB, termos de troca, ano eleitoral) e como elas serão usadas para datação.
+
+A2: Falta de critério de "economia parecida" na execução. | 2. Países comparáveis, episódios e casos sem crise | Orientar a IA a filtrar a similaridade estrutural (ex: emergentes) durante a coleta dos lotes 1 a 6.
+
+A2: Falta explicitar a necessidade de considerar a estrutura cíclica específica da economia brasileira. | 2. Países comparáveis, episódios e casos sem crise | Incluir a necessidade de considerar a história de ciclos econômicos do Brasil e possíveis particularidades na relação entre indicadores e crises.
+
+A2: Falta especificar se o foco é datação de ciclos (identificar quando ocorreu) ou previsão antecipada (alertar antes). Separar os critérios de amostra por país ou região (ex: "Brasil" vs "Mercados Emergentes" vs "LatAm heterogênea"). | 2. Países comparáveis, episódios e casos sem crise | Especificar se o foco é datação de ciclos (identificar quando ocorreu) ou previsão antecipada (alertar antes). Separar os critérios de amostra por país ou região (ex: "Brasil" vs "Mercados Emergentes" vs "LatAm heterogênea").
+
+A2: Falta de especificação sobre como os diferentes ciclos econômicos (de negócios, crédito, commodities, político-orçamentário) serão integrados e mensurados. | 1. Definição operacional e datável dos eventos e integração de ciclos | Incluir exemplos de métricas operacionais para cada ciclo (ex: hiato crédito/PIB, termos de troca, ano eleitoral) e como elas serão usadas para datação.
+
+A2: Falta de critério de "economia parecida" na execução. | 2. Países comparáveis, episódios e casos sem crise | Orientar a IA a filtrar a similaridade estrutural (ex: emergentes) durante a coleta dos lotes 1 a 6.
+
+A2: Falta explicitar a necessidade de considerar a estrutura cíclica específica da economia brasileira. | 2. Países comparáveis, episódios e casos sem crise | Incluir a necessidade de considerar a história de ciclos econômicos do Brasil e possíveis particularidades na relação entre indicadores e crises.
+
+A2: Falta especificar se o foco é datação de ciclos (identificar quando ocorreu) ou previsão antecipada (alertar antes). Separar os critérios de amostra por país ou região (ex: "Brasil" vs "Mercados Emergentes" vs "LatAm heterogênea"). | 2. Países comparáveis, episódios e casos sem crise | Especificar se o foco é datação de ciclos (identificar quando ocorreu) ou previsão antecipada (alertar antes). Separar os critérios de amostra por país ou região (ex: "Brasil" vs "Mercados Emergentes" vs "LatAm heterogênea").
+
+A2: Falta de especificação sobre como os diferentes ciclos econômicos (de negócios, crédito, commodities, político-orçamentário) serão integrados e mensurados. | 1. Definição operacional e datável dos eventos e integração de ciclos | Incluir exemplos de métricas operacionais para cada ciclo (ex: hiato crédito/PIB, termos de troca, ano eleitoral) e como elas serão usadas para datação.
+
+A2: Falta de critério de "economia parecida" na execução. | 2. Países comparáveis, episódios e casos sem crise | Orientar a IA a filtrar a similaridade estrutural (ex: emergentes) durante a coleta dos lotes 1 a 6.
+
+A2: Falta explicitar a necessidade de considerar a estrutura cíclica específica da economia brasileira. | 2. Países comparáveis, episódios e casos sem crise | Incluir a necessidade de considerar a história de ciclos econômicos do Brasil e possíveis particularidades na relação entre indicadores e crises.
+
+A2: Falta especificar se o foco é datação de ciclos (identificar quando ocorreu) ou previsão antecipada (alertar antes). Separar os critérios de amostra por país ou região (ex: "Brasil" vs "Mercados Emergentes" vs "LatAm heterogênea"). | 2. Países comparáveis, episódios e casos sem crise | Especificar se o foco é datação de ciclos (identificar quando ocorreu) ou previsão antecipada (alertar antes). Separar os critérios de amostra por país ou região (ex: "Brasil" vs "Mercados Emergentes" vs "LatAm heterogênea").
+
+A2: Falta de especificação sobre como os diferentes ciclos econômicos (de negócios, crédito, commodities, político-orçamentário) serão integrados e mensurados. | 1. Definição operacional e datável dos eventos e integração de ciclos | Incluir exemplos de métricas operacionais para cada ciclo (ex: hiato crédito/PIB, termos de troca, ano eleitoral) e como elas serão usadas para datação.
+
+A2: Falta de critério de "economia parecida" na execução. | 2. Países comparáveis, episódios e casos sem crise | Orientar a IA a filtrar a similaridade estrutural (ex: emergentes) durante a coleta dos lotes 1 a 6.
+
+A2: Falta explicitar a necessidade de considerar a estrutura cíclica específica da economia brasileira. | 2. Países comparáveis, episódios e casos sem crise | Incluir a necessidade de considerar a história de ciclos econômicos do Brasil e possíveis particularidades na relação entre indicadores e crises.
+
+A2: Falta especificar se o foco é datação de ciclos (identificar quando ocorreu) ou previsão antecipada (alertar antes). Separar os critérios de amostra por país ou região (ex: "Brasil" vs "Mercados Emergentes" vs "LatAm heterogênea"). | 2. Países comparáveis, episódios e casos sem crise | Especificar se o foco é datação de ciclos (identificar quando ocorreu) ou previsão antecipada (alertar antes). Separar os critérios de amostra por país ou região (ex: "Brasil" vs "Mercados Emergentes" vs "LatAm heterogênea").
+
+A2: Falta de especificação sobre como os diferentes ciclos econômicos (de negócios, crédito, commodities, político-orçamentário) serão integrados e mensurados. | 1. Definição operacional e datável dos eventos e integração de ciclos | Incluir exemplos de métricas operacionais para cada ciclo (ex: hiato crédito/PIB, termos de troca, ano eleitoral) e como elas serão usadas para datação.
+
+A2: Falta de critério de "economia parecida" na execução. | 2. Países comparáveis, episódios e casos sem crise | Orientar a IA a filtrar a similaridade estrutural (ex: emergentes) durante a coleta dos lotes 1 a 6.
+
+A2: Falta explicitar a necessidade de considerar a estrutura cíclica específica da economia brasileira. | 2. Países comparáveis, episódios e casos sem crise | Incluir a necessidade de considerar a história de ciclos econômicos do Brasil e possíveis particularidades na relação entre indicadores e crises.
+
+A2: Falta especificar se o foco é datação de ciclos (identificar quando ocorreu) ou previsão antecipada (alertar antes). Separar os critérios de amostra por país ou região (ex: "Brasil" vs "Mercados Emergentes" vs "LatAm heterogênea"). | 2. Países comparáveis, episódios e casos sem crise | Especificar se o foco é datação de ciclos (identificar quando ocorreu) ou previsão antecipada (alertar antes). Separar os critérios de amostra por país ou região (ex: "Brasil" vs "Mercados Emergentes" vs "LatAm heterogênea").
+
+A2: Falta de especificação sobre como os diferentes ciclos econômicos (de negócios, crédito, commodities, político-orçamentário) serão integrados e mensurados. | 1. Definição operacional e datável dos eventos e integração de ciclos | Incluir exemplos de métricas operacionais para cada ciclo (ex: hiato crédito/PIB, termos de troca, ano eleitoral) e como elas serão usadas para datação.
+
+A2: Falta de critério de "economia parecida" na execução. | 2. Países comparáveis, episódios e casos sem crise | Orientar a IA a filtrar a similaridade estrutural (ex: emergentes) durante a coleta dos lotes 1 a 6.
+
+A2: Falta explicitar a necessidade de considerar a estrutura cíclica específica da economia brasileira. | 2. Países comparáveis, episódios e casos sem crise | Incluir a necessidade de considerar a história de ciclos econômicos do Brasil e possíveis particularidades na relação entre indicadores e crises.
+
+A2: Falta especificar se o foco é datação de ciclos (identificar quando ocorreu) ou previsão antecipada (alertar antes). Separar os critérios de amostra por país ou região (ex: "Brasil" vs "Mercados Emergentes" vs "LatAm heterogênea"). | 2. Países comparáveis, episódios e casos sem crise | Especificar se o foco é datação de ciclos (identificar quando ocorreu) ou previsão antecipada (alertar antes). Separar os critérios de amostra por país ou região (ex: "Brasil" vs "Mercados Emergentes" vs "LatAm heterogênea").
+
+A2: Falta de especificação sobre como os diferentes ciclos econômicos (de negócios, crédito, commodities, político-orçamentário) serão integrados e mensurados. | 1. Definição operacional e datável dos eventos e integração de ciclos | Incluir exemplos de métricas operacionais para cada ciclo (ex: hiato crédito/PIB, termos de troca, ano eleitoral) e como elas serão usadas para datação.
+
+A2: Falta de critério de "economia parecida" na execução. | 2. Países comparáveis, episódios e casos sem crise | Orientar a IA a filtrar a similaridade estrutural (ex: emergentes) durante a coleta dos lotes 1 a 6.
+
+A2: Falta explicitar a necessidade de considerar a estrutura cíclica específica da economia brasileira. | 2. Países comparáveis, episódios e casos sem crise | Incluir a necessidade de considerar a história de ciclos econômicos do Brasil e possíveis particularidades na relação entre indicadores e crises.
+
+A2: Falta especificar se o foco é datação de ciclos (identificar quando ocorreu) ou previsão antecipada (alertar antes). Separar os critérios de amostra por país ou região (ex: "Brasil" vs "Mercados Emergentes" vs "LatAm heterogênea"). | 2. Países comparáveis, episódios e casos sem crise | Especificar se o foco é datação de ciclos (identificar quando ocorreu) ou previsão antecipada (alertar antes). Separar os critérios de amostra por país ou região (ex: "Brasil" vs "Mercados Emergentes" vs "LatAm heterogênea").
+
+A2: Falta de especificação sobre como os diferentes ciclos econômicos (de negócios, crédito, commodities, político-orçamentário) serão integrados e mensurados. | 1. Definição operacional e datável dos eventos e integração de ciclos | Incluir exemplos de métricas operacionais para cada ciclo (ex: hiato crédito/PIB, termos de troca, ano eleitoral) e como elas serão usadas para datação.
+
+A2: Falta de critério de "economia parecida" na execução. | 2. Países comparáveis, episódios e casos sem crise | Orientar a IA a filtrar a similaridade estrutural (ex: emergentes) durante a coleta dos lotes 1 a 6.
+
+A2: Falta explicitar a necessidade de considerar a estrutura cíclica específica da economia brasileira. | 2. Países comparáveis, episódios e casos sem crise | Incluir a necessidade de considerar a história de ciclos econômicos do Brasil e possíveis particularidades na relação entre indicadores e crises.
+
+A2: Falta especificar se o foco é datação de ciclos (identificar quando ocorreu) ou previsão antecipada (alertar antes). Separar os critérios de amostra por país ou região (ex: "Brasil" vs "Mercados Emergentes" vs "LatAm heterogênea"). | 2. Países comparáveis, episódios e casos sem crise | Especificar se o foco é datação de ciclos (identificar quando ocorreu) ou previsão antecipada (alertar antes). Separar os critérios de amostra por país ou região (ex: "Brasil" vs "Mercados Emergentes" vs "LatAm heterogênea").
+
+A2: Falta de especificação sobre como os diferentes ciclos econômicos (de negócios, crédito, commodities, político-orçamentário) serão integrados e mens

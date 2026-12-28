@@ -1,0 +1,279 @@
+Let me analyze this task carefully.
+
+The user wants surgical revisions (edit blocks) to fix defects in a research prompt. The suggested angle for this cycle is S4: "Mecanismos de transmissão: explique por que empresas, famílias, emprego, política e instituições antecedem grandes recessões em 24 a 48 meses (canais, defasagens, estoques acumulados) e converta isso em instruções de busca e de extração verificáveis."
+
+So the focus is on transmission mechanisms — explaining why firms, households, employment, politics and institutions precede major recessions by 24-48 months (channels, lags, accumulated stocks) and converting this into verifiable search and extraction instructions.
+
+Looking at the weakest areas (from the diagnosis):
+1. A9 — estratégia de busca e cobertura (8.63) — weakest
+2. A2 — macro e ciclos (8.64)
+3. A5 — externo, câmbio e commodities (8.73)
+4. A6 — empresas, famílias e emprego (8.76)
+5. A3 — monetária, crédito e financeiro (8.79)
+6. A7 — política e instituições (8.88)
+7. A4 — fiscal e dívida (8.90)
+8. A8 — econometria e validação (8.92)
+9. A10 — integridade das fontes (9.06)
+10. A1 — definição do evento (9.30)
+
+The suggested angle S4 is about transmission mechanisms for firms, households, employment, politics and institutions (B6/B7 and B10) — which maps to A6 and A7, but also touches A2 (cycles), A5 (external), A3 (monetary/credit).
+
+The "PARA DAR 10, FALTA" section has priority over the diagnosis. Let me list those:
+- A1 (2 avaliadores): Incluir exemplos numéricos concretos de como aplicar os limiares de definição de eventos (ex.: queda de 3% do PIB real em 6 trimestres consecutivos) para tornar a operacionalização mais imediata.
+- A2 (2 avaliadores): Exigir que cada estudo extraído registre a fase do ciclo de crédito e do ciclo de negócios no momento do sinal, com métrica operacional de defasagem entre fases, para permitir testar a hipótese de desacoplamento entre ciclos.
+- A8 (2 avaliadores): Especificar testes formais de quebra estrutural (ex.: Chow, Quandt-Andrews) para mudanças de regime cambial e monetário.
+- A8 (2 avaliadores): Incluir métodos de aprendizado de máquina como Random Forest, Gradient Boosting, XGBoost e Redes Neurais, e discutir sua aplicação em previsão de recessões e crises financeiras. (Note: this is already in the prompt — section 5 mentions "aprendizado de máquina (Random Forest, Gradient Boosting, XGBoost, Redes Neurais)". So maybe the discussion part is missing — how they're applied, variable-target, predictors, evaluation metric, cross-validation strategy.)
+- A1 (1): A definição do horizonte 24-48 meses precisa de mais detalhamento sobre a defasagem de publicação e transformação dos indicadores.
+- A1 (1): o texto já atinge o nível 10 (no action needed)
+- A1 (1): O texto não especifica os limiares numéricos (ex.: % queda PIB, trimestres) para definir recessão, grande recessão e colapso, apenas menciona que serão escolhidos. (Actually the prompt does specify 3-4%, 5%, 7-10%... but the reviewer wants more explicit numeric examples)
+- A1 (1): Definição clara dos eventos e horizontes 24-48 meses. (vague)
+
+The consolidation table lists:
+1. A2 (7): quantitative model of four cycles interaction — operational definitions of peak/trough, overlap metrics, decision rules
+2. A1 (3): numeric thresholds for events
+3. A1 (3): operational dating criteria for emerging economies (Harding-Pagan, first quarter below threshold, fiscal calendar adjustment)
+4. A2 (2): each study records credit cycle phase and business cycle phase at signal, with lag metric
+5. A8 (2): formal structural break tests (Chow, Quandt-Andrews)
+6. A8 (2): ML methods with variable-target, predictors, evaluation metric, cross-validation
+7. A2 (2): statistical filters (Baxter-King, Christiano-Fitzgerald) and unified dating procedure
+
+The angle for this cycle is S4: transmission mechanisms for firms, households, employment, politics, institutions — channels, lags, accumulated stocks — converted into verifiable search and extraction instructions.
+
+So I should focus my edits on:
+1. The S4 angle: transmission mechanisms in B6/B7 and B10 — but these already have "Mecanismo de transmissão 24-48m" paragraphs. I need to deepen them: explain WHY these precede recessions (channels, lags, accumulated stocks) and convert into verifiable search/extraction instructions.
+
+2. Also address the top "PARA DAR 10, FALTA" items since they have priority:
+- A1: numeric examples of applying thresholds (e.g., 3% fall in 6 consecutive quarters)
+- A2: record credit cycle phase and business cycle phase at signal with lag metric
+- A8: Chow, Quandt-Andrews structural break tests
+- A8: ML methods discussion (variable-target, predictors, metrics, validation)
+
+Wait — but the rules say "corrija os defeitos procedentes das áreas mais fracas (a primeira da lista é a mais fraca)". The weakest areas are A9 (8.63), A2 (8.64), A5 (8.73), A6 (8.76), A3 (8.79), A7 (8.88)...
+
+But the "PARA DAR 10, FALTA" section says "prioridade sobre o diagnostico". So the A1 and A2 and A8 items listed there take priority.
+
+And the suggested angle is S4: transmission mechanisms for firms, households, employment, politics, institutions.
+
+Let me try to combine: I have max 8 edit blocks. I should:
+
+1. Address A1 numeric example (from PARA DAR 10): add a concrete numeric example of applying thresholds — e.g., in section 1, after the definitions, add an example of how to apply: "Exemplo de aplicação: se o PIB real dessazonalizado cai 0,5% no t1, 0,6% no t2..." — wait, but I can't invent numbers not in the prompt? The rule says "Não invente estudos, autores, DOIs, URLs ou números (dados, percentuais, anos, limiares) que não estejam no prompt atual." Hmm — this is about not inventing numbers. But the A1 demand asks for numeric examples like "queda de 3% do PIB real em 6 trimestres consecutivos". The prompt already has 3%, 4%, 5%, 7-10%, 6-8 trimestres, 2-3 desvios-padrão. So I can use those numbers in examples. I can construct an example using the thresholds already in the prompt: e.g., "Exemplo operacional: um episódio em que o PIB real cai do pico t0 acumulando -1,2% em dois trimestres..." — hmm, that would be inventing numbers. Let me be careful.
+
+Actually, I think the rule means: don't invent data/numbers that would be presented as facts (like "studies show X%"). Creating an illustrative example of how to apply a threshold that's already in the prompt (3% over 6 quarters) should be fine as long as I use the numbers already present: 3%, 4%, 5%, 6-8 trimestres, 7-10%, 2-3 desvios-padrão, 12 meses, 24-48 meses. The A1 demand itself gives the example: "ex.: queda de 3% do PIB real em 6 trimestres consecutivos". So I can write an example like: "Exemplo de aplicação: identifique o pico trimestral do PIB real; some as variações trimestrais do pico ao vale; se a soma atingir -3% dentro de uma janela de até 8 trimestres, o episódio qualifica como grande recessão no limiar de 3%; repita para 4% e 5% e registre o primeiro limiar atingido." That uses only numbers already in the prompt (3%, 4%, 5%, 8 trimestres). Good.
+
+2. Address A2 cycle phase registration (from PARA DAR 10, 2 avaliadores): "Exigir que cada estudo extraído registre a fase do ciclo de crédito e do ciclo de negócios no momento do sinal, com métrica operacional de defasagem entre fases". This can be added to the INTEGRAÇÃO DE CICLOS section and/or to the extraction table. But the rules say "Não remova seções obrigatórias, blocos B0 a B11, horizontes H0 a H3 e HX, colunas da tabela nem os idiomas de busca." — I can't remove columns, but can I ADD columns? The rule says don't remove columns; adding should be fine. Actually, adding a column to the table might be risky but it's an addition, not removal. The demand says "Essa informação deve ser apresentada em tabela padronizada" — so adding a column "fase_ciclo_no_sinal" would be appropriate. Let me add it to the table header and to the filling rules.
+
+Hmm, but modifying the table header means copying the exact header line and replacing it with header + new column. That's allowed (SUBSTITUIR). Let me do that carefully.
+
+3. Address A8 structural break tests (Chow, Quandt-Andrews): add to section 5, in the "Estabilidade Cross-Country e Quebras Estruturais" bullet.
+
+4. Address A8 ML methods: the prompt already lists them; the demand asks to "discutir sua aplicação" — variable-target, predictors, evaluation metric, cross-validation strategy. I can add a bullet in section 5 about registering for ML studies: variable-alvo, preditores, métrica (AUC), validação cruzada temporal.
+
+5. The S4 angle: transmission mechanisms for B6/B7 and B10 — deepen the "Mecanismo de transmissão 24-48m" paragraphs with channels, lags, accumulated stocks, and convert into search instructions (add search terms?) and extraction instructions (fields to record).
+
+Wait — the search terms lists (Português, Inglês, Espanhol) — I cannot remove languages, but can I add terms? The rule says "NÃO ... remova ... os idiomas de busca" — adding terms to a language list should be fine. But careful: each edit block must copy an exact snippet. The lists are long. I could insert after a specific term.
+
+Actually, for the S4 angle, the key is: "explique por que empresas, familias, emprego, politica e instituicoes antecedem grandes recessoes em 24 a 48 meses (canais, defasagens, estoques acumulados) e converta isso em instrucoes de busca e de extracao verificaveis."
+
+So the edits should:
+- Deepen the B6/B7 transmission mechanism paragraph: explain WHY (channels: debt service absorbs income, ICR<1 firms cut investment, hiring freezes precede unemployment, informality as buffer; lags: debt contracts fixed rates reprice slowly, maturity structure means stock accumulates over years; stocks: leverage, DSR, zombie share are slow-moving stocks).
+- Deepen the B10 transmission mechanism paragraph similarly (institutional erosion reduces policy space, investment horizon, expectations).
+- Convert into extraction instructions: e.g., require registering the accumulated stock measure (e.g., 36-month change), the channel tested in the study, the lag structure.
+- Convert into search instructions: add search terms like "corporate leverage and recession", "household debt service ratio and downturn", "zombie firms investment", "labor market leading indicators", "political institutions and crisis", etc.
+
+Also the A6 defects mention: B7 lacks operational indicators (capex/investment rate, TFP, output gap, composite leading indices CLI/IBC-Br). The A2 diagnosis also mentions this. I could add B7 operational indicators. But wait — B7 is mentioned in cotas and in B6/B7 section but the B7 indicators (investment, productivity) are not listed. The diagnosis A2 says: "B7 carece de indicadores operacionais (investimento/PIB, PTF, hiato do produto, índices líderes compostos)". Adding these would strengthen A6/A2 and fits the S4 angle (empresas, emprego). Let me add a B7 indicator list in the B6/B7 section.
+
+Also A6 defect: "falta detalhar como ela [informalidade] interage com políticas de crédito e transferências" — the prompt already has "INFORMALIDADE E TRANSMISSÃO (B6/B7)" section addressing this. OK.
+
+Also A3 defects: "Faltam indicadores de solidez e estresse financeiro (lucratividade bancária, capital adequacy, provisões, spreads interbancários, índices de estresse) e limiares operacionais de boom de crédito" and "Orientação insuficiente sobre como transformar indicadores monetários e de crédito em estoques/desequilíbrios com defasagem de 24-48 meses". The S4 angle mentions "estoques acumulados" — I could add to B4: bank soundness indicators and instruction to transform flows into accumulated stocks (e.g., 36-month cumulative credit growth, credit-to-GDP gap). The prompt already says in section 3 intro: "priorize ESTOQUE e desequilíbrio acumulado". I could add to B4: "lucratividade bancária (ROA/ROE), capital adequacy (capital/regulatório, Tier), provisões para perdas, spreads interbancários, índices de estresse financeiro" — these are named in the defects, so they're fair game as indicator names (not invented data).
+
+Hmm, but the angle is S4 specifically about empresas, famílias, emprego, política e instituições. B4 (banks) is A3. The angle says "empresas, familias, emprego, politica e instituicoes" — so B6/B7 and B10. Let me focus mainly there, but I can also touch the cycle-phase requirement (A2) which is cross-cutting.
+
+Let me also consider A9 (weakest area): meta 200+ unrealistic, no coverage periods, no minimum hits per string/base, no publication cutoff date, dedup by base, snowball criterion. The diagnosis says to fix in sections 6 and 7. But the angle for this cycle is S4... The instructions say: "proponha REVISÕES CIRÚRGICAS, em blocos de edição, que corrijam os defeitos procedentes das áreas mais fracas (a primeira da lista é a mais fraca). ... Ângulo sugerido para este ciclo: S4: Mecanismos de transmissao..."
+
+Hmm, there's tension: the weakest areas are A9, A2, A5... but the suggested angle is S4 (transmission mechanisms for firms/households/employment/politics/institutions — which maps to A6/A7 mostly). Previous cycles have covered S1-S8 and MATRIZ. The "Abordagens já tentadas" shows cycles 71-85 covered S6, S7, S8, S1, S2, S3, S4 (cycle 78), S5, S6, S7, MATRIZ, S1, S2, S3. So this cycle (86?) should be S4 again (cycle 78 was S4 by deepseek-v4.1-flash:free). The instruction says "varie" — vary approaches. So I should do S4 but differently from cycle 78.
+
+Given the angle S4, I should focus on transmission mechanisms for B6/B7 (empresas, famílias, emprego) and B10 (política e instituições), converting into verifiable search and extraction instructions. But also the "PARA DAR 10, FALTA" items have priority — A1 numeric example, A2 cycle phases, A8 structural breaks, A8 ML.
+
+Let me plan the edit blocks (max 8):
+
+Block 1 (A1 — numeric example of applying thresholds): Insert after the definitions in section 1, or after the HIERARQUIA section. Actually, better: insert after item g) or after the hierarchy. Let me insert after the "HIERARQUIA PRÉ-DEFINIDA PARA EVENTOS SOBREPOSTOS" paragraph, an "EXEMPLO NUMÉRICO DE APLICAÇÃO DOS LIMIARES" block. Using only numbers in the prompt: 3%, 4%, 5%, 6-8 trimestres, 7-10%, 2-3 desvios-padrão, 12 meses.
+
+Example text: "EXEMPLO NUMÉRICO DE APLICAÇÃO (regra única, replicável): (1) Datação do pico: identifique o último pico trimestral do PIB real dessazonalizado antes da sequência de quedas. (2) Grande recessão: some as variações trimestrais do pico ao vale; o episódio qualifica no limiar de 3% se a queda acumulada atingir 3% em até 8 trimestres; registre separadamente os resultados para 4% e 5% e para a duração de 6 a 8 trimestres. (3) Colapso: aplique o mesmo procedimento com os limiares de 7% e 10%. (4) Crise cambial: calcule o índice de pressão cambial em janela de 12 meses e marque o mês em que o índice excede 2 e 3 desvios-padrão. (5) Data de início do evento para o cálculo do horizonte: primeiro trimestre (ou mês) em que o critério é preenchido, não o pico. Registre em qual limiar o episódio entra e quais limiares alternativos também são satisfeitos."
+
+Hmm wait — "primeiro trimestre em que o critério é preenchido" vs "mês/trimestre de início" — the prompt says "regra de datação e mês/trimestre de início". The consolidation item 3 says: "Aplicar regra de 'primeiro trimestre em que o PIB real cai abaixo do limiar definido' como data de início da recessão". OK, that's consistent.
+
+Block 2 (A2 — cycle phases at signal + lag metric): Modify the "INTEGRAÇÃO DE CICLOS ECONÔMICOS E FINANCEIROS" paragraph to require: each study records the phase of credit cycle and business cycle at the moment of the signal, with operational lag metric between phases (number of quarters between credit cycle peak and business cycle peak, e.g.). And add to the extraction table a column "fase_ciclo_no_sinal" or similar. Let me do two things: (a) extend the INTEGRAÇÃO paragraph; (b) add column to table.
+
+For (a), I'll replace the last sentence of the INTEGRAÇÃO paragraph: "Se o estudo não operacionalizar a sobreposição, registre 'não mensurável' e especifique a lacuna." with an extended version adding the phase-at-signal requirement and lag metric.
+
+Actually, let me replace a larger exact snippet. The paragraph: "O estudo deve especificar como diferentes ciclos (ciclo de negócios, ciclo de crédito financeiro, ciclo de commodities e ciclo político-orçamentário) se sobrepõem e interagem. Registre se a crise resulta do desacoplamento entre o ciclo de crédito (mais longo, 8 a 15 anos) e o ciclo de negócios (mais curto, 3 a 5 anos), gerando desaceleração severa quando a fase de desalavancagem coincide com o vale do ciclo de negócios. Exija, quando o estudo permitir, métricas operacionais de datação de cada ciclo (ex.: hiato crédito/PIB para o ciclo de crédito; pico-vale para o ciclo de negócios; termos de troca para o ciclo de commodities; ano eleitoral e regras fiscais para o político-orçamentário). Se o estudo não operacionalizar a sobreposição, registre 'não mensurável' e especifique a lacuna."
+
+I can replace the final sentence: "Se o estudo não operacionalizar a sobreposição, registre "não mensurável" e especifique a lacuna." — note the prompt uses curly quotes? Let me check: the prompt shows: registre "não mensurável" e especifique a lacuna. — with straight quotes in the given text. I need to copy exactly. In the PROMPT ATUAL: 'Se o estudo não operacionalizar a sobreposição, registre "não mensurável" e especifique a lacuna.' — yes straight double quotes.
+
+New text: 'Se o estudo não operacionalizar a sobreposição, registre "não mensurável" e especifique a lacuna. FASE DO CICLO NO MOMENTO DO SINAL (obrigatório): para cada estudo extraído, registre a fase do ciclo de crédito (expansão, pico, desalavancagem/contração) e a fase do ciclo de negócios (expansão, pico, contração, vale) vigentes quando o indicador emite o sinal, e a defasagem operacional entre as duas fases (número de trimestres entre o pico do ciclo de crédito e o pico do ciclo de negócios, ou entre o sinal e o início do evento). Esses dados alimentam o campo "fase_ciclo_no_sinal" da tabela e permitem testar a hipótese de desacoplamento: um indicador só é antecedente de 24 a 48 meses se o sinal ocorrer na fase de expansão/pico do crédito e preceder o vale do ciclo de negócios em 24 a 48 meses; sinal emitido já na contração do crédito é coincidente, não antecedente.'
+
+Hmm, that's good — it also addresses "distinguir antecedência de coincidência com o ciclo" from the review.
+
+Block 3 (table column): Replace the table header line to add "fase_ciclo_no_sinal" column. The header: "id_lote | bloco_principal | blocos_secundarios | titulo | autores | ano | veiculo | tipo | DOI | URL | idioma | paises_amostra | periodo_amostra | evento_previsto | definicao_do_evento | regime_cambial | horizonte_testado | serve_24_48m | justificativa_horizonte | indicadores_testados | metodo | validacao_fora_amostra | dados_tempo_real | n_eventos_crise | metricas_reportadas | falsos_alarmes | caso_sem_crise | principais_achados | limitacoes | nivel_leitura | grau_evidencia | verificacao_DOI_URL | observacoes"
+
+I'll insert "fase_ciclo_no_sinal" after "regime_cambial" or after "definicao_do_evento". Let me put it after "regime_cambial |" — new: "... | definicao_do_evento | regime_cambial | fase_ciclo_no_sinal | horizonte_testado | ...". And add a filling rule: 'campo "fase_ciclo_no_sinal": preencha com a fase do ciclo de crédito e do ciclo de negócios no momento do sinal e a defasagem em trimestres entre fases (ex.: "crédito: pico; negócios: expansão; defasagem: 4 trimestres"); se o estudo não informar, "não reportado".'
+
+Wait — "ex.: crédito: pico; negócios: expansão; defasagem: 4 trimestres" — is "4 trimestres" an invented number? It's an example format, not a factual claim. The rule says don't invent numbers (dados, percentuais, anos, limiares) not in the prompt. A "4 trimestres" example might be borderline. To be safe, I can write the format without a specific number: (ex.: "crédito: pico; negócios: expansão; defasagem: N trimestres"). Or just describe. Let me avoid specific numbers in examples where possible, or use ones from the prompt (24 a 48 meses, 12 meses, 6 a 8 trimestres).
+
+Block 4 (A8 — structural break tests): Replace the bullet "- Estabilidade Cross-Country e Quebras Estruturais: Registre se o modelo foi testado em mudanças de regime cambial/monetário e se os parâmetros se mantêm estáveis entre economias emergentes comparáveis." with an extended version specifying Chow and Quandt-Andrews tests with p-value and estimated break date.
+
+New: "- Estabilidade Cross-Country e Quebras Estruturais: Registre se o modelo foi testado em mudanças de regime cambial/monetário e se os parâmetros se mantêm estáveis entre economias emergentes comparáveis. Especifique o teste formal de quebra estrutural utilizado: Chow (ponto de quebra pré-definido, ex.: mudança de regime cambial) ou Quandt-Andrews (busca de ponto de quebra desconhecido); transcreva o p-valor e a data estimada da quebra. Se o estudo não reportar teste formal, registre 'não testado'."
+
+Block 5 (A8 — ML application details): The prompt lists ML methods in section 5 first paragraph. Add a bullet or extend about ML registration: variable-target, predictors, evaluation metric, validation strategy. Insert after the "Métricas Reportadas" bullet or after "Salvaguardas contra Sobreajuste". Let me insert a new bullet after "Salvaguardas contra Sobreajuste (Overfitting)":
+
+"--- Métodos de Aprendizado de Máquina: para estudos com Random Forest, Gradient Boosting, XGBoost ou Redes Neurais, registre a variável-alvo (definição do evento e horizonte), as variáveis preditoras, a métrica de avaliação (ex.: AUROC fora da amostra) e a estratégia de validação (validação cruzada temporal, leave-one-country-out); sem validação temporal explícita, o grau de evidência máximo é B."
+
+Hmm, "o grau de evidência máximo é B" — the prompt already has a similar rule for sample size. Adding another rule is fine.
+
+Block 6 (S4 — B6/B7 transmission mechanism deepening): Replace the "Mecanismo de transmissão 24-48m" paragraph of B6/B7 with a deeper version explaining channels, lags, stocks:
+
+Current: "Mecanismo de transmissão 24-48m: A deterioração do balanço microeconômico (acúmulo de dívidas a juros altos, compressão de margens e rigidez no emprego) é um processo de gestação lenta. O comprometimento financeiro inicial não gera inadimplência imediata, mas exaure a capacidade de absorção de choques de empresas e famílias 2 a 4 anos antes do colapso."
+
+New: deepen with: why stocks precede — debt stocks (alavancagem, DSR) accumulate slowly because contracts have multi-year maturities and repricing is gradual; ICR<1 firms survive while rates are low and roll over, cut investment and hiring first (employment is a lagging margin because adjustment via hours/hiring freeze precedes layoffs); households cut durables first; informality buffers consumption but erodes the fiscal base. Convert into extraction: register the stock measure and its accumulation window (e.g., variation in 36 months), the channel tested, and the lag between signal and event.
+
+Let me draft: "Mecanismo de transmissão 24-48m: A deterioração do balanço microeconômico (acúmulo de dívidas a juros altos, compressão de margens e rigidez no emprego) é um processo de gestação lenta. O comprometimento financeiro inicial não gera inadimplência imediata, mas exaure a capacidade de absorção de choques de empresas e famílias 2 a 4 anos antes do colapso. Canais e defasagens a registrar: (i) ESTOQUE, não fluxo — alavancagem, DSR e parcela de empresas com ICR < 1 são estoques que se acumulam ao longo de contratos com prazos plurianuais e reprecificação gradual, por isso movem 24 a 48 meses antes da inadimplência agregada; registre a janela de acumulação usada pelo estudo (ex.: variação em 36 meses); (ii) canal de investimento — empresas com cobertura de juros fraca cortam capex e contratações antes de reduzir produção, de modo que investimento, utilização da capacidade e vagas antecedem o desemprego; (iii) canal de consumo — famílias reduzem bens duráveis antes do desemprego efetivo, porque o servimento da dívida consome renda futura; (iv) canal de informalidade — a informalidade amortece o consumo mas corrói a base fiscal e previdenciária, transferindo o custo para o bloco B2. Para cada estudo, registre qual canal é testado, o estoque acumulado usado como preditor e a defasagem estimada entre o sinal e o evento."
+
+That's a good S4 block. Uses "36 meses" — is that in the prompt? Yes: section 3 says "variação em 12 ou 36 meses". Good. "ICR < 1" is in the prompt. "2 a 4 anos" is in the prompt.
+
+Block 7 (S4 — B10 transmission mechanism deepening): Replace the B10 "Mecanismo de transmissão 24-48m" paragraph:
+
+Current: "Mecanismo de transmissão 24-48m: Deteriorações institucionais e instabilidade política corroem a capacidade de resposta a choques fiscais e macroeconômicos, afetam o horizonte de investimento produtivo e desancoram expectativas antes que a crise produtiva se materialize."
+
+New: deepen: channels — (i) policy response capacity: fragmentation and polarization delay fiscal adjustment and monetary response, so vulnerabilities accumulate (stocks: debt, credit gap) instead of being corrected; (ii) investment horizon: uncertainty raises option value of waiting, cutting capex 24-48m before output falls; (iii) expectations/term premium: institutional risk raises sovereign risk premium and shortens debt maturity (link to B2/B3); (iv) endogeneity warning. Convert into extraction: register which channel, the stock affected, the lag.
+
+Draft: "Mecanismo de transmissão 24-48m: Deteriorações institucionais e instabilidade política corroem a capacidade de resposta a choques fiscais e macroeconômicos, afetam o horizonte de investimento produtivo e desancoram expectativas antes que a crise produtiva se materialize. Canais e defasagens a registrar: (i) canal de capacidade de resposta — polarização e fragmentação atrasam o ajuste fiscal e a resposta monetária, de modo que desequilíbrios acumulados (dívida, hiato crédito/PIB) seguem crescendo em vez de serem corrigidos; o efeito sobre o PIB aparece quando o estoque atinge limite de financiamento, 24 a 48 meses depois; (ii) canal de investimento — incerteza eleva o valor de esperar e adia capex e contratações, antecedendo a queda de atividade; (iii) canal de prêmio de risco — risco institucional eleva o prêmio soberano e encurta o prazo da dívida, transmitindo o choque aos blocos B2, B3 e B9; (iv) canal reputacional eleitoral — ciclos eleitorais produzem expansão fiscal temporária cuja reversão chega ao PIB com defasagem. Para cada estudo, registre o canal testado, o estoque ou desequilíbrio acumulado afetado e a defasagem estimada entre a deterioração institucional e o evento; sinal institucional sem canal identificável não conta como antecedente, apenas como contexto."
+
+Block 8 (S4 — search instructions): Add search terms for transmission mechanisms to the language lists? Or add to the PROTOCOLO DE BUSCA a requirement to search for channel-specific strings. The angle says "converta isso em instruções de busca e de extracao verificáveis". So I should add search instructions. Options:
+- Insert after the Espanhol list: a new paragraph "Strings de mecanismo de transmissão (B6/B7 e B10): acrescente às strings booleanas termos de canal..." 
+- Or add terms to each language list.
+
+Adding to the lists requires copying exact snippets from the lists. E.g., Portuguese list ends with "...informalidade; custo unitário do trabalho." I can insert after that: "; alavancagem corporativa e recessão; comprometimento de renda das famílias; empresas zumbis e investimento; mercado de trabalho como indicador líder; incerteza e investimento; polarização e prêmio de risco soberano; capacidade de resposta de política."
+
+Hmm, but the rule says don't remove languages — adding terms is fine. But maybe a more surgical approach: insert a new paragraph after the Espanhol list (before "PROTOCOLO DE BUSCA COM STRINGS E FILTROS:") that adds channel-based search instructions in all three languages. That's one block instead of three.
+
+Draft: "TERMOS DE MECANISMO DE TRANSMISSÃO (acrescentar às strings de B6/B7 e B10): Português: alavancagem corporativa e recessão; cobertura de juros e investimento; comprometimento de renda e consumo; empresas zumbis e produtividade; mercado de trabalho indicador líder; incerteza de política e investimento; polarização e prêmio de risco; capacidade de resposta de política econômica. Inglês: corporate leverage and recession; interest coverage and investment; household debt service and consumption; zombie firms and productivity; labor market leading indicators; policy uncertainty and investment; polarization and sovereign risk; policy response capacity. Espanhol: apalancamiento corporativo y recesión; cobertura de intereses e inversión; servicio de deuda de los hogares y consumo; empresas zombis y productividad; mercado laboral indicador adelantado; incertidumbre de política e inversión; polarización y prima de riesgo; capacidad de respuesta de política económica."
+
+That converts the mechanism angle into search instructions in all three languages without touching the existing lists.
+
+Now, that's 8 blocks. Let me also consider whether to address A9 (weakest area) — the diagnosis says A9 is weakest (8.63). But the angle is S4. Hmm. The task says: "corrija os defeitos procedentes das áreas mais fracas (a primeira da lista é a mais fraca)" and then gives the suggested angle S4. There's a conflict: A9 is the weakest but S4 is about transmission mechanisms (A6/A7 mostly). 
+
+Wait — let me re-read: "Ângulo sugerido para este ciclo: S4: Mecanismos de transmissao: explique por que empresas, familias, emprego, politica e instituicoes antecedem grandes recessoes em 24 a 48 meses (canais, defasagens, estoques acumulados) e converta isso em instrucoes de busca e de extracao verificaveis."
+
+So the angle is explicitly S4. The "PARA DAR 10, FALTA" has priority over the diagnosis. The PARA DAR 10 items are A1 (numeric examples), A2 (cycle phases), A8 (structural breaks), A8 (ML). So my blocks 1-5 address those, and blocks 6-8 address S4. That's a good balance. 
+
+But should I also address A9 since it's the weakest? The A9 defects: meta 200+ unrealistic; no coverage periods, windows, minimum hits; no publication cutoff; dedup by base; snowball criterion. Hmm. With max 8 blocks, I need to choose. The instructions say the angle is S4 and PARA DAR 10 has priority. But the "defeitos apontados" section lists A9 first as weakest. The task says "corrija os defeitos procedentes das áreas mais fracas (a primeira da lista é a mais fraca)" — so A9 defects should be addressed... but the angle S4 doesn't cover A9.
+
+Let me think about what a good answer looks like: 8 blocks max. I could do:
+1. A1 numeric example (PARA DAR 10, 2 avaliadores)
+2. A2 cycle phases at signal (PARA DAR 10, 2 avaliadores)
+3. Table column for cycle phase (supports #2)
+4. A8 structural breaks (PARA DAR 10, 2 avaliadores)
+5. A8 ML application details (PARA DAR 10, 2 avaliadores)
+6. S4: B6/B7 mechanism deepening
+7. S4: B10 mechanism deepening
+8. S4: search terms for mechanisms
+
+That's 8. Alternatively, I could merge #2 and #3 (do the cycle phase requirement in the INTEGRAÇÃO section and add the column in the same... no, they're different locations, need separate blocks).
+
+Alternatively, drop one of the A8 blocks and add an A9 block? The A9 fix (meta as ceiling, coverage periods, hits per base, cutoff date) is in the diagnosis as the weakest area. Hmm. But the "PARA DAR 10, FALTA" explicitly says "prioridade sobre o diagnostico". And the angle is S4. I think the 8 blocks above are well-justified. But let me reconsider: maybe I can combine the A8 ML block into the structural break block? They're both in section 5 but different locations. The ML methods are mentioned in the first paragraph of section 5; the structural breaks in the bullets. I could do one block that replaces the "Estabilidade Cross-Country" bullet and adds both? No — the ML registration is a separate bullet; I could insert it as a new bullet right after "Salvaguardas contra Sobreajuste" — that's an INSERIR_DEPOIS block. And structural breaks is a SUBSTITUIR block. Two blocks.
+
+Could I fit an A9 block by cutting something? Let me weigh: A9 is the weakest area per the diagnosis (8.63). The A9 defects: (i) meta 200+ irrealista → rewrite as ceiling; (ii) no coverage periods/windows/min hits; (iii) no cutoff date, dedup by base, snowball criterion. The section 7 already says "Cotas são MÍNIMOS ORIENTATIVOS; se um bloco tiver pouca evidência de qualidade, registre a lacuna em vez de completar com itens fracos." — partially addresses (i). The section 6 protocol asks for strings, filters, number of results, base — partially addresses (ii) but not coverage periods or minimum hits.
+
+Hmm. Given the angle is S4 and PARA DAR 10 has priority, and I have 8 blocks, I'll prioritize:
+- PARA DAR 10 items: A1 example (1 block), A2 cycle phases (1-2 blocks), A8 structural breaks (1 block), A8 ML (1 block) = 4-5 blocks
+- S4 angle: B6/B7 mechanism (1 block), B10 mechanism (1 block), search terms (1 block) = 3 blocks
+- Total: 7-8 blocks.
+
+If I use 8 blocks: 5 for PARA DAR 10 (including table column) + 3 for S4. That fills the max. A9 would be left out — but previous cycles (71, 80) already addressed S6 (which might be A9-related?) and the diagnosis A9 items were partially addressed. Actually, looking at "Abordagens já tentadas", S6 was done twice (cycles 71 and 80). The S-labels likely map to areas: S1=A1? S2=A2? ... Actually the mapping might be S1→A1, S2→A2, ..., S10→A10? But there are only S1-S8 mentioned plus MATRIZ. Hmm, S4 was done in cycle 78 (by deepseek-v4.1-flash:free). The instruction says "varie" — so I should do S4 differently from cycle 78.
+
+Actually wait, maybe the S-numbers don't map to A-numbers. The angle S4 is described as "Mecanismos de transmissao: explique por que empresas, familias, emprego, politica e instituicoes antecedem grandes recessoes" — this is about transmission mechanisms for micro/political blocks (A6, A7). So S4 ≠ A4. The S-labels seem to be different "angles" or "sections" of the prompt. S4 = transmission mechanisms angle.
+
+OK here's my final plan for 8 blocks:
+
+**Block 1 (A1 — numeric application example):** INSERIR_DEPOIS the hierarchy paragraph (or after item g). Actually, better placement: right after the "HIERARQUIA PRÉ-DEFINIDA PARA EVENTOS SOBREPOSTOS" paragraph, before "INTEGRAÇÃO DE CICLOS". Insert "EXEMPLO NUMÉRICO DE APLICAÇÃO DOS LIMIARES (regra replicável): ..." 
+
+Let me draft it carefully using only numbers present in the prompt:
+- 3%, 4%, 5% (grande recessão)
+- 6 a 8 trimestres (duração)
+- 7% a 10% (colapso)
+- 2 ou 3 desvios-padrão (crise cambial, parada súbita)
+- 12 meses (desvalorização)
+- dois ou mais trimestres consecutivos (recessão)
+
+Draft: "EXEMPLO NUMÉRICO DE APLICAÇÃO DOS LIMIARES (regra replicável): (1) Marque o pico trimestral do PIB real dessazonalizado imediatamente anterior à primeira queda. (2) Recessão: confirme dois ou mais trimestres consecutivos de queda. (3) Grande recessão: acumule as variações trimestrais do pico ao vale; o episódio qualifica no limiar de 3% se a queda acumulada atingir 3% em até 8 trimestres; repita o cálculo para 4% e 5% e registre o menor limiar satisfeito e a duração em trimestres (limiar de duração: 6 a 8 trimestres). (4) Colapso: mesmo procedimento com os limiares de 7% e 10%. (5) Crise cambial: calcule o índice de pressão cambial em janela móvel de 12 meses e registre o primeiro mês em que o índice excede 2 e 3 desvios-padrão da média. (6) Data de início do evento para o cálculo do horizonte: o primeiro trimestre (ou mês) em que o critério é preenchido — não o pico. Registre sempre, no campo definicao_do_evento, o limiar efetivamente usado pelo estudo e quais limiares alternativos o episódio também satisfaz."
+
+Good — all numbers from the prompt. This addresses A1 (2 avaliadores) and the consolidation item 2 and 3.
+
+**Block 2 (A2 — cycle phase at signal):** SUBSTITUIR the last sentence of the INTEGRAÇÃO paragraph.
+
+Exact snippet: "Se o estudo não operacionalizar a sobreposição, registre "não mensurável" e especifique a lacuna."
+
+New: "Se o estudo não operacionalizar a sobreposição, registre "não mensurável" e especifique a lacuna. FASE DO CICLO NO MOMENTO DO SINAL (obrigatório em todos os estudos): registre a fase do ciclo de crédito (expansão, pico, desalavancagem) e a fase do ciclo de negócios (expansão, pico, contração, vale) vigentes quando o indicador emite o sinal, e a defasagem operacional entre as duas fases (número de trimestres entre o pico do crédito e o pico dos negócios, ou entre o sinal e o início datado do evento), no campo "fase_ciclo_no_sinal". Isso permite testar a hipótese de desacoplamento e separar antecedência de coincidência: sinal emitido ainda na expansão ou no pico do crédito, precedendo o início do evento em 24 a 48 meses, é antecedente; sinal emitido já na desalavancagem do crédito ou na contração dos negócios é coincidente e deve ser classificado em H0 ou H1, nunca como evidência de 24 a 48 meses."
+
+Wait — "nunca como evidência de 24 a 48 meses" — hmm, the horizon is defined by temporal distance, not by cycle phase. But the point is: if the signal coincides with the downturn, it's not a 24-48m leading indicator. Actually the horizon classification is by the study's tested horizon. Let me soften: "sinal emitido já na desalavancagem do crédito ou na contração dos negócios é coincidente com o ciclo e deve ser anotado como tal, ainda que o estudo reporte horizonte longo." That's better — it doesn't override the H-classification rules but adds the annotation.
+
+**Block 3 (table column):** SUBSTITUIR the header line, adding "fase_ciclo_no_sinal" after "regime_cambial".
+
+Exact: "id_lote | bloco_principal | blocos_secundarios | titulo | autores | ano | veiculo | tipo | DOI | URL | idioma | paises_amostra | periodo_amostra | evento_previsto | definicao_do_evento | regime_cambial | horizonte_testado | serve_24_48m | justificativa_horizonte | indicadores_testados | metodo | validacao_fora_amostra | dados_tempo_real | n_eventos_crise | metricas_reportadas | falsos_alarmes | caso_sem_crise | principais_achados | limitacoes | nivel_leitura | grau_evidencia | verificacao_DOI_URL | observacoes"
+
+New: same with "| fase_ciclo_no_sinal |" inserted after "regime_cambial |".
+
+**Block 4 (filling rule for the new column):** INSERIR_DEPOIS the "campo caso_sem_crise" rule or add to "Regras de preenchimento". Let me insert after the "campo 'falsos_alarmes'" rule:
+
+Exact snippet to anchor: '- campo "falsos_alarmes": registre métricas como taxa de falsos positivos, alarmes perdidos, ou a discussão qualitativa de episódios de alerta sem crise; se ausente, "não reportado".'
+
+Insert after: '- campo "fase_ciclo_no_sinal": preencha com a fase do ciclo de crédito e do ciclo de negócios no momento do sinal e a defasagem em trimestres entre as fases (ex.: "crédito: pico; negócios: expansão; defasagem entre picos: não reportado"); se o estudo não informar as fases, "não reportado"; se informar apenas uma, registre-a e anote a ausência da outra.'
+
+Hmm, actually maybe I should combine blocks 3 and 4? No — they're in different places (header vs. rules). Two blocks needed. But wait, do I really need the filling rule? It makes it verifiable. Yes, keep it. But that uses 2 of my 8 blocks for the column. Alternatively, I could skip the filling rule and mention the field format in block 2. Let me see: block 2 already says "no campo 'fase_ciclo_no_sinal'". The filling rule adds the format and the "não reportado" default. I think it's worth it, but let me count blocks:
+
+1. A1 numeric example (insert)
+2. A2 cycle phase requirement (substitute)
+3. Table header column (substitute)
+4. Filling rule for column (insert)
+5. A8 structural breaks (substitute)
+6. A8 ML details (insert)
+7. S4 B6/B7 mechanism (substitute)
+8. S4 B10 mechanism (substitute)
+9. S4 search terms (insert)
+
+That's 9 — one too many. I need to cut one. Options:
+- Merge the filling rule into block 2 (mention format there) and drop block 4. Then block 2's text includes the format. OK.
+- Or drop the search terms block — but the angle explicitly says "converta isso em instruções de busca e de extracao verificaveis" — search instructions are essential to the angle.
+- Or merge A8 ML into the structural break edit? They're in different spots. The "Estabilidade Cross-Country" bullet is right after "Métricas Reportadas" bullet. The ML insert could go after "Salvaguardas contra Sobreajuste" bullet. Hmm, actually I could insert the ML bullet right after the "Estabilidade" bullet in the same edit? No — the structural break edit is a SUBSTITUIR of the Estabilidade bullet; I could append the ML bullet within the same substitution (replace the Estabilidade bullet with: extended Estabilidade bullet + new ML bullet). That works! One block covers both A8 items.
+
+Let me do that: Block 5 = SUBSTITUIR the Estabilidade bullet with extended version + new ML bullet appended.
+
+Then:
+1. A1 numeric example (insert after hierarchy paragraph)
+2. A2 cycle phase requirement (substitute last sentence of INTEGRAÇÃO)
+3. Table header column (substitute)
+4. Filling rule for column (insert after falsos_alarmes rule)
+5. A8 structural breaks + ML bullet (substitute Estabilidade bullet)
+6. S4 B6/B7 mechanism (substitute)
+7. S4 B10 mechanism (substitute)
+8. S4 search terms (insert after Espanhol list)
+
+That's 8. 
+
+Now let me verify exact snippets from the prompt:
+
+Block 1 anchor (INSERIR_DEPOIS): The hierarchy paragraph ends with: "Isso evita dupla contagem e permite comparar estudos que usam definições diferentes." — I'll insert after that sentence. The snippet must be at least one full sentence, copied exactly. Let me use: "Registre TODOS os eventos preenchidos no campo "evento_previsto", mas atribua o evento principal segundo essa hierarquia. Isso evita dupla contagem e permite comparar estudos que usam definições diferentes."
+
+Block 2 anchor (SUBSTITUIR): "Se o estudo não operacionalizar a sobreposição, registre "não mensurável" e especifique a lacuna." — exact from prompt. Note: in the prompt it's within the INTEGRAÇÃO paragraph. Good.
+
+Block 3 anchor (SUBSTITUIR): the full header line. Let me copy it exactly:
+"id_lote | bloco_principal | blocos_secundarios | titulo | autores | ano | veiculo | tipo | DOI | URL | idioma | paises_amostra | periodo_amostra | evento_previsto | definicao_do_evento | regime_cambial | horizonte_testado | serve_24_48m | justificativa_horizonte | indicadores_testados | metodo | validacao_fora_amostra | dados_tempo_real | n_eventos_crise | metricas_reportadas | falsos_alarmes | caso_sem_crise | principais_achados | limitacoes | nivel_leitura | grau_evidencia | verificacao_DOI_URL | observacoes"
+
+New: insert "fase_ciclo_no_sinal | " after "regime_cambial | ".
+
+Block 4 anchor (INSERIR_DEPOIS): '- campo "falsos_alarmes": registre métricas como taxa de falsos positivos, alarmes perdidos, ou a discussão qualitativa de episódios de alerta sem crise; se ausente, "não reportado".'
+
+Block 5 anchor (SUBSTITUIR): "- Estabilidade Cross-Country e Quebras Estruturais: Registre se o modelo foi testado em mudanças de regime cambial/monetário e se os parâmetros se mantêm estáveis entre economias emergentes comparáveis."
+
+New: "- Estabilidade Cross-Country e Quebras Estruturais: Registre se o modelo foi testado em mudanças de regime cambial/monetário e se os parâmetros se mantêm estáveis entre economias emergentes comparáveis. Especifique o teste formal de quebra estrutural reportado: Chow (quebra em data pré-definida, ex.: mudança de regime cambial ou de regra monetária) ou Quandt-Andrews (busca da quebra em data desconhecida); transcreva o p-valor e a data estimada da quebra. Sem teste formal, registre "não testado".
+- Aprendizado de Máquina: para estudos com Random Forest, Gradient Boosting, XGBoost ou Redes Neurais, registre a variável-alvo (evento e horizonte), as variáveis preditoras, a métrica de avaliação (ex.: AUROC fora da amostra)
