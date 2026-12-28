@@ -1,0 +1,54 @@
+{
+ "label": "vireonix:auto",
+ "tentativas": [
+  {
+   "t": "28/12 06:24:07",
+   "texto": "{\"A1\": {\"nota\": 9.0, \"defeito\": \"Não especifica como distinguir recessão cíclica profunda de colapso quando a crise financeira é tardia (após 48m do início da queda do PIB), deixando uma zona cinzenta na hierarquia de eventos sobrepostos.\"}, \"A2\": {\"nota\": 8.5, \"defeito\": \"O protocolo de integração de ciclos exige métricas de sobreposição (correlação cruzada móvel, lead/lag) mas não define limiares mínimos de significância estatística nem como resolver ciclos de periodicidade muito diferente (ex.: crédito 8-15 anos vs. negócios 3-5 anos) em janelas de 24-48 meses.\"}, \"A3\": {\"nota\": 7.5, \"defeito\": \"Os blocos B3 e B4 listam indicadores e mecanismos mas não exigem que o estudo especifique a defasagem ótima entre o indicador monetário/creditício e o evento, nem como separar efeito de antecipação de reação política (ex.: BC elevando juros em resposta a choques passados vs. sinalizando choques futuros).\"},}, \"A4\": {\"nota\": 8.5, \"defeito\": \"Não exige que o estudo distinga dívida em moeda local de moeda estrangeira quando o país tem parcela significativa de dívida indexada ao câmbio (como no Brasil), o que altera radicalmente o mecanismo de transmissão em crises de dívida.\"}, \"A5\": {\"nota\": 8.5, \"defeito\": \"A distinção entre choques de oferta e demanda em commodities é exigida, mas não há orientação sobre como medir o canal de segunda rodada (ex.: feedback fiscal-procíclico quando a receita de royalties cai e o governo corta gastos, amplificando a recessão).\"}, \"A6\": {\"nota\": 9.0, \"defeito\": \"Os fallbacks para dados de empresas zumbis e fragilidade corporativa são bem detalhados, mas falta orientar o avaliador sobre como ponderar a qualidade preditiva quando o proxy tem viés de sobrevivência conhecido (empresas listadas) em amostra predominantemente de MPEs.\"}, \"A7\": {\"nota\": 9.0, \"defeito\": \"O protocolo de endogeneidade é bem definido, mas não exige que o estudo especifique se a variação institucional é exógena (ex.: turnover não planejado por morte) ou endógena ao ciclo (ex.: demissão de BC após perda de reservas), o que é crucial para inferência causal.\"}, \"A8\": {\"nota\": 8.5, \"defeito\": \"A seção cobre métodos e validação extensivamente, mas não exige que o estudo reporte intervalos de confiança ou bandas de incerteza para as métricas de desempenho preditivo (AUROC, Brier Score), o que é essencial para comparar estudos com amostras de tamanhos muito diferentes.\"}, \"A9\": {\"nota\": 9.0, \"defeito\": \"A estratégia de busca é muito completa em termos de strings e bases, mas não inclui critérios explícitos de triagem por título/resumo (pré-filtros de inclusão/exclusão antes da leitura completa), o que pode gerar gargalo operacional ao processar centenas de hits.\"}, \"A10\": {\"nota\": 9.5, \"defeito\": \"Regras de integridade e execução são exemplares; a única lacuna menor é a ausência de instrução sobre como lidar com estudos que reportam resultados contraditórios em especificações alternativas do mesmo paper (prerregisto interno vs. specification curve).\"}}\n\nPARA_10_FALTA | A3 | Falta exigir que cada estudo registre a defasagem ótima estimada entre o indicador monetário/creditício e o evento, com teste formal de robustez da defasagem (ex.: função de impulso-resposta ou gráfico de desempenho por horizonte), e que distinga antecipação informada de reação política ao ciclo.",
+   "status": "recebida"
+  }
+ ],
+ "valido": true,
+ "concluido": true,
+ "notas": {
+  "A1": {
+   "nota": 9.0,
+   "defeito": "Não especifica como distinguir recessão cíclica profunda de colapso quando a crise financeira é tardia (após 48m do início da queda do PIB), deixando uma zona cinzenta na hierarquia de eventos sobrepostos."
+  },
+  "A2": {
+   "nota": 8.5,
+   "defeito": "O protocolo de integração de ciclos exige métricas de sobreposição (correlação cruzada móvel, lead/lag) mas não define limiares mínimos de significância estatística nem como resolver ciclos de periodicidade muito diferente (ex.: crédito 8-15 anos vs. negócios 3-5 anos) em janelas de 24-48 meses."
+  },
+  "A3": {
+   "nota": 7.5,
+   "defeito": "Os blocos B3 e B4 listam indicadores e mecanismos mas não exigem que o estudo especifique a defasagem ótima entre o indicador monetário/creditício e o evento, nem como separar efeito de antecipação de reação política (ex.: BC elevando juros em resposta a choques passados vs. sinalizando choques futuros)."
+  },
+  "A4": {
+   "nota": 8.5,
+   "defeito": "Não exige que o estudo distinga dívida em moeda local de moeda estrangeira quando o país tem parcela significativa de dívida indexada ao câmbio (como no Brasil), o que altera radicalmente o mecanismo de transmissão em crises de dívida."
+  },
+  "A5": {
+   "nota": 8.5,
+   "defeito": "A distinção entre choques de oferta e demanda em commodities é exigida, mas não há orientação sobre como medir o canal de segunda rodada (ex.: feedback fiscal-procíclico quando a receita de royalties cai e o governo corta gastos, amplificando a recessão)."
+  },
+  "A6": {
+   "nota": 9.0,
+   "defeito": "Os fallbacks para dados de empresas zumbis e fragilidade corporativa são bem detalhados, mas falta orientar o avaliador sobre como ponderar a qualidade preditiva quando o proxy tem viés de sobrevivência conhecido (empresas listadas) em amostra predominantemente de MPEs."
+  },
+  "A7": {
+   "nota": 9.0,
+   "defeito": "O protocolo de endogeneidade é bem definido, mas não exige que o estudo especifique se a variação institucional é exógena (ex.: turnover não planejado por morte) ou endógena ao ciclo (ex.: demissão de BC após perda de reservas), o que é crucial para inferência causal."
+  },
+  "A8": {
+   "nota": 8.5,
+   "defeito": "A seção cobre métodos e validação extensivamente, mas não exige que o estudo reporte intervalos de confiança ou bandas de incerteza para as métricas de desempenho preditivo (AUROC, Brier Score), o que é essencial para comparar estudos com amostras de tamanhos muito diferentes."
+  },
+  "A9": {
+   "nota": 9.0,
+   "defeito": "A estratégia de busca é muito completa em termos de strings e bases, mas não inclui critérios explícitos de triagem por título/resumo (pré-filtros de inclusão/exclusão antes da leitura completa), o que pode gerar gargalo operacional ao processar centenas de hits."
+  },
+  "A10": {
+   "nota": 9.5,
+   "defeito": "Regras de integridade e execução são exemplares; a única lacuna menor é a ausência de instrução sobre como lidar com estudos que reportam resultados contraditórios em especificações alternativas do mesmo paper (prerregisto interno vs. specification curve)."
+  }
+ }
+}

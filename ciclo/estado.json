@@ -4247,8 +4247,8 @@
  "inicio": "24/12 00:36",
  "github": {
   "job_aberto": "52245577472-1-1798441864",
-  "minutos_job_parcial": 132,
-  "minutos_usados": 2794,
+  "minutos_job_parcial": 137,
+  "minutos_usados": 2799,
   "teto_minutos": 1000000.0,
   "minutos_fechados": 2662,
   "jobs": [
@@ -4476,8 +4476,33 @@
  "em_curso": {
   "ciclo": 88,
   "dir": "ciclo/ciclo_088",
-  "fase": "gerando",
+  "fase": "comparando",
   "vigente_antes": "v082_MATRIZ",
-  "inicio": "28/12 05:43"
+  "inicio": "28/12 05:43",
+  "g": {
+   "gerador": "gemini:gemini-3.8-flash",
+   "estrategia": "S6",
+   "estrategia_desc": "Comparabilidade e regimes: detalhe como regimes cambiais, fiscais e institucionais diferentes mudam os antecedentes, e peca estudos que testem se indicadores de A6 e A7 funcionam em economias comparaveis ao Brasil.",
+   "rejeitadas": [
+    {
+     "gerador": "mistral:ministral-14b-latest",
+     "estrategia": "S6",
+     "problemas": [
+      "8 blocos de edicao, nenhum trecho localizado no prompt atual"
+     ]
+    }
+   ]
+  },
+  "comparacao_inicio": 1798449819.0241508
+ },
+ "candidata_pendente": {
+  "nome": "c088_S6",
+  "ciclo": 88,
+  "dir": "ciclo/ciclo_088",
+  "vigente": "v082_MATRIZ",
+  "estrategia": "S6",
+  "gerador": "gemini:gemini-3.8-flash",
+  "fatias": 1,
+  "inicio": "28/12 06:23"
  }
 }

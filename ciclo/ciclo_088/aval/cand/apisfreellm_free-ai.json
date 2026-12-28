@@ -1,0 +1,54 @@
+{
+ "label": "apisfreellm:free-ai",
+ "tentativas": [
+  {
+   "t": "28/12 06:24:42",
+   "texto": "{\"A1\": {\"nota\": 9.5, \"defeito\": \"A definição de 'Grande Recessão' mistura critérios de magnitude (3-4%) e duração (6-8 trimestres) sem especificar qual critério é primário para a classificação do evento, o que pode gerar ambiguidade na seleção de episódios.\"}, \"A2\": {\"nota\": 9.0, \"defeito\": \"A integração de ciclos menciona filtros HP e Hamilton, mas não especifica como lidar com a não-estacionariedade de séries de longo prazo (como crédito/PIB) em economias emergentes com mudanças estruturais, o que pode enviesar o hiato do ciclo.\"}, \"A3\": {\"nota\": 9.5, \"defeito\": \"Nenhum defeito relevante; a distinção entre crédito bancário e não bancário (shadow banking) e a menção ao hiato crédito/PIB são adequadas para o contexto de mercados emergentes.\"}, \"A4\": {\"nota\": 9.0, \"defeito\": \"A análise de dívida foca muito em estresse de rolagem e leilões, mas não menciona explicitamente a métrica de 'r-g' (diferença entre taxa de juros real e crescimento do PIB) como variável preditiva chave para sustentabilidade de longo prazo em 24-48 meses.\"}, \"A5\": {\"nota\": 9.5, \"defeito\": \"A distinção entre choques de oferta e demanda de commodities é excelente e crucial para economias como a brasileira, cobrindo bem os mecanismos de transmissão.\"}, \"A6\": {\"nota\": 8.5, \"defeito\": \"A definição de 'empresas zumbis' exige ICR < 1 por 3 anos, o que pode ser difícil de operacionalizar em dados agregados ou de painel de curta duração, e os fallbacks para dados de balanço corporativo em emergentes são genéricos demais.\"}, \"A7\": {\"nota\": 9.0, \"defeito\": \"A operacionalização de B10 é robusta, mas a interação entre polarização política e risco de crédito soberano não é explicitamente solicitada como variável de teste, apenas como observação.\"}, \"A8\": {\"nota\": 9.5, \"defeito\": \"A exigência de validação out-of-sample, dados de tempo real (vintages) e testes de quebra estrutural é muito alta e adequada para um avaliador rigoroso.\"}, \"A9\": {\"nota\": 8.0, \"defeito\": \"A meta de 200 estudos é ambiciosa, mas a estratégia de busca não especifica como lidar com a escassez de literatura em português sobre indicadores específicos de 'empresas zumbis' ou 'polarização', o que pode limitar a cobertura real.\"}, \"A10\": {\"nota\": 9.5, \"defeito\": \"As regras de integridade, especialmente a verificação de DOI/URL e a proibição de inventar dados, são claras e bem estruturadas.\"}}\n\nPARA_10_FALTA | A6 | Incluir uma métrica de fallback mais específica para 'empresas zumbis' em economias emergentes, como a proporção de empresas com lucro operacional negativo e dívida/EBITDA > 1, baseada em dados de crédito bancário agregados, já que dados de balanço individuais são raros.",
+   "status": "recebida"
+  }
+ ],
+ "valido": true,
+ "concluido": true,
+ "notas": {
+  "A1": {
+   "nota": 9.5,
+   "defeito": "A definição de 'Grande Recessão' mistura critérios de magnitude (3-4%) e duração (6-8 trimestres) sem especificar qual critério é primário para a classificação do evento, o que pode gerar ambiguidade na seleção de episódios."
+  },
+  "A2": {
+   "nota": 9.0,
+   "defeito": "A integração de ciclos menciona filtros HP e Hamilton, mas não especifica como lidar com a não-estacionariedade de séries de longo prazo (como crédito/PIB) em economias emergentes com mudanças estruturais, o que pode enviesar o hiato do ciclo."
+  },
+  "A3": {
+   "nota": 9.5,
+   "defeito": "Nenhum defeito relevante; a distinção entre crédito bancário e não bancário (shadow banking) e a menção ao hiato crédito/PIB são adequadas para o contexto de mercados emergentes."
+  },
+  "A4": {
+   "nota": 9.0,
+   "defeito": "A análise de dívida foca muito em estresse de rolagem e leilões, mas não menciona explicitamente a métrica de 'r-g' (diferença entre taxa de juros real e crescimento do PIB) como variável preditiva chave para sustentabilidade de longo prazo em 24-48 meses."
+  },
+  "A5": {
+   "nota": 9.5,
+   "defeito": "A distinção entre choques de oferta e demanda de commodities é excelente e crucial para economias como a brasileira, cobrindo bem os mecanismos de transmissão."
+  },
+  "A6": {
+   "nota": 8.5,
+   "defeito": "A definição de 'empresas zumbis' exige ICR < 1 por 3 anos, o que pode ser difícil de operacionalizar em dados agregados ou de painel de curta duração, e os fallbacks para dados de balanço corporativo em emergentes são genéricos demais."
+  },
+  "A7": {
+   "nota": 9.0,
+   "defeito": "A operacionalização de B10 é robusta, mas a interação entre polarização política e risco de crédito soberano não é explicitamente solicitada como variável de teste, apenas como observação."
+  },
+  "A8": {
+   "nota": 9.5,
+   "defeito": "A exigência de validação out-of-sample, dados de tempo real (vintages) e testes de quebra estrutural é muito alta e adequada para um avaliador rigoroso."
+  },
+  "A9": {
+   "nota": 8.0,
+   "defeito": "A meta de 200 estudos é ambiciosa, mas a estratégia de busca não especifica como lidar com a escassez de literatura em português sobre indicadores específicos de 'empresas zumbis' ou 'polarização', o que pode limitar a cobertura real."
+  },
+  "A10": {
+   "nota": 9.5,
+   "defeito": "As regras de integridade, especialmente a verificação de DOI/URL e a proibição de inventar dados, são claras e bem estruturadas."
+  }
+ }
+}
