@@ -1,0 +1,54 @@
+{
+ "label": "inferway:qwen/qwen4-35b-a3b-uncensored",
+ "tentativas": [
+  {
+   "t": "28/12 02:26:54",
+   "texto": "{\"A1\": {\"nota\": 8.8, \"defeito\": \"Não define qual autoridade de datação prevalece quando CODACE e Harding-Pagan divergem, nem fixa limiar numérico para o 'quase-colapso' (período vulnerável sem crise) usado no eixo de contraste obrigatório.\"}, \"A2\": {\"nota\": 7.4, \"defeito\": \"Falta bloco explícito de indicadores de atividade real (produção industrial, vendas, PMI, hiato do produto, crescimento potencial) e fontes de datação de ciclos para os países comparadores (só nomeia o CODACE do Brasil); além disso as etiquetas B6/B7 divergem entre a seção 3 e as cotas do item 7.\"}, \"A3\": {\"nota\": 8.0, \"defeito\": \"Os blocos B3/B4 não incluem indicadores de solidez bancária (capital adequacy, lucratividade, NPL, funding interbancário/atacado) nem nomeiam fontes de dados de crédito (BIS credit, SCR/CEMLA, cadastros).\"}, \"A4\": {\"nota\": 7.8, \"defeito\": \"Falta a composição cambial da dívida (parcela em moeda estrangeira) e dívidas contingentes subnacionais/estatais e passivos previdenciários implícitos na análise de sustentabilidade fiscal.\"}, \"A5\": {\"nota\": 7.8, \"defeito\": \"Não especifica método de estimativa do câmbio real equilibrado/desalinhamento (BEER, CGER), nem a cesta de commodities relevante para comparadores latino-americanos, nem indicadores de condições financeiras globais (GFCI).\"}, \"A6\": {\"nota\": 8.3, \"defeito\": \"Embora a cota B7 cite 'investimento e produtividade', o detalhamento de B6/B7 não traz indicadores de formação de capital fixo/produtividade nem de aperto do mercado de trabalho (vagas/desemprego, curva de Beveridge).\"}, \"A7\": {\"nota\": 8.6, \"defeito\": \"Para a maioria dos indicadores de B10 não se exige 'sinal esperado' nem horizonte testado (apenas o EPU tem), quebrando a padronização usada em B6/B7.\"}, \"A8\": {\"nota\": 8.4, \"defeito\": \"Não exige registro de modelos de referência (benchmark) nem testes formais de acurácia preditiva (Diebold-Mariano, Clark-West, pseudo-R²) e não fixa janela mínima de validação fora da amostra.\"}, \"A9\": {\"nota\": 8.0, \"defeito\": \"Não há cota mínima de estudos que efetivamente sirvam 24-48 meses (H2/H3) nem lista de estudos-semente canônicos (Kaminsky-Reinhart, Drehmann-Joystick, Berg-Pattillo-Catherine-Roubini) para ancorar a bola de neve.\"}, \"A10\": {\"nota\": 8.5, \"defeito\": \"Não exige data de acesso nem formato completo de citação bibliográfica, e deixa sem resolução a inconsistência do artigo-âncora datado no futuro (23/12/2026).\"}}\n\nPARA_10_FALTA | A2 | Incluir um bloco explícito de atividade real (produção industrial, vendas no varejo, PMI, consumo de energia, hiato do produto, crescimento potencial) com métrica, transformação e sinal esperado.\nPARA_10_FALTA | A1 | Adicionar regra de desempate de datação (CODACE vs Harding-Pagan) e limiar numérico para 'quase-colapso' sem crise sistêmica, com campo de mês de início obrigatório.\nPARA_10_FALTA | A3 | Acrescentar indicadores de solidez bancária (CET1, lucratividade, NPL, funding wholesale) e nomear fontes de crédito (BIS credit, SCR, CEMLA) por país.\nPARA_10_FALTA | A4 | Incluir composição cambial da dívida, dívidas contingentes de estados/municipais e estatais, e passivos previdenciários implícitos como itens obrigatórios de extração.\nPARA_10_FALTA | A5 | Especificar método de desalinhamento cambial (BEER/CGER), cesta de commodities dos comparadores e indicadores de condições financeiras globais (GFCI, VIX já citados).\nPARA_10_FALTA | A6 | Adicionar indicadores de investimento/produtividade (FBCF/PIB, produtividade total dos fatores) e de aperto laboral (vagas/desocupados, curva de Beveridge).\nPARA_10_FALTA | A7 | Exigir, para todo indicador de B10, o campo 'sinal esperado' e o 'horizonte testado', no mesmo padrão já usado em B6/B7.\nPARA_10_FALTA | A8 | Exigir registro do modelo benchmark e de testes formais de acurácia (Diebold-Mariano, Clark-West) e fixar janela mínima de validação fora da amostra.\nPARA_10_FALTA | A9 | Definir cota mínima de estudos classificados como serve_24_48m = 'sim' (H2/H3) e lista de estudos-semente canônicos de EWS para a bola de neve.\nPARA_10_FALTA | A10 | Exigir data de acesso, citação completa normalizada e correção da data do artigo-âncora (23/12/2026) para eliminar a inconsistência temporal.\nPARA_10_FALTA | A1 | Anexar tabela-exemplo de episódios brasileiros datados (1980-83, 1998-99, 2014-16, 2020) sob cada definição, para tornar as regras operacionalmente verificáveis.\nPARA_10_FALTA | A2 | Exigir registro da fase e amplitude de cada ciclo por episódio e do filtro usado no hiato crédito/PIB (HP unilateral vs bilateral).\nPARA_10_FALTA | A3 | Exigir registro dos limiares usados por cada estudo para term spread e hiato crédito/PIB e um campo específico para índice de condições financeiras.\nPARA_10_FALTA | A4 | Exigir registro de GFN/PIB, prazo médio da dívida e decomposição r-g como campos obrigatórios da coluna de extração.\nPARA_10_FALTA | A5 | Exigir métricas de adequação de reservas (ARIM, meses de importação) e distinção entre fluxos brutos e líquidos no bloco externo.\nPARA_10_FALTA | A6 | Exigir breakdown setorial dos indicadores de empresas/famílias e o limiar de Debt Service Ratio usado em cada estudo.\nPARA_10_FALTA | A7 | Adicionar regra de comparabilidade cross-country dos índices políticos (escala, anos de cobertura) e campo para dummies de mudança de regime cambial/monetário.\nPARA_10_FALTA | A8 | Exigir registro da função de perda/utilidade e do limiar de razão ruído-signal adotado em cada sistema de alerta avaliado.\nPARA_10_FALTA | A9 | Incluir fluxo tipo PRISMA com contagens por estágio e triagem dupla independente com estatística de concordância entre revisores.\nPARA_10_FALTA | A10 | Exigir apêndice legível por máquina com pré-registro, log de desvios e evidência de verificação DOI/URL por estudo.",
+   "status": "recebida"
+  }
+ ],
+ "valido": true,
+ "concluido": true,
+ "notas": {
+  "A1": {
+   "nota": 8.8,
+   "defeito": "Não define qual autoridade de datação prevalece quando CODACE e Harding-Pagan divergem, nem fixa limiar numérico para o 'quase-colapso' (período vulnerável sem crise) usado no eixo de contraste obrigatório."
+  },
+  "A2": {
+   "nota": 7.4,
+   "defeito": "Falta bloco explícito de indicadores de atividade real (produção industrial, vendas, PMI, hiato do produto, crescimento potencial) e fontes de datação de ciclos para os países comparadores (só nomeia o CODACE do Brasil); além disso as etiquetas B6/B7 divergem entre a seção 3 e as cotas do item 7."
+  },
+  "A3": {
+   "nota": 8.0,
+   "defeito": "Os blocos B3/B4 não incluem indicadores de solidez bancária (capital adequacy, lucratividade, NPL, funding interbancário/atacado) nem nomeiam fontes de dados de crédito (BIS credit, SCR/CEMLA, cadastros)."
+  },
+  "A4": {
+   "nota": 7.8,
+   "defeito": "Falta a composição cambial da dívida (parcela em moeda estrangeira) e dívidas contingentes subnacionais/estatais e passivos previdenciários implícitos na análise de sustentabilidade fiscal."
+  },
+  "A5": {
+   "nota": 7.8,
+   "defeito": "Não especifica método de estimativa do câmbio real equilibrado/desalinhamento (BEER, CGER), nem a cesta de commodities relevante para comparadores latino-americanos, nem indicadores de condições financeiras globais (GFCI)."
+  },
+  "A6": {
+   "nota": 8.3,
+   "defeito": "Embora a cota B7 cite 'investimento e produtividade', o detalhamento de B6/B7 não traz indicadores de formação de capital fixo/produtividade nem de aperto do mercado de trabalho (vagas/desemprego, curva de Beveridge)."
+  },
+  "A7": {
+   "nota": 8.6,
+   "defeito": "Para a maioria dos indicadores de B10 não se exige 'sinal esperado' nem horizonte testado (apenas o EPU tem), quebrando a padronização usada em B6/B7."
+  },
+  "A8": {
+   "nota": 8.4,
+   "defeito": "Não exige registro de modelos de referência (benchmark) nem testes formais de acurácia preditiva (Diebold-Mariano, Clark-West, pseudo-R²) e não fixa janela mínima de validação fora da amostra."
+  },
+  "A9": {
+   "nota": 8.0,
+   "defeito": "Não há cota mínima de estudos que efetivamente sirvam 24-48 meses (H2/H3) nem lista de estudos-semente canônicos (Kaminsky-Reinhart, Drehmann-Joystick, Berg-Pattillo-Catherine-Roubini) para ancorar a bola de neve."
+  },
+  "A10": {
+   "nota": 8.5,
+   "defeito": "Não exige data de acesso nem formato completo de citação bibliográfica, e deixa sem resolução a inconsistência do artigo-âncora datado no futuro (23/12/2026)."
+  }
+ }
+}

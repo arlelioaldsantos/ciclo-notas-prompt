@@ -5,7 +5,55 @@
    "t": "28/12 02:23:25",
    "texto": "{\"A1\": {\"nota\": 9.0, \"defeito\": \"No horizon bucket for leads beyond 48 months and no rule for mapping studies that report average or median lead times into the discrete H0-HX buckets; event end dates and duration not required.\"}, \"A2\": {\"nota\": 7.5, \"defeito\": \"No requirement to record output gap, potential growth, or the demand/supply composition of downturns; cycle-dating source only specified for Brazil.\"}, \"A3\": {\"nota\": 8.0, \"defeito\": \"No macroprudential policy indicators (LTV/LTI/DSTI limits, countercyclical buffers) or bank capital and profitability metrics in B3/B4.\"}, \"A4\": {\"nota\": 7.8, \"defeito\": \"No debt sustainability metrics (IMF LDA, debt-stabilizing primary balance, debt/revenue) and implicit liabilities only mentioned in passing.\"}, \"A5\": {\"nota\": 7.0, \"defeito\": \"B5 and B8 are thin: no real exchange rate misalignment estimation method, no global financial cycle (Rey dilemma), no commodity price/quantity decomposition.\"}, \"A6\": {\"nota\": 8.8, \"defeito\": \"No survey-based firm/household sources (Enterprise Surveys, senior loan officer surveys) or bankruptcy/insolvency rates; the zombie-firm age > 10 years criterion is arbitrary and uncited.\"}, \"A7\": {\"nota\": 8.8, \"defeito\": \"No explicit identification strategies for endogeneity (IV, panel fixed effects, event studies); no regime or political-breakdown indicators in B10.\"}, \"A8\": {\"nota\": 8.2, \"defeito\": \"No statistical inference requirements for EWS signals (chi-square/signal-to-noise tests) or a loss function weighting false alarms against missed crises; OOS window length and clustering not required.\"}, \"A9\":",
    "status": "recebida"
+  },
+  {
+   "t": "28/12 02:24:49",
+   "texto": "{\"A1\": {\"nota\": 9.3, \"defeito\": \"Falta regra para horizontes que atravessam duas faixas (ex.: 18-30 meses) e para estudos que reportam apenas um ponto de horizonte; o critério 'queda relevante do PIB per capita' e a duração mínima de 6-8 trimestres não recebem limiar numérico testável como os demais.\"}, \"A2\": {\"nota\": 8.7, \"defeito\": \"O lag típico de 12-24 meses entre pico de crédito e vale do ciclo de negócios é afirmado sem fonte nem teste, e não se exige registrar hiato do produto/produto potencial nem a vintage da datação (CODACE/Harding-Pagan) usada.\"}, \"A3\": {\"nota\": 8.2, \"defeito\": \"Blocos B3/B4 são listas curtas sem o detalhamento obrigatório dado a B6/B7 e B10: faltam inadimplência e NPLs como antecedente, capital/liquidez bancária, crédito por setor, descompasso de prazo e moeda, e instrumentos macroprudenciais.\"}, \"A4\": {\"nota\": 8.4, \"defeito\": \"Passivos contingentes aparecem como rótulo, sem decomposição da dinâmica da dívida (déficit primário + r-g + indexação) nem cobertura de passivos implícitos (previdência, bancos estaduais, governos subnacionais) e de espaço fiscal.\"}, \"A5\": {\"nota\": 8.0, \"defeito\": \"B1/B5/B8 não recebem operacionalização obrigatória: falta método explícito de desalinhamento cambial (REER/CWB), exposição a choques de commodities (peso de exportação, choque de preço vs. volume) e índices de condições financeiras globais.\"}, \"A6\": {\"nota\": 8.6, \"defeito\": \"A definição de empresa zumbi é imposta como canônica e não listada entre as 'escolhas a testar'; faltam indicadores antecedentes clássicos como taxa de insolvência/falências, parcela de lucros na renda e razão vagas/desemprego.\"}, \"A7\": {\"nota\": 8.5, \"defeito\": \"Faltam dimensões institucionais mensuráveis relevantes (desordem social/protestos, capacidade estatal, escândalos de corrupção, incerteza do resultado eleitoral) e não se exige tamanho mínimo de amostra/variação para testar as interações obrigatórias.\"}, \"A8\": {\"nota\": 8.4, \"defeito\": \"Não se exige registro do modelo de referência (benchmark) nem testes de diferença de acurácia (Diebold-Mariano), nem definição da função de perda/utilidade do sistema de alerta para julgar o valor econômico dos alarmes.\"}, \"A9\": {\"nota\": 7.8, \"defeito\": \"Contradição interna de meta: a seção 6 fixa 'pelo menos 150 estudos' e a seção 7 exige 'pelo menos 200', sem regra de arbitragem; também não há fluxo PRISMA nem registro de data de busca por consulta.\"}, \"A10\": {\"nota\": 8.1, \"defeito\": \"O ponto de partida ancora-se em artigo datado no futuro (23/12/2026) com números não verificáveis (Selic 13,75%, dívida 83,7% em out/2026) e não se exige registrar a data da busca nem o tratamento de fontes sem DOI (teses, relatórios de BC).\"}\n\nPARA_10_FALTA | A9 | Fixar uma meta única de estudos (150 ou 200) e explicitar a regra de arbitragem quando a cota por bloco não puder ser atingida com evidência ≥ B.\nPARA_10_FALTA | A9 | Exigir diagrama de fluxo tipo PRISMA por lote, com números de identificação, triagem, elegibilidade e inclusão em cada etapa.\nPARA_10_FALTA | A9 | Definir o número mínimo de hits a registrar por string booleana e por base consultada, para tornar a cobertura auditável.\nPARA_10_FALTA | A9 | Exigir o registro da data de cada busca (bases e repositórios mudam) na coluna 'observacoes' ou em anexo.\nPARA_10_FALTA | A9 | Incluir bases adicionais obrigatórias (Web of Science, Scopus, EconLit, BASE, OAI-PMH/Divulga-Inter) além das já listadas.\nPARA_10_FALTA | A9 | Substituir 'qualquer ano' por uma janela de publicação explícita (ex.: 1985-2026) com justificativa.\nPARA_10_FALTA | A9 | Definir idiomas adicionais para episódios asiáticos e europeus (chinês, francês) ou justificar a restrição a PT/EN/ES.\nPARA_10_FALTA | A9 | Listar os periódicos-núcleo para busca manual (Journal of Money Credit and Banking, JIMF, Emerging Markets Finance Review, World Economy, Arquivo Nacional de Economia etc.).\nPARA_10_FALTA | A9 | Especificar como contar séries de working papers do mesmo autor (NBER/BCB) quando há múltiplas versões sem DOI publicado.\nPARA_10_FALTA | A9 | Definir regra de desempate para atribuir o bloco principal quando um estudo se enquadra com igual força em dois blocos.\nPARA_10_FALTA | A9 | Estabelecer um piso absoluto por bloco (ex.: mínimo 5 estudos) para o caso de a cota orientativa não ser atingível.\nPARA_10_FALTA | A9 | Exigir contagem de estudos excluídos por motivo (notícia, sem método, só desenvolvidos, duplicata) para demonstrar a triagem.\nPARA_10_FALTA | A9 | Detalhar o protocolo de busca na literatura cinzenta (site do FMI, BIS, OCDE, CEPAL, BCB) com termos, filtros e seções consultadas.\nPARA_10_FALTA | A9 | Explicitar como 8 lotes de 20-30 estudos cobrem a meta de 200, com regra de ajuste quando faltar volume.\nPARA_10_FALTA | A9 | Exigir dupla triagem (ou registro do responsável pela triagem) para os estudos incluídos, reduzindo viés de seleção.\nPARA_10_FALTA | A9 | Definir operacionalmente 'qualidade comprovada' da meta de 150 (grau de evidência mínimo aceito para contar).\nPARA_10_FALTA | A9 | Definir como entram na contagem de 200 os estudos sem DOI (teses, relatórios institucionais) e qual identificador substituto é aceito.\nPARA_10_FALTA | A9 | Exigir número mínimo de países comparáveis por estudo (ex.: ≥ 3 emergentes) para que conte na cota 'Brasil e comparáveis'.\nPARA_10_FALTA | A9 | Incluir variações numéricas de horizonte nas strings ('24 months', 'two-year ahead', '36 months', 'medium term', 'h=8 quarters').\nPARA_10_FALTA | A9 | Definir o procedimento de reconciliação quando o mesmo estudo aparece em bases diferentes, indicando qual registro (DOI vs. URL) prevalece.",
+   "status": "recebida"
   }
  ],
- "valido": false
+ "valido": true,
+ "concluido": true,
+ "notas": {
+  "A1": {
+   "nota": 9.3,
+   "defeito": "Falta regra para horizontes que atravessam duas faixas (ex.: 18-30 meses) e para estudos que reportam apenas um ponto de horizonte; o critério 'queda relevante do PIB per capita' e a duração mínima de 6-8 trimestres não recebem limiar numérico testável como os demais."
+  },
+  "A2": {
+   "nota": 8.7,
+   "defeito": "O lag típico de 12-24 meses entre pico de crédito e vale do ciclo de negócios é afirmado sem fonte nem teste, e não se exige registrar hiato do produto/produto potencial nem a vintage da datação (CODACE/Harding-Pagan) usada."
+  },
+  "A3": {
+   "nota": 8.2,
+   "defeito": "Blocos B3/B4 são listas curtas sem o detalhamento obrigatório dado a B6/B7 e B10: faltam inadimplência e NPLs como antecedente, capital/liquidez bancária, crédito por setor, descompasso de prazo e moeda, e instrumentos macroprudenciais."
+  },
+  "A4": {
+   "nota": 8.4,
+   "defeito": "Passivos contingentes aparecem como rótulo, sem decomposição da dinâmica da dívida (déficit primário + r-g + indexação) nem cobertura de passivos implícitos (previdência, bancos estaduais, governos subnacionais) e de espaço fiscal."
+  },
+  "A5": {
+   "nota": 8.0,
+   "defeito": "B1/B5/B8 não recebem operacionalização obrigatória: falta método explícito de desalinhamento cambial (REER/CWB), exposição a choques de commodities (peso de exportação, choque de preço vs. volume) e índices de condições financeiras globais."
+  },
+  "A6": {
+   "nota": 8.6,
+   "defeito": "A definição de empresa zumbi é imposta como canônica e não listada entre as 'escolhas a testar'; faltam indicadores antecedentes clássicos como taxa de insolvência/falências, parcela de lucros na renda e razão vagas/desemprego."
+  },
+  "A7": {
+   "nota": 8.5,
+   "defeito": "Faltam dimensões institucionais mensuráveis relevantes (desordem social/protestos, capacidade estatal, escândalos de corrupção, incerteza do resultado eleitoral) e não se exige tamanho mínimo de amostra/variação para testar as interações obrigatórias."
+  },
+  "A8": {
+   "nota": 8.4,
+   "defeito": "Não se exige registro do modelo de referência (benchmark) nem testes de diferença de acurácia (Diebold-Mariano), nem definição da função de perda/utilidade do sistema de alerta para julgar o valor econômico dos alarmes."
+  },
+  "A9": {
+   "nota": 7.8,
+   "defeito": "Contradição interna de meta: a seção 6 fixa 'pelo menos 150 estudos' e a seção 7 exige 'pelo menos 200', sem regra de arbitragem; também não há fluxo PRISMA nem registro de data de busca por consulta."
+  },
+  "A10": {
+   "nota": 8.1,
+   "defeito": "O ponto de partida ancora-se em artigo datado no futuro (23/12/2026) com números não verificáveis (Selic 13,75%, dívida 83,7% em out/2026) e não se exige registrar a data da busca nem o tratamento de fontes sem DOI (teses, relatórios de BC)."
+  }
+ }
 }

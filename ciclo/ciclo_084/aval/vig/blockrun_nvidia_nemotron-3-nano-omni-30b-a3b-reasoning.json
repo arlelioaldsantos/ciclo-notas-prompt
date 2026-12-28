@@ -1,0 +1,54 @@
+{
+ "label": "blockrun:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning",
+ "tentativas": [
+  {
+   "t": "28/12 02:24:46",
+   "texto": "{\"A1\": {\"nota\": 9.4, \"defeito\": \"Não especifica como integrar definições de crise com dados de tempo real vs. revisados na datação do horizonte, o que é crucial para janelas 24-48m, deixando a escolha de limiares como 'escolhas a testar' sem orientação de seleção para economias comparáveis ao Brasil.\"}, \"A2\": {\"nota\": 9.2, \"defeito\": \"Pouca ênfase na operacionalização de sinais de desacoplamento entre ciclos (crédito/PIB, commodities, político) em dados de alta frequência com defasagens de publicação reais para países emergentes.\"}, \"A3\": {\"nota\": 9.4, \"defeito\": \"Mecanismos de transmissão para horizonte 24-48m poderiam ser mais explicitamente ligados a defasagens de política monetária em economias com dívida em moeda local e mercados de títulos desenvolvidos.\"}, \"A4\": {\"nota\": 9.3, \"defeito\": \"Pode aprofundar mais como indicadores de estresse doméstico na rolagem da dívida se comportam especificamente nos 24-48 meses antes de crise, versus apenas listá-los como variáveis candidatas.\"}, \"A5\": {\"nota\": 9.2, \"defeito\": \"Falta especificação de como choques de commodities se traduzem em pressão cambial e crise com defasagem de 24-48m em economias com câmbio flutuante administrado, como o Brasil.\"}, \"A6\": {\"nota\": 9.4, \"defeito\": \"Pode não garantir que a informalidade e os fallbacks de dados sejam operacionalizados com métricas consistentes across os 24-48 meses em todos os estudos coletados, dado variabilidade de PNAD/ENOE across países.\"}, \"A7\": {\"nota\": 8.0, \"defeito\": \"O protocolo de cobertura e disponibilidade para índices políticos/institucionais é extremamente exigente (registrar para cada índice: país, série temporal efetivamente disponível, frequência, defasagem, dado real/revisado) sem fornecer mecanismos de fallback operacionais ou templates para quando um índice não cobre o país/período, além de não especificar como lidar com a divergência entre métricas de jure e de facto em análises de interação quantitativa para horizonte 24-48m.\"}, \"A8\": {\"nota\": 9.3, \"defeito\": \"Poderia abordar mais explicitamente o problema da amostra reduzida de crises em economias emergentes e estratégias de penalização ou métodos Bayesianos específicos para validação fora da amostra em horizonte longo.\"}, \"A9\": {\"nota\": 8.5, \"defeito\": \"A estratégia de busca é descrita genericamente; não fornece strings de busca testadas e validadas nem inventário preliminar que ilustre a viabilidade prática do protocolo para as combinações de bloco/evento/horizonte/pais.\"}, \"A10\": {\"nota\": 8.8, \"defeito\": \"O plano de execução em lotes é muito estruturado mas assume equipe com ferramentas/memória; não aborda como gerenciar a lista acumulada de DOIs/titles across lotes em ambiente distribuído ou automatizado, nem como lidar com alterações de DOI ou remoção de conteúdo após início da busca.\"}\n\nPARA_10_FALTA | A7 | O texto não define métricas operacionais padronizadas e templates de fallback para os índices políticos/institucionais do bloco B10 quando séries temporais não cobrem o país ou período analisado, impedindo a execução prática do protocolo de cobertura e comparabilidade cross-country para horizonte 24-48m.\n\nPARA_10_FALTA | A7 | Falta um guia operacional sobre como harmonizar as métricas de jure e de facto de independência do Banco Central e polarização política em dados de tempo real vs. revisados para estudos de alerta antecipado com 24-48 meses de antecedência.\n\nPARA_10_FALTA | A7 | O protocolo não especifica como lidar com a ausência de índices V-Dem ou WGI para economias específicas, deixando lacunas não mapeadas na extração de dados para comparação de interações políticas-econômicas.\n\nPARA_10_FALTA | A7 | Não há instruções sobre como atribuir pesos ou selecionar quais métricas institucionais priorizar quando múltiplos índices (EPU, IBC, regras fiscais, fragmentação) estiverem disponíveis com graus de cobertura desigual.\n\nPARA_10_FALTA | A7 | Falta definição de regras de exclusão ou inclusão para indicadores institucionais com séries interrompadas ou revisadas postumamente, o que viés a validação fora da amostra em janelas de 24-48 meses.\n\nPARA_10_FALTA | A7 | O texto não fornece exemplos concretos de como interações quantitativas (ex.: polarização × independência do BC) foram operacionalizadas em estudos reais de crise com horizonte 24-48m, limitando a aplicabilidade prática do protocolo.\n\nPARA_10_FALTA | A7 | Não há orientação sobre como lidar com a divergência entre autonomia formal (de jure) e prática (de facto) do Banco Central quando um dos dois não estiver disponível para o país/período de estudo.\n\nPARA_10_FALTA | A7 | Falta um protocolo de validação de séries institucionais que assegure consistência entre dados de tempo real e revisados ao longo das janelas de defasagem de 24 a 48 meses.\n\nPARA_10_FALTA | A7 | O texto não especifica como calcular ou atribuir scores compostos quando múltiplos indicadores institucionais estiverem presentes com pesos não definidos, comprometendo a reproducibilidade da análise de interação.\n\nPARA_10_FALTA | A7 | Não há diretrizes sobre como lidar com a sazonalidade eleitoral e períodos de transição de governo nos indicadores de governabilidade ao longo do horizonte 24-48m, podendo confundir sinais de crise com ciclos políticos normais.\n\nPARA_10_FALTA | A7 | Falta especificação de como integrar indicadores de risco institucional (ICRG, WGI) com variáveis macroeconômicas em modelos de sobrevivência ou Markov-switching para horizonte 24-48m.\n\nPARA_10_FALTA | A7 | O protocolo não define como tratar a endogeneidade reversa entre instabilidade política e deterioração macro quando os dados de política são disponibilizados com defasagem de publicação maior que o horizonte de análise.\n\nPARA_10_FALTA | A7 | Não há orientação sobre como reportar e ajustar por múltiplos testes ao avaliar combinações de indicadores políticos no mesmo estudo, aumentando risco de sobreajuste em amostras pequenas.\n\nPARA_10_FALTA | A7 | Falta um roteiro de fallback para economias onde índices de polarização ou fragmentação legislativa não são coletados sistematicamente, substituindo-os por métricas alternativas com anotação de limitação.\n\nPARA_10_FALTA | A7 | O texto não estabelece critérios de elegibilidade para excluir estudos que usam proxies não validados para indicadores institucionais no horizonte 24-48m, comprometendo a integridade da revisão sistemática.\n\nPARA_10_FALTA | A7 | Não há instruções sobre como documentar a evolução histórica de cada índice institucional (EPU, IBC, regras fiscais) ao longo do horizonte 24-48m para fins de comparação cross-country e validação fora da amostra.\n\nPARA_10_FALTA | A7 | Falta mecanismo para atribuir grau de evidência A, B, C ou D quando o estudo político-institucional não testa o horizonte 24-48m explicitamente, mas usa indicadores com defasagem implícita.",
+   "status": "recebida"
+  }
+ ],
+ "valido": true,
+ "concluido": true,
+ "notas": {
+  "A1": {
+   "nota": 9.4,
+   "defeito": "Não especifica como integrar definições de crise com dados de tempo real vs. revisados na datação do horizonte, o que é crucial para janelas 24-48m, deixando a escolha de limiares como 'escolhas a testar' sem orientação de seleção para economias comparáveis ao Brasil."
+  },
+  "A2": {
+   "nota": 9.2,
+   "defeito": "Pouca ênfase na operacionalização de sinais de desacoplamento entre ciclos (crédito/PIB, commodities, político) em dados de alta frequência com defasagens de publicação reais para países emergentes."
+  },
+  "A3": {
+   "nota": 9.4,
+   "defeito": "Mecanismos de transmissão para horizonte 24-48m poderiam ser mais explicitamente ligados a defasagens de política monetária em economias com dívida em moeda local e mercados de títulos desenvolvidos."
+  },
+  "A4": {
+   "nota": 9.3,
+   "defeito": "Pode aprofundar mais como indicadores de estresse doméstico na rolagem da dívida se comportam especificamente nos 24-48 meses antes de crise, versus apenas listá-los como variáveis candidatas."
+  },
+  "A5": {
+   "nota": 9.2,
+   "defeito": "Falta especificação de como choques de commodities se traduzem em pressão cambial e crise com defasagem de 24-48m em economias com câmbio flutuante administrado, como o Brasil."
+  },
+  "A6": {
+   "nota": 9.4,
+   "defeito": "Pode não garantir que a informalidade e os fallbacks de dados sejam operacionalizados com métricas consistentes across os 24-48 meses em todos os estudos coletados, dado variabilidade de PNAD/ENOE across países."
+  },
+  "A7": {
+   "nota": 8.0,
+   "defeito": "O protocolo de cobertura e disponibilidade para índices políticos/institucionais é extremamente exigente (registrar para cada índice: país, série temporal efetivamente disponível, frequência, defasagem, dado real/revisado) sem fornecer mecanismos de fallback operacionais ou templates para quando um índice não cobre o país/período, além de não especificar como lidar com a divergência entre métricas de jure e de facto em análises de interação quantitativa para horizonte 24-48m."
+  },
+  "A8": {
+   "nota": 9.3,
+   "defeito": "Poderia abordar mais explicitamente o problema da amostra reduzida de crises em economias emergentes e estratégias de penalização ou métodos Bayesianos específicos para validação fora da amostra em horizonte longo."
+  },
+  "A9": {
+   "nota": 8.5,
+   "defeito": "A estratégia de busca é descrita genericamente; não fornece strings de busca testadas e validadas nem inventário preliminar que ilustre a viabilidade prática do protocolo para as combinações de bloco/evento/horizonte/pais."
+  },
+  "A10": {
+   "nota": 8.8,
+   "defeito": "O plano de execução em lotes é muito estruturado mas assume equipe com ferramentas/memória; não aborda como gerenciar a lista acumulada de DOIs/titles across lotes em ambiente distribuído ou automatizado, nem como lidar com alterações de DOI ou remoção de conteúdo após início da busca."
+  }
+ }
+}
