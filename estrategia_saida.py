@@ -1,0 +1,697 @@
+#!/usr/bin/env python3
+"""Estrategia de saida do plato (aprovada pelo usuario em 27/12/2026). Somente IAs gratuitas do free_pool.
+
+1. Votos pendentes persistentes: a candidata fica em st['candidata_pendente'] e junta pares validos ao longo de
+   varias fatias, ciclos e jobs, ate ter PARES_ALVO (30) pares ou MAX_FATIAS fatias. Enquanto junta, nao se gera
+   candidata nova. Decisao: promove se ganho > max(RUIDO, 2 erros-padrao do ganho pareado).
+2. Painel maior e rotativo: avaliadores sorteados entre todos os capazes de ler o prompt inteiro (menos os cortados),
+   em rodizio por roteador, com teto por roteador por fatia; modelos de fronteira disponiveis entram primeiro;
+   roteadores/modelos com erro de cota ou 429 recente ficam em espera (cooldown).
+3. Matriz de conformidade: secao final acrescentada a vigente, gerada por modelo de fronteira gratuito e validada em codigo.
+4. "Para dar 10 falta": cada avaliacao pede, na mesma chamada, uma linha do que falta para 10 na pior area;
+   agregacao em resultado/para_10_falta.md e envio dos itens mais repetidos ao gerador cirurgico.
+"""
+import os, re, json, time, math, statistics, hashlib, glob, traceback, threading
+from pathlib import Path
+
+PARES_ALVO = int(os.environ.get('CICLO_PARES_ALVO') or 30)
+PARES_MIN_DECISAO = 12
+MAX_FATIAS = int(os.environ.get('CICLO_MAX_FATIAS_PENDENTE') or 5)
+CAP_ROTEADOR = int(os.environ.get('CICLO_CAP_ROTEADOR') or 6)
+MAX_NOVOS_POR_FATIA = int(os.environ.get('CICLO_MAX_NOVOS_FATIA') or 60)
+COOLDOWN_429 = 45 * 60
+ATIVA = os.environ.get('CICLO_ESTRATEGIA_SAIDA', '1') != '0'
+MARCA_MATRIZ = 'Matriz de conformidade'
+
+PEND_P = COOL_P = FALTA_MD = FALTA_JSON = None
+
+def _init(C):
+    global PEND_P, COOL_P, FALTA_MD, FALTA_JSON
+    PEND_P = C.CICLO / 'candidata_pendente.json'
+    COOL_P = C.CICLO / 'cooldown_painel.json'
+    FALTA_MD = C.RES / 'para_10_falta.md'
+    FALTA_JSON = C.RES / 'para_10_falta.json'
+
+# ------------------------------------------------------------------ cooldown
+def _cool_load(C):
+    return C.jload(COOL_P, {}) or {}
+
+def em_cooldown(C, lab):
+    d = _cool_load(C)
+    agora = time.time()
+    for k in (lab, 'prov:' + lab.split(':')[0]):
+        v = d.get(k)
+        if v and v.get('ate', 0) > agora:
+            return True
+    return False
+
+def registrar_falhas(C, cdir, pan):
+    """Le as tentativas gravadas na comparacao e poe em espera quem deu cota, 429, 404 ou contexto."""
+    d = _cool_load(C)
+    agora = time.time()
+    for lab in pan:
+        for lado in ('cand', 'vig'):
+            s = C.jload(Path(cdir) / 'aval' / lado / (C.safe(lab) + '.json')) or {}
+            for t in (s.get('tentativas') or [])[-2:]:
+                if t.get('status') != 'erro':
+                    continue
+                err = str(t.get('erro', ''))
+                cl = t.get('classe') or ''
+                if err.startswith('cota diaria esgotada') or cl == 'cota diaria esgotada':
+                    prov = lab.split(':')[0]
+                    try:
+                        ate = C.proximo_reset(prov, agora)
+                    except Exception:
+                        ate = agora + 6 * 3600
+                    d['prov:' + prov] = {'ate': ate, 'motivo': 'cota diaria', 'quando': C.now_s()}
+                elif cl == 'limite de taxa (429)' or '429' in err:
+                    d[lab] = {'ate': agora + COOLDOWN_429, 'motivo': '429', 'quando': C.now_s()}
+                elif err.startswith(('descontinuado', 'contexto')) or cl in ('descontinuado ou 404', 'contexto pequeno'):
+                    d[lab] = {'ate': agora + 7 * 86400, 'motivo': cl or err[:40], 'quando': C.now_s()}
+    d = {k: v for k, v in d.items() if v.get('ate', 0) > agora}
+    C.jsave(COOL_P, d)
+
+# ------------------------------------------------------------------ painel rotativo
+def elegiveis(C, st):
+    try:
+        cortados = set(C.cortes_painel(st))
+    except Exception:
+        cortados = set()
+    return [l for l in C.CAPAZES if l not in cortados]
+
+def painel_rotativo(C, st, ja, fatia):
+    """Novos avaliadores para esta fatia: rodizio por roteador, teto por roteador, fronteira primeiro."""
+    el = [l for l in elegiveis(C, st) if l not in ja]
+    por = {}
+    for l in el:
+        p = l.split(':')[0]
+        if C.provedor_bloqueado(p) or em_cooldown(C, l):
+            continue
+        por.setdefault(p, []).append(l)
+    provs = sorted(por)
+    if not provs:
+        return []
+    desl = fatia % len(provs)
+    provs = provs[desl:] + provs[:desl]
+    filas = {}
+    for p in provs:
+        ls = sorted(por[p], key=lambda l: hashlib.md5(l.encode()).hexdigest())
+        k = fatia % len(ls)
+        ls = ls[k:] + ls[:k]
+        fr = [l for l in ls if C.eh_fronteira(l)]
+        nf = [l for l in ls if not C.eh_fronteira(l)]
+        filas[p] = (fr + nf)[:CAP_ROTEADOR]
+    novos = []
+    # rodizio: a cada volta, um modelo de cada roteador; fronteira ja esta na frente de cada fila
+    for volta in range(CAP_ROTEADOR):
+        for p in provs:
+            if volta < len(filas[p]) and len(novos) < MAX_NOVOS_POR_FATIA:
+                novos.append(filas[p][volta])
+        if len(novos) >= MAX_NOVOS_POR_FATIA:
+            break
+    return novos
+
+def ampliar_painel(C, st, cdir, fatia):
+    cdir = Path(cdir)
+    pan = C.jload(cdir / 'painel.json', []) or []
+    novos = painel_rotativo(C, st, set(pan), fatia)
+    if novos:
+        pan = pan + novos
+        C.jsave(cdir / 'painel.json', pan)
+        ordem = C.jload(cdir / 'ordem.json', {}) or {}
+        for i, lab in enumerate(pan):
+            ordem.setdefault(lab, 'cand_primeiro' if i % 2 else 'vig_primeiro')
+        C.jsave(cdir / 'ordem.json', ordem)
+    return pan, novos
+
+# ------------------------------------------------------------------ estatistica da decisao
+def estatistica_pares(C, cdir):
+    """Diferencas pareadas (candidata - vigente), com a mesma regra de corte de resultado_comparacao."""
+    cdir = Path(cdir)
+    pan = C.jload(cdir / 'painel.json', []) or []
+    Cv, Vv = {}, {}
+    for lab in pan:
+        for nome, D in (('cand', Cv), ('vig', Vv)):
+            s = C.jload(cdir / 'aval' / nome / (C.safe(lab) + '.json'))
+            if s:
+                C.extrai_valida(s)
+                if s.get('valido'):
+                    D[lab] = s['notas']
+    if C.CORTE_ATIVO:
+        try:
+            base_corte = set(C.cortes_painel(C.estado()))
+        except Exception:
+            base_corte = set()
+        for lab in pan:
+            if C.eh_fronteira(lab):
+                continue
+            if lab in base_corte or (lab in Vv and min(Vv[lab][a]['nota'] for a in C.A) <= C.CORTE_NOTA):
+                Cv.pop(lab, None); Vv.pop(lab, None)
+    pares = sorted(set(Cv) & set(Vv))
+    return pares, [C.pm(Cv[k]) - C.pm(Vv[k]) for k in pares]
+
+def avaliar_decisao(C, cdir, fatias):
+    pares, d = estatistica_pares(C, cdir)
+    n = len(pares)
+    info = {'pares_acumulados': n, 'alvo_pares': PARES_ALVO, 'fatias': fatias, 'max_fatias': MAX_FATIAS}
+    g = None; limiar = C.RUIDO
+    if n >= 2:
+        sd = statistics.stdev(d)
+        se = sd / math.sqrt(n)
+        g = statistics.mean(d)
+        limiar = max(C.RUIDO, 2 * se)
+        info.update({'ganho': round(g, 3), 'desvio_diferencas': round(sd, 3), 'erro_padrao': round(se, 3), 'limiar': round(limiar, 3)})
+    elif n == 1:
+        g = d[0]; info['ganho'] = round(g, 3)
+    if n >= PARES_ALVO or (fatias >= MAX_FATIAS and n >= PARES_MIN_DECISAO):
+        info['decisao'] = 'promover' if (g is not None and n >= 2 and g > limiar) else 'manter'
+        info['motivo'] = 'alvo de pares atingido' if n >= PARES_ALVO else 'limite de fatias atingido'
+    elif fatias >= MAX_FATIAS:
+        info['decisao'] = 'manter'
+        info['motivo'] = f'limite de fatias com apenas {n} pares validos; inconclusiva'
+    else:
+        info['decisao'] = 'coletar'
+        info['motivo'] = f'{n} de {PARES_ALVO} pares'
+    return info
+
+# ------------------------------------------------------------------ "para dar 10 falta"
+EXTRA_PARA10 = ("DEPOIS do objeto JSON, escreva mais uma linha, exatamente neste formato:\n"
+                "PARA_10_FALTA | Ax | uma linha concreta dizendo o que falta no texto para a area Ax (a area em que voce deu a sua menor nota) chegar a 10\n")
+
+def rubrica(C):
+    R = C.AR.RUBRICA
+    marca = '=== TEXTO A AVALIAR ==='
+    if marca in R:
+        return R.replace(marca, EXTRA_PARA10 + '\n' + marca, 1)
+    return R + '\n' + EXTRA_PARA10
+
+def instalar_rubrica(C):
+    if getattr(C, '_rubrica_para10', False):
+        return
+    orig = C.avaliar_um
+    def avaliar_um(lab, texto, destino, limite_ts=None, cancel=None):
+        s0 = C.jload(Path(destino))
+        if s0 and s0.get('concluido'):
+            return orig(lab, texto, destino, limite_ts=limite_ts, cancel=cancel)
+        guarda = C.AR.RUBRICA
+        try:
+            C.AR.RUBRICA = rubrica(C)
+            return orig(lab, texto, destino, limite_ts=limite_ts, cancel=cancel)
+        finally:
+            C.AR.RUBRICA = guarda
+    C.avaliar_um = avaliar_um
+    orig_fundo = C.avaliar_fundo_um
+    def avaliar_fundo_um(lab, texto, destino):
+        guarda = C.AR.RUBRICA
+        try:
+            C.AR.RUBRICA = rubrica(C)
+            return orig_fundo(lab, texto, destino)
+        finally:
+            C.AR.RUBRICA = guarda
+    C.avaliar_fundo_um = avaliar_fundo_um
+    C._rubrica_para10 = True
+
+RE_FALTA = re.compile(r'PARA[_ ]?10[_ ]?FALTA\s*\**\s*\|?\s*\**\s*(A(?:10|[1-9]))\b\s*\**\s*[:|\-]?\s*(.+)', re.I)
+
+def extrair_falta(s):
+    for t in reversed([x.get('texto') for x in s.get('tentativas', []) if x.get('texto')]):
+        m = RE_FALTA.search(t)
+        if m:
+            txt = m.group(2).strip().strip('"').strip()
+            if len(txt) >= 8:
+                return m.group(1).upper(), txt[:400]
+    return None
+
+STOP = set('para com que uma dos das por mais como sem sua seu seus suas isso este esta esse essa pelo pela nos nas aos deve devem ser sao está estão tambem também quando onde cada entre sobre muito pouco ainda pode podem todo toda todos todas texto prompt estudo estudos'.split())
+
+def _tokens(t):
+    return {w for w in re.findall(r'[a-záàâãéêíóôõúç]{4,}', t.lower()) if w not in STOP}
+
+def coletar_faltas(C, st):
+    vig = st['vigente']
+    try:
+        cortados = set(C.cortes_painel(st))
+    except Exception:
+        cortados = set()
+    arquivos = []
+    rd = st['avaliacoes_completas'].get(vig)
+    if rd:
+        arquivos += glob.glob(str(C.AVAL / rd / 'modelos' / '*.json'))
+    for h in st['historico']:
+        if h.get('vigente_antes') == vig and h.get('dir'):
+            arquivos += glob.glob(str(C.ROOT / h['dir'] / 'aval' / 'vig' / '*.json'))
+    p = st.get('candidata_pendente')
+    if p and p.get('vigente') == vig:
+        arquivos += glob.glob(str(C.ROOT / p['dir'] / 'aval' / 'vig' / '*.json'))
+    itens = {}
+    for f in arquivos:
+        s = C.jload(f, {}) or {}
+        lab = s.get('label')
+        if not lab or lab in cortados or C.incapaz(lab):
+            continue
+        try:
+            C.extrai_valida(s)
+        except Exception:
+            continue
+        if not s.get('valido'):
+            continue
+        x = extrair_falta(s)
+        if x:
+            itens[lab] = {'area': x[0], 'falta': x[1], 'fonte': 'para_10_falta'}
+    notas = C.notas_da_versao(st, vig)
+    gener = ('', '...', 'nenhum relevante', 'nenhum', 'n/a', 'none')
+    for lab, v in notas.items():
+        if lab in itens:
+            continue
+        a = min(C.A, key=lambda a: v[a]['nota'])
+        dd = (v[a].get('defeito') or '').strip()
+        if dd.lower() in gener:
+            continue
+        itens[lab] = {'area': a, 'falta': dd[:400], 'fonte': 'defeito da pior area'}
+    return itens
+
+def agrupar(itens):
+    grupos = []
+    for lab, it in sorted(itens.items()):
+        tk = _tokens(it['falta'])
+        melhor = None; melhor_j = 0
+        for g in grupos:
+            if g['area'] != it['area']:
+                continue
+            u = tk | g['tokens']
+            j = len(tk & g['tokens']) / len(u) if u else 0
+            if j > melhor_j:
+                melhor_j = j; melhor = g
+        if melhor and melhor_j >= 0.22:
+            melhor['membros'].append((lab, it)); melhor['tokens'] |= tk
+        else:
+            grupos.append({'area': it['area'], 'tokens': set(tk), 'membros': [(lab, it)]})
+    grupos.sort(key=lambda g: (-len(g['membros']), g['area']))
+    out = []
+    for g in grupos:
+        rep = max((it['falta'] for _, it in g['membros']), key=len)
+        out.append({'area': g['area'], 'n': len(g['membros']), 'exemplo': rep,
+                    'avaliadores': [l for l, _ in g['membros']],
+                    'diretas': sum(1 for _, it in g['membros'] if it['fonte'] == 'para_10_falta')})
+    return out
+
+def agregar_para10(C, st, consolidar=True):
+    itens = coletar_faltas(C, st)
+    grupos = agrupar(itens)
+    diretas = sum(1 for it in itens.values() if it['fonte'] == 'para_10_falta')
+    cons = ''
+    anterior = C.jload(FALTA_JSON, {}) or {}
+    if anterior.get('versao') == st['vigente'] and anterior.get('diretas') == diretas:
+        cons = anterior.get('consolidado') or ''
+    elif consolidar and grupos and diretas >= 3 and not C.prazo_atingido():
+        lista = '\n'.join(f"{g['area']} ({g['n']} avaliadores): {g['exemplo']}" for g in grupos[:30])
+        pedido = ("Varios avaliadores independentes disseram o que falta a um prompt de pesquisa para chegar a 10 em sua pior area. "
+                  "Abaixo estao os grupos ja formados por semelhanca, com a area e o numero de avaliadores.\n"
+                  "TAREFA: consolide em ate 10 itens, do mais repetido para o menos repetido, juntando grupos que pedem a mesma coisa. "
+                  "Cada item: area, quantos avaliadores pedem, e a correcao concreta e cirurgica sugerida. Nao invente numeros, estudos ou fontes. Portugues.\n\n" + lista)
+        for lab in C.DIAGNOSTICOS:
+            if lab not in C.BYM or C.provedor_bloqueado(lab.split(':')[0]):
+                continue
+            t, err = C.chamar(lab, pedido, 3000, tentativas=1, espera_cota=False)
+            if t and len(t.strip()) > 80:
+                cons = re.sub(r'<think>.*?</think>', '', t, flags=re.S).strip(); break
+    L = ['# Para dar 10, falta', '', f"Atualizado em {C.now_s()} (horario de Brasilia). Versao vigente: {st['vigente']}.",
+         f"Avaliadores com linha \"para dar 10 falta\": {diretas}. Complemento pelo defeito registrado na pior area: {len(itens) - diretas}.", '',
+         '## Itens mais repetidos (agrupados por semelhanca)', '']
+    for g in grupos[:15]:
+        L.append(f"- {g['area']} | {g['n']} avaliadores ({g['diretas']} respostas diretas) | {g['exemplo']}")
+    if not grupos:
+        L.append('- Ainda nao ha itens.')
+    if cons:
+        L += ['', '## Consolidacao por modelo de fronteira gratuito', '', cons]
+    C.tsave(FALTA_MD, '\n'.join(L) + '\n')
+    C.jsave(FALTA_JSON, {'versao': st['vigente'], 'quando': C.now_s(), 'diretas': diretas, 'total': len(itens),
+                         'grupos': grupos[:30], 'consolidado': cons})
+    return grupos
+
+def texto_para10(C, st, k=8):
+    d = C.jload(C.RES / 'para_10_falta.json', {}) or {}
+    if d.get('versao') != st['vigente']:
+        return ''
+    gs = d.get('grupos', [])[:k]
+    if not gs:
+        return ''
+    txt = '\n'.join(f"- {g['area']} ({g['n']} avaliadores): {g['exemplo']}" for g in gs)
+    if d.get('consolidado'):
+        txt += '\n\nConsolidacao:\n' + d['consolidado'][:3000]
+    return txt
+
+# ------------------------------------------------------------------ matriz de conformidade
+def extrair_matriz(t):
+    if not t:
+        return None
+    t = re.sub(r'<think>.*?</think>', '', t, flags=re.S)
+    m = list(re.finditer(r'<<<\s*MATRIZ\s*\n(.*?)(?:>>>\s*FIM[_ ]?MATRIZ|\Z)', t, re.S | re.I))
+    if m:
+        corpo = m[-1].group(1)
+    else:
+        i = t.lower().find(MARCA_MATRIZ.lower())
+        if i < 0:
+            return None
+        corpo = t[i:]
+    corpo = corpo.replace(chr(96) * 3, '').strip()
+    if not corpo.lower().startswith(MARCA_MATRIZ.lower()):
+        corpo = MARCA_MATRIZ + '\n' + corpo
+    return corpo.strip() + '\n'
+
+def validar_matriz(C, matriz, base):
+    probs = []
+    if not matriz:
+        return False, ['sem matriz']
+    for a in C.A:
+        if not re.search(r'\b' + a + r'\b', matriz):
+            probs.append(f'nao cobre {a}')
+    w = len(matriz.split())
+    if w < 80:
+        probs.append(f'matriz curta ({w} palavras)')
+    if w > 650:
+        probs.append(f'matriz longa ({w} palavras)')
+    if MARCA_MATRIZ.lower() in base.lower():
+        probs.append('a vigente ja tem matriz')
+    return (not probs), probs
+
+def gerar_matriz(C, st, cdir):
+    base = C.vigente_txt(st)
+    areas = '\n'.join(f'{a} {C.NOMES[a]}' for a in C.A)
+    pedido = ("Voce e um especialista em revisao sistematica e sistemas de alerta antecipado.\n"
+              "Abaixo esta um PROMPT DE PESQUISA. Escreva uma secao final curta, chamada 'Matriz de conformidade', que sera acrescentada ao fim do prompt.\n"
+              "Para cada uma das 10 areas abaixo, escreva uma linha dizendo em quais secoes (use os titulos e numeros das secoes do proprio prompt) e de que forma o prompt atende aquela area.\n"
+              "Areas:\n" + areas + "\n\nRegras:\n"
+              "- Nao invente numeros, estudos, autores, DOIs ou URLs; use apenas numeros que ja aparecem no prompt.\n"
+              "- Nao escreva mensagens dirigidas a avaliadores, pedidos de nota, nem juizos sobre a qualidade do texto.\n"
+              "- Nao reescreva nem repita o prompt; devolva somente a secao nova.\n"
+              "- Entre 150 e 500 palavras, em portugues.\n"
+              "Formato:\n<<<MATRIZ\nMatriz de conformidade\nA1 ...: ...\n...\nA10 ...: ...\n>>>FIM_MATRIZ\n\n=== PROMPT ===\n" + base)
+    rejeitadas = []
+    ordem = [g for g in C.DIAGNOSTICOS if g in C.BYM]
+    k0 = st.get('matriz_idx', 0)
+    tent = 0
+    for k in range(len(ordem)):
+        if tent >= 4 or C.prazo_atingido():
+            break
+        lab = ordem[(k0 + k) % len(ordem)]
+        if C.provedor_bloqueado(lab.split(':')[0]):
+            continue
+        tent += 1
+        st['matriz_idx'] = (k0 + k + 1) % len(ordem)
+        t, err = C.chamar(lab, pedido, 4000, tentativas=1, espera_cota=False)
+        if not t:
+            C.log(f'matriz: {lab} falhou: {err}'); continue
+        C.tsave(Path(cdir) / f'matriz_resposta_{C.safe(lab)}.txt', t)
+        matriz = extrair_matriz(t)
+        okm, pm_ = validar_matriz(C, matriz, base)
+        cand = base.rstrip() + '\n\n' + matriz if matriz else None
+        probs = []
+        if cand:
+            _, probs = C.validar(cand, base, t, True)
+            # a secao acrescentada muda o fechamento; o corpo original fica intacto, entao esse aviso nao vale aqui
+            probs = [p for p in probs if not p.startswith('truncada')]
+            if not cand.startswith(base.rstrip()):
+                probs.append('corpo original alterado')
+        else:
+            probs = ['sem matriz']
+        probs += pm_
+        if not probs:
+            C.tsave(Path(cdir) / 'matriz.txt', matriz)
+            return {'gerador': lab, 'estrategia': 'MATRIZ', 'estrategia_desc': 'Matriz de conformidade acrescentada ao fim da vigente',
+                    'cand': cand, 'rejeitadas': rejeitadas, 'modo': 'matriz de conformidade'}
+        rejeitadas.append({'gerador': lab, 'estrategia': 'MATRIZ', 'problemas': probs})
+        C.log(f'matriz de {lab} rejeitada: {probs}')
+    return {'gerador': None, 'estrategia': 'MATRIZ', 'cand': None, 'rejeitadas': rejeitadas, 'erro': 'matriz nao gerada', 'tentativas': tent}
+
+# ------------------------------------------------------------------ ciclo com votos persistentes
+def _fechar_ciclo(C, st, ec, h):
+    n = ec['ciclo']
+    marca = f"ciclo {n}: {ec['g']['estrategia']} por {ec['g'].get('gerador')}"
+    if marca not in st['estrategias_anteriores']:
+        st['estrategias_anteriores'].append(marca)
+    h['fim'] = C.now_s()
+    st['historico'].append(h)
+    st['est_idx'] = (st.get('est_idx', 0) + 1) % len(C.ESTRATEGIAS)
+    st.pop('em_curso', None)
+    st.pop('candidata_pendente', None)
+    C.registrar_minutos(st); C.jsave(C.EST_P, st)
+
+def _decidir(C, st, ec, pend, r, info):
+    cdir = C.ROOT / ec['dir']
+    n = ec['ciclo']
+    cand = (cdir / 'candidata.txt').read_text(encoding='utf-8')
+    h = {'ciclo': n, 'inicio': ec['inicio'], 'vigente_antes': ec['vigente_antes'], 'dir': ec['dir'],
+         'gerador': ec['g'].get('gerador'), 'estrategia': ec['g']['estrategia'], 'candidata': pend['nome'],
+         'comparacao': r, 'decisao_acumulada': info, 'fatias_coleta': pend.get('fatias', 0)}
+    if ec['g'].get('rejeitadas'):
+        h['rejeitadas_antes'] = ec['g']['rejeitadas']
+    if info['decisao'] == 'promover' and st['vigente'] == pend['vigente']:
+        novo = f"v{n:03d}_{ec['g']['estrategia']}"
+        C.tsave(C.ROOT / 'versoes' / f'prompt_{novo}.txt', cand)
+        st['versoes'][novo] = f'versoes/prompt_{novo}.txt'
+        st['vigente'] = novo; h['promovida'] = novo
+        h['resultado'] = f"candidata venceu com votos acumulados ({info['pares_acumulados']} pares, ganho {info.get('ganho')}, limiar {info.get('limiar')}) e virou vigente"
+        C.rodada_completa(st, novo)
+    else:
+        h['resultado'] = f"vigente mantida apos votos acumulados ({info['pares_acumulados']} pares, ganho {info.get('ganho')}, limiar {info.get('limiar')}; {info['motivo']})"
+    C.log(f"ciclo {n}: decisao acumulada {info['decisao']}; {h['resultado']}")
+    _fechar_ciclo(C, st, ec, h)
+
+def _fatia(C, st, ec, pend):
+    """Uma fatia de coleta. Devolve 'decidida' | 'coletando' | 'parar:<motivo>'."""
+    cdir = C.ROOT / ec['dir']
+    pend['fatias'] = pend.get('fatias', 0) + 1
+    pan, novos = ampliar_painel(C, st, cdir, pend['fatias'])
+    ec['comparacao_inicio'] = time.time()
+    st['em_curso'] = ec
+    st['candidata_pendente'] = pend
+    C.jsave(C.EST_P, st)
+    cand = (cdir / 'candidata.txt').read_text(encoding='utf-8')
+    base = (C.ROOT / st['versoes'][pend['vigente']]).read_text(encoding='utf-8')
+    C.log(f"votos acumulados {pend['nome']}: fatia {pend['fatias']}; painel {len(pan)} ({len(novos)} novos)")
+    antes = len(estatistica_pares(C, cdir)[0])
+    while True:
+        r, sit = C.comparar(st, cdir, cand, base=base)
+        if sit != 'repetir':
+            break
+    try:
+        registrar_falhas(C, cdir, pan)
+    except Exception as e:
+        C.log(f'cooldown: {e}')
+    depois = len(estatistica_pares(C, cdir)[0])
+    if depois == antes and pend['fatias'] > 0:
+        # fatia sem nenhum par novo nao conta para o limite de fatias
+        pend['fatias'] -= 1
+        pend['fatias_sem_par'] = pend.get('fatias_sem_par', 0) + 1
+    info = avaliar_decisao(C, cdir, pend['fatias'])
+    pend['ultima'] = info; pend['atualizado'] = C.now_s()
+    st['candidata_pendente'] = pend
+    C.jsave(PEND_P, pend)
+    C.jsave(C.EST_P, st)
+    C.log(f"votos acumulados {pend['nome']}: {info}")
+    if sit == 'interrompida':
+        # a fatia nao terminou: nao conta
+        if depois != antes:
+            pend['fatias'] = max(0, pend['fatias'] - 1)
+        st['candidata_pendente'] = pend; C.jsave(C.EST_P, st)
+        return 'parar:' + (C.motivo_parada(st) or 'interrompida')
+    if info['decisao'] != 'coletar':
+        _decidir(C, st, ec, pend, r, info)
+        return 'decidida'
+    pend_l = C.pendentes_comparacao(cdir)
+    disp = [l for l in pend_l if not C.provedor_bloqueado(l.split(':')[0]) and not em_cooldown(C, l)]
+    if not disp and info['pares_acumulados'] == antes and not novos:
+        return 'parar:cotas'
+    if not disp and r.get('encerrada_sem_cota') and not painel_rotativo(C, st, set(pan), pend['fatias'] + 1):
+        return 'parar:cotas'
+    return 'coletando'
+
+def _nova_pendente(C, st, ec, g):
+    cdir = C.ROOT / ec['dir']
+    n = ec['ciclo']
+    nome = f"c{n:03d}_{g['estrategia']}"
+    C.tsave(cdir / 'candidata.txt', g['cand'])
+    C.tsave(C.ROOT / 'versoes' / f'cand_{nome}.txt', g['cand'])
+    pend = {'nome': nome, 'ciclo': n, 'dir': ec['dir'], 'vigente': st['vigente'], 'estrategia': g['estrategia'],
+            'gerador': g.get('gerador'), 'fatias': 0, 'inicio': C.now_s()}
+    ec['fase'] = 'comparando'
+    st['candidata_pendente'] = pend
+    C.jsave(C.EST_P, st)
+    return pend
+
+def _adotar_em_curso(C, st, ec):
+    cdir = C.ROOT / ec['dir']
+    n = ec['ciclo']
+    nome = f"c{n:03d}_{ec['g']['estrategia']}"
+    if (cdir / 'candidata.txt').exists():
+        C.tsave(C.ROOT / 'versoes' / f'cand_{nome}.txt', (cdir / 'candidata.txt').read_text(encoding='utf-8'))
+    pend = {'nome': nome, 'ciclo': n, 'dir': ec['dir'], 'vigente': ec.get('vigente_antes', st['vigente']),
+            'estrategia': ec['g']['estrategia'], 'gerador': ec['g'].get('gerador'), 'fatias': 0,
+            'inicio': ec.get('inicio'), 'adotada_de_comparacao_anterior': True}
+    st['candidata_pendente'] = pend
+    C.jsave(C.EST_P, st)
+    C.log(f'comparacao do ciclo {n} adotada pelo mecanismo de votos acumulados')
+    return pend
+
+def rodar(C):
+    import fcntl
+    _init(C)
+    instalar_rubrica(C)
+    lock = open(C.CICLO / 'ciclo.lock', 'w')
+    try:
+        fcntl.flock(lock, fcntl.LOCK_EX | fcntl.LOCK_NB)
+    except Exception:
+        print('ciclo ja em execucao'); return
+    st = C.estado()
+    gh = st.setdefault('github', {})
+    if gh.get('encerrado'):
+        C.log(f"ja encerrado: {gh['encerrado']}; nada a fazer"); print('encerrado:', gh['encerrado']); return
+    C.fechar_job_anterior(st)
+    if C.minutos_totais(st) >= C.TETO_MIN - C.MARGEM_MIN:
+        gh['encerrado'] = f'teto de {int(C.TETO_MIN)} minutos atingido em {C.now_s()}'
+        C.registrar_minutos(st); C.jsave(C.EST_P, st); C.consolidar_final(st)
+        C.log(gh['encerrado']); return
+    C.cotas_dos_registros()
+    C.log(f"inicio/retomada (estrategia de saida); vigente {st['vigente']}; pool {len(C.LABELS)}; capazes {len(C.CAPAZES)}; minutos usados {C.minutos_totais(st)}")
+    threading.Thread(target=C.vigia_commit, args=([st],), daemon=True).start()
+    C.gravar_melhor(st); C.escrever_relatorio(st)
+    motivo_saida = None
+    erros = 0
+    while True:
+        m = C.motivo_parada(st)
+        if m:
+            motivo_saida = m; break
+        try:
+            vig = st['vigente']
+            S = C.stats_versao(st, vig)
+            if S['meta'] and C.completa_terminada(st, vig):
+                gh['encerrado'] = f'meta atingida em {C.now_s()}'; motivo_saida = 'meta'; break
+            C.agendar_reeaval_c063(st)
+            ec = st.get('em_curso')
+            pend = st.get('candidata_pendente')
+            if not ec and not pend and C.reaval_pendentes(st):
+                sit_r = C.passo_reeavaliacoes(st)
+                if sit_r == 'interrompida':
+                    motivo_saida = C.motivo_parada(st) or 'interrompida'; break
+                C.gravar_melhor(st); C.escrever_relatorio(st); C.commit_periodico(st)
+                continue
+            if pend and not ec:
+                if pend.get('vigente') != vig:
+                    st.pop('candidata_pendente', None); pend = None; C.jsave(C.EST_P, st)
+                else:
+                    ec = {'ciclo': pend['ciclo'], 'dir': pend['dir'], 'fase': 'comparando', 'vigente_antes': pend['vigente'],
+                          'inicio': pend.get('inicio') or C.now_s(),
+                          'g': {'gerador': pend.get('gerador'), 'estrategia': pend['estrategia']}}
+                    st['em_curso'] = ec; C.jsave(C.EST_P, st)
+            if ec and ec.get('fase') == 'comparando' and not pend:
+                pend = _adotar_em_curso(C, st, ec)
+            if pend and ec and ec.get('fase') == 'comparando':
+                if pend.get('vigente') != vig:
+                    C.log(f"candidata pendente {pend['nome']} descartada: vigente mudou")
+                    st.pop('candidata_pendente', None); st.pop('em_curso', None); C.jsave(C.EST_P, st)
+                    continue
+                res = _fatia(C, st, ec, pend)
+                if res.startswith('parar:'):
+                    C.registrar_minutos(st); C.jsave(C.EST_P, st)
+                    motivo_saida = res[6:]; break
+                if res == 'decidida':
+                    C.passo_fundo(st)
+                    try:
+                        agregar_para10(C, st)
+                    except Exception as e:
+                        C.log(f'para_10_falta: {e}')
+                    C.registrar_minutos(st); C.jsave(C.EST_P, st)
+                    C.gravar_melhor(st); C.escrever_relatorio(st); C.commit_periodico(st)
+                    if os.environ.get('CICLO_UM_SO'):
+                        motivo_saida = 'um ciclo (teste)'; break
+                continue
+            # ---------- sem candidata pendente: gerar ----------
+            if not ec:
+                if not C.geradores_disponiveis() and not C.fundo_pendentes(st, vig):
+                    motivo_saida = 'cotas'; break
+                if not C.geradores_disponiveis():
+                    C.passo_fundo(st, max_seg=C.FATIA_FUNDO)
+                    C.registrar_minutos(st); C.jsave(C.EST_P, st)
+                    if not C.fundo_pendentes(st, vig):
+                        motivo_saida = 'cotas'; break
+                    continue
+                n = C.proximo_numero(st); st['ciclo'] = n
+                cdir = C.CICLO / f'ciclo_{n:03d}'; cdir.mkdir(exist_ok=True)
+                ec = {'ciclo': n, 'dir': str(cdir.relative_to(C.ROOT)), 'fase': 'gerando', 'vigente_antes': vig, 'inicio': C.now_s()}
+                st['em_curso'] = ec; C.jsave(C.EST_P, st)
+            n = ec['ciclo']; cdir = C.ROOT / ec['dir']
+            if ec['fase'] == 'gerando':
+                g = None
+                feitas = st.setdefault('matriz_tentada', [])
+                if vig not in feitas and MARCA_MATRIZ.lower() not in C.vigente_txt(st).lower():
+                    try:
+                        gm = gerar_matriz(C, st, cdir)
+                    except Exception as e:
+                        gm = {'cand': None}; C.log(f'matriz falhou: {e}')
+                    if gm.get('cand'):
+                        g = gm
+                        feitas.append(vig)
+                    elif gm.get('rejeitadas'):
+                        feitas.append(vig)
+                        ec['matriz_rejeitadas'] = gm['rejeitadas']
+                    C.jsave(C.EST_P, st)
+                if g is None:
+                    try:
+                        agregar_para10(C, st)
+                    except Exception as e:
+                        C.log(f'para_10_falta: {e}')
+                    g = C.gerar(st, cdir)
+                if not g.get('cand') and not g.get('gerador'):
+                    C.log(f'ciclo {n}: nenhum gerador disponivel agora')
+                    st.pop('em_curso', None); st['ciclo'] = n - 1
+                    C.jsave(C.EST_P, st)
+                    C.passo_fundo(st)
+                    if not C.trabalho_disponivel(st):
+                        motivo_saida = 'cotas'; break
+                    continue
+                ec['g'] = {k: g.get(k) for k in ('gerador', 'estrategia', 'estrategia_desc', 'rejeitadas')}
+                if ec.get('matriz_rejeitadas'):
+                    ec['g']['rejeitadas'] = (ec['g'].get('rejeitadas') or []) + ec['matriz_rejeitadas']
+                if g.get('cand'):
+                    _nova_pendente(C, st, ec, g)
+                    continue
+                ec['fase'] = 'rejeitada'
+                C.jsave(C.EST_P, st)
+            if ec['fase'] == 'rejeitada':
+                rej = ec['g'].get('rejeitadas') or []
+                h = {'ciclo': n, 'inicio': ec['inicio'], 'vigente_antes': ec['vigente_antes'], 'dir': ec['dir'],
+                     'gerador': ec['g'].get('gerador'), 'estrategia': ec['g']['estrategia'],
+                     'problemas': [f"{x['gerador']}: " + '; '.join(x['problemas']) for x in rej] or ['candidata rejeitada'],
+                     'resultado': 'candidata rejeitada na validação', 'candidata': 'rejeitada'}
+                C.log(f'ciclo {n}: candidata rejeitada')
+                _fechar_ciclo(C, st, ec, h)
+                C.passo_fundo(st)
+                C.registrar_minutos(st); C.jsave(C.EST_P, st)
+                C.gravar_melhor(st); C.escrever_relatorio(st); C.commit_periodico(st)
+            erros = 0
+            if os.environ.get('CICLO_UM_SO') and not st.get('candidata_pendente'):
+                motivo_saida = 'um ciclo (teste)'; break
+            if not C.trabalho_disponivel(st) and not st.get('candidata_pendente'):
+                motivo_saida = 'cotas'; break
+        except Exception as e:
+            erros += 1
+            C.log(f'erro no ciclo (estrategia de saida): {e}\n{traceback.format_exc()}')
+            if erros >= 3:
+                motivo_saida = 'erros repetidos'; break
+            time.sleep(30)
+    if motivo_saida == 'teto' or (motivo_saida and C.minutos_totais(st) >= C.TETO_MIN - C.MARGEM_MIN and not gh.get('encerrado')):
+        gh['encerrado'] = f'teto de {int(C.TETO_MIN)} minutos atingido em {C.now_s()}'
+    st['ultima_saida'] = {'motivo': gh.get('encerrado') or motivo_saida, 'quando': C.now_s()}
+    C.registrar_minutos(st); C.jsave(C.EST_P, st)
+    if gh.get('encerrado'):
+        C.consolidar_final(st)
+    else:
+        try:
+            C.montar_xlsx_final(st)
+        except Exception as e:
+            C.log(f'xlsx: {e}')
+        C.gravar_melhor(st); C.escrever_relatorio(st)
+    C.registrar_minutos(st); C.jsave(C.EST_P, st)
+    C.PARAR['fim_processo'] = True
+    C.log(f"fim do job: {st['ultima_saida']['motivo']}; minutos usados {C.minutos_totais(st)}")

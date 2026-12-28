@@ -191,6 +191,30 @@ def main():
     L.append('Versões promovidas: ' + ('; '.join(f"{h['promovida']} (ciclo {h['ciclo']}, ganho pareado {sinal(h.get('comparacao', {}).get('ganho_pareado'), 3)})" for h in promos) if promos else 'nenhuma além da v2') + '\n')
     cortes = C.cortes_painel(st)
     brutas = C.notas_brutas_da_versao(st, vig)
+    L.append('## Estratégia de saída do platô: candidata pendente e "para dar 10, falta"\n')
+    try:
+        pend = st.get('candidata_pendente')
+        if pend:
+            u = pend.get('ultima') or {}
+            L.append(f"- Candidata pendente: **{pend.get('nome')}** (estratégia {pend.get('estrategia')}, gerada por {pend.get('gerador')}), comparada contra {pend.get('vigente')}")
+            L.append(f"- Pares válidos acumulados: **{u.get('pares_acumulados', 0)}** de {u.get('alvo_pares', 30)}; fatias de coleta: {pend.get('fatias', 0)} de {u.get('max_fatias', 5)}")
+            if u.get('ganho') is not None:
+                L.append(f"- Ganho pareado acumulado: {sinal(u.get('ganho'), 3)}; limiar de decisão: {f(u.get('limiar'), 3)} (o maior entre 0,17 e 2 erros-padrão); situação: {u.get('decisao', '-')} ({u.get('motivo', '')})")
+            L.append('- Enquanto a candidata junta votos, nenhuma candidata nova é gerada: a cota gratuita vai para completar os pares.')
+        else:
+            L.append('- Nenhuma candidata pendente juntando votos agora.')
+        L.append('')
+        fj = ROOT / 'resultado' / 'para_10_falta.json'
+        if fj.exists():
+            d = json.loads(fj.read_text())
+            L.append(f"'Para dar 10, falta': {d.get('diretas', 0)} avaliadores responderam a linha pedida; {d.get('total', 0) - d.get('diretas', 0)} complementados pelo defeito registrado na pior área (versão {d.get('versao')}, {d.get('quando')}). Itens mais repetidos:\n")
+            for g in (d.get('grupos') or [])[:8]:
+                L.append(f"- {g['area']} ({g['n']} avaliadores): {g['exemplo'][:300]}")
+            L.append('')
+        else:
+            L.append("'Para dar 10, falta': ainda não agregado.\n")
+    except Exception as e:
+        L.append(f'_Seção indisponível ({type(e).__name__})._\n')
     L.append('## Revisão por trechos\n')
     L.append('Desde 27/12/2026, por decisão do usuário: todos os modelos gratuitos, inclusive os de memória curta que não conseguem ler o prompt inteiro, revisam um trecho da versão vigente e apontam defeitos concretos por área. Um modelo de fronteira gratuito consolida os apontamentos, descarta o que não procede e entrega a lista aos geradores de revisões cirúrgicas. Essa revisão não dá nota: a pontuação continua só com quem lê o prompt inteiro. Arquivos em resultado/revisao_trechos/.\n')
     pasta_rev = ROOT / 'resultado' / 'revisao_trechos'

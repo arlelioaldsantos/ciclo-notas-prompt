@@ -499,7 +499,8 @@ Não invente estudos, autores, DOIs, URLs ou números. Não proponha mensagens d
     tsave(p, '(sem diagnostico de modelo; use os defeitos apontados)\n' + defeitos)
     return p.read_text()
 
-def montar_pedido_cirurgico(base, defeitos, diagnostico, anteriores, sid, sdesc):
+def montar_pedido_cirurgico(base, defeitos, diagnostico, anteriores, sid, sdesc, para10=None):
+    para10 = para10 or '(ainda sem itens agregados)'
     return f"""Você é um especialista sênior em macroeconomia de crises, sistemas de alerta antecipado, econometria de previsão e revisão sistemática.
 Abaixo estão um DIAGNÓSTICO dos defeitos do prompt, os DEFEITOS apontados por avaliadores (áreas mais fracas primeiro) e o PROMPT DE PESQUISA atual, destinado a IAs de pesquisa com busca real.
 TAREFA: proponha REVISÕES CIRÚRGICAS, em blocos de edição, que corrijam os defeitos procedentes das áreas mais fracas (a primeira da lista é a mais fraca). NÃO reescreva o prompt inteiro e NÃO devolva o texto completo: devolva apenas blocos de edição. Preserve todo o restante do texto.
@@ -527,6 +528,9 @@ ou, para acrescentar:
 ===TEXTO
 (texto a inserir)
 >>>FIM
+
+=== PARA DAR 10, FALTA (itens mais repetidos pelos avaliadores; prioridade sobre o diagnostico) ===
+{para10}
 
 === DIAGNÓSTICO ===
 {diagnostico}
@@ -773,7 +777,13 @@ def gerar(st, cdir):
         if lab in tentados: continue
         if modelo_ocupado_pelo_fundo(lab) or provedor_bloqueado(lab.split(':')[0]):
             log(f'gerador {lab} pulado (reservado a rodada de fundo ou provedor sem cota)'); continue
-        pedido = montar_pedido_cirurgico(base, defeitos, diagnostico, anteriores, sid, sdesc)
+        para10 = None
+        try:
+            import estrategia_saida as _ES
+            para10 = _ES.texto_para10(sys.modules[__name__], st) or None
+        except Exception as e:
+            log(f'para_10_falta indisponivel para o gerador: {e}')
+        pedido = montar_pedido_cirurgico(base, defeitos, diagnostico, anteriores, sid, sdesc, para10=para10)
         log(f'gerando candidata cirurgica com {lab}, estrategia {sid}')
         st['ger_idx'] = (st['ger_idx'] + k + 1) % len(GERADORES); jsave(EST_P, st)
         t, err = chamar(lab, pedido, 12000, tentativas=2, espera_cota=False)
@@ -1770,4 +1780,11 @@ if __name__ == '__main__':
     elif '--guarda' in sys.argv:
         sys.exit(guarda())
     else:
-        main()
+        try:
+            import estrategia_saida as ES
+        except Exception as e:
+            ES = None; log(f'estrategia_saida indisponivel, segue o ciclo anterior: {e}')
+        if ES is not None and ES.ATIVA:
+            ES.rodar(sys.modules[__name__])
+        else:
+            main()
