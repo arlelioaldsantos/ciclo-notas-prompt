@@ -6,7 +6,55 @@
    "status": "erro",
    "erro": "HTTP 429: {\"error\":{\"message\":\"Free model capacity exhausted — retry shortly, or use a paid model (from $0.002/request). Email hello@blockrun.ai for help. To get an answer now, use the paid model qwen",
    "classe": "limite de taxa (429)"
+  },
+  {
+   "t": "28/12 04:22:38",
+   "texto": "{\"A1\": {\"nota\": 9.5, \"defeito\": \"Pouca orientação sobre como lidar com eventos sobrepostos e garantir que a classificação de horizonte seja consistente entre estudos; embora haja hierarquia, não há exemplo de como registrar eventos múltiplos.\"}, \"A2\": {\"nota\": 8.0, \"defeito\": \"Falta um protocolo claro para operacionalizar e medir a interação entre os diferentes ciclos econômicos (negócios, crédito, commodities, político-orçamentário), incluindo indicadores específicos, fontes de dados e critérios de datação.\"}, \"A3\": {\"nota\": 9.0, \"defeito\": \"Embora os blocos B3 e B4 sejam definidos, não há orientação específica sobre como combinar indicadores monetários e de crédito para capturar a dinâmica de 24‑48 meses, nem sobre a mensuração de expectativas de juros em contextos de dívida em moeda local.\"}, \"A4\": {\"nota\": 9.0, \"defeito\": \"A definição de estresse doméstico na rolagem da dívida poderia ser mais detalhada, com indicadores concretos de acesso a crédito, qualidade de leilões e prazo médio de vencimento, que atualmente são apenas mencionados de forma genérica.\"}, \"A5\": {\"nota\": 9.0, \"defeito\": \"Embora o bloco B1 inclua indicadores externos, a ligação entre esses indicadores e a janela de 24‑48 meses (ex.: como o aumento do spread de risco global se traduz em vulnerabilidade cambial) não é explicitamente descrita.\"}, \"A6\": {\"nota\": 9.0, \"defeito\": \"A mensuração da informalidade e do comprometimento de renda familiar em economias emergentes pode ser feita de forma mais concreta, com indicadores padrão (ex.: taxa de transição formal‑informal, DSR médio) e fontes de dados específicas.\"}, \"A7\": {\"nota\": 9.0, \"defeito\": \"A distinção entre métricas de jure e de facto da independência do Banco Central poderia ser mais explicitada, com orientação sobre como combinar ou relatar divergências sem introduzir viés de seleção.\"}, \"A8\": {\"nota\": 9.0, \"defeito\": \"Embora os métodos sejam listados, não há orientação sobre como validar modelos em amostras pequenas ou com poucos eventos de crise, o que pode comprometer a robustez das estimativas.\"}, \"A9\": {\"nota\": 8.5, \"defeito\": \"O plano de busca não especifica como garantir a coleta de pelo menos 200 estudos únicos, como lidar com duplicatas e como iterar entre blocos para cobrir toda a amplitude necessária, o que pode limitar a cobertura.\"}, \"A10\": {\"nota\": 9.0, \"defeito\": \"Embora haja regras de verificação, não há um procedimento passo‑a‑passo para validar o DOI/URL de cada estudo antes da inclusão, o que pode gerar inconsistências de referência.\"}}\n\nPARA_10_FALTA | A2 | Incluir um protocolo detalhado que exija a operationalização de métricas específicas para cada ciclo econômico (ciclo de negócios, crédito, commodities, político-orçamentário), com exemplos de indicadores, fontes de dados, periodicidade e métodos de datação, além de um checklist para garantir que a sobreposição entre ciclos seja mensurável e documentada.",
+   "status": "recebida"
   }
  ],
- "valido": false
+ "valido": true,
+ "concluido": true,
+ "notas": {
+  "A1": {
+   "nota": 9.5,
+   "defeito": "Pouca orientação sobre como lidar com eventos sobrepostos e garantir que a classificação de horizonte seja consistente entre estudos; embora haja hierarquia, não há exemplo de como registrar eventos múltiplos."
+  },
+  "A2": {
+   "nota": 8.0,
+   "defeito": "Falta um protocolo claro para operacionalizar e medir a interação entre os diferentes ciclos econômicos (negócios, crédito, commodities, político-orçamentário), incluindo indicadores específicos, fontes de dados e critérios de datação."
+  },
+  "A3": {
+   "nota": 9.0,
+   "defeito": "Embora os blocos B3 e B4 sejam definidos, não há orientação específica sobre como combinar indicadores monetários e de crédito para capturar a dinâmica de 24‑48 meses, nem sobre a mensuração de expectativas de juros em contextos de dívida em moeda local."
+  },
+  "A4": {
+   "nota": 9.0,
+   "defeito": "A definição de estresse doméstico na rolagem da dívida poderia ser mais detalhada, com indicadores concretos de acesso a crédito, qualidade de leilões e prazo médio de vencimento, que atualmente são apenas mencionados de forma genérica."
+  },
+  "A5": {
+   "nota": 9.0,
+   "defeito": "Embora o bloco B1 inclua indicadores externos, a ligação entre esses indicadores e a janela de 24‑48 meses (ex.: como o aumento do spread de risco global se traduz em vulnerabilidade cambial) não é explicitamente descrita."
+  },
+  "A6": {
+   "nota": 9.0,
+   "defeito": "A mensuração da informalidade e do comprometimento de renda familiar em economias emergentes pode ser feita de forma mais concreta, com indicadores padrão (ex.: taxa de transição formal‑informal, DSR médio) e fontes de dados específicas."
+  },
+  "A7": {
+   "nota": 9.0,
+   "defeito": "A distinção entre métricas de jure e de facto da independência do Banco Central poderia ser mais explicitada, com orientação sobre como combinar ou relatar divergências sem introduzir viés de seleção."
+  },
+  "A8": {
+   "nota": 9.0,
+   "defeito": "Embora os métodos sejam listados, não há orientação sobre como validar modelos em amostras pequenas ou com poucos eventos de crise, o que pode comprometer a robustez das estimativas."
+  },
+  "A9": {
+   "nota": 8.5,
+   "defeito": "O plano de busca não especifica como garantir a coleta de pelo menos 200 estudos únicos, como lidar com duplicatas e como iterar entre blocos para cobrir toda a amplitude necessária, o que pode limitar a cobertura."
+  },
+  "A10": {
+   "nota": 9.0,
+   "defeito": "Embora haja regras de verificação, não há um procedimento passo‑a‑passo para validar o DOI/URL de cada estudo antes da inclusão, o que pode gerar inconsistências de referência."
+  }
+ }
 }
