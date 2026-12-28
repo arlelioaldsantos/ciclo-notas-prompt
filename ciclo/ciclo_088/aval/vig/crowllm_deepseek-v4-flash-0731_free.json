@@ -1,0 +1,54 @@
+{
+ "label": "crowllm:deepseek-v4-flash-0731:free",
+ "tentativas": [
+  {
+   "t": "28/12 06:31:28",
+   "texto": "{\"A1\": {\"nota\": 8.5, \"defeito\": \"As definições de eventos são detalhadas e operacionais, mas há sobreposição na fronteira entre H2 (24-36 meses) e H3 (36-48 meses) sem cobertura contínua de todo o intervalo 24-48m. Além disso, os limiares quantitativos (3-4%, 7-10%) são apresentados como ‘ESCOLHAS A TESTAR’ mas sem guidance sobre como arbitrar entre eles em estudos sem essa comparação.\"}, \"A2\": {\"nota\": 7.5, \"defeito\": \"A integração de ciclos econômicos e financeiros é mencionada (ciclo de crédito 8-15 anos vs. ciclo de negócios 3-5 anos), mas não há seção unificada de macro e ciclos. Os indicadores macroeconômicos estão dispersos entre B1-B9 sem uma visão agregada de como os ciclos se sobrepõem e qual a defasagem típica de cada um para o horizonte de 24-48 meses.\"}, \"A3\": {\"nota\": 7.0, \"defeito\": \"B3 e B4 cobrem monetário e crédito adequadamente, mas faltam: (i) mecanismo de transmissão explícito de 24-48 meses para política monetária (a defasagem usual de 12-18 meses é mais curta); (ii) detalhamento de intermediários não bancários além de shadow banking; (iii) interação entre política monetária e sustentabilidade fiscal no horizonte longo.\"}, \"A4\": {\"nota\": 8.0, \"defeito\": \"B2 é robusto em composição da dívida, indexadores e estresse doméstico. Defeitos: passivos contingentes são mencionados superficialmente sem métrica operacional; a interação entre regra fiscal e sustentabilidade (r-g) não é vinculada ao horizonte de 24-48 meses de forma explícita.\"}, \"A5\": {\"nota\": 7.5, \"defeito\": \"B1 e B8 cobrem externo e commodities bem, com mecanismos de transmissão mencionados. Falta: (i) como choques de commodities afetam a sustentabilidade fiscal com defasagem de 24-48 meses; (ii) interação entre ciclo de commodities e ciclo de crédito no contexto de economias emergentes.\"}, \"A6\": {\"nota\": 7.0, \"defeito\": \"B6/B7 tem fallbacks e operacionalização detalhada, mas: (i) não há mecanismo de transmissão explícito de 24-48 meses da informalidade para a crise; (ii) flexibilidade do mercado de trabalho como amortecedor não é vinculada ao horizonte; (iii) impacto da informalidade sobre a base tributária e sustentabilidade fiscal no longo prazo não é desenvolvido.\"}, \"A7\": {\"nota\": 8.5, \"defeito\": \"B10 é a seção mais operacionalizada com métricas claras (EPU, IBC de jure/de facto, HHI/NEPP, V-Dem). Defeito: a interação entre variáveis políticas e macroeconômicas é obrigatória, mas não há guidance sobre como testar interação quando há multicolinearidade alta entre indicadores políticos, nem como isolar variação exógena.\"}, \"A8\": {\"nota\": 9.0, \"defeito\": \"Seção 5 é a mais rigorosa em econometria. Defeito menor: não há menção a métodos de inferência causal em estudos observacionais com poucos eventos (difference-in-differences, synthetic control, variáveis instrumentais) nem a como lidar com não estacionariedade em horizontes longos.\"}, \"A9\": {\"nota\": 9.5, \"defeito\": \"Estratégia de busca diversificada em três línguas com strings booleanas, filtros e bases definidos. Defeito: não há protocolo de busca para literatura em idiomas adicionais relevantes (chinês, russo, turco) que poderiam conter estudos sobre economias comparáveis; a bola de neve é mencionada mas sem strings específicas.\"}, \"A10\": {\"nota\": 9.5, \"defeito\": \"Regras de integridade e execução em lotes são exemplares. Defeito: não há mecanismo de auditoria independente para verificar se os estudos incluídos realmente existem e correspondem aos DOIs; a verificação depende do próprio executor sem contrapeso.\"}}\n\nPARA_10_FALTA | A3 | Falta um sub-bloco dedicado ao mecanismo de transmissão de política monetária no horizonte de 24-48 meses, explicando por que efeitos de second-round (expectativas, indexação, dívida) se manifestam nesse prazo e não apenas nos 12-18 meses típicos, com referências a estudos que documentam essa defasagem longa.",
+   "status": "recebida"
+  }
+ ],
+ "valido": true,
+ "concluido": true,
+ "notas": {
+  "A1": {
+   "nota": 8.5,
+   "defeito": "As definições de eventos são detalhadas e operacionais, mas há sobreposição na fronteira entre H2 (24-36 meses) e H3 (36-48 meses) sem cobertura contínua de todo o intervalo 24-48m. Além disso, os limiares quantitativos (3-4%, 7-10%) são apresentados como ‘ESCOLHAS A TESTAR’ mas sem guidance sobre como arbitrar entre eles em estudos sem essa comparação."
+  },
+  "A2": {
+   "nota": 7.5,
+   "defeito": "A integração de ciclos econômicos e financeiros é mencionada (ciclo de crédito 8-15 anos vs. ciclo de negócios 3-5 anos), mas não há seção unificada de macro e ciclos. Os indicadores macroeconômicos estão dispersos entre B1-B9 sem uma visão agregada de como os ciclos se sobrepõem e qual a defasagem típica de cada um para o horizonte de 24-48 meses."
+  },
+  "A3": {
+   "nota": 7.0,
+   "defeito": "B3 e B4 cobrem monetário e crédito adequadamente, mas faltam: (i) mecanismo de transmissão explícito de 24-48 meses para política monetária (a defasagem usual de 12-18 meses é mais curta); (ii) detalhamento de intermediários não bancários além de shadow banking; (iii) interação entre política monetária e sustentabilidade fiscal no horizonte longo."
+  },
+  "A4": {
+   "nota": 8.0,
+   "defeito": "B2 é robusto em composição da dívida, indexadores e estresse doméstico. Defeitos: passivos contingentes são mencionados superficialmente sem métrica operacional; a interação entre regra fiscal e sustentabilidade (r-g) não é vinculada ao horizonte de 24-48 meses de forma explícita."
+  },
+  "A5": {
+   "nota": 7.5,
+   "defeito": "B1 e B8 cobrem externo e commodities bem, com mecanismos de transmissão mencionados. Falta: (i) como choques de commodities afetam a sustentabilidade fiscal com defasagem de 24-48 meses; (ii) interação entre ciclo de commodities e ciclo de crédito no contexto de economias emergentes."
+  },
+  "A6": {
+   "nota": 7.0,
+   "defeito": "B6/B7 tem fallbacks e operacionalização detalhada, mas: (i) não há mecanismo de transmissão explícito de 24-48 meses da informalidade para a crise; (ii) flexibilidade do mercado de trabalho como amortecedor não é vinculada ao horizonte; (iii) impacto da informalidade sobre a base tributária e sustentabilidade fiscal no longo prazo não é desenvolvido."
+  },
+  "A7": {
+   "nota": 8.5,
+   "defeito": "B10 é a seção mais operacionalizada com métricas claras (EPU, IBC de jure/de facto, HHI/NEPP, V-Dem). Defeito: a interação entre variáveis políticas e macroeconômicas é obrigatória, mas não há guidance sobre como testar interação quando há multicolinearidade alta entre indicadores políticos, nem como isolar variação exógena."
+  },
+  "A8": {
+   "nota": 9.0,
+   "defeito": "Seção 5 é a mais rigorosa em econometria. Defeito menor: não há menção a métodos de inferência causal em estudos observacionais com poucos eventos (difference-in-differences, synthetic control, variáveis instrumentais) nem a como lidar com não estacionariedade em horizontes longos."
+  },
+  "A9": {
+   "nota": 9.5,
+   "defeito": "Estratégia de busca diversificada em três línguas com strings booleanas, filtros e bases definidos. Defeito: não há protocolo de busca para literatura em idiomas adicionais relevantes (chinês, russo, turco) que poderiam conter estudos sobre economias comparáveis; a bola de neve é mencionada mas sem strings específicas."
+  },
+  "A10": {
+   "nota": 9.5,
+   "defeito": "Regras de integridade e execução em lotes são exemplares. Defeito: não há mecanismo de auditoria independente para verificar se os estudos incluídos realmente existem e correspondem aos DOIs; a verificação depende do próprio executor sem contrapeso."
+  }
+ }
+}

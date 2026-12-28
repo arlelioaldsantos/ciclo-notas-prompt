@@ -1,0 +1,54 @@
+{
+ "label": "inferway:qwen/qwen4-35b-a3b-uncensored",
+ "tentativas": [
+  {
+   "t": "28/12 06:28:29",
+   "texto": "{\"A1\": {\"nota\": 9.0, \"defeito\": \"Sem âncoras canônicas da literatura para as definições de evento (Laeven-Valencia, Artís-Bonce-Loayza, Kaminsky-Reinhart) e sem um limiar primário pré-especificado — apenas 'testar 3%, 4% e 5%' —, o que arrisca classificação heterogênea entre estudos.\"}, \"A2\": {\"nota\": 8.0, \"defeito\": \"O papel da 'fase do ciclo' como regressor não é operacionalizado: falta esquema de codificação (dummy de expansão/contração ou gap contínuo), defasagens específicas e método para estimar produto potencial/gap; as métricas de sobreposição limitam-se a correlação cruzada móvel sem estimador especificado.\"}, \"A3\": {\"nota\": 7.0, \"defeito\": \"B3 e B4 são os blocos mais rasos: faltam indicadores nucleares de estabilidade financeira — inadimplência (NPL), capital/lucratividade bancária, medidas de risco sistêmico (CoVaR, MES, SRISK), limiares calibrados do hiato crédito/PIB e descasamento de prazo/moeda nos livros bancários — e nenhuma regra de construção de um índice de condições financeiras.\"}, \"A4\": {\"nota\": 7.5, \"defeito\": \"Falta um quadro de sustentabilidade da dívida (LIC-DSA do FMI ou equação de estabilização), dívida subnacional/paramparastatal e de bancos públicos, e detalhamento de contingências previdenciárias; o bloco B2 lista itens mas não ancora métricas de sustentabilidade.\"}, \"A5\": {\"nota\": 8.5, \"defeito\": \"Faltam limiares explícitos de sustentabilidade externa (conta corrente/PIB, dívida curta/reservas) e métricas de concentração de parceiros comerciais/exportações; o bloco de commodities não inclui volatilidade de preços nem cestas específicas do país.\"}, \"A6\": {\"nota\": 8.0, \"defeito\": \"O bloco B7 nunca é definido como bloco distinto (a cota o descreve como 'investimento, produtividade e empresas' enquanto o detalhe funde B6/B7), e faltam fontes de dados de default em nível de firma para emergentes (ex.: Enterprise Surveys do Banco Mundial, cadastros de crédito locais além de SCR/CEMLA).\"}, \"A7\": {\"nota\": 8.5, \"defeito\": \"Faltam indicadores de tipo de regime/regressão democrática e capacidade estatal; não há regra para tratar séries políticas de baixa frequência frente ao horizonte de 24-48 meses.\"}, \"A8\": {\"nota\": 8.0, \"defeito\": \"Não há exigência de modelo de referência/ingênuo para comparação, janela mínima de validação fora da amostra, definição de 'razão ruído-sinal' nem inferência para painel pseudo-amostra com poucas crises.\"}, \"A9\": {\"nota\": 8.0, \"defeito\": \"Faltam estágios de triagem estilo PRISMA (contagens por título/resumo/texto), busca manual em periódicos-chave e sintaxe de consulta específica por base; as cotas não se mapeiam explicitamente ao requisito de horizonte H0-H3.\"}, \"A10\": {\"nota\": 8.5, \"defeito\": \"O artigo-âncora é datado no futuro (23/12/2026) e tratado como hipótese sem regra de verificação; faltam regras para fontes com paywall e para o idioma do output.\"}}\n\nPARA_10_FALTA | A1 | Ancorar as definições de evento em referências canônicas (Laeven-Valencia, Artís-Bonce-Loayza, Kaminsky-Reinhart) e pré-especificar um limiar primário para 'grande recessão' e 'colapso', em vez de apenas listar limiares a testar.\nPARA_10_FALTA | A2 | Operationalizar a 'fase do ciclo' como regressor: definir esquema de codificação (dummy ou gap contínuo), defasagens específicas e método de estimativa do produto potencial/gap, além de um estimador para as métricas de sobreposição entre ciclos.\nPARA_10_FALTA | A3 | Expandir B3/B4 com indicadores de estabilidade financeira ausentes: NPL, capital e lucratividade bancária, medidas de risco sistêmico (CoVaR, MES, SRISK), limiares calibrados do hiato crédito/PIB, descasamento de prazo/moeda e uma regra de construção de índice de condições financeiras.\nPARA_10_FALTA | A4 | Acrescentar um quadro de sustentabilidade da dívida (LIC-DSA ou equação de estabilização), incluir dívida subnacional/paramparastatal e de bancos públicos, e detalhar contingências previdenciárias no bloco B2.\nPARA_10_FALTA | A5 | Incluir limiares explícitos de sustentabilidade externa (conta corrente/PIB, dívida curta/reservas), métricas de concentração de parceiros comerciais e exportações, e volatilidade de preços de commodities com cestas específicas do país.\nPARA_10_FALTA | A6 | Definir B7 como bloco distinto (investimento e produtividade) em vez de fundi-lo com B6, e adicionar fontes de dados de default em nível de firma para emergentes (Enterprise Surveys, cadastros de crédito locais).\nPARA_10_FALTA | A7 | Incluir indicadores de tipo de regime/regressão democrática e capacidade estatal, e uma regra para tratar séries políticas de baixa frequência frente ao horizonte de 24-48 meses.\nPARA_10_FALTA | A8 | Exigir comparação com modelo de referência/ingênuo, definir janela mínima de validação fora da amostra, operacionalizar a 'razão ruído-sinal' e especificar inferência para painel pseudo-amostra com poucas crises.\nPARA_10_FALTA | A9 | Adicionar estágios de triagem estilo PRISMA (contagens por título/resumo/texto), busca manual em periódicos-chave e sintaxe de consulta específica por base, mapeando as cotas ao requisito de horizonte H0-H3.\nPARA_10_FALTA | A10 | Corrigir a data futura do artigo-âncora ou adicionar regra de verificação, e incluir regras para fontes com paywall e para o idioma do output.",
+   "status": "recebida"
+  }
+ ],
+ "valido": true,
+ "concluido": true,
+ "notas": {
+  "A1": {
+   "nota": 9.0,
+   "defeito": "Sem âncoras canônicas da literatura para as definições de evento (Laeven-Valencia, Artís-Bonce-Loayza, Kaminsky-Reinhart) e sem um limiar primário pré-especificado — apenas 'testar 3%, 4% e 5%' —, o que arrisca classificação heterogênea entre estudos."
+  },
+  "A2": {
+   "nota": 8.0,
+   "defeito": "O papel da 'fase do ciclo' como regressor não é operacionalizado: falta esquema de codificação (dummy de expansão/contração ou gap contínuo), defasagens específicas e método para estimar produto potencial/gap; as métricas de sobreposição limitam-se a correlação cruzada móvel sem estimador especificado."
+  },
+  "A3": {
+   "nota": 7.0,
+   "defeito": "B3 e B4 são os blocos mais rasos: faltam indicadores nucleares de estabilidade financeira — inadimplência (NPL), capital/lucratividade bancária, medidas de risco sistêmico (CoVaR, MES, SRISK), limiares calibrados do hiato crédito/PIB e descasamento de prazo/moeda nos livros bancários — e nenhuma regra de construção de um índice de condições financeiras."
+  },
+  "A4": {
+   "nota": 7.5,
+   "defeito": "Falta um quadro de sustentabilidade da dívida (LIC-DSA do FMI ou equação de estabilização), dívida subnacional/paramparastatal e de bancos públicos, e detalhamento de contingências previdenciárias; o bloco B2 lista itens mas não ancora métricas de sustentabilidade."
+  },
+  "A5": {
+   "nota": 8.5,
+   "defeito": "Faltam limiares explícitos de sustentabilidade externa (conta corrente/PIB, dívida curta/reservas) e métricas de concentração de parceiros comerciais/exportações; o bloco de commodities não inclui volatilidade de preços nem cestas específicas do país."
+  },
+  "A6": {
+   "nota": 8.0,
+   "defeito": "O bloco B7 nunca é definido como bloco distinto (a cota o descreve como 'investimento, produtividade e empresas' enquanto o detalhe funde B6/B7), e faltam fontes de dados de default em nível de firma para emergentes (ex.: Enterprise Surveys do Banco Mundial, cadastros de crédito locais além de SCR/CEMLA)."
+  },
+  "A7": {
+   "nota": 8.5,
+   "defeito": "Faltam indicadores de tipo de regime/regressão democrática e capacidade estatal; não há regra para tratar séries políticas de baixa frequência frente ao horizonte de 24-48 meses."
+  },
+  "A8": {
+   "nota": 8.0,
+   "defeito": "Não há exigência de modelo de referência/ingênuo para comparação, janela mínima de validação fora da amostra, definição de 'razão ruído-sinal' nem inferência para painel pseudo-amostra com poucas crises."
+  },
+  "A9": {
+   "nota": 8.0,
+   "defeito": "Faltam estágios de triagem estilo PRISMA (contagens por título/resumo/texto), busca manual em periódicos-chave e sintaxe de consulta específica por base; as cotas não se mapeiam explicitamente ao requisito de horizonte H0-H3."
+  },
+  "A10": {
+   "nota": 8.5,
+   "defeito": "O artigo-âncora é datado no futuro (23/12/2026) e tratado como hipótese sem regra de verificação; faltam regras para fontes com paywall e para o idioma do output."
+  }
+ }
+}

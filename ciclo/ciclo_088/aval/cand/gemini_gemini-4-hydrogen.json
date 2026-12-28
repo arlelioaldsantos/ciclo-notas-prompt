@@ -1,0 +1,54 @@
+{
+ "label": "gemini:gemini-4-hydrogen",
+ "tentativas": [
+  {
+   "t": "28/12 06:29:59",
+   "texto": "{\"A1\": {\"nota\": 9.0, \"defeito\": \"Faixas de horizonte com fronteiras sobrepostas (12, 24 e 36 meses), ausência de janela de exclusão pós-crise (cool-down) e falta de critério uniforme para datar o término das crises financeiras.\"}, \"A2\": {\"nota\": 8.4, \"defeito\": \"Omissão de indicadores macroeconômicos reais centrais na seção 3 (hiato do produto, FBCF/investimento agregado, ciclo de estoques, produção industrial/IBC-Br e PTF) e exigência pouco realista de fase do ciclo como regressor em todo estudo.\"}, \"A3\": {\"nota\": 8.6, \"defeito\": \"Ausência de indicadores prudenciais bancários clássicos em B4 (índice de Basileia/capitalização, inadimplência e provisões bancárias, razão empréstimos/depósitos) e de hiato da taxa básica ante o juro neutro e agregados monetários em B3.\"}, \"A4\": {\"nota\": 8.8, \"defeito\": \"Omissão da composição da base de investidores da dívida (nexo banco-soberano e participação de não residentes em títulos locais), do resultado primário estrutural, da razão juros/receita e de passivos parafiscais de bancos públicos.\"}, \"A5\": {\"nota\": 9.1, \"defeito\": \"Falta da razão serviço da dívida externa sobre exportações, de métricas de estresse de liquidez em dólar (desvios da paridade coberta de juros/CIP) e do impulso de crédito chinês como antecedente de termos de troca.\"}, \"A6\": {\"nota\": 8.5, \"defeito\": \"Desalinhamento classificatório entre a seção 3 (B6/B7 fundidos em empresas, famílias e emprego) e a seção 7 (B6 atividade/emprego vs. B7 investimento/produtividade/empresas), além de omissão da estrutura de prazos da dívida corporativa e riqueza imobiliária das famílias.\"}, \"A7\": {\"nota\": 8.5, \"defeito\": \"Contradição na nota máxima de estudos descritivos (grau C em B10 vs. D na seção 8) e ausência de protocolo para viés retrospectivo de codificadores (look-ahead bias) e descasamento de frequência anual em índices como V-Dem e WGI.\"}, \"A8\": {\"nota\": 8.3, \"defeito\": \"Falta de exigência de purga/embargo contra vazamento temporal em horizontes sobrepostos, testes formais de comparação de previsões (Diebold-Mariano/Clark-West), tratamento de dependência transversal em painéis e correção de viés pós-crise.\"}, \"A9\": {\"nota\": 7.7, \"defeito\": \"As cotas de B0 a B11 somam apenas 192 (dependendo de categoria extra fora da taxonomia para atingir 207) e há baixa exequibilidade operacional para IAs lerem texto completo com página/tabela e contarem hits exatos por string em 200+ estudos, agravada pela regra de priorizar a versão publicada mesmo sob paywall.\"}, \"A10\": {\"nota\": 7.9, \"defeito\": \"Tabela de 33 colunas sem campos próprios para exigências obrigatórias do texto (métricas de ciclos, endogeneidade em B10 e cobertura secundária B6/B7), risco de quebra de CSV com separador ';' em campos textuais extensos, inconsistências nos critérios de grau de evidência entre as seções 3, 5 e 8 e presença de matriz de conformidade residual no fim do prompt.\"}}\nPARA_10_FALTA | A9 | Ajustar as cotas dos blocos B0-B11 para somarem pelo menos 200 sem depender de categoria fora da taxonomia, permitir leitura e extração via working paper aberto quando a versão publicada tiver paywall, incluir protocolo de registro de exclusões tipo PRISMA e compatibilizar a exigência de leitura integral com página/tabela e contagem exata de hits às limitações práticas de ferramentas de busca automatizadas.",
+   "status": "recebida"
+  }
+ ],
+ "valido": true,
+ "concluido": true,
+ "notas": {
+  "A1": {
+   "nota": 9.0,
+   "defeito": "Faixas de horizonte com fronteiras sobrepostas (12, 24 e 36 meses), ausência de janela de exclusão pós-crise (cool-down) e falta de critério uniforme para datar o término das crises financeiras."
+  },
+  "A2": {
+   "nota": 8.4,
+   "defeito": "Omissão de indicadores macroeconômicos reais centrais na seção 3 (hiato do produto, FBCF/investimento agregado, ciclo de estoques, produção industrial/IBC-Br e PTF) e exigência pouco realista de fase do ciclo como regressor em todo estudo."
+  },
+  "A3": {
+   "nota": 8.6,
+   "defeito": "Ausência de indicadores prudenciais bancários clássicos em B4 (índice de Basileia/capitalização, inadimplência e provisões bancárias, razão empréstimos/depósitos) e de hiato da taxa básica ante o juro neutro e agregados monetários em B3."
+  },
+  "A4": {
+   "nota": 8.8,
+   "defeito": "Omissão da composição da base de investidores da dívida (nexo banco-soberano e participação de não residentes em títulos locais), do resultado primário estrutural, da razão juros/receita e de passivos parafiscais de bancos públicos."
+  },
+  "A5": {
+   "nota": 9.1,
+   "defeito": "Falta da razão serviço da dívida externa sobre exportações, de métricas de estresse de liquidez em dólar (desvios da paridade coberta de juros/CIP) e do impulso de crédito chinês como antecedente de termos de troca."
+  },
+  "A6": {
+   "nota": 8.5,
+   "defeito": "Desalinhamento classificatório entre a seção 3 (B6/B7 fundidos em empresas, famílias e emprego) e a seção 7 (B6 atividade/emprego vs. B7 investimento/produtividade/empresas), além de omissão da estrutura de prazos da dívida corporativa e riqueza imobiliária das famílias."
+  },
+  "A7": {
+   "nota": 8.5,
+   "defeito": "Contradição na nota máxima de estudos descritivos (grau C em B10 vs. D na seção 8) e ausência de protocolo para viés retrospectivo de codificadores (look-ahead bias) e descasamento de frequência anual em índices como V-Dem e WGI."
+  },
+  "A8": {
+   "nota": 8.3,
+   "defeito": "Falta de exigência de purga/embargo contra vazamento temporal em horizontes sobrepostos, testes formais de comparação de previsões (Diebold-Mariano/Clark-West), tratamento de dependência transversal em painéis e correção de viés pós-crise."
+  },
+  "A9": {
+   "nota": 7.7,
+   "defeito": "As cotas de B0 a B11 somam apenas 192 (dependendo de categoria extra fora da taxonomia para atingir 207) e há baixa exequibilidade operacional para IAs lerem texto completo com página/tabela e contarem hits exatos por string em 200+ estudos, agravada pela regra de priorizar a versão publicada mesmo sob paywall."
+  },
+  "A10": {
+   "nota": 7.9,
+   "defeito": "Tabela de 33 colunas sem campos próprios para exigências obrigatórias do texto (métricas de ciclos, endogeneidade em B10 e cobertura secundária B6/B7), risco de quebra de CSV com separador ';' em campos textuais extensos, inconsistências nos critérios de grau de evidência entre as seções 3, 5 e 8 e presença de matriz de conformidade residual no fim do prompt."
+  }
+ }
+}
