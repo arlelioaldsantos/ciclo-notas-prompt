@@ -1,0 +1,54 @@
+{
+ "label": "kilo:nvidia/nemotron-3.5-super-vl:free",
+ "tentativas": [
+  {
+   "t": "27/12 22:49:22",
+   "texto": "{\"A1\": {\"nota\": 9.5, \"defeito\": \"Os limiares de \\\"grande recessão\\\" são apresentados como intervalo (3% a 5%) sem regra de seleção ex ante, o que pode gerar datações inconsistentes entre estudos.\"}, \"A2\": {\"nota\": 8.0, \"defeito\": \"Não especifica fonte de dados nem procedimento padronizado para datação dos ciclos de negócios, crédito e commodities em cada país, deixando a operacionalização totalmente a cargo de cada estudo.\"}, \"A3\": {\"nota\": 9.0, \"defeito\": \"Não define uma medida padrão de hiato do ciclo de crédito (filtro unilaterial vs HP) nem defasagens de publicação para dados de crédito por país.\"}, \"A4\": {\"nota\": 9.5, \"defeito\": \"Não trata explicitamente da dívida subnacional nem de passivos contingentes não contabilizados no orçamento central.\"}, \"A5\": {\"nota\": 9.0, \"defeito\": \"Não propõe um índice composto de vulnerabilidade externa nem critérios de ponderação entre seus indicadores.\"}, \"A6\": {\"nota\": 8.5, \"defeito\": \"Os fallbacks para balanços de empresas dependem de empresas listadas (viés de sobrevivência) e não há protocolo de harmonização da informalidade entre países.\"}, \"A7\": {\"nota\": 9.0, \"defeito\": \"Não especifica a especificação econométrica para interações políticas (ex.: polarização × independência do BC), deixando a mensurabilidade aberta.\"}, \"A8\": {\"nota\": 9.0, \"defeito\": \"Não estabelece janela mínima de validação fora da amostra nem limites de desempenho (AUROC, razão ruído-sinal) para considerar um modelo válido.\"}, \"A9\": {\"nota\": 8.5, \"defeito\": \"Não define critério de parada da busca nem procedimento para acessar artigos com paywall, podendo gerar viés por acesso aberto.\"}, \"A10\": {\"nota\": 9.5, \"defeito\": \"Não prevê auditoria independente ou declaração de conflitos de interesse na verificação de DOI/URL.\"}}\nPARA_10_FALTA | A2 | Especificar uma fonte oficial de datação de ciclos para cada país (ex.: CODACE para Brasil, NBER para EUA, comitês nacionais) e regras de fallback quando não existir.\nPARA_10_FALTA | A2 | Definir um filtro unilaterial padrão (ex.: Baxter-King ou Christiano-Fitzgerald com comprimento de janela fixo) para extrair o ciclo de negócios.\nPARA_10_FALTA | A2 | Estabelecer uma métrica consensual de hiato do ciclo de crédito (diferença entre crédito/PIB e tendência de longo prazo) com parâmetros fixos.\nPARA_10_FALTA | A2 | Padronizar a datação do ciclo de commodities via termos de troca com desvio-padrão móvel e limiar de pico-vale.\nPARA_10_FALTA | A2 | Criar um protocolo para identificar o ciclo político-orçamentário (ano eleitoral, orçamento aprovado, cláusulas de escape) de forma comparável entre países.\nPARA_10_FALTA | A2 | Exigir que os estudos reportem a correlação entre os ciclos (negócios, crédito, commodities) e não apenas sua existência.\nPARA_10_FALTA | A2 | Definir o tratamento de quebras estruturais nos ciclos (mudança de regime cambial, adoção de metas de inflação) na datação.\nPARA_10_FALTA | A2 | Incluir fontes de dados de séries longas para ciclos (BIS long series, Banco Mundial, FMI IFS) com defasagem de publicação declarada.\nPARA_10_FALTA | A2 | Estabelecer uma regra de sobreposição mínima (ex.: desalavancagem de crédito coincidindo com pelo menos 2 trimestres de queda do PIB) para configurar crise por desacoplamento de ciclos.\nPARA_10_FALTA | A2 | Exigir análise de sensibilidade da datação de ciclos a diferentes filtros e mostrar robustez dos indicadores antecedentes.",
+   "status": "recebida"
+  }
+ ],
+ "valido": true,
+ "concluido": true,
+ "notas": {
+  "A1": {
+   "nota": 9.5,
+   "defeito": "Os limiares de \"grande recessão\" são apresentados como intervalo (3% a 5%) sem regra de seleção ex ante, o que pode gerar datações inconsistentes entre estudos."
+  },
+  "A2": {
+   "nota": 8.0,
+   "defeito": "Não especifica fonte de dados nem procedimento padronizado para datação dos ciclos de negócios, crédito e commodities em cada país, deixando a operacionalização totalmente a cargo de cada estudo."
+  },
+  "A3": {
+   "nota": 9.0,
+   "defeito": "Não define uma medida padrão de hiato do ciclo de crédito (filtro unilaterial vs HP) nem defasagens de publicação para dados de crédito por país."
+  },
+  "A4": {
+   "nota": 9.5,
+   "defeito": "Não trata explicitamente da dívida subnacional nem de passivos contingentes não contabilizados no orçamento central."
+  },
+  "A5": {
+   "nota": 9.0,
+   "defeito": "Não propõe um índice composto de vulnerabilidade externa nem critérios de ponderação entre seus indicadores."
+  },
+  "A6": {
+   "nota": 8.5,
+   "defeito": "Os fallbacks para balanços de empresas dependem de empresas listadas (viés de sobrevivência) e não há protocolo de harmonização da informalidade entre países."
+  },
+  "A7": {
+   "nota": 9.0,
+   "defeito": "Não especifica a especificação econométrica para interações políticas (ex.: polarização × independência do BC), deixando a mensurabilidade aberta."
+  },
+  "A8": {
+   "nota": 9.0,
+   "defeito": "Não estabelece janela mínima de validação fora da amostra nem limites de desempenho (AUROC, razão ruído-sinal) para considerar um modelo válido."
+  },
+  "A9": {
+   "nota": 8.5,
+   "defeito": "Não define critério de parada da busca nem procedimento para acessar artigos com paywall, podendo gerar viés por acesso aberto."
+  },
+  "A10": {
+   "nota": 9.5,
+   "defeito": "Não prevê auditoria independente ou declaração de conflitos de interesse na verificação de DOI/URL."
+  }
+ }
+}

@@ -1,0 +1,54 @@
+{
+ "label": "supertoken:supertoken/deepseek-v4.1-flash",
+ "tentativas": [
+  {
+   "t": "27/12 22:49:13",
+   "texto": "{\"A1\":{\"defeito\":\"Limiares (3%/4%/5%, 6-8 trimestres, 7-10%) sem justificativa de calibração; critério de colapso mistura queda de PIB com crise sistêmica e não fixa qual prevalece na datação.\",\"nota\":8.5},\"A10\":{\"defeito\":\"Prerregistro sem mecanismo de versionamento/timestamp nem registro de desvio antes da primeira busca; sem dupla checagem independente; trata 23/12/2026 como 'data futura' quando a data corrente é 28/12/2026; strings de busca espremidas em 'observacoes' em vez de coluna própria.\",\"nota\":8.0},\"A2\":{\"defeito\":\"Exige métricas de sobreposição de ciclos (crédito, negócios, commodities, político-orçamentário), mas aceita 'não mensurável' sem protocolo de teste da tese de desacoplamento; ciclo político-orçamentário sem métrica própria definida.\",\"nota\":7.5},\"A3\":{\"defeito\":\"B3 é o bloco mais fraco: lista indicadores (juro real, term spread, indexação, expectativas) sem mecanismo de transmissão de 24-48m, sem limiares e sem interação explícita com rolagem da dívida, ao contrário de B1/B2/B10.\",\"nota\":7.0},\"A4\":{\"defeito\":\"Não define limiares de sustentabilidade (trajetória da dívida, função de reação fiscal, hiato primário) nem regra de datação de estresse doméstico; leilão deserto/encurtamento ficam sem critério quantitativo.\",\"nota\":8.5},\"A5\":{\"defeito\":\"'Desalinhamento cambial' e adequação de reservas sem métrica obrigatória (BEER/equilíbrio, reservas/importação, ARA metric); critérios de parada súbita citam 2 desvios-padrão sem janela de referência.\",\"nota\":8.5},\"A6\":{\"defeito\":\"Definição de zumbi (ICR<1 por 3 anos e idade>10) é restritiva e contestada; falta protocolo de equivalência setorial e de comparabilidade do DSR entre países; canal de informalidade em 24-48m descrito sem indicador antecedente próprio.\",\"nota\":8.0},\"A7\":{\"defeito\":\"Endogeneidade exigida apenas como registro ('não tratada'), não como teste; V-Dem/WGI/ICRG têm cobertura fraca e revisões retroativas para emergentes antes de 1990-95, e não há fallback para antiguidade; índices subjetivos pesam igual a métricas objetivas.\",\"nota\":8.0},\"A8\":{\"defeito\":\"Não especifica esquema OOS por método (janela expansiva vs. rolante, leave-one-country-out obrigatório), não nomeia correções de múltiplos testes nem teste de igualdade preditiva (Diebold-Mariano), e não define janela mínima de treino nem critérios de desempate entre graus de evidência.\",\"nota\":8.5},\"A9\":{\"defeito\":\"Cotas somam 207 mais o bloco Brasil/15 com contagem única por bloco principal, sem regra de rateio nem de saturação; falta contagem de triagem (PRISMA) por lote, número mínimo de bases por string e limite de idiomas além de PT/EN/ES.\",\"nota\":7.5}}",
+   "status": "recebida"
+  }
+ ],
+ "valido": true,
+ "concluido": true,
+ "notas": {
+  "A1": {
+   "nota": 8.5,
+   "defeito": "Limiares (3%/4%/5%, 6-8 trimestres, 7-10%) sem justificativa de calibração; critério de colapso mistura queda de PIB com crise sistêmica e não fixa qual prevalece na datação."
+  },
+  "A2": {
+   "nota": 7.5,
+   "defeito": "Exige métricas de sobreposição de ciclos (crédito, negócios, commodities, político-orçamentário), mas aceita 'não mensurável' sem protocolo de teste da tese de desacoplamento; ciclo político-orçamentário sem métrica própria definida."
+  },
+  "A3": {
+   "nota": 7.0,
+   "defeito": "B3 é o bloco mais fraco: lista indicadores (juro real, term spread, indexação, expectativas) sem mecanismo de transmissão de 24-48m, sem limiares e sem interação explícita com rolagem da dívida, ao contrário de B1/B2/B10."
+  },
+  "A4": {
+   "nota": 8.5,
+   "defeito": "Não define limiares de sustentabilidade (trajetória da dívida, função de reação fiscal, hiato primário) nem regra de datação de estresse doméstico; leilão deserto/encurtamento ficam sem critério quantitativo."
+  },
+  "A5": {
+   "nota": 8.5,
+   "defeito": "'Desalinhamento cambial' e adequação de reservas sem métrica obrigatória (BEER/equilíbrio, reservas/importação, ARA metric); critérios de parada súbita citam 2 desvios-padrão sem janela de referência."
+  },
+  "A6": {
+   "nota": 8.0,
+   "defeito": "Definição de zumbi (ICR<1 por 3 anos e idade>10) é restritiva e contestada; falta protocolo de equivalência setorial e de comparabilidade do DSR entre países; canal de informalidade em 24-48m descrito sem indicador antecedente próprio."
+  },
+  "A7": {
+   "nota": 8.0,
+   "defeito": "Endogeneidade exigida apenas como registro ('não tratada'), não como teste; V-Dem/WGI/ICRG têm cobertura fraca e revisões retroativas para emergentes antes de 1990-95, e não há fallback para antiguidade; índices subjetivos pesam igual a métricas objetivas."
+  },
+  "A8": {
+   "nota": 8.5,
+   "defeito": "Não especifica esquema OOS por método (janela expansiva vs. rolante, leave-one-country-out obrigatório), não nomeia correções de múltiplos testes nem teste de igualdade preditiva (Diebold-Mariano), e não define janela mínima de treino nem critérios de desempate entre graus de evidência."
+  },
+  "A9": {
+   "nota": 7.5,
+   "defeito": "Cotas somam 207 mais o bloco Brasil/15 com contagem única por bloco principal, sem regra de rateio nem de saturação; falta contagem de triagem (PRISMA) por lote, número mínimo de bases por string e limite de idiomas além de PT/EN/ES."
+  },
+  "A10": {
+   "nota": 8.0,
+   "defeito": "Prerregistro sem mecanismo de versionamento/timestamp nem registro de desvio antes da primeira busca; sem dupla checagem independente; trata 23/12/2026 como 'data futura' quando a data corrente é 28/12/2026; strings de busca espremidas em 'observacoes' em vez de coluna própria."
+  }
+ }
+}

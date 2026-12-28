@@ -1,0 +1,54 @@
+{
+ "label": "kilo:nvidia/nemotron-3.5-super-vl:free",
+ "tentativas": [
+  {
+   "t": "27/12 22:50:59",
+   "texto": "{\"A1\": {\"nota\": 9.5, \"defeito\": \"Os limiares de grande recessão (3% a 5%) e colapso (7% a 10%) são apresentados como intervalos a testar, sem uma regra operacional única e pré-definida para classificar o evento alvo.\"}, \"A2\": {\"nota\": 9.0, \"defeito\": \"Não especifica um método estatístico padrão para testar a sobreposição de ciclos quando o estudo primário não a mensura, limitando-se a registrar não mensurável.\"}, \"A3\": {\"nota\": 9.2, \"defeito\": \"Não distingue explicitamente entre política monetária convencional e não convencional nem detalha a transmissão de choques de juros dos países desenvolvidos para emergentes com defasagem de 24 a 48 meses.\"}, \"A4\": {\"nota\": 9.0, \"defeito\": \"Não estabelece limiares quantitativos pré-definidos para dívida bruta/liquida sobre PIB ou r-g que caracterizem vulnerabilidade fiscal, deixando a critério de cada estudo.\"}, \"A5\": {\"nota\": 9.2, \"defeito\": \"Não define operacionalmente a qualidade e liquidez das reservas internacionais além de meses de importação, nem especifica haircuts para ativos de reserva.\"}, \"A6\": {\"nota\": 9.0, \"defeito\": \"Depende fortemente de dados de empresas listadas (viés de sobrevivência) e não especifica como corrigir esse viés quando dados de balanço agregado não estão disponíveis.\"}, \"A7\": {\"nota\": 9.0, \"defeito\": \"Não especifica procedimento de imputação ou harmonização quando índices institucionais (V-Dem, ICRG) faltam para determinado país/período, além de sugerir fallbacks genéricos.\"}, \"A8\": {\"nota\": 9.5, \"defeito\": \"Não define tamanho mínimo de amostra por país (T) nem procedimento para painéis com poucos períodos, podendo incluir estimativas instáveis.\"}, \"A9\": {\"nota\": 8.5, \"defeito\": \"As strings de busca condicionam a recuperação à menção explícita de 24 meses ou 48 meses, excluindo estudos relevantes que testam horizontes de 2 a 4 anos com outras formulações.\"}, \"A10\": {\"nota\": 9.0, \"defeito\": \"Não especifica procedimento para artigos com DOI mas sem acesso ao texto completo (paywall), deixando incerta a verificação de resultados além do resumo.\"}}\nPARA_10_FALTA | A9 | Incluir strings com 2 anos, 4 anos, medium-term horizon e long horizon para não excluir estudos que não usam a expressão exata 24 meses ou 48 meses.\nPARA_10_FALTA | A9 | Especificar URLs de busca direta e filtros por data de publicação nas bases de working papers do FMI, BIS e OCDE.\nPARA_10_FALTA | A9 | Definir número mínimo de hits por string antes de considerar o bloco esgotado e acionar o plano de contingência.\nPARA_10_FALTA | A9 | Incluir repositórios de teses (ex.: BDTD e repositórios institucionais) na lista de bases obrigatórias de busca.\nPARA_10_FALTA | A9 | Especificar tradução das strings para idiomas locais dos países comparáveis (ex.: turco, russo) além de português, inglês e espanhol.\nPARA_10_FALTA | A9 | Definir critério de parada para bola de neve (ex.: três iterações consecutivas sem novos DOIs únicos).\nPARA_10_FALTA | A9 | Incluir bases de dados com APIs (ex.: BIS Statistics, IMF Data) na estratégia de busca de indicadores e estudos.\nPARA_10_FALTA | A9 | Especificar como tratar pré-impressos (SSRN, EconPapers) versus versões finais para evitar duplicatas por versão.\nPARA_10_FALTA | A9 | Definir fluxo de triagem em duas etapas (título/abstract, depois texto completo) com critérios de inclusão e exclusão documentados.\nPARA_10_FALTA | A9 | Incluir métrica de cobertura geográfica por estudo (ex.: percentual de países emergentes na amostra) como critério de elegibilidade.",
+   "status": "recebida"
+  }
+ ],
+ "valido": true,
+ "concluido": true,
+ "notas": {
+  "A1": {
+   "nota": 9.5,
+   "defeito": "Os limiares de grande recessão (3% a 5%) e colapso (7% a 10%) são apresentados como intervalos a testar, sem uma regra operacional única e pré-definida para classificar o evento alvo."
+  },
+  "A2": {
+   "nota": 9.0,
+   "defeito": "Não especifica um método estatístico padrão para testar a sobreposição de ciclos quando o estudo primário não a mensura, limitando-se a registrar não mensurável."
+  },
+  "A3": {
+   "nota": 9.2,
+   "defeito": "Não distingue explicitamente entre política monetária convencional e não convencional nem detalha a transmissão de choques de juros dos países desenvolvidos para emergentes com defasagem de 24 a 48 meses."
+  },
+  "A4": {
+   "nota": 9.0,
+   "defeito": "Não estabelece limiares quantitativos pré-definidos para dívida bruta/liquida sobre PIB ou r-g que caracterizem vulnerabilidade fiscal, deixando a critério de cada estudo."
+  },
+  "A5": {
+   "nota": 9.2,
+   "defeito": "Não define operacionalmente a qualidade e liquidez das reservas internacionais além de meses de importação, nem especifica haircuts para ativos de reserva."
+  },
+  "A6": {
+   "nota": 9.0,
+   "defeito": "Depende fortemente de dados de empresas listadas (viés de sobrevivência) e não especifica como corrigir esse viés quando dados de balanço agregado não estão disponíveis."
+  },
+  "A7": {
+   "nota": 9.0,
+   "defeito": "Não especifica procedimento de imputação ou harmonização quando índices institucionais (V-Dem, ICRG) faltam para determinado país/período, além de sugerir fallbacks genéricos."
+  },
+  "A8": {
+   "nota": 9.5,
+   "defeito": "Não define tamanho mínimo de amostra por país (T) nem procedimento para painéis com poucos períodos, podendo incluir estimativas instáveis."
+  },
+  "A9": {
+   "nota": 8.5,
+   "defeito": "As strings de busca condicionam a recuperação à menção explícita de 24 meses ou 48 meses, excluindo estudos relevantes que testam horizontes de 2 a 4 anos com outras formulações."
+  },
+  "A10": {
+   "nota": 9.0,
+   "defeito": "Não especifica procedimento para artigos com DOI mas sem acesso ao texto completo (paywall), deixando incerta a verificação de resultados além do resumo."
+  }
+ }
+}

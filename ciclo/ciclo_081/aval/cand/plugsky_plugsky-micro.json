@@ -1,0 +1,60 @@
+{
+ "label": "plugsky:plugsky-micro",
+ "tentativas": [
+  {
+   "t": "27/12 22:51:19",
+   "status": "erro",
+   "erro": "HTTP 429: {\"error\":{\"message\":\"Shared capacity is saturated right now. Retry in 60 seconds, or upgrade for priority capacity. If plugsky-lite is healthy, try it \\u2014 this 429 does not consume your a",
+   "classe": "limite de taxa (429)"
+  },
+  {
+   "t": "27/12 22:51:40",
+   "texto": "{\"A1\": {\"nota\": 9.5, \"defeito\": \"O texto define claramente os eventos e horizontes (24-48 meses), mas não especifica a regra de datação exata para o início do evento (ex.: trimestre de pico do PIB) como variável endógena no modelo de busca, o que poderia gerar inconsistência na extração de episódios históricos.\"}, \"A2\": {\"nota\": 9.0, \"defeito\": \"A lista de episódios candidatos é robusta, mas a integração de ciclos econômicos e financeiros (sobreposição de ciclos de crédito e negócios) permanece em nível de exigência teórica ('exija, quando o estudo permitir') sem um protocolo operacional de como datação cruzada será feita na prática na extração.\"}, \"A3\": {\"nota\": 8.5, \"defeito\": \"O bloco B3 (monetário e juros) lista indicadores, mas a especificação de mecanismos de transmissão com defasagem exata de 24-48 meses para economia brasileira (ex.: taxa de juros real vs. crescimento do PIB 'r-g' como preditor de crise) ainda carece de limiares quantitativos operacionais para a busca.\"}, \"A4\": {\"nota\": 8.0, \"defeito\": \"Embora detalhe indicadores fiscais (dívida bruta, composição, r-g), a distinção entre estresse doméstico de dívida em moeda local e crise de dívida externa não traz parâmetros de limiar operacional (ex.: percentual de leilões desertos ou encurtamento de prazo) pronto para aplicação na extração de estudos.\"}, \"A5\": {\"nota\": 7.5, \"defeito\": \"O bloco B1 (externo) e B5 (câmbio) descrevem indicadores, mas a integração entre choques de termos de troca (B8) e conta corrente → crise cambial com defasagem de 24-48 meses não traz fórmula de transmissão calculável para orientar a busca de estudos empíricos.\"}, \"A6\": {\"nota\": 6.5, \"defeito\": \"O detalhamento de B6/B7 (empresas, famílias, emprego) é extenso, mas a regra de exclusão flexível baseada em 'cobertura secundária de balanços' é vaga; não há critério claro para distinguir estudo focado em variáveis macro vs. estudo com foco em balanços na hora da contagem de cotas.\"}, \"A7\": {\"nota\": 5.0, \"defeito\": \"A seção B10 (política e instituições) é a mais fraca: lista muitos índices, mas não define um protocolo de extração operacional (quais séries usar como fallback, como harmonizar frequências trimestrais/mensais) e a regra de 'interação dentro de B10 e com outros blocos' é declarada mas não exemplificada com variáveis computáveis.\"}, \"A8\": {\"nota\": 7.0, \"defeito\": \"Os critérios de validação econômétrica (OOS, dados tempo real, overfitting) são bem descritos, mas não há um checklist de verificação a ser aplicado automaticamente durante a extração de cada estudo extraído, o que risco de inconsistência na aplicação das salvaguardas.\"}, \"A9\": {\"nota\": 4.0, \"defeito\": \"O protocolo de busca (strings booleanas, bases, filtros) é descrito de forma fragmentada e repetitiva em múltiplas seções (A9, B10, B6/B7), sem um único protocolo pré-registrado unificado com strings exatas, bases prioritárias e ordem de execução para os lotes de 20-30 estudos.\"}, \"A10\": {\"nota\": 3.0, \"defeito\": \"A execução em lotes planejados (seção 10) descreve regras de formatação e id_lote, mas não fornece a lista acumulada de DOIs/títulos já entregues nem o procedimento de como iniciar o Lote 1 a partir do protocolo em branco; o texto é auto-referencial sobre o que se deve fazer, mas falha em dar o ponto de partida operacional para o avaliador.\"}}\n\nPARA_10_FALTA | A10 | O texto não fornece a lista acumulada de DOIs e títulos já entregues nem o procedimento de como iniciar o Lote 1 a partir do protocolo em branco, sendo auto-referencial sobre as regras de formatação sem dar o ponto de partida operacional para o avaliador executar a busca.",
+   "status": "recebida"
+  }
+ ],
+ "valido": true,
+ "concluido": true,
+ "notas": {
+  "A1": {
+   "nota": 9.5,
+   "defeito": "O texto define claramente os eventos e horizontes (24-48 meses), mas não especifica a regra de datação exata para o início do evento (ex.: trimestre de pico do PIB) como variável endógena no modelo de busca, o que poderia gerar inconsistência na extração de episódios históricos."
+  },
+  "A2": {
+   "nota": 9.0,
+   "defeito": "A lista de episódios candidatos é robusta, mas a integração de ciclos econômicos e financeiros (sobreposição de ciclos de crédito e negócios) permanece em nível de exigência teórica ('exija, quando o estudo permitir') sem um protocolo operacional de como datação cruzada será feita na prática na extração."
+  },
+  "A3": {
+   "nota": 8.5,
+   "defeito": "O bloco B3 (monetário e juros) lista indicadores, mas a especificação de mecanismos de transmissão com defasagem exata de 24-48 meses para economia brasileira (ex.: taxa de juros real vs. crescimento do PIB 'r-g' como preditor de crise) ainda carece de limiares quantitativos operacionais para a busca."
+  },
+  "A4": {
+   "nota": 8.0,
+   "defeito": "Embora detalhe indicadores fiscais (dívida bruta, composição, r-g), a distinção entre estresse doméstico de dívida em moeda local e crise de dívida externa não traz parâmetros de limiar operacional (ex.: percentual de leilões desertos ou encurtamento de prazo) pronto para aplicação na extração de estudos."
+  },
+  "A5": {
+   "nota": 7.5,
+   "defeito": "O bloco B1 (externo) e B5 (câmbio) descrevem indicadores, mas a integração entre choques de termos de troca (B8) e conta corrente → crise cambial com defasagem de 24-48 meses não traz fórmula de transmissão calculável para orientar a busca de estudos empíricos."
+  },
+  "A6": {
+   "nota": 6.5,
+   "defeito": "O detalhamento de B6/B7 (empresas, famílias, emprego) é extenso, mas a regra de exclusão flexível baseada em 'cobertura secundária de balanços' é vaga; não há critério claro para distinguir estudo focado em variáveis macro vs. estudo com foco em balanços na hora da contagem de cotas."
+  },
+  "A7": {
+   "nota": 5.0,
+   "defeito": "A seção B10 (política e instituições) é a mais fraca: lista muitos índices, mas não define um protocolo de extração operacional (quais séries usar como fallback, como harmonizar frequências trimestrais/mensais) e a regra de 'interação dentro de B10 e com outros blocos' é declarada mas não exemplificada com variáveis computáveis."
+  },
+  "A8": {
+   "nota": 7.0,
+   "defeito": "Os critérios de validação econômétrica (OOS, dados tempo real, overfitting) são bem descritos, mas não há um checklist de verificação a ser aplicado automaticamente durante a extração de cada estudo extraído, o que risco de inconsistência na aplicação das salvaguardas."
+  },
+  "A9": {
+   "nota": 4.0,
+   "defeito": "O protocolo de busca (strings booleanas, bases, filtros) é descrito de forma fragmentada e repetitiva em múltiplas seções (A9, B10, B6/B7), sem um único protocolo pré-registrado unificado com strings exatas, bases prioritárias e ordem de execução para os lotes de 20-30 estudos."
+  },
+  "A10": {
+   "nota": 3.0,
+   "defeito": "A execução em lotes planejados (seção 10) descreve regras de formatação e id_lote, mas não fornece a lista acumulada de DOIs/títulos já entregues nem o procedimento de como iniciar o Lote 1 a partir do protocolo em branco; o texto é auto-referencial sobre o que se deve fazer, mas falha em dar o ponto de partida operacional para o avaliador."
+  }
+ }
+}

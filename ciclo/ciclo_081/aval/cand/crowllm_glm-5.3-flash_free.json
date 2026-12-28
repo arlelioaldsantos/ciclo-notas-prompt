@@ -12,7 +12,55 @@
    "status": "erro",
    "erro": "HTTP 429: {\"error\":{\"message\":\"The model is currently experiencing high demand or rate limits. Please try again in a few moments. (request id: 202612280138567162478788268d9d6sqDirOPr)\",\"type\":\"rate_li",
    "classe": "limite de taxa (429)"
+  },
+  {
+   "t": "27/12 22:51:42",
+   "texto": "{\n  \"A1\": {\"nota\": 8.5, \"defeito\": \"Definições operacionais são detalhadas e datáveis, mas os limiares de colapso (7%-10%) e grande recessão (3%-5%) são apresentados como faixas a testar sem critério de escolha ou referência a literatura específica.\"},\n  \"A2\": {\"nota\": 8.0, \"defeito\": \"Integração de ciclos é bem especificada, mas não há método explícito para datar o ciclo político-orçamentário além de 'ano eleitoral e regras fiscais', nem critério para escolher entre correlação cruzada, VAR ou DFM.\"},\n  \"A3\": {\"nota\": 8.5, \"defeito\": \"Cobertura monetária, de crédito e financeira é ampla, mas falta exigir medidas de estresse de funding bancário (ex.: FCI, liquidez interbancária, dependência de funding externo) e a interação entre política monetária e regras macroprudenciais.\"},\n  \"A4\": {\"nota\": 8.5, \"defeito\": \"Boa cobertura de dívida local e estresse doméstico, mas não exige explicitamente a projeção da trajetória da dívida sob cenários de juros/câmbio (análise de sustentabilidade dinâmica) nem a maturidade média da dívida externa.\"},\n  \"A5\": {\"nota\": 8.0, \"defeito\": \"Bom detalhamento externo/câmbio/commodities, mas não especifica como tratar a endogeneidade entre termos de troca e câmbio, nem exige métricas de 'commodity currency' ou desalinhamento por modelos de equilíbrio (ex.: BEER/FEER).\"},\n  \"A6\": {\"nota\": 8.5, \"defeito\": \"Detalhamento de empresas, famílias e emprego é forte, mas a exigência de contraste com casos sem crise está apenas qualitativa; não há critério mínimo de comparabilidade temporal (mesma janela de 24-48 meses) para o caso sem crise.\"},\n  \"A7\": {\"nota\": 8.0, \"defeito\": \"B10 é muito detalhado, mas não define limiares ou direção esperada para polarização e fragmentação (apenas 'elevação sustentada'), e não exige testes de mediação entre incerteza e investimento.\"},\n  \"A8\": {\"nota\": 8.5, \"defeito\": \"Validação é rigorosa, mas não exige calibração de limiares por custo de erro (função de perda do formulador de política) nem testes de robustez a definições alternativas do evento (ex.: análise de sensibilidade da datação).\"},\n  \"A9\": {\"nota\": 8.0, \"defeito\": \"Estratégia de busca é ampla e multilíngue, mas não define strings booleanas completas para cada bloco (ex.: B10, B6/B7) nem o número mínimo de bases por string; a meta de 200 estudos não tem justificativa de saturação ou cálculo de poder.\"},\n  \"A10\": {\"nota\": 8.5, \"defeito\": \"Integridade e clareza são altas, mas não há modelo de formulário de extração padronizado (ex.: dicionário de dados, validação dupla independente) nem plano de resolução de divergências entre revisores.\"}\n}\nPARA_10_FALTA | A9 | Falta incluir, para cada bloco, strings booleanas completas e testáveis (com operadores e sinônimos), o número mínimo de bases consultadas por string e um critério de saturação que justifique a meta de 200 estudos.",
+   "status": "recebida"
   }
  ],
- "valido": false
+ "valido": true,
+ "concluido": true,
+ "notas": {
+  "A1": {
+   "nota": 8.5,
+   "defeito": "Definições operacionais são detalhadas e datáveis, mas os limiares de colapso (7%-10%) e grande recessão (3%-5%) são apresentados como faixas a testar sem critério de escolha ou referência a literatura específica."
+  },
+  "A2": {
+   "nota": 8.0,
+   "defeito": "Integração de ciclos é bem especificada, mas não há método explícito para datar o ciclo político-orçamentário além de 'ano eleitoral e regras fiscais', nem critério para escolher entre correlação cruzada, VAR ou DFM."
+  },
+  "A3": {
+   "nota": 8.5,
+   "defeito": "Cobertura monetária, de crédito e financeira é ampla, mas falta exigir medidas de estresse de funding bancário (ex.: FCI, liquidez interbancária, dependência de funding externo) e a interação entre política monetária e regras macroprudenciais."
+  },
+  "A4": {
+   "nota": 8.5,
+   "defeito": "Boa cobertura de dívida local e estresse doméstico, mas não exige explicitamente a projeção da trajetória da dívida sob cenários de juros/câmbio (análise de sustentabilidade dinâmica) nem a maturidade média da dívida externa."
+  },
+  "A5": {
+   "nota": 8.0,
+   "defeito": "Bom detalhamento externo/câmbio/commodities, mas não especifica como tratar a endogeneidade entre termos de troca e câmbio, nem exige métricas de 'commodity currency' ou desalinhamento por modelos de equilíbrio (ex.: BEER/FEER)."
+  },
+  "A6": {
+   "nota": 8.5,
+   "defeito": "Detalhamento de empresas, famílias e emprego é forte, mas a exigência de contraste com casos sem crise está apenas qualitativa; não há critério mínimo de comparabilidade temporal (mesma janela de 24-48 meses) para o caso sem crise."
+  },
+  "A7": {
+   "nota": 8.0,
+   "defeito": "B10 é muito detalhado, mas não define limiares ou direção esperada para polarização e fragmentação (apenas 'elevação sustentada'), e não exige testes de mediação entre incerteza e investimento."
+  },
+  "A8": {
+   "nota": 8.5,
+   "defeito": "Validação é rigorosa, mas não exige calibração de limiares por custo de erro (função de perda do formulador de política) nem testes de robustez a definições alternativas do evento (ex.: análise de sensibilidade da datação)."
+  },
+  "A9": {
+   "nota": 8.0,
+   "defeito": "Estratégia de busca é ampla e multilíngue, mas não define strings booleanas completas para cada bloco (ex.: B10, B6/B7) nem o número mínimo de bases por string; a meta de 200 estudos não tem justificativa de saturação ou cálculo de poder."
+  },
+  "A10": {
+   "nota": 8.5,
+   "defeito": "Integridade e clareza são altas, mas não há modelo de formulário de extração padronizado (ex.: dicionário de dados, validação dupla independente) nem plano de resolução de divergências entre revisores."
+  }
+ }
 }
