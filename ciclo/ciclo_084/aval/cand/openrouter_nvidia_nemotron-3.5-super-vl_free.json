@@ -1,0 +1,54 @@
+{
+ "label": "openrouter:nvidia/nemotron-3.5-super-vl:free",
+ "tentativas": [
+  {
+   "t": "28/12 02:34:36",
+   "texto": "{\"A1\": {\"nota\": 9.0, \"defeito\": \"não fixa um único limiar definitivo para grande recessão (3%, 4% ou 5%) nem um único índice de pressão cambial (2 ou 3 DP), deixando a operacionalização final em aberto sem critério de decisão prévio.\"}, \"A2\": {\"nota\": 7.5, \"defeito\": \"não especifica método de filtragem/datação de ciclos (ex.: passe-banda, HP, Christiano-Fitzgerald) nem como tratar sobreposição e multicorrelação entre ciclo de crédito (8-15 anos) e ciclo de negócios (3-5 anos) na mesma estimativa.\"}, \"A3\": {\"nota\": 8.5, \"defeito\": \"não estabelece valores de corte para hiato crédito/PIB, spread de prazo ou alavancagem bancária que definam zona de alerta, tratando todos como variáveis a testar sem parâmetros pré-especificados.\"}, \"A4\": {\"nota\": 8.5, \"defeito\": \"não define limite numérico para (r-g) ou necessidade bruta de financiamento que caracterize insustentabilidade, nem regra para agregar indicadores fiscais em índice composto de estresse doméstico.\"}, \"A5\": {\"nota\": 8.5, \"defeito\": \"não especifica limites críticos para reservas em meses de importação, dívida externa de curto prazo sobre reservas ou desalinhamento cambial que acionem alerta, nem mecanismo de transmissão detalhado para 24-48m além de menção genérica.\"}, \"A6\": {\"nota\": 8.5, \"defeito\": \"não define limiar de DSR familiar nem de ICR corporativo que acione alerta, e não especifica fontes públicas alternativas para países sem PNAD/SCR nem procedimento de correção de viés de sobrevivência em ICR por empresas listadas.\"}, \"A7\": {\"nota\": 8.5, \"defeito\": \"não especifica teste estatístico para reconciliar independência do BC de jure e de facto quando divergem, nem critério para lidar com ausência de variação exógena em painéis curtos de emergentes.\"}, \"A8\": {\"nota\": 8.5, \"defeito\": \"não define critério mínimo de aceitação de desempenho (ex.: AUROC > 0,70) nem tamanho mínimo de amostra por país para painéis com poucos eventos, além de não especificar correção para correlação serial em dados de painel de emergentes.\"}, \"A9\": {\"nota\": 8.0, \"defeito\": \"não especifica número de buscas por string/base, procedimento se a meta de 200 estudos únicos com evidência ≥B não for atingida, nem como aferir a taxa de inclusão ≥80% antes de encerrar a coleta.\"}, \"A10\": {\"nota\": 8.5, \"defeito\": \"não especifica repositório público ou mecanismo de auditoria independente dos lotes, nem procedimento para URLs que deixem de funcionar (link rot) após a coleta, nem regra de preservação de vintages de dados em tempo real.\"}}\nPARA_10_FALTA | A2 | Especificar o método de filtragem (ex.: passe-banda de Baxter-King ou Christiano-Fitzgerald) para datação de ciclos de negócios e crédito.\nPARA_10_FALTA | A2 | Definir procedimento para tratar sobreposição e multicorrelação entre ciclo de crédito (8-15 anos) e ciclo de negócios (3-5 anos) na mesma estimativa.\nPARA_10_FALTA | A2 | Estabelecer regra para países com séries insuficientes para identificar ciclo de crédito de longa duração (ex.: uso de proxies ou exclusão).\nPARA_10_FALTA | A2 | Especificar algoritmo de detecção de picos e vales (ex.: Harding-Pagan, Bry-Bosch) e parâmetros (fase mínima, amplitude mínima).\nPARA_10_FALTA | A2 | Definir como sincronizar datas de pico/vale entre ciclos de diferentes frequências (mensal vs trimestral) na mesma base de dados.\nPARA_10_FALTA | A2 | Estabelecer critério para classificar desacoplamento entre ciclos (ex.: desvio padrão do hiato crédito vs hiato do PIB).\nPARA_10_FALTA | A2 | Especificar se o ciclo político-orçamentário será datado por ano eleitoral ou por ciclo orçamentário completo, e como interage com o ciclo de negócios.\nPARA_10_FALTA | A2 | Definir janela mínima de observação necessária para identificar ao menos um ciclo completo de crédito em cada país.\nPARA_10_FALTA | A2 | Estabelecer regra para tratar quebras estruturais nos ciclos após mudanças de regime cambial ou monetário.\nPARA_10_FALTA | A2 | Especificar métrica de força da relação entre ciclos (ex.: correlação de hiatos, defasagem cruzada) a ser reportada por estudo.",
+   "status": "recebida"
+  }
+ ],
+ "valido": true,
+ "concluido": true,
+ "notas": {
+  "A1": {
+   "nota": 9.0,
+   "defeito": "não fixa um único limiar definitivo para grande recessão (3%, 4% ou 5%) nem um único índice de pressão cambial (2 ou 3 DP), deixando a operacionalização final em aberto sem critério de decisão prévio."
+  },
+  "A2": {
+   "nota": 7.5,
+   "defeito": "não especifica método de filtragem/datação de ciclos (ex.: passe-banda, HP, Christiano-Fitzgerald) nem como tratar sobreposição e multicorrelação entre ciclo de crédito (8-15 anos) e ciclo de negócios (3-5 anos) na mesma estimativa."
+  },
+  "A3": {
+   "nota": 8.5,
+   "defeito": "não estabelece valores de corte para hiato crédito/PIB, spread de prazo ou alavancagem bancária que definam zona de alerta, tratando todos como variáveis a testar sem parâmetros pré-especificados."
+  },
+  "A4": {
+   "nota": 8.5,
+   "defeito": "não define limite numérico para (r-g) ou necessidade bruta de financiamento que caracterize insustentabilidade, nem regra para agregar indicadores fiscais em índice composto de estresse doméstico."
+  },
+  "A5": {
+   "nota": 8.5,
+   "defeito": "não especifica limites críticos para reservas em meses de importação, dívida externa de curto prazo sobre reservas ou desalinhamento cambial que acionem alerta, nem mecanismo de transmissão detalhado para 24-48m além de menção genérica."
+  },
+  "A6": {
+   "nota": 8.5,
+   "defeito": "não define limiar de DSR familiar nem de ICR corporativo que acione alerta, e não especifica fontes públicas alternativas para países sem PNAD/SCR nem procedimento de correção de viés de sobrevivência em ICR por empresas listadas."
+  },
+  "A7": {
+   "nota": 8.5,
+   "defeito": "não especifica teste estatístico para reconciliar independência do BC de jure e de facto quando divergem, nem critério para lidar com ausência de variação exógena em painéis curtos de emergentes."
+  },
+  "A8": {
+   "nota": 8.5,
+   "defeito": "não define critério mínimo de aceitação de desempenho (ex.: AUROC > 0,70) nem tamanho mínimo de amostra por país para painéis com poucos eventos, além de não especificar correção para correlação serial em dados de painel de emergentes."
+  },
+  "A9": {
+   "nota": 8.0,
+   "defeito": "não especifica número de buscas por string/base, procedimento se a meta de 200 estudos únicos com evidência ≥B não for atingida, nem como aferir a taxa de inclusão ≥80% antes de encerrar a coleta."
+  },
+  "A10": {
+   "nota": 8.5,
+   "defeito": "não especifica repositório público ou mecanismo de auditoria independente dos lotes, nem procedimento para URLs que deixem de funcionar (link rot) após a coleta, nem regra de preservação de vintages de dados em tempo real."
+  }
+ }
+}
