@@ -1,0 +1,93 @@
+**AREA A9:** meta de 200 estudos irrealista para horizonte 24‑48 meses; pode levar à inclusão de evidência fraca | Seção 7 (Meta, cotas, inclusão…) | Reduzir a meta para ≈ 120 estudos, priorizando qualidade e exigir que cada bloco atinja ≥ 80 % da cota antes de completar o total.  
+
+**AREA A9:** ausência de bases, períodos e número mínimo de hits por string, impedindo replicabilidade | Seção 6 (Estratégia de busca) | Especificar bases (Google Scholar, Semantic Scholar, OpenAlex, RePEc), período 2000‑2025 e exigir ≥ 30 hits por string antes de triagem.  
+
+**AREA A9:** strings de busca não garantem janela 24‑48 meses; uso de termos vagos (“horizon”) | Seção 6 (Strings e filtros) | Incluir operadores explícitos ““24‑48 months” OR “two to four years”” e excluir resultados que apenas mencionem “forecast horizon”.  
+
+**AREA A9:** deduplicação limitada a DOI; duplicatas por título/autor permanecem | Seção 7 (Deduplicação) | Implementar deduplicação por DOI + título normalizado + primeiro autor + ano; registrar “duplicate_removed”.  
+
+**AREA A9:** falta de registro da data da busca e parâmetros por lote, comprometendo auditoria | Seção 10 (Execução em lotes) | Adicionar colunas “data_busca” e “string_usada” na tabela de extração; exigir preenchimento obrigatório.  
+
+---  
+
+**AREA A2:** inexistência de métricas operacionais para medir ciclos (hiato crédito/PIB, pico‑vale) | Seção 1 (Integração de ciclos) | Definir cálculo padrão: hiato = (crédito‑real/PIB) − tendência de longo prazo; pico‑vale = algoritmo Harding‑Pagan.  
+
+**AREA A2:** critério de seleção de países comparáveis não especificado; risco de heterogeneidade | Seção 2 (Países comparáveis) | Estabelecer filtros: “PIB per cápita > US$ 5 mil”, “exportador de commodities ≥ 30 %”, “câmbio flutuante”.  
+
+**AREA A2:** exigência excessiva de métricas para cada ciclo pode excluir estudos qualitativos relevantes | Seção 1 (Integração de ciclos) | Permitir classificação “não mensurável” com justificativa, mas ainda contar o estudo se abordar ciclos conceitualmente.  
+
+**AREA A2:** ausência de protocolo para quantificar desacoplamento entre ciclo de crédito (8‑15 anos) e de negócios (3‑5 anos) | Seção 1 (Integração de ciclos) | Incluir cálculo de correlação cruzada de hiato crédito/PIB com índice de atividade (IBGE/PMI) em janelas de 5 anos.  
+
+---  
+
+**AREA A5:** indicadores externos não têm definição operacional (ex.: “qualidade das reservas”, “EMBI”) | Seção 3 (B1 Externo) | Especificar métricas: “reserva em meses de importação = reservas / importações mensais”; “EMBI spread > 200 bps”.  
+
+**AREA A5:** falta de indicadores de volatilidade de commodities e de “flight‑to‑safety” além de VIX | Seção 3 (B8 Commodities) | Adicionar “desvio‑padrão 30‑dias do preço do petróleo” e “Índice de medo global (VIX)”.  
+
+**AREA A5:** ausência de medida de desalinhamento cambial (REER) e sua transmissão ao setor real | Seção 3 (B5 Câmbio) | Incluir cálculo REER = índice real efetivo; registrar “desvio > 2 σ” como alerta.  
+
+---  
+
+**AREA A6:** bloco B6/B7 carece de indicadores de investimento e produtividade apesar de cotas | Seção 4 (B6/B7) | Inserir “Capex/PIB” e “Produtividade total dos fatores (PTF) – variação anual”.  
+
+**AREA A6:** definição de empresas zumbis (ICR < 1 por 3 anos) pode ser inviável em emergentes; fallbacks insuficientes | Seção 4 (B6/B7) | Estabelecer fallback “razão dívida/PIB corporativa” quando ICR indisponível, com anotação de viés.  
+
+**AREA A6:** falta de métricas de informalidade e de seu canal de transmissão ao choque macro | Seção 4 (B6/B7) | Adicionar “taxa de informalidade (ENOE)”, “variação % do salário real informal” e explicitar mecanismo (ex.: redução de arrecadação).  
+
+---  
+
+**AREA A3:** ausência de indicadores de solidez bancária (capital adequacy, provisões) e limites operacionais | Seção 3 (B4 Crédito e bancos) | Incluir “Índice de Basileia ≥ 12 %”, “Provisões/Ativos > 5 %”.  
+
+**AREA A3:** falta de exemplos de como transformar taxa de juros ou curva de rendimentos em indicadores de 24‑48 meses | Seção 3 (B3 Monetário) | Definir “term spread = 10y‑2y”; sinal esperado: spread > 200 bps 24‑48 meses antes da crise.  
+
+**AREA A3:** subestimação do setor não bancário (shadow banking) e ausência de fallbacks | Seção 3 (B4) | Adicionar “ativo de shadow banking / PIB” e, se indisponível, usar “crédito total do setor privado”.  
+
+---  
+
+**AREA A7:** operacionalização de polarização política vaga; índices não disponíveis para todos os países | Seção 10 (B10 Política) | Especificar uso de “Índice V‑Dem Polarização” ou, na falta, “diferença percentual de votos entre os dois maiores partidos”.  
+
+**AREA A7:** falta de critérios quantitativos para interações político‑macro (ex.: polarização × independência do BC) | Seção 10 (B10) | Exigir que estudos relatem coeficiente de interação e p‑valor; caso contrário, marcar “não mensurável”.  
+
+**AREA A7:** ausência de escala clara para “grau de evidência” em B10, gerando classificação subjetiva | Seção 10 (B10) | Definir escala 1‑5 com descritores (1 = descritivo, 5 = causal robusto, OOS).  
+
+---  
+
+**AREA A4:** métricas de sustentabilidade fiscal limitadas a dívida/PIB; falta de indicadores de risco de rolagem | Seção 3 (B2 Fiscal) | Adicionar “gross financing needs / PIB” e “prêmio de risco de títulos prefixados”.  
+
+**AREA A4:** não distingue claramente dívida externa vs. interna nem seus respectivos estresses | Seção 3 (B2) | Criar campos “dívida_externa_%_PIB” e “dívida_interna_%_PIB”; registrar “emissão de títulos em moeda estrangeira”.  
+
+**AREA A4:** ausência de orientação para tratamento de prazos médios e necessidade bruta de financiamento | Seção 3 (B2) | Incluir cálculo “prazo médio da dívida (anos)” e “necessidade bruta de financiamento = variação da dívida + juros”.  
+
+---  
+
+**AREA A8:** lista de métricas de validação incompleta; não há requisitos de AUROC, Brier, etc. | Seção 5 (Métodos e validação) | Estabelecer checklist obrigatório: AUROC, AUPRC, Brier, taxa de falsos positivos, validação OOS (rolling).  
+
+**AREA A8:** tratamento de endogeneidade e causalidade reversa não especificado | Seção 5 | Exigir uso de instrumentos válidos ou modelos de vetor de correção de erros; marcar “não tratada” quando ausente.  
+
+**AREA A8:** não há critério mínimo de eventos positivos nem de balanceamento de classes | Seção 5 | Definir “≥ 10 crises” e “razão crises/ não‑crises ≥ 1:3”; caso contrário, reduzir grau de evidência.  
+
+---  
+
+**AREA A10:** falta de campo para registrar defasagem de publicação (vintage) e distinção entre dados reais e revisados | Seção 2 (Protocolo de dados B10) | Adicionar colunas “vintage_date” e “data_type” (real / revisado).  
+
+**AREA A10:** verificação de DOI/URL sem método definido, comprometendo reprodutibilidade | Seção 4 (Verificação bibliográfica) | Especificar uso de API Crossref para validação automática; registrar “verificado” ou “falha”.  
+
+**AREA A10:** tabela de extração não padroniza formato, colunas nem ordem; ausência de data da busca | Seção 8 (Tabela de extração) | Fornecer modelo CSV com colunas fixas (incluindo “data_busca”, “string_usada”) e validar com esquema JSON.  
+
+**AREA A10:** escala de “grau de evidência” não definida; classificação subjetiva | Seção 8 (Grau de evidência) | Adotar escala A‑D com descritores claros (A = 24‑48 meses, OOS, emergentes; D = descritivo).  
+
+**AREA A10:** falta de procedimento para resumir lista de DOIs e evitar estouro de tokens entre lotes | Seção 5 (Gestão de memória) | Instruir a IA a gerar “blacklist” compactado (hash de DOI) ao final de cada lote e reutilizá‑lo na próxima iteração.  
+
+---  
+
+**AREA A1:** definição operacional de “recessão”, “grande recessão” e “colapso” ausente; impede classificação objetiva | Seção 1 (Definições operacionais) | Estabelecer limiares numéricos: recessão = PIB ↓ ≥ 1,5 % em 2 trimestres; grande recessão = queda acumulada ≥ 3 %; colapso = queda ≥ 7 % + crise financeira.  
+
+**AREA A1:** horizonte 24‑48 meses não está claramente vinculado ao ponto de referência (pico, início da crise) | Seção 4 (Separação por horizonte) | Definir “data de referência” como mês do pico do PIB antes da queda; contar meses retroativos até 24‑48.  
+
+**AREA A1:** inconsistência terminológica entre “2‑4 anos antes do colapso” e “24‑48 meses” | Seção 4 | Uniformizar para “24‑48 meses (2‑4 anos)”.  
+
+**AREA A1:** ausência de método para validar limiares (ex.: 3 % de queda) contra histórico brasileiro | Seção 1 | Incluir procedimento de bootstrap sobre séries históricas para calibrar limites.  
+
+**AREA A1:** strings de busca não incorporam termos que forcem a janela 24‑48 meses; risco de coleta de estudos fora do horizonte | Seção 6 | Adicionar ao modelo de busca: (“24‑48 months” OR “two to four years ahead”) AND NOT (“short‑term”).  
+
+**AREA A1:** não há instrução para descartar estudos que utilizam projeções futuras ao invés de dados reais dentro da janela | Seção 5 (Regra de exclusão) | Exigir filtro “vintage ≤ data de referência − 24 meses”.
