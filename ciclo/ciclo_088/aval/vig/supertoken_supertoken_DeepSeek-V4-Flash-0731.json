@@ -1,0 +1,54 @@
+{
+ "label": "supertoken:supertoken/DeepSeek-V4-Flash-0731",
+ "tentativas": [
+  {
+   "t": "28/12 07:46:32",
+   "texto": "{\n  \"A1\": {\"nota\": 9.0, \"defeito\": \"Definições de evento e horizontes detalhadas, mas regra de datação do início do evento (mês/trimestre) não especifica método de resolução para séries trimestrais vs mensais.\"},\n  \"A2\": {\"nota\": 8.5, \"defeito\": \"Integração de ciclos bem operacionalizada, mas falta especificar como tratar ciclos de amplitude e frequência diferentes em países com poucas observações de ciclo completo.\"},\n  \"A3\": {\"nota\": 9.0, \"defeito\": \"Blocos monetário, crédito e financeiro completos, mas falta métrica explícita para risco de liquidez de funding bancário (ex.: loan-to-deposit ratio, dependência de funding externo de curto prazo).\"},\n  \"A4\": {\"nota\": 8.5, \"defeito\": \"Cobertura fiscal robusta, mas não define limiar operacional para 'dificuldade de rolagem' (ex.: taxa de rolagem mínima, prêmio máximo) e não exige análise de sustentabilidade com projeções de r-g em cenários de estresse.\"},\n  \"A5\": {\"nota\": 8.5, \"defeito\": \"Blocos externo, câmbio e commodities amplos, mas falta métrica de vulnerabilidade de estoque (ex.: passivo externo líquido em % do PIB, composição por instrumento) e não exige registro de termos de troca em nível vs variação.\"},\n  \"A6\": {\"nota\": 9.0, \"defeito\": \"Detalhamento microeconômico exemplar, mas não exige registro da distribuição do endividamento (por faixa de renda, setor) e não define limiar para 'compressão de margens' como antecedente.\"},\n  \"A7\": {\"nota\": 9.0, \"defeito\": \"Operacionalização de política/institucional muito completa, mas não exige registro de eventos de transição de regime (ex.: impeachment, mudança de constituição) como quebras estruturais na série.\"},\n  \"A8\": {\"nota\": 8.0, \"defeito\": \"Métodos e validação bem cobertos, mas não exige calibração explícita de limiares (ex.: cutoff ótimo por Youden, trade-off FPR/TPR) e não especifica como tratar dependência cross-sectional entre países (clusters, correlação contemporânea).\"},\n  \"A9\": {\"nota\": 8.0, \"defeito\": \"Estratégia de busca diversificada, mas não define critério de saturação para encerrar a busca, não exige registro de data de execução das buscas e não especifica como medir a cobertura de 200+ (ex.: fluxograma PRISMA).\"},\n  \"A10\": {\"nota\": 8.5, \"defeito\": \"Regras de integridade fortes, mas não exige auditoria independente ou segunda verificação de uma amostra aleatória das extrações, e não define procedimento para conflito entre fonte primária e secundária.\"}\n}\nPARA_10_FALTA | A8 | Exigir calibração de limiar (Youden, FPR/TPR trade-off), tratamento de dependência cross-country (clusters, correlação contemporânea) e especificar como lidar com desbalanceamento extremo (ex.: penalização, amostragem) em cada estudo incluído.",
+   "status": "recebida"
+  }
+ ],
+ "valido": true,
+ "concluido": true,
+ "notas": {
+  "A1": {
+   "nota": 9.0,
+   "defeito": "Definições de evento e horizontes detalhadas, mas regra de datação do início do evento (mês/trimestre) não especifica método de resolução para séries trimestrais vs mensais."
+  },
+  "A2": {
+   "nota": 8.5,
+   "defeito": "Integração de ciclos bem operacionalizada, mas falta especificar como tratar ciclos de amplitude e frequência diferentes em países com poucas observações de ciclo completo."
+  },
+  "A3": {
+   "nota": 9.0,
+   "defeito": "Blocos monetário, crédito e financeiro completos, mas falta métrica explícita para risco de liquidez de funding bancário (ex.: loan-to-deposit ratio, dependência de funding externo de curto prazo)."
+  },
+  "A4": {
+   "nota": 8.5,
+   "defeito": "Cobertura fiscal robusta, mas não define limiar operacional para 'dificuldade de rolagem' (ex.: taxa de rolagem mínima, prêmio máximo) e não exige análise de sustentabilidade com projeções de r-g em cenários de estresse."
+  },
+  "A5": {
+   "nota": 8.5,
+   "defeito": "Blocos externo, câmbio e commodities amplos, mas falta métrica de vulnerabilidade de estoque (ex.: passivo externo líquido em % do PIB, composição por instrumento) e não exige registro de termos de troca em nível vs variação."
+  },
+  "A6": {
+   "nota": 9.0,
+   "defeito": "Detalhamento microeconômico exemplar, mas não exige registro da distribuição do endividamento (por faixa de renda, setor) e não define limiar para 'compressão de margens' como antecedente."
+  },
+  "A7": {
+   "nota": 9.0,
+   "defeito": "Operacionalização de política/institucional muito completa, mas não exige registro de eventos de transição de regime (ex.: impeachment, mudança de constituição) como quebras estruturais na série."
+  },
+  "A8": {
+   "nota": 8.0,
+   "defeito": "Métodos e validação bem cobertos, mas não exige calibração explícita de limiares (ex.: cutoff ótimo por Youden, trade-off FPR/TPR) e não especifica como tratar dependência cross-sectional entre países (clusters, correlação contemporânea)."
+  },
+  "A9": {
+   "nota": 8.0,
+   "defeito": "Estratégia de busca diversificada, mas não define critério de saturação para encerrar a busca, não exige registro de data de execução das buscas e não especifica como medir a cobertura de 200+ (ex.: fluxograma PRISMA)."
+  },
+  "A10": {
+   "nota": 8.5,
+   "defeito": "Regras de integridade fortes, mas não exige auditoria independente ou segunda verificação de uma amostra aleatória das extrações, e não define procedimento para conflito entre fonte primária e secundária."
+  }
+ }
+}
