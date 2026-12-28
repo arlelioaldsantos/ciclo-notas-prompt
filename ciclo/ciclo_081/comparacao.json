@@ -1,63 +1,129 @@
 {
- "painel": 24,
- "validos_cand": 16,
- "validos_vig": 18,
- "pares": 16,
+ "painel": 84,
+ "validos_cand": 52,
+ "validos_vig": 52,
+ "pares": 49,
  "cortados_saneamento": [],
  "invalidos_cand": {
-  "crowllm:glm-5.3-flash:free": "sem resposta",
-  "openrouter:~recursive/flint-latest:free": "sem resposta"
+  "openrouter:~recursive/flint-latest:free": "sem resposta",
+  "clod:clod/gemma-4-31b-it": "sem resposta",
+  "crowllm:deepseek-v4-flash-0731:free": "sem resposta",
+  "freeai:auto": "sem resposta",
+  "grexlabs:google/gemma-4-31b-it:free": "sem resposta",
+  "groq:openai/gpt-oss-120b": "sem resposta",
+  "kiosapi:zai/glm-4.7-flash": "sem resposta",
+  "llmkiwi:auto": "sem resposta",
+  "malibu:glm-5.3-flash-uncensored": "sem resposta",
+  "meganova:BruhzWater/Sapphira-L3.3-70b-0.1": "sem resposta",
+  "mixlayer:qwen/qwen3.5-4b-free": "sem resposta",
+  "nvidia:moonshotai/kimi-k3.1-pro": "sem resposta",
+  "opper:gemini/gemma-4-31b": "sem resposta",
+  "orcarouter:z-ai/glm-5.3-flash-free": "sem resposta",
+  "pollinations:openai-fast": "sem resposta",
+  "tensornet:qwen/qwen3-14b": "sem resposta",
+  "unorouter:qwen3.8-27b:free": "sem resposta",
+  "bazaarlink:qwen/qwen3.7-flash:free": "sem resposta",
+  "clod:clod/qwen3p5-9b": "sem resposta",
+  "grexlabs:deepseek/deepseek-v4:free": "sem resposta",
+  "groq:qwen/qwen3.8-27b": "sem resposta",
+  "kiosapi:google/gemma-4-26b": "sem resposta",
+  "opper:gemini/gemma-4-26b-moe": "sem resposta"
  },
- "invalidos_vig": {},
- "media_cand": 8.258,
- "media_vig": 8.722,
- "ganho_pareado": -0.464,
- "mediana_ganho": -0.005,
- "cand_melhor_em": 7,
- "vig_melhor_em": 8,
+ "invalidos_vig": {
+  "bazaarlink:reflection/beam-contributor:free": "sem resposta",
+  "clod:clod/gemma-4-31b-it": "sem resposta",
+  "crowllm:deepseek-v4-flash-0731:free": "sem resposta",
+  "grexlabs:google/gemma-4-31b-it:free": "sem resposta",
+  "groq:openai/gpt-oss-120b": "sem resposta",
+  "inferaft:deepseek-v4.1-flash": "sem resposta",
+  "kiosapi:zai/glm-4.7-flash": "sem resposta",
+  "llmkiwi:auto": "sem resposta",
+  "malibu:glm-5.3-flash-uncensored": "sem resposta",
+  "mixlayer:qwen/qwen3.5-4b-free": "sem resposta",
+  "nvidia:moonshotai/kimi-k3.1-pro": "sem resposta",
+  "opper:gemini/gemma-4-31b": "sem resposta",
+  "plugsky:plugsky-micro": "sem resposta",
+  "pollinations:openai-fast": "sem resposta",
+  "tensornet:qwen/qwen3-14b": "sem resposta",
+  "unorouter:qwen3.8-27b:free": "sem resposta",
+  "bazaarlink:qwen/qwen3.7-flash:free": "sem resposta",
+  "clod:clod/qwen3p5-9b": "sem resposta",
+  "grexlabs:deepseek/deepseek-v4:free": "sem resposta",
+  "groq:qwen/qwen3.8-27b": "sem resposta",
+  "kiosapi:google/gemma-4-26b": "sem resposta",
+  "opper:gemini/gemma-4-26b-moe": "sem resposta"
+ },
+ "media_cand": 8.484,
+ "media_vig": 8.695,
+ "ganho_pareado": -0.211,
+ "mediana_ganho": 0.0,
+ "cand_melhor_em": 21,
+ "vig_melhor_em": 24,
  "por_area": {
   "A1": [
-   9.2,
-   8.54
+   9.11,
+   8.88
   ],
   "A2": [
-   8.56,
-   8.04
+   8.4,
+   8.33
   ],
   "A3": [
-   8.59,
-   8.1
+   8.56,
+   8.44
   ],
   "A4": [
-   8.82,
-   8.21
+   8.72,
+   8.48
   ],
   "A5": [
-   8.61,
-   8.14
+   8.6,
+   8.4
   ],
   "A6": [
-   8.61,
-   8.11
+   8.65,
+   8.36
   ],
   "A7": [
-   8.69,
-   8.18
+   8.66,
+   8.39
   ],
   "A8": [
-   8.81,
-   8.43
+   8.85,
+   8.57
   ],
   "A9": [
-   8.36,
-   8.18
+   8.4,
+   8.26
   ],
   "A10": [
-   8.99,
-   8.64
+   9.01,
+   8.74
   ]
  },
  "min_cand": 0.0,
- "min_vig": 6.0,
- "vence": false
+ "min_vig": 2.0,
+ "vence": false,
+ "encerrada_por_limite_de_tempo": true,
+ "ausentes": [
+  "gemini:gemini-3.5-flash-lite",
+  "cloudflare:@cf/aisingapore/gemma-sea-lion-v4-27b-it",
+  "cloudflare:@cf/daily-co/phonellm-mini-alpha-2",
+  "gemini:gemini-3.1-flash-lite-preview",
+  "cloudflare:@cf/qwen/qwen2.5-coder-32b-instruct",
+  "openrouter:~recursive/flint-latest:free",
+  "bazaarlink:reflection/beam-contributor:free",
+  "freeai:auto",
+  "inferaft:deepseek-v4.1-flash",
+  "kiosapi:zai/glm-4.7-flash",
+  "meganova:BruhzWater/Sapphira-L3.3-70b-0.1",
+  "nvidia:moonshotai/kimi-k3.1-pro",
+  "openrouter:~z-ai/glm-latest:free",
+  "orcarouter:z-ai/glm-5.3-flash-free",
+  "bazaarlink:qwen/qwen3.7-flash:free",
+  "kiosapi:google/gemma-4-26b",
+  "meganova:meganova-ai/manta-mini-1.0",
+  "nvidia:nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "openrouter:nvidia/nemotron-3.5-super-vl:free"
+ ]
 }

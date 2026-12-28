@@ -92,7 +92,8 @@
   "ciclo 77: S3 por regolo:glm5.3",
   "ciclo 78: S4 por tokenharbor:deepseek-v4.1-flash:free",
   "ciclo 79: S5 por orcarouter:z-ai/glm-5.3-flash-free",
-  "ciclo 80: S6 por vaaya:openai/gpt-oss-120b:free"
+  "ciclo 80: S6 por vaaya:openai/gpt-oss-120b:free",
+  "ciclo 81: S7 por nvidia:nvidia/nemotron-3.5-super-vl-120b-a12b"
  ],
  "historico": [
   {
@@ -3512,10 +3513,172 @@
    },
    "resultado": "vigente mantida (encerrada pelo limite de tempo da comparacao)",
    "fim": "27/12 22:08"
+  },
+  {
+   "ciclo": 81,
+   "inicio": "27/12 22:18",
+   "vigente_antes": "v022_S5",
+   "dir": "ciclo/ciclo_081",
+   "gerador": "nvidia:nvidia/nemotron-3.5-super-vl-120b-a12b",
+   "estrategia": "S7",
+   "candidata": "c081_S7",
+   "comparacao": {
+    "painel": 84,
+    "validos_cand": 52,
+    "validos_vig": 52,
+    "pares": 49,
+    "cortados_saneamento": [],
+    "invalidos_cand": {
+     "openrouter:~recursive/flint-latest:free": "sem resposta",
+     "clod:clod/gemma-4-31b-it": "sem resposta",
+     "crowllm:deepseek-v4-flash-0731:free": "sem resposta",
+     "freeai:auto": "sem resposta",
+     "grexlabs:google/gemma-4-31b-it:free": "sem resposta",
+     "groq:openai/gpt-oss-120b": "sem resposta",
+     "kiosapi:zai/glm-4.7-flash": "sem resposta",
+     "llmkiwi:auto": "sem resposta",
+     "malibu:glm-5.3-flash-uncensored": "sem resposta",
+     "meganova:BruhzWater/Sapphira-L3.3-70b-0.1": "sem resposta",
+     "mixlayer:qwen/qwen3.5-4b-free": "sem resposta",
+     "nvidia:moonshotai/kimi-k3.1-pro": "sem resposta",
+     "opper:gemini/gemma-4-31b": "sem resposta",
+     "orcarouter:z-ai/glm-5.3-flash-free": "sem resposta",
+     "pollinations:openai-fast": "sem resposta",
+     "tensornet:qwen/qwen3-14b": "sem resposta",
+     "unorouter:qwen3.8-27b:free": "sem resposta",
+     "bazaarlink:qwen/qwen3.7-flash:free": "sem resposta",
+     "clod:clod/qwen3p5-9b": "sem resposta",
+     "grexlabs:deepseek/deepseek-v4:free": "sem resposta",
+     "groq:qwen/qwen3.8-27b": "sem resposta",
+     "kiosapi:google/gemma-4-26b": "sem resposta",
+     "opper:gemini/gemma-4-26b-moe": "sem resposta"
+    },
+    "invalidos_vig": {
+     "bazaarlink:reflection/beam-contributor:free": "sem resposta",
+     "clod:clod/gemma-4-31b-it": "sem resposta",
+     "crowllm:deepseek-v4-flash-0731:free": "sem resposta",
+     "grexlabs:google/gemma-4-31b-it:free": "sem resposta",
+     "groq:openai/gpt-oss-120b": "sem resposta",
+     "inferaft:deepseek-v4.1-flash": "sem resposta",
+     "kiosapi:zai/glm-4.7-flash": "sem resposta",
+     "llmkiwi:auto": "sem resposta",
+     "malibu:glm-5.3-flash-uncensored": "sem resposta",
+     "mixlayer:qwen/qwen3.5-4b-free": "sem resposta",
+     "nvidia:moonshotai/kimi-k3.1-pro": "sem resposta",
+     "opper:gemini/gemma-4-31b": "sem resposta",
+     "plugsky:plugsky-micro": "sem resposta",
+     "pollinations:openai-fast": "sem resposta",
+     "tensornet:qwen/qwen3-14b": "sem resposta",
+     "unorouter:qwen3.8-27b:free": "sem resposta",
+     "bazaarlink:qwen/qwen3.7-flash:free": "sem resposta",
+     "clod:clod/qwen3p5-9b": "sem resposta",
+     "grexlabs:deepseek/deepseek-v4:free": "sem resposta",
+     "groq:qwen/qwen3.8-27b": "sem resposta",
+     "kiosapi:google/gemma-4-26b": "sem resposta",
+     "opper:gemini/gemma-4-26b-moe": "sem resposta"
+    },
+    "media_cand": 8.484,
+    "media_vig": 8.695,
+    "ganho_pareado": -0.211,
+    "mediana_ganho": 0.0,
+    "cand_melhor_em": 21,
+    "vig_melhor_em": 24,
+    "por_area": {
+     "A1": [
+      9.11,
+      8.88
+     ],
+     "A2": [
+      8.4,
+      8.33
+     ],
+     "A3": [
+      8.56,
+      8.44
+     ],
+     "A4": [
+      8.72,
+      8.48
+     ],
+     "A5": [
+      8.6,
+      8.4
+     ],
+     "A6": [
+      8.65,
+      8.36
+     ],
+     "A7": [
+      8.66,
+      8.39
+     ],
+     "A8": [
+      8.85,
+      8.57
+     ],
+     "A9": [
+      8.4,
+      8.26
+     ],
+     "A10": [
+      9.01,
+      8.74
+     ]
+    },
+    "min_cand": 0.0,
+    "min_vig": 2.0,
+    "vence": false,
+    "encerrada_por_limite_de_tempo": true,
+    "ausentes": [
+     "gemini:gemini-3.5-flash-lite",
+     "cloudflare:@cf/aisingapore/gemma-sea-lion-v4-27b-it",
+     "cloudflare:@cf/daily-co/phonellm-mini-alpha-2",
+     "gemini:gemini-3.1-flash-lite-preview",
+     "cloudflare:@cf/qwen/qwen2.5-coder-32b-instruct",
+     "openrouter:~recursive/flint-latest:free",
+     "bazaarlink:reflection/beam-contributor:free",
+     "freeai:auto",
+     "inferaft:deepseek-v4.1-flash",
+     "kiosapi:zai/glm-4.7-flash",
+     "meganova:BruhzWater/Sapphira-L3.3-70b-0.1",
+     "nvidia:moonshotai/kimi-k3.1-pro",
+     "openrouter:~z-ai/glm-latest:free",
+     "orcarouter:z-ai/glm-5.3-flash-free",
+     "bazaarlink:qwen/qwen3.7-flash:free",
+     "kiosapi:google/gemma-4-26b",
+     "meganova:meganova-ai/manta-mini-1.0",
+     "nvidia:nvidia/nemotron-3.5-super-vl-120b-a12b",
+     "openrouter:nvidia/nemotron-3.5-super-vl:free"
+    ]
+   },
+   "decisao_acumulada": {
+    "pares_acumulados": 49,
+    "alvo_pares": 30,
+    "fatias": 1,
+    "max_fatias": 5,
+    "ganho": -0.211,
+    "desvio_diferencas": 1.275,
+    "erro_padrao": 0.182,
+    "limiar": 0.364,
+    "decisao": "manter",
+    "motivo": "alvo de pares atingido"
+   },
+   "fatias_coleta": 1,
+   "rejeitadas_antes": [
+    {
+     "gerador": "regolo:gpt-oss-120b",
+     "estrategia": "S7",
+     "problemas": [
+      "numeros novos (possivelmente inventados): 0,25, 1,0, 1,5, 100, 7.1"
+     ]
+    }
+   ],
+   "resultado": "vigente mantida apos votos acumulados (49 pares, ganho -0.211, limiar 0.364; alvo de pares atingido)",
+   "fim": "27/12 23:33"
   }
  ],
  "ger_idx": 13,
- "est_idx": 6,
+ "est_idx": 7,
  "falhas_estrategia": {},
  "ger_falhas": {
   "groq:openai/gpt-oss-120b": "contexto pequeno: HTTP 413: {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-120b` in organization `[org]` service tier `on_demand` on tokens per minute",
@@ -3545,8 +3708,8 @@
  "inicio": "24/12 00:36",
  "github": {
   "job_aberto": "52184574582-1-1798422476",
-  "minutos_job_parcial": 42,
-  "minutos_usados": 2382,
+  "minutos_job_parcial": 47,
+  "minutos_usados": 2387,
   "teto_minutos": 1000000.0,
   "minutos_fechados": 2340,
   "jobs": [
@@ -3761,38 +3924,5 @@
  ],
  "reeaval_c063_agendada": true,
  "em_curso_reaval": {},
- "diag_idx": 3,
- "em_curso": {
-  "ciclo": 81,
-  "dir": "ciclo/ciclo_081",
-  "fase": "comparando",
-  "vigente_antes": "v022_S5",
-  "inicio": "27/12 22:18",
-  "g": {
-   "gerador": "nvidia:nvidia/nemotron-3.5-super-vl-120b-a12b",
-   "estrategia": "S7",
-   "estrategia_desc": "Protocolo de revisao sistematica (estilo de revisao sistematica com criterios explicitos de busca, triagem, extracao e qualidade), com perguntas de pesquisa por area e registro de cada decisao, reforcando A6 e A7.",
-   "rejeitadas": [
-    {
-     "gerador": "regolo:gpt-oss-120b",
-     "estrategia": "S7",
-     "problemas": [
-      "numeros novos (possivelmente inventados): 0,25, 1,0, 1,5, 100, 7.1"
-     ]
-    }
-   ]
-  },
-  "comparacao_inicio": 1798422479.9085765
- },
- "candidata_pendente": {
-  "nome": "c081_S7",
-  "ciclo": 81,
-  "dir": "ciclo/ciclo_081",
-  "vigente": "v022_S5",
-  "estrategia": "S7",
-  "gerador": "nvidia:nvidia/nemotron-3.5-super-vl-120b-a12b",
-  "fatias": 1,
-  "inicio": "27/12 22:18",
-  "adotada_de_comparacao_anterior": true
- }
+ "diag_idx": 3
 }
