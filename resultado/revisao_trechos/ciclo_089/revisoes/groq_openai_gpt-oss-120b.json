@@ -1,0 +1,37 @@
+{
+ "label": "groq:openai/gpt-oss-120b",
+ "tipo": "longo",
+ "trecho": 4,
+ "n_trechos": 5,
+ "ok": true,
+ "defeitos": [
+  {
+   "area": "A1",
+   "problema": "O trecho não define claramente o que constitui “evento” (recessão, crise cambial, etc.) nem os critérios específicos para considerar um horizonte de 24‑48 meses",
+   "falta": "Inserir definição operativa do evento e parâmetros mensuráveis que caracterizem o horizonte (ex.: início da recessão reconhecido por queda do PIB real por dois trimestres consecutivos dentro de 24‑48 meses)"
+  },
+  {
+   "area": "A2",
+   "problema": "A lista de termos não inclui indicadores macro‑econômicos padrão (gap do produto, inflação, taxa de desemprego, taxa de ocupação) essenciais para analisar ciclos econômicos antecedente",
+   "falta": "Acrescentar esses termos à string de busca e garantir cobertura de indicadores de ciclo econômico clássico"
+  },
+  {
+   "area": "A9",
+   "problema": "Não há orientação sobre tratamento de sinônimos, stemming ou operadores específicos de cada idioma, o que pode gerar perda de registros relevantes nas buscas multilíngues",
+   "falta": "Fornecer diretrizes de normalização linguística (ex.: uso de truncamento *, variações de grafia) e exemplos de strings adaptadas a cada base de dados"
+  },
+  {
+   "area": "A10",
+   "problema": "Embora haja verificação de DOI/URL, falta um procedimento para validar a credibilidade e a versão final de documentos de literatura cinzenta (working papers, relatórios institucionais)",
+   "falta": "Incluir passo de checagem de autoridade da fonte (ex.: revisão por pares interna, aprovação institucional) e registro da versão utilizada (v1, v2, etc.)"
+  },
+  {
+   "area": "A9",
+   "problema": "As cotas por bloco são apresentadas sem critérios claros para determinar o “bloco principal” de um estudo que se enquadra em múltiplos blocos, gerando risco de dupla contagem ou alocação arbitrária",
+   "falta": "Definir regras explícitas de hierarquização (ex.: prioridade por escopo metodológico, por número de indicadores analisados) e procedimento de contabilização única no total."
+  }
+ ],
+ "erro": null,
+ "resposta": "DEFEITO | A1 | O trecho não define claramente o que constitui “evento” (recessão, crise cambial, etc.) nem os critérios específicos para considerar um horizonte de 24‑48 meses | Inserir definição operativa do evento e parâmetros mensuráveis que caracterizem o horizonte (ex.: início da recessão reconhecido por queda do PIB real por dois trimestres consecutivos dentro de 24‑48 meses)  \n\nDEFEITO | A2 | A lista de termos não inclui indicadores macro‑econômicos padrão (gap do produto, inflação, taxa de desemprego, taxa de ocupação) essenciais para analisar ciclos econômicos antecedente | Acrescentar esses termos à string de busca e garantir cobertura de indicadores de ciclo econômico clássico  \n\nDEFEITO | A9 | Não há orientação sobre tratamento de sinônimos, stemming ou operadores específicos de cada idioma, o que pode gerar perda de registros relevantes nas buscas multilíngues | Fornecer diretrizes de normalização linguística (ex.: uso de truncamento *, variações de grafia) e exemplos de strings adaptadas a cada base de dados  \n\nDEFEITO | A10 | Embora haja verificação de DOI/URL, falta um procedimento para validar a credibilidade e a versão final de documentos de literatura cinzenta (working papers, relatórios institucionais) | Incluir passo de checagem de autoridade da fonte (ex.: revisão por pares interna, aprovação institucional) e registro da versão utilizada (v1, v2, etc.)  \n\nDEFEITO | A9 | As cotas por bloco são apresentadas sem critérios claros para determinar o “bloco principal” de um estudo que se enquadra em múltiplos blocos, gerando risco de dupla contagem ou alocação arbitrária | Definir regras explícitas de hierarquização (ex.: prioridade por escopo metodológico, por número de indicadores analisados) e procedimento de contabilização única no total.",
+ "quando": "28/12 08:05"
+}

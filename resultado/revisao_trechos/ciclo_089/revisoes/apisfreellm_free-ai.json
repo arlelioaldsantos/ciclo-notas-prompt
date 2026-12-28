@@ -1,0 +1,37 @@
+{
+ "label": "apisfreellm:free-ai",
+ "tipo": "longo",
+ "trecho": 4,
+ "n_trechos": 5,
+ "ok": true,
+ "defeitos": [
+  {
+   "area": "A9",
+   "problema": "A estratégia de busca não especifica os operadores booleanos exatos ou a lógica de combinação entre os blocos (ex: AND/OR entre blocos) nem define a ordem de prioridade das bases, o que gera inconsistência na coleta.",
+   "falta": "Definir a lógica de combinação entre blocos (ex: interseção ou união) e a ordem de consulta das bases para garantir reprodutibilidade."
+  },
+  {
+   "area": "A10",
+   "problema": "O protocolo não estabelece um critério claro para a \"verificação de integridade\" além da conferência de DOI/URL, faltando um passo para validar a autenticidade do conteúdo contra manipulação ou versões alteradas.",
+   "falta": "Incluir um passo de verificação de integridade do conteúdo (ex: comparação de checksum ou verificação de versão final vs. working paper) para garantir a fidelidade dos dados extraídos."
+  },
+  {
+   "area": "A9",
+   "problema": "A instrução de \"bola de neve\" é vaga quanto ao número máximo de gerações ou ao critério de parada, o que pode levar a um viés de seleção ou a um custo computacional infinito.",
+   "falta": "Definir um limite máximo de gerações (ex: 2 níveis) e um critério de parada claro (ex: quando novos estudos não adicionam novos indicadores ou países)."
+  },
+  {
+   "area": "A1",
+   "problema": "A definição de \"horizonte 24-48 meses\" não especifica se é um horizonte fixo de previsão ou uma janela de observação retrospectiva, criando ambiguidade na inclusão de estudos com janelas variáveis.",
+   "falta": "Especificar se o horizonte deve ser fixo (ex: previsão de 24 meses exatos) ou permitir janelas dentro do intervalo (ex: 24 a 48 meses) com justificativa explícita."
+  },
+  {
+   "area": "A9",
+   "problema": "A lista de bases não inclui um critério de exclusão para bases com alto índice de duplicação ou baixa cobertura de literatura em português/espanhol, o que pode inflar artificialmente o número de resultados.",
+   "falta": "Adicionar um critério de qualidade da base (ex: índice de cobertura ou taxa de duplicação) para filtrar bases que geram ruído excessivo ou duplicatas não detectáveis por DOI."
+  }
+ ],
+ "erro": null,
+ "resposta": "DEFEITO | A9 | A estratégia de busca não especifica os operadores booleanos exatos ou a lógica de combinação entre os blocos (ex: AND/OR entre blocos) nem define a ordem de prioridade das bases, o que gera inconsistência na coleta. | Definir a lógica de combinação entre blocos (ex: interseção ou união) e a ordem de consulta das bases para garantir reprodutibilidade.\nDEFEITO | A10 | O protocolo não estabelece um critério claro para a \"verificação de integridade\" além da conferência de DOI/URL, faltando um passo para validar a autenticidade do conteúdo contra manipulação ou versões alteradas. | Incluir um passo de verificação de integridade do conteúdo (ex: comparação de checksum ou verificação de versão final vs. working paper) para garantir a fidelidade dos dados extraídos.\nDEFEITO | A9 | A instrução de \"bola de neve\" é vaga quanto ao número máximo de gerações ou ao critério de parada, o que pode levar a um viés de seleção ou a um custo computacional infinito. | Definir um limite máximo de gerações (ex: 2 níveis) e um critério de parada claro (ex: quando novos estudos não adicionam novos indicadores ou países).\nDEFEITO | A1 | A definição de \"horizonte 24-48 meses\" não especifica se é um horizonte fixo de previsão ou uma janela de observação retrospectiva, criando ambiguidade na inclusão de estudos com janelas variáveis. | Especificar se o horizonte deve ser fixo (ex: previsão de 24 meses exatos) ou permitir janelas dentro do intervalo (ex: 24 a 48 meses) com justificativa explícita.\nDEFEITO | A9 | A lista de bases não inclui um critério de exclusão para bases com alto índice de duplicação ou baixa cobertura de literatura em português/espanhol, o que pode inflar artificialmente o número de resultados. | Adicionar um critério de qualidade da base (ex: índice de cobertura ou taxa de duplicação) para filtrar bases que geram ruído excessivo ou duplicatas não detectáveis por DOI.",
+ "quando": "28/12 08:05"
+}

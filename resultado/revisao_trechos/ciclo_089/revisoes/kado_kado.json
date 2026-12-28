@@ -1,0 +1,37 @@
+{
+ "label": "kado:kado",
+ "tipo": "longo",
+ "trecho": 4,
+ "n_trechos": 5,
+ "ok": true,
+ "defeitos": [
+  {
+   "area": "A9",
+   "problema": "A string de exemplo usa \"24 months\" OR \"48 months\" OR horizon, mas \"horizon\" é genérico demais e não captura variações como \"2 years\", \"3 years\", \"4 years\", \"36 months\", \"medium-term\"",
+   "falta": "Acrescentar sinônimos numéricos e temporais (2-4 years, 24-48 months, medium-term, multi-year) e instruir truncamento controlado"
+  },
+  {
+   "area": "A9",
+   "problema": "Não há exigência de registrar a data da busca, a versão da base e o número de resultados por base separadamente, o que impede reprodução e verificação",
+   "falta": "Incluir campos obrigatórios: data da consulta, versão/plataforma, hits por base e por string, e limite de resultados por base"
+  },
+  {
+   "area": "A10",
+   "problema": "O protocolo manda \"aplicar variações\" e \"registrar literatura cinzenta\" sem especificar critérios mínimos de qualidade ou como distinguir working paper de relatório institucional na triagem",
+   "falta": "Definir critério mínimo de método explícito para literatura cinzenta e regra de priorização quando houver excesso de hits"
+  },
+  {
+   "area": "A9",
+   "problema": "A bola de neve é limitada a \"10 a 20 estudos mais centrais\" sem critério de seleção desses estudos nem registro do que foi encontrado/descartado na snowballing",
+   "falta": "Definir critério objetivo (ex.: maior grau_evidencia, maior cobertura de blocos) e exigir registro de citações examinadas e incluídas"
+  },
+  {
+   "area": "A8",
+   "problema": "O trecho não exige que a busca priorize ou marque estudos com validação fora da amostra, dados em tempo real/vintage e comparação com período sem crise, apesar de esses serem critérios centrais do grau_evidencia",
+   "falta": "Acrescentar termos e filtros explícitos de busca para \"out-of-sample\", \"real-time\", \"vintage\", \"pseudo-real-time\" e \"no-crisis/tranquil\" e exigir contagem separada desses hits"
+  }
+ ],
+ "erro": null,
+ "resposta": "DEFEITO | A9 estratégia de busca e cobertura 200+ | A string de exemplo usa \"24 months\" OR \"48 months\" OR horizon, mas \"horizon\" é genérico demais e não captura variações como \"2 years\", \"3 years\", \"4 years\", \"36 months\", \"medium-term\" | Acrescentar sinônimos numéricos e temporais (2-4 years, 24-48 months, medium-term, multi-year) e instruir truncamento controlado\nDEFEITO | A9 estratégia de busca e cobertura 200+ | Não há exigência de registrar a data da busca, a versão da base e o número de resultados por base separadamente, o que impede reprodução e verificação | Incluir campos obrigatórios: data da consulta, versão/plataforma, hits por base e por string, e limite de resultados por base\nDEFEITO | A10 integridade das fontes e clareza de execução | O protocolo manda \"aplicar variações\" e \"registrar literatura cinzenta\" sem especificar critérios mínimos de qualidade ou como distinguir working paper de relatório institucional na triagem | Definir critério mínimo de método explícito para literatura cinzenta e regra de priorização quando houver excesso de hits\nDEFEITO | A9 estratégia de busca e cobertura 200+ | A bola de neve é limitada a \"10 a 20 estudos mais centrais\" sem critério de seleção desses estudos nem registro do que foi encontrado/descartado na snowballing | Definir critério objetivo (ex.: maior grau_evidencia, maior cobertura de blocos) e exigir registro de citações examinadas e incluídas\nDEFEITO | A8 econometria e validação | O trecho não exige que a busca priorize ou marque estudos com validação fora da amostra, dados em tempo real/vintage e comparação com período sem crise, apesar de esses serem critérios centrais do grau_evidencia | Acrescentar termos e filtros explícitos de busca para \"out-of-sample\", \"real-time\", \"vintage\", \"pseudo-real-time\" e \"no-crisis/tranquil\" e exigir contagem separada desses hits",
+ "quando": "28/12 08:05"
+}

@@ -1,0 +1,37 @@
+{
+ "label": "kilo:upstage/solar-mini-4-5-free",
+ "tipo": "longo",
+ "trecho": 3,
+ "n_trechos": 5,
+ "ok": true,
+ "defeitos": [
+  {
+   "area": "A1",
+   "problema": "O trecho define bem H0–H3/HX e a regra de não dedução de horizonte, mas não define o evento de “grande recessão ou colapso” (critério, data de início, gravidade, se recessão e colapso são eventos separados ou um mesmo alvo) nem como tratar estudos com eventos diferentes ou janelas que só parciais cobrem 24–48m",
+   "falta": "Acrescentar definição operacional do evento e do início, critérios de inclusão/exclusão de eventos, regra explícita para recessão vs colapso e para janelas parciais/ambíguas, além de exemplo de preenchimento de serve_24_48m"
+  },
+  {
+   "area": "A2",
+   "problema": "O trecho foca em balanço micro, emprego, informalidade e fallback, mas não especifica quais indicadores macro/cíclicos de contexto (atividade, desaceleração, choques, ciclos de crédito/ativo) entram como antecedentes, como controles ou como contexto, nem como evitar confundir ciclo com antecedente",
+   "falta": "Acrescentar uma lista mínima de indicadores macro/cíclicos e a função de cada um (antecedente, controle, contexto), com regra para estudos que só têm variáveis macro e para separar ciclo de longo prazo de sinal de crise"
+  },
+  {
+   "area": "A3",
+   "problema": "A seção cobre dívida, ICR, zumbis, moeda estrangeira e crédito/PIB, mas não define bem o que conta como “dívida” (bruta/líquida, corporativa vs familiar, nominal/real, curto/longo prazo), nem trata juros altos, spread, disponibilidade de crédito, queda de ativos ou canais financeiros como antecedentes próprios",
+   "falta": "Acrescentar definições e limites de cada métrica financeira, tratamento de moeda estrangeira/hedge, e incluir explicitamente condições monetárias/financeiras (juros, spread, acesso a crédito, queda de ativos) com regra de fallback e limitação"
+  },
+  {
+   "area": "A9",
+   "problema": "O trecho fala de fontes e proxies, mas não define estratégia de busca (bases, consultas, critérios de elegibilidade, como chegar a 200+ estudos), nem como tratar duplicatas, estudos sem horizonte, estudos com foco macro e cobertura secundária, nem como garantir cobertura de economias parecidas com a brasileira",
+   "falta": "Acrescentar protocolo de busca e elegibilidade, critérios para contar os 200+, tratamento de duplicatas e de estudos de cobertura secundária, e requisitos de cobertura geográfica/setorial de economias similares à brasileira"
+  },
+  {
+   "area": "A10",
+   "problema": "O trecho exige fonte e limitação em fallbacks e menciona dados revisados/tempo real em outra parte, mas não estabelece regras claras de rastreabilidade (identificador do estudo, versão/vintage, página/tabela), de separação entre evidência direta e proxy, nem de registro de divergência entre definição canônica e proxy de zumbis",
+   "falta": "Acrescentar campos obrigatórios de rastreabilidade (fonte, vintage, local exato do resultado), regra para marcar proxy vs definição canônica, registro de divergência e limitação, e responsabilidade/verificação na execução da coleta"
+  }
+ ],
+ "erro": null,
+ "resposta": "DEFEITO | A1 definição do evento e horizontes 24-48 meses | O trecho define bem H0–H3/HX e a regra de não dedução de horizonte, mas não define o evento de “grande recessão ou colapso” (critério, data de início, gravidade, se recessão e colapso são eventos separados ou um mesmo alvo) nem como tratar estudos com eventos diferentes ou janelas que só parciais cobrem 24–48m | Acrescentar definição operacional do evento e do início, critérios de inclusão/exclusão de eventos, regra explícita para recessão vs colapso e para janelas parciais/ambíguas, além de exemplo de preenchimento de serve_24_48m\nDEFEITO | A2 macro e ciclos | O trecho foca em balanço micro, emprego, informalidade e fallback, mas não especifica quais indicadores macro/cíclicos de contexto (atividade, desaceleração, choques, ciclos de crédito/ativo) entram como antecedentes, como controles ou como contexto, nem como evitar confundir ciclo com antecedente | Acrescentar uma lista mínima de indicadores macro/cíclicos e a função de cada um (antecedente, controle, contexto), com regra para estudos que só têm variáveis macro e para separar ciclo de longo prazo de sinal de crise\nDEFEITO | A3 monetaria, credito e financeiro | A seção cobre dívida, ICR, zumbis, moeda estrangeira e crédito/PIB, mas não define bem o que conta como “dívida” (bruta/líquida, corporativa vs familiar, nominal/real, curto/longo prazo), nem trata juros altos, spread, disponibilidade de crédito, queda de ativos ou canais financeiros como antecedentes próprios | Acrescentar definições e limites de cada métrica financeira, tratamento de moeda estrangeira/hedge, e incluir explicitamente condições monetárias/financeiras (juros, spread, acesso a crédito, queda de ativos) com regra de fallback e limitação\nDEFEITO | A9 estrategia de busca e cobertura 200+ | O trecho fala de fontes e proxies, mas não define estratégia de busca (bases, consultas, critérios de elegibilidade, como chegar a 200+ estudos), nem como tratar duplicatas, estudos sem horizonte, estudos com foco macro e cobertura secundária, nem como garantir cobertura de economias parecidas com a brasileira | Acrescentar protocolo de busca e elegibilidade, critérios para contar os 200+, tratamento de duplicatas e de estudos de cobertura secundária, e requisitos de cobertura geográfica/setorial de economias similares à brasileira\nDEFEITO | A10 integridade das fontes e clareza de execucao | O trecho exige fonte e limitação em fallbacks e menciona dados revisados/tempo real em outra parte, mas não estabelece regras claras de rastreabilidade (identificador do estudo, versão/vintage, página/tabela), de separação entre evidência direta e proxy, nem de registro de divergência entre definição canônica e proxy de zumbis | Acrescentar campos obrigatórios de rastreabilidade (fonte, vintage, local exato do resultado), regra para marcar proxy vs definição canônica, registro de divergência e limitação, e responsabilidade/verificação na execução da coleta",
+ "quando": "28/12 08:07"
+}

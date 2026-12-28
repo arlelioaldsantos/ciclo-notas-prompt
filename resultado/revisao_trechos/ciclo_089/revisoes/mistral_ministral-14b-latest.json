@@ -1,0 +1,37 @@
+{
+ "label": "mistral:ministral-14b-latest",
+ "tipo": "longo",
+ "trecho": 2,
+ "n_trechos": 5,
+ "ok": true,
+ "defeitos": [
+  {
+   "area": "A1",
+   "problema": "Falta **definição explícita do evento-alvo** (ex.: recessão ≥X% de queda no PIB, colapso fiscal ≥Y% dívida/PIB, crise cambial com desvalorização ≥Z%) e **critério de severidade** para diferenciar crises de ajustes cíclicos.",
+   "falta": "Acrescentar: *Defina o limiar mínimo de recessão/colapso (ex.: queda ≥2% do PIB por 2 trimestres consecutivos ou elevação da dívida líquida >15% do PIB em 12 meses) e justifique a escolha com base em estudos de referência para o contexto brasileiro (ex.: crises de 1980, 1999, 2015)."
+  },
+  {
+   "area": "A8",
+   "problema": "**Ausência de critérios de validação econométrica** para os indicadores, como *power estatístico*, *falsos positivos/negativos* em backtests, ou *robustez a diferentes janelas de dados*.",
+   "falta": "Acrescentar: *Para cada indicador, registre: (i) se o estudo testa significância estatística (p-valor, intervalos de confiança); (ii) taxa de acerto em amostras fora da crise (ex.: 70% de alertas verdadeiros em 24-48m); (iii) métodos de ajuste por multicolinearidade ou endogeneidade (ex.: IV, VAR, machine learning)."
+  },
+  {
+   "area": "A9",
+   "problema": "**Cobertura temporal e geográfica não explicitada**: não há menção a *períodos críticos históricos* (ex.: crises globais de 2008, 1997) ou *países de comparação* (ex.: economias emergentes com estruturas similares à brasileira, como México, África do Sul).",
+   "falta": "Acrescentar: *Especifique: (i) janelas temporais obrigatórias (ex.: 1980–2023, com foco em crises de 1990, 2002, 2015–2016); (ii) países de benchmark (ex.: \"incluir estudos com amostra mínima de 3 economias emergentes com dívida em moeda local >50% do PIB\")."
+  },
+  {
+   "area": "A3",
+   "problema": "**Falta de distinção clara entre indicadores de estresse *monetário* e *fiscal*** em seus mecanismos de transmissão, especialmente em contextos de **moeda não soberana** (ex.: Brasil pré-1994 vs. pós-Real).",
+   "falta": "Acrescentar: *Para cada indicador de B2 (fiscal) e B3 (monetário), registre: (i) se o estudo controla por *regime cambial* (flutuante vs. fixo); (ii) como interage com a *indexação da dívida* (ex.: dívida em USD vs. BRL); (iii) se há análise de *canais de transmissão não lineares* (ex.: não-linearidade em taxas de juros >10%)."
+  },
+  {
+   "area": "A10",
+   "problema": "**Falta de protocolo para fontes \"cinza\" ou não acadêmicas** (ex.: relatórios de agências de risco, bancos centrais, ou dados governamentais não revisados).",
+   "falta": "Acrescentar: *Para cada fonte não-peer-reviewed, registre: (i) nível de revisão (ex.: \"dado bruto do BCB sem ajuste sazonal\"); (ii) risco de viés (ex.: \"subnotificação de dívida off-balance\"); (iii) fallback em caso de indisponibilidade (ex.: \"usar série do FMI como proxy\")."
+  }
+ ],
+ "erro": null,
+ "resposta": "DEFEITO | **A1** | Falta **definição explícita do evento-alvo** (ex.: recessão ≥X% de queda no PIB, colapso fiscal ≥Y% dívida/PIB, crise cambial com desvalorização ≥Z%) e **critério de severidade** para diferenciar crises de ajustes cíclicos. | Acrescentar: *Defina o limiar mínimo de recessão/colapso (ex.: queda ≥2% do PIB por 2 trimestres consecutivos ou elevação da dívida líquida >15% do PIB em 12 meses) e justifique a escolha com base em estudos de referência para o contexto brasileiro (ex.: crises de 1980, 1999, 2015).*\n\n---\nDEFEITO | **A8** | **Ausência de critérios de validação econométrica** para os indicadores, como *power estatístico*, *falsos positivos/negativos* em backtests, ou *robustez a diferentes janelas de dados*. | Acrescentar: *Para cada indicador, registre: (i) se o estudo testa significância estatística (p-valor, intervalos de confiança); (ii) taxa de acerto em amostras fora da crise (ex.: 70% de alertas verdadeiros em 24-48m); (iii) métodos de ajuste por multicolinearidade ou endogeneidade (ex.: IV, VAR, machine learning).*\n\n---\nDEFEITO | **A9** | **Cobertura temporal e geográfica não explicitada**: não há menção a *períodos críticos históricos* (ex.: crises globais de 2008, 1997) ou *países de comparação* (ex.: economias emergentes com estruturas similares à brasileira, como México, África do Sul). | Acrescentar: *Especifique: (i) janelas temporais obrigatórias (ex.: 1980–2023, com foco em crises de 1990, 2002, 2015–2016); (ii) países de benchmark (ex.: \"incluir estudos com amostra mínima de 3 economias emergentes com dívida em moeda local >50% do PIB\").*\n\n---\nDEFEITO | **A3/A4** | **Falta de distinção clara entre indicadores de estresse *monetário* e *fiscal*** em seus mecanismos de transmissão, especialmente em contextos de **moeda não soberana** (ex.: Brasil pré-1994 vs. pós-Real). | Acrescentar: *Para cada indicador de B2 (fiscal) e B3 (monetário), registre: (i) se o estudo controla por *regime cambial* (flutuante vs. fixo); (ii) como interage com a *indexação da dívida* (ex.: dívida em USD vs. BRL); (iii) se há análise de *canais de transmissão não lineares* (ex.: não-linearidade em taxas de juros >10%).*\n\n---\nDEFEITO | **A10** | **Falta de protocolo para fontes \"cinza\" ou não acadêmicas** (ex.: relatórios de agências de risco, bancos centrais, ou dados governamentais não revisados). | Acrescentar: *Para cada fonte não-peer-reviewed, registre: (i) nível de revisão (ex.: \"dado bruto do BCB sem ajuste sazonal\"); (ii) risco de viés (ex.: \"subnotificação de dívida off-balance\"); (iii) fallback em caso de indisponibilidade (ex.: \"usar série do FMI como proxy\").*",
+ "quando": "28/12 08:05"
+}

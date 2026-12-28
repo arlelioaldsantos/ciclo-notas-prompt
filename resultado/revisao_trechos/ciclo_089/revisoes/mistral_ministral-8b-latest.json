@@ -1,0 +1,37 @@
+{
+ "label": "mistral:ministral-8b-latest",
+ "tipo": "longo",
+ "trecho": 4,
+ "n_trechos": 5,
+ "ok": true,
+ "defeitos": [
+  {
+   "area": "A9",
+   "problema": "**Falta especificação clara de como combinar os blocos (evento, horizonte, país) com as línguas**",
+   "falta": "**Deve detalhar a lógica de combinação (ex.: \"OR\" entre línguas para cada bloco/evento/horizonte ou priorização por relevância de idioma por país)."
+  },
+  {
+   "area": "A9",
+   "problema": "**Ausência de estratégia para evitar redundância entre termos sinônimos em diferentes línguas**",
+   "falta": "**Acrescentar um mapeamento explícito de equivalências (ex.: \"leading indicators\" = \"indicadores líderes\" = \"indicadores adelantados\") e priorizar a string mais abrangente."
+  },
+  {
+   "area": "A9",
+   "problema": "**Falta de instruções para ajustar as strings por blocos temáticos (ex.: \"crise cambial\" em A5 não deve misturar-se com \"crise fiscal\" em A4)**",
+   "falta": "**Definir grupos lógicos de termos por área (A1–A11) e aplicar filtros de exclusão mútua (ex.: \"NOT ('crise fiscal' AND 'crise cambial')\") quando necessário."
+  },
+  {
+   "area": "A9",
+   "problema": "**Protocolo de busca não especifica como lidar com variações de termos por horizonte (24–48 meses)**",
+   "falta": "**Incluir operadores de proximidade ou sinônimos temporais (ex.: \"24-month\", \"48-month\", \"lead time\", \"horizon\") e combinar com expressões como \"predicting [horizonte] ahead\" ou \"forecasting [horizonte] months ahead\"."
+  },
+  {
+   "area": "A10",
+   "problema": "**Falta de critério explícito para validar a integridade das fontes de literatura cinzenta (ex.: FMI, BIS)**",
+   "falta": "**Acrescentar filtros de datação (ex.: \"Working Paper\" + ano ≥ 2010) e verificação de atualização (ex.: \"revisado em [ano]\") nas strings, além de registrar a URL oficial do documento."
+  }
+ ],
+ "erro": null,
+ "resposta": "DEFEITO | **A9** | **Falta especificação clara de como combinar os blocos (evento, horizonte, país) com as línguas** | **Deve detalhar a lógica de combinação (ex.: \"OR\" entre línguas para cada bloco/evento/horizonte ou priorização por relevância de idioma por país).**\n\nDEFEITO | **A9** | **Ausência de estratégia para evitar redundância entre termos sinônimos em diferentes línguas** | **Acrescentar um mapeamento explícito de equivalências (ex.: \"leading indicators\" = \"indicadores líderes\" = \"indicadores adelantados\") e priorizar a string mais abrangente.**\n\nDEFEITO | **A9** | **Falta de instruções para ajustar as strings por blocos temáticos (ex.: \"crise cambial\" em A5 não deve misturar-se com \"crise fiscal\" em A4)** | **Definir grupos lógicos de termos por área (A1–A11) e aplicar filtros de exclusão mútua (ex.: \"NOT ('crise fiscal' AND 'crise cambial')\") quando necessário.**\n\nDEFEITO | **A9** | **Protocolo de busca não especifica como lidar com variações de termos por horizonte (24–48 meses)** | **Incluir operadores de proximidade ou sinônimos temporais (ex.: \"24-month\", \"48-month\", \"lead time\", \"horizon\") e combinar com expressões como \"predicting [horizonte] ahead\" ou \"forecasting [horizonte] months ahead\".**\n\nDEFEITO | **A10** | **Falta de critério explícito para validar a integridade das fontes de literatura cinzenta (ex.: FMI, BIS)** | **Acrescentar filtros de datação (ex.: \"Working Paper\" + ano ≥ 2010) e verificação de atualização (ex.: \"revisado em [ano]\") nas strings, além de registrar a URL oficial do documento.**",
+ "quando": "28/12 08:05"
+}

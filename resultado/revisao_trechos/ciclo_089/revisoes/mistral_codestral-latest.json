@@ -1,0 +1,37 @@
+{
+ "label": "mistral:codestral-latest",
+ "tipo": "longo",
+ "trecho": 1,
+ "n_trechos": 5,
+ "ok": true,
+ "defeitos": [
+  {
+   "area": "A1",
+   "problema": "A definição de \"grande recessão\" mistura critérios de magnitude (PIB) e duração sem clarificar se são alternativas ou complementares.",
+   "falta": "Adicione uma regra explícita de prioridade (ex.: se duração ≥ 6 trimestres, considera-se grande recessão, independentemente da magnitude do PIB)."
+  },
+  {
+   "area": "A1",
+   "problema": "O critério de \"colapso\" (7-10% de queda do PIB) não diferencia claramente de recessão profunda (3-4%) ou crise sistêmica (ex.: bancária).",
+   "falta": "Inclua critérios adicionais (ex.: duração ≥ 8 trimestres + queda ≥ 5% ou crise financeira sistêmica)."
+  },
+  {
+   "area": "A2",
+   "problema": "A integração de ciclos (ex.: crédito vs. negócios) não especifica métricas operacionais para cada ciclo (ex.: hiato crédito/PIB para crédito, pico-vale para negócios).",
+   "falta": "Adicione fórmulas ou referências a metodologias padronizadas (ex.: CODACE para ciclos, BIS para crédito)."
+  },
+  {
+   "area": "A9",
+   "problema": "A lista de países comparáveis não especifica critérios de exclusão (ex.: países com políticas monetárias passivas ou dívida em moeda estrangeira).",
+   "falta": "Inclua uma tabela de exclusão com justificativas (ex.: \"excluir países com dívida < 50% do PIB\" ou \"excluir países com câmbio fixo\")."
+  },
+  {
+   "area": "A7",
+   "problema": "O eixo de contraste (crise vs. não crise) não define métricas para \"falsos alarmes\" (ex.: como medir se um indicador subiu antes de uma crise, mas não em períodos sem crise).",
+   "falta": "Adicione critérios quantitativos (ex.: \"falso alarme\" = indicador acima de X desvios-padrão em 2010-2015, mas não em 2016-2019)."
+  }
+ ],
+ "erro": null,
+ "resposta": "DEFEITO | A1 | A definição de \"grande recessão\" mistura critérios de magnitude (PIB) e duração sem clarificar se são alternativas ou complementares. | Adicione uma regra explícita de prioridade (ex.: se duração ≥ 6 trimestres, considera-se grande recessão, independentemente da magnitude do PIB).\nDEFEITO | A1 | O critério de \"colapso\" (7-10% de queda do PIB) não diferencia claramente de recessão profunda (3-4%) ou crise sistêmica (ex.: bancária). | Inclua critérios adicionais (ex.: duração ≥ 8 trimestres + queda ≥ 5% ou crise financeira sistêmica).\nDEFEITO | A2 | A integração de ciclos (ex.: crédito vs. negócios) não especifica métricas operacionais para cada ciclo (ex.: hiato crédito/PIB para crédito, pico-vale para negócios). | Adicione fórmulas ou referências a metodologias padronizadas (ex.: CODACE para ciclos, BIS para crédito).\nDEFEITO | A9 | A lista de países comparáveis não especifica critérios de exclusão (ex.: países com políticas monetárias passivas ou dívida em moeda estrangeira). | Inclua uma tabela de exclusão com justificativas (ex.: \"excluir países com dívida < 50% do PIB\" ou \"excluir países com câmbio fixo\").\nDEFEITO | A7 | O eixo de contraste (crise vs. não crise) não define métricas para \"falsos alarmes\" (ex.: como medir se um indicador subiu antes de uma crise, mas não em períodos sem crise). | Adicione critérios quantitativos (ex.: \"falso alarme\" = indicador acima de X desvios-padrão em 2010-2015, mas não em 2016-2019).",
+ "quando": "28/12 08:05"
+}

@@ -1,0 +1,37 @@
+{
+ "label": "vireonix:auto",
+ "tipo": "longo",
+ "trecho": 2,
+ "n_trechos": 5,
+ "ok": true,
+ "defeitos": [
+  {
+   "area": "A9",
+   "problema": "A numeração dos blocos salta de B5 para B8, de B8 para B9, de B9 para B11 e de B11 para B0, sem que B6 e B7 apareçam em nenhum ponto do trecho, criando lacuna de cobertura não sinalizada",
+   "falta": "Declarar explicitamente que B6 (empresas/famílias/emprego) e B7 (outro bloco ausente) existem e referenciar onde estão detalhados, ou renumerar de forma contínua para que a IA não interprete a ausência como omissão intencional."
+  },
+  {
+   "area": "A10",
+   "problema": "O termo \"filtro unilateral\" aparece como opção de transformação sem definição de qual filtro (one-sided HP, filtro Hodrick-Prescott com penalidade assimétrica, filtro linear convencional) nem critério de escolha",
+   "falta": "Especificar qual filtro unilateral se pretende, qual penalidade ou janela usar e em que condição o filtro unilateral é preferível ao bilateral, para que a IA não registre transformações incomparáveis entre estudos."
+  },
+  {
+   "area": "A8",
+   "problema": "O bloco B0 (métodos e sistemas de alerta) é descrito em uma única frase genérica, sem exigir registro de métricas de desempenho (curvas ROC, probabilidade de falso positivo, taxa de sinalização correta), horizonte de avaliação out-of-sample ou comparação com benchmarks",
+   "falta": "Exigir que cada estudo metodológico registrado em B0 informe a métrica de avaliação usada, o período de validação fora da amostra e o benchmark de referência, garantindo verificabilidade e comparabilidade entre métodos."
+  },
+  {
+   "area": "A2",
+   "problema": "Os blocos macro (B2 fiscal, B3 monetário, B5 câmbio) listam indicadores mas omitem variáveis reais de atividade e ciclo (PIB real, gap do produto, índice de difusão, produção industrial, consumo de energia) que são antecedentes clássicos de recessão com a defasagem de 24-48 meses",
+   "falta": "Incluir um bloco ou subbloco dedicado a indicadores de atividade e ciclo real (output gap, indicadores coincidentes e antecedentes do IMD World Competitiveness, OECD Composite Leading Indicators, etc.) com a mesma estrutura de registro exigida nos demais blocos."
+  },
+  {
+   "area": "A9",
+   "problema": "O protocolo de cobertura e disponibilidade é detalhado apenas para B10, enquanto os blocos B1-B11 não recebem instrução equivalente sobre como registrar séries indisponíveis, fallbacks ou lacunas de cobertura para países comparáveis ao Brasil",
+   "falta": "Estender o protocolo de cobertura e disponibilidade (série temporal efetiva, frequência, defasagem, fallback) a todos os blocos, não somente a B10, para que a coleta seja uniforme e as lacunas de dados fiquem sistematicamente documentadas."
+  }
+ ],
+ "erro": null,
+ "resposta": "DEFEITO | A9 | A numeração dos blocos salta de B5 para B8, de B8 para B9, de B9 para B11 e de B11 para B0, sem que B6 e B7 apareçam em nenhum ponto do trecho, criando lacuna de cobertura não sinalizada | Declarar explicitamente que B6 (empresas/famílias/emprego) e B7 (outro bloco ausente) existem e referenciar onde estão detalhados, ou renumerar de forma contínua para que a IA não interprete a ausência como omissão intencional.\n\nDEFEITO | A10 | O termo \"filtro unilateral\" aparece como opção de transformação sem definição de qual filtro (one-sided HP, filtro Hodrick-Prescott com penalidade assimétrica, filtro linear convencional) nem critério de escolha | Especificar qual filtro unilateral se pretende, qual penalidade ou janela usar e em que condição o filtro unilateral é preferível ao bilateral, para que a IA não registre transformações incomparáveis entre estudos.\n\nDEFEITO | A8 | O bloco B0 (métodos e sistemas de alerta) é descrito em uma única frase genérica, sem exigir registro de métricas de desempenho (curvas ROC, probabilidade de falso positivo, taxa de sinalização correta), horizonte de avaliação out-of-sample ou comparação com benchmarks | Exigir que cada estudo metodológico registrado em B0 informe a métrica de avaliação usada, o período de validação fora da amostra e o benchmark de referência, garantindo verificabilidade e comparabilidade entre métodos.\n\nDEFEITO | A2 | Os blocos macro (B2 fiscal, B3 monetário, B5 câmbio) listam indicadores mas omitem variáveis reais de atividade e ciclo (PIB real, gap do produto, índice de difusão, produção industrial, consumo de energia) que são antecedentes clássicos de recessão com a defasagem de 24-48 meses | Incluir um bloco ou subbloco dedicado a indicadores de atividade e ciclo real (output gap, indicadores coincidentes e antecedentes do IMD World Competitiveness, OECD Composite Leading Indicators, etc.) com a mesma estrutura de registro exigida nos demais blocos.\n\nDEFEITO | A9 | O protocolo de cobertura e disponibilidade é detalhado apenas para B10, enquanto os blocos B1-B11 não recebem instrução equivalente sobre como registrar séries indisponíveis, fallbacks ou lacunas de cobertura para países comparáveis ao Brasil | Estender o protocolo de cobertura e disponibilidade (série temporal efetiva, frequência, defasagem, fallback) a todos os blocos, não somente a B10, para que a coleta seja uniforme e as lacunas de dados fiquem sistematicamente documentadas.",
+ "quando": "28/12 08:05"
+}

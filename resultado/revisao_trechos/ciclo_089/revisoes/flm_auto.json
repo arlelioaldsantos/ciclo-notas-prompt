@@ -1,0 +1,37 @@
+{
+ "label": "flm:auto",
+ "tipo": "longo",
+ "trecho": 5,
+ "n_trechos": 5,
+ "ok": true,
+ "defeitos": [
+  {
+   "area": "A9",
+   "problema": "O trecho limita a estratégia de busca a \"estudos localizados de fato\" e proíção de inventar dados, mas não define strings de busca, operadores booleanos, bases de dados específicas (Scopus, Web of Science, JSTOR, RePEc, SSRN) ou critérios de inclusão/exclusão quantitativos para atingir a meta de 200+ estudos. Faltam descritores de termos-chave (recession indicators, leading indicators, Brazil emer",
+   "falta": "Definir strings de busca padronizadas com operadores booleanos (AND/OR/NOT), listar bases de dados a consultar, especificar filtros de idioma, ano e horizonte (24-48 meses) na query, e criar um critério de deduplicação automática antes da revisão manual."
+  },
+  {
+   "area": "A1",
+   "problema": "O prompt foca em \"estudos localizados\" e \"horizonte 24 a 48 meses\" como critério de elegibilidade, mas não define operacionalmente o que constitui um evento de \"grande recessão ou colapso\" para esse período (ex: queda do PIB real > X%, desemprego > Y%, quebra de banco). A ambiguidade permite incluir contrações leves ou estagnações que não atendem ao objetivo de \"grande recessão\".",
+   "falta": "Delimitar numericamente o evento (ex.: queda do PIB real acumulado > 5% ou contração do PIB per capita > 3% em 24-48 meses) e listar indicadores de \"grandeza\" que justifiquem o rótulo de colapso/recessão grave, para filtrar estudos marginais."
+  },
+  {
+   "area": "A6",
+   "problema": "A menção a \"fallbacks de dados\" e \"fragilidade, informalidade\" está dispersa no Lote 2 sem uma estrutura de variáveis operacionais. Não há especificação de quais indicadores de emprego/empresas serão coletados (PIB industrial, taxa de desemprego PNAD, formalidade, dívida das famílias) e como tratar séries com rupturas ou mudanças de metodologia ao longo dos 24-48 meses.",
+   "falta": "Listar os indicadores macroeconômicos e microdados específicos a extrair (taxa de desemprego, fechamento de empresas, informalidade, saldos de crédito, inadimplência) e definir regras de tratamento de séries quebradas ou revisadas pelos órgãos de estatística."
+  },
+  {
+   "area": "A3",
+   "problema": "Embora o Lote 3 cobre crédito e bancos, o trecho não estabelece relação de causa-efeito ou mecanismos de transmissão esperados entre os indicadores antecedentes e o evento de recessão em 24-48 meses. Fica a cargo da IA adivinhar quais variáveis financeiras (taxas de juros, spreads, crescimento de crédito) são relevantes para o contexto brasileiro, gerando coleta aleatória.",
+   "falta": "Definir explicitamente os mecanismos de transmissão a testar (ex.: \"aumento de 1 p.p. na taxa Selic com defasagem de 6 meses reduz investimento em X%\") e priorizar estudos que testem essas hipóteses no horizonte 24-48 meses."
+  },
+  {
+   "area": "A10",
+   "problema": "A regra de \"non encontrado\" e o registro de desvios são boas, mas o protocolo de \"PRERREGISTRO\" é tratado como burocracia posterior, não como ferramenta de governança da busca. Não há menção a rastreabilidade de quem realizou a busca, versionamento das strings ou auditoria de exclusões, o que compromete a integridade em coleta colaborativa ou multi-rodada.",
+   "falta": "Implementar um modelo de preregistro rígido (data/hora, versão da string, operador de busca, filtros aplicados) antes da primeira execução, com auditoria de mudanças entre lotes e assinatura de responsabilidade pela integridade do conjunto de dados final."
+  }
+ ],
+ "erro": null,
+ "resposta": "DEFEITO | A9 | O trecho limita a estratégia de busca a \"estudos localizados de fato\" e proíção de inventar dados, mas não define strings de busca, operadores booleanos, bases de dados específicas (Scopus, Web of Science, JSTOR, RePEc, SSRN) ou critérios de inclusão/exclusão quantitativos para atingir a meta de 200+ estudos. Faltam descritores de termos-chave (recession indicators, leading indicators, Brazil emerging market) e filtros de horizonte temporal na query. | Definir strings de busca padronizadas com operadores booleanos (AND/OR/NOT), listar bases de dados a consultar, especificar filtros de idioma, ano e horizonte (24-48 meses) na query, e criar um critério de deduplicação automática antes da revisão manual. |\nDEFEITO | A1 | O prompt foca em \"estudos localizados\" e \"horizonte 24 a 48 meses\" como critério de elegibilidade, mas não define operacionalmente o que constitui um evento de \"grande recessão ou colapso\" para esse período (ex: queda do PIB real > X%, desemprego > Y%, quebra de banco). A ambiguidade permite incluir contrações leves ou estagnações que não atendem ao objetivo de \"grande recessão\". | Delimitar numericamente o evento (ex.: queda do PIB real acumulado > 5% ou contração do PIB per capita > 3% em 24-48 meses) e listar indicadores de \"grandeza\" que justifiquem o rótulo de colapso/recessão grave, para filtrar estudos marginais. |\nDEFEITO | A6 | A menção a \"fallbacks de dados\" e \"fragilidade, informalidade\" está dispersa no Lote 2 sem uma estrutura de variáveis operacionais. Não há especificação de quais indicadores de emprego/empresas serão coletados (PIB industrial, taxa de desemprego PNAD, formalidade, dívida das famílias) e como tratar séries com rupturas ou mudanças de metodologia ao longo dos 24-48 meses. | Listar os indicadores macroeconômicos e microdados específicos a extrair (taxa de desemprego, fechamento de empresas, informalidade, saldos de crédito, inadimplência) e definir regras de tratamento de séries quebradas ou revisadas pelos órgãos de estatística. |\nDEFEITO | A3 | Embora o Lote 3 cobre crédito e bancos, o trecho não estabelece relação de causa-efeito ou mecanismos de transmissão esperados entre os indicadores antecedentes e o evento de recessão em 24-48 meses. Fica a cargo da IA adivinhar quais variáveis financeiras (taxas de juros, spreads, crescimento de crédito) são relevantes para o contexto brasileiro, gerando coleta aleatória. | Definir explicitamente os mecanismos de transmissão a testar (ex.: \"aumento de 1 p.p. na taxa Selic com defasagem de 6 meses reduz investimento em X%\") e priorizar estudos que testem essas hipóteses no horizonte 24-48 meses. |\nDEFEITO | A10 | A regra de \"non encontrado\" e o registro de desvios são boas, mas o protocolo de \"PRERREGISTRO\" é tratado como burocracia posterior, não como ferramenta de governança da busca. Não há menção a rastreabilidade de quem realizou a busca, versionamento das strings ou auditoria de exclusões, o que compromete a integridade em coleta colaborativa ou multi-rodada. | Implementar um modelo de preregistro rígido (data/hora, versão da string, operador de busca, filtros aplicados) antes da primeira execução, com auditoria de mudanças entre lotes e assinatura de responsabilidade pela integridade do conjunto de dados final.",
+ "quando": "28/12 08:05"
+}
