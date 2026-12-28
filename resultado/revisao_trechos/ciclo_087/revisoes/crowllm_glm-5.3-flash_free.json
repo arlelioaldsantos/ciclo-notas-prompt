@@ -1,0 +1,37 @@
+{
+ "label": "crowllm:glm-5.3-flash:free",
+ "tipo": "longo",
+ "trecho": 5,
+ "n_trechos": 5,
+ "ok": true,
+ "defeitos": [
+  {
+   "area": "A9",
+   "problema": "A matriz de conformidade alega cobertura por seções 6 e 7 ausentes neste trecho; não há strings de busca, operadores, bases específicas (EconLit, Scopus, Web of Science) nem lógica de combinação dos blocos temáticos para atingir 200+",
+   "falta": "Acrescentar strings explícitas, bases prioritárias e estratégia de cobertura por bloco"
+  },
+  {
+   "area": "A10",
+   "problema": "O pré-registro menciona artigo de opinião de 23/12/2026 como \"hipótese\" sem definir o que ele representa operacionalmente nem como tratar essa data futura no protocolo",
+   "falta": "Clarificar o papel desse artigo, se é âncora temporal, comparador ou descarte; definir se buscas têm corte de publicação"
+  },
+  {
+   "area": "A1",
+   "problema": "A matriz alega atendimento pelas seções 1 e 4, ausentes neste trecho; não há definição operacional de \"grande recessão ou colapso\" nem limiares quantitativos para o caso brasileiro",
+   "falta": "Incluir definição operacional com critérios datáveis e limiares que permitam validar se estudo trata do horizonte correto"
+  },
+  {
+   "area": "A8",
+   "problema": "A matriz alega atendimento pela seção 5, ausente; não há critérios mínimos de qualidade econométrica nem como classificar grau de evidência dos estudos",
+   "falta": "Definir critérios de validação (out-of-sample, holdout, robustez) e escala de grau de evidência"
+  },
+  {
+   "area": "A10",
+   "problema": "A estrutura de lotes não define critérios de elegibilidade nem de exclusão; \"não encontrado\" é vago e não orienta o que constitui busca exaustiva vs. abandono justificado",
+   "falta": "Acrescentar critérios de elegibilidade/exclusão e protocolo para \"não encontrado\" com tentativas mínimas documentadas"
+  }
+ ],
+ "erro": null,
+ "resposta": "DEFEITO | A9 Estratégia de busca e cobertura 200+ | A matriz de conformidade alega cobertura por seções 6 e 7 ausentes neste trecho; não há strings de busca, operadores, bases específicas (EconLit, Scopus, Web of Science) nem lógica de combinação dos blocos temáticos para atingir 200+ | Acrescentar strings explícitas, bases prioritárias e estratégia de cobertura por bloco\nDEFEITO | A10 Integridade das fontes e clareza de execução | O pré-registro menciona artigo de opinião de 23/12/2026 como \"hipótese\" sem definir o que ele representa operacionalmente nem como tratar essa data futura no protocolo | Clarificar o papel desse artigo, se é âncora temporal, comparador ou descarte; definir se buscas têm corte de publicação\nDEFEITO | A1 Definição do evento e horizontes 24-48 meses | A matriz alega atendimento pelas seções 1 e 4, ausentes neste trecho; não há definição operacional de \"grande recessão ou colapso\" nem limiares quantitativos para o caso brasileiro | Incluir definição operacional com critérios datáveis e limiares que permitam validar se estudo trata do horizonte correto\nDEFEITO | A8 Econometria e validação | A matriz alega atendimento pela seção 5, ausente; não há critérios mínimos de qualidade econométrica nem como classificar grau de evidência dos estudos | Definir critérios de validação (out-of-sample, holdout, robustez) e escala de grau de evidência\nDEFEITO | A10 Clareza de execução | A estrutura de lotes não define critérios de elegibilidade nem de exclusão; \"não encontrado\" é vago e não orienta o que constitui busca exaustiva vs. abandono justificado | Acrescentar critérios de elegibilidade/exclusão e protocolo para \"não encontrado\" com tentativas mínimas documentadas",
+ "quando": "28/12 05:08"
+}

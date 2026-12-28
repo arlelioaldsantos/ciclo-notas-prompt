@@ -1,0 +1,37 @@
+{
+ "label": "groq:openai/gpt-oss-20b",
+ "tipo": "longo",
+ "trecho": 3,
+ "n_trechos": 5,
+ "ok": true,
+ "defeitos": [
+  {
+   "area": "A1",
+   "problema": "Falta definição explícita do evento de recessão ou colapso e critérios de identificação, tornando impossível avaliar se os estudos coletados realmente se referem ao fenômeno alvo.",
+   "falta": "Incluir uma definição operacional do evento (por exemplo, queda de PIB de X% em Y trimestres consecutivos ou aumento de desemprego acima de Z%) e os critérios de confirmação."
+  },
+  {
+   "area": "A1",
+   "problema": "Inconsistência nos horizontes de antecedência (24‑48 meses vs 2‑4 anos) gera ambiguidade na classificação dos indicadores e na avaliação de evidências.",
+   "falta": "Padronizar os horizontes em meses (24, 36, 48) e garantir que todas as instruções de classificação (H0‑H3) usem esses mesmos intervalos."
+  },
+  {
+   "area": "A10",
+   "problema": "Ausência de requisitos claros para a documentação das fontes (ex.: DOI, data de acesso, versão de dados), dificultando a verificação e reprodutibilidade dos estudos.",
+   "falta": "Exigir que cada indicador registrado inclua referência bibliográfica completa, DOI ou URL, data de acesso e versão dos dados."
+  },
+  {
+   "area": "A8",
+   "problema": "Falta de diretrizes sobre tratamento de dados faltantes ou incompletos além das alternativas de fallback, sem instruções de imputação ou análise de sensibilidade.",
+   "falta": "Incluir procedimentos de imputação (ex.: múltiplas imputações, interpolação) e exigir análise de sensibilidade para avaliar o impacto das escolhas de fallback."
+  },
+  {
+   "area": "A8",
+   "problema": "Não há instruções sobre o uso de vintages de dados em tempo real versus dados revisados, nem sobre como registrar e controlar possíveis vieses de antecipação.",
+   "falta": "Especificar que os estudos devem"
+  }
+ ],
+ "erro": null,
+ "resposta": "DEFEITO | A1 | Falta definição explícita do evento de recessão ou colapso e critérios de identificação, tornando impossível avaliar se os estudos coletados realmente se referem ao fenômeno alvo. | Incluir uma definição operacional do evento (por exemplo, queda de PIB de X% em Y trimestres consecutivos ou aumento de desemprego acima de Z%) e os critérios de confirmação.  \n\nDEFEITO | A1 | Inconsistência nos horizontes de antecedência (24‑48 meses vs 2‑4 anos) gera ambiguidade na classificação dos indicadores e na avaliação de evidências. | Padronizar os horizontes em meses (24, 36, 48) e garantir que todas as instruções de classificação (H0‑H3) usem esses mesmos intervalos.  \n\nDEFEITO | A10 | Ausência de requisitos claros para a documentação das fontes (ex.: DOI, data de acesso, versão de dados), dificultando a verificação e reprodutibilidade dos estudos. | Exigir que cada indicador registrado inclua referência bibliográfica completa, DOI ou URL, data de acesso e versão dos dados.  \n\nDEFEITO | A8 | Falta de diretrizes sobre tratamento de dados faltantes ou incompletos além das alternativas de fallback, sem instruções de imputação ou análise de sensibilidade. | Incluir procedimentos de imputação (ex.: múltiplas imputações, interpolação) e exigir análise de sensibilidade para avaliar o impacto das escolhas de fallback.  \n\nDEFEITO | A8 | Não há instruções sobre o uso de vintages de dados em tempo real versus dados revisados, nem sobre como registrar e controlar possíveis vieses de antecipação. | Especificar que os estudos devem",
+ "quando": "28/12 05:07"
+}

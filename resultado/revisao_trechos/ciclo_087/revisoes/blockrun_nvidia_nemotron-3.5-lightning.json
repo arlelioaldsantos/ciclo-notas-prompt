@@ -1,0 +1,37 @@
+{
+ "label": "blockrun:nvidia/nemotron-3.5-lightning",
+ "tipo": "longo",
+ "trecho": 1,
+ "n_trechos": 5,
+ "ok": true,
+ "defeitos": [
+  {
+   "area": "A9",
+   "problema": "A lista pré-definida de episódios candidatos (Brasil 1980-83, etc.) cria um viés de busca que pode impedir a descoberta de estudos relevantes fora desse conjunto restrito, contradizendo a exigência de \"busca real\" e coleta aberta. Faltaria um parâmetro explícito para que a IA inicie a busca sem filtro prévio ou com critérios de inclusão abertos antes de cruzar com a lista.",
+   "falta": ""
+  },
+  {
+   "area": "A1",
+   "problema": "A definição de \"grande recessão\" usa limiares percentuais (3%-5% do PIB) e durações (6-8 trimestres) como \"escolhas a testar\", mas não especifica como esses limiares serão padronizados ou comparados across studies, tornando a extração e a síntese de resultados não verificáveis automaticamente. Deveria incluir um modelo de padronização de limiares ou um roteiro de como harmonizar definições heterog",
+   "falta": ""
+  },
+  {
+   "area": "A8",
+   "problema": "A seção sobre \"econometria e validacao\" menciona métricas operacionais (hiato crédito/PIB, pico-vale, termos de troca) mas não define quais testes estatísticos, correções de sazonalidade ou validações out-of-sample são esperadas, deixando a critério da IA decidir o que conta como \"validade\", o que compromete a coerência da revisão sistemática. Faltaria um requisito mínimo de relatório de metodolog",
+   "falta": ""
+  },
+  {
+   "area": "A5",
+   "problema": "A descrição de \"crise cambial\" usa desvio-padrão e variações de câmbio, mas não estabelece relação explícita com o contexto brasileiro (taxa de câmbio real, reservas internacionais, regime cambial atual), o que dificulta a filtragem e a comparação de estudos que usam bases ou períodos distintos do Brasil. Deveria anexar variáveis de referência específicas (ex.: taxa de câmbio real BCB, reservas in",
+   "falta": ""
+  },
+  {
+   "area": "A10",
+   "problema": "O prompt exige \"busca real na web e em bases acadêmicas\" mas não especifica fontes, buscadores, operadores de busca (ex.: booleanos, filtros de data, idiomas) nem critérios de integridade das fontes (revisão por pares, working papers, relatórios oficiais), o que gera risco de coleta de fontes não confiáveis ou duplicadas. Faltaria um roteiro de execução de busca com operadores, filtros e lista de ",
+   "falta": ""
+  }
+ ],
+ "erro": null,
+ "resposta": "DEFEITO | A9 | A lista pré-definida de episódios candidatos (Brasil 1980-83, etc.) cria um viés de busca que pode impedir a descoberta de estudos relevantes fora desse conjunto restrito, contradizendo a exigência de \"busca real\" e coleta aberta. Faltaria um parâmetro explícito para que a IA inicie a busca sem filtro prévio ou com critérios de inclusão abertos antes de cruzar com a lista.  \nDEFEITO | A1 | A definição de \"grande recessão\" usa limiares percentuais (3%-5% do PIB) e durações (6-8 trimestres) como \"escolhas a testar\", mas não especifica como esses limiares serão padronizados ou comparados across studies, tornando a extração e a síntese de resultados não verificáveis automaticamente. Deveria incluir um modelo de padronização de limiares ou um roteiro de como harmonizar definições heterogêneas nos dados extraídos.  \nDEFEITO | A8 | A seção sobre \"econometria e validacao\" menciona métricas operacionais (hiato crédito/PIB, pico-vale, termos de troca) mas não define quais testes estatísticos, correções de sazonalidade ou validações out-of-sample são esperadas, deixando a critério da IA decidir o que conta como \"validade\", o que compromete a coerência da revisão sistemática. Faltaria um requisito mínimo de relatório de metodologia ou estatística por estudo coletado.  \nDEFEITO | A5 | A descrição de \"crise cambial\" usa desvio-padrão e variações de câmbio, mas não estabelece relação explícita com o contexto brasileiro (taxa de câmbio real, reservas internacionais, regime cambial atual), o que dificulta a filtragem e a comparação de estudos que usam bases ou períodos distintos do Brasil. Deveria anexar variáveis de referência específicas (ex.: taxa de câmbio real BCB, reservas internacionais meses de importação) para ancorar a coleta.  \nDEFEITO | A10 | O prompt exige \"busca real na web e em bases acadêmicas\" mas não especifica fontes, buscadores, operadores de busca (ex.: booleanos, filtros de data, idiomas) nem critérios de integridade das fontes (revisão por pares, working papers, relatórios oficiais), o que gera risco de coleta de fontes não confiáveis ou duplicadas. Faltaria um roteiro de execução de busca com operadores, filtros e lista de bases/fonts prioritárias.",
+ "quando": "28/12 05:08"
+}

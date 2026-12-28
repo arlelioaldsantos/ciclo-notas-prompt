@@ -1,0 +1,37 @@
+{
+ "label": "openrouter:nvidia/nemotron-3.5-super-vl:free",
+ "tipo": "longo",
+ "trecho": 1,
+ "n_trechos": 5,
+ "ok": true,
+ "defeitos": [
+  {
+   "area": "A9",
+   "problema": "O trecho não especifica bases de dados, termos de busca, idiomas, período de publicação nem quantidade mínima de estudos, tornando impossível reproduzir a coleta ou garantir cobertura de 200+ fontes",
+   "falta": "Deverá listar bases (ex.: EconLit, Scopus, Web of Science, SciELO, RePEc), strings de busca por tema, idiomas aceitos, janela de publicação e número mínimo de estudos por categoria"
+  },
+  {
+   "area": "A1",
+   "problema": "Não define se a janela de 24 a 48 meses se refere à medição dos indicadores antes do pico, do início da recessão ou do vale, nem como tratar estudos com horizontes diferentes",
+   "falta": "Deverá especificar o ponto de referência da datação do evento e a janela exata de antecipação dos indicadores, com regras para estudos que usem outros prazos"
+  },
+  {
+   "area": "A10",
+   "problema": "Exige busca real, mas não estabelece procedimentos de verificação de existência dos estudos, registro de URLs, datas de acesso, full-text ou critérios de qualidade das fontes",
+   "falta": "Deverá incluir campos de metadados de fonte (URL, DOI quando houver, data de acesso, tipo de publicação, revisão por pares) e regra para estudos não localizáveis"
+  },
+  {
+   "area": "A8",
+   "problema": "Não exige que os estudos informem o horizonte de previsão (lead time) dos indicadores nem métricas de validação fora da amostra, prejudicando a construção do modelo de alerta com 24-48 meses",
+   "falta": "Deverá obrigar a extração do lead time testado, estatísticas de acerto (sensibilidade, especificidade, falsos alarmes) e validação fora da amostra quando disponíveis"
+  },
+  {
+   "area": "A2",
+   "problema": "Lista ciclos (crédito, negócios, commodities, político-orçamentário) mas não especifica variáveis operacionais a coletar para cada ciclo nem como medir o desacoplamento entre eles",
+   "falta": "Deverá definir variáveis candidatas por ciclo (ex.: crédito/PIB, hiato do produto, termos de troca, gasto"
+  }
+ ],
+ "erro": null,
+ "resposta": "O usuário quer que eu revise um trecho de prompt de pesquisa destinado a IAs com busca real, que coletam estudos sobre indicadores antecedentes de grande recessão ou colapso com 24 a 48 meses de antecedência em economia parecida com a brasileira.\n\nDevo apontar defeitos concretos deste trecho e o que falta nele para orientar bem a coleta (clareza, verificabilidade, cobertura, coerência com o objetivo).\n\nRestrições:\n- Até 5 defeitos\n- Uma linha por defeito\n- Exatamente neste formato: DEFEITO | area | problema concreto | o que falta ou deveria ser acrescentado\n- Áreas: A1 a A10 (listadas)\n- Não de nota\n- Não invente estudos, autores, DOIs ou números\n- Responda apenas com as linhas no formato\n\nVou analisar o trecho fornecido e identificar até 5 defeitos concretos.\n\nAnálise do trecho:\n\n1. O trecho menciona um artigo de opinião do Poder360 datado de 23/12/2026 (futuro, se considerarmos a data atual, mas isso é um detalhe do prompt). O problema é que ele usa uma hipótese de um artigo de opinião como ponto de partida, mas não especifica como buscar estudos que testem essas hipóteses. Porém, o maior defeito pode ser a falta de especificação de fontes, bases de dados, termos de busca, idiomas, período de publicação, etc. (A9 - estratégia de busca e cobertura 200+).\n\n2. O trecho define eventos e horizontes, mas não especifica claramente a janela de 24 a 48 meses de antecedência em relação à datação do evento. Ele fala em \"sinalizar com 24 a 48 meses de antecedência\", mas não diz se os indicadores devem ser medidos exatamente 24-48 meses antes do início do evento, nem como lidar com estudos que usam janelas diferentes (12, 36, 60 meses). Isso afeta A1 (definição do evento e horizontes 24-48 meses).\n\n3. Cobertura: o trecho lista países e episódios, mas não especifica quantos estudos coletar, critérios de inclusão/exclusão por tipo de estudo (artigos acadêmicos, working papers, relatórios de instituições), idiomas, bases de dados (EconLit, Scopus, Web of Science, SciELO, etc.), ou estratégia de busca (strings de busca). Isso é A9 (estratégia de busca e cobertura 200+). O título menciona \"200+\" na área A9, mas o trecho não diz quantos estudos coletar nem como garantir essa cobertura.\n\n4. Verificação e integridade das fontes: o trecho diz \"busca real na web e em bases acadêmicas\" e \"se não houver busca real disponível, diga isso\", mas não especifica como verificar se os estudos são reais, como acessar full-text, como lidar com paywalls, como registrar URLs, datas de acesso, ou critérios de qualidade (revisão por pares, instituição, etc.). Isso é A10 (integridade das fontes e clareza de execução).\n\n5. Coerência com o objetivo: o objetivo é construir um modelo de indicadores antecedentes com 24-48 meses de antecedência, mas o trecho não exige que os estudos coletados especifiquem o horizonte de previsão (lead time) dos indicadores. Muitos estudos de alerta antecipado usam janelas de 12 meses ou simultâneas. Não há exigência de extrair o horizonte de antecipação testado. Isso afeta A1 e A8 (econometria e validação).\n\n6. Outro defeito: o trecho mistura definições de eventos com limiares arbitrários (3% a 4%, 7% a 10%, 2 ou 3 desvios-padrão) sem justificativa e sem dizer que são escolhas a testar, embora diga \"todas as escolhas são a testar\". Porém, não especifica como extrair esses limiares dos estudos coletados se os estudos usarem definições diferentes.\n\n7. A área A2 (macro e ciclos) menciona integração de ciclos, mas não especifica quais variáveis macro colecionar (PIB, investimento, consumo, etc.) nem com que frequência.\n\nVou selecionar até 5 defeitos concretos, um por linha, no formato exato.\n\nCandidatos:\n\nDEFEITO 1 | A9 | O trecho não especifica bases de dados, termos de busca, idiomas, período de publicação nem quantidade mínima de estudos, tornando impossível reproduzir a coleta ou garantir cobertura de 200+ fontes | Deverá listar bases (ex.: EconLit, Scopus, Web of Science, SciELO, RePEc), strings de busca por tema, idiomas aceitos, jane",
+ "quando": "28/12 05:10"
+}

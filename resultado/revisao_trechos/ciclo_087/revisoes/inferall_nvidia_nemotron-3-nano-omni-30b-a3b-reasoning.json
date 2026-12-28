@@ -1,0 +1,37 @@
+{
+ "label": "inferall:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning",
+ "tipo": "longo",
+ "trecho": 4,
+ "n_trechos": 5,
+ "ok": true,
+ "defeitos": [
+  {
+   "area": "A1",
+   "problema": "não define o evento alvo (recessão grande/colapso) nem como operacionalizar a antecedência de 24 a 48 meses; a string exemplo usa \"horizonte\" genérico sem vincular sinal à data do evento",
+   "falta": "acrescente definição explícita do evento (ex.: contração do PIB, crise bancária, parada súbita) e regra de lead time (mês do sinal até mês do evento, janela 24-48m)"
+  },
+  {
+   "area": "A9",
+   "problema": "não há matriz de busca cruzando blocos B0-B11, eventos, horizontes e países; as cotas de 200+ não são garantidas pela estratégia de strings",
+   "falta": "inclua um plano de busca sistemático por bloco/evento/país com critério de parada ou saturação e rastreio de lacunas por bloco"
+  },
+  {
+   "area": "A10",
+   "problema": "o protocolo exige registro de strings e bases, mas não define quem executa, dupla triagem, resolução de divergências nem procedimento para fontes inacessíveis/paywall",
+   "falta": "acrescente regras de execução (revisores independentes, resolução de conflitos, tratamento de documentos sem acesso aberto)"
+  },
+  {
+   "area": "A8",
+   "problema": "a inclusão aceita qualquer método explícito e ano, sem exigir teste de antecedência 24-48m com validação fora da amostra, gerando estudos irrelevantes ao objetivo",
+   "falta": "adicione filtro de inclusão para estudos que testem horizonte de 24-48 meses com validação fora da amostra ou dados em tempo real"
+  },
+  {
+   "area": "A2",
+   "problema": "não especifica critérios de comparabilidade de economias \"semelhantes à brasileira\" nem define episódios de referência além de 2014-2016",
+   "falta": "defina critérios de seleção de países emergentes comparáveis (regime cambial, âncora monetária, regra fiscal) e liste episódios de crise e não-crise para amostragem"
+  }
+ ],
+ "erro": null,
+ "resposta": "DEFEITO | A1 | não define o evento alvo (recessão grande/colapso) nem como operacionalizar a antecedência de 24 a 48 meses; a string exemplo usa \"horizonte\" genérico sem vincular sinal à data do evento | acrescente definição explícita do evento (ex.: contração do PIB, crise bancária, parada súbita) e regra de lead time (mês do sinal até mês do evento, janela 24-48m)\nDEFEITO | A9 | não há matriz de busca cruzando blocos B0-B11, eventos, horizontes e países; as cotas de 200+ não são garantidas pela estratégia de strings | inclua um plano de busca sistemático por bloco/evento/país com critério de parada ou saturação e rastreio de lacunas por bloco\nDEFEITO | A10 | o protocolo exige registro de strings e bases, mas não define quem executa, dupla triagem, resolução de divergências nem procedimento para fontes inacessíveis/paywall | acrescente regras de execução (revisores independentes, resolução de conflitos, tratamento de documentos sem acesso aberto)\nDEFEITO | A8 | a inclusão aceita qualquer método explícito e ano, sem exigir teste de antecedência 24-48m com validação fora da amostra, gerando estudos irrelevantes ao objetivo | adicione filtro de inclusão para estudos que testem horizonte de 24-48 meses com validação fora da amostra ou dados em tempo real\nDEFEITO | A2 | não especifica critérios de comparabilidade de economias \"semelhantes à brasileira\" nem define episódios de referência além de 2014-2016 | defina critérios de seleção de países emergentes comparáveis (regime cambial, âncora monetária, regra fiscal) e liste episódios de crise e não-crise para amostragem",
+ "quando": "28/12 05:08"
+}

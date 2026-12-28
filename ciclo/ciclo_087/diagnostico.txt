@@ -1,0 +1,138 @@
+(diagnostico por mistral:ministral-14b-latest)
+### **DIAGNÓSTICO OBJETIVO DAS 3 ÁREAS MAIS FRACAS**
+
+#### **1. A2 Macro e Ciclos (Média 8.62)**
+**Defeitos procedentes e correções cirúrgicas:**
+
+- **"Exigência excessivamente rígida de métricas operacionais para cada ciclo"**
+  **Seção:** *1. Integração de Ciclos Econômicos e Financeiros*
+  **Correção:** Adicionar parágrafo de flexibilização:
+  > *"Em estudos conceituais ou qualitativos que não operacionalizam métricas quantitativas (ex.: análise de narrativas históricas, estudos de caso com dados limitados), registre a abordagem teórica e anote a lacuna operacional. Para esses casos, aceite proxies qualitativas (ex.: relatos de agentes sobre restrições de crédito) ou indicadores indiretos (ex.: queda na confiança do empresário como proxy de desacoplamento ciclo de crédito/negócios), desde que justificados. Classifique como grau de evidência B ou C, com nota explícita da limitação."*
+
+- **"Falta de protocolo quantitativo para sobreposição de ciclos"**
+  **Seção:** *1. Integração de Ciclos*
+  **Correção:** Acrescentar tabela-modelo e exigência mínima:
+  > *"Para estudos que operacionalizam ciclos, exija ao menos **uma** das seguintes métricas de sobreposição (registrar qual foi usada):
+  > - **Índice de sincronização**: Correlação cruzada entre séries de ciclos (ex.: hiato crédito/PIB vs. pico-vale do PIB).
+  > - **Defasagem temporal**: Diferença média entre picos/vales de ciclos distintos (ex.: ciclo de crédito atinge pico 2 anos antes do ciclo de negócios).
+  > - **Sobreposição de fases**: Proporção de trimestres em que dois ciclos estão simultaneamente em expansão/contração (ex.: 60% dos trimestres com crédito em boom e PIB em aceleração).
+  > Se o estudo não quantificar, registre 'não operacionalizado' e especifique a lacuna (ex.: 'ausência de dados trimestrais para ciclo de commodities')."*
+
+- **"Falta de exigência explícita de fase do ciclo como variável preditiva"**
+  **Seção:** *3. Blocos de Indicadores (B4 Crédito e B10 Política)*
+  **Correção:** Modificar a descrição dos blocos para incluir:
+  > *"Para indicadores de ciclos (ex.: hiato crédito/PIB, termos de troca), exija que o estudo:
+  > 1. **Teste a fase do ciclo como variável dummy** (ex.: dummy = 1 se hiato crédito > média histórica + 1 DP, 0 caso contrário), ou
+  > 2. **Interaja a variável com o horizonte** (ex.: impacto do hiato crédito/PIB em recessão é significativo apenas se o ciclo de negócios estiver em vale).
+  > Se o estudo usar a fase apenas como contexto descritivo, reduza o grau de evidência para C e anote: 'Fase do ciclo não testada como preditora'."*
+
+- **"Desacoplamento não quantificado"**
+  **Seção:** *1. Integração de Ciclos*
+  **Correção:** Adicionar exemplo prático e métrica mínima:
+  > *"Para analisar desacoplamento entre ciclos de crédito (8–15 anos) e negócios (3–5 anos), exija ao menos:
+  > - **Teste de fase**: Verifique se recessões ocorrem quando o ciclo de crédito está em desalavancagem (ex.: hiato crédito/PIB < -2% do PIB) **e** o ciclo de negócios está em vale (ex.: PIB real < tendência HP).
+  > - **Métrica de divergência**: Calcule o desvio-padrão da diferença entre as fases dos ciclos (ex.: |fase_crédito - fase_negócios| > 1,5 anos).
+  > Se não quantificado, registre: 'Desacoplamento analisado qualitativamente'."*
+
+---
+
+#### **2. A9 Estratégia de Busca e Cobertura 200+ (Média 8.63)**
+**Defeitos procedentes e correções cirúrgicas:**
+
+- **"Meta de 200 estudos irrealista para horizonte 24–48 meses"**
+  **Seção:** *7. Meta, Cotas, Inclusão, Exclusão e Deduplicação*
+  **Correção:** Reescrever a meta como orientativa e flexível:
+  > *"A meta de **200 estudos únicos** é **orientativa e não prescritiva**. Priorize **qualidade sobre quantidade**:
+  > - **Mínimo absoluto**: 100 estudos com grau de evidência A ou B para 24–48 meses.
+  > - **Cotas por bloco**: Reduza as cotas mínimas para blocos com pouca evidência (ex.: B7 de 10 para 5, B8 de 10 para 3) e registre lacunas explicitamente.
+  > - **Critério de corte**: Exclua estudos que:
+  >   - Não testam horizonte 24–48 meses (marque `serve_24_48m = "não"`).
+  >   - São apenas descritivos (grau D) sem análise empírica.
+  >   - Usam dados de mercados desenvolvidos sem validação em emergentes.
+  > Se a busca render <100 estudos de qualidade, **pare a coleta** e documente a lacuna com strings usadas e bases consultadas."*
+
+- **"Ausência de registro de hits, bases e filtros"**
+  **Seção:** *6. Estratégia de Busca e 8. Tabela de Extração*
+  **Correção:** Adicionar campos obrigatórios na tabela e exemplo de registro:
+  > *"No campo **observacoes**, registre obrigatoriamente:
+  > - **String exata** usada (ex.: `("early warning" AND "24 months") AND Brazil`).
+  > - **Bases consultadas** (ex.: Google Scholar, RePEc, BIS Papers) e **data da busca**.
+  > - **Contagem de hits** (ex.: '120 hits em Scholar, 42 triados').
+  > - **Filtros aplicados** (ex.: 'publicado entre 2000–2023, idioma inglês/português, tipo: artigo/documento de trabalho').
+  > **Exemplo**:
+  > > *String: `("credit cycle" AND "business cycle" AND "overlap") AND ("Brazil" OR "emerging markets")`
+  > > Bases: Scholar (150 hits), RePEc (30 hits), BIS (5 hits). Filtros: 2000–2023, inglês, tipo: working paper/artigo. Triados: 42."*
+
+- **"Falta de critério de corte de qualidade"**
+  **Seção:** *7. Inclusão, Exclusão e Deduplicação*
+  **Correção:** Detalhar critérios de exclusão automática:
+  > *"Exclua automaticamente estudos que:
+  > 1. **Não mencionem horizonte temporal** (marque `horizonte_testado = "HX"`).
+  > 2. **Testem apenas 0–12 meses** (marque `serve_24_48m = "não"`).
+  > 3. **Sejam apenas descritivos** (sem modelo, regressão ou métrica de performance; grau D).
+  > 4. **Usem dados de países desenvolvidos** sem validação em emergentes (grau C).
+  > **Exceção**: Estudos metodológicos (B0) que propõem sistemas de alerta **gerais** (não específicos para emergentes) podem entrar com grau B, desde que citados como referência teórica."*
+
+- **"Meta ambiciosa para B10 (18 estudos) sem justificativa"**
+  **Seção:** *7. Cotas Mínimas*
+  **Correção:** Reduzir cota e explicar:
+  > *"B10 (Política e Instituições): **Cota mínima reduzida para 8 estudos**.
+  > Justificativa: A operacionalização de variáveis políticas/institucionais em séries temporais longas é rara para emergentes. Aceite estudos que:
+  > - Mensurem **ao menos 2 indicadores** de B10 (ex.: EPU + turnover do BC).
+  > - Avaliem **interação quantitativa** (ex.: polarização × independência do BC) ou contraste com casos sem crise.
+  > Se não encontrado, documente a lacuna com strings usadas (ex.: `("political uncertainty" AND "central bank independence") AND ("Brazil" OR "Latin America")`)."*
+
+---
+
+#### **3. A5 Externo, Câmbio e Commodities (Média 8.73)**
+**Defeitos procedentes e correções cirúrgicas:**
+
+- **"Ligação genérica entre dívida externa/reservas e colapso cambial"**
+  **Seção:** *3. Bloco B1 (Externo)*
+  **Correção:** Exigir mecanismos de transmissão operacionalizados:
+  > *"Para cada indicador externo, registre **mecanismo de transmissão explícito** com defasagem de 24–48 meses. Exemplos obrigatórios:
+  > - **Dívida externa de curto prazo / reservas**:
+  >   - **Canal**: Aumento da dívida de curto prazo → maior vulnerabilidade a *sudden stops* → desvalorização cambial → crise de balanço de pagamentos.
+  >   - **Defasagem**: Teste se o indicador em *t* prediz queda de reservas em *t+24* ou *t+48*.
+  >   - **Métrica operacional**: Razão > 150% (limiar histórico para emergentes) ou aceleração da razão em 12 meses.
+  > - **EMBI/CDS soberano**:
+  >   - **Canal**: Elevação do prêmio de risco → custo de rolagem da dívida → ajuste fiscal preventivo → recessão.
+  >   - **Defasagem**: Impacto significativo do EMBI em *t* sobre PIB em *t+36* (testar com VAR ou regressão com defasagens).
+  > Se o estudo não operacionalizar o mecanismo, reduza o grau de evidência para B e anote: 'Mecanismo de transmissão não testado'."*
+
+- **"Falta de diferenciação entre choques de oferta/demanda em commodities"**
+  **Seção:** *3. Bloco B8 (Commodities)*
+  **Correção:** Acrescentar exigência de decomposição:
+  > *"Para choques de commodities, exija:
+  > 1. **Decomposição em oferta/demanda**:
+  >    - **Oferta**: Usar proxy como produção de petróleo (OPEP) ou índice de capacidade ociosa da indústria.
+  >    - **Demanda**: Índice de atividade industrial global (ex.: PMI) ou termos de troca ajustados por preços de commodities não-energéticas.
+  > 2. **Canal de transmissão específico**:
+  >    - **Choque de oferta**: Preço alto → superávit comercial → apreciação cambial → perda de competitividade → recessão em *t+36*.
+  >    - **Choque de demanda**: Preço baixo → queda de receita fiscal → ajuste fiscal → recessão em *t+24*.
+  > Se não diferenciado, registre: 'Choque de commodities analisado agregadamente'."*
+
+- **"Falta de indicadores de 'flight to safety' além do VIX"**
+  **Seção:** *3. Bloco B1 (Externo)*
+  **Correção:** Ampliar lista de indicadores e exigir teste conjunto:
+  > *"Inclua obrigatoriamente **dois** dos seguintes indicadores de aversão a risco, testando seu impacto conjunto:
+  > - **Prêmio de risco emergentes**: EMBI spread médio (JPMorgan GBI-EM).
+  > - **Fluxos de capital**: Saída líquida de portfólio (BIS ou FMI IFS).
+  > - **Liquidez global**: Índice de condições financeiras globais (BIS).
+  > - **Moedas refugio**: Desvio-padrão da taxa de câmbio real efetiva (REER) ou entrada em moedas refugio (ex.: franco suíço).
+  > **Exigência**: O estudo deve testar se a combinação de **VIX + ao menos um indicador adicional** prediz crise em 24–48 meses. Se não testado, reduza grau para B."*
+
+- **"Superficialidade em dívida em moeda local"**
+  **Seção:** *3. Bloco B1 (Externo) e B2 (Fiscal)*
+  **Correção:** Integrar indicadores de estresse doméstico:
+  > *"Para economias com dívida majoritariamente em moeda local (ex.: Brasil), exija:
+  > 1. **Indicadores de estresse doméstico**:
+  >    - **Rolagem da dívida**: Taxa de leilões desertos ou encurtamento de prazo médio.
+  >    - **Prêmio de risco doméstico**: Spread entre títulos prefixados e DI.
+  >    - **Mark-to-market**: Simulação de perda fiscal se taxa de juros subir 200pb.
+  > 2. **Interação com externo**:
+  >    - Teste se o prêmio de risco externo (EMBI) **amplifica** o estresse doméstico (ex.: impacto do EMBI em *t* sobre leilões desertos em *t+36*).
+  > Se não operacionalizado, registre: 'Estresse doméstico não integrado ao canal externo'."*
+
+---
+**Nota final**: As correções são **cirúrgicas**, focadas em preencher lacunas sem reescrever o prompt. Priorizam **operacionalização**, **mecanismos de transmissão** e **flexibilidade metodológica** para evitar exclusão de estudos relevantes.

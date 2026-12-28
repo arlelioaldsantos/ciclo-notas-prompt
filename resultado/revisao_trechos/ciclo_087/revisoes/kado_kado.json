@@ -1,0 +1,37 @@
+{
+ "label": "kado:kado",
+ "tipo": "longo",
+ "trecho": 4,
+ "n_trechos": 5,
+ "ok": true,
+ "defeitos": [
+  {
+   "area": "A9",
+   "problema": "A meta de 200+ e as cotas por bloco (B0–B11) não têm correspondência com os blocos nomeados no texto (B1–B11 aparecem só nas cotas, sem definição temática explícita no trecho)",
+   "falta": "Falta um glossário que defina o escopo temático de cada bloco B0–B11 e mapeie cada termo da lista trilingue ao bloco correspondente, para que a cobertura seja auditável"
+  },
+  {
+   "area": "A9",
+   "problema": "As strings de exemplo usam \"24 months\" OR \"48 months\" como proxy de horizonte, mas a maioria dos estudos reporta horizontes em trimestres, anos ou h=1..8, e a string não cobre \"2 years\", \"4 years\", \"h=24\", \"quarters ahead\" etc.",
+   "falta": "Falta especificar variações de horizonte (meses, trimestres, anos, notação h=) e operadores de proximidade, além de instrução para busca por campo (título/resumo/palavras-chave) em cada base"
+  },
+  {
+   "area": "A10",
+   "problema": "O protocolo exige registrar \"número de resultados obtidos e quantos foram triados\" e \"base consultada\", mas não define critério de parada, nem limite de hits por string, nem o que fazer quando uma string retorna milhares de resultados (risco de triagem arbitrária e não reprodutível)",
+   "falta": "Falta definir teto de hits por string, ordem de triagem (título→resumo→texto), critério de saturação e registro de data de acesso, para reprodutibilidade"
+  },
+  {
+   "area": "A1",
+   "problema": "O trecho lista termos de \"crise cambial, bancária, da dívida, fiscal\" e \"recessão\" sem definir operacionalmente o evento-alvo (ex.: critério de datação, qual recessão/conjunto de crises conta) nem como o horizonte 24–48 meses será medido a partir da data do evento",
+   "falta": "Falta uma definição operacional única do evento (critério de datação, fontes de datação, tratamento de crises sobrepostas) e a regra de contagem do horizonte (do pico, do início, da data de anúncio)"
+  },
+  {
+   "area": "A8",
+   "problema": "A tabela de extração pede \"validação_fora_amostra\", \"dados_tempo_real\", \"n_eventos_crise\" e \"métricas_reportadas\", mas o protocolo de busca não instrui a buscar especificamente estudos com avaliação out-of-sample, vintage/real-time e número suficiente de eventos, nem define mínimo de eventos para o grau A",
+   "falta": "Falta incluir nas strings termos de validação (out-of-sample, real-time, vintage, ROC/AUC, AUROC, Brier) e definir critério mínimo de eventos de crise para elegibilidade ao grau A"
+  }
+ ],
+ "erro": null,
+ "resposta": "DEFEITO | A9 estratégia de busca e cobertura 200+ | A meta de 200+ e as cotas por bloco (B0–B11) não têm correspondência com os blocos nomeados no texto (B1–B11 aparecem só nas cotas, sem definição temática explícita no trecho) | Falta um glossário que defina o escopo temático de cada bloco B0–B11 e mapeie cada termo da lista trilingue ao bloco correspondente, para que a cobertura seja auditável\nDEFEITO | A9 estratégia de busca e cobertura 200+ | As strings de exemplo usam \"24 months\" OR \"48 months\" como proxy de horizonte, mas a maioria dos estudos reporta horizontes em trimestres, anos ou h=1..8, e a string não cobre \"2 years\", \"4 years\", \"h=24\", \"quarters ahead\" etc. | Falta especificar variações de horizonte (meses, trimestres, anos, notação h=) e operadores de proximidade, além de instrução para busca por campo (título/resumo/palavras-chave) em cada base\nDEFEITO | A10 integridade das fontes e clareza de execução | O protocolo exige registrar \"número de resultados obtidos e quantos foram triados\" e \"base consultada\", mas não define critério de parada, nem limite de hits por string, nem o que fazer quando uma string retorna milhares de resultados (risco de triagem arbitrária e não reprodutível) | Falta definir teto de hits por string, ordem de triagem (título→resumo→texto), critério de saturação e registro de data de acesso, para reprodutibilidade\nDEFEITO | A1 definição do evento e horizontes 24-48 meses | O trecho lista termos de \"crise cambial, bancária, da dívida, fiscal\" e \"recessão\" sem definir operacionalmente o evento-alvo (ex.: critério de datação, qual recessão/conjunto de crises conta) nem como o horizonte 24–48 meses será medido a partir da data do evento | Falta uma definição operacional única do evento (critério de datação, fontes de datação, tratamento de crises sobrepostas) e a regra de contagem do horizonte (do pico, do início, da data de anúncio)\nDEFEITO | A8 econometria e validação | A tabela de extração pede \"validação_fora_amostra\", \"dados_tempo_real\", \"n_eventos_crise\" e \"métricas_reportadas\", mas o protocolo de busca não instrui a buscar especificamente estudos com avaliação out-of-sample, vintage/real-time e número suficiente de eventos, nem define mínimo de eventos para o grau A | Falta incluir nas strings termos de validação (out-of-sample, real-time, vintage, ROC/AUC, AUROC, Brier) e definir critério mínimo de eventos de crise para elegibilidade ao grau A",
+ "quando": "28/12 05:07"
+}

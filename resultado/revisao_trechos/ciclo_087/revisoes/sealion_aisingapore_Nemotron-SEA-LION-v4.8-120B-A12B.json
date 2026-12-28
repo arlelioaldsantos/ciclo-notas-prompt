@@ -1,0 +1,37 @@
+{
+ "label": "sealion:aisingapore/Nemotron-SEA-LION-v4.8-120B-A12B",
+ "tipo": "longo",
+ "trecho": 4,
+ "n_trechos": 5,
+ "ok": true,
+ "defeitos": [
+  {
+   "area": "A1",
+   "problema": "O trecho não define operacionalmente o \"evento\" (recessão/colapso) nem o horizonte 24-48 meses como critério de inclusão/exclusão, apenas lista termos genéricos",
+   "falta": "Incluir definição explícita de recessão (ex: 2 trimestres consecutivos de queda do PIB, datação do IBRE/FGV, NBER-like) e exigir que o estudo teste/relate horizonte específico de 24-48 meses, não apenas \"leading indicators\" genéricos"
+  },
+  {
+   "area": "A2",
+   "problema": "A lista de termos em português/inglês/espanhol mistura conceitos de ciclos, crises e indicadores sem mapeamento para blocos temáticos (B0-B11) nem priorização por relevância ao horizonte 24-48m",
+   "falta": "Mapear cada termo para bloco específico (ex: \"credit-to-GDP gap\" → B4, \"yield curve\" → B3) e filtrar termos que não tenham evidência de horizonte 24-48m em emergentes"
+  },
+  {
+   "area": "A3",
+   "problema": "A estratégia de busca não especifica como combinar \"horizonte 24-48 meses\" nas strings booleanas (exemplo genérico \"horizonte\" não garante captura)",
+   "falta": "Exigir strings que incluam variações de \"24 months\", \"48 months\", \"two years\", \"four years\", \"medium-term\", \"long lead\" + operadores NEAR/ADJ para garantir captura de horizonte temporal"
+  },
+  {
+   "area": "A8",
+   "problema": "A tabela de extração inclui campos como \"serve_24_48m\" e \"justificativa_horizonte\" mas não define critérios de validação para classificar um estudo como \"A\" (grau de evidência)",
+   "falta": "Definir critérios operacionais para \"A\": teste explícito de horizonte 24-48m, out-of-sample, emergentes comparáveis, métricas de acurácia (AUC, recall, precision) reportadas"
+  },
+  {
+   "area": "A9",
+   "problema": "A cota mínima de 200 estudos únicos é irreais para o horizonte 24-48m em emergentes comparáveis ao Brasil; não há plano de contingência para lacunas de evidência",
+   "falta": "Redefinir meta realista (ex: 80-120 estudos de alta qualidade) e exigir registro explícito de lacunas por bloco com justificativa de busca exaustiva (strings, bases, filtros) antes de aceitar baixa cobertura"
+  }
+ ],
+ "erro": null,
+ "resposta": "DEFEITO | A1 | O trecho não define operacionalmente o \"evento\" (recessão/colapso) nem o horizonte 24-48 meses como critério de inclusão/exclusão, apenas lista termos genéricos | Incluir definição explícita de recessão (ex: 2 trimestres consecutivos de queda do PIB, datação do IBRE/FGV, NBER-like) e exigir que o estudo teste/relate horizonte específico de 24-48 meses, não apenas \"leading indicators\" genéricos\nDEFEITO | A2 | A lista de termos em português/inglês/espanhol mistura conceitos de ciclos, crises e indicadores sem mapeamento para blocos temáticos (B0-B11) nem priorização por relevância ao horizonte 24-48m | Mapear cada termo para bloco específico (ex: \"credit-to-GDP gap\" → B4, \"yield curve\" → B3) e filtrar termos que não tenham evidência de horizonte 24-48m em emergentes\nDEFEITO | A3 | A estratégia de busca não especifica como combinar \"horizonte 24-48 meses\" nas strings booleanas (exemplo genérico \"horizonte\" não garante captura) | Exigir strings que incluam variações de \"24 months\", \"48 months\", \"two years\", \"four years\", \"medium-term\", \"long lead\" + operadores NEAR/ADJ para garantir captura de horizonte temporal\nDEFEITO | A8 | A tabela de extração inclui campos como \"serve_24_48m\" e \"justificativa_horizonte\" mas não define critérios de validação para classificar um estudo como \"A\" (grau de evidência) | Definir critérios operacionais para \"A\": teste explícito de horizonte 24-48m, out-of-sample, emergentes comparáveis, métricas de acurácia (AUC, recall, precision) reportadas\nDEFEITO | A9 | A cota mínima de 200 estudos únicos é irreais para o horizonte 24-48m em emergentes comparáveis ao Brasil; não há plano de contingência para lacunas de evidência | Redefinir meta realista (ex: 80-120 estudos de alta qualidade) e exigir registro explícito de lacunas por bloco com justificativa de busca exaustiva (strings, bases, filtros) antes de aceitar baixa cobertura",
+ "quando": "28/12 05:11"
+}

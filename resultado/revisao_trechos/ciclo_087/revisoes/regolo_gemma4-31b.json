@@ -1,0 +1,37 @@
+{
+ "label": "regolo:gemma4-31b",
+ "tipo": "longo",
+ "trecho": 5,
+ "n_trechos": 5,
+ "ok": true,
+ "defeitos": [
+  {
+   "area": "A1",
+   "problema": "Ausência de filtro temporal rigoroso nos lotes",
+   "falta": "Falta instruir a IA a descartar estudos com horizontes < 24 meses dentro de cada lote de execução."
+  },
+  {
+   "area": "A9",
+   "problema": "Risco de alucinação por volume (200+)",
+   "falta": "Falta definir um limite de iterações ou \"stop-loss\" para evitar que a IA invente fontes para bater a meta numérica."
+  },
+  {
+   "area": "A10",
+   "problema": "Ambiguidade no \"grau de evidência\"",
+   "falta": "Falta a definição técnica/critérios do que constitui cada nível de \"grau de evidência\" para a classificação final."
+  },
+  {
+   "area": "A10",
+   "problema": "Fragilidade na gestão de memória entre lotes",
+   "falta": "Falta um comando explícito de \"checkpoint\" para validar a deduplicação de DOIs antes de iniciar cada novo lote."
+  },
+  {
+   "area": "A2",
+   "problema": "Falta de critério de \"economia parecida\" na execução",
+   "falta": "Falta orientar a IA a filtrar, nos lotes 1 a 6, apenas países com características estruturais similares ao Brasil."
+  }
+ ],
+ "erro": null,
+ "resposta": "DEFEITO | A1 | Ausência de filtro temporal rigoroso nos lotes | Falta instruir a IA a descartar estudos com horizontes < 24 meses dentro de cada lote de execução.\nDEFEITO | A9 | Risco de alucinação por volume (200+) | Falta definir um limite de iterações ou \"stop-loss\" para evitar que a IA invente fontes para bater a meta numérica.\nDEFEITO | A10 | Ambiguidade no \"grau de evidência\" | Falta a definição técnica/critérios do que constitui cada nível de \"grau de evidência\" para a classificação final.\nDEFEITO | A10 | Fragilidade na gestão de memória entre lotes | Falta um comando explícito de \"checkpoint\" para validar a deduplicação de DOIs antes de iniciar cada novo lote.\nDEFEITO | A2 | Falta de critério de \"economia parecida\" na execução | Falta orientar a IA a filtrar, nos lotes 1 a 6, apenas países com características estruturais similares ao Brasil.",
+ "quando": "28/12 05:09"
+}

@@ -1,0 +1,37 @@
+{
+ "label": "apisfreellm:free-ai",
+ "tipo": "longo",
+ "trecho": 4,
+ "n_trechos": 5,
+ "ok": true,
+ "defeitos": [
+  {
+   "area": "A9",
+   "problema": "A estratégia de busca não especifica os operadores booleanos exatos ou a lógica de combinação entre os blocos (ex: AND/OR entre blocos), apenas dá um exemplo genérico, o que gera inconsistência na execução prática.",
+   "falta": "Definir a lógica de combinação entre blocos (ex: \"B1 AND B2\" ou \"B1 OR B2\") e os operadores padrão para a busca combinada."
+  },
+  {
+   "area": "A10",
+   "problema": "O protocolo de busca não especifica como lidar com a normalização de nomes de autores e títulos para a deduplicação, nem define o critério exato de \"estudo único\" quando há múltiplas versões (working paper vs. publicado).",
+   "falta": "Especificar o algoritmo de normalização (ex: remoção de acentos, minúsculas) e a regra de prioridade para contagem de estudos únicos."
+  },
+  {
+   "area": "A9",
+   "problema": "A lista de bases de dados não inclui todas as fontes mencionadas no protocolo (ex: FGV, CEPAL) nem especifica se a busca é feita diretamente nas bases ou via agregadores, o que afeta a reprodutibilidade.",
+   "falta": "Listar explicitamente as bases de dados a serem consultadas e os métodos de acesso (API, site, exportação)."
+  },
+  {
+   "area": "A1",
+   "problema": "O trecho não define claramente o que constitui um \"horizonte de 24 a 48 meses\" em termos de variáveis dependentes (ex: queda do PIB, desemprego) e independentes, o que pode levar a interpretações variadas na extração.",
+   "falta": "Definir as variáveis dependentes e independentes que devem ser consideradas para o horizonte de 24 a 48 meses."
+  },
+  {
+   "area": "A9",
+   "problema": "A estratégia de busca não especifica como lidar com a literatura cinzenta (working papers) em termos de datação e versão, o que pode levar a duplicação ou perda de dados.",
+   "falta": "Especificar como tratar a datação e a versão de working papers para evitar duplicação e garantir a integridade dos dados."
+  }
+ ],
+ "erro": null,
+ "resposta": "DEFEITO | A9 | A estratégia de busca não especifica os operadores booleanos exatos ou a lógica de combinação entre os blocos (ex: AND/OR entre blocos), apenas dá um exemplo genérico, o que gera inconsistência na execução prática. | Definir a lógica de combinação entre blocos (ex: \"B1 AND B2\" ou \"B1 OR B2\") e os operadores padrão para a busca combinada.\nDEFEITO | A10 | O protocolo de busca não especifica como lidar com a normalização de nomes de autores e títulos para a deduplicação, nem define o critério exato de \"estudo único\" quando há múltiplas versões (working paper vs. publicado). | Especificar o algoritmo de normalização (ex: remoção de acentos, minúsculas) e a regra de prioridade para contagem de estudos únicos.\nDEFEITO | A9 | A lista de bases de dados não inclui todas as fontes mencionadas no protocolo (ex: FGV, CEPAL) nem especifica se a busca é feita diretamente nas bases ou via agregadores, o que afeta a reprodutibilidade. | Listar explicitamente as bases de dados a serem consultadas e os métodos de acesso (API, site, exportação).\nDEFEITO | A1 | O trecho não define claramente o que constitui um \"horizonte de 24 a 48 meses\" em termos de variáveis dependentes (ex: queda do PIB, desemprego) e independentes, o que pode levar a interpretações variadas na extração. | Definir as variáveis dependentes e independentes que devem ser consideradas para o horizonte de 24 a 48 meses.\nDEFEITO | A9 | A estratégia de busca não especifica como lidar com a literatura cinzenta (working papers) em termos de datação e versão, o que pode levar a duplicação ou perda de dados. | Especificar como tratar a datação e a versão de working papers para evitar duplicação e garantir a integridade dos dados.",
+ "quando": "28/12 05:07"
+}

@@ -1,0 +1,37 @@
+{
+ "label": "mistral:ministral-14b-latest",
+ "tipo": "longo",
+ "trecho": 2,
+ "n_trechos": 5,
+ "ok": true,
+ "defeitos": [
+  {
+   "area": "A1",
+   "problema": "Falta **definição explícita do evento-alvo** (ex.: recessão ≥X% de queda no PIB por Y trimestres consecutivos, ou colapso financeiro com quitações de dívida >Z% do PIB) para padronizar a comparação entre estudos.",
+   "falta": "Acrescentar critério objetivo de \"grande recessão/colapso\" (ex.: queda do PIB >2% a.a. por 2 trimestres + aumento do desemprego >5 p.p.) e fonte de referência (FMI, OCDE, ou estudo seminal como Reinhart-Rogoff)."
+  },
+  {
+   "area": "A9",
+   "problema": "**Ausência de critério de seleção de estudos** por qualidade metodológica (ex.: amostra mínima de crises, período de teste, ajuste por endogeneidade).",
+   "falta": "Especificar filtros obrigatórios: (i) estudos com ≥3 crises testadas; (ii) janela de previsão validada (ex.: 24-48m *antes* do pico da crise, não após); (iii) controle por choques exógenos (ex.: guerras, pandemias)."
+  },
+  {
+   "area": "A8",
+   "problema": "**Falta de padronização do \"horizonte testado\"** (24-48m) na transformação dos indicadores (ex.: alguns usam 36m como proxy de 48m).",
+   "falta": "Exigir que cada indicador tenha: (a) janela de lead-time *explicitamente* testada (ex.: \"z-score do VIX com lead de 36 meses\"); (b) justificativa para a escolha da defasagem (ex.: \"baseado em [Estudo X], que mostra que o ciclo de crédito demora 42m para impactar o PIB\")."
+  },
+  {
+   "area": "A10",
+   "problema": "**Risco de duplicidade ou sobreposição** entre blocos (ex.: \"dívida externa\" em B1 e B4; \"prêmio de risco\" em B1, B9 e B10).",
+   "falta": "Criar **tabela de mapeamento cruzado** obrigatória: para cada indicador, listar em quais blocos aparece e como é operacionalizado (ex.: \"EMBI em B1 (risco externo) vs. B9 (risco soberano) — diferenciar pela fonte: JPM vs. Banco Central\")."
+  },
+  {
+   "area": "A3",
+   "problema": "**Desbalanceamento entre blocos monetário (B3) e fiscal (B2)**: B3 é genérico (ex.: \"curva de juros\"), enquanto B2 detalha dívida, mas **falta operacionalização de canais de transmissão específicos** (ex.: como a inclinação da curva afeta a rolagem da dívida pública em 24-48m).",
+   "falta": "Para B3, exigir: (a) desdobramento por tipo de título (ex.: LTN vs. NTN-B); (b) interação com B2 (ex.: \"term spread >100bps + dívida prefixada >60% do PIB → risco de rolagem em 36m\")."
+  }
+ ],
+ "erro": null,
+ "resposta": "DEFEITO | **A1** | Falta **definição explícita do evento-alvo** (ex.: recessão ≥X% de queda no PIB por Y trimestres consecutivos, ou colapso financeiro com quitações de dívida >Z% do PIB) para padronizar a comparação entre estudos. | Acrescentar critério objetivo de \"grande recessão/colapso\" (ex.: queda do PIB >2% a.a. por 2 trimestres + aumento do desemprego >5 p.p.) e fonte de referência (FMI, OCDE, ou estudo seminal como Reinhart-Rogoff).\n\n---\nDEFEITO | **A9** | **Ausência de critério de seleção de estudos** por qualidade metodológica (ex.: amostra mínima de crises, período de teste, ajuste por endogeneidade). | Especificar filtros obrigatórios: (i) estudos com ≥3 crises testadas; (ii) janela de previsão validada (ex.: 24-48m *antes* do pico da crise, não após); (iii) controle por choques exógenos (ex.: guerras, pandemias).\n\n---\nDEFEITO | **A8** | **Falta de padronização do \"horizonte testado\"** (24-48m) na transformação dos indicadores (ex.: alguns usam 36m como proxy de 48m). | Exigir que cada indicador tenha: (a) janela de lead-time *explicitamente* testada (ex.: \"z-score do VIX com lead de 36 meses\"); (b) justificativa para a escolha da defasagem (ex.: \"baseado em [Estudo X], que mostra que o ciclo de crédito demora 42m para impactar o PIB\").\n\n---\nDEFEITO | **A10** | **Risco de duplicidade ou sobreposição** entre blocos (ex.: \"dívida externa\" em B1 e B4; \"prêmio de risco\" em B1, B9 e B10). | Criar **tabela de mapeamento cruzado** obrigatória: para cada indicador, listar em quais blocos aparece e como é operacionalizado (ex.: \"EMBI em B1 (risco externo) vs. B9 (risco soberano) — diferenciar pela fonte: JPM vs. Banco Central\").\n\n---\nDEFEITO | **A3/A4** | **Desbalanceamento entre blocos monetário (B3) e fiscal (B2)**: B3 é genérico (ex.: \"curva de juros\"), enquanto B2 detalha dívida, mas **falta operacionalização de canais de transmissão específicos** (ex.: como a inclinação da curva afeta a rolagem da dívida pública em 24-48m). | Para B3, exigir: (a) desdobramento por tipo de título (ex.: LTN vs. NTN-B); (b) interação com B2 (ex.: \"term spread >100bps + dívida prefixada >60% do PIB → risco de rolagem em 36m\").\n\n---\n*(Nota: Os outros blocos estão bem estruturados, mas esses 5 são os principais gaps críticos para replicabilidade e cobertura sistemática.)*",
+ "quando": "28/12 05:07"
+}

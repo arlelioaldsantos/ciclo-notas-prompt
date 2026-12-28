@@ -1,0 +1,37 @@
+{
+ "label": "mistral:ministral-8b-latest",
+ "tipo": "longo",
+ "trecho": 4,
+ "n_trechos": 5,
+ "ok": true,
+ "defeitos": [
+  {
+   "area": "A9",
+   "problema": "**Falta especificação clara de como serão combinados os blocos (B10, B6/B7) com o contraste de não-crise**",
+   "falta": "Deveria detalhar *como* incluir termos como \"false alarms\", \"missed crises\" ou \"tranquil periods\" nas strings (ex.: operadores booleanos específicos, priorização de estudos que testam ambos cenários, ou restrição a trabalhos que explicitam controles para falsos positivos)."
+  },
+  {
+   "area": "A9",
+   "problema": "**Ausência de estratégia para evitar sobreposição entre blocos temáticos**",
+   "falta": "Não há orientação sobre como evitar que um mesmo estudo seja contabilizado em blocos secundários (ex.: um estudo sobre \"independência do Banco Central\" pode pertencer a B3 *e* B10; deve-se definir critérios de atribuição principal ou evitar duplicidade na contagem)."
+  },
+  {
+   "area": "A9",
+   "problema": "**Falta de padronização para \"horizonte_testado\" nas strings de busca**",
+   "falta": "As strings propostas usam termos como \"24 months\" ou \"48 months\" de forma genérica, mas não esclarecem *como* garantir que os estudos selecionados **testem explicitamente** esses horizontes (ex.: incluir operadores como \"horizon of 24–48 months\" ou \"lead time of 24–48 months\" para filtrar estudos que não sejam apenas descritivos)."
+  },
+  {
+   "area": "A8",
+   "problema": "**Critério de \"grau de evidência\" (A–D) não alinhado com os campos de extração**",
+   "falta": "O campo \"horizonte_testado\" e \"serve_24_48m\" são críticos para classificar o estudo como A/B/C/D, mas não há instrução para **como extrair esses dados** dos estudos (ex.: em que seção procurar? como interpretar \"horizon\" em gráficos ou texto?)."
+  },
+  {
+   "area": "A10",
+   "problema": "**Falta de validação cruzada para \"literatura cinzenta\" e fontes institucionais**",
+   "falta": "Não há protocolo para verificar a **autenticidade** dos documentos de trabalho do FMI/BIS/BCB (ex.: conferir se o DOI ou URL corresponde ao arquivo original, evitar versões não oficiais, ou como lidar com relatórios internos sem DOI)."
+  }
+ ],
+ "erro": null,
+ "resposta": "DEFEITO | A9 | **Falta especificação clara de como serão combinados os blocos (B10, B6/B7) com o contraste de não-crise** | Deveria detalhar *como* incluir termos como \"false alarms\", \"missed crises\" ou \"tranquil periods\" nas strings (ex.: operadores booleanos específicos, priorização de estudos que testam ambos cenários, ou restrição a trabalhos que explicitam controles para falsos positivos).\n\nDEFEITO | A9 | **Ausência de estratégia para evitar sobreposição entre blocos temáticos** | Não há orientação sobre como evitar que um mesmo estudo seja contabilizado em blocos secundários (ex.: um estudo sobre \"independência do Banco Central\" pode pertencer a B3 *e* B10; deve-se definir critérios de atribuição principal ou evitar duplicidade na contagem).\n\nDEFEITO | A9 | **Falta de padronização para \"horizonte_testado\" nas strings de busca** | As strings propostas usam termos como \"24 months\" ou \"48 months\" de forma genérica, mas não esclarecem *como* garantir que os estudos selecionados **testem explicitamente** esses horizontes (ex.: incluir operadores como \"horizon of 24–48 months\" ou \"lead time of 24–48 months\" para filtrar estudos que não sejam apenas descritivos).\n\nDEFEITO | A8 | **Critério de \"grau de evidência\" (A–D) não alinhado com os campos de extração** | O campo \"horizonte_testado\" e \"serve_24_48m\" são críticos para classificar o estudo como A/B/C/D, mas não há instrução para **como extrair esses dados** dos estudos (ex.: em que seção procurar? como interpretar \"horizon\" em gráficos ou texto?).\n\nDEFEITO | A10 | **Falta de validação cruzada para \"literatura cinzenta\" e fontes institucionais** | Não há protocolo para verificar a **autenticidade** dos documentos de trabalho do FMI/BIS/BCB (ex.: conferir se o DOI ou URL corresponde ao arquivo original, evitar versões não oficiais, ou como lidar com relatórios internos sem DOI).",
+ "quando": "28/12 05:07"
+}

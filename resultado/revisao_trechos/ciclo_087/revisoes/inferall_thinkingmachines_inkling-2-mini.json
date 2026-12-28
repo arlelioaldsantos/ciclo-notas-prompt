@@ -1,0 +1,37 @@
+{
+ "label": "inferall:thinkingmachines/inkling-2-mini",
+ "tipo": "longo",
+ "trecho": 3,
+ "n_trechos": 5,
+ "ok": true,
+ "defeitos": [
+  {
+   "area": "A1",
+   "problema": "O trecho não define o evento (recessão/colapso), seus limiares, nem o que significa \"economia parecida com a brasileira\" (critérios de renda, abertura, regime cambial); horizontes H0–H3 são listados mas não vinculados a nenhum evento datado",
+   "falta": "Definir evento-alvo com limiar operacional, janela 24–48m, critérios de comparabilidade e data de início do evento"
+  },
+  {
+   "area": "A6",
+   "problema": "Indicadores de B6/B7 (alavancagem, ICR, zumbis, DSR, informalidade, ULC) listados sem métrica operacional, transformação, sinal esperado, limiar de alerta ou horizonte H1/H2/H3 atribuído; fontes citadas (PNAD, ENOE, INEGI) sem vintage ou defasagem",
+   "falta": "Para cada indicador: métrica, transformação, sinal esperado, limiar, horizonte alvo, fonte primária e defasagem de publicação"
+  },
+  {
+   "area": "A8",
+   "problema": "Grau de evidência \"máximo B\" citado sem escala definida (A/B/C), sem regra de combinação de horizontes múltiplos nem requisito mínimo de validação OOS; \"serve_24_48m\" sem critérios de atribuição",
+   "falta": "Definir escala de evidência, regra de classificação por horizonte mais longo testado fora da amostra e critérios mínimos de OOS/tempo real"
+  },
+  {
+   "area": "A9",
+   "problema": "Nenhum critério de busca, string de consulta, fonte de estudos, número-alvo (200+) ou cobertura por economia/horizonte; não há como verificar se a coleta é completa",
+   "falta": "Especificar estratégia de busca, fontes, strings, critérios de inclusão/exclusão, meta de 200+ estudos e cobertura por economia comparável e horizonte"
+  },
+  {
+   "area": "A10",
+   "problema": "Sem regras de integridade de fontes (peer review, dados primários vs. secundários, vintages) nem formato de saída (colunas, campos obrigatórios, instruções de execução)",
+   "falta": "Definir hierarquia de fontes, exigência de vintage/tempo real, formato de registro por estudo e instruções de execução e verificação"
+  }
+ ],
+ "erro": null,
+ "resposta": "DEFEITO | A1 | O trecho não define o evento (recessão/colapso), seus limiares, nem o que significa \"economia parecida com a brasileira\" (critérios de renda, abertura, regime cambial); horizontes H0–H3 são listados mas não vinculados a nenhum evento datado | Definir evento-alvo com limiar operacional, janela 24–48m, critérios de comparabilidade e data de início do evento\nDEFEITO | A6 | Indicadores de B6/B7 (alavancagem, ICR, zumbis, DSR, informalidade, ULC) listados sem métrica operacional, transformação, sinal esperado, limiar de alerta ou horizonte H1/H2/H3 atribuído; fontes citadas (PNAD, ENOE, INEGI) sem vintage ou defasagem | Para cada indicador: métrica, transformação, sinal esperado, limiar, horizonte alvo, fonte primária e defasagem de publicação\nDEFEITO | A8 | Grau de evidência \"máximo B\" citado sem escala definida (A/B/C), sem regra de combinação de horizontes múltiplos nem requisito mínimo de validação OOS; \"serve_24_48m\" sem critérios de atribuição | Definir escala de evidência, regra de classificação por horizonte mais longo testado fora da amostra e critérios mínimos de OOS/tempo real\nDEFEITO | A9 | Nenhum critério de busca, string de consulta, fonte de estudos, número-alvo (200+) ou cobertura por economia/horizonte; não há como verificar se a coleta é completa | Especificar estratégia de busca, fontes, strings, critérios de inclusão/exclusão, meta de 200+ estudos e cobertura por economia comparável e horizonte\nDEFEITO | A10 | Sem regras de integridade de fontes (peer review, dados primários vs. secundários, vintages) nem formato de saída (colunas, campos obrigatórios, instruções de execução) | Definir hierarquia de fontes, exigência de vintage/tempo real, formato de registro por estudo e instruções de execução e verificação",
+ "quando": "28/12 05:08"
+}

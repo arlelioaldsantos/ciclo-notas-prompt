@@ -1,0 +1,37 @@
+{
+ "label": "kilo:upstage/solar-mini-4-5-free",
+ "tipo": "longo",
+ "trecho": 3,
+ "n_trechos": 5,
+ "ok": true,
+ "defeitos": [
+  {
+   "area": "A1",
+   "problema": "O trecho define bem H0-H3/HX e a regra de não dedução de horizonte, mas não define o evento de \"grande recessão ou colapso\" (critério de PIB, profundidade, duração, inclusão de recessão técnica vs. colapso/sistema financeiro) nem o mês/trimestre de início do evento, que é o parâmetro central para calcular 24-48 meses.",
+   "falta": "Acrescentar definição operacional do evento e do início (ex.: queda de PIB/recessão reconhecida por critério explícito, ou colapso/sistema financeiro), com regra para casos ambíguos e para eventos datados por trimestre/mês, além de explicitar que a janela 24-48m é medida até o início do evento e não até o pico posterior."
+  },
+  {
+   "area": "A2",
+   "problema": "O trecho trata transmissão micro e indicadores de balanço/famílias/emprego, mas não especifica como tratar ciclos macroeconômicos, fases do ciclo e choques de demanda/oferta que podem produzir mesmos indicadores sem colapso, nem como separar antecedência de coincidência cíclica.",
+   "falta": "Acrescentar critério para contextualizar fase do ciclo e choques, regra para distinguir antecedência de movimento coincidente/cíclico, e indicar que estudos com apenas variáveis macro devem ser classificados por foco principal conforme a regra de cobertura secundária já citada."
+  },
+  {
+   "area": "A3",
+   "problema": "A lista de fallback inclui crédito bancário/PIB, inadimplência por setor, dívida/PIB corporativa e ICR aproximado, mas não define limiares, tratamento de moeda estrangeira/hedge, qualidade de ativos, liquidez, canais de crédito e como comparar métricas de fontes distintas sem misturar conceitos (ex.: dívida bruta vs. líquida, EBITDA vs. EBIT, inadimplência por prazo/setor).",
+   "falta": "Acrescentar definições operacionais e padronização das métricas, regra de conversão/proxy com anotação de viés, tratamento de dívida em moeda estrangeira e hedge, e critério para aceitar ou rejeitar proxies de ICR/zumbis conforme a definição canônica."
+  },
+  {
+   "area": "A9",
+   "problema": "O trecho fala de fontes públicas aceitáveis e fallback, mas não descreve estratégia de busca (bases, consultas, sinônimos, critérios de inclusão/exclusão, deduplicação, amostragem para atingir 200+ estudos), nem como garantir cobertura de estudos em português/espanhol e de economias parecidas com Brasil.",
+   "falta": "Acrescentar plano de busca com bases, strings/sinônimos, períodos, tipos de estudo, critérios de inclusão/exclusão, processo de triagem, deduplicação, registro de decisões e meta/verificação de cobertura 200+ por subconjunto (empresas, famílias, emprego, emergentes)."
+  },
+  {
+   "area": "A10",
+   "problema": "O trecho exige fonte e limitação em fallbacks e anota viés de sobrevivência, mas não estabelece regras de integridade (verificação de dados primários, rastreabilidade de versões/vintages, separação entre estudo e dado, tratamento de estimativas próprias, conflito/ qualidade) nem clareza de execução (quem registra o quê, em que coluna, com que evidência e como auditar).",
+   "falta": "Acrescentar regras de integridade e rastreabilidade (fonte primária, vintage, página/tabela, data de acesso, limitação explícita), obrigatoriedade de registrar fallback e divergência de definição, e um protocolo de execução/auditoria com campos obrigatórios e verificação de que cada \"sim/parcial\" em 24-48m tem justificativa e localização exata."
+  }
+ ],
+ "erro": null,
+ "resposta": "DEFEITO | A1 definição do evento e horizontes 24-48 meses | O trecho define bem H0-H3/HX e a regra de não dedução de horizonte, mas não define o evento de \"grande recessão ou colapso\" (critério de PIB, profundidade, duração, inclusão de recessão técnica vs. colapso/sistema financeiro) nem o mês/trimestre de início do evento, que é o parâmetro central para calcular 24-48 meses. | Acrescentar definição operacional do evento e do início (ex.: queda de PIB/recessão reconhecida por critério explícito, ou colapso/sistema financeiro), com regra para casos ambíguos e para eventos datados por trimestre/mês, além de explicitar que a janela 24-48m é medida até o início do evento e não até o pico posterior.\n\nDEFEITO | A2 macro e ciclos | O trecho trata transmissão micro e indicadores de balanço/famílias/emprego, mas não especifica como tratar ciclos macroeconômicos, fases do ciclo e choques de demanda/oferta que podem produzir mesmos indicadores sem colapso, nem como separar antecedência de coincidência cíclica. | Acrescentar critério para contextualizar fase do ciclo e choques, regra para distinguir antecedência de movimento coincidente/cíclico, e indicar que estudos com apenas variáveis macro devem ser classificados por foco principal conforme a regra de cobertura secundária já citada.\n\nDEFEITO | A3 monetaria, credito e financeiro | A lista de fallback inclui crédito bancário/PIB, inadimplência por setor, dívida/PIB corporativa e ICR aproximado, mas não define limiares, tratamento de moeda estrangeira/hedge, qualidade de ativos, liquidez, canais de crédito e como comparar métricas de fontes distintas sem misturar conceitos (ex.: dívida bruta vs. líquida, EBITDA vs. EBIT, inadimplência por prazo/setor). | Acrescentar definições operacionais e padronização das métricas, regra de conversão/proxy com anotação de viés, tratamento de dívida em moeda estrangeira e hedge, e critério para aceitar ou rejeitar proxies de ICR/zumbis conforme a definição canônica.\n\nDEFEITO | A9 estrategia de busca e cobertura 200+ | O trecho fala de fontes públicas aceitáveis e fallback, mas não descreve estratégia de busca (bases, consultas, sinônimos, critérios de inclusão/exclusão, deduplicação, amostragem para atingir 200+ estudos), nem como garantir cobertura de estudos em português/espanhol e de economias parecidas com Brasil. | Acrescentar plano de busca com bases, strings/sinônimos, períodos, tipos de estudo, critérios de inclusão/exclusão, processo de triagem, deduplicação, registro de decisões e meta/verificação de cobertura 200+ por subconjunto (empresas, famílias, emprego, emergentes).\n\nDEFEITO | A10 integridade das fontes e clareza de execucao | O trecho exige fonte e limitação em fallbacks e anota viés de sobrevivência, mas não estabelece regras de integridade (verificação de dados primários, rastreabilidade de versões/vintages, separação entre estudo e dado, tratamento de estimativas próprias, conflito/ qualidade) nem clareza de execução (quem registra o quê, em que coluna, com que evidência e como auditar). | Acrescentar regras de integridade e rastreabilidade (fonte primária, vintage, página/tabela, data de acesso, limitação explícita), obrigatoriedade de registrar fallback e divergência de definição, e um protocolo de execução/auditoria com campos obrigatórios e verificação de que cada \"sim/parcial\" em 24-48m tem justificativa e localização exata.",
+ "quando": "28/12 05:09"
+}

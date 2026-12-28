@@ -1,0 +1,37 @@
+{
+ "label": "blockrun:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning",
+ "tipo": "longo",
+ "trecho": 3,
+ "n_trechos": 5,
+ "ok": true,
+ "defeitos": [
+  {
+   "area": "A1",
+   "problema": "Definição de evento e horizontes 24-48 meses não vinculada à verificação automática de janela real: o prompt instrui a classificar por horizonte superior, mas não especifica como a IA deve confrontar a janela testada pelo estudo com o requisito de 24 a 48 meses, permitindo que estudos com janelas acumuladas ou \"próximos 12-24 meses\" sejam aceitos sem flagrante.",
+   "falta": "O que falta: uma cláusula obrigatória de confronto entre o horizonte efetivamente testado (com data de início datada) e o limite inferior/inferior do requisito 24-48m, com flagrante automático quando o estudo reporta apenas \"até 24 meses\" ou janela acumulada sem breakpoint de 24 meses."
+  },
+  {
+   "area": "A9",
+   "problema": "Cobertura e estratégia de busca 200+ ausente de filtros de horizonte e idioma/fonte: o trecho lista áreas e indicadores, mas não define como a IA deve filtrar os estudos coletados para garantir que pelo menos X% tenham horizonte H2/H3 validado, ou como lidar com estudos em línguas não-inglês/português e fontes não-acadêmicas essenciais para economia brasileira.",
+   "falta": "O que falta: especificação de estratégia de busca (palavras-chave obrigatórias, exclusões, filtros de horizonte na query, critério mínimo de estudos com horizonte H2/H3 validado, e protocolo para fontes em português/brasilianas vs. internacionais)."
+  },
+  {
+   "area": "A3",
+   "problema": "Monetária, crédito e financeiro: os fallbacks para dados de EBITDA/despesas financeiras (crédito bancário corporativo/PIB, inadimplência por setor, SCR/CEMLA) são listados, mas não há exigência de que a IA registre a data de referência e a defasagem de publicação, o que compromete a verificação de \"tempo real vs. revisado\" crítico para horizontes 24-48m.",
+   "falta": "O que falta: exigência de registrar vintage/defasagem de cada dado fallback, e flagrante se o estudo usa séries revisadas a posteriori sem aviso, invalidando a validade do horizonte 24-48m."
+  },
+  {
+   "area": "A6",
+   "problema": "Empresas, famílias e emprego: a seção de informalidade e transmissão exige evolução em \"casos sem crise\", mas não define como a IA deve quantificar ou ponderar essa qualificação na score final do estudo, risco de estudos com informalidade crescente em períodos estáveis serem erroneamente priorizados como antecedentes.",
+   "falta": "O que falta: um critério de peso ou score dedutivo para a qualificação \"casos sem crise\", com regra explícita de como a IA deve ajustar a validade do estudo baseado na amplitude e frequência da informalidade em períodos não-crise."
+  },
+  {
+   "area": "A8",
+   "problema": "Econometria e validação: o trecho lista métodos avançados (MARKOV-switching, DFM, GaR, ML) e critérios de validação OOS, mas não inclui uma verificação obrigatória de estabilidade de parâmetros em economias com estrutura similar à brasileira (câmbio flutuante, taxa de juros alta, alta",
+   "falta": ""
+  }
+ ],
+ "erro": null,
+ "resposta": "DEFEITO | A1 | Definição de evento e horizontes 24-48 meses não vinculada à verificação automática de janela real: o prompt instrui a classificar por horizonte superior, mas não especifica como a IA deve confrontar a janela testada pelo estudo com o requisito de 24 a 48 meses, permitindo que estudos com janelas acumuladas ou \"próximos 12-24 meses\" sejam aceitos sem flagrante. | O que falta: uma cláusula obrigatória de confronto entre o horizonte efetivamente testado (com data de início datada) e o limite inferior/inferior do requisito 24-48m, com flagrante automático quando o estudo reporta apenas \"até 24 meses\" ou janela acumulada sem breakpoint de 24 meses. |\nDEFEITO | A9 | Cobertura e estratégia de busca 200+ ausente de filtros de horizonte e idioma/fonte: o trecho lista áreas e indicadores, mas não define como a IA deve filtrar os estudos coletados para garantir que pelo menos X% tenham horizonte H2/H3 validado, ou como lidar com estudos em línguas não-inglês/português e fontes não-acadêmicas essenciais para economia brasileira. | O que falta: especificação de estratégia de busca (palavras-chave obrigatórias, exclusões, filtros de horizonte na query, critério mínimo de estudos com horizonte H2/H3 validado, e protocolo para fontes em português/brasilianas vs. internacionais). |\nDEFEITO | A3 | Monetária, crédito e financeiro: os fallbacks para dados de EBITDA/despesas financeiras (crédito bancário corporativo/PIB, inadimplência por setor, SCR/CEMLA) são listados, mas não há exigência de que a IA registre a data de referência e a defasagem de publicação, o que compromete a verificação de \"tempo real vs. revisado\" crítico para horizontes 24-48m. | O que falta: exigência de registrar vintage/defasagem de cada dado fallback, e flagrante se o estudo usa séries revisadas a posteriori sem aviso, invalidando a validade do horizonte 24-48m. |\nDEFEITO | A6 | Empresas, famílias e emprego: a seção de informalidade e transmissão exige evolução em \"casos sem crise\", mas não define como a IA deve quantificar ou ponderar essa qualificação na score final do estudo, risco de estudos com informalidade crescente em períodos estáveis serem erroneamente priorizados como antecedentes. | O que falta: um critério de peso ou score dedutivo para a qualificação \"casos sem crise\", com regra explícita de como a IA deve ajustar a validade do estudo baseado na amplitude e frequência da informalidade em períodos não-crise. |\nDEFEITO | A8 | Econometria e validação: o trecho lista métodos avançados (MARKOV-switching, DFM, GaR, ML) e critérios de validação OOS, mas não inclui uma verificação obrigatória de estabilidade de parâmetros em economias com estrutura similar à brasileira (câmbio flutuante, taxa de juros alta, alta",
+ "quando": "28/12 05:08"
+}

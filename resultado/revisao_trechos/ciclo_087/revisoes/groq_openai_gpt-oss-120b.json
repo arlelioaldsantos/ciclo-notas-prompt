@@ -1,0 +1,37 @@
+{
+ "label": "groq:openai/gpt-oss-120b",
+ "tipo": "longo",
+ "trecho": 4,
+ "n_trechos": 5,
+ "ok": true,
+ "defeitos": [
+  {
+   "area": "A1",
+   "problema": "O trecho não fornece uma definição operacional clara do “evento” (recessão ou crise) nem especifica como validar o horizonte de 24‑48 meses, gerando ambiguidade na seleção dos estudos.",
+   "falta": "Incluir critérios explícitos de identificação do evento (ex.: queda do PIB ≥ X % por dois trimestres consecutivos, ruptura de indicadores financeiros) e regras para confirmar que a previsão cobre exatamente 24‑48 meses antes do evento."
+  },
+  {
+   "area": "A9",
+   "problema": "As strings de busca listam termos‑chave, mas não utilizam curingas, operadores de proximidade ou variações morfológicas (ex.: “crise*”, “recess*”), o que pode limitar a recuperação de registros relevantes.",
+   "falta": "Acrescentar uso de wildcards (ex.: “crise*”), operadores de proximidade (NEAR/5) e sinônimos adicionais, bem como validar as strings em cada base para garantir cobertura completa."
+  },
+  {
+   "area": "A10",
+   "problema": "Não há checklist ou critérios de avaliação da integridade e confiabilidade das fontes (ex.: revisão por pares, reputação da instituição), comprometendo a qualidade dos estudos incluídos.",
+   "falta": "Inserir um protocolo de validação de fontes que classifique documentos por nível de revisão (peer‑reviewed, working paper institucional, relatório técnico) e registre possíveis vieses institucionais."
+  },
+  {
+   "area": "A2",
+   "problema": "A cobertura de indicadores macroeconômicos e de ciclos está incompleta; faltam termos referentes a indicadores de ciclo real (ex.: PMI, produção industrial, taxa de desemprego) e distinção entre ciclos reais e financeiros.",
+   "falta": "Expandir o bloco de busca para incluir esses indicadores e criar sub‑blocos que diferenciem ciclos reais (atividade) de ciclos financeiros (crédito, ativos)."
+  },
+  {
+   "area": "A8",
+   "problema": "O procedimento de deduplicação considera apenas DOI ou título normalizado, ignorando casos de títulos levemente diferentes ou ausência de DOI, o que pode gerar duplicatas não detectadas.",
+   "falta": "Adotar algoritmo de deduplicação fuzzy que compare também autores, ano, revista e use identificadores alternativos (ISBN, arXiv ID) e registrar decisões de consolidação."
+  }
+ ],
+ "erro": null,
+ "resposta": "DEFEITO | A1 | O trecho não fornece uma definição operacional clara do “evento” (recessão ou crise) nem especifica como validar o horizonte de 24‑48 meses, gerando ambiguidade na seleção dos estudos. | Incluir critérios explícitos de identificação do evento (ex.: queda do PIB ≥ X % por dois trimestres consecutivos, ruptura de indicadores financeiros) e regras para confirmar que a previsão cobre exatamente 24‑48 meses antes do evento.  \n\nDEFEITO | A9 | As strings de busca listam termos‑chave, mas não utilizam curingas, operadores de proximidade ou variações morfológicas (ex.: “crise*”, “recess*”), o que pode limitar a recuperação de registros relevantes. | Acrescentar uso de wildcards (ex.: “crise*”), operadores de proximidade (NEAR/5) e sinônimos adicionais, bem como validar as strings em cada base para garantir cobertura completa.  \n\nDEFEITO | A10 | Não há checklist ou critérios de avaliação da integridade e confiabilidade das fontes (ex.: revisão por pares, reputação da instituição), comprometendo a qualidade dos estudos incluídos. | Inserir um protocolo de validação de fontes que classifique documentos por nível de revisão (peer‑reviewed, working paper institucional, relatório técnico) e registre possíveis vieses institucionais.  \n\nDEFEITO | A2 | A cobertura de indicadores macroeconômicos e de ciclos está incompleta; faltam termos referentes a indicadores de ciclo real (ex.: PMI, produção industrial, taxa de desemprego) e distinção entre ciclos reais e financeiros. | Expandir o bloco de busca para incluir esses indicadores e criar sub‑blocos que diferenciem ciclos reais (atividade) de ciclos financeiros (crédito, ativos).  \n\nDEFEITO | A8 | O procedimento de deduplicação considera apenas DOI ou título normalizado, ignorando casos de títulos levemente diferentes ou ausência de DOI, o que pode gerar duplicatas não detectadas. | Adotar algoritmo de deduplicação fuzzy que compare também autores, ano, revista e use identificadores alternativos (ISBN, arXiv ID) e registrar decisões de consolidação.",
+ "quando": "28/12 05:07"
+}
