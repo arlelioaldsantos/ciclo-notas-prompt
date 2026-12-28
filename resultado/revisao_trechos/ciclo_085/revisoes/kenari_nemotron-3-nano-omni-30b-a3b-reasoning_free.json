@@ -1,0 +1,37 @@
+{
+ "label": "kenari:nemotron-3-nano-omni-30b-a3b-reasoning:free",
+ "tipo": "longo",
+ "trecho": 4,
+ "n_trechos": 5,
+ "ok": true,
+ "defeitos": [
+  {
+   "area": "A1",
+   "problema": "horizonte 24-48 meses não está claramente definido nem vinculado ao evento (ex.: início da recessão)",
+   "falta": "precisar especificar a data de referência (ex.: meses antes do pico de PIB) e o método de cálculo do horizonte."
+  },
+  {
+   "area": "A9",
+   "problema": "strings de busca apresentadas são ambíguas, faltam parênteses de agrupar e operadores lógicos adequados, e não garantem inclusão de termos de contraste (B10, B6/B7)",
+   "falta": "incluir estruturação correta das strings, definir claramente a combinação de blocos, eventos, horizonte e país, e acrescentar termos de contraste como \"false alarms\" AND (\"no crisis\" OR \"successful prevention\")."
+  },
+  {
+   "area": "A8",
+   "problema": "ausência de critério explícito de validação fora da amostra (out-of-sample) e de verificação de DOI/URL",
+   "falta": "definir requisitos de validação (ex.: out-of-sample period, backtesting) e exigir verificação de DOI/URL como \"ok\" ou \"não verificado\"."
+  },
+  {
+   "area": "A7",
+   "problema": "critérios de inclusão/exclusão para \"caso sem crise\" e \"falsos alarmes\" são vagos, não há orientação sobre como registrar \"falso alarme\" ou \"não se aplica\"",
+   "falta": "acrescentar definições claras de como classificar estudos que analisam períodos sem crise, como mensurar falsos positivos/negativos e registrar no campo \"caso_sem_crise\" e \"falsos_alarmes\"."
+  },
+  {
+   "area": "A3",
+   "problema": "inclusão de documentos de trabalho e relatórios técnicos sem exigir método explícito de previsão ou datação de recessões",
+   "falta": "exigir que documentos de trabalho possuam método explícito (ex.: modelo de previsão, datação de ciclos) e justificativa da escolha de indicadores, evitando inclusão de estudos meramente descritivos."
+  }
+ ],
+ "erro": null,
+ "resposta": "DEFEITO | A1 | horizonte 24-48 meses não está claramente definido nem vinculado ao evento (ex.: início da recessão) | precisar especificar a data de referência (ex.: meses antes do pico de PIB) e o método de cálculo do horizonte.  \nDEFEITO | A9 | strings de busca apresentadas são ambíguas, faltam parênteses de agrupar e operadores lógicos adequados, e não garantem inclusão de termos de contraste (B10, B6/B7) | incluir estruturação correta das strings, definir claramente a combinação de blocos, eventos, horizonte e país, e acrescentar termos de contraste como \"false alarms\" AND (\"no crisis\" OR \"successful prevention\").  \nDEFEITO | A8 | ausência de critério explícito de validação fora da amostra (out-of-sample) e de verificação de DOI/URL | definir requisitos de validação (ex.: out-of-sample period, backtesting) e exigir verificação de DOI/URL como \"ok\" ou \"não verificado\".  \nDEFEITO | A7 | critérios de inclusão/exclusão para \"caso sem crise\" e \"falsos alarmes\" são vagos, não há orientação sobre como registrar \"falso alarme\" ou \"não se aplica\" | acrescentar definições claras de como classificar estudos que analisam períodos sem crise, como mensurar falsos positivos/negativos e registrar no campo \"caso_sem_crise\" e \"falsos_alarmes\".  \nDEFEITO | A3 | inclusão de documentos de trabalho e relatórios técnicos sem exigir método explícito de previsão ou datação de recessões | exigir que documentos de trabalho possuam método explícito (ex.: modelo de previsão, datação de ciclos) e justificativa da escolha de indicadores, evitando inclusão de estudos meramente descritivos.",
+ "quando": "28/12 03:19"
+}

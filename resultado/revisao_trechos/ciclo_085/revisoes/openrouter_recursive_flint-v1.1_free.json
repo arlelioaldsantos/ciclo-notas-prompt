@@ -1,0 +1,37 @@
+{
+ "label": "openrouter:recursive/flint-v1.1:free",
+ "tipo": "longo",
+ "trecho": 5,
+ "n_trechos": 5,
+ "ok": true,
+ "defeitos": [
+  {
+   "area": "A1",
+   "problema": "O trecho não define operacionalmente o evento (recessão/colapso) nem os critérios datáveis e comparáveis para os horizontes 24-48 meses",
+   "falta": "Definir critérios de gatilho, data de referência, janela de antecipação, operacionalização de recessão/colapso e critérios de comparabilidade com economia brasileira."
+  },
+  {
+   "area": "A9",
+   "problema": "A estratégia de busca não especifica bases, strings, critérios de elegibilidade, deduplicação nem meta de cobertura 200+",
+   "falta": "Listar bases, strings principais, critérios de elegibilidade/exclusão, deduplicação e meta mínima de estudos únicos."
+  },
+  {
+   "area": "A10",
+   "problema": "As regras de verificação de fontes são genéricas e não definem como confirmar metadados, DOI/URL, título, veículo, data e nível de leitura",
+   "falta": "Especificar procedimento verificável de checagem de metadados e critérios de aceitação/descarte por fonte."
+  },
+  {
+   "area": "A8",
+   "problema": "Não há definição de métodos, validação robusta, armadilhas e critérios de qualidade para os estudos",
+   "falta": "Definir critérios de elegibilidade metodológica, tipos de estudo, validação e como tratar limitações."
+  },
+  {
+   "area": "A10",
+   "problema": "A execução em lotes é contraditória e pouco operacional: \"tabela em CSV com separador ';' ou Markdown\" e \"id_lote no formato L<número>-<sequência>\" sem definição de colunas, ordem, nomenclatura e fluxo de memória acumulada",
+   "falta": "Padronizar formato de tabela, colunas, ordem, id_lote, consulta de lista acumulada e critérios de encerramento de lote."
+  }
+ ],
+ "erro": null,
+ "resposta": "We need answer only lines format. Need parse user request. They ask: \"Voce revisa um TRECHO de um prompt de pesquisa destinado a IAs com busca real, que coletam estudos sobre indicadores antecedentes de grande recessao ou colapso com 24 a 48 meses de antecedencia em economia parecida com a brasileira. Aponte os defeitos concretos deste trecho e o que falta nele para orientar bem a coleta (clareza, verificabilidade, cobertura, coerencia com o objetivo). Ate 5 defeitos, uma linha por defeito, exatamente neste formato:\nDEFEITO | area | problema concreto | o que falta ou deveria ser acrescentado\nAreas: A1 definicao do evento e horizontes 24-48 meses; A2 macro e ciclos; A3 monetaria, credito e financeiro; A4 fiscal e divida; A5 externo, cambio e commodities; A6 empresas, familias e emprego; A7 politica e instituicoes; A8 econometria e validacao; A9 estrategia de busca e cobertura 200+; A10 integridade das fontes e clareza de execucao\nNao de nota, nao invente estudos, autores, DOIs ou numeros. Responda apenas com as linhas no formato.\"\n\nWe need identify up to 5 defects in the provided excerpt. Need output only lines in exact format. Need not include matrix. Need choose defects concrete. Need map to areas. Need ensure no invented studies etc. We can mention missing definitions, inconsistencies, unclear execution, etc. Need only lines. Need at most 5. Need exactly format: DEFEITO | area | problema concreto | o que falta ou deveria ser acrescentado\n\nNeed analyze excerpt. It's a chunk of prompt. It has sections 9 and 10. Defects:\n1. Ambiguity in event definition and horizons: The excerpt mentions \"grande recessao ou colapso\" and \"24 a 48 meses de antecedencia\" but doesn't define operational criteria for event, trigger, recession/collapse operationalization, comparability with Brazilian economy. Area A1.\n2. Lack of clear search strategy/coverage: It mentions lotes and blocks but no explicit search strings, databases, inclusion/exclusion criteria, deduplication protocol, coverage target 200+ maybe not fully specified. Area A9? Or A10? Need map.\n3. Execution rules unclear/inconsistent: \"use sempre o mesmo cabeçalho e ordem de colunas; identifique cada linha com id_lote no formato L<número>-<sequência> (ex.: L3-07)\" but then \"Ao final de cada lote entregue: (i) tabela em CSV com separador ';' ou Markdown...\" Contradictory: CSV with separator ; or Markdown? Also \"ao iniciar um lote, consulte a lista acumulada de DOIs e títulos já entregues (se a ferramenta não guardar memória, cole essa lista no prompt)\" vague. Also \"Lote 1: B0 métodos...\" but B0 not in areas? Need defect: inconsistent block coding (B0, B1, B2 etc) and lot definitions not aligned with A1-A8? Maybe.\n4. Verification rules insufficient: It says confirm DOI/URL exists and corresponds to title; discard if not. But doesn't specify how to verify metadata, what counts as \"estudo localizado de fato\", how to handle preprints, working papers, datasets, papers with future dates? Also \"O artigo de opinião de 23/12/2026 é apenas hipótese; sua data futura não deve ser usada como filtro temporal das buscas nem como evidência.\" This is odd: future date relative? It says date future not used as filter nor evidence. But no rule for date filtering? Need defect: temporal filtering criteria not defined (what date range? how handle future-dated items?).\n5. Lack of clarity on \"nível de leitura\" and \"grau de evidência\" counts: It mentions at final count by \"nível de leitura e grau de evidência\" but doesn't define these dimensions. Also \"não encontrados\" etc. Need defect.\n\nNeed ensure each line has area. We need choose up to 5. Could be:\nDEFEITO | A1 | O trecho não define operacionalmente o evento (recessão/colapso) nem os critérios datáveis e comparáveis para os horizontes 24-48 meses | Definir critérios de gatilho, data de referência, janela de antecipação, operacionalização de recessão/colapso e critérios de comparabilidade com economia brasileira.\nDEFEITO | A9 | A estratégia de busca não especifi",
+ "quando": "28/12 03:22"
+}

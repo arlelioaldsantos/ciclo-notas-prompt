@@ -1,0 +1,37 @@
+{
+ "label": "regolo:gemma4-31b",
+ "tipo": "longo",
+ "trecho": 5,
+ "n_trechos": 5,
+ "ok": true,
+ "defeitos": [
+  {
+   "area": "A1",
+   "problema": "Ausência de filtro temporal rigoroso nos lotes",
+   "falta": "Falta instruir a IA a descartar estudos com horizontes <24 meses durante a triagem de cada lote."
+  },
+  {
+   "area": "A9",
+   "problema": "Conflito entre meta quantitativa e critério de qualidade",
+   "falta": "A regra \"menos estudos reais vale mais que 200\" contradiz a meta de cobertura 200+ sem definir o limite mínimo aceitável."
+  },
+  {
+   "area": "A10",
+   "problema": "Fragilidade na gestão de memória entre lotes",
+   "falta": "A instrução de \"colar a lista\" é manual; falta um comando para a IA gerar um sumário de exclusão (blacklist) para evitar duplicatas."
+  },
+  {
+   "area": "A10",
+   "problema": "Indefinição de \"grau de evidência\"",
+   "falta": "O prompt exige a contagem por \"grau de evidência\" ao final do lote, mas não define a escala ou critérios para classificar tal grau."
+  },
+  {
+   "area": "A10",
+   "problema": "Ambiguidade no \"nível de leitura\"",
+   "falta": "Exige contagem por \"nível de leitura\", mas não define a diferença operacional entre \"resumo lido\" e \"texto completo lido\" para a extração."
+  }
+ ],
+ "erro": null,
+ "resposta": "DEFEITO | A1 | Ausência de filtro temporal rigoroso nos lotes | Falta instruir a IA a descartar estudos com horizontes <24 meses durante a triagem de cada lote.\nDEFEITO | A9 | Conflito entre meta quantitativa e critério de qualidade | A regra \"menos estudos reais vale mais que 200\" contradiz a meta de cobertura 200+ sem definir o limite mínimo aceitável.\nDEFEITO | A10 | Fragilidade na gestão de memória entre lotes | A instrução de \"colar a lista\" é manual; falta um comando para a IA gerar um sumário de exclusão (blacklist) para evitar duplicatas.\nDEFEITO | A10 | Indefinição de \"grau de evidência\" | O prompt exige a contagem por \"grau de evidência\" ao final do lote, mas não define a escala ou critérios para classificar tal grau.\nDEFEITO | A10 | Ambiguidade no \"nível de leitura\" | Exige contagem por \"nível de leitura\", mas não define a diferença operacional entre \"resumo lido\" e \"texto completo lido\" para a extração.",
+ "quando": "28/12 03:22"
+}

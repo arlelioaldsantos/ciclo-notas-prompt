@@ -1,0 +1,37 @@
+{
+ "label": "kenari:solar-mini-4-5:free",
+ "tipo": "longo",
+ "trecho": 4,
+ "n_trechos": 5,
+ "ok": true,
+ "defeitos": [
+  {
+   "area": "A1",
+   "problema": "O trecho usa “24-48 meses” e “horizonte” como termo de busca, mas não define recessão/crise, datação, início do horizonte nem se o prazo é de antecedência ou de previsão; isso torna a coleta e o campo serve_24_48m não verificáveis.",
+   "falta": "Acrescentar definições operacionais de recessão e crise (incluindo critérios e fontes de datação), regra para contar 24-48 meses antes do evento, tratamento de episódios com datação incerta e instrução para registrar horizonte_testado e justificativa_horizonte."
+  },
+  {
+   "area": "A2",
+   "problema": "A lista mistura termos de previsão, datação de ciclos, vulnerabilidade e indicadores sem separar o que é antecedente, o que é métrica do evento e o que é contexto; isso enfraquece a cobertura de ciclos e a distinção entre antecedentes e variáveis coincidentes.",
+   "falta": "Incluir blocos explícitos de atividade/emprego, ciclo de negócios e datação, com termos para indicadores coincidentes, leading/coincidente/lagging, picos/vales e critérios de datação, além de instrução para classificar o papel de cada indicador."
+  },
+  {
+   "area": "A3",
+   "problema": "“Cobertura de juros” e “comprometimento de renda” são ambíguos e podem puxar estudos de crédito ao consumo, dívida de empresas ou juros reais/nominais; “hiato crédito-PIB” e “ciclo de crédito” também precisam de definição e de termos equivalentes.",
+   "falta": "Acrescentar definições e sinônimos para cobertura de juros, comprometimento de renda, crédito ao PIB, gap crédito-PIB, ciclo financeiro e crédito bancário, além de instrução para registrar o agregado (bancário, corporativo, familiar) e a base dos dados."
+  },
+  {
+   "area": "A4",
+   "problema": "“Crise fiscal” e “crise da dívida” podem confundir ajuste fiscal, dívida pública, default e crise de balanço de pagamentos; o trecho não diz se a dívida é soberana, geral ou setorial nem qual variável é antecedente.",
+   "falta": "Acrescentar definições de dívida pública/soberana, serviço da dívida, crise de dívida, ajuste fiscal e crise fiscal, com termos para escala, prazo de maturação, câmbio da dívida e distinção entre choque fiscal e crise."
+  },
+  {
+   "area": "A9",
+   "problema": "A meta de 200 estudos únicos e as cotas por bloco são apresentadas sem regra de relevância, de cobertura mínima por idioma/base ou de como contar estudos quando há múltiplas versões; a string exemplo inclui “horizon”, que é frouxo e pode gerar ruído.",
+   "falta": "Acrescentar critérios operacionais de relevância, regra de contagem por estudo e por bloco principal, cotas por idioma/base quando necessário, substituir “horizon” por termos de antecedência/prazo e exigir registro de hits, triagens e exclusões por base e string."
+  }
+ ],
+ "erro": null,
+ "resposta": "DEFEITO | A1 definição do evento e horizontes 24-48 meses | O trecho usa “24-48 meses” e “horizonte” como termo de busca, mas não define recessão/crise, datação, início do horizonte nem se o prazo é de antecedência ou de previsão; isso torna a coleta e o campo serve_24_48m não verificáveis. | Acrescentar definições operacionais de recessão e crise (incluindo critérios e fontes de datação), regra para contar 24-48 meses antes do evento, tratamento de episódios com datação incerta e instrução para registrar horizonte_testado e justificativa_horizonte.\nDEFEITO | A2 macro e ciclos | A lista mistura termos de previsão, datação de ciclos, vulnerabilidade e indicadores sem separar o que é antecedente, o que é métrica do evento e o que é contexto; isso enfraquece a cobertura de ciclos e a distinção entre antecedentes e variáveis coincidentes. | Incluir blocos explícitos de atividade/emprego, ciclo de negócios e datação, com termos para indicadores coincidentes, leading/coincidente/lagging, picos/vales e critérios de datação, além de instrução para classificar o papel de cada indicador.\nDEFEITO | A3 monetaria, credito e financeiro | “Cobertura de juros” e “comprometimento de renda” são ambíguos e podem puxar estudos de crédito ao consumo, dívida de empresas ou juros reais/nominais; “hiato crédito-PIB” e “ciclo de crédito” também precisam de definição e de termos equivalentes. | Acrescentar definições e sinônimos para cobertura de juros, comprometimento de renda, crédito ao PIB, gap crédito-PIB, ciclo financeiro e crédito bancário, além de instrução para registrar o agregado (bancário, corporativo, familiar) e a base dos dados.\nDEFEITO | A4 fiscal e divida | “Crise fiscal” e “crise da dívida” podem confundir ajuste fiscal, dívida pública, default e crise de balanço de pagamentos; o trecho não diz se a dívida é soberana, geral ou setorial nem qual variável é antecedente. | Acrescentar definições de dívida pública/soberana, serviço da dívida, crise de dívida, ajuste fiscal e crise fiscal, com termos para escala, prazo de maturação, câmbio da dívida e distinção entre choque fiscal e crise.\nDEFEITO | A9 estrategia de busca e cobertura 200+ | A meta de 200 estudos únicos e as cotas por bloco são apresentadas sem regra de relevância, de cobertura mínima por idioma/base ou de como contar estudos quando há múltiplas versões; a string exemplo inclui “horizon”, que é frouxo e pode gerar ruído. | Acrescentar critérios operacionais de relevância, regra de contagem por estudo e por bloco principal, cotas por idioma/base quando necessário, substituir “horizon” por termos de antecedência/prazo e exigir registro de hits, triagens e exclusões por base e string.",
+ "quando": "28/12 03:21"
+}

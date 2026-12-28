@@ -1,0 +1,37 @@
+{
+ "label": "crowllm:typhoon-v2.5-30b-a3b-instruct",
+ "tipo": "longo",
+ "trecho": 3,
+ "n_trechos": 5,
+ "ok": true,
+ "defeitos": [
+  {
+   "area": "A1",
+   "problema": "Ausência de definição clara e operacional do evento \"colapso\" ou \"grande recessão\" com critérios objetivos (ex: QoQ contracção ≥ 3% por 2 trimestres, PIB real abaixo de tendência por 2 anos)",
+   "falta": "Deve-se incluir uma definição padronizada e mensurável do evento-alvo, com base em dados oficiais (ex: BCE, FMI, Banco Mundial), para garantir consistência na identificação de casos"
+  },
+  {
+   "area": "A9",
+   "problema": "Falta especificação clara de estratégia de busca (palavras-chave, bases de dados, filtros temporais, idiomas) e critério de inclusão/exclusão para atingir cobertura mínima de 200 estudos",
+   "falta": "Deve-se detalhar a estratégia de busca (ex: Scopus, Web of Science, EconLit, Google Scholar com termos específicos) e o processo de triagem para garantir cobertura sistemática e replicável"
+  },
+  {
+   "area": "A10",
+   "problema": "Ausência de diretrizes claras para verificar a autenticidade, atualização e acessibilidade dos dados primários e secundários citados nos estudos",
+   "falta": "Deve-se exigir que cada estudo indique DOI, link direto ou acesso público aos dados originais, além de validar a disponibilidade temporal dos indicadores"
+  },
+  {
+   "area": "A3",
+   "problema": "Indicadores financeiros corporativos são apresentados sem vinculação explícita ao contexto monetário e de crédito (ex: custo do crédito, política cambial, liquidez sistêmica) que poderiam influenciar sua interpretação",
+   "falta": "Deve-se integrar variáveis monetárias (taxa Selic, spread bancário, crescimento do crédito nominal) como contexto necessário para interpretar os indicadores de fragilidade"
+  },
+  {
+   "area": "A6",
+   "problema": "A definição de \"empresas zumbis\" depende de dados microeconômicos raramente disponíveis em economias emergentes, mas não há plano claro de substituição quando dados faltam além dos proxies mencionados",
+   "falta": "Deve-se estabelecer uma hierarquia de proxies válidos e documentar sua aplicabilidade em diferentes contextos emergentes, com critérios de aceitação explícitos"
+  }
+ ],
+ "erro": null,
+ "resposta": "DEFEITO | A1 definicao do evento e horizontes 24-48 meses | Ausência de definição clara e operacional do evento \"colapso\" ou \"grande recessão\" com critérios objetivos (ex: QoQ contracção ≥ 3% por 2 trimestres, PIB real abaixo de tendência por 2 anos) | Deve-se incluir uma definição padronizada e mensurável do evento-alvo, com base em dados oficiais (ex: BCE, FMI, Banco Mundial), para garantir consistência na identificação de casos\n\nDEFEITO | A9 estrategia de busca e cobertura 200+ | Falta especificação clara de estratégia de busca (palavras-chave, bases de dados, filtros temporais, idiomas) e critério de inclusão/exclusão para atingir cobertura mínima de 200 estudos | Deve-se detalhar a estratégia de busca (ex: Scopus, Web of Science, EconLit, Google Scholar com termos específicos) e o processo de triagem para garantir cobertura sistemática e replicável\n\nDEFEITO | A10 integridade das fontes e clareza de execucao | Ausência de diretrizes claras para verificar a autenticidade, atualização e acessibilidade dos dados primários e secundários citados nos estudos | Deve-se exigir que cada estudo indique DOI, link direto ou acesso público aos dados originais, além de validar a disponibilidade temporal dos indicadores\n\nDEFEITO | A3 monetaria, credito e financeiro | Indicadores financeiros corporativos são apresentados sem vinculação explícita ao contexto monetário e de crédito (ex: custo do crédito, política cambial, liquidez sistêmica) que poderiam influenciar sua interpretação | Deve-se integrar variáveis monetárias (taxa Selic, spread bancário, crescimento do crédito nominal) como contexto necessário para interpretar os indicadores de fragilidade\n\nDEFEITO | A6 empresas, familias e emprego | A definição de \"empresas zumbis\" depende de dados microeconômicos raramente disponíveis em economias emergentes, mas não há plano claro de substituição quando dados faltam além dos proxies mencionados | Deve-se estabelecer uma hierarquia de proxies válidos e documentar sua aplicabilidade em diferentes contextos emergentes, com critérios de aceitação explícitos",
+ "quando": "28/12 03:20"
+}

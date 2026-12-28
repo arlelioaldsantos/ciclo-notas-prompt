@@ -1,0 +1,37 @@
+{
+ "label": "crowllm:laguna-xs-2.1:free",
+ "tipo": "longo",
+ "trecho": 4,
+ "n_trechos": 5,
+ "ok": true,
+ "defeitos": [
+  {
+   "area": "A1",
+   "problema": "Ausência de definição operacional precisa de \"recessão\" ou \"crise\" (ex.: queda do PIB, índice de atividade econômica, ou critérios do BCB);",
+   "falta": "acrescentar critérios específicos (ex.: queda do PIB real > X%, queda do IVA, ou critérios do BCB para recessão brasileira)"
+  },
+  {
+   "area": "A9",
+   "problema": "Falta especificar como a \"bola de neve\" será executada (critérios de inclusão para referências citadas e trabalhos que citam);",
+   "falta": "acrescentar regras claras para seleção de estudos-chave (ex.: mínimo de X citações, relevância temática, ou critérios de validade metodológica)"
+  },
+  {
+   "area": "A1",
+   "problema": "Heterogeneidade de horizontes (24 a 48 meses) não é operationalizada nas strings de busca;",
+   "falta": "incluir termos específicos para horizontes (ex.: \"24-month ahead forecast\", \"48-month horizon\", \"medium-term forecasting\")"
+  },
+  {
+   "area": "A9",
+   "problema": "Não há diretriz para balancear as cotas entre blocos com evidência limitada (ex.: B11 choques globais) e blocos prioritários;",
+   "falta": "acrescentar regra de preenchimento de lacunas (ex.: registrar ausência de evidência em vez de completar com estudos fracos)"
+  },
+  {
+   "area": "A10",
+   "problema": "Falta verificar se as strings de busca cobrem variações metodológicas (ex.: modelos econométricos, machine learning, indicadores combinatórios);",
+   "falta": "acrescentar termos metodológicos (ex.: \"VAR model\", \"machine learning\", \"composite indicator\", \"ensemble forecast\")"
+  }
+ ],
+ "erro": null,
+ "resposta": "DEFEITO | A1 | Ausência de definição operacional precisa de \"recessão\" ou \"crise\" (ex.: queda do PIB, índice de atividade econômica, ou critérios do BCB); | acrescentar critérios específicos (ex.: queda do PIB real > X%, queda do IVA, ou critérios do BCB para recessão brasileira)\nDEFEITO | A9 | Falta especificar como a \"bola de neve\" será executada (critérios de inclusão para referências citadas e trabalhos que citam); | acrescentar regras claras para seleção de estudos-chave (ex.: mínimo de X citações, relevância temática, ou critérios de validade metodológica)\nDEFEITO | A1 | Heterogeneidade de horizontes (24 a 48 meses) não é operationalizada nas strings de busca; | incluir termos específicos para horizontes (ex.: \"24-month ahead forecast\", \"48-month horizon\", \"medium-term forecasting\")\nDEFEITO | A9 | Não há diretriz para balancear as cotas entre blocos com evidência limitada (ex.: B11 choques globais) e blocos prioritários; | acrescentar regra de preenchimento de lacunas (ex.: registrar ausência de evidência em vez de completar com estudos fracos)\nDEFEITO | A10 | Falta verificar se as strings de busca cobrem variações metodológicas (ex.: modelos econométricos, machine learning, indicadores combinatórios); | acrescentar termos metodológicos (ex.: \"VAR model\", \"machine learning\", \"composite indicator\", \"ensemble forecast\")",
+ "quando": "28/12 03:22"
+}
