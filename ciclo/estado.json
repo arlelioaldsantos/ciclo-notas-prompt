@@ -7,7 +7,7 @@
   "v022_S5": "versoes/prompt_v022_S5.txt",
   "v082_MATRIZ": "versoes/prompt_v082_MATRIZ.txt"
  },
- "ciclo": 92,
+ "ciclo": 93,
  "fase": "inicio",
  "estrategias_anteriores": [
   "rodada anterior: revisao manual v3",
@@ -4743,7 +4743,7 @@
    "fim": "28/12 11:21"
   }
  ],
- "ger_idx": 10,
+ "ger_idx": 0,
  "est_idx": 2,
  "falhas_estrategia": {},
  "ger_falhas": {
@@ -4765,7 +4765,7 @@
   "inferaft:deepseek-v4.1-flash": "cota diaria esgotada: HTTP 429: {\"error\":{\"message\":\"Free tier is busy. Try again shortly.\",\"type\":\"rate_limit_error\",\"code\":\"free_daily_busy\"},\"request_id\":\"9abf4ca4-0a91-",
   "regolo:qwen3.8-27b": "watchdog 240s exceeded",
   "tokenharbor:deepseek-v4-flash:free": "HTTP 429: {\"error\":{\"message\":\"You've used this period's free allowance. Your next rolling 7-day period starts on 29 Dec 2026 at 14:32 UTC. Use the paid model 'deepseek-v4-flash' to keep going, or sub",
-  "requesty:google/gemma-4-31b-it": "prazo",
+  "requesty:google/gemma-4-31b-it": "HTTP 429: {\"error\":{\"origin\":\"provider\",\"message\":\"The provider is rate-limiting requests for this model. All fallbacks were exhausted, retry shortly or add more providers/models to your routing polic",
   "sealion:aisingapore/Nemotron-SEA-LION-v4.8-120B-A12B": "watchdog 240s exceeded",
   "tokenharbor:deepseek-v4.1-flash:free": "HTTP 429: {\"error\":{\"message\":\"You've used this period's free allowance. Your next rolling 7-day period starts on 29 Dec 2026 at 14:32 UTC. Use the paid model 'deepseek-v4.1-flash' to keep going, or s",
   "regolo:glm5.3": "watchdog 240s exceeded"
@@ -4779,11 +4779,11 @@
  },
  "inicio": "24/12 00:36",
  "github": {
-  "job_aberto": "52295982734-1-1798461272",
-  "minutos_job_parcial": 322,
-  "minutos_usados": 3306,
+  "job_aberto": "52352381726-1-1798480525",
+  "minutos_job_parcial": 7,
+  "minutos_usados": 3313,
   "teto_minutos": 1000000.0,
-  "minutos_fechados": 2984,
+  "minutos_fechados": 3306,
   "jobs": [
    {
     "job": "51576466028-1-1798112095",
@@ -4832,6 +4832,11 @@
    },
    {
     "job": "52245577472-1-1798441864",
+    "minutos": 322,
+    "fim": "interrompido"
+   },
+   {
+    "job": "52295982734-1-1798461272",
     "minutos": 322,
     "fim": "interrompido"
    }
@@ -5012,5 +5017,12 @@
  ],
  "matriz_idx": 3,
  "pacote_para": "v082_MATRIZ",
- "pacote_ultimo_ciclo": 92
+ "pacote_ultimo_ciclo": 92,
+ "em_curso": {
+  "ciclo": 93,
+  "dir": "ciclo/ciclo_093",
+  "fase": "gerando",
+  "vigente_antes": "v082_MATRIZ",
+  "inicio": "28/12 14:59"
+ }
 }
