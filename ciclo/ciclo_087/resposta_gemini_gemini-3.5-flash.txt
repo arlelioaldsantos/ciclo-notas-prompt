@@ -1,0 +1,72 @@
+<<<SUBSTITUIR
+Para cada evento, registre definição da literatura, regra de datação e mês/trimestre de início. Todos os limiares são ESCOLHAS A TESTAR; registre também limiares relativos à volatilidade histórica do país (múltiplos do desvio-padrão da variação do PIB ou do câmbio).
+===POR
+Para cada evento, registre definição da literatura, regra de datação e mês/trimestre de início. O horizonte de 24 a 48 meses deve ser rigorosamente medido a partir da data de disponibilidade real do indicador até a data de INÍCIO (deflagração) do evento, e não até o seu pico ou vale acumulado. Todos os limiares são ESCOLHAS A TESTAR; registre também limiares relativos à volatilidade histórica do país (múltiplos do desvio-padrão da variação do PIB ou do câmbio). Aplique os seguintes limiares e critérios de datação com exemplos numéricos concretos:
+- Recessão: queda de 3% do PIB real em 6 trimestres consecutivos ou 2 trimestres consecutivos de variação negativa.
+- Grande recessão: queda acumulada de pelo menos 3% a 5% do PIB real em 6 a 8 trimestres.
+- Colapso (Crise Sistêmica): queda do PIB acumulada >= 8% em 12 trimestres ou grande recessão combinada com falência/socorro de > 30% do sistema financeiro.
+- Crise bancária: aumento >= 20% nos NPLs (créditos inadimplentes) somado à queda >= 2% do crédito total, corridas ou socorro estatal.
+- Crise de dívida soberana: default, reestruturação com haircut, ou spread de CDS soberano >= 300 bps acima da média histórica de 5 anos.
+>>>FIM
+
+<<<SUBSTITUIR
+O estudo deve especificar como diferentes ciclos (ciclo de negócios, ciclo de crédito financeiro, ciclo de commodities e ciclo político-orçamentário) se sobrepõem e interagem. Registre se a crise resulta do desacoplamento entre o ciclo de crédito (mais longo, 8 a 15 anos) e o ciclo de negócios (mais curto, 3 a 5 anos), gerando desaceleração severa quando a fase de desalavancagem coincide com o vale do ciclo de negócios. Exija, quando o estudo permitir, métricas operacionais de datação de cada ciclo (ex.: hiato crédito/PIB para o ciclo de crédito; pico-vale para o ciclo de negócios; termos de troca para o ciclo de commodities; ano eleitoral e regras fiscais para o político-orçamentário). Se o estudo não operacionalizar a sobreposição, registre "não mensurável" e especifique a lacuna.
+===POR
+O estudo deve especificar como os quatro ciclos (ciclo de negócios 3-5 anos, ciclo de crédito 8-15 anos, ciclo de commodities e ciclo político-orçamentário) se sobrepõem e interagem no horizonte de 24 a 48 meses.
+PROTOCOLO OPERACIONAL DE DATAÇÃO DE CICLOS:
+1. Regra de escolha de datação: aplique prioritariamente o algoritmo de Harding-Pagan (picos/vales em frequência trimestral com janela mínima de 6 trimestres por ciclo completo), fallback para cronologias oficiais (ex.: CODACE) ou filtro HP unilateral de frequência trimestral (lambda = 1600 para PIB e lambda = 25000 para crédito). A mesma metodologia deve ser replicável para todos os países da amostra.
+2. Indicadores macro-operacionais por ciclo: ciclo de negócios (PIB real, hiato do produto, produção industrial, PMI, vendas no varejo, consumo de energia e índice antecedente composto CLI/IBC-Br); ciclo de crédito (hiato crédito/PIB, crescimento real do crédito e DSR); ciclo de commodities (termos de troca e preço real de exportações); ciclo político (anos até eleição e regra fiscal).
+3. Regra de combinação e desacoplamento: exija uma fórmula de agregação ponderada dos ciclos ou quantificação do desacoplamento (ex.: sobreposição temporal < 12 meses entre o pico do crédito e o vale do PIB real, ou defasagem média entre picos > 6 trimestres). Se o estudo não apresentar fórmula explicita, proíba a saída "não mensurável" sem a criação de um índice sintético de desacoplamento baseado no desvio cruzado das fases. Em estudos puramente conceituais/narrativos, aceite proxies qualitativas justificadas, reduzindo o grau de evidência para B ou C e registrando a lacuna.
+>>>FIM
+
+<<<SUBSTITUIR
+B1 Externo: juros e taxas longas de economias desenvolvidas, índice do dólar, aversão a risco (VIX, prêmios de risco), fluxos de capital, conta corrente, balança de pagamentos detalhada (transferências de renda, serviços, erros e omissões), dívida externa de curto prazo sobre reservas, reservas em meses de importação e qualidade/liquidez das reservas internacionais, posição de investimento internacional, EMBI e CDS soberano. Para cada indicador, registre o mecanismo que o liga a uma defasagem de 24 a 48 meses (ex.: aperto de liquidez global, real apreciado e deterioração de conta corrente acumulando-se antes da crise).
+===POR
+B1 Externo: juros e taxas longas de economias desenvolvidas, índice do dólar, aversão a risco e flight-to-safety (VIX, EMBI spread, fluxos líquidos de portfólio, índice de condições financeiras globais do BIS), composição dos fluxos de capital (proporção de IED versus capital volátil de curto prazo), conta corrente, balança de pagamentos detalhada (transferências de renda, serviços, erros e omissões), dívida externa de curto prazo sobre reservas, descasamento cambial e pecado original (original sin em moeda estrangeira), reservas em meses de importação, liquidez das reservas e posição de investimento internacional. Para cada indicador, registre o mecanismo de transmissão explícito de 24 a 48 meses (ex.: dívida de curto prazo/reservas > 150% em t gera vulnerabilidade a sudden stops em t+24/48; aperto monetário global em t reduz liquidez e força depreciação e ajuste recessivo em t+36).
+>>>FIM
+
+<<<SUBSTITUIR
+B8 Commodities e termos de troca: índices de commodities, termos de troca, petróleo, concentração de exportações; inclua choques de oferta e de demanda mundial e seus canais de transmissão.
+===POR
+B8 Commodities e termos de troca: índices de commodities, volatilidade de preços, termos de troca, petróleo, concentração de exportações. Exija a decomposição explícita entre choques de oferta global (ex.: restrições de produção/OPEP) e choques de demanda global (ex.: PMI industrial mundial), detalhando os mecanismos de transmissão para 24-48 meses: choques de demanda negativa reduzem receita fiscal e exportações, acionando ajuste fiscal recessivo em t+24; choques de oferta provocam valorização cambial temporária seguida de perda de competitividade e colapso do investimento em t+36.
+>>>FIM
+
+<<<SUBSTITUIR
+B6/B7 — EMPRESAS, FAMÍLIAS E EMPREGO (DETALHAMENTO OBRIGATÓRIO DE FRAGILIDADE, INFORMALIDADE E FALLBACKS)
+Mecanismo de transmissão 24-48m: A deterioração do balanço microeconômico (acúmulo de dívidas a juros altos, compressão de margens e rigidez no emprego) é um processo de gestação lenta. O comprometimento financeiro inicial não gera inadimplência imediata, mas exaure a capacidade de absorção de choques de empresas e famílias 2 a 4 anos antes do colapso.
+===POR
+B6/B7 — EMPRESAS, FAMÍLIAS, INVESTIMENTO E EMPREGO (DETALHAMENTO OBRIGATÓRIO DE B7)
+Mecanismo de transmissão 24-48m: A deterioração do balanço microeconômico, a queda da produtividade e o encolhimento do investimento produtivo são processos de gestação lenta. A contração do capital exaure a capacidade de absorção de choques 2 a 4 anos antes do colapso. O contraste com períodos vulneráveis sem crise é obrigatório para B6 e B7 (verificar se a elevação do endividamento ou queda do investimento também ocorreu em períodos sem recessão). É permitido o uso de painéis curtos de microdados de firmas, desde que agregados por coortes, setores ou porte.
+Especificação formal do Bloco B7 (Investimento e Produtividade):
+  (a) Investimento Agregado: Taxa de Investimento Formação Bruta de Capital Fixo / PIB, investimento em construção civil e máquinas/equipamentos;
+  (b) Investimento Corporativo: Capex corporativo / Ativo Total e intenção de investimento industrial;
+  (c) Produtividade: Crescimento da Produtividade Total dos Fatores (PTF) e produtividade do trabalho por setor.
+>>>FIM
+
+<<<SUBSTITUIR
+INTERAÇÃO DENTRO DE B10 E COM OUTROS BLOCOS (OBRIGATÓRIO):
+Registre se o estudo avalia a interação quantitativa entre variáveis políticas e macroeconômicas — por exemplo, polarização × independência do BC; fragmentação × cumprimento de regras fiscais; incerteza × investimento; risco institucional × prêmio de risco soberano. Se o estudo reportar coeficientes de interação, transcreva a ideia central e o sinal. Se a interação não for mensurável econometricamente no estudo, registre "não mensurável" e especifique a lacuna (ex.: amostra pequena, ausência de variação exógena, dados indisponíveis).
+===POR
+INTERAÇÃO DENTRO DE B10 E COM OUTROS BLOCOS (OBRIGATÓRIO):
+Registre se o estudo avalia a interação entre variáveis políticas e macroeconômicas (ex.: polarização × independência do BC; fragmentação × cumprimento de regras fiscais; incerteza × investimento; risco institucional × prêmio de risco soberano). Se o estudo reportar coeficientes de interação econométrica, transcreva a ideia central e o sinal. Quando a interação quantitativa econométrica formal não for possível por restrição de dados ou amostra pequena, admita síntese qualitativa via Análise Qualitativa Comparativa (QCA) ou estudos de caso comparados em vez de marcar meramente "não mensurável", e exija obrigatoriamente o contraste com episódios de estabilidade política ou reformas sem crise (Eixo S5).
+>>>FIM
+
+<<<SUBSTITUIR
+- Estabilidade Cross-Country e Quebras Estruturais: Registre se o modelo foi testado em mudanças de regime cambial/monetário e se os parâmetros se mantêm estáveis entre economias emergentes comparáveis.
+- Amostra Mínima e Desbalanceamento: Registre o número de eventos positivos (crises) e negativos (não crises) usados na estimação. Se houver menos de 10 eventos positivos ou forte desbalanceamento, verifique se o estudo aplicou métodos apropriados (amostragem, ponderação, penalização, EWS não paramétrico). Sem tratamento explícito, o grau de evidência máximo é B.
+===POR
+- Estabilidade Cross-Country e Quebras Estruturais: Registre se o modelo aplicou testes formais de quebra estrutural (ex.: teste de Chow, Quandt-Andrews ou Sup-F) para mudanças de regime cambial e monetário, verificando a estabilidade dos parâmetros entre economias emergentes comparáveis.
+- Amostra Mínima e Desbalanceamento: Registre o número de eventos positivos (crises) e negativos (não crises) usados na estimação. Se houver forte desbalanceamento de dados, verifique se o estudo aplicou técnicas específicas de tratamento (ex.: amostragem SMOTE, undersampling, penalização de probabilidade via logit de eventos raros de King-Zeng, ou matriz de custos). Caso o estudo de aprendizado de máquina ou econométrico não aplique tratamento para desbalanceamento extremo, aplique rebaixamento automático do grau de evidência para C.
+>>>FIM
+
+<<<SUBSTITUIR
+  (i) a string booleana utilizada, com aspas e operadores AND/OR, por exemplo: ("early warning" OR "leading indicators") AND ("currency crisis" OR "sudden stops") AND (Brazil OR "Latin America" OR "emerging markets") AND ("24 months" OR "48 months" OR horizon);
+  (ii) filtros aplicados (idioma, tipo de publicação, período de publicação);
+  (iii) número de resultados obtidos e quantos foram triados;
+  (iv) base consultada. Esse registro é obrigatório na coluna "observacoes" ou em lista anexa ao lote.
+===POR
+  (i) a string booleana utilizada, com aspas e operadores AND/OR, expandindo obrigatoriamente os termos de horizonte em inglês com "medium-term", "2-year", "4-year", "24-48 months", por exemplo: ("early warning" OR "leading indicators" OR "medium-term") AND ("currency crisis" OR "sudden stops" OR "recession forecasting") AND (Brazil OR "Latin America" OR "emerging markets") AND ("24 months" OR "48 months" OR "2-year" OR "4-year");
+  (ii) filtros aplicados (idioma: inglês, português, espanhol; tipo de publicação: artigos, working papers, teses; período de publicação: 1990-2026);
+  (iii) número de resultados obtidos e teto máximo de triagem fixado em top 100 hits mais relevantes por string para garantir reprodutibilidade;
+  (iv) base consultada. Esse registro é obrigatório na coluna "observacoes" ou em lista anexa ao lote.
+>>>FIM

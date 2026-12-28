@@ -99,7 +99,8 @@
   "ciclo 83: S1 por regolo:glm5.3",
   "ciclo 84: S2 por zai:glm-4.7-flash",
   "ciclo 85: S3 por regolo:qwen3.5-122b",
-  "ciclo 86: S4 por sealion:aisingapore/Nemotron-SEA-LION-v4.8-120B-A12B"
+  "ciclo 86: S4 por sealion:aisingapore/Nemotron-SEA-LION-v4.8-120B-A12B",
+  "ciclo 87: S5 por gemini:gemini-3.5-flash"
  ],
  "historico": [
   {
@@ -4193,10 +4194,25 @@
    ],
    "resultado": "vigente mantida apos votos acumulados (51 pares, ganho 0.039, limiar 0.17; alvo de pares atingido)",
    "fim": "28/12 04:56"
+  },
+  {
+   "ciclo": 87,
+   "inicio": "28/12 05:06",
+   "vigente_antes": "v082_MATRIZ",
+   "dir": "ciclo/ciclo_087",
+   "gerador": "gemini:gemini-3.5-flash",
+   "estrategia": "S5",
+   "problemas": [
+    "regolo:gpt-oss-120b: numeros novos (possivelmente inventados): 0,5, 1,5, 1600, 50",
+    "gemini:gemini-3.5-flash: numeros novos (possivelmente inventados): 100, 1600, 25000, 300"
+   ],
+   "resultado": "candidata rejeitada na validação",
+   "candidata": "rejeitada",
+   "fim": "28/12 05:33"
   }
  ],
- "ger_idx": 7,
- "est_idx": 4,
+ "ger_idx": 16,
+ "est_idx": 5,
  "falhas_estrategia": {},
  "ger_falhas": {
   "groq:openai/gpt-oss-120b": "contexto pequeno: HTTP 413: {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-120b` in organization `[org]` service tier `on_demand` on tokens per minute",
@@ -4218,7 +4234,8 @@
   "regolo:qwen3.8-27b": "watchdog 240s exceeded",
   "tokenharbor:deepseek-v4-flash:free": "HTTP 429: {\"error\":{\"message\":\"You've used this period's free allowance. Your next rolling 7-day period starts on 29 Dec 2026 at 14:32 UTC. Use the paid model 'deepseek-v4-flash' to keep going, or sub",
   "requesty:google/gemma-4-31b-it": "HTTP 429: {\"error\":{\"origin\":\"provider\",\"message\":\"The provider is rate-limiting requests for this model. All fallbacks were exhausted, retry shortly or add more providers/models to your routing polic",
-  "sealion:aisingapore/Nemotron-SEA-LION-v4.8-120B-A12B": "watchdog 240s exceeded"
+  "sealion:aisingapore/Nemotron-SEA-LION-v4.8-120B-A12B": "watchdog 240s exceeded",
+  "tokenharbor:deepseek-v4.1-flash:free": "HTTP 429: {\"error\":{\"message\":\"You've used this period's free allowance. Your next rolling 7-day period starts on 29 Dec 2026 at 14:32 UTC. Use the paid model 'deepseek-v4.1-flash' to keep going, or s"
  },
  "avaliacoes_completas": {
   "v2": "rodada1_v2",
@@ -4230,8 +4247,8 @@
  "inicio": "24/12 00:36",
  "github": {
   "job_aberto": "52245577472-1-1798441864",
-  "minutos_job_parcial": 82,
-  "minutos_usados": 2744,
+  "minutos_job_parcial": 87,
+  "minutos_usados": 2749,
   "teto_minutos": 1000000.0,
   "minutos_fechados": 2662,
   "jobs": [
@@ -4455,12 +4472,5 @@
  "matriz_tentada": [
   "v022_S5"
  ],
- "matriz_idx": 3,
- "em_curso": {
-  "ciclo": 87,
-  "dir": "ciclo/ciclo_087",
-  "fase": "gerando",
-  "vigente_antes": "v082_MATRIZ",
-  "inicio": "28/12 05:06"
- }
+ "matriz_idx": 3
 }
