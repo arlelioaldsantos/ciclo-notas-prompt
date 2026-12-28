@@ -1,0 +1,57 @@
+{
+ "label": "blockrun:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning",
+ "tentativas": [
+  {
+   "t": "28/12 00:29:46",
+   "texto": "{\"A1\": {\"nota\": 9.5, \"defeito\": \"Limiares de evento e horizonte são deliberadamente abertos ('escolhas a testar'), o que pode introduzir subjetividade se não for acompanhado de critérios de seleção consistentes em toda a revisão.\"}, \"A2\": {\"nota\": 8.8, \"defeito\": \"A integração de ciclos é descrita conceitualmente, mas a operacionalização prática de métricas como 'hiato crédito/PIB' ou 'pico-vale' para países emergentes não vem com fórmulas ou exemplos numéricos no texto, ficando no nível de descrição de requisitos.\"}, \"A3\": {\"nota\": 8.9, \"defeito\": \"Bloco B4 dedica grande espaço a definições de empresas zumbis e ICR, mas a transmissão via shadow banking em economias emergentes recebe menos atenção detalhada, embora fallbacks sejam listados.\"}, \"A4\": {\"nota\": 9.0, \"defeito\": \"O indicador de 'necessidade grossa de financiamento' e 'prêmio pago sobre títulos prefixados' são bem definidos, mas a aplicação prática para calcular o estresse doméstico em países com mercados de títulos ainda em desenvolvimento pode exigir dados que o texto reconhece como às vezes indisponíveis, sem uma fórmula de substituição única.\"}, \"A5\": {\"nota\": 8.7, \"defeito\": \"A ligação explícita de cada indicador ao horizonte 24-48m através de mecanismos de transmissão é, em alguns casos, mais qualitativa do que quantitativa; o texto fornece exemplos (ex.: aperto de liquidez global, real apreciado e deterioração de conta corrente), mas não estabelece um modelo unificado de defasagem para todos os indicadores externos.\"}, \"A6\": {\"nota\": 9.0, \"defeito\": \"A definição stricta de empresas zumbis (ICR<1 por 3 anos consecutivos, idade>10) pode ser inaplicável a muitos setores de economias emergentes com práticas contábeis variadas; embora o texto forneça proxies, a transição entre a definição canônica e os proxies não vem com métricas de erro ou viés quantificadas.\"}, \"A7\": {\"nota\": 9.5, \"defeito\": \"A distinção entre de jure e de facto independência do BC é rigorosa, mas o texto pode sobreprescrever métricas para países com dados limitados, e o protocolo de fallback, embora listado, pode ser mais difícil de implementar na prática para todos os índices indicados.\"}, \"A8\": {\"nota\": 9.0, \"defeito\": \"Embora cubra validação OOS, dados tempo real vs revisados, superajuste, métricas, faltam simulações ou exemplos de aplicação a conjuntos de dados de países emergentes com amostras pequenas, o que é crítico para a meta.\"}, \"A9\": {\"nota\": 9.0, \"defeito\": \"O protocolo assume capacidade de busca em tempo real em bases de dados; o texto é um prompt, não uma busca executada, então avaliar sua cobertura real de 200+ estudos é mudo—como blueprint, está denso mas pode subpeso literatura cinzenta em línguas não-inglesas além das strings listadas.\"}, \"A10\": {\"nota\": 9.0, \"defeito\": \"Regras são claras, mas a execução em lotes assume memória/estado de rastreamento de ferramenta; o prompt nota essa limitação mas não resolve totalmente como manter deduplicação estado across 50 linhas/JSON sem rastreamento externo.\"}}\n\nPARA_10_FALTA | A5 | O texto lista muitos indicadores externos e menciona mecanismos de transmissão com exemplos, mas a defasagem de 24-48 meses é ilustrada caso a caso em vez de através de um framework sistemático e unificado de lag entre indicadores, deixando lacuna na modelagem unificada de defasagens para a área A5 chegar a 10.",
+   "status": "recebida"
+  }
+ ],
+ "valido": true,
+ "notas": {
+  "A1": {
+   "nota": 9.5,
+   "defeito": "Limiares de evento e horizonte são deliberadamente abertos ('escolhas a testar'), o que pode introduzir subjetividade se não for acompanhado de critérios de seleção consistentes em toda a revisão."
+  },
+  "A2": {
+   "nota": 8.8,
+   "defeito": "A integração de ciclos é descrita conceitualmente, mas a operacionalização prática de métricas como 'hiato crédito/PIB' ou 'pico-vale' para países emergentes não vem com fórmulas ou exemplos numéricos no texto, ficando no nível de descrição de requisitos."
+  },
+  "A3": {
+   "nota": 8.9,
+   "defeito": "Bloco B4 dedica grande espaço a definições de empresas zumbis e ICR, mas a transmissão via shadow banking em economias emergentes recebe menos atenção detalhada, embora fallbacks sejam listados."
+  },
+  "A4": {
+   "nota": 9.0,
+   "defeito": "O indicador de 'necessidade grossa de financiamento' e 'prêmio pago sobre títulos prefixados' são bem definidos, mas a aplicação prática para calcular o estresse doméstico em países com mercados de títulos ainda em desenvolvimento pode exigir dados que o texto reconhece como às vezes indisponíveis, sem uma fórmula de substituição única."
+  },
+  "A5": {
+   "nota": 8.7,
+   "defeito": "A ligação explícita de cada indicador ao horizonte 24-48m através de mecanismos de transmissão é, em alguns casos, mais qualitativa do que quantitativa; o texto fornece exemplos (ex.: aperto de liquidez global, real apreciado e deterioração de conta corrente), mas não estabelece um modelo unificado de defasagem para todos os indicadores externos."
+  },
+  "A6": {
+   "nota": 9.0,
+   "defeito": "A definição stricta de empresas zumbis (ICR<1 por 3 anos consecutivos, idade>10) pode ser inaplicável a muitos setores de economias emergentes com práticas contábeis variadas; embora o texto forneça proxies, a transição entre a definição canônica e os proxies não vem com métricas de erro ou viés quantificadas."
+  },
+  "A7": {
+   "nota": 9.5,
+   "defeito": "A distinção entre de jure e de facto independência do BC é rigorosa, mas o texto pode sobreprescrever métricas para países com dados limitados, e o protocolo de fallback, embora listado, pode ser mais difícil de implementar na prática para todos os índices indicados."
+  },
+  "A8": {
+   "nota": 9.0,
+   "defeito": "Embora cubra validação OOS, dados tempo real vs revisados, superajuste, métricas, faltam simulações ou exemplos de aplicação a conjuntos de dados de países emergentes com amostras pequenas, o que é crítico para a meta."
+  },
+  "A9": {
+   "nota": 9.0,
+   "defeito": "O protocolo assume capacidade de busca em tempo real em bases de dados; o texto é um prompt, não uma busca executada, então avaliar sua cobertura real de 200+ estudos é mudo—como blueprint, está denso mas pode subpeso literatura cinzenta em línguas não-inglesas além das strings listadas."
+  },
+  "A10": {
+   "nota": 9.0,
+   "defeito": "Regras são claras, mas a execução em lotes assume memória/estado de rastreamento de ferramenta; o prompt nota essa limitação mas não resolve totalmente como manter deduplicação estado across 50 linhas/JSON sem rastreamento externo."
+  }
+ },
+ "fundo": {
+  "dia": "2026-12-28",
+  "rodadas": 1
+ }
+}

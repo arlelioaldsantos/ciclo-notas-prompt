@@ -1,0 +1,57 @@
+{
+ "label": "apisfreellm:free-ai",
+ "tentativas": [
+  {
+   "t": "28/12 00:29:03",
+   "texto": "{\"A1\": {\"nota\": 9.5, \"defeito\": \"A definição de 'grande recessão' e 'colapso' é robusta, mas a integração de ciclos na seção 1 é mais descritiva do que operacionalmente definida para a extração de dados, faltando uma métrica única de 'sobreposição de ciclos' para classificar os estudos.\"}, \"A2\": {\"nota\": 9.0, \"defeito\": \"A integração de ciclos econômicos e financeiros é bem conceituada, mas o prompt não exige explicitamente a extração de dados sobre a correlação entre os ciclos de crédito e negócios nos estudos incluídos, limitando a análise de interação.\"}, \"A3\": {\"nota\": 9.5, \"defeito\": \"Os blocos B3 e B4 são bem detalhados, mas a definição de 'hiato crédito/PIB' e 'alavancagem bancária' poderia ser mais específica quanto aos limiares de alerta (ex.: 10% do PIB) para padronizar a extração.\"}, \"A4\": {\"nota\": 9.0, \"defeito\": \"O bloco B2 é abrangente, mas a distinção entre 'estresse doméstico' e 'crise de dívida externa' para economias com dívida local poderia ser mais explícita na tabela de extração, exigindo campos separados para cada tipo de estresse.\"}, \"A5\": {\"nota\": 9.0, \"defeito\": \"Os blocos B1 e B8 são bem definidos, mas a métrica de 'reservas em meses de importação' e 'qualidade das reservas' não é padronizada na tabela de extração, o que pode levar a inconsistências na comparação entre estudos.\"}, \"A6\": {\"nota\": 9.5, \"defeito\": \"Os blocos B6/B7 são extremamente detalhados, incluindo fallbacks e definições de 'empresas zumbis', mas a métrica de 'informalidade' como amortecedor pré-crise não é claramente operacionalizada na tabela de extração.\"}, \"A7\": {\"nota\": 9.0, \"defeito\": \"O bloco B10 é muito detalhado, mas a interação entre variáveis políticas e macroeconômicas (ex.: polarização × independência do BC) não é um campo obrigatório na tabela de extração, apenas registrado como 'não mensurável' se ausente.\"}, \"A8\": {\"nota\": 9.5, \"defeito\": \"A seção 5 cobre bem os métodos econométricos, mas a métrica de 'razão ruído-sinal' e 'Brier Score' não são campos obrigatórios na tabela de extração, o que pode levar à perda de informações críticas sobre a qualidade das previsões.\"}, \"A9\": {\"nota\": 9.0, \"defeito\": \"A estratégia de busca é robusta, mas a meta de 200 estudos é alta e pode levar à inclusão de estudos de menor qualidade se as cotas forem rígidas; o prompt não especifica um critério de 'qualidade mínima' para os estudos incluídos além do grau de evidência.\"}, \"A10\": {\"nota\": 9.5, \"defeito\": \"As regras de integridade são fortes, mas a verificação de DOI/URL é feita apenas ao final, o que pode levar a retrabalho se um estudo for incluído e depois descoberto como inválido; uma verificação prévia seria mais eficiente.\"}}\n\nPARA_10_FALTA | A2 | Adicionar um campo na tabela de extração para a correlação entre os ciclos de crédito e negócios, permitindo a quantificação da interação entre esses ciclos nos estudos incluídos.",
+   "status": "recebida"
+  }
+ ],
+ "valido": true,
+ "notas": {
+  "A1": {
+   "nota": 9.5,
+   "defeito": "A definição de 'grande recessão' e 'colapso' é robusta, mas a integração de ciclos na seção 1 é mais descritiva do que operacionalmente definida para a extração de dados, faltando uma métrica única de 'sobreposição de ciclos' para classificar os estudos."
+  },
+  "A2": {
+   "nota": 9.0,
+   "defeito": "A integração de ciclos econômicos e financeiros é bem conceituada, mas o prompt não exige explicitamente a extração de dados sobre a correlação entre os ciclos de crédito e negócios nos estudos incluídos, limitando a análise de interação."
+  },
+  "A3": {
+   "nota": 9.5,
+   "defeito": "Os blocos B3 e B4 são bem detalhados, mas a definição de 'hiato crédito/PIB' e 'alavancagem bancária' poderia ser mais específica quanto aos limiares de alerta (ex.: 10% do PIB) para padronizar a extração."
+  },
+  "A4": {
+   "nota": 9.0,
+   "defeito": "O bloco B2 é abrangente, mas a distinção entre 'estresse doméstico' e 'crise de dívida externa' para economias com dívida local poderia ser mais explícita na tabela de extração, exigindo campos separados para cada tipo de estresse."
+  },
+  "A5": {
+   "nota": 9.0,
+   "defeito": "Os blocos B1 e B8 são bem definidos, mas a métrica de 'reservas em meses de importação' e 'qualidade das reservas' não é padronizada na tabela de extração, o que pode levar a inconsistências na comparação entre estudos."
+  },
+  "A6": {
+   "nota": 9.5,
+   "defeito": "Os blocos B6/B7 são extremamente detalhados, incluindo fallbacks e definições de 'empresas zumbis', mas a métrica de 'informalidade' como amortecedor pré-crise não é claramente operacionalizada na tabela de extração."
+  },
+  "A7": {
+   "nota": 9.0,
+   "defeito": "O bloco B10 é muito detalhado, mas a interação entre variáveis políticas e macroeconômicas (ex.: polarização × independência do BC) não é um campo obrigatório na tabela de extração, apenas registrado como 'não mensurável' se ausente."
+  },
+  "A8": {
+   "nota": 9.5,
+   "defeito": "A seção 5 cobre bem os métodos econométricos, mas a métrica de 'razão ruído-sinal' e 'Brier Score' não são campos obrigatórios na tabela de extração, o que pode levar à perda de informações críticas sobre a qualidade das previsões."
+  },
+  "A9": {
+   "nota": 9.0,
+   "defeito": "A estratégia de busca é robusta, mas a meta de 200 estudos é alta e pode levar à inclusão de estudos de menor qualidade se as cotas forem rígidas; o prompt não especifica um critério de 'qualidade mínima' para os estudos incluídos além do grau de evidência."
+  },
+  "A10": {
+   "nota": 9.5,
+   "defeito": "As regras de integridade são fortes, mas a verificação de DOI/URL é feita apenas ao final, o que pode levar a retrabalho se um estudo for incluído e depois descoberto como inválido; uma verificação prévia seria mais eficiente."
+  }
+ },
+ "fundo": {
+  "dia": "2026-12-28",
+  "rodadas": 1
+ }
+}

@@ -1,0 +1,57 @@
+{
+ "label": "mistral:ministral-3b-latest",
+ "tentativas": [
+  {
+   "t": "28/12 00:28:26",
+   "texto": "```json\n{\n    \"A1\": {\"nota\": 9.7, \"defeito\": \"Falta especificação detalhada de limiares relativos à volatilidade histórica em alguns eventos (ex.: critérios para 'grande recessão' com queda acumulada do PIB per capita não são explicitados com base em séries históricas do Brasil). A definição de 'colapso' e 'crise sistêmica' poderia incluir mais exemplos de séries históricas de países comparáveis para padronização.\"},\n    \"A2\": {\"nota\": 9.3, \"defeito\": \"A integração de ciclos não aborda explicitamente a interação entre ciclos de crédito e negócios em casos específicos de crise, como o Brasil em 2015-2016, sem exemplos quantitativos de sobreposição temporal. A hierarquia de eventos sobrepostos é clara, mas a metodologia de datação de ciclos (ex.: hiato crédito/PIB) não é operacionalizada em todos os casos.\"},\n    \"A3\": {\"nota\": 8.9, \"defeito\": \"O bloco B3 (monetário) e B4 (crédito) são bem detalhados, mas a análise de 'shadow banking' e crédito não bancário (B4) não especifica como esses indicadores são operacionalizados em estudos brasileiros específicos, especialmente em períodos de crise. A defasagem de publicação de dados de crédito não é sempre destacada como um desafio crítico.\"},\n    \"A4\": {\"nota\": 9.1, \"defeito\": \"A abordagem fiscal/dívida (B2) é robusta, mas a discussão sobre 'estresse doméstico' na rolagem da dívida local (ex.: leilões desertos) não inclui exemplos de séries históricas do Brasil que mostrem padrões de crise prévia. A composição de dívida pós-fixada não é sempre comparada com períodos sem crise para validar o sinal esperado.\"},\n    \"A5\": {\"nota\": 8.5, \"defeito\": \"O bloco externo (B1) e câmbio (B5) são bem estruturados, mas a análise de 'pressão cambial' não especifica como é calculada em estudos brasileiros (ex.: uso de desvio-padrão do câmbio histórico ou de séries de reservas). A inclusão de commodities (B8) é boa, mas a discussão sobre termos de troca não aborda como são operacionalizados em estudos que contrastam crises e não-crise.\"},\n    \"A6\": {\"nota\": 8.2, \"defeito\": \"A abordagem de empresas/famílias/emprego (B6/B7) é detalhada, mas a inclusão de 'fallbacks' para dados de EBITDA é limitada em estudos que não usam séries históricas do Brasil. A discussão sobre informalidade não especifica como é operacionalizada em estudos que contrastam crises e períodos sem crise, especialmente em dados do IBGE/PNAD. A análise de 'custo unitário do trabalho' não é sempre comparada com casos sem crise.\"},\n    \"A7\": {\"nota\": 8.8, \"defeito\": \"O bloco B10 (política/instituições) é muito bem detalhado, mas a operacionalização de métricas como 'incerteza de política' (EPU) não especifica como são comparadas com períodos sem crise em estudos brasileiros. A discussão sobre 'turnover do BC' não aborda como é operacionalizada em estudos que contrastam crises e não-crise, especialmente em dados do BCB. A interação entre polarização e independência do BC não é sempre quantificada.\"},\n    \"A8\": {\"nota\": 8.0, \"defeito\": \"A seção de econometria é ampla, mas a validação fora da amostra (OOS) não especifica como são tratados estudos que usam dados de tempo real (vintages) em comparação com dados revisados. A discussão sobre 'salvaguardas contra sobreajuste' não aborda explicitamente como são aplicadas correções para múltiplos testes em estudos que contrastam crises e não-crise. A discussão sobre 'métricas reportadas' (ex.: AUROC) não é sempre comparada com estudos que usam métodos alternativos.\"},\n    \"A9\": {\"nota\": 7.8, \"defeito\": \"A estratégia de busca é robusta, mas a cobertura de literatura cinzenta (ex.: FMI, BIS) não é sempre detalhada em termos de strings de busca específicas para cada bloco/evento/horizonte. A bola de neve não é sempre aplicada de forma consistente em estudos que contrastam crises e não-crise, especialmente em bases como Google Scholar ou OpenAlex. A contagem de hits e triagem não é sempre documentada com detalhes de filtros aplicados.\"},\n    \"A10\": {\"nota\": 9.5, \"defeito\": \"A integridade das fontes é excelente, com regras claras para verificação de DOI/URL e exclusão de estudos sem evidência. A clareza de execução é alta, mas a documentação de desvios em relação ao protocolo inicial não é sempre detalhada em termos de estudos que não foram encontrados ou que não atenderam aos critérios. A execução em lotes planejada é clara, mas a lista acumulada de DOIs/títulos não é sempre atualizada em tempo real durante a execução.\"\n}\n```\n\n**PARA_10_FALTA | A6**: Falta uma **série histórica padronizada do Brasil** para definir limiares de fragilidade financeira de empresas (ex.: EBITDA/despesa financeira) e informalidade (ex.: taxa de transição formal-informal) em comparação com crises e períodos sem crise. Exemplo: usar dados do IBGE/PNAD para estabelecer um z-score de 2 desvios-padrão acima da média histórica para empresas zumbis ou informalidade crítica, e contrastar com casos como 2015-2016 ou 2020-2021.\n\n**PARA_10_FALTA | A8**: Falta especificar **como são tratados dados de tempo real (vintages) vs. revisados** em estudos que contrastam crises e não-crise, especialmente em economias emergentes como o Brasil. Exemplo: se um estudo usa dados de 2025 para prever crise de 2027, deve detalhar se isso introduz viés de antecipação ou se é válido para validação OOS. Além disso, a discussão sobre **métricas reportadas** (ex.: AUROC) deve incluir estudos que usam métodos alternativos (ex.: modelos de Markov-switching) para validar consistência.\n\n**PARA_10_FALTA | A9**: Falta uma **lista detalhada das strings de busca específicas por bloco/evento/horizonte** para cada base (ex.: Google Scholar, OpenAlex) e a contagem de hits/triagem por filtro aplicado (ex.: idioma, ano, tipo de publicação). Exemplo: para o bloco B6 (empresas/famílias), a string deve incluir termos como *\"leading indicators Brazil 24-48 months false alarms\"* em inglês/português/espanhol, com filtros por ano (ex.: 2000-2025) e tipo de publicação (ex.: \"peer-reviewed journal\" ou \"working paper\").\n\n**PARA_10_FALTA | A10**: Falta uma **análise crítica dos desvios em relação ao protocolo inicial** após cada lote, especialmente em estudos que não foram encontrados ou que não atenderam aos critérios. Exemplo: se um estudo sobre \"crise cambial no Brasil\" não foi localizado, deve ser documentado por que strings de busca falharam (ex.: uso de termos como *\"currency crisis Brazil 2015\"* sem incluir \"sudden stop\" ou \"devaluation\") e como isso afeta a cobertura do lote. Além disso, a execução em lotes deve incluir uma **lista dinâmica de DOIs/títulos revisados** após cada entrega, para evitar repetições ou omissões.",
+   "status": "recebida"
+  }
+ ],
+ "valido": true,
+ "notas": {
+  "A1": {
+   "nota": 9.7,
+   "defeito": "Falta especificação detalhada de limiares relativos à volatilidade histórica em alguns eventos (ex.: critérios para 'grande recessão' com queda acumulada do PIB per capita não são explicitados com base em séries históricas do Brasil). A definição de 'colapso' e 'crise sistêmica' poderia incluir mais exemplos de séries históricas de países comparáveis para padronização."
+  },
+  "A2": {
+   "nota": 9.3,
+   "defeito": "A integração de ciclos não aborda explicitamente a interação entre ciclos de crédito e negócios em casos específicos de crise, como o Brasil em 2015-2016, sem exemplos quantitativos de sobreposição temporal. A hierarquia de eventos sobrepostos é clara, mas a metodologia de datação de ciclos (ex.: hiato crédito/PIB) não é operacionalizada em todos os casos."
+  },
+  "A3": {
+   "nota": 8.9,
+   "defeito": "O bloco B3 (monetário) e B4 (crédito) são bem detalhados, mas a análise de 'shadow banking' e crédito não bancário (B4) não especifica como esses indicadores são operacionalizados em estudos brasileiros específicos, especialmente em períodos de crise. A defasagem de publicação de dados de crédito não é sempre destacada como um desafio crítico."
+  },
+  "A4": {
+   "nota": 9.1,
+   "defeito": "A abordagem fiscal/dívida (B2) é robusta, mas a discussão sobre 'estresse doméstico' na rolagem da dívida local (ex.: leilões desertos) não inclui exemplos de séries históricas do Brasil que mostrem padrões de crise prévia. A composição de dívida pós-fixada não é sempre comparada com períodos sem crise para validar o sinal esperado."
+  },
+  "A5": {
+   "nota": 8.5,
+   "defeito": "O bloco externo (B1) e câmbio (B5) são bem estruturados, mas a análise de 'pressão cambial' não especifica como é calculada em estudos brasileiros (ex.: uso de desvio-padrão do câmbio histórico ou de séries de reservas). A inclusão de commodities (B8) é boa, mas a discussão sobre termos de troca não aborda como são operacionalizados em estudos que contrastam crises e não-crise."
+  },
+  "A6": {
+   "nota": 8.2,
+   "defeito": "A abordagem de empresas/famílias/emprego (B6/B7) é detalhada, mas a inclusão de 'fallbacks' para dados de EBITDA é limitada em estudos que não usam séries históricas do Brasil. A discussão sobre informalidade não especifica como é operacionalizada em estudos que contrastam crises e períodos sem crise, especialmente em dados do IBGE/PNAD. A análise de 'custo unitário do trabalho' não é sempre comparada com casos sem crise."
+  },
+  "A7": {
+   "nota": 8.8,
+   "defeito": "O bloco B10 (política/instituições) é muito bem detalhado, mas a operacionalização de métricas como 'incerteza de política' (EPU) não especifica como são comparadas com períodos sem crise em estudos brasileiros. A discussão sobre 'turnover do BC' não aborda como é operacionalizada em estudos que contrastam crises e não-crise, especialmente em dados do BCB. A interação entre polarização e independência do BC não é sempre quantificada."
+  },
+  "A8": {
+   "nota": 8.0,
+   "defeito": "A seção de econometria é ampla, mas a validação fora da amostra (OOS) não especifica como são tratados estudos que usam dados de tempo real (vintages) em comparação com dados revisados. A discussão sobre 'salvaguardas contra sobreajuste' não aborda explicitamente como são aplicadas correções para múltiplos testes em estudos que contrastam crises e não-crise. A discussão sobre 'métricas reportadas' (ex.: AUROC) não é sempre comparada com estudos que usam métodos alternativos."
+  },
+  "A9": {
+   "nota": 7.8,
+   "defeito": "A estratégia de busca é robusta, mas a cobertura de literatura cinzenta (ex.: FMI, BIS) não é sempre detalhada em termos de strings de busca específicas para cada bloco/evento/horizonte. A bola de neve não é sempre aplicada de forma consistente em estudos que contrastam crises e não-crise, especialmente em bases como Google Scholar ou OpenAlex. A contagem de hits e triagem não é sempre documentada com detalhes de filtros aplicados."
+  },
+  "A10": {
+   "nota": 9.5,
+   "defeito": "A integridade das fontes é excelente, com regras claras para verificação de DOI/URL e exclusão de estudos sem evidência. A clareza de execução é alta, mas a documentação de desvios em relação ao protocolo inicial não é sempre detalhada em termos de estudos que não foram encontrados ou que não atenderam aos critérios. A execução em lotes planejada é clara, mas a lista acumulada de DOIs/títulos não é sempre atualizada em tempo real durante a execução."
+  }
+ },
+ "fundo": {
+  "dia": "2026-12-28",
+  "rodadas": 1
+ }
+}

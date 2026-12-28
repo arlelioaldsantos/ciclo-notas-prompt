@@ -1,0 +1,57 @@
+{
+ "label": "tokenharbor:mimo-v2.5:free",
+ "tentativas": [
+  {
+   "t": "28/12 00:31:52",
+   "texto": "{\"A1\": {\"nota\": 8.5, \"defeito\": \"Definições de evento são muito detalhadas e a classificação H0-H3/HX é rigorosa, mas os limiares numéricos (queda de 3-5%, duração de 6-8 trimestres, pressão cambial acima de 2-3 SD) carecem de citações à literatura que os estabeleceram.\"}, \"A2\": {\"nota\": 7.5, \"defeito\": \"A integração de ciclos (crédito 8-15 anos, negócios 3-5 anos, commodities, político-orçamentário) está presente mas é breva e sem tabela consolidada de indicadores macro por fase de ciclo; não há protocolo detalhado para registrar sobreposição de ciclos como B10 faz para política.\"}, \"A3\": {\"nota\": 8.5, \"defeito\": \"Cobertura forte de B3, B4 e B9 com indicadores específicos, mas o mecanismo de transmissão 24-48m para curva de juros, alavancagem bancária e liquidez sistêmica é menos explícito do que para B2 e B10.\"}, \"A4\": {\"nota\": 8.5, \"defeito\": \"B2 é muito bem detalhado com indicadores de dívida em moeda local, estresse doméstico na rolagem e r-g, mas não especifica como classificar estudos que tratam de estresse fiscal sem impacto direto no produto (grau de evidência).\"}, \"A5\": {\"nota\": 8.5, \"defeito\": \"Cobertura sólida em B1, B5 e B8 com mecanismos de transmissão 24-48m exigidos, mas o tratamento de qualidade/liquidez das reservas e a posição de investimento internacional carecem de métricas operacionais detalhadas.\"}, \"A6\": {\"nota\": 9.0, \"defeito\": \"Seção extremamente detalhada com operationalização de zumbis (ICR<1, >10 anos), fallbacks para emergentes, canais de informalidade e regra de exclusão flexível; pequena lacuna na definição operacional de DSR para famílias informais.\"}, \"A7\": {\"nota\": 9.0, \"defeito\": \"B10 é excecionalmente detalhado com jure/de facto separadas, protocolo de disponibilidade de dados, interação obrigatória e endogeneidade; falta apenas citar fontes específicas de séries para cada métrica de polarização em países latino-americanos.\"}, \"A8\": {\"nota\": 8.5, \"defeito\": \"Cobertura excelente de métodos e critérios de validação (OOS, tempo real, métricas, desbalanceamento), mas não menciona explicitamente vieses de look-ahead em painéis nem critérios para comparar desempenho entre métodos no mesmo dataset.\"}, \"A9\": {\"nota\": 8.5, \"defeito\": \"Estratégia de busca é diversificada em três línguas com strings booleanas documentadas e cotas somando 211, mas não há instruções específicas para buscar estudos que usam IA/machine learning para previsão de crises em emergentes.\"}, \"A10\": {\"nota\": 8.5, \"defeito\": \"Regras de honestidade e execução em lotes são claras e operacionais, com preregistro e verificação de DOI; falta um protocolo para resolução de divergências entre revisores/estimativas de um mesmo estudo e mecanismo de auditoria cruzada entre lotes.\"}}\n\nPARA_10_FALTA | A2 | Consolidar num quadro único os indicadores macro por fase de ciclo (expansão/pico/contração/vale) com métricas operacionais de datação e protocolo de registro de sobreposição entre ciclo de crédito e ciclo de negócios, análogo ao detalhamento do B10.\n\nPARA_10_FALTA | A2 | Especificar fallbacks obrigatórios para países emergentes onde o hiato crédito/PIB ou o ciclo de commodities não está disponível, com fontes alternativas e critério de exclusão registrado, como se faz em B6/B7.\n\nPARA_10_FALTA | A2 | Instruir o agente a registrar explicitamente, para cada indicador macro, a fase do ciclo de negócios e do ciclo de crédito no momento da medição, e a marcar \"não mensurável\" quando o estudo não permitir datação.\n\nPARA_10_FALTA | A2 | Acrescentar critérios para classificar estudos que analisam a interação entre dois ou mais ciclos macro, especificando quais métricas de sobreposição são aceitáveis e quais graus de evidência resultam.\n\nPARA_10_FALTA | A2 | Incluir citações à literatura que estabeleçam as durações dos ciclos (crédito 8-15 anos, negócios 3-5 anos) e as métricas de sincronização, para que o agente saiba o que buscar e o que priorizar.\n\nPARA_10_FALTA | A2 | Detalhar como classificar estudos que identificam choques macro exógenos (termos de troca, juros globais) versus endógenos (crédito, fiscal) e qual relevância cada tipo tem para o horizonte 24-48 meses.\n\nPARA_10_FALTA | A2 | Definir operacionalmente o conceito de \"desalinhamento entre ciclo de crédito e ciclo de negócios\" com métrica calculável (ex.: hiato de crédito em relação ao gap de produto) e instrução de extração para cada estudo.\n\nPARA_10_FALTA | A2 | Exigir que cada estudo macro registre se o modelo usa variáveis de ciclo em nível, primeira diferença ou desvio da tendência, e o impacto do filtro escolhido na detecção do pico/vale.\n\nPARA_10_FALTA | A2 | Incluir uma tabela de correspondência entre fases do ciclo macro e sinal esperado de cada indicador (ex.: dívida em nível alta na contração é antecedente, na expansão não), com instrução de preenchimento obrigatório.\n\nPARA_10_FALTA | A2 | Adicionar instrução para o agente buscar explicitamente estudos sobre \"sincronização de ciclos macro e financeiros em mercados emergentes\" como sub-busca dedicada, com strings booleanas próprias em três línguas.",
+   "status": "recebida"
+  }
+ ],
+ "valido": true,
+ "notas": {
+  "A1": {
+   "nota": 8.5,
+   "defeito": "Definições de evento são muito detalhadas e a classificação H0-H3/HX é rigorosa, mas os limiares numéricos (queda de 3-5%, duração de 6-8 trimestres, pressão cambial acima de 2-3 SD) carecem de citações à literatura que os estabeleceram."
+  },
+  "A2": {
+   "nota": 7.5,
+   "defeito": "A integração de ciclos (crédito 8-15 anos, negócios 3-5 anos, commodities, político-orçamentário) está presente mas é breva e sem tabela consolidada de indicadores macro por fase de ciclo; não há protocolo detalhado para registrar sobreposição de ciclos como B10 faz para política."
+  },
+  "A3": {
+   "nota": 8.5,
+   "defeito": "Cobertura forte de B3, B4 e B9 com indicadores específicos, mas o mecanismo de transmissão 24-48m para curva de juros, alavancagem bancária e liquidez sistêmica é menos explícito do que para B2 e B10."
+  },
+  "A4": {
+   "nota": 8.5,
+   "defeito": "B2 é muito bem detalhado com indicadores de dívida em moeda local, estresse doméstico na rolagem e r-g, mas não especifica como classificar estudos que tratam de estresse fiscal sem impacto direto no produto (grau de evidência)."
+  },
+  "A5": {
+   "nota": 8.5,
+   "defeito": "Cobertura sólida em B1, B5 e B8 com mecanismos de transmissão 24-48m exigidos, mas o tratamento de qualidade/liquidez das reservas e a posição de investimento internacional carecem de métricas operacionais detalhadas."
+  },
+  "A6": {
+   "nota": 9.0,
+   "defeito": "Seção extremamente detalhada com operationalização de zumbis (ICR<1, >10 anos), fallbacks para emergentes, canais de informalidade e regra de exclusão flexível; pequena lacuna na definição operacional de DSR para famílias informais."
+  },
+  "A7": {
+   "nota": 9.0,
+   "defeito": "B10 é excecionalmente detalhado com jure/de facto separadas, protocolo de disponibilidade de dados, interação obrigatória e endogeneidade; falta apenas citar fontes específicas de séries para cada métrica de polarização em países latino-americanos."
+  },
+  "A8": {
+   "nota": 8.5,
+   "defeito": "Cobertura excelente de métodos e critérios de validação (OOS, tempo real, métricas, desbalanceamento), mas não menciona explicitamente vieses de look-ahead em painéis nem critérios para comparar desempenho entre métodos no mesmo dataset."
+  },
+  "A9": {
+   "nota": 8.5,
+   "defeito": "Estratégia de busca é diversificada em três línguas com strings booleanas documentadas e cotas somando 211, mas não há instruções específicas para buscar estudos que usam IA/machine learning para previsão de crises em emergentes."
+  },
+  "A10": {
+   "nota": 8.5,
+   "defeito": "Regras de honestidade e execução em lotes são claras e operacionais, com preregistro e verificação de DOI; falta um protocolo para resolução de divergências entre revisores/estimativas de um mesmo estudo e mecanismo de auditoria cruzada entre lotes."
+  }
+ },
+ "fundo": {
+  "dia": "2026-12-28",
+  "rodadas": 1
+ }
+}
