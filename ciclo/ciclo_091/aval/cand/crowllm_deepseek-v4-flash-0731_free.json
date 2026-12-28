@@ -1,0 +1,60 @@
+{
+ "label": "crowllm:deepseek-v4-flash-0731:free",
+ "tentativas": [
+  {
+   "t": "28/12 09:49:08",
+   "status": "erro",
+   "erro": "watchdog 240s exceeded",
+   "classe": "outro erro"
+  },
+  {
+   "t": "28/12 09:49:28",
+   "texto": "{\"A1\": {\"nota\": 8.5, \"defeito\": \"Definições operacionais de eventos são detalhadas e testáveis, e a separação H0-H3 é rigorosa. Porém, não há um limiar explícito e único para o que constitui 'antecedência suficiente' dentro da janela 24-48m — a diferença entre 'parcialmente coberto' e 'serve_24_48m = sim' depende do avaliador, gerando subjetividade na extração.\"}, \"A2\": {\"nota\": 7.0, \"defeito\": \"A integração de ciclos é mencionada como conceito, mas os mecanismos pelos quais o desalinhamento entre ciclo de crédito (8-15 anos) e ciclo de negócios (3-5 anos) gera crises com 24-48m de antecedência não são operacionalizados com métricas específicas. Não há indicação de qual fase de qual ciclo antecede qual tipo de crise, nem exemplos quantitativos concretos de sobreposição temporal.\"}, \"A3\": {\"nota\": 7.5, \"defeito\": \"Cobertura sólida de juros, curva de juros, crédito e bancos. Porém, a transmissão da política monetária para vulnerabilidade sistêmica no horizonte de 24-48m não é detalhada — não há especificação de como o hiato crédito/PIB ou a composição da dívida indexada se traduz em crise futura, nem limiares empíricos derivados de estudos.\"}, \"A4\": {\"nota\": 7.5, \"defeito\": \"Indicadores fiscais e de dívida são abrangentes, incluindo r-g, composição por indexador e estresse doméstico. No entanto, a distinção entre estresse fiscal que leva a crise sistêmica e estresse que não leva não é operacionalizada com critérios quantitativos, e não há indicação de quais indicadores de sustentabilidade são mais preditivos no horizonte de 24-48m.\"}, \"A5\": {\"nota\": 7.0, \"defeito\": \"Cobertura adequada de externo, câmbio e commodities. Porém, os mecanismos de transmissão de choques globais para economias emergentes no horizonte de 24-48m não são suficientemente detalhados — por exemplo, como a alta de juros em economias desenvolvidas se propaga para vulnerabilidade cambial e de balanço com essa defasagem específica.\"}, \"A6\": {\"nota\": 8.5, \"defeito\": \"Detalhamento muito bom de empresas, famílias e emprego, com fallbacks para dados escassos e exigência de contraste com não crise. Defeito menor: a operacionalização de 'empresas zumbis' como ICR<1 por 3 anos consecutivos pode ser muito restritiva para economias emergentes com dados trimestrais, e a interação entre informalidade e vulnerabilidade de famílias no horizonte 24-48m não é completamente especificada.\"}, \"A7\": {\"nota\": 9.0, \"defeito\": \"Seção mais detalhada do prompt, com métricas operacionais, distinção de jure/de facto para independência do BC, protocolo de dados e exigência de interação quantitativa. Defeito menor: o tratamento de endogeneidade é mencionado como necessário, mas não há protocolo concreto de como lidar com causalidade reversa entre instabilidade política e deterioração macro — 'não tratada' é aceito sem penalidade explícita.\"}, \"A8\": {\"nota\": 8.0, \"defeito\": \"Cobertura abrangente de métodos econométricos e critérios de validação, incluindo OOS, tempo real e sobreajuste. Defeito: não há exigência de reportar incerteza de previsão (intervalos de confiança, bandas de previsão) nem de testar a estabilidade dos coeficientes ao longo do tempo dentro da própria amostra, o que é crítico para horizontes longos.\"}, \"A9\": {\"nota\": 7.5, \"defeito\": \"Estratégia de busca diversificada em três línguas com strings booleanas, filtros e registro obrigatório de hits. Defeito: não há mecanismo explícito para evitar viés de publicação (ex.: registro de estudos encontrados mas não incluídos por não mostrarem resultados significativos), e a meta de 200 estudos pode criar pressão para incluir estudos marginais.\"}, \"A10\": {\"nota\": 8.5, \"defeito\": \"Regras de integridade rigorosas com verificação de DOI, pré-registro e execução em lotes. Defeito menor: o pré-registro do protocolo é mencionado, mas não há mecanismo de auditoria para verificar se o protocolo foi seguido — a conformidade é auto-declarada na matriz final, sem verificação independente.\"}}\n\nPARA_10_FALTA | A2 | Falta especificar, com exemplos quantitativos concretos de episódios comparáveis, quais combinações específicas de fases de ciclos (ex.: pico do ciclo de crédito coincidindo com vale do ciclo de negócios) geraram crises com 24-48m de antecedência, e incluir uma matriz operacional ciclo × evento × defasagem típica.",
+   "status": "recebida"
+  }
+ ],
+ "valido": true,
+ "concluido": true,
+ "notas": {
+  "A1": {
+   "nota": 8.5,
+   "defeito": "Definições operacionais de eventos são detalhadas e testáveis, e a separação H0-H3 é rigorosa. Porém, não há um limiar explícito e único para o que constitui 'antecedência suficiente' dentro da janela 24-48m — a diferença entre 'parcialmente coberto' e 'serve_24_48m = sim' depende do avaliador, gerando subjetividade na extração."
+  },
+  "A2": {
+   "nota": 7.0,
+   "defeito": "A integração de ciclos é mencionada como conceito, mas os mecanismos pelos quais o desalinhamento entre ciclo de crédito (8-15 anos) e ciclo de negócios (3-5 anos) gera crises com 24-48m de antecedência não são operacionalizados com métricas específicas. Não há indicação de qual fase de qual ciclo antecede qual tipo de crise, nem exemplos quantitativos concretos de sobreposição temporal."
+  },
+  "A3": {
+   "nota": 7.5,
+   "defeito": "Cobertura sólida de juros, curva de juros, crédito e bancos. Porém, a transmissão da política monetária para vulnerabilidade sistêmica no horizonte de 24-48m não é detalhada — não há especificação de como o hiato crédito/PIB ou a composição da dívida indexada se traduz em crise futura, nem limiares empíricos derivados de estudos."
+  },
+  "A4": {
+   "nota": 7.5,
+   "defeito": "Indicadores fiscais e de dívida são abrangentes, incluindo r-g, composição por indexador e estresse doméstico. No entanto, a distinção entre estresse fiscal que leva a crise sistêmica e estresse que não leva não é operacionalizada com critérios quantitativos, e não há indicação de quais indicadores de sustentabilidade são mais preditivos no horizonte de 24-48m."
+  },
+  "A5": {
+   "nota": 7.0,
+   "defeito": "Cobertura adequada de externo, câmbio e commodities. Porém, os mecanismos de transmissão de choques globais para economias emergentes no horizonte de 24-48m não são suficientemente detalhados — por exemplo, como a alta de juros em economias desenvolvidas se propaga para vulnerabilidade cambial e de balanço com essa defasagem específica."
+  },
+  "A6": {
+   "nota": 8.5,
+   "defeito": "Detalhamento muito bom de empresas, famílias e emprego, com fallbacks para dados escassos e exigência de contraste com não crise. Defeito menor: a operacionalização de 'empresas zumbis' como ICR<1 por 3 anos consecutivos pode ser muito restritiva para economias emergentes com dados trimestrais, e a interação entre informalidade e vulnerabilidade de famílias no horizonte 24-48m não é completamente especificada."
+  },
+  "A7": {
+   "nota": 9.0,
+   "defeito": "Seção mais detalhada do prompt, com métricas operacionais, distinção de jure/de facto para independência do BC, protocolo de dados e exigência de interação quantitativa. Defeito menor: o tratamento de endogeneidade é mencionado como necessário, mas não há protocolo concreto de como lidar com causalidade reversa entre instabilidade política e deterioração macro — 'não tratada' é aceito sem penalidade explícita."
+  },
+  "A8": {
+   "nota": 8.0,
+   "defeito": "Cobertura abrangente de métodos econométricos e critérios de validação, incluindo OOS, tempo real e sobreajuste. Defeito: não há exigência de reportar incerteza de previsão (intervalos de confiança, bandas de previsão) nem de testar a estabilidade dos coeficientes ao longo do tempo dentro da própria amostra, o que é crítico para horizontes longos."
+  },
+  "A9": {
+   "nota": 7.5,
+   "defeito": "Estratégia de busca diversificada em três línguas com strings booleanas, filtros e registro obrigatório de hits. Defeito: não há mecanismo explícito para evitar viés de publicação (ex.: registro de estudos encontrados mas não incluídos por não mostrarem resultados significativos), e a meta de 200 estudos pode criar pressão para incluir estudos marginais."
+  },
+  "A10": {
+   "nota": 8.5,
+   "defeito": "Regras de integridade rigorosas com verificação de DOI, pré-registro e execução em lotes. Defeito menor: o pré-registro do protocolo é mencionado, mas não há mecanismo de auditoria para verificar se o protocolo foi seguido — a conformidade é auto-declarada na matriz final, sem verificação independente."
+  }
+ }
+}

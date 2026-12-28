@@ -1,0 +1,54 @@
+{
+ "label": "inferway:qwen/qwen4-35b-a3b-uncensored",
+ "tentativas": [
+  {
+   "t": "28/12 09:46:37",
+   "texto": "{\"A1\": {\"nota\": 9.2, \"defeito\": \"Não define como encaixar estudos que datam recessão por critérios de crescimento (growth-at-risk, PIB abaixo da tendência) em vez de pico-a-vale, nem exige registro obrigatório da data do vale/fim do evento, que é necessária para medir queda acumulada e duração.\"}, \"A2\": {\"nota\": 8.0, \"defeito\": \"Inconsistência entre a cota 'B7 investimento, produtividade e empresas' e a seção 3, onde B6/B7 é definido só como empresas, famílias e emprego; falta também exigir o método de decomposição tendência-ciclo (filtro HP, hiato do produto, PIB potencial) usado em cada estudo.\"}, \"A3\": {\"nota\": 8.2, \"defeito\": \"Os blocos B3/B4 não exigem métricas prudenciais e de balanço bancário (capital/regulatório, NPL, loan-to-deposit, concentração) nem limiares consagrados do boom de crédito (ex.: gap crédito/PIB acima de 2% do PIB) como referência a testar.\"}, \"A4\": {\"nota\": 8.4, \"defeito\": \"Faltam passivos implícitos e fora do perímetro central (previdência, PPPs, governos subnacionais, garantias do BC) e a exigência de registrar análise de sustentabilidade da dívida (DSA estocástica) e composição por detentor/moeda.\"}, \"A5\": {\"nota\": 7.5, \"defeito\": \"B5 (câmbio) e B8 (commodities) não têm o mesmo detalhamento obrigatório de B10 e B6/B7: não exigem métrica operacional, transformação, sinal esperado e horizonte por indicador, nem método explícito de desalinhamento cambial (BEER/EBA) ou de adequação de reservas (ARI), nem composição da dívida externa por moeda e por investidor.\"}, \"A6\": {\"nota\": 8.6, \"defeito\": \"Faltam dimensões do mercado de trabalho além de desemprego/informalidade (curva vacância-desemprego, realocação de emprego, rotatividade, participação) e uma regra de agregação de dados setoriais/firm-level para nível macro sem viés de sobrevivência não anotado.\"}, \"A7\": {\"nota\": 8.8, \"defeito\": \"Não exige registro de variáveis de regime político e transição democrática nem de instabilidade social (greves, protestos, paralisações de setores), e a endogeneidade política é apenas marcada, sem exigir estratégia de identificação (instrumentos, choques exógenos, eventos naturais).\"}, \"A8\": {\"nota\": 8.5, \"defeito\": \"Não exige registro de benchmark de comparação (naive/tendência/regra simples), de estatísticas de teste de previsões (Diebold-Mariano) nem do comprimento das janelas de treino/validação rolante e expansiva usadas em cada estudo.\"}, \"A9\": {\"nota\": 8.3, \"defeito\": \"Falta um fluxo tipo PRISMA com contagens por etapa (identificação, triagem, elegibilidade, incluídos) e uma segunda triagem independente com avaliação formal de risco de viés; as cotas também não dizem como preencher a meta quando um estudo conta uma única vez pelo bloco principal.\"}, \"A10\": {\"nota\": 8.7, \"defeito\": \"Não exige registro da data de acesso e de URL arquivada (ex.: Wayback) para cada fonte nem uma convenção explícita para valores ausentes na tabela de 30 colunas (distinguir 'não se aplica', 'não lido' e 'não encontrado').\"}}\n\nPARA_10_FALTA | A1 | Adicionar uma regra de mapeamento que converta definições alternativas de recessão (GaR, PIB abaixo da tendência, cronologias algorítmicas) para a taxonomia pico-a-vale e exigir os campos data_do_pico, data_do_vale e duração_em_trimestres na tabela de extração.\nPARA_10_FALTA | A2 | Corrigir a numeração dos blocos para incluir explicitamente um bloco de investimento e produtividade e exigir o registro do método de decomposição tendência-ciclo (filtro HP com lambda, hiato do produto, medida de PIB potencial) usada em cada estudo.\nPARA_10_FALTA | A3 | Incluir em B3/B4 as métricas prudenciais e de balanço bancário (capital regulatório, NPL, loan-to-deposit, concentração interbancária) e os limiares canônicos de boom de crédito (gap crédito/PIB > 2%, crédito crescendo > 20% do PIB) como escolhas a testar.\nPARA_10_FALTA | A4 | Acrescentar a B2 os passivos implícitos (previdência, PPPs, subnacionais, garantias do BC), a análise de sustentabilidade estocástica da dívida e a composição por detentor e moeda como campos obrigatórios de extração.\nPARA_10_FALTA | A5 | Detalhar B5 e B8 no mesmo padrão de B10 e B6/B7: métrica operacional, transformação, sinal esperado e horizonte por indicador, mais método explícito de desalinhamento cambial (BEER/EBA), adequação de reservas (ARI) e composição da dívida externa por moeda e investidor.\nPARA_10_FALTA | A6 | Adicionar indicadores de mercado de trabalho não cobertos (curva vacância-desemprego, realocação/rotatividade de emprego, taxa de participação) e uma regra explícita de agregação setorial com anotação de viés de sobrevivência.\nPARA_10_FALTA | A7 | Exigir variáveis de regime político/transição democrática e de instabilidade social (greves, protestos) e uma estratégia de identificação para a endogeneidade política (instrumentos, choques exógenos, eventos naturais), não apenas o marcador 'não tratada'.\nPARA_10_FALTA | A8 | Exigir o registro do benchmark comparado, de estatísticas de teste de previsões (Diebold-Mariano) e do comprimento das janelas de treino/validação rolante e expansiva em cada estudo.\nPARA_10_FALTA | A9 | Incluir um fluxo PRISMA com contagens por etapa e uma segunda triagem independente com instrumento formal de risco de viés, além de regra explícita de preenchimento das cotas quando o estudo conta uma única vez pelo bloco principal.\nPARA_10_FALTA | A10 | Exigir data de acesso e URL arquivada por fonte e uma convenção fixa de valores ausentes na tabela ('não se aplica', 'não lido', 'não encontrado') aplicada a todas as 30 colunas.",
+   "status": "recebida"
+  }
+ ],
+ "valido": true,
+ "concluido": true,
+ "notas": {
+  "A1": {
+   "nota": 9.2,
+   "defeito": "Não define como encaixar estudos que datam recessão por critérios de crescimento (growth-at-risk, PIB abaixo da tendência) em vez de pico-a-vale, nem exige registro obrigatório da data do vale/fim do evento, que é necessária para medir queda acumulada e duração."
+  },
+  "A2": {
+   "nota": 8.0,
+   "defeito": "Inconsistência entre a cota 'B7 investimento, produtividade e empresas' e a seção 3, onde B6/B7 é definido só como empresas, famílias e emprego; falta também exigir o método de decomposição tendência-ciclo (filtro HP, hiato do produto, PIB potencial) usado em cada estudo."
+  },
+  "A3": {
+   "nota": 8.2,
+   "defeito": "Os blocos B3/B4 não exigem métricas prudenciais e de balanço bancário (capital/regulatório, NPL, loan-to-deposit, concentração) nem limiares consagrados do boom de crédito (ex.: gap crédito/PIB acima de 2% do PIB) como referência a testar."
+  },
+  "A4": {
+   "nota": 8.4,
+   "defeito": "Faltam passivos implícitos e fora do perímetro central (previdência, PPPs, governos subnacionais, garantias do BC) e a exigência de registrar análise de sustentabilidade da dívida (DSA estocástica) e composição por detentor/moeda."
+  },
+  "A5": {
+   "nota": 7.5,
+   "defeito": "B5 (câmbio) e B8 (commodities) não têm o mesmo detalhamento obrigatório de B10 e B6/B7: não exigem métrica operacional, transformação, sinal esperado e horizonte por indicador, nem método explícito de desalinhamento cambial (BEER/EBA) ou de adequação de reservas (ARI), nem composição da dívida externa por moeda e por investidor."
+  },
+  "A6": {
+   "nota": 8.6,
+   "defeito": "Faltam dimensões do mercado de trabalho além de desemprego/informalidade (curva vacância-desemprego, realocação de emprego, rotatividade, participação) e uma regra de agregação de dados setoriais/firm-level para nível macro sem viés de sobrevivência não anotado."
+  },
+  "A7": {
+   "nota": 8.8,
+   "defeito": "Não exige registro de variáveis de regime político e transição democrática nem de instabilidade social (greves, protestos, paralisações de setores), e a endogeneidade política é apenas marcada, sem exigir estratégia de identificação (instrumentos, choques exógenos, eventos naturais)."
+  },
+  "A8": {
+   "nota": 8.5,
+   "defeito": "Não exige registro de benchmark de comparação (naive/tendência/regra simples), de estatísticas de teste de previsões (Diebold-Mariano) nem do comprimento das janelas de treino/validação rolante e expansiva usadas em cada estudo."
+  },
+  "A9": {
+   "nota": 8.3,
+   "defeito": "Falta um fluxo tipo PRISMA com contagens por etapa (identificação, triagem, elegibilidade, incluídos) e uma segunda triagem independente com avaliação formal de risco de viés; as cotas também não dizem como preencher a meta quando um estudo conta uma única vez pelo bloco principal."
+  },
+  "A10": {
+   "nota": 8.7,
+   "defeito": "Não exige registro da data de acesso e de URL arquivada (ex.: Wayback) para cada fonte nem uma convenção explícita para valores ausentes na tabela de 30 colunas (distinguir 'não se aplica', 'não lido' e 'não encontrado')."
+  }
+ }
+}

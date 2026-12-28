@@ -1,0 +1,54 @@
+{
+ "label": "crowllm:deepseek-v4-flash-0731:free",
+ "tentativas": [
+  {
+   "t": "28/12 09:45:01",
+   "texto": "{\"A1\": {\"nota\": 8.5, \"defeito\": \"As definições de grande recessão (3%, 4% ou 5%) e colapso (7% a 10%) usam múltiplos limiares a testar em vez de valores fixos, gerando ambiguidade operacional na hora de classificar eventos e comparar estudos entre si.\"}, \"A2\": {\"nota\": 7.0, \"defeito\": \"A menção à integração de ciclos é genérica; não há protocolo operacional para medir o desalinhamento entre ciclos nem para datar o momento em que a dessincronização entre ciclo de crédito e ciclo de negócios produz a crise, limitando a utilidade prática para o horizonte de 24-48 meses.\"}, \"A3\": {\"nota\": 8.5, \"defeito\": \"Cobertura sólida de monetário, juros, crédito e bancos, mas a interação entre a composição da dívida pública (bloco B3) e a estabilidade do sistema bancário (bloco B4) não é explicitamente operacionalizada como canal de transmissão de 24-48 meses.\"}, \"A4\": {\"nota\": 8.5, \"defeito\": \"Bom tratamento de sustentabilidade fiscal e indicadores de estresse doméstico, mas não há regra clara para integrar passivos contingentes (previdência, garantias, PPPs) de forma padronizada nos estudos, o que pode gerar inconsistência na avaliação de vulnerabilidade.\"}, \"A5\": {\"nota\": 8.0, \"defeito\": \"Cobertura adequada de externo, câmbio e commodities, mas o canal de transmissão de choques de commodities para a economia real com defasagem de 24-48 meses não é suficientemente detalhado, especialmente para economias dependentes de exportação de commodities.\"}, \"A6\": {\"nota\": 8.5, \"defeito\": \"Detalhamento robusto de empresas, famílias e emprego com fallbacks bem definidos, porém a operacionalização de empresas zumbis (ICR < 1 por 3 anos e idade > 10 anos) pode ser muito restritiva para economias com dados incompletos, e não há fallback equivalente para essa definição.\"}, \"A7\": {\"nota\": 7.5, \"defeito\": \"A operacionalização de variáveis políticas é detalhada, mas o protocolo de interação entre B10 e os demais blocos não é obrigatório nem estruturado — a instrução 'registre se o estudo avalia' não garante que a interação seja efetivamente capturada nos estudos coletados.\"}, \"A8\": {\"nota\": 8.0, \"defeito\": \"Cobertura abrangente de métodos e validação, mas não há exigência de reportar explicitamente a matriz de confusão ou a curva de precisão-revocação para cada horizonte testado, dificultando a comparação direta do desempenho preditivo entre estudos.\"}, \"A9\": {\"nota\": 9.0, \"defeito\": \"Estratégia de busca multilingual robusta com strings booleanas, filtros, bases diversificadas e protocolo de bola de neve; a única lacuna relevante é a ausência de strings específicas para o eixo de contraste crise versus não crise em todas as combinações de busca.\"}, \"A10\": {\"nota\": 9.0, \"defeito\": \"Regras de integridade e execução em lotes são exemplares, com verificação de DOI, pré-registro e deduplicação; o defeito menor é que o protocolo de pré-registro não especifica um local de armazenamento (arquivo, plataforma) onde o registro será guardado durante a execução.\"}}\n\nPARA_10_FALTA | A2 | Um protocolo operacional explícito que defina como medir e datar o desalinhamento entre o ciclo de crédito (8-15 anos) e o ciclo de negócios (3-5 anos), com regra quantitativa para identificar o ponto em que a dessincronização entre ciclos antecipa crise com 24-48 meses de antecedência, incluindo exemplo concreto de aplicação a um episódio brasileiro.\n\nPARA_10_FALTA | A7 | Um protocolo obrigatório e estruturado para reportar interações quantitativas entre variáveis políticas (B10) e macroeconômicas (B1-B9), exigindo que cada estudo coletado inclua coeficientes de interação ou, no mínimo, uma seção dedicada à interação — caso contrário, o estudo recebe anotação de 'lacuna de interação' e não satisfaz plenamente o bloco B10.\n\nPARA_10_FALTA | A2 | A inclusão de métricas padronizadas de sobreposição de ciclos (ex.: correlação móvel entre hiato crédito/PIB e hiato do PIB, ou defasagem média entre picos de ciclo de crédito e picos de ciclo de negócios) como campo obrigatório na tabela de extração, permitindo comparar quantitativamente a sincronização de ciclos entre os episódios de crise e os casos sem crise.\n\nPARA_10_FALTA | A7 | A exigência de que todo estudo em B10 reporte explicitamente o tratamento de causalidade reversa entre instabilidade política e deterioração macroeconômica, com penalização de grau de evidência (máximo C) para estudos que marquem 'não tratada' sem justificativa metodológica, e adição de um campo 'endogeneidade_tratada' na tabela de extração.",
+   "status": "recebida"
+  }
+ ],
+ "valido": true,
+ "concluido": true,
+ "notas": {
+  "A1": {
+   "nota": 8.5,
+   "defeito": "As definições de grande recessão (3%, 4% ou 5%) e colapso (7% a 10%) usam múltiplos limiares a testar em vez de valores fixos, gerando ambiguidade operacional na hora de classificar eventos e comparar estudos entre si."
+  },
+  "A2": {
+   "nota": 7.0,
+   "defeito": "A menção à integração de ciclos é genérica; não há protocolo operacional para medir o desalinhamento entre ciclos nem para datar o momento em que a dessincronização entre ciclo de crédito e ciclo de negócios produz a crise, limitando a utilidade prática para o horizonte de 24-48 meses."
+  },
+  "A3": {
+   "nota": 8.5,
+   "defeito": "Cobertura sólida de monetário, juros, crédito e bancos, mas a interação entre a composição da dívida pública (bloco B3) e a estabilidade do sistema bancário (bloco B4) não é explicitamente operacionalizada como canal de transmissão de 24-48 meses."
+  },
+  "A4": {
+   "nota": 8.5,
+   "defeito": "Bom tratamento de sustentabilidade fiscal e indicadores de estresse doméstico, mas não há regra clara para integrar passivos contingentes (previdência, garantias, PPPs) de forma padronizada nos estudos, o que pode gerar inconsistência na avaliação de vulnerabilidade."
+  },
+  "A5": {
+   "nota": 8.0,
+   "defeito": "Cobertura adequada de externo, câmbio e commodities, mas o canal de transmissão de choques de commodities para a economia real com defasagem de 24-48 meses não é suficientemente detalhado, especialmente para economias dependentes de exportação de commodities."
+  },
+  "A6": {
+   "nota": 8.5,
+   "defeito": "Detalhamento robusto de empresas, famílias e emprego com fallbacks bem definidos, porém a operacionalização de empresas zumbis (ICR < 1 por 3 anos e idade > 10 anos) pode ser muito restritiva para economias com dados incompletos, e não há fallback equivalente para essa definição."
+  },
+  "A7": {
+   "nota": 7.5,
+   "defeito": "A operacionalização de variáveis políticas é detalhada, mas o protocolo de interação entre B10 e os demais blocos não é obrigatório nem estruturado — a instrução 'registre se o estudo avalia' não garante que a interação seja efetivamente capturada nos estudos coletados."
+  },
+  "A8": {
+   "nota": 8.0,
+   "defeito": "Cobertura abrangente de métodos e validação, mas não há exigência de reportar explicitamente a matriz de confusão ou a curva de precisão-revocação para cada horizonte testado, dificultando a comparação direta do desempenho preditivo entre estudos."
+  },
+  "A9": {
+   "nota": 9.0,
+   "defeito": "Estratégia de busca multilingual robusta com strings booleanas, filtros, bases diversificadas e protocolo de bola de neve; a única lacuna relevante é a ausência de strings específicas para o eixo de contraste crise versus não crise em todas as combinações de busca."
+  },
+  "A10": {
+   "nota": 9.0,
+   "defeito": "Regras de integridade e execução em lotes são exemplares, com verificação de DOI, pré-registro e deduplicação; o defeito menor é que o protocolo de pré-registro não especifica um local de armazenamento (arquivo, plataforma) onde o registro será guardado durante a execução."
+  }
+ }
+}
