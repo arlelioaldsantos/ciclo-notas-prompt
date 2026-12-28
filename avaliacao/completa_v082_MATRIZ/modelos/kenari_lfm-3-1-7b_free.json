@@ -1,0 +1,57 @@
+{
+ "label": "kenari:lfm-3-1-7b:free",
+ "tentativas": [
+  {
+   "t": "28/12 03:45:43",
+   "texto": "{\n \"A1\": {\"nota\": 9.5, \"defeito\": \"Datas de início não especificadas para muitos eventos; definição de ciclos ambígua e falta de janela acumulada clara para 24-48 meses.\"},\n \"A2\": {\"nota\": 8.5, \"defeito\": \"Integração de ciclos mencionada, mas não quantificada a desacoplamento entre ciclo de crédito (8-15 anos) e negócios (3-5 anos); métricas de datação de ciclos não detalhadas.\"},\n \"A3\": {\"nota\": 8.5, \"defeito\": \"Seções B3 e B4 tratadas de forma genérica; falta análise detalhada de composição de títulos, inflação, expectativas e interação com dívida pública.\"},\n \"A4\": {\"nota\": 8.5, \"defeito\": \"Foco em dívida bruta/líquida, mas indicadores de estresse doméstico (leilões desertos, encurtamento de prazo) pouco elaborados.\"},\n \"A5\": {\"nota\": 8.5, \"defeito\": \"Indicadores externos e câmbio descritos, porém mecanismo de transmissão de choques de 24-48 meses para fluxos de capital e câmbio não especificado.\"},\n \"A6\": {\"nota\": 9.0, \"defeito\": \"Uso de proxies quando dados de EBITDA/despesas financeiras incompletos; definição de empresas zumbis baseada em ICR<1 pode ser imprecisa.\"},\n \"A7\": {\"nota\": 9.0, \"defeito\": \"Índices de independência do BC discutidos, mas divergências entre métricas de jure e de facto não testadas; falta interação quantitativa com variáveis políticas.\"},\n \"A8\": {\"nota\": 8.5, \"defeito\": \"Métodos econométricos citados (probit, VAR, GaR, XGBoost) sem detalhes do modelo específico nem resultados de validação fora da amostra.\"},\n \"A9\": {\"nota\": 6.5, \"defeito\": \"Não há lista de estudos reais, número de resultados desconhecido; ausência de registro de contagem de hits, bases consultadas e filtros aplicados.\"},\n \"A10\": {\"nota\": 7.5, \"defeito\": \"Inclusão de artigo de opinião não verificado, falta verificação de DOI/URL, protocolo de pré-registro e execução em lotes não implementados.\"}\n}\n\nPARA_10_FALTA | A1 | O texto define recessão, grande recessão e colapso, mas não especifica datas de início (mês/trimestre) para todos os eventos e deixa ambíguo o intervalo de ciclos (ciclo de negócios 3-5 anos vs crédito 8-15 anos), além de não definir claramente a janela acumulada para 24-48 meses.\nPARA_10_FALTA | A2 | Embora discuta integração de ciclos econômicos e financeiros, não quantifica o desacoplamento entre o ciclo de crédito (8-15 anos) e o ciclo de negócios (3-5 anos) nem fornece métricas operacionais de datação para esses ciclos.\nPARA_10_FALTA | A3 | Os blocos B3 (juros básico, inclinação curva) e B4 (crédito, alavancagem) são tratados de forma genérica; falta detalhamento de composição dos títulos, inflação, expectativas de juros e interação com dívida pública.\nPARA_10_FALTA | A4 | O bloco B2 aborda resultado primário e dívida, mas não oferece indicadores específicos de estresse doméstico (leilões desertos, encurtamento de prazo, prêmio prefixado) nem analisa velocidade de crescimento da dívida.\nPARA_10_FALTA | A5 | Blocos B1 (externo) e B5 (câmbio) e B8 (commodities) estão presentes, porém o mecanismo de transmissão de choques de 24-48 meses para fluxos de capital e câmbio não é explicado detalhadamente.\nPARA_10_FALTA | A6 | Para empresas zumbis usa-se ICR<1 por três anos consecutivos, mas sem definição clara de 'empresa zumbi' e quando dados de EBITDA inexistentes, substitui-se por razões aproximadas, introduzindo viés de sobrevivência.\nPARA_10_FALTA | A7 | Índices EPU e alternativas são mencionados, mas não há distinção entre métricas de jure (legislativa) e de facto (turnover do BC, regra Taylor); divergências não testadas e falta interação quantitativa com polarização.\nPARA_10_FALTA | A8 | Os métodos (probit/logit, VAR, DFM, GaR, XGBoost) são listados, mas não há descrição do modelo escolhido, parâmetros ou resultados de ajuste dentro da amostra nem validação fora da amostra.\nPARA_10_FALTA | A9 | O protocolo descreve strings de busca e cotas, mas não relata número de estudos encontrados, contagem de triagens, bases consultadas ou se atingiu o mínimo de 200 estudos únicos.\nPARA_10_FALTA | A10 | Recomenda-se verificação de DOI/URL, mas o artigo de opinião de 23/12/2026 não foi verificado; falta pré-registro, execução em lotes e confirmação de metadados",
+   "status": "recebida"
+  }
+ ],
+ "valido": true,
+ "notas": {
+  "A1": {
+   "nota": 9.5,
+   "defeito": "Datas de início não especificadas para muitos eventos; definição de ciclos ambígua e falta de janela acumulada clara para 24-48 meses."
+  },
+  "A2": {
+   "nota": 8.5,
+   "defeito": "Integração de ciclos mencionada, mas não quantificada a desacoplamento entre ciclo de crédito (8-15 anos) e negócios (3-5 anos); métricas de datação de ciclos não detalhadas."
+  },
+  "A3": {
+   "nota": 8.5,
+   "defeito": "Seções B3 e B4 tratadas de forma genérica; falta análise detalhada de composição de títulos, inflação, expectativas e interação com dívida pública."
+  },
+  "A4": {
+   "nota": 8.5,
+   "defeito": "Foco em dívida bruta/líquida, mas indicadores de estresse doméstico (leilões desertos, encurtamento de prazo) pouco elaborados."
+  },
+  "A5": {
+   "nota": 8.5,
+   "defeito": "Indicadores externos e câmbio descritos, porém mecanismo de transmissão de choques de 24-48 meses para fluxos de capital e câmbio não especificado."
+  },
+  "A6": {
+   "nota": 9.0,
+   "defeito": "Uso de proxies quando dados de EBITDA/despesas financeiras incompletos; definição de empresas zumbis baseada em ICR<1 pode ser imprecisa."
+  },
+  "A7": {
+   "nota": 9.0,
+   "defeito": "Índices de independência do BC discutidos, mas divergências entre métricas de jure e de facto não testadas; falta interação quantitativa com variáveis políticas."
+  },
+  "A8": {
+   "nota": 8.5,
+   "defeito": "Métodos econométricos citados (probit, VAR, GaR, XGBoost) sem detalhes do modelo específico nem resultados de validação fora da amostra."
+  },
+  "A9": {
+   "nota": 6.5,
+   "defeito": "Não há lista de estudos reais, número de resultados desconhecido; ausência de registro de contagem de hits, bases consultadas e filtros aplicados."
+  },
+  "A10": {
+   "nota": 7.5,
+   "defeito": "Inclusão de artigo de opinião não verificado, falta verificação de DOI/URL, protocolo de pré-registro e execução em lotes não implementados."
+  }
+ },
+ "fundo": {
+  "dia": "2026-12-28",
+  "rodadas": 1
+ }
+}
