@@ -1,0 +1,37 @@
+{
+ "label": "kenari:nemotron-3-nano-omni-30b-a3b-reasoning:free",
+ "tipo": "longo",
+ "trecho": 4,
+ "n_trechos": 5,
+ "ok": true,
+ "defeitos": [
+  {
+   "area": "A1",
+   "problema": "Ausência de definição explícita do evento (recessão ou crise) e do horizonte temporal (24‑48 meses)",
+   "falta": "Deve especificar o conceito de “recessão” ou “crise” e o horizonte de análise (ex.: “evento de recessão com duração de 24 a 48 meses”)."
+  },
+  {
+   "area": "A9",
+   "problema": "Sintaxe das strings de busca incompleta e ambígua, com operadores AND/OR mal agrupados, gerando combinações indesejadas",
+   "falta": "Deve usar parênteses para agrupar termos e definir claramente a estrutura da string (ex.: (\"early warning\" OR \"leading indicators\") AND (\"currency crisis\" OR \"sudden stops\") ...)."
+  },
+  {
+   "area": "A5",
+   "problema": "Cobertura insuficiente de indicadores específicos de vulnerabilidade externa, câmbio e commodities, limitando a relevância para a economia brasileira",
+   "falta": "Deve incluir termos que capturem vulnerabilidade externa, taxa de câmbio, preço de commodities e termos de troca, de forma a garantir cobertura dos blocos A5 e A6."
+  },
+  {
+   "area": "A10",
+   "problema": "Falta de critério claro para inclusão de literatura cinzenta e para verificação da integridade das fontes (DOI/URL) e de critérios de exclusão de duplicatas",
+   "falta": "Deve estabelecer procedimento de verificação de DOI/URL, definir como identificar duplicatas (ex.: normalização de título + autor + ano) e indicar quais fontes cinzentas serão buscadas."
+  },
+  {
+   "area": "A6",
+   "problema": "Ausência de delimitação de unidades de análise (empresas, famílias, emprego) e de indicadores de demanda interna, tornando a busca genérica e pouco direcionada ao contexto brasileiro",
+   "falta": "Deve especificar quais indicadores de empresas, famílias e mercado de trabalho (ex.: “zombie firms”, “household debt service ratio”, “informality”) devem ser incluídos nas strings."
+  }
+ ],
+ "erro": null,
+ "resposta": "DEFEITO | A1 | Ausência de definição explícita do evento (recessão ou crise) e do horizonte temporal (24‑48 meses) | Deve especificar o conceito de “recessão” ou “crise” e o horizonte de análise (ex.: “evento de recessão com duração de 24 a 48 meses”).  \nDEFEITO | A9 | Sintaxe das strings de busca incompleta e ambígua, com operadores AND/OR mal agrupados, gerando combinações indesejadas | Deve usar parênteses para agrupar termos e definir claramente a estrutura da string (ex.: (\"early warning\" OR \"leading indicators\") AND (\"currency crisis\" OR \"sudden stops\") ...).  \nDEFEITO | A5 | Cobertura insuficiente de indicadores específicos de vulnerabilidade externa, câmbio e commodities, limitando a relevância para a economia brasileira | Deve incluir termos que capturem vulnerabilidade externa, taxa de câmbio, preço de commodities e termos de troca, de forma a garantir cobertura dos blocos A5 e A6.  \nDEFEITO | A10 | Falta de critério claro para inclusão de literatura cinzenta e para verificação da integridade das fontes (DOI/URL) e de critérios de exclusão de duplicatas | Deve estabelecer procedimento de verificação de DOI/URL, definir como identificar duplicatas (ex.: normalização de título + autor + ano) e indicar quais fontes cinzentas serão buscadas.  \nDEFEITO | A6 | Ausência de delimitação de unidades de análise (empresas, famílias, emprego) e de indicadores de demanda interna, tornando a busca genérica e pouco direcionada ao contexto brasileiro | Deve especificar quais indicadores de empresas, famílias e mercado de trabalho (ex.: “zombie firms”, “household debt service ratio”, “informality”) devem ser incluídos nas strings.",
+ "quando": "28/12 01:39"
+}

@@ -1,0 +1,37 @@
+{
+ "label": "regolo:gpt-oss-20b",
+ "tipo": "longo",
+ "trecho": 3,
+ "n_trechos": 5,
+ "ok": true,
+ "defeitos": [
+  {
+   "area": "A1",
+   "problema": "Falta de definição explícita do evento de recessão ou colapso e critérios de identificação.",
+   "falta": "Incluir definição operacional do evento (ex.: queda de X% no PIB, aumento de Y% no desemprego) e critérios de confirmação."
+  },
+  {
+   "area": "A1",
+   "problema": "Horizonte de 24‑48 meses não é claramente vinculado a cada indicador; falta de especificação de quando o indicador deve ser medido em relação ao evento.",
+   "falta": "Especificar a janela de observação para cada indicador (ex.: 12 meses antes do evento) e como calcular a defasagem."
+  },
+  {
+   "area": "A10",
+   "problema": "Falta de critérios claros para avaliar a qualidade das fontes de fallback e a confiabilidade dos dados substitutos.",
+   "falta": "Definir métricas de confiabilidade, documentação de fontes e procedimentos de auditoria para cada fallback."
+  },
+  {
+   "area": "A9",
+   "problema": "Estratégia de busca não cobre fontes internacionais nem define cobertura mínima de estudos (200+).",
+   "falta": "Incluir lista de bases de dados internacionais, critérios de inclusão e meta de número de estudos a serem coletados."
+  },
+  {
+   "area": "A8",
+   "problema": "Falta de especificação de métricas de validação e procedimentos de out‑of‑sample, além de não indicar como lidar com viés de revisão de dados.",
+   "falta": "Incluir requisitos de validação OOS, uso de vintages, controle de viés de revisão e métricas de desempenho (AUROC, Brier, etc.)."
+  }
+ ],
+ "erro": null,
+ "resposta": "DEFEITO | A1 | Falta de definição explícita do evento de recessão ou colapso e critérios de identificação. | Incluir definição operacional do evento (ex.: queda de X% no PIB, aumento de Y% no desemprego) e critérios de confirmação.  \nDEFEITO | A1 | Horizonte de 24‑48 meses não é claramente vinculado a cada indicador; falta de especificação de quando o indicador deve ser medido em relação ao evento. | Especificar a janela de observação para cada indicador (ex.: 12 meses antes do evento) e como calcular a defasagem.  \nDEFEITO | A10 | Falta de critérios claros para avaliar a qualidade das fontes de fallback e a confiabilidade dos dados substitutos. | Definir métricas de confiabilidade, documentação de fontes e procedimentos de auditoria para cada fallback.  \nDEFEITO | A9 | Estratégia de busca não cobre fontes internacionais nem define cobertura mínima de estudos (200+). | Incluir lista de bases de dados internacionais, critérios de inclusão e meta de número de estudos a serem coletados.  \nDEFEITO | A8 | Falta de especificação de métricas de validação e procedimentos de out‑of‑sample, além de não indicar como lidar com viés de revisão de dados. | Incluir requisitos de validação OOS, uso de vintages, controle de viés de revisão e métricas de desempenho (AUROC, Brier, etc.).",
+ "quando": "28/12 01:39"
+}

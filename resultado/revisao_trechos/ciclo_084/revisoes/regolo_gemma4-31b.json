@@ -1,0 +1,37 @@
+{
+ "label": "regolo:gemma4-31b",
+ "tipo": "longo",
+ "trecho": 5,
+ "n_trechos": 5,
+ "ok": true,
+ "defeitos": [
+  {
+   "area": "A1",
+   "problema": "Ausência de filtro temporal rigoroso nos lotes",
+   "falta": "Falta instruir a IA a descartar estudos com horizontes < 24 meses durante a triagem de cada lote."
+  },
+  {
+   "area": "A9",
+   "problema": "Risco de alucinação por volume (200+)",
+   "falta": "Falta definir um limite de iterações por lote para evitar que a IA invente fontes para bater a meta numérica."
+  },
+  {
+   "area": "A10",
+   "problema": "Ambiguidade no \"grau de evidência\"",
+   "falta": "Falta a definição técnica/critérios do que constitui cada nível de grau de evidência para a classificação."
+  },
+  {
+   "area": "A10",
+   "problema": "Fragilidade na gestão de memória entre lotes",
+   "falta": "Falta um comando explícito de \"checkpoint\" para validar a deduplicação antes de iniciar o lote seguinte."
+  },
+  {
+   "area": "A2",
+   "problema": "Falta de critério de \"economia parecida\" nos lotes",
+   "falta": "Falta orientar a IA a priorizar mercados emergentes ou economias com volatilidade similar à brasileira em cada lote."
+  }
+ ],
+ "erro": null,
+ "resposta": "DEFEITO | A1 | Ausência de filtro temporal rigoroso nos lotes | Falta instruir a IA a descartar estudos com horizontes < 24 meses durante a triagem de cada lote.\nDEFEITO | A9 | Risco de alucinação por volume (200+) | Falta definir um limite de iterações por lote para evitar que a IA invente fontes para bater a meta numérica.\nDEFEITO | A10 | Ambiguidade no \"grau de evidência\" | Falta a definição técnica/critérios do que constitui cada nível de grau de evidência para a classificação.\nDEFEITO | A10 | Fragilidade na gestão de memória entre lotes | Falta um comando explícito de \"checkpoint\" para validar a deduplicação antes de iniciar o lote seguinte.\nDEFEITO | A2 | Falta de critério de \"economia parecida\" nos lotes | Falta orientar a IA a priorizar mercados emergentes ou economias com volatilidade similar à brasileira em cada lote.",
+ "quando": "28/12 01:39"
+}

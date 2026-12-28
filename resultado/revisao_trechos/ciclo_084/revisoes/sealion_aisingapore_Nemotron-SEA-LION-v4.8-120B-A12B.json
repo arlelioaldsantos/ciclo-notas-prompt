@@ -1,0 +1,37 @@
+{
+ "label": "sealion:aisingapore/Nemotron-SEA-LION-v4.8-120B-A12B",
+ "tipo": "longo",
+ "trecho": 4,
+ "n_trechos": 5,
+ "ok": true,
+ "defeitos": [
+  {
+   "area": "A1",
+   "problema": "O trecho não define operacionalmente o \"evento\" (recessão/colapso) nem os horizontes 24-48 meses como critério de inclusão/exclusão, apenas lista termos genéricos",
+   "falta": "Incluir definição explícita de recessão (ex: 2 trimestres consecutivos de queda do PIB, datação do IBRE/FGV, NBER-like) e exigir que o estudo teste/relate horizonte específico de 24-48 meses, não apenas \"antecedentes\" genéricos"
+  },
+  {
+   "area": "A2",
+   "problema": "A lista de termos de busca mistura conceitos de ciclo de negócios, crédito e política sem separar blocos temáticos claros, gerando ruído e sobreposição",
+   "falta": "Estruturar a lista por blocos (B0-B11) com termos específicos por bloco, evitando termos genéricos como \"ciclo de crédito\" em todos os blocos e definindo sinônimos por área"
+  },
+  {
+   "area": "A3",
+   "problema": "Não há exigência de que os estudos relatem métricas de performance (AUC, acurácia, taxa de falsos positivos) para o horizonte 24-48m, apenas listam indicadores",
+   "falta": "Acrescentar na estratégia de busca termos como \"out-of-sample\", \"pseudo-out-of-sample\", \"recursive window\", \"rolling window\", \"AUC\", \"AUROC\", \"hit rate\" e exigir extração de métricas no campo \"metricas_reportadas\""
+  },
+  {
+   "area": "A9",
+   "problema": "A estratégia de busca não especifica como combinar \"horizonte\" (24/48 meses) nas strings booleanas, apenas menciona \"horizonte\" como placeholder genérico",
+   "falta": "Definir strings específicas com termos de horizonte (\"24 months\", \"48 months\", \"two years\", \"four years\", \"long horizon\", \"medium-term\") e exigir que a string inclua operadores AND com esses termos para cada combinação bloco/evento/país"
+  },
+  {
+   "area": "A10",
+   "problema": "O protocolo não exige verificação de se o estudo realmente testa o horizonte 24-48m no texto completo, apenas registra \"horizonte_testado\" como campo opcional se lido",
+   "falta": "Tornar obrigatório o preenchimento de \"horizonte_testado\" e \"serve_24_48m\" com base no texto completo (não apenas resumo) e adicionar regra de exclusão para estudos que não testam horizonte >=24 meses, mesmo que sejam \"leading indicators\" genéricos"
+  }
+ ],
+ "erro": null,
+ "resposta": "DEFEITO | A1 | O trecho não define operacionalmente o \"evento\" (recessão/colapso) nem os horizontes 24-48 meses como critério de inclusão/exclusão, apenas lista termos genéricos | Incluir definição explícita de recessão (ex: 2 trimestres consecutivos de queda do PIB, datação do IBRE/FGV, NBER-like) e exigir que o estudo teste/relate horizonte específico de 24-48 meses, não apenas \"antecedentes\" genéricos\nDEFEITO | A2 | A lista de termos de busca mistura conceitos de ciclo de negócios, crédito e política sem separar blocos temáticos claros, gerando ruído e sobreposição | Estruturar a lista por blocos (B0-B11) com termos específicos por bloco, evitando termos genéricos como \"ciclo de crédito\" em todos os blocos e definindo sinônimos por área\nDEFEITO | A3 | Não há exigência de que os estudos relatem métricas de performance (AUC, acurácia, taxa de falsos positivos) para o horizonte 24-48m, apenas listam indicadores | Acrescentar na estratégia de busca termos como \"out-of-sample\", \"pseudo-out-of-sample\", \"recursive window\", \"rolling window\", \"AUC\", \"AUROC\", \"hit rate\" e exigir extração de métricas no campo \"metricas_reportadas\"\nDEFEITO | A9 | A estratégia de busca não especifica como combinar \"horizonte\" (24/48 meses) nas strings booleanas, apenas menciona \"horizonte\" como placeholder genérico | Definir strings específicas com termos de horizonte (\"24 months\", \"48 months\", \"two years\", \"four years\", \"long horizon\", \"medium-term\") e exigir que a string inclua operadores AND com esses termos para cada combinação bloco/evento/país\nDEFEITO | A10 | O protocolo não exige verificação de se o estudo realmente testa o horizonte 24-48m no texto completo, apenas registra \"horizonte_testado\" como campo opcional se lido | Tornar obrigatório o preenchimento de \"horizonte_testado\" e \"serve_24_48m\" com base no texto completo (não apenas resumo) e adicionar regra de exclusão para estudos que não testam horizonte >=24 meses, mesmo que sejam \"leading indicators\" genéricos",
+ "quando": "28/12 01:40"
+}
