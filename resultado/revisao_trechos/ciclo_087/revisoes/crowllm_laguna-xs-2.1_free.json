@@ -1,0 +1,37 @@
+{
+ "label": "crowllm:laguna-xs-2.1:free",
+ "tipo": "longo",
+ "trecho": 4,
+ "n_trechos": 5,
+ "ok": true,
+ "defeitos": [
+  {
+   "area": "A1",
+   "problema": "o trecho não define claramente o que constitui \"recessão\" ou \"colapso\" no contexto brasileiro, nem estabelece critérios objetivos para diferenciar eventos dentro do horizonte de 24-48 meses",
+   "falta": "acrescentar definição operacional do evento (ex: queda do PIB, QID, taxa de desemprego) e critérios de início/fim"
+  },
+  {
+   "area": "A9",
+   "problema": "a estratégia de busca lista termos mas não especifica como priorizar ou validar combinações, nem como garantir cobertura real de 200+ estudos únicos",
+   "falta": "incluir critérios de scoring para relevância e plano de expansão de strings conforme lacunas identificadas"
+  },
+  {
+   "area": "A8",
+   "problema": "falta orientação sobre como validar economicamente os horizontes de 24-48 meses, especialmente para economias emergentes com ciclos não convencionais",
+   "falta": "acrescentar diretrizes para análise de robustez temporal e comparação com benchmarks de mercados desenvolvidos"
+  },
+  {
+   "area": "A3",
+   "problema": "a lista mistura termos monetários genéricos com indicadores específicos sem hierarquia clara, dificultando a construção de strings booleanas eficientes",
+   "falta": "reorganizar por categorias temáticas e incluir pesos ou prioridades para termos-chave"
+  },
+  {
+   "area": "A10",
+   "problema": "não há instruções sobre como documentar e rastrear a execução das buscas, incluindo versões de strings, erros de digitação ou ajustes feitos durante o processo",
+   "falta": "estabelecer template obrigatório para registro de todas as iterações de busca com timestamps"
+  }
+ ],
+ "erro": null,
+ "resposta": "DEFEITO | A1 | o trecho não define claramente o que constitui \"recessão\" ou \"colapso\" no contexto brasileiro, nem estabelece critérios objetivos para diferenciar eventos dentro do horizonte de 24-48 meses | acrescentar definição operacional do evento (ex: queda do PIB, QID, taxa de desemprego) e critérios de início/fim\nDEFEITO | A9 | a estratégia de busca lista termos mas não especifica como priorizar ou validar combinações, nem como garantir cobertura real de 200+ estudos únicos | incluir critérios de scoring para relevância e plano de expansão de strings conforme lacunas identificadas\nDEFEITO | A8 | falta orientação sobre como validar economicamente os horizontes de 24-48 meses, especialmente para economias emergentes com ciclos não convencionais | acrescentar diretrizes para análise de robustez temporal e comparação com benchmarks de mercados desenvolvidos\nDEFEITO | A3 | a lista mistura termos monetários genéricos com indicadores específicos sem hierarquia clara, dificultando a construção de strings booleanas eficientes | reorganizar por categorias temáticas e incluir pesos ou prioridades para termos-chave\nDEFEITO | A10 | não há instruções sobre como documentar e rastrear a execução das buscas, incluindo versões de strings, erros de digitação ou ajustes feitos durante o processo | estabelecer template obrigatório para registro de todas as iterações de busca com timestamps",
+ "quando": "28/12 05:17"
+}

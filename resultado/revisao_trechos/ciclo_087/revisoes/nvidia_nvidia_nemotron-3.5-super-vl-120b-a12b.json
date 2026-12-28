@@ -1,0 +1,42 @@
+{
+ "label": "nvidia:nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "tipo": "longo",
+ "trecho": 3,
+ "n_trechos": 5,
+ "ok": true,
+ "defeitos": [
+  {
+   "area": "A1",
+   "problema": "Não define o evento (grande recessão/colapso) nem sua data de início, tornando impossível calcular a antecedência de 24-48 meses exigida",
+   "falta": "Deveria definir critérios de datação do evento (ex: contração acumulada do PIB, trimestres de recessão, crise financeira) e a regra para medir o horizonte a partir da data do indicador"
+  },
+  {
+   "area": "A9",
+   "problema": "Não especifica estratégia de busca (bancos de dados, termos, idiomas, período, volume mínimo 200+) nem critérios de triagem para cobertura sistemática",
+   "falta": "Deveria incluir bases (EconLit, IDEAS/RePEc, SciELO, BIS, IMF, BCB), strings de busca, janela temporal e número mínimo de estudos por área"
+  },
+  {
+   "area": "A10",
+   "problema": "Não há protocolo de extração, codificação ou verificação dos dados dos estudos (planilha, colunas, dupla extração, resolução de divergências), comprometendo a verificabilidade",
+   "falta": "Deveria especificar instrumento de extração, campos obrigatórios, processo de revisão por pares e regras para tratamento de informações ausentes"
+  },
+  {
+   "area": "A8",
+   "problema": "Lista métodos econométricos mas não estabelece critérios de qualidade, hierarquia de evidência ou como tratar estudos sem validação fora da amostra para o horizonte 24-48m",
+   "falta": "Deveria definir níveis de evidência, exigência de OOS para serve_24_48m=\"sim\" e regras de exclusão por fraqueza metodológica"
+  },
+  {
+   "area": "A2",
+   "problema": "Foca quase exclusivamente em balanços microeconômicos e omite indicadores macroeconômicos agregados (ciclo de crédito, investimento, PIB) que são antecedentes centrais de grandes recessões",
+   "falta": "Deveria incluir coleta obrigatória de indicadores macro de ciclo financeiro e atividade agregada com horizonte 24-48m"
+  },
+  {
+   "area": "A1",
+   "problema": "Não define o evento",
+   "falta": ""
+  }
+ ],
+ "erro": null,
+ "resposta": "O usuário quer que eu revise um trecho de prompt de pesquisa destinado a IAs com busca real, que coletam estudos sobre indicadores antecedentes de grande recessão ou colapso com 24 a 48 meses de antecedência em economia parecida com a brasileira.\n\nDevo apontar defeitos concretos deste trecho e o que falta nele para orientar bem a coleta (clareza, verificabilidade, cobertura, coerência com o objetivo).\n\nRestrições:\n- Até 5 defeitos\n- Uma linha por defeito\n- Exatamente neste formato: DEFEITO | area | problema concreto | o que falta ou deveria ser acrescentado\n- Áreas: A1 a A10 (listadas)\n- Não de nota\n- Não invente estudos, autores, DOIs ou números\n- Responder apenas com as linhas no formato\n\nVou analisar o trecho fornecido (TRECHO 3 de 5).\n\nO trecho abrange:\n- B6/B7 — Empresas, famílias e emprego (detalhamento de fragilidade, informalidade e fallbacks)\n- 4. Separação rigorosa por horizonte (H0 a H3 e HX)\n- 5. Métodos, validação robusta e armadilhas econométricas\n\nDefeitos concretos que identifico:\n\n1. **Cobertura/Área A9 (estratégia de busca e cobertura 200+)**: O trecho não especifica fontes de busca, bancos de dados, termos de busca, idiomas, período temporal, nem quantos estudos devem ser coletados (o objetivo menciona 200+). Não há estratégia de busca definida.\n\n2. **Clareza/Área A1 (definição do evento e horizontes 24-48 meses)**: O trecho define horizontes H0-H3 e HX, mas não define o que constitui o \"evento\" (grande recessão ou colapso) nem como datar o início do evento para calcular o horizonte de 24-48 meses. Sem definição do evento, não se pode medir antecedência.\n\n3. **Verificabilidade/Área A10 (integridade das fontes e clareza de execução)**: O trecho pede para registrar fonte e limitação, mas não especifica como extrair, codificar ou verificar os dados dos estudos (ex: planilha, colunas obrigatórias, processo de dupla extração, resolução de conflitos). Não há protocolo de execução verificável.\n\n4. **Coerência com o objetivo/Área A8 (econometria e validação)**: O trecho lista muitos métodos econométricos, mas não estabelece critérios de inclusão/exclusão baseados na qualidade do método nem como ponderar evidências de estudos com diferentes níveis de robustez (ex: apenas OOS vs in-sample). Não conecta a validação ao objetivo de 24-48 meses.\n\n5. **Cobertura/Área A2 (macro e ciclos) ou A3 (monetária, crédito e financeiro)**: O trecho foca fortemente em micro (empresas/famílias) e ignora indicadores macroeconômicos agregados (PIB, investimento, crédito agregado, ciclo financeiro) que são antecedentes clássicos de grandes recessões. Há desequilíbrio de cobertura.\n\nOu talvez:\n- Área A4 (fiscal e dívida): não há menção a dívida pública, déficit primário, spreads soberanos, que são relevantes para economia parecida com a brasileira.\n- Área A5 (externo, câmbio e commodities): não há menção a balanço de pagamentos, termos de troca, fluxos de capital, reservas, que são cruciais para emergentes.\n\nVou selecionar os 5 mais concretos e alinhados com as áreas.\n\nVamos estruturar:\n\nDEFEITO 1 | A1 | Não define o evento (grande recessão/colapso) nem sua data de início, tornando impossível calcular a antecedência de 24-48 meses exigida | Deveria definir critérios de datação do evento (ex: contração acumulada do PIB, trimestres de recessão, crise financeira) e a regra para medir o horizonte a partir da data do indicador\n\nDEFEITO 2 | A9 | Não especifica estratégia de busca (bancos de dados, termos, idiomas, período, volume mínimo 200+) nem critérios de triagem para cobertura sistemática | Deveria incluir bases (EconLit, IDEAS/RePEc, SciELO, BIS, IMF, BCB), strings de busca, janela temporal e número mínimo de estudos por área\n\nDEFEITO 3 | A10 | Não há protocolo de extração, codificação ou verificação dos dados dos estudos (planilha, colunas, dupla extração, resolução de divergências), comprometendo a verificabilidade | Deveria especificar instrumento de extração, campos obrigatórios, processo de revisão por pares e regras para tratamento d",
+ "quando": "28/12 05:17"
+}
