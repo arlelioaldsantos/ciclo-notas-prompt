@@ -1006,3 +1006,18 @@ RuntimeError: dictionary changed size during iteration
 28/12 11:21:34 votos acumulados c092_PACOTE_10: {'pares_acumulados': 33, 'alvo_pares': 30, 'fatias': 1, 'max_fatias': 5, 'ganho': -0.042, 'desvio_diferencas': 0.561, 'erro_padrao': 0.098, 'limiar': 0.195, 'decisao': 'manter', 'motivo': 'alvo de pares atingido'}
 28/12 11:21:34 ciclo 92: decisao acumulada manter; vigente mantida apos votos acumulados (33 pares, ganho -0.042, limiar 0.195; alvo de pares atingido)
 28/12 11:21:34 rodada de fundo v082_MATRIZ: 13 avaliadores pendentes disponiveis
+28/12 11:35:28 diagnostico feito por sealion:aisingapore/Nemotron-SEA-LION-v4.8-120B-A12B
+28/12 11:35:28 revisao por trechos reaproveitada de ciclo_090 (versao v082_MATRIZ ja revisada)
+28/12 11:35:28 gerando candidata cirurgica com cohere:command-a-03-2025, estrategia S3
+28/12 11:37:29 gerador cohere:command-a-03-2025 falhou: HTTP 429: {"error":{"message":"You are using a Trial key, which is limited to 1000 API calls / month. You can continue to use the Trial key for free or upgrade to a Production key with higher rate lim
+28/12 11:37:29 gerador gemini:gemini-3.8-flash pulado (reservado a rodada de fundo ou provedor sem cota)
+28/12 11:37:29 gerando candidata cirurgica com requesty:google/gemma-4-31b-it, estrategia S3
+28/12 11:39:30 gerador requesty:google/gemma-4-31b-it falhou: HTTP 429: {"error":{"origin":"provider","message":"The provider is rate-limiting requests for this model. All fallbacks were exhausted, retry shortly or add more providers/models to your routing polic
+28/12 11:39:30 gerador gemini:gemini-4-hydrogen pulado (reservado a rodada de fundo ou provedor sem cota)
+28/12 11:39:30 gerador regolo:qwen3.8-27b pulado (reservado a rodada de fundo ou provedor sem cota)
+28/12 11:39:30 gerando candidata cirurgica com groq:qwen/qwen3.8-27b, estrategia S3
+28/12 11:40:10 gerador groq:qwen/qwen3.8-27b falhou: contexto pequeno: HTTP 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `[org]` service tier `on_demand` on input tokens per min
+28/12 11:40:10 gerando candidata cirurgica com groq:openai/gpt-oss-120b, estrategia S3
+28/12 11:40:11 gerador groq:openai/gpt-oss-120b falhou: contexto pequeno: HTTP 413: {"error":{"message":"Request too large for model `openai/gpt-oss-120b` in organization `[org]` service tier `on_demand` on tokens per minute
+28/12 11:40:11 ciclo 93: nenhum gerador disponivel agora
+28/12 11:40:11 rodada de fundo v082_MATRIZ: 6 avaliadores pendentes disponiveis
