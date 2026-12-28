@@ -1,8 +1,8 @@
 {
  "versao": "v082_MATRIZ",
- "quando": "28/12 11:50",
- "diretas": 94,
- "total": 100,
+ "quando": "28/12 12:06",
+ "diretas": 95,
+ "total": 101,
  "grupos": [
   {
    "area": "A2",
@@ -171,6 +171,15 @@
   {
    "area": "A1",
    "n": 1,
+   "exemplo": "Uma regra explícita de decisão para adotar limiares finais (ex.: qual % de queda do PIB e qual SD de pressão cambial) e tratamento de eventos que começam antes da janela de 24-48m.",
+   "avaliadores": [
+    "nvidia:thinkingmachines/inkling-2-mini"
+   ],
+   "diretas": 1
+  },
+  {
+   "area": "A1",
+   "n": 1,
    "exemplo": "Falta uma definição operacional única e obrigatória para cada evento e para o horizonte 24-48 meses, substituindo as múltiplas alternativas.",
    "avaliadores": [
     "openrouter:~recursive/flint-latest:free"
@@ -275,16 +284,7 @@
     "flopmesh:qwen/qwen3-14b"
    ],
    "diretas": 1
-  },
-  {
-   "area": "A2",
-   "n": 1,
-   "exemplo": "Falta protocolo de harmonização entre métodos de datação de ciclos (HP, Bry-Boschan, Markov-switching) e regra para tratar estudos com datações incompatíveis antes de agregar evidência.",
-   "avaliadores": [
-    "kado:kado"
-   ],
-   "diretas": 1
   }
  ],
- "consolidado": "**Consolidação das demandas (do mais frequente ao menos frequente)**  \n\n| # | Área | Nº de avaliadores | Correção concreta e cirúrgica |\n|---|------|-------------------|--------------------------------|\n| 1 | **A2** | **≈12** | Inserir no prompt um bloco padronizado que, para cada país, liste: <br>• indicadores macro (PIB real, hiato crédito/PIB, atividade, confiança); <br>• filtro de datação a ser usado (HP unilateral, band‑pass ou Markov‑switching) e frequência de observação; <br>• critérios de hiato e limites numéricos; <br>• métricas quantitativas que quantifiquem o grau de desacoplamento entre ciclos de negócios, crédito e commodities (ex.: % de sobreposição de picos/vales, defasagem média em trimestres). <br>Exigir que cada estudo reporte esses valores para permitir comparação direta entre ciclos. |\n| 2 | **A1** | **≈5** | Acrescentar exemplos numéricos de aplicação dos limiares, por exemplo: <br>– Recessão: queda de **3 %** do PIB real em **6** trimestres consecutivos; <br>– Grande recessão: queda de **6 %** em **8** trimestres; <br>– Colapso: queda de **9 %** em **12** trimestres. <br>Mostrar o cálculo passo a passo para que o leitor veja a operacionalização imediata. |\n| 3 | **A1** | **2** | Para cada indicador usado na datação, especificar a **defasagem típica de publicação** (ex.: PIB trimestral disponível 45 dias após o trimestre; hiato crédito/PIB com lag de 2‑3 meses) e definir **janelas de observação** (ex.: –6 a +12 meses em relação ao ponto de datação). |\n| 4 | **A2** | **1** | Indicar explicitamente a janela de publicação e a defasagem esperada para cada indicador de ciclo (ex.: hiato crédito/PIB publicado 2 meses após o trimestre) e exigir que a datação dos ciclos respeite essa lag, garantindo causalidade dentro do horizonte de **24‑48 meses**. |\n| 5 | **A1** | **2** | Refinar a definição de"
+ "consolidado": "**Consolidação das demandas (do mais frequente ao menos frequente)**  \n\n| # | Área | Avaliadores que pedem | Correção concreta e cirúrgica sugerida |\n|---|------|-----------------------|----------------------------------------|\n| 1 | **A1 – Definição de eventos e horizontes** | **13** | • Inserir, logo após a definição de “grande recessão” e “colapso”, uma regra explícita com **limiar numérico** (ex.: “queda ≥ 3 % do PIB real em 6 trimestres consecutivos”). <br>• Apresentar **exemplo numérico** de como aplicar o horizonte de 24‑48 meses a um estudo concreto (tabela com datas de início, pico e fim do evento). <br>• Definir, em um parágrafo separado, **critério único de decisão** para eventos sobrepostos (ex.: “se dois eventos coincidirem em > 12 meses, conta‑se apenas o mais grave; caso contrário, ambos são registrados”). <br>• Incluir **regra de desambiguação** para eventos de longa duração (ex.: “estagnação > 18 meses é tratada como “crise prolongada” e não como duas recessões”). |\n| 2 | **A2 – Datação e mensuração de ciclos macro‑econômicos** | **11** | • Padronizar o **método de datação** de cada ciclo: <br> – Negócio → filtro Hodrick‑Prescott (λ = 1600) ou band‑pass; <br> – Crédito → teste de Drehmann‑Juselius; <br> – Commodities → filtro HP (λ = 100); <br> – Político‑orçamentário → índice de sincronia (correlação de componentes cíclicos). <br>• Definir **limiares de amplitude e duração** (ex.: “amplitude mínima de 1,5 % do PIB trimestral e duração mínima de 4 trimestres”). <br>• Exigir o **registro da fase** de cada ciclo na data de início do evento (fase = expansão, pico, contração ou vale). <br>• Incluir **protocolo de des‑sincronização**: calcular diferença de fase entre ciclo de crédito (8‑15 anos) e ciclo de negócios (3‑5 anos); apontar ponto de dessincronização quando a diferença > 12 meses e a taxa de crescimento do crédito cai ≥ 2 % ao ano, indicando risco de crise 24‑48 meses antes. |\n| 3 | **A8 – Validação econométrica** | **4** | • Acrescentar, na seção de validação, um **sub‑item “Validação fora‑da‑amostra”** que descreva: (i) divisão 70/30 dos dados, (ii) teste de performance em período posterior ao ajuste, (iii) métricas de erro (RMSE, MAE). <br>• Incluir **testes formais de quebra estrutural**: teste de Chow (ponto de quebra pré‑definido) e teste de Quandt‑Andrews (busca automática de múltiplas quebras) para regimes cambial e monetário. <br>• Listar **controles de armadilhas econométricas** (endogeneidade, autocorrelação, heterocedasticidade) e indicar o teste a ser usado (ex.: Durbin‑Watson, Breusch‑Pagan). |\n| 4 | **A10 – Integridade, auditoria e reprodutibilidade** | **3** | • Inserir um **protocolo auditável** que registre, para cada estudo incluído: DOI/URL, data/hora de captura, versão do documento e eventual retratação; armazenar tudo em um log de auditoria com assinatura digital. <br>• Remover a “Matriz de conformidade” interna (rótulos A7/A6) e, no cabeçalho da seção 2, rotular o artigo de 23/12/2026 como “cenário hipotético/fictício”. <br>• Disponibilizar, como anexo, o **pacote reprodutível** (dados brutos, scripts R/Python, instruções de execução) e indicar um **revisor independente** que verificará a consistência dos resultados. |\n| 5 | **A6 – Sinais micro‑econômicos de fragilidade** | **2** | • Criar um **quadro de indicadores** de informalidade e fragilidade financeira (ex.: taxa de informalidade (% da força de trabalho), razão dívida‑renda das famílias, índice de cobertura de juros, frequência de inadimplência bancária). <br>• Para cada indicador, especificar **valor de alerta** que, se ultrapassado, sinaliza risco de crise nos próximos 24‑48 meses (ex.: “taxa de informalidade > 30 % + aumento de 5 pp em 12 meses”). |\n| 6 | **A9 – Linha‑de‑ação concreta** | **2** | • Inserir, imediatamente após a descrição da área A9, a frase única: “**Falta especificar, com exemplo numérico, o critério de corte que define quando um choque externo se traduz em risco de crise dentro da janela de 24‑48 meses**”. |\n\n*Obs.:* foram agrupadas demandas que pediam exatamente o mesmo tipo de ajuste (ex.: “exemplos numéricos”, “métodos de datação”, “testes de quebra estrutural”). Não foram criados números, estudos ou fontes que não constam nas observações originais."
 }
