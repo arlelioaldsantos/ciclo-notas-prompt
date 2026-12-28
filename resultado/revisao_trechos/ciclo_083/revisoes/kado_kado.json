@@ -1,0 +1,37 @@
+{
+ "label": "kado:kado",
+ "tipo": "longo",
+ "trecho": 4,
+ "n_trechos": 5,
+ "ok": true,
+ "defeitos": [
+  {
+   "area": "A9",
+   "problema": "A lista de termos mistura blocos (B10, B6/B7) sem mapear cada termo ao bloco correspondente, impedindo verificar cobertura das cotas por bloco",
+   "falta": "associar cada termo ao bloco (B0–B11) e indicar quais blocos cada string cobre"
+  },
+  {
+   "area": "A9",
+   "problema": "A string de exemplo usa \"24 months\" OR \"48 months\" OR horizon, mas \"horizon\" é vago e não captura horizontes intermediários nem formulações como \"two to four years\"",
+   "falta": "especificar variantes de horizonte (ex.: \"2-4 years\", \"medium-term\", \"multi-year\") e exigir que cada string inclua ao menos uma variante de horizonte"
+  },
+  {
+   "area": "A9",
+   "problema": "Não há regra de dimensionamento por bloco/idioma/base nem critério de parada da bola de neve, apesar da meta de 200+ e das cotas",
+   "falta": "definir número mínimo de strings por bloco, idiomas obrigatórios por bloco e critério de saturação para encerrar a bola de neve"
+  },
+  {
+   "area": "A10",
+   "problema": "O protocolo exige registrar hits e triados, mas não define o que conta como \"hit\" (resultado bruto vs. após filtros) nem como registrar buscas que retornam zero",
+   "falta": "padronizar definição de hit, ordem de aplicação dos filtros e registro obrigatório de buscas com zero resultados"
+  },
+  {
+   "area": "A8",
+   "problema": "A tabela e as regras não exigem registrar a definição operacional do evento previsto nem o esquema de datação usado pelo estudo, o que impede avaliar comparabilidade entre estudos e coerência com 24–48 meses",
+   "falta": "acrescentar campo obrigatório de definição operacional do evento e esquema de datação, com regra de marcação quando o horizonte não é comparável"
+  }
+ ],
+ "erro": null,
+ "resposta": "DEFEITO | A9 | A lista de termos mistura blocos (B10, B6/B7) sem mapear cada termo ao bloco correspondente, impedindo verificar cobertura das cotas por bloco | associar cada termo ao bloco (B0–B11) e indicar quais blocos cada string cobre\nDEFEITO | A9 | A string de exemplo usa \"24 months\" OR \"48 months\" OR horizon, mas \"horizon\" é vago e não captura horizontes intermediários nem formulações como \"two to four years\" | especificar variantes de horizonte (ex.: \"2-4 years\", \"medium-term\", \"multi-year\") e exigir que cada string inclua ao menos uma variante de horizonte\nDEFEITO | A9 | Não há regra de dimensionamento por bloco/idioma/base nem critério de parada da bola de neve, apesar da meta de 200+ e das cotas | definir número mínimo de strings por bloco, idiomas obrigatórios por bloco e critério de saturação para encerrar a bola de neve\nDEFEITO | A10 | O protocolo exige registrar hits e triados, mas não define o que conta como \"hit\" (resultado bruto vs. após filtros) nem como registrar buscas que retornam zero | padronizar definição de hit, ordem de aplicação dos filtros e registro obrigatório de buscas com zero resultados\nDEFEITO | A8 | A tabela e as regras não exigem registrar a definição operacional do evento previsto nem o esquema de datação usado pelo estudo, o que impede avaliar comparabilidade entre estudos e coerência com 24–48 meses | acrescentar campo obrigatório de definição operacional do evento e esquema de datação, com regra de marcação quando o horizonte não é comparável",
+ "quando": "28/12 00:38"
+}

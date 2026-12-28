@@ -1,0 +1,37 @@
+{
+ "label": "clod:clod/trinity-mini",
+ "tipo": "longo",
+ "trecho": 1,
+ "n_trechos": 5,
+ "ok": true,
+ "defeitos": [
+  {
+   "area": "A1",
+   "problema": "Definição de \"grande recessão\" (3%, 4%, 5%) é escassa: não especifica se são critérios de teste ou limiares fixos.",
+   "falta": "Deve especificar se os % (3%, 4%, 5%) são limiares a serem testados como alternativas, ou se são critérios fixos a serem aplicados."
+  },
+  {
+   "area": "A1",
+   "problema": "Definição de \"colapso\" (recessão + crise financeira) não define claramente o \"grande\" (7-10% PIB) em relação à \"grande recessão\" (3-5%).",
+   "falta": "Deve estabelecer uma relação hierárquica clara entre \"grande recessão\" e \"colapso\", especificando se o \"colapso\" exige um PIB caído acima de 7-10% *em conjunto* com a crise financeira, ou se o \"colapso\" é a crise financeira *sozinha* com PIB caído acima de 7-10%."
+  },
+  {
+   "area": "A1",
+   "problema": "\"Crise cambial\" (pressão cambial >2-3 desvios-padrão) não considera a natureza do regime cambial (fixo, administrado, flutuante).",
+   "falta": "Deve incluir um campo para registrar se a crise cambial ocorreu sob regime cambial fixo, administrado ou flutuante, e como isso afeta a definição."
+  },
+  {
+   "area": "A1",
+   "problema": "\"Parada súbita\" (cauda de capital >2 desvios-padrão) não define o período de referência para o \"desvio-padrão recente\".",
+   "falta": "Deve especificar o período de referência (ex.: últimos 5 anos, últimos 10 anos) para calcular o desvio-padrão utilizado na definição da \"parada súbita\"."
+  },
+  {
+   "area": "A2",
+   "problema": "Integração de ciclos (negócios, crédito, commodities, político-orcamentário) requer métricas operacionais, mas não fornece exemplos concretos de como medir cada ciclo.",
+   "falta": "Deve fornecer exemplos específicos de métricas operacionais para cada ciclo (ex.: \"hiato crédito/PIB\" para ciclo de crédito; \"pico-vale\" para ciclo de negócios; \"termos de troca\" para ciclo de commodities; \"ano eleitoral\" para ciclo político-orcamentário) ou indicar fontes para obter essas métricas."
+  }
+ ],
+ "erro": null,
+ "resposta": "\n\nDEFEITO | area | problema concreto | o que falta ou deveria ser acrescentado\n---| ---| ---| ---\nDEFEITO 1 | A1 | Definição de \"grande recessão\" (3%, 4%, 5%) é escassa: não especifica se são critérios de teste ou limiares fixos. | Deve especificar se os % (3%, 4%, 5%) são limiares a serem testados como alternativas, ou se são critérios fixos a serem aplicados. \nDEFEITO 2 | A1 | Definição de \"colapso\" (recessão + crise financeira) não define claramente o \"grande\" (7-10% PIB) em relação à \"grande recessão\" (3-5%). | Deve estabelecer uma relação hierárquica clara entre \"grande recessão\" e \"colapso\", especificando se o \"colapso\" exige um PIB caído acima de 7-10% *em conjunto* com a crise financeira, ou se o \"colapso\" é a crise financeira *sozinha* com PIB caído acima de 7-10%. \nDEFEITO 3 | A1 | \"Crise cambial\" (pressão cambial >2-3 desvios-padrão) não considera a natureza do regime cambial (fixo, administrado, flutuante). | Deve incluir um campo para registrar se a crise cambial ocorreu sob regime cambial fixo, administrado ou flutuante, e como isso afeta a definição. \nDEFEITO 4 | A1 | \"Parada súbita\" (cauda de capital >2 desvios-padrão) não define o período de referência para o \"desvio-padrão recente\". | Deve especificar o período de referência (ex.: últimos 5 anos, últimos 10 anos) para calcular o desvio-padrão utilizado na definição da \"parada súbita\". \nDEFEITO 5 | A2 | Integração de ciclos (negócios, crédito, commodities, político-orcamentário) requer métricas operacionais, mas não fornece exemplos concretos de como medir cada ciclo. | Deve fornecer exemplos específicos de métricas operacionais para cada ciclo (ex.: \"hiato crédito/PIB\" para ciclo de crédito; \"pico-vale\" para ciclo de negócios; \"termos de troca\" para ciclo de commodities; \"ano eleitoral\" para ciclo político-orcamentário) ou indicar fontes para obter essas métricas.",
+ "quando": "28/12 00:38"
+}

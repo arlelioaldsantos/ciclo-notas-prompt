@@ -1,0 +1,42 @@
+{
+ "label": "mistral:ministral-3b-latest",
+ "tipo": "longo",
+ "trecho": 2,
+ "n_trechos": 5,
+ "ok": true,
+ "defeitos": [
+  {
+   "area": "A1",
+   "problema": "**problema concreto**",
+   "falta": "**o que falta ou deveria ser acrescentado"
+  },
+  {
+   "area": "A1",
+   "problema": "**Falta definição clara do evento de crise como critério de seleção**",
+   "falta": "O trecho não especifica *quais* crises de recessão/colapso são alvo (ex.: recessão profunda, crise de dívida soberana, desvalorização cambial >20%, ou outros gatilhos quantitativos). Sem referência a um *evento-teste*, o estudo pode incluir indicadores irrelevantes ou excluir casos relevantes."
+  },
+  {
+   "area": "A2",
+   "problema": "**Horizonte 24–48 meses não é operacionalizado em critérios de amostragem**",
+   "falta": "Não há indicação de como os dados foram filtrados para garantir que os indicadores tenham *defasagem média* próxima a 24–48 meses (ex.: regressão de defasagem vs. crise, ou uso de séries históricas para calibrar janelas). Risco de incluir indicadores com defasagem muito curta ou longa."
+  },
+  {
+   "area": "A3",
+   "problema": "**Falta detalhes sobre alavancagem e dívida como *estocagem acumulada***",
+   "falta": "Os mecanismos de transmissão (ex.: \"dívida local com prazo médio >5 anos\") não são explicitados em termos de *tamanho crítico* ou *tempo de rolamento* para gerar estresse. Por exemplo: qual é o limite de alavancagem bancária que desencadeia crise? Como medir \"desalinhamento cambial acumulado\" (ex.: déficit corrente >30% do PIB em 24 meses)."
+  },
+  {
+   "area": "A4",
+   "problema": "**Dívida externa não é diferenciada por tipo de risco**",
+   "falta": "O bloco B1 não especifica como a dívida externa é classificada (ex.: *curto prazo* vs. *longo prazo*, ou *em moeda forte* vs. *local*), o que afeta a relevância do indicador (ex.: dívida em dólares pode ser mais crítica que em reais)."
+  },
+  {
+   "area": "A5",
+   "problema": "**Câmbio e commodities não incluem *canais de transmissão específicos para Brasil***",
+   "falta": "Para o caso brasileiro, falta detalhar como o *desalinhamento cambial* (ex.: real supervalorizado) afeta setores como agroexportação ou importação de insumos, ou como choques de commodities (ex.: petróleo) são *amplificados* por políticas de estímulo fiscal ou monetário."
+  }
+ ],
+ "erro": null,
+ "resposta": "Aqui estão os defeitos concretos e as lacunas do trecho, organizados conforme solicitado:\n\n---\n**DEFEITO** | **A1** | **problema concreto** | **o que falta ou deveria ser acrescentado**\n---\nA1 | **Falta definição clara do evento de crise como critério de seleção** | O trecho não especifica *quais* crises de recessão/colapso são alvo (ex.: recessão profunda, crise de dívida soberana, desvalorização cambial >20%, ou outros gatilhos quantitativos). Sem referência a um *evento-teste*, o estudo pode incluir indicadores irrelevantes ou excluir casos relevantes.\n---\nA2 | **Horizonte 24–48 meses não é operacionalizado em critérios de amostragem** | Não há indicação de como os dados foram filtrados para garantir que os indicadores tenham *defasagem média* próxima a 24–48 meses (ex.: regressão de defasagem vs. crise, ou uso de séries históricas para calibrar janelas). Risco de incluir indicadores com defasagem muito curta ou longa.\n---\nA3 | **Falta detalhes sobre alavancagem e dívida como *estocagem acumulada*** | Os mecanismos de transmissão (ex.: \"dívida local com prazo médio >5 anos\") não são explicitados em termos de *tamanho crítico* ou *tempo de rolamento* para gerar estresse. Por exemplo: qual é o limite de alavancagem bancária que desencadeia crise? Como medir \"desalinhamento cambial acumulado\" (ex.: déficit corrente >30% do PIB em 24 meses).\n---\nA4 | **Dívida externa não é diferenciada por tipo de risco** | O bloco B1 não especifica como a dívida externa é classificada (ex.: *curto prazo* vs. *longo prazo*, ou *em moeda forte* vs. *local*), o que afeta a relevância do indicador (ex.: dívida em dólares pode ser mais crítica que em reais).\n---\nA5 | **Câmbio e commodities não incluem *canais de transmissão específicos para Brasil*** | Para o caso brasileiro, falta detalhar como o *desalinhamento cambial* (ex.: real supervalorizado) afeta setores como agroexportação ou importação de insumos, ou como choques de commodities (ex.: petróleo) são *amplificados* por políticas de estímulo fiscal ou monetário.\n---\nA6 | **Falta integração com dados de empresas e famílias em *horizonte de 24–48 meses*** | Os blocos B4 (crédito) e B9 (ativos) não mencionam como os indicadores de *deterioração de balanços* (ex.: endividamento de PMEs, queda de margens de lucro) são alinhados com crises macro. Por exemplo: qual é o *tamanho crítico* de endividamento para empresas não financeiras?\n---\nA7 | **B10 é detalhado, mas falta *priorização de países similares à Brasil*** | Embora o protocolo de cobertura seja claro, não há critério explícito para *seleção de países de referência* (ex.: Argentina, Chile, México) com trajetórias macro comparáveis (ex.: dívida alta, dependência de commodities, instabilidade política). Risco de generalizar para economias com ciclos muito distintos.\n---\nA8 | **Econometria não especifica *funções de resposta ao choque*** | Não há menção a como os estudos avaliam a *elasticidade* dos indicadores (ex.: \"para cada 10% de aumento da dívida bruta, queda de 2% do PIB em 36 meses\"). Falta definição de *modelos de identificação* (ex.: VAR, regressões instrumentais) para evitar endogeneidade.\n---\nA9 | **Cobertura global (B11) não é alinhada com *fatores específicos do Brasil*** | O bloco B11 lista choques globais genéricos, mas não explica como eles são *relevantes* para o Brasil (ex.: recessão global não afeta tanto um país exportador de commodities como um importador de energia). Falta *filtro por impacto local*.\n---\nA10 | **Falta *verificação da integridade das fontes para dados políticos*** | Para métricas como o EPU ou turnover do BC, não há garantia de que as séries usadas sejam *consistentes* (ex.: dados revisados, gaps temporais, ou conflitos de versão entre instituições). O protocolo de cobertura é bom, mas não exige *auditoria cruzada* de fontes (ex.: FMI, BCB, Banco Mundial).\n---\nA10 | **Clareza na *transformação de dados para z-score ou filtro unilateral*** | Para indicadores como \"hiato crédito/PIB\" ou \"dívida sobre PIB\", ",
+ "quando": "28/12 00:38"
+}

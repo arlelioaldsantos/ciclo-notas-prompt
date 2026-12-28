@@ -1,0 +1,37 @@
+{
+ "label": "crowllm:typhoon-v2.5-30b-a3b-instruct",
+ "tipo": "longo",
+ "trecho": 3,
+ "n_trechos": 5,
+ "ok": true,
+ "defeitos": [
+  {
+   "area": "A1",
+   "problema": "Ausência de definição clara e operacional do evento \"colapso econômico\" com critérios objetivos e consistentes (ex: Queda do PIB ≥ 5% em 2 trimestres consecutivos, com duração mínima de 12 meses)",
+   "falta": "Deve-se incluir uma definição padronizada e mensurável do colapso econômico, com base em indicadores oficiais e reconhecidos internacionalmente (ex: IMF, World Bank, BCE)"
+  },
+  {
+   "area": "A9",
+   "problema": "Falta especificação clara da estratégia de busca (palavras-chave, bases de dados, filtros temporais e geográficos) para garantir cobertura de 200+ estudos relevantes e replicável",
+   "falta": "Deve-se detalhar as bases de dados (ex: Scopus, Web of Science, EconLit), palavras-chave em português, inglês e espanhol, e critérios de inclusão/exclusão para garantir cobertura sistemática"
+  },
+  {
+   "area": "A10",
+   "problema": "Ausência de exigência de acesso direto aos dados brutos ou ao código-fonte dos modelos, dificultando a verificação independente",
+   "falta": "Deve-se exigir que os estudos incluídos tenham dados públicos acessíveis ou código aberto, ou indiquem claramente onde podem ser obtidos"
+  },
+  {
+   "area": "A6",
+   "problema": "Ambiguidade na definição de \"fallbacks\": uso de proxies sem critério claro de validade ou hierarquia de prioridade entre alternativas",
+   "falta": "Deve-se estabelecer uma ordem de precedência para os proxies e definir critérios mínimos de qualidade (ex: erro relativo máximo permitido, cobertura territorial mínima)"
+  },
+  {
+   "area": "A8",
+   "problema": "Falta de exigência de reportagem completa dos resultados em todos os horizontes (H2 e H3), permitindo que estudos com desempenho fraco em 24-48 meses sejam considerados válidos",
+   "falta": "Deve-se exigir que o estudo apresente métricas de desempenho (ex: AUROC, Recall) explicitamente para os horizontes H2 e H3, não apenas para H1 ou H0"
+  }
+ ],
+ "erro": null,
+ "resposta": "DEFEITO | A1 definicao do evento e horizontes 24-48 meses | Ausência de definição clara e operacional do evento \"colapso econômico\" com critérios objetivos e consistentes (ex: Queda do PIB ≥ 5% em 2 trimestres consecutivos, com duração mínima de 12 meses) | Deve-se incluir uma definição padronizada e mensurável do colapso econômico, com base em indicadores oficiais e reconhecidos internacionalmente (ex: IMF, World Bank, BCE)\n\nDEFEITO | A9 estrategia de busca e cobertura 200+ | Falta especificação clara da estratégia de busca (palavras-chave, bases de dados, filtros temporais e geográficos) para garantir cobertura de 200+ estudos relevantes e replicável | Deve-se detalhar as bases de dados (ex: Scopus, Web of Science, EconLit), palavras-chave em português, inglês e espanhol, e critérios de inclusão/exclusão para garantir cobertura sistemática\n\nDEFEITO | A10 integridade das fontes e clareza de execucação | Ausência de exigência de acesso direto aos dados brutos ou ao código-fonte dos modelos, dificultando a verificação independente | Deve-se exigir que os estudos incluídos tenham dados públicos acessíveis ou código aberto, ou indiquem claramente onde podem ser obtidos\n\nDEFEITO | A6 empresas, familias e emprego | Ambiguidade na definição de \"fallbacks\": uso de proxies sem critério claro de validade ou hierarquia de prioridade entre alternativas | Deve-se estabelecer uma ordem de precedência para os proxies e definir critérios mínimos de qualidade (ex: erro relativo máximo permitido, cobertura territorial mínima)\n\nDEFEITO | A8 econometria e validacao | Falta de exigência de reportagem completa dos resultados em todos os horizontes (H2 e H3), permitindo que estudos com desempenho fraco em 24-48 meses sejam considerados válidos | Deve-se exigir que o estudo apresente métricas de desempenho (ex: AUROC, Recall) explicitamente para os horizontes H2 e H3, não apenas para H1 ou H0",
+ "quando": "28/12 00:42"
+}

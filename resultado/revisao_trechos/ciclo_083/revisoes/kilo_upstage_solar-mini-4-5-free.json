@@ -1,0 +1,42 @@
+{
+ "label": "kilo:upstage/solar-mini-4-5-free",
+ "tipo": "longo",
+ "trecho": 3,
+ "n_trechos": 5,
+ "ok": true,
+ "defeitos": [
+  {
+   "area": "A1",
+   "problema": "O trecho define bem a distância entre disponibilidade do indicador e início do evento, mas não fixa o que conta como \"grande recessão ou colapso\" (critério de PIB, profundidade, duração, base de comparação) nem trata eventos que não se encaixam nessa janela",
+   "falta": "Acrescentar definição operacional do evento e do \"colapso\", critérios de inclusão/exclusão, tratamento de recessões mais curtas/mais profundas e de eventos fora de 24-48 meses, além de explicitar como HX e janelas acumuladas são registradas"
+  },
+  {
+   "area": "A2",
+   "problema": "O foco é microempresarial/familiar e emprego, sem indicadores macro-cíclicos que possam anteceder ou acompanhar o colapso (PIB, atividade, produtividade, ciclos de crédito e atividade)",
+   "falta": "Acrescentar um bloco macro-cíclico com métricas, transformação, sinal esperado e horizonte, e definir como esses indicadores interagem com os micro e com a classificação por horizonte"
+  },
+  {
+   "area": "A3",
+   "problema": "A cobertura de crédito é parcial (dívida, inadimplência, dívida externa corporativa), mas não há regras claras para juros reais, aperto monetário, qualidade de ativos, liquidez, funding, contas internas e canais de transmissão financeira",
+   "falta": "Acrescentar indicadores monetários/financeiros explícitos, fontes e limitações, critérios de fallback e como distinguir fragilidade de balanço de choques de política monetária/financeira"
+  },
+  {
+   "area": "A4",
+   "problema": "Não há tratamento de fragilidade fiscal, dívida pública, receitas, gastos, regras fiscais e canais fiscais, que são relevantes em economias parecidas com a brasileira e podem modificar a transmissão e o risco de colapso",
+   "falta": "Acrescentar bloco fiscal/dívida com métricas, transformação, sinal esperado, horizonte, fontes e limitações, e explicitar como ele entra na avaliação de antecedência"
+  },
+  {
+   "area": "A9",
+   "problema": "O trecho detalha indicadores e fallbacks, mas não especifica estratégia de busca, bases, termos, critérios de triagem, como chegar a 200+ estudos e como garantir cobertura de estudos empíricos e de políticas públicas",
+   "falta": "Acrescentar plano de busca (bases, consultas, critérios de elegibilidade, amostragem, registro de decisões), meta e justificativa de 200+, cobertura por região/periódico/tipo de estudo e procedimento para evitar viés de seleção"
+  },
+  {
+   "area": "A10",
+   "problema": "Há fallbacks e exigência de fonte/limitação, mas falta regra explícita de rastreabilidade, qualidade/tipo de fonte, dados de tempo real versus revisados, versionamento e responsabilidade de execução da coleta",
+   "falta": "Acrescentar protocolo de integridade (fonte primária, data de acesso, vintage, registro de recortes, verificação dupla quando necessário), critérios de confiança e responsáveis/prazos para executar e auditar a coleta"
+  }
+ ],
+ "erro": null,
+ "resposta": "DEFEITO | A1 definição do evento e horizontes 24-48 meses | O trecho define bem a distância entre disponibilidade do indicador e início do evento, mas não fixa o que conta como \"grande recessão ou colapso\" (critério de PIB, profundidade, duração, base de comparação) nem trata eventos que não se encaixam nessa janela | Acrescentar definição operacional do evento e do \"colapso\", critérios de inclusão/exclusão, tratamento de recessões mais curtas/mais profundas e de eventos fora de 24-48 meses, além de explicitar como HX e janelas acumuladas são registradas\nDEFEITO | A2 macro e ciclos | O foco é microempresarial/familiar e emprego, sem indicadores macro-cíclicos que possam anteceder ou acompanhar o colapso (PIB, atividade, produtividade, ciclos de crédito e atividade) | Acrescentar um bloco macro-cíclico com métricas, transformação, sinal esperado e horizonte, e definir como esses indicadores interagem com os micro e com a classificação por horizonte\nDEFEITO | A3 monetaria, credito e financeiro | A cobertura de crédito é parcial (dívida, inadimplência, dívida externa corporativa), mas não há regras claras para juros reais, aperto monetário, qualidade de ativos, liquidez, funding, contas internas e canais de transmissão financeira | Acrescentar indicadores monetários/financeiros explícitos, fontes e limitações, critérios de fallback e como distinguir fragilidade de balanço de choques de política monetária/financeira\nDEFEITO | A4 fiscal e divida | Não há tratamento de fragilidade fiscal, dívida pública, receitas, gastos, regras fiscais e canais fiscais, que são relevantes em economias parecidas com a brasileira e podem modificar a transmissão e o risco de colapso | Acrescentar bloco fiscal/dívida com métricas, transformação, sinal esperado, horizonte, fontes e limitações, e explicitar como ele entra na avaliação de antecedência\nDEFEITO | A9 estrategia de busca e cobertura 200+ | O trecho detalha indicadores e fallbacks, mas não especifica estratégia de busca, bases, termos, critérios de triagem, como chegar a 200+ estudos e como garantir cobertura de estudos empíricos e de políticas públicas | Acrescentar plano de busca (bases, consultas, critérios de elegibilidade, amostragem, registro de decisões), meta e justificativa de 200+, cobertura por região/periódico/tipo de estudo e procedimento para evitar viés de seleção\nDEFEITO | A10 integridade das fontes e clareza de execucao | Há fallbacks e exigência de fonte/limitação, mas falta regra explícita de rastreabilidade, qualidade/tipo de fonte, dados de tempo real versus revisados, versionamento e responsabilidade de execução da coleta | Acrescentar protocolo de integridade (fonte primária, data de acesso, vintage, registro de recortes, verificação dupla quando necessário), critérios de confiança e responsáveis/prazos para executar e auditar a coleta",
+ "quando": "28/12 00:40"
+}

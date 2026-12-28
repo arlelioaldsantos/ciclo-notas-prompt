@@ -1,0 +1,37 @@
+{
+ "label": "kenari:solar-mini-4-5:free",
+ "tipo": "longo",
+ "trecho": 4,
+ "n_trechos": 5,
+ "ok": true,
+ "defeitos": [
+  {
+   "area": "A1",
+   "problema": "O trecho mistura “recessão”, “crise” (cambial, bancária, dívida, fiscal) e “parada súbita” sem definir eventos, limiares, datação e janela de antecedência, e o exemplo de string usa “24 months”/“48 months”/“horizon” como se fossem termos de busca, o que não recupera o horizonte real de previsão.",
+   "falta": "Falta definir operacionalmente recessão (ex.: queda de PIB/recessão por NIFD ou datação de ciclo), crises cambiais/bancárias/dívida/fiscais, parada súbita e o que conta como “colapso”; especificar se 24-48 meses é antecedência da previsão, janela de avaliação ou período de dados, e exigir registro de horizonte_testado e justificativa_horizonte em cada estudo."
+  },
+  {
+   "area": "A2",
+   "problema": "A lista inclui termos de ciclo e datação (“ciclo de crédito”, “datação de ciclos econômicos”, “crescimento em risco”), mas não há critério para separar indicadores antecedentes de coincidentes/acompanhantes nem para tratar recessão brasileira 2014-2016 como episódio com datação e causas, e não se diz como comparar com episódios sem crise.",
+   "falta": "Falta explicitar que a coleta é de indicadores antecedentes/antecedentes de crises, com tratamento de indicadores coincidentes e de datação; definir como o episódio 2014-2016 entra (caso, comparável ou contraste) e exigir campos de n_eventos_crise, caso_sem_crise e justificativa do horizonte."
+  },
+  {
+   "area": "A3",
+   "problema": "Os termos cobrem crédito, juros, câmbio e bancos, mas não há distinção entre vulnerabilidade, crise em curso, previsão e detecção ex post; “cobertura de juros” e “comprometimento de renda” aparecem sem definição de métrica ou população (empresas/famílias), e “taxa de servimento da dívida” pode confundir dívida pública e privada.",
+   "falta": "Falta definir indicadores e métricas (ex.: spread, gap crédito-PIB, cobertura de juros, DSR, comprometimento de renda, taxa de serviço), especificar estágio (vulnerabilidade vs. crise vs. previsão) e exigir que o estudo relate horizonte, fora da amostra e métricas de acurácia/falsos alarmes; separar dívida pública/privada e crédito corporativo/familiar."
+  },
+  {
+   "area": "A4",
+   "problema": "“Crise da dívida”, “crise fiscal”, “regra fiscal” e “taxa de servimento da dívida” são muito amplos e podem atrair estudos sobre sustentabilidade fiscal sem previsão ou antecedência; não se diz se dívida pública, privada ou externa, nem qual horizonte e qual crise (soberana, bancária, fiscal).",
+   "falta": "Falta delimitar dívida pública/privada/externa, crise soberana vs. crise fiscal vs. ajustamento, e exigir método explícito de previsão/antecipação; incluir critério de exclusão para estudos apenas descritivos de sustentabilidade fiscal sem ligação com 24-48 meses."
+  },
+  {
+   "area": "A9",
+   "problema": "A meta é “pelo menos 200 estudos únicos e relevantes”, mas as cotas somadas não garantem 200 únicos (estudos podem ter blocos múltiplos e contar uma vez), e o trecho não define como contar, triar e documentar a cobertura por bloco/idioma/base; a string exemplo é ilustrativa e não há regra para variações, sinônimos, línguas e bases.",
+   "falta": "Falta definir contagem de estudos únicos, triagem por título/resumo e texto completo, regras de inclusão/exclusão aplicadas na triagem, e metas por bloco/idioma/base com registro de hits e triagem; exigir strings documentadas por combinação e justificar a cobertura 200+ sem completar com itens fracos, além de explicitar como B10 e B6/B7 e o contraste com não crise entram nas cotas."
+  }
+ ],
+ "erro": null,
+ "resposta": "DEFEITO | A1 definição do evento e horizontes 24-48 meses | O trecho mistura “recessão”, “crise” (cambial, bancária, dívida, fiscal) e “parada súbita” sem definir eventos, limiares, datação e janela de antecedência, e o exemplo de string usa “24 months”/“48 months”/“horizon” como se fossem termos de busca, o que não recupera o horizonte real de previsão. | Falta definir operacionalmente recessão (ex.: queda de PIB/recessão por NIFD ou datação de ciclo), crises cambiais/bancárias/dívida/fiscais, parada súbita e o que conta como “colapso”; especificar se 24-48 meses é antecedência da previsão, janela de avaliação ou período de dados, e exigir registro de horizonte_testado e justificativa_horizonte em cada estudo.\nDEFEITO | A2 macro e ciclos | A lista inclui termos de ciclo e datação (“ciclo de crédito”, “datação de ciclos econômicos”, “crescimento em risco”), mas não há critério para separar indicadores antecedentes de coincidentes/acompanhantes nem para tratar recessão brasileira 2014-2016 como episódio com datação e causas, e não se diz como comparar com episódios sem crise. | Falta explicitar que a coleta é de indicadores antecedentes/antecedentes de crises, com tratamento de indicadores coincidentes e de datação; definir como o episódio 2014-2016 entra (caso, comparável ou contraste) e exigir campos de n_eventos_crise, caso_sem_crise e justificativa do horizonte.\nDEFEITO | A3 monetaria, credito e financeiro | Os termos cobrem crédito, juros, câmbio e bancos, mas não há distinção entre vulnerabilidade, crise em curso, previsão e detecção ex post; “cobertura de juros” e “comprometimento de renda” aparecem sem definição de métrica ou população (empresas/famílias), e “taxa de servimento da dívida” pode confundir dívida pública e privada. | Falta definir indicadores e métricas (ex.: spread, gap crédito-PIB, cobertura de juros, DSR, comprometimento de renda, taxa de serviço), especificar estágio (vulnerabilidade vs. crise vs. previsão) e exigir que o estudo relate horizonte, fora da amostra e métricas de acurácia/falsos alarmes; separar dívida pública/privada e crédito corporativo/familiar.\nDEFEITO | A4 fiscal e divida | “Crise da dívida”, “crise fiscal”, “regra fiscal” e “taxa de servimento da dívida” são muito amplos e podem atrair estudos sobre sustentabilidade fiscal sem previsão ou antecedência; não se diz se dívida pública, privada ou externa, nem qual horizonte e qual crise (soberana, bancária, fiscal). | Falta delimitar dívida pública/privada/externa, crise soberana vs. crise fiscal vs. ajustamento, e exigir método explícito de previsão/antecipação; incluir critério de exclusão para estudos apenas descritivos de sustentabilidade fiscal sem ligação com 24-48 meses.\nDEFEITO | A9 estrategia de busca e cobertura 200+ | A meta é “pelo menos 200 estudos únicos e relevantes”, mas as cotas somadas não garantem 200 únicos (estudos podem ter blocos múltiplos e contar uma vez), e o trecho não define como contar, triar e documentar a cobertura por bloco/idioma/base; a string exemplo é ilustrativa e não há regra para variações, sinônimos, línguas e bases. | Falta definir contagem de estudos únicos, triagem por título/resumo e texto completo, regras de inclusão/exclusão aplicadas na triagem, e metas por bloco/idioma/base com registro de hits e triagem; exigir strings documentadas por combinação e justificar a cobertura 200+ sem completar com itens fracos, além de explicitar como B10 e B6/B7 e o contraste com não crise entram nas cotas.",
+ "quando": "28/12 00:42"
+}

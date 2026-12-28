@@ -1,0 +1,37 @@
+{
+ "label": "groq:openai/gpt-oss-120b",
+ "tipo": "longo",
+ "trecho": 4,
+ "n_trechos": 5,
+ "ok": true,
+ "defeitos": [
+  {
+   "area": "A1",
+   "problema": "O trecho não define claramente o que constitui “evento” (ex.: recessão, crise cambial, crise bancária) nem especifica como medir o horizonte de 24‑48 meses (lead‑time, data de início vs. data de pico)",
+   "falta": "Incluir definição operativa do evento e critérios mensuráveis para o horizonte, com exemplos de datas de corte e tolerâncias."
+  },
+  {
+   "area": "A2",
+   "problema": "A lista de termos não cobre indicadores macro‑econômicos padrão de ciclos (ex.: output gap, produção industrial, PMI, taxa de desemprego)",
+   "falta": "Acrescentar esses indicadores à lista de palavras‑chave e garantir que as strings de busca incluam sinônimos relevantes."
+  },
+  {
+   "area": "A9",
+   "problema": "Não há orientação sobre tratamento de variações linguísticas (stemming, plurais, acentos) nem sobre operadores específicos de cada base (ex.: fielded search)",
+   "falta": "Fornecer diretrizes de normalização de termos por idioma e exemplos de sintaxe adaptada a cada base de dados."
+  },
+  {
+   "area": "A10",
+   "problema": "O protocolo verifica DOI/URL, mas não inclui avaliação da credibilidade ou revisão por pares de fontes cinzentas (working papers, relatórios de bancos centrais)",
+   "falta": "Inserir critério de validação da integridade da fonte (peer‑review, instituição reconhecida) e campo para registrar esse status."
+  },
+  {
+   "area": "A9",
+   "problema": "As cotas mínimas por bloco são apresentadas sem justificativa nem mecanismo de ajuste caso a meta total de 200 estudos não seja atingida",
+   "falta": "Definir lógica de re‑alocação de cotas (ex.: prioridade a blocos com maior relevância) e critérios de parada quando a meta global for impossível de cumprir."
+  }
+ ],
+ "erro": null,
+ "resposta": "DEFEITO | A1 | O trecho não define claramente o que constitui “evento” (ex.: recessão, crise cambial, crise bancária) nem especifica como medir o horizonte de 24‑48 meses (lead‑time, data de início vs. data de pico) | Incluir definição operativa do evento e critérios mensuráveis para o horizonte, com exemplos de datas de corte e tolerâncias.  \nDEFEITO | A2 | A lista de termos não cobre indicadores macro‑econômicos padrão de ciclos (ex.: output gap, produção industrial, PMI, taxa de desemprego) | Acrescentar esses indicadores à lista de palavras‑chave e garantir que as strings de busca incluam sinônimos relevantes.  \nDEFEITO | A9 | Não há orientação sobre tratamento de variações linguísticas (stemming, plurais, acentos) nem sobre operadores específicos de cada base (ex.: fielded search) | Fornecer diretrizes de normalização de termos por idioma e exemplos de sintaxe adaptada a cada base de dados.  \nDEFEITO | A10 | O protocolo verifica DOI/URL, mas não inclui avaliação da credibilidade ou revisão por pares de fontes cinzentas (working papers, relatórios de bancos centrais) | Inserir critério de validação da integridade da fonte (peer‑review, instituição reconhecida) e campo para registrar esse status.  \nDEFEITO | A9 | As cotas mínimas por bloco são apresentadas sem justificativa nem mecanismo de ajuste caso a meta total de 200 estudos não seja atingida | Definir lógica de re‑alocação de cotas (ex.: prioridade a blocos com maior relevância) e critérios de parada quando a meta global for impossível de cumprir.",
+ "quando": "28/12 00:38"
+}

@@ -1,0 +1,37 @@
+{
+ "label": "mistral:codestral-latest",
+ "tipo": "longo",
+ "trecho": 1,
+ "n_trechos": 5,
+ "ok": true,
+ "defeitos": [
+  {
+   "area": "A1",
+   "problema": "A definição de \"grande recessão\" mistura critérios de magnitude (PIB) e duração sem clarificar se são alternativas ou complementares.",
+   "falta": "Adicione uma regra explícita de prioridade (ex.: se duração ≥ 6 trimestres, considera-se grande recessão, independentemente da magnitude do PIB)."
+  },
+  {
+   "area": "A1",
+   "problema": "O critério de \"colapso\" (7-10% de queda do PIB) não diferencia claramente de recessão profunda (3-4%) ou crise sistêmica.",
+   "falta": "Especifique que colapso exige, além da magnitude, evidência de desequilíbrios estruturais (ex.: desvalorização cambial forçada, nacionalização de bancos ou default soberano)."
+  },
+  {
+   "area": "A2",
+   "problema": "A hierarquia de eventos sobrepostos não prevê casos em que múltiplos eventos ocorram simultaneamente (ex.: crise bancária + crise de dívida).",
+   "falta": "Inclua uma regra para eventos simultâneos (ex.: \"crise sistêmica + crise de dívida\" se ambos ocorrerem no mesmo período)."
+  },
+  {
+   "area": "A9",
+   "problema": "A lista de países comparáveis não especifica critérios de exclusão (ex.: países com sistemas monetários muito diferentes).",
+   "falta": "Adicione filtros explícitos (ex.: \"excluir países com câmbio fixo rígido\" ou \"incluir apenas países com dívida pública > 60% do PIB\")."
+  },
+  {
+   "area": "A7",
+   "problema": "O eixo de contraste entre crise e não crise não define métricas para avaliar \"falsos alarmes\" (ex.: como quantificar um alerta antecipado que não se concretizou).",
+   "falta": "Inclua critérios operacionais (ex.: \"falso alarme\" = indicador antecipado com 24-48 meses de antecedência que não levou a crise, mas ocorreu em período sem crise)."
+  }
+ ],
+ "erro": null,
+ "resposta": "DEFEITO | A1 | A definição de \"grande recessão\" mistura critérios de magnitude (PIB) e duração sem clarificar se são alternativas ou complementares. | Adicione uma regra explícita de prioridade (ex.: se duração ≥ 6 trimestres, considera-se grande recessão, independentemente da magnitude do PIB).\nDEFEITO | A1 | O critério de \"colapso\" (7-10% de queda do PIB) não diferencia claramente de recessão profunda (3-4%) ou crise sistêmica. | Especifique que colapso exige, além da magnitude, evidência de desequilíbrios estruturais (ex.: desvalorização cambial forçada, nacionalização de bancos ou default soberano).\nDEFEITO | A2 | A hierarquia de eventos sobrepostos não prevê casos em que múltiplos eventos ocorram simultaneamente (ex.: crise bancária + crise de dívida). | Inclua uma regra para eventos simultâneos (ex.: \"crise sistêmica + crise de dívida\" se ambos ocorrerem no mesmo período).\nDEFEITO | A9 | A lista de países comparáveis não especifica critérios de exclusão (ex.: países com sistemas monetários muito diferentes). | Adicione filtros explícitos (ex.: \"excluir países com câmbio fixo rígido\" ou \"incluir apenas países com dívida pública > 60% do PIB\").\nDEFEITO | A7 | O eixo de contraste entre crise e não crise não define métricas para avaliar \"falsos alarmes\" (ex.: como quantificar um alerta antecipado que não se concretizou). | Inclua critérios operacionais (ex.: \"falso alarme\" = indicador antecipado com 24-48 meses de antecedência que não levou a crise, mas ocorreu em período sem crise).",
+ "quando": "28/12 00:38"
+}

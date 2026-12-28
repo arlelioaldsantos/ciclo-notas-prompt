@@ -1,0 +1,37 @@
+{
+ "label": "blockrun:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning",
+ "tipo": "longo",
+ "trecho": 3,
+ "n_trechos": 5,
+ "ok": true,
+ "defeitos": [
+  {
+   "area": "A1",
+   "problema": "Falta definição explícita de qual horizonte (H2/H3) cada indicador cobre e como o período 24‑48 meses se relaciona ao momento da coleta dos dados.",
+   "falta": "Deve ser incluído um quadro que associe cada métrica ao horizonte temporal (ex.: “ICR < 1 – H2”) e indicar a página/tabela onde o resultado foi analisado."
+  },
+  {
+   "area": "A6",
+   "problema": "Ausência de definição operacional clara e fonte de dados para indicadores como “taxa de mortalidade/abertura de empresas” e “utilização da capacidade instalada”.",
+   "falta": "Deve especificar a base de dados (ex.: CNA, IBGE), a periodicidade, a fórmula exata e a janela de observação requerida para o horizonte 24‑48 meses."
+  },
+  {
+   "area": "A9",
+   "problema": "Critério de exclusão flexível não está vinculado a um requisito de foco primário nos indicadores microeconômicos dentro do horizonte 24‑48 meses, permitindo estudos que priorizam variáveis macro.",
+   "falta": "Incluir regra que exija que, para estudos com foco secundário, a análise de indicadores de empresa, família e emprego seja obrigatória ou que a limitação seja claramente declarada na coluna de cobertura."
+  },
+  {
+   "area": "A6",
+   "problema": "Definição de “Zumbi Firms” (ICR < 1 por 3 anos consecutivos) não especifica como validar a consecutividade no período 24‑48 meses e como tratar dados ausentes; o proxy alternativo é vago.",
+   "falta": "Deve detalhar o procedimento de verificação de 3 anos consecutivos, a forma de preenchimento de lacunas e a justificativa para o uso do proxy, indicando a fonte e a limitação."
+  },
+  {
+   "area": "A10",
+   "problema": "Não há exigência de registro da fonte e da limitação para cada alternativa de fallback (ex.: crédito bancário, razão dívida/PIB, ICR setorial).",
+   "falta": "Incluir campo obrigatório para “fonte” e “limitação” de cada método alternativo, garantindo rastreabilidade e transparência na coleta."
+  }
+ ],
+ "erro": null,
+ "resposta": "DEFEITO | A1 | Falta definição explícita de qual horizonte (H2/H3) cada indicador cobre e como o período 24‑48 meses se relaciona ao momento da coleta dos dados. | Deve ser incluído um quadro que associe cada métrica ao horizonte temporal (ex.: “ICR < 1 – H2”) e indicar a página/tabela onde o resultado foi analisado.  \nDEFEITO | A6 | Ausência de definição operacional clara e fonte de dados para indicadores como “taxa de mortalidade/abertura de empresas” e “utilização da capacidade instalada”. | Deve especificar a base de dados (ex.: CNA, IBGE), a periodicidade, a fórmula exata e a janela de observação requerida para o horizonte 24‑48 meses.  \nDEFEITO | A9 | Critério de exclusão flexível não está vinculado a um requisito de foco primário nos indicadores microeconômicos dentro do horizonte 24‑48 meses, permitindo estudos que priorizam variáveis macro. | Incluir regra que exija que, para estudos com foco secundário, a análise de indicadores de empresa, família e emprego seja obrigatória ou que a limitação seja claramente declarada na coluna de cobertura.  \nDEFEITO | A6 | Definição de “Zumbi Firms” (ICR < 1 por 3 anos consecutivos) não especifica como validar a consecutividade no período 24‑48 meses e como tratar dados ausentes; o proxy alternativo é vago. | Deve detalhar o procedimento de verificação de 3 anos consecutivos, a forma de preenchimento de lacunas e a justificativa para o uso do proxy, indicando a fonte e a limitação.  \nDEFEITO | A10 | Não há exigência de registro da fonte e da limitação para cada alternativa de fallback (ex.: crédito bancário, razão dívida/PIB, ICR setorial). | Incluir campo obrigatório para “fonte” e “limitação” de cada método alternativo, garantindo rastreabilidade e transparência na coleta.",
+ "quando": "28/12 00:39"
+}

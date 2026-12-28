@@ -1,0 +1,37 @@
+{
+ "label": "mistral:ministral-14b-latest",
+ "tipo": "longo",
+ "trecho": 2,
+ "n_trechos": 5,
+ "ok": true,
+ "defeitos": [
+  {
+   "area": "A1",
+   "problema": "Falta **definição explícita de \"grande recessão/colapso\"** (ex.: queda do PIB ≥X%, aumento do desemprego ≥Y%, crise financeira sistêmica) para padronizar o evento-alvo e evitar vieses de seleção em estudos com critérios heterogêneos.",
+   "falta": "Acrescentar critérios quantitativos (ex.: \"recessão ≥2 trimestres consecutivos de queda do PIB +X% ou default soberano\") e fontes oficiais (FMI, Banco Central) para validar casos."
+  },
+  {
+   "area": "A9",
+   "problema": "**Ausência de critérios para seleção de estudos por qualidade metodológica** (ex.: amostra, controle de endogeneidade, robustez dos indicadores) além da cobertura temporal (200+).",
+   "falta": "Incluir filtros como: (i) estudos com **testes de falsificação** (placebos, janelas fora de crises); (ii) **abordagem multi-indicador** (não apenas regressões univariadas); (iii) **avaliação de falsos positivos** (ex.: alertas que não se concretizaram)."
+  },
+  {
+   "area": "A8",
+   "problema": "**Falta de padronização para avaliar o desempenho dos sistemas de alerta** (ex.: taxa de falsos alarmes, lead time médio, acurácia em crises vs. expansões).",
+   "falta": "Exigir que estudos reportem: (i) **métricas de precisão** (ex.: \"X% de alertas verdadeiros positivos em crises com horizonte 24-48m\"); (ii) **comparação com benchmarks** (ex.: modelos de variáveis limitadas vs. modelos DSGE); (iii) **análise de sensibilidade** a choques não lineares."
+  },
+  {
+   "area": "A10",
+   "problema": "**Risco de duplicação ou sobreposição de indicadores** entre blocos (ex.: \"dívida externa\" em B1 e B4; \"juros\" em B2 e B3) sem diretriz para consolidar ou hierarquizar fontes.",
+   "falta": "Definir **regra de prioridade**: (i) se um indicador aparece em >1 bloco, usar a fonte **mais granular** (ex.: dívida por indexador em B2 > dívida bruta em B1); (ii) criar tabela de **mapping** entre blocos para evitar redundância na coleta."
+  },
+  {
+   "area": "A7",
+   "problema": "**B10 (Política/Instituições) não especifica como integrar sinais qualitativos** (ex.: \"polarização social\") com dados quantitativos para gerar alertas operacionais.",
+   "falta": "Exigir que estudos incluam: (i) **operacionalização clara** (ex.: \"polarização = NEPP >0,6 + contenciosos constitucionais ≥2/ano\"); (ii) **limiares para gatilho de alerta** (ex.: \"EPU acima do 90º percentil por 12 meses\"); (iii) **avaliação de não-linearidades** (ex.: interação polarização × crise fiscal)."
+  }
+ ],
+ "erro": null,
+ "resposta": "DEFEITO | **A1** | Falta **definição explícita de \"grande recessão/colapso\"** (ex.: queda do PIB ≥X%, aumento do desemprego ≥Y%, crise financeira sistêmica) para padronizar o evento-alvo e evitar vieses de seleção em estudos com critérios heterogêneos. | Acrescentar critérios quantitativos (ex.: \"recessão ≥2 trimestres consecutivos de queda do PIB +X% ou default soberano\") e fontes oficiais (FMI, Banco Central) para validar casos.\n\n---\nDEFEITO | **A9** | **Ausência de critérios para seleção de estudos por qualidade metodológica** (ex.: amostra, controle de endogeneidade, robustez dos indicadores) além da cobertura temporal (200+). | Incluir filtros como: (i) estudos com **testes de falsificação** (placebos, janelas fora de crises); (ii) **abordagem multi-indicador** (não apenas regressões univariadas); (iii) **avaliação de falsos positivos** (ex.: alertas que não se concretizaram).\n\n---\nDEFEITO | **A8** | **Falta de padronização para avaliar o desempenho dos sistemas de alerta** (ex.: taxa de falsos alarmes, lead time médio, acurácia em crises vs. expansões). | Exigir que estudos reportem: (i) **métricas de precisão** (ex.: \"X% de alertas verdadeiros positivos em crises com horizonte 24-48m\"); (ii) **comparação com benchmarks** (ex.: modelos de variáveis limitadas vs. modelos DSGE); (iii) **análise de sensibilidade** a choques não lineares.\n\n---\nDEFEITO | **A10** | **Risco de duplicação ou sobreposição de indicadores** entre blocos (ex.: \"dívida externa\" em B1 e B4; \"juros\" em B2 e B3) sem diretriz para consolidar ou hierarquizar fontes. | Definir **regra de prioridade**: (i) se um indicador aparece em >1 bloco, usar a fonte **mais granular** (ex.: dívida por indexador em B2 > dívida bruta em B1); (ii) criar tabela de **mapping** entre blocos para evitar redundância na coleta.\n\n---\nDEFEITO | **A7** | **B10 (Política/Instituições) não especifica como integrar sinais qualitativos** (ex.: \"polarização social\") com dados quantitativos para gerar alertas operacionais. | Exigir que estudos incluam: (i) **operacionalização clara** (ex.: \"polarização = NEPP >0,6 + contenciosos constitucionais ≥2/ano\"); (ii) **limiares para gatilho de alerta** (ex.: \"EPU acima do 90º percentil por 12 meses\"); (iii) **avaliação de não-linearidades** (ex.: interação polarização × crise fiscal).",
+ "quando": "28/12 00:38"
+}

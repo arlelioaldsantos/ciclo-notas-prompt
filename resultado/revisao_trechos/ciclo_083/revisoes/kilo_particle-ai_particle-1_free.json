@@ -1,0 +1,22 @@
+{
+ "label": "kilo:particle-ai/particle-1:free",
+ "tipo": "longo",
+ "trecho": 1,
+ "n_trechos": 5,
+ "ok": true,
+ "defeitos": [
+  {
+   "area": "A2",
+   "problema": "cobertura de indicadores macro/ciclos... But missing credit/fiscal/external etc. Maybe area A9 strategy/coverage. Hmm.",
+   "falta": ""
+  },
+  {
+   "area": "geral",
+   "problema": ". \"DEFEITO",
+   "falta": "area"
+  }
+ ],
+ "erro": null,
+ "resposta": "We need answer in Portuguese, exactly lines format, up to 5 defects. Need identify concrete defects in excerpt. Need not invent studies/authors/DOIs/numbers. Need areas from list. One line per defect: DEFEITO | area | problema concreto | o que falta ou deveria ser acrescentado.\n\nNeed analyze excerpt. It is prompt research. Defects: date inconsistency? Article dated 23/12/2026 and data October 2026, Selic 13.75, debt 83.7. Current? We shouldn't rely current date? The prompt says \"PONTO DE PARTIDA\" with future date 2026. Could be defect: uses a single opinion article as starting point with specific future-dated claims, but says hypothesis. Not necessarily defect. Need concrete.\n\nDefects in clarity, verifiability, coverage, coherence.\n\nPotential defects:\n1. A1: Event definitions have overlapping thresholds and no operational rule for \"grande recessão\" when criteria conflict (e.g., 3-4% vs duration 6-8 quarters; \"pelo menos 3% a 4%\" ambiguous; \"7% a 10%\" ambiguous). Need specify exact thresholds per test and precedence, and how to date peak/trough with real-time vs revised data. This is concrete.\n2. A9: Search strategy lacks explicit databases, query strings, inclusion/exclusion criteria, language/time window, deduplication, and how to reach 200+ studies. It says \"busca real\" but no operational protocol. Need add.\n3. A10: Verifiability/integrity: no required bibliographic fields (DOI/URL, authors, year, venue, access date), no source-quality hierarchy, no rule for preprints/opinion, no extraction template. Need add.\n4. A8: Econometric validation: asks for indicators but no requirements for out-of-sample, vintage/real-time data, look-ahead bias, sample split, false alarm metrics, class imbalance, publication bias. It mentions false alarms but not validation protocol. Need add.\n5. A2/A3/A4/A5/A6/A7 coverage: The prompt lists candidate variables only in starting hypothesis and event definitions, but no systematic variable taxonomy/coverage requirements across macro, credit, fiscal, external, firms/households/employment, political institutions. Need add mandatory extraction fields and coverage quotas. But only 5 defects. Could choose A9, A10, A1, A8, A2? Need \"cobertura\" maybe A9. Need mention A3-A7? The prompt has sections 1 and 2 only; no sections for indicators. It says \"indicadores antecedentes\" but doesn't specify which indicator families to collect. That's a major defect: coverage. Area A2? Could be A2 macro and cycles, but also A3-A7. Need one line maybe area A2? But area must one. Could say A2 | cobertura de indicadores macro/ciclos... But missing credit/fiscal/external etc. Maybe area A9 strategy/coverage. Hmm.\n\nNeed exactly 5 lines. No extra. Need not invent numbers. We can mention \"200+\" from prompt? It says \"cobertura 200+\" in area. The excerpt doesn't mention 200+ except area? Actually excerpt doesn't mention 200+; user says area A9 \"estrategia de busca e cobertura 200+\". The excerpt says \"Reúna evidência\" no number. Defect: no target number or coverage. But user says area A9 includes 200+. We can say lacks explicit target and protocol. Good.\n\nNeed ensure each line has four fields separated by |. \"DEFEITO | area | problema concreto | o que falta...\" They want exactly format. We can use \"DEFEITO 1 | A1 | ...\" etc. They said \"DEFEITO | area | ...\" maybe each line starts \"DEFEITO |\". But \"Ate 5 defeitos, uma linha por defeito, exatamente neste formato: DEFEITO | area | problema concreto | o que falta...\" So each line should be \"DEFEITO | A1 | ... | ...\" Maybe no numbering. Use exactly \"DEFEITO | A1 | ...\". Good.\n\nNeed be concise. Let's craft 5.\n\nLine 1 A1: Ambiguity in thresholds and event hierarchy. Problem: \"pelo menos 3% a 4%\" and \"7% a 10%\" are ranges not operational; criteria for grande recessão vs colapso overlap; no rule for revised vs real-time data and peak/trough dating. Missing: exact threshold matrix per test, precedence, data vintage, and date rule. Good.\n\nLine 2 A9: Search protocol absent. Problem: no databases",
+ "quando": "28/12 00:39"
+}

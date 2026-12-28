@@ -1,0 +1,37 @@
+{
+ "label": "sealion:aisingapore/Nemotron-SEA-LION-v4.8-120B-A12B",
+ "tipo": "longo",
+ "trecho": 4,
+ "n_trechos": 5,
+ "ok": true,
+ "defeitos": [
+  {
+   "area": "A1",
+   "problema": "O trecho não define operacionalmente o \"evento\" (recessão/colapso) nem o horizonte 24-48 meses como critério de inclusão/exclusão, apenas lista termos genéricos",
+   "falta": "Incluir definição explícita de recessão (ex: 2 trimestres consecutivos de queda do PIB, datação do IBRE/FGV, NBER-like) e exigir que o estudo teste/relate horizonte específico de 24-48 meses, não apenas \"leading indicators\" genéricos"
+  },
+  {
+   "area": "A2",
+   "problema": "A lista de termos em português/inglês/espanhol mistura conceitos de ciclos, crises e indicadores sem mapeamento para blocos temáticos (B0-B11) nem priorização por relevância ao horizonte 24-48m",
+   "falta": "Mapear cada termo para bloco específico (ex: \"credit-to-GDP gap\" → B4, \"yield curve\" → B3) e filtrar termos que não tenham evidência de horizonte 24-48m em emergentes (ex: \"unit labor costs\" é de curto prazo)"
+  },
+  {
+   "area": "A9",
+   "problema": "A estratégia de busca exige strings por combinação bloco/evento/horizonte/país, mas não especifica como gerar as combinações nem quantas strings totais, gerando risco de cobertura incompleta ou redundância",
+   "falta": "Definir matriz de combinações obrigatórias (ex: B4 + \"sudden stops\" + 24-48m + Brazil) e limitar a 50-100 strings máximas por base, com critério de parada por saturação de hits"
+  },
+  {
+   "area": "A8",
+   "problema": "O campo \"grau_evidencia\" depende de leitura completa, mas a meta de 200 estudos únicos não garante que todos sejam lidos até \"texto_completo\", inviabilizando validação de horizonte 24-48m",
+   "falta": "Exigir que pelo menos 100 estudos cheguem a \"texto_completo\" para classificação A/B, e que \"nivel_leitura\" seja obrigatoriamente \"texto_completo\" para estudos que contam para cotas de blocos críticos (B3, B4, B10)"
+  },
+  {
+   "area": "A10",
+   "problema": "O protocolo registra strings e filtros em \"observacoes\", mas não padroniza a estrutura dessa coluna nem exige captura de parâmetros de busca (ex: data de acesso, versão da base, parâmetros de ordenação)",
+   "falta": "Criar template obrigatório para \"observacoes\" com campos fixos: string_exata, filtros_aplicados, data_acesso, base_versao, total_hits, hits_triados, motivo_exclusao_inicial"
+  }
+ ],
+ "erro": null,
+ "resposta": "DEFEITO | A1 | O trecho não define operacionalmente o \"evento\" (recessão/colapso) nem o horizonte 24-48 meses como critério de inclusão/exclusão, apenas lista termos genéricos | Incluir definição explícita de recessão (ex: 2 trimestres consecutivos de queda do PIB, datação do IBRE/FGV, NBER-like) e exigir que o estudo teste/relate horizonte específico de 24-48 meses, não apenas \"leading indicators\" genéricos\nDEFEITO | A2 | A lista de termos em português/inglês/espanhol mistura conceitos de ciclos, crises e indicadores sem mapeamento para blocos temáticos (B0-B11) nem priorização por relevância ao horizonte 24-48m | Mapear cada termo para bloco específico (ex: \"credit-to-GDP gap\" → B4, \"yield curve\" → B3) e filtrar termos que não tenham evidência de horizonte 24-48m em emergentes (ex: \"unit labor costs\" é de curto prazo)\nDEFEITO | A9 | A estratégia de busca exige strings por combinação bloco/evento/horizonte/país, mas não especifica como gerar as combinações nem quantas strings totais, gerando risco de cobertura incompleta ou redundância | Definir matriz de combinações obrigatórias (ex: B4 + \"sudden stops\" + 24-48m + Brazil) e limitar a 50-100 strings máximas por base, com critério de parada por saturação de hits\nDEFEITO | A8 | O campo \"grau_evidencia\" depende de leitura completa, mas a meta de 200 estudos únicos não garante que todos sejam lidos até \"texto_completo\", inviabilizando validação de horizonte 24-48m | Exigir que pelo menos 100 estudos cheguem a \"texto_completo\" para classificação A/B, e que \"nivel_leitura\" seja obrigatoriamente \"texto_completo\" para estudos que contam para cotas de blocos críticos (B3, B4, B10)\nDEFEITO | A10 | O protocolo registra strings e filtros em \"observacoes\", mas não padroniza a estrutura dessa coluna nem exige captura de parâmetros de busca (ex: data de acesso, versão da base, parâmetros de ordenação) | Criar template obrigatório para \"observacoes\" com campos fixos: string_exata, filtros_aplicados, data_acesso, base_versao, total_hits, hits_triados, motivo_exclusao_inicial",
+ "quando": "28/12 00:40"
+}

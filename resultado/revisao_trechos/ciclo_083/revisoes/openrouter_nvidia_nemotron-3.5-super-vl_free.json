@@ -1,0 +1,32 @@
+{
+ "label": "openrouter:nvidia/nemotron-3.5-super-vl:free",
+ "tipo": "longo",
+ "trecho": 1,
+ "n_trechos": 5,
+ "ok": true,
+ "defeitos": [
+  {
+   "area": "A1",
+   "problema": "O horizonte de 24 a 48 meses aparece no título e objetivo, mas o trecho não exige que os estudos coletados especifiquem ou testem predição exatamente nesse intervalo, aceitando evidências com janelas de antecipação diferentes ou contemporâneas.",
+   "falta": "Deveria ser acrescentado um critério de elegibilidade que exija que os estudos relatem o horizonte de previsão dos indicadores e priorizem aqueles com janelas de 24 a 48 meses, registrando o horizonte usado em cada estudo."
+  },
+  {
+   "area": "A9",
+   "problema": "Não há estratégia de busca definida: não são informadas bases de dados, termos de busca, idiomas, período de publicação, número mínimo de estudos nem critérios de parada, comprometendo a cobertura de 200+ estudos e a reprodutibilidade.",
+   "falta": "Deveria ser acrescentado um plano de busca com bases (ex.: bases acadêmicas e institucionais), strings de busca por área temática, idiomas aceitos, recorte temporal de publicação e meta mínima de estudos por eixo e por país."
+  },
+  {
+   "area": "A10",
+   "problema": "O trecho exige busca real, mas não determina quais metadados de fonte devem ser extraídos (URL, base de dados, data de acesso, tipo de documento), tornando impossível verificar se os estudos são reais e rastrear a coleta.",
+   "falta": "Deveria ser acrescentado um campo obrigatório de integridade da fonte com identificador do documento, local de recuperação, data de coleta e tipo de publicação para cada estudo incluído."
+  },
+  {
+   "area": "A8",
+   "problema": "Não são exigidas métricas de validação ou desempenho preditivo (acurácia, precisão, recall, AUC, erro de previsão fora de amostra), nem se o estudo testa os indicadores com o horizonte de 24-48 meses, enf",
+   "falta": ""
+  }
+ ],
+ "erro": null,
+ "resposta": "O usuário quer que eu revise um trecho de um prompt de pesquisa destinado a IAs com busca real. Devo apontar defeitos concretos e o que falta, no máximo 5 defeitos, uma linha por defeito, exatamente neste formato:\n\nDEFEITO | area | problema concreto | o que falta ou deveria ser acrescentado\n\nÁreas: A1 a A10 conforme listado.\n\nRestrições:\n- Não de nota\n- Não invente estudos, autores, DOIs ou números\n- Responda apenas com as linhas no formato\n- Até 5 defeitos\n- Uma linha por defeito\n- Formato exato\n\nPreciso analisar o trecho fornecido e identificar até 5 defeitos concretos relacionados a clareza, verificabilidade, cobertura, coerência com o objetivo.\n\nVou ler o trecho cuidadosamente.\n\nO trecho é um prompt de pesquisa para localizar estudos sobre indicadores antecedentes de grande recessão ou colapso com 24-48 meses de antecedência em economia parecida com a brasileira.\n\nPossíveis defeitos:\n\n1. O trecho menciona um artigo de opinião do Poder360 datado de 23/12/2026 (futuro, se a data atual for anterior, mas isso pode ser apenas exemplo). Porém, o problema concreto é que ele usa um artigo de opinião como ponto de partida e trata afirmações como hipóteses testáveis, mas não especifica como verificar essas afirmações com dados reais nem vincula cada hipótese a indicadores específicos buscáveis. Isso afeta clareza e verificabilidade. Área A10 (integridade das fontes e clareza de execução) ou A1 (definição do evento e horizontes). Talvez A10.\n\n2. O horizonte de 24 a 48 meses é mencionado no título e objetivo, mas não há instrução explícita para que os estudos coletados realmente avaliem predição com esse horizonte específico. Muitos estudos de alerta antecipado usam janelas diferentes (12 meses, contemporâneo, etc.). O prompt não exige que o estudo relate o horizonte de previsão ou que os indicadores sejam testados especificamente com 24-48 meses de antecedência. Isso afeta coerência com o objetivo. Área A1 ou A8. A1 parece melhor: definição do evento e horizontes 24-48 meses.\n\n3. A estratégia de busca e cobertura 200+ (A9) não está presente no trecho. Não há instrução sobre número mínimo de estudos, bases de dados, termos de busca, idiomas, período de publicação, ou como garantir cobertura de 200+ estudos. O trecho fala em \"reúna evidência\" mas não especifica estratégia de busca. Isso é um defeito de cobertura. Área A9.\n\n4. Integridade das fontes e clareza de execução (A10): o prompt diz \"Se NÃO houver busca real disponível, diga isso no início e não produza lista\", mas não especifica como a IA deve registrar fontes, URLs, datas de acesso, ou como verificar se os estudos são reais. Não há campo para metadados de fonte verificável (DOI, link, base de dados, data de coleta). Isso prejudica verificabilidade.\n\n5. Cobertura de países e episódios (A2? ou A9?): lista episódios candidatos, mas não especifica critérios de inclusão/exclusão de estudos por período, nem como tratar episódios sem dados suficientes. Também não há exigência de estudos que cubram o horizonte 24-48 meses para cada episódio. Talvez isso esteja mais ligado a A2 (macro e ciclos) ou A9.\n\n6. Econometria e validação (A8): o trecho não exige que os estudos relatem métricas de desempenho (acurácia, precisão, recall, AUC, erro de previsão) nem validação fora de amostra. Isso é importante para um modelo de indicadores antecedentes. Área A8.\n\n7. Definição de evento (A1): o trecho define recessão como dois trimestres de queda, mas para economias como o Brasil, o CODACE usa outros critérios. No entanto, o problema concreto é que as definições são apresentadas como \"escolhas a testar\" mas não há instrução para padronizar a datação entre estudos, o que dificulta comparação. Já está mencionado registro de limiares. Talvez não seja o maior defeito.\n\n8. A área A3 (monetária, crédito e financeiro): o trecho menciona ciclo de crédito, Selic, etc., mas não especifica quais indicadores financeiros buscar (spread de crédito, NPL, etc.) nem como coletá-los com 24-48 meses de antecedência.\n\n",
+ "quando": "28/12 00:42"
+}

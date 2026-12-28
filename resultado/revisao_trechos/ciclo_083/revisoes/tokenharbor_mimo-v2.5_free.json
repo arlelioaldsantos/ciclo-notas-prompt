@@ -1,0 +1,27 @@
+{
+ "label": "tokenharbor:mimo-v2.5:free",
+ "tipo": "longo",
+ "trecho": 2,
+ "n_trechos": 5,
+ "ok": true,
+ "defeitos": [
+  {
+   "area": "A6",
+   "problema": "empresas, familias e emprego",
+   "falta": "nao ha bloco algum cobrindo alavancagem de familias, taxa de servico da divida das familias, default corporativo, dinamica do desemprego ou crescimento de salarios, todos indicadores antecedentes classicos de 24 a 48 meses"
+  },
+  {
+   "area": "A2",
+   "problema": "macro e ciclos",
+   "falta": "nao existe bloco dedicado a indicadores ciclicos puros como producao industrial, PMI, utilizacao de capacidade, indice composto de lideres e momentum do crescimento do PIB, essenciais em qualquer coleta de antecedentes macro"
+  },
+  {
+   "area": "A1",
+   "problema": "definicao do evento e horizontes 24-48 meses",
+   "falta": "o campo \"horizonte testado\" e exigido no cabecalho, mas nenhum lugar do trecho instrue a coletar resultados em pontos especificos dentro da janela de"
+  }
+ ],
+ "erro": null,
+ "resposta": "A6 | empresas, familias e emprego | nao ha bloco algum cobrindo alavancagem de familias, taxa de servico da divida das familias, default corporativo, dinamica do desemprego ou crescimento de salarios, todos indicadores antecedentes classicos de 24 a 48 meses | criar bloco explicito (ex.: B6 Empresas, Familias e Emprego) com as mesmas regras de registro dos demais blocos\nA2 | macro e ciclos | nao existe bloco dedicado a indicadores ciclicos puros como producao industrial, PMI, utilizacao de capacidade, indice composto de lideres e momentum do crescimento do PIB, essenciais em qualquer coleta de antecedentes macro | acrescentar bloco de ciclo macro com transformacoes de 12 e 36 meses e teste explicito em 24, 30, 36, 42 e 48 meses\nA1 | definicao do evento e horizontes 24-48 meses | o campo \"horizonte testado\" e exigido no cabecalho, mas nenhum lugar do trecho instrue a coletar resultados em pontos especificos dentro da janela de ",
+ "quando": "28/12 00:39"
+}

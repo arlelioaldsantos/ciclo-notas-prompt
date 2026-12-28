@@ -1,0 +1,37 @@
+{
+ "label": "inferall:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning",
+ "tipo": "longo",
+ "trecho": 4,
+ "n_trechos": 5,
+ "ok": true,
+ "defeitos": [
+  {
+   "area": "A1",
+   "problema": "horizonte 24‑48 meses não está operacionalizado (não define início/fim do período nem critério de “crise” dentro do intervalo)",
+   "falta": "incluir definição clara de horizonte (ex.: meses entre sinal de alerta e início da recessão) e critério de crise."
+  },
+  {
+   "area": "A9",
+   "problema": "strings de busca não incorporam blocos (B0‑B11) nem termos de contraste (false alarms, no crisis) exigidos pelo protocolo",
+   "falta": "acrescentar mapeamento de blocos e termos de contraste nas strings booleanas."
+  },
+  {
+   "area": "A10",
+   "problema": "ausência de critérios explícitos de filtros (idioma, tipo de publicação, período) e de procedimento para buscar literatura cinzenta (relatórios de FMI, BIS, etc.)",
+   "falta": "definir filtros padronizados e procedimento de busca em bases cinzentas, com registro de hits."
+  },
+  {
+   "area": "A1",
+   "problema": "definição de “evento” (recessão, crise) e de “não crise” não está clara, dificultando o preenchimento de “caso_sem_crise” e “falsos_alarmes”",
+   "falta": "criar operacionalização de tipos de evento e critério de exclusão/inclusão de períodos sem crise."
+  },
+  {
+   "area": "A8",
+   "problema": "falta de orientação sobre validade e verificação de DOI/URL e sobre a verificação de duplicidade dos estudos",
+   "falta": "incluir procedimento de verificação de DOI/URL e de deduplicação (normalização de título, autor, ano) e registro de status de verificação."
+  }
+ ],
+ "erro": null,
+ "resposta": "DEFEITO | A1 | horizonte 24‑48 meses não está operacionalizado (não define início/fim do período nem critério de “crise” dentro do intervalo) | incluir definição clara de horizonte (ex.: meses entre sinal de alerta e início da recessão) e critério de crise.  \nDEFEITO | A9 | strings de busca não incorporam blocos (B0‑B11) nem termos de contraste (false alarms, no crisis) exigidos pelo protocolo | acrescentar mapeamento de blocos e termos de contraste nas strings booleanas.  \nDEFEITO | A10 | ausência de critérios explícitos de filtros (idioma, tipo de publicação, período) e de procedimento para buscar literatura cinzenta (relatórios de FMI, BIS, etc.) | definir filtros padronizados e procedimento de busca em bases cinzentas, com registro de hits.  \nDEFEITO | A1 | definição de “evento” (recessão, crise) e de “não crise” não está clara, dificultando o preenchimento de “caso_sem_crise” e “falsos_alarmes” | criar operacionalização de tipos de evento e critério de exclusão/inclusão de períodos sem crise.  \nDEFEITO | A8 | falta de orientação sobre validade e verificação de DOI/URL e sobre a verificação de duplicidade dos estudos | incluir procedimento de verificação de DOI/URL e de deduplicação (normalização de título, autor, ano) e registro de status de verificação.",
+ "quando": "28/12 00:39"
+}

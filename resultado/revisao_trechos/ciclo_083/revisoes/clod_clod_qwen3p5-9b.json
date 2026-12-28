@@ -1,0 +1,37 @@
+{
+ "label": "clod:clod/qwen3p5-9b",
+ "tipo": "longo",
+ "trecho": 2,
+ "n_trechos": 5,
+ "ok": true,
+ "defeitos": [
+  {
+   "area": "A1",
+   "problema": "Definição vaga de \"grande recessão ou colapso\" sem critérios quantitativos de severidade e duração",
+   "falta": "Deveria especificar limiares de queda do PIB, desemprego ou duração mínima para filtrar falsos positivos."
+  },
+  {
+   "area": "A9",
+   "problema": "Lista de blocos (B1-B11, B0, B10) desorganizada e com numeração inconsistente (pula B6, B7, B12)",
+   "falta": "Deveria seguir uma sequência lógica e contínua para garantir cobertura completa sem lacunas na busca."
+  },
+  {
+   "area": "A2",
+   "problema": "Foco excessivo em indicadores de curto prazo (ex: hiato crédito/PIB) sem instrução explícita para agregação temporal",
+   "falta": "Deveria exigir explicitamente a transformação de dados mensais/trimestrais em séries acumuladas de 24 a 48 meses."
+  },
+  {
+   "area": "A8",
+   "problema": "Instrução de registrar \"sinal esperado\" sem definir o método de validação estatística ou base de comparação",
+   "falta": "Deveria exigir a comparação contra uma base de crises passadas ou modelos contrafactuais para validar o sinal."
+  },
+  {
+   "area": "A10",
+   "problema": "Falta de diretrizes sobre tratamento de dados faltantes, revisões posteriores e qualidade da fonte em economias emergentes",
+   "falta": "Deveria incluir protocolos obrigatórios para lidar com lacunas de dados, uso de proxies e verificação de consistência das fontes."
+  }
+ ],
+ "erro": null,
+ "resposta": "DEFEITO | A1 | Definição vaga de \"grande recessão ou colapso\" sem critérios quantitativos de severidade e duração | Deveria especificar limiares de queda do PIB, desemprego ou duração mínima para filtrar falsos positivos.\nDEFEITO | A9 | Lista de blocos (B1-B11, B0, B10) desorganizada e com numeração inconsistente (pula B6, B7, B12) | Deveria seguir uma sequência lógica e contínua para garantir cobertura completa sem lacunas na busca.\nDEFEITO | A2 | Foco excessivo em indicadores de curto prazo (ex: hiato crédito/PIB) sem instrução explícita para agregação temporal | Deveria exigir explicitamente a transformação de dados mensais/trimestrais em séries acumuladas de 24 a 48 meses.\nDEFEITO | A8 | Instrução de registrar \"sinal esperado\" sem definir o método de validação estatística ou base de comparação | Deveria exigir a comparação contra uma base de crises passadas ou modelos contrafactuais para validar o sinal.\nDEFEITO | A10 | Falta de diretrizes sobre tratamento de dados faltantes, revisões posteriores e qualidade da fonte em economias emergentes | Deveria incluir protocolos obrigatórios para lidar com lacunas de dados, uso de proxies e verificação de consistência das fontes.",
+ "quando": "28/12 00:38"
+}

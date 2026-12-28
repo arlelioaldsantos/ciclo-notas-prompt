@@ -1,0 +1,37 @@
+{
+ "label": "apisfreellm:free-ai",
+ "tipo": "longo",
+ "trecho": 4,
+ "n_trechos": 5,
+ "ok": true,
+ "defeitos": [
+  {
+   "area": "A9",
+   "problema": "A estratégia de busca não especifica os operadores booleanos exatos ou a lógica de combinação entre os blocos (ex: AND/OR entre blocos), apenas menciona \"combinação\" sem definir a estrutura lógica da query para garantir reprodutibilidade.",
+   "falta": "Definir a lógica exata de combinação entre blocos (ex: interseção ou união) e os operadores booleanos padrão para cada string de busca."
+  },
+  {
+   "area": "A9",
+   "problema": "O protocolo de busca não define critérios claros de priorização ou ordem de execução das bases de dados, o que pode levar a inconsistências na coleta de literatura cinzenta versus acadêmica.",
+   "falta": "Especificar a ordem de execução das bases e os critérios de priorização para garantir que a literatura cinzenta seja integrada de forma sistemática."
+  },
+  {
+   "area": "A10",
+   "problema": "Não há um critério explícito para a verificação de duplicatas entre diferentes bases de dados (ex: NBER vs SSRN vs RePEc), além da deduplicação por DOI/título, o que pode deixar duplicatas de versões pré-print e publicadas não identificadas corretamente.",
+   "falta": "Definir um algoritmo ou regra clara para identificar e consolidar versões pré-print e publicadas da mesma obra em diferentes bases."
+  },
+  {
+   "area": "A9",
+   "problema": "A estratégia de busca não especifica como lidar com a variação de termos em português (ex: \"recessão\" vs \"crise\" vs \"contração\"), o que pode levar a falsos negativos na coleta de estudos brasileiros.",
+   "falta": "Definir um glossário de sinônimos e variações terminológicas específicas para o português para garantir a cobertura completa de estudos locais."
+  },
+  {
+   "area": "A10",
+   "problema": "O protocolo não define um critério de qualidade mínimo para a \"literatura cinzenta\" (ex: documentos de trabalho de bancos centrais), o que pode introduzir viés de seleção ou ruído nos dados coletados.",
+   "falta": "Estabelecer critérios de qualidade específicos para a literatura cinzenta, como nível de revisão ou reputação da instituição emissora."
+  }
+ ],
+ "erro": null,
+ "resposta": "DEFEITO | A9 | A estratégia de busca não especifica os operadores booleanos exatos ou a lógica de combinação entre os blocos (ex: AND/OR entre blocos), apenas menciona \"combinação\" sem definir a estrutura lógica da query para garantir reprodutibilidade. | Definir a lógica exata de combinação entre blocos (ex: interseção ou união) e os operadores booleanos padrão para cada string de busca.\nDEFEITO | A9 | O protocolo de busca não define critérios claros de priorização ou ordem de execução das bases de dados, o que pode levar a inconsistências na coleta de literatura cinzenta versus acadêmica. | Especificar a ordem de execução das bases e os critérios de priorização para garantir que a literatura cinzenta seja integrada de forma sistemática.\nDEFEITO | A10 | Não há um critério explícito para a verificação de duplicatas entre diferentes bases de dados (ex: NBER vs SSRN vs RePEc), além da deduplicação por DOI/título, o que pode deixar duplicatas de versões pré-print e publicadas não identificadas corretamente. | Definir um algoritmo ou regra clara para identificar e consolidar versões pré-print e publicadas da mesma obra em diferentes bases.\nDEFEITO | A9 | A estratégia de busca não especifica como lidar com a variação de termos em português (ex: \"recessão\" vs \"crise\" vs \"contração\"), o que pode levar a falsos negativos na coleta de estudos brasileiros. | Definir um glossário de sinônimos e variações terminológicas específicas para o português para garantir a cobertura completa de estudos locais.\nDEFEITO | A10 | O protocolo não define um critério de qualidade mínimo para a \"literatura cinzenta\" (ex: documentos de trabalho de bancos centrais), o que pode introduzir viés de seleção ou ruído nos dados coletados. | Estabelecer critérios de qualidade específicos para a literatura cinzenta, como nível de revisão ou reputação da instituição emissora.",
+ "quando": "28/12 00:38"
+}

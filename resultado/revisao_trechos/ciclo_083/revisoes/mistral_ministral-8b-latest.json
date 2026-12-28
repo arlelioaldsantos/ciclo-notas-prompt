@@ -1,0 +1,37 @@
+{
+ "label": "mistral:ministral-8b-latest",
+ "tipo": "longo",
+ "trecho": 4,
+ "n_trechos": 5,
+ "ok": true,
+ "defeitos": [
+  {
+   "area": "A9",
+   "problema": "**Falta especificação clara de como serão combinados os blocos (evento, horizonte, país) com as línguas**",
+   "falta": "**Deve detalhar a lógica de combinação (ex.: \"OR\" entre línguas para cada bloco/evento/horizonte, ou priorização de idiomas por relevância regional)**."
+  },
+  {
+   "area": "A9",
+   "problema": "**Ausência de estratégia para evitar redundância entre termos sinônimos em diferentes línguas**",
+   "falta": "**Incluir um mapeamento explícito de equivalências (ex.: \"early warning\" ≡ \"indicadores adelantados\" ≡ \"sistema de alerta antecipado\") e operadores de exclusão mútua (NOT) para evitar sobreposição**."
+  },
+  {
+   "area": "A8",
+   "problema": "**Critério de \"validacao_fora_amostra\" não vinculado a requisitos mínimos de horizonte (24-48m)**",
+   "falta": "**Acrescentar que a validação fora da amostra deve incluir testes em economias emergentes/comparáveis, com horizonte explícito de 24-48 meses (ou justificativa clara de por que não foi feito)**."
+  },
+  {
+   "area": "A10",
+   "problema": "**Falta clareza sobre como garantir a integridade das fontes de literatura cinzenta (ex.: FMI, BIS)**",
+   "falta": "**Especificar que as buscas em documentos institucionais devem incluir filtros por data de publicação (últimos 10 anos para working papers recentes) e priorizar versões oficiais (ex.: \"FMI Working Paper Series\" ≠ versões não revisadas)**."
+  },
+  {
+   "area": "A9",
+   "problema": "**Strings de busca não distinguem entre termos genéricos e específicos para crises antecipadas**",
+   "falta": "**Adicionar operadores de proximidade (NEAR) ou pesos (boost) para termos como \"predicting recessions\" ou \"24-month lead\" em relação a termos amplos como \"economic indicators\", e incluir negativos (NOT \"theoretical model\") para filtrar estudos não empíricos**."
+  }
+ ],
+ "erro": null,
+ "resposta": "DEFEITO | **A9** | **Falta especificação clara de como serão combinados os blocos (evento, horizonte, país) com as línguas** | **Deve detalhar a lógica de combinação (ex.: \"OR\" entre línguas para cada bloco/evento/horizonte, ou priorização de idiomas por relevância regional)**.\n\nDEFEITO | **A9** | **Ausência de estratégia para evitar redundância entre termos sinônimos em diferentes línguas** | **Incluir um mapeamento explícito de equivalências (ex.: \"early warning\" ≡ \"indicadores adelantados\" ≡ \"sistema de alerta antecipado\") e operadores de exclusão mútua (NOT) para evitar sobreposição**.\n\nDEFEITO | **A8** | **Critério de \"validacao_fora_amostra\" não vinculado a requisitos mínimos de horizonte (24-48m)** | **Acrescentar que a validação fora da amostra deve incluir testes em economias emergentes/comparáveis, com horizonte explícito de 24-48 meses (ou justificativa clara de por que não foi feito)**.\n\nDEFEITO | **A10** | **Falta clareza sobre como garantir a integridade das fontes de literatura cinzenta (ex.: FMI, BIS)** | **Especificar que as buscas em documentos institucionais devem incluir filtros por data de publicação (últimos 10 anos para working papers recentes) e priorizar versões oficiais (ex.: \"FMI Working Paper Series\" ≠ versões não revisadas)**.\n\nDEFEITO | **A9** | **Strings de busca não distinguem entre termos genéricos e específicos para crises antecipadas** | **Adicionar operadores de proximidade (NEAR) ou pesos (boost) para termos como \"predicting recessions\" ou \"24-month lead\" em relação a termos amplos como \"economic indicators\", e incluir negativos (NOT \"theoretical model\") para filtrar estudos não empíricos**.",
+ "quando": "28/12 00:39"
+}

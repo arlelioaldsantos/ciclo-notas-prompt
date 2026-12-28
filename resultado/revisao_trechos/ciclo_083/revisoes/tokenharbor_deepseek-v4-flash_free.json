@@ -1,0 +1,32 @@
+{
+ "label": "tokenharbor:deepseek-v4-flash:free",
+ "tipo": "longo",
+ "trecho": 5,
+ "n_trechos": 5,
+ "ok": true,
+ "defeitos": [
+  {
+   "area": "A10",
+   "problema": "A matriz de conformidade refere-se a seções do prompt completo (\"1. Definição operacional...\", \"3. Blocos...\") que não estão presentes neste trecho, impossibilitando a verificação do que realmente é exigido sem o documento inteiro.",
+   "falta": "Acrescentar os critérios concretos ou uma referência direta ao texto completo com numeração idêntica."
+  },
+  {
+   "area": "A9",
+   "problema": "Os lotes 1-8 usam códigos de blocos (B0, B1, etc.) sem definir o significado de cada um no trecho, o que gera ambiguidade na execução da busca e na organização dos resultados.",
+   "falta": "Incluir um mapa ou tabela que associe cada código de bloco à sua temática e escopo."
+  },
+  {
+   "area": "A10",
+   "problema": "A regra sobre o artigo de opinião de 23/12/2026 é vaga e sem contexto: não identifica o artigo, nem explica por que sua data futura é mencionada, criando confusão sobre seu papel.",
+   "falta": "Especificar o conteúdo do artigo (hipótese) e justificar claramente por que não deve ser usado como filtro temporal ou evidência."
+  },
+  {
+   "area": "A10",
+   "problema": "A instrução \"use sempre o mesmo cabeçalho e ordem de colunas\" não define quais colunas são obrigatórias, deixando margem para inconsistência na entrega dos lotes.",
+   "falta": "Listar explicitamente as colunas exigidas (ex"
+  }
+ ],
+ "erro": null,
+ "resposta": "DEFEITO | A10 | A matriz de conformidade refere-se a seções do prompt completo (\"1. Definição operacional...\", \"3. Blocos...\") que não estão presentes neste trecho, impossibilitando a verificação do que realmente é exigido sem o documento inteiro. | Acrescentar os critérios concretos ou uma referência direta ao texto completo com numeração idêntica.\n\nDEFEITO | A9 | Os lotes 1-8 usam códigos de blocos (B0, B1, etc.) sem definir o significado de cada um no trecho, o que gera ambiguidade na execução da busca e na organização dos resultados. | Incluir um mapa ou tabela que associe cada código de bloco à sua temática e escopo.\n\nDEFEITO | A10 | A regra sobre o artigo de opinião de 23/12/2026 é vaga e sem contexto: não identifica o artigo, nem explica por que sua data futura é mencionada, criando confusão sobre seu papel. | Especificar o conteúdo do artigo (hipótese) e justificar claramente por que não deve ser usado como filtro temporal ou evidência.\n\nDEFEITO | A10 | A instrução \"use sempre o mesmo cabeçalho e ordem de colunas\" não define quais colunas são obrigatórias, deixando margem para inconsistência na entrega dos lotes. | Listar explicitamente as colunas exigidas (ex",
+ "quando": "28/12 00:39"
+}

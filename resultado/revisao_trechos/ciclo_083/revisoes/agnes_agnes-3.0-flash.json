@@ -1,0 +1,37 @@
+{
+ "label": "agnes:agnes-3.0-flash",
+ "tipo": "longo",
+ "trecho": 2,
+ "n_trechos": 5,
+ "ok": true,
+ "defeitos": [
+  {
+   "area": "A9",
+   "problema": "O protocolo de busca exige cobertura de \"200+\" estudos, mas o trecho não define critérios de inclusão para essa busca (como data de publicação, tipo de artigo, idioma ou se deve incluir apenas literatura empírica ou também teórica).",
+   "falta": "Acrescentar critérios específicos de busca para atingir a meta de 200+ estudos, como intervalo temporal de publicação dos artigos, bases de dados a serem consultadas e se a busca deve ser restrita a estudos que efetivamente testem o horizonte de 24-48 meses, não apenas mençõem crises."
+  },
+  {
+   "area": "A1",
+   "problema": "A definição de \"grande recessão ou colapso\" não é operacionalizada com um limiar quantitativo (ex. queda de PIB > X%, duração > Y meses) nem define se o evento é a crise financeira, o colapso do PIB ou a recessão técnica, o que compromete a verificabilidade da coleta.",
+   "falta": "Incluir uma definição precisa e mensurável do evento-alvo (ex. \"recessão com queda de PIB real acima de 5% em 12 meses\") para padronizar quais crises serão selecionadas para análise dos antecedentes."
+  },
+  {
+   "area": "A10",
+   "problema": "A instrução para \"registar a transformação\" (ex. z-score, desvio da tendência) não especifica a janela de normalização ou a base de cálculo (histórico qual?), o que impede a replicabilidade e comparação entre estudos que utilizam diferentes janelas de referência.",
+   "falta": "Especificar a janela temporal para o cálculo de z-scores e desvios (ex. 5 anos, 10 anos, ou histórico total disponível) e exigir que os estudos reportem essa base de cálculo para garantir a comparabilidade dos sinais de antecedência."
+  },
+  {
+   "area": "A8",
+   "problema": "A seção de validação (B0) menciona \"falhas de previsão\", mas não define métricas de qualidade preditiva (ex. precisão, recall, valor preditivo positivo) ou como diferenciar um indicador causal de um mero correlato posterior, o que é crítico para indicadores de 24-48 meses.",
+   "falta": "Adicionar critérios de validação preditiva, exigindo que os estudos reportem métricas de desempenho (como teste de sinal ou acurácia) e tratem a questão da causalidade (Granger, IV, DSGE) para distinguir antecedentes reais de coincidência temporal."
+  },
+  {
+   "area": "A5",
+   "problema": "O bloco B1 foca em \"juros de economias desenvolvidas\" e \"índice do dólar\", mas não exige a coleta de indicadores de volatilidade de fluxos específicos para mercados emergentes (ex. índice de volatilidade de emergentes) nem distingue entre choques de liquidez global e fundamentais, o que é central para economias como a brasileira.",
+   "falta": "Incluir a exigência de indicadores específicos de fluxos para mercados emergentes (ex. índice de volatilidade de emergentes, fluxo de portfólio) e a decomposição de choques globais (liquidez vs. crescimento) para melhor capturar a transmissão para economias dependentes de capital externo."
+  }
+ ],
+ "erro": null,
+ "resposta": "DEFEITO | A9 | O protocolo de busca exige cobertura de \"200+\" estudos, mas o trecho não define critérios de inclusão para essa busca (como data de publicação, tipo de artigo, idioma ou se deve incluir apenas literatura empírica ou também teórica). | Acrescentar critérios específicos de busca para atingir a meta de 200+ estudos, como intervalo temporal de publicação dos artigos, bases de dados a serem consultadas e se a busca deve ser restrita a estudos que efetivamente testem o horizonte de 24-48 meses, não apenas mençõem crises.\nDEFEITO | A1 | A definição de \"grande recessão ou colapso\" não é operacionalizada com um limiar quantitativo (ex. queda de PIB > X%, duração > Y meses) nem define se o evento é a crise financeira, o colapso do PIB ou a recessão técnica, o que compromete a verificabilidade da coleta. | Incluir uma definição precisa e mensurável do evento-alvo (ex. \"recessão com queda de PIB real acima de 5% em 12 meses\") para padronizar quais crises serão selecionadas para análise dos antecedentes.\nDEFEITO | A10 | A instrução para \"registar a transformação\" (ex. z-score, desvio da tendência) não especifica a janela de normalização ou a base de cálculo (histórico qual?), o que impede a replicabilidade e comparação entre estudos que utilizam diferentes janelas de referência. | Especificar a janela temporal para o cálculo de z-scores e desvios (ex. 5 anos, 10 anos, ou histórico total disponível) e exigir que os estudos reportem essa base de cálculo para garantir a comparabilidade dos sinais de antecedência.\nDEFEITO | A8 | A seção de validação (B0) menciona \"falhas de previsão\", mas não define métricas de qualidade preditiva (ex. precisão, recall, valor preditivo positivo) ou como diferenciar um indicador causal de um mero correlato posterior, o que é crítico para indicadores de 24-48 meses. | Adicionar critérios de validação preditiva, exigindo que os estudos reportem métricas de desempenho (como teste de sinal ou acurácia) e tratem a questão da causalidade (Granger, IV, DSGE) para distinguir antecedentes reais de coincidência temporal.\nDEFEITO | A5 | O bloco B1 foca em \"juros de economias desenvolvidas\" e \"índice do dólar\", mas não exige a coleta de indicadores de volatilidade de fluxos específicos para mercados emergentes (ex. índice de volatilidade de emergentes) nem distingue entre choques de liquidez global e fundamentais, o que é central para economias como a brasileira. | Incluir a exigência de indicadores específicos de fluxos para mercados emergentes (ex. índice de volatilidade de emergentes, fluxo de portfólio) e a decomposição de choques globais (liquidez vs. crescimento) para melhor capturar a transmissão para economias dependentes de capital externo.",
+ "quando": "28/12 00:38"
+}

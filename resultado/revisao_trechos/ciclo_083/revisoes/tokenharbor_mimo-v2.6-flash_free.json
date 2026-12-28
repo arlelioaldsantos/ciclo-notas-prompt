@@ -1,0 +1,37 @@
+{
+ "label": "tokenharbor:mimo-v2.6-flash:free",
+ "tipo": "longo",
+ "trecho": 2,
+ "n_trechos": 5,
+ "ok": true,
+ "defeitos": [
+  {
+   "area": "A9",
+   "problema": "B10 ocupa mais da metade do trecho com detalhamento operacional desproporcional em relação aos blocos B1-B9, que recebem apenas listas de indicadores sem protocolo equivalente",
+   "falta": "Padronizar o nível de detalhe entre todos os blocos ou justificar explicitamente por que B10 exige tratamento diferenciado, e aplicar o mesmo protocolo de métrica/fonte/transformação aos demais blocos"
+  },
+  {
+   "area": "A1",
+   "problema": "O trecho não define o que conta como \"grande recessão ou colapso\" nem critério para incluir/excluir eventos, o que compromete a seleção de estudos e a validação dos horizontes 24-48 meses",
+   "falta": "Incluir uma definição operacional do evento-alvo (critérios de magnitude, duração, comparação com recessões normais) e critérios de elegibilidade de estudos"
+  },
+  {
+   "area": "A9",
+   "problema": "Numeração dos blocos é irregular e não sequencial (B0, B1-B5, B8-B11, sem B6 e B7), o que sugere blocos ausentes ou perda de cobertura em áreas como empresas/famílias/emprego (A6) e macro/ciclos (A2)",
+   "falta": "Completar a numeração, incluir os blocos ausentes (empresas, famílias, emprego, macro/ciclos) e renumerar de forma contínua"
+  },
+  {
+   "area": "A10",
+   "problema": "O trecho não especifica como registrar estudos que não reportam todos os campos obrigatórios (bloco, fonte, frequência, defasagem, transformação, sinal, horizonte), nem o que fazer com campos ausentes",
+   "falta": "Definir regra explícita para campos não reportados (ex.: \"não reportado\", \"não aplicável\") e prioridade de preenchimento"
+  },
+  {
+   "area": "A8",
+   "problema": "B10 atribui grau de evidência C a estudos descritivos sem definir a escala completa de graus (A, B, C) nem critérios para os demais níveis, tornando a classificação incomparável entre blocos",
+   "falta": "Definir a escala completa de graus de evidência com critérios objetivos para cada nível e aplicá-la uniformemente a todos os blocos"
+  }
+ ],
+ "erro": null,
+ "resposta": "DEFEITO | A9 | B10 ocupa mais da metade do trecho com detalhamento operacional desproporcional em relação aos blocos B1-B9, que recebem apenas listas de indicadores sem protocolo equivalente | Padronizar o nível de detalhe entre todos os blocos ou justificar explicitamente por que B10 exige tratamento diferenciado, e aplicar o mesmo protocolo de métrica/fonte/transformação aos demais blocos\nDEFEITO | A1 | O trecho não define o que conta como \"grande recessão ou colapso\" nem critério para incluir/excluir eventos, o que compromete a seleção de estudos e a validação dos horizontes 24-48 meses | Incluir uma definição operacional do evento-alvo (critérios de magnitude, duração, comparação com recessões normais) e critérios de elegibilidade de estudos\nDEFEITO | A9 | Numeração dos blocos é irregular e não sequencial (B0, B1-B5, B8-B11, sem B6 e B7), o que sugere blocos ausentes ou perda de cobertura em áreas como empresas/famílias/emprego (A6) e macro/ciclos (A2) | Completar a numeração, incluir os blocos ausentes (empresas, famílias, emprego, macro/ciclos) e renumerar de forma contínua\nDEFEITO | A10 | O trecho não especifica como registrar estudos que não reportam todos os campos obrigatórios (bloco, fonte, frequência, defasagem, transformação, sinal, horizonte), nem o que fazer com campos ausentes | Definir regra explícita para campos não reportados (ex.: \"não reportado\", \"não aplicável\") e prioridade de preenchimento\nDEFEITO | A8 | B10 atribui grau de evidência C a estudos descritivos sem definir a escala completa de graus (A, B, C) nem critérios para os demais níveis, tornando a classificação incomparável entre blocos | Definir a escala completa de graus de evidência com critérios objetivos para cada nível e aplicá-la uniformemente a todos os blocos",
+ "quando": "28/12 00:41"
+}
