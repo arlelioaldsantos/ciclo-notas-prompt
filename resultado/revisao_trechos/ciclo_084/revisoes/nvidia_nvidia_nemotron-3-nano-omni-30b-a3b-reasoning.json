@@ -1,0 +1,42 @@
+{
+ "label": "nvidia:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning",
+ "tipo": "longo",
+ "trecho": 4,
+ "n_trechos": 5,
+ "ok": true,
+ "defeitos": [
+  {
+   "area": "geral",
+   "problema": "O horizonte de 24‑48 meses e a definição de “grande recessão ou colapso” não são especificados de forma operacional (ex.: critérios de crescimento negativo, profundidade, duração).",
+   "falta": "Deve incluir critério claro de evento (ex.: recesão técnica, queda de PIB > X% por Y trimestres) e horizonte mensurável (ex.: 24‑48 meses antes do início da crise)."
+  },
+  {
+   "area": "geral",
+   "problema": "As strings de busca não contemplam termos de contraste (“no crisis”, “successful prevention”) nem combinam blocos B6/B7/B10 de forma explícita, limitando a cobertura dos indicadores relevantes.",
+   "falta": "Deve acrescentar combinações que incluam termos de “no crisis”, “prevention”, e variáveis específicas de B6 (empresas, famílias, emprego), B7 (investimento, produtividade, empresas) e B10 (política e instituições)."
+  },
+  {
+   "area": "geral",
+   "problema": "Não há menção a ciclos de crédito, ciclo financeiro ou “credit‑to‑GDP gap” como parte essencial da definição de recessão/colapso, reduzindo a relevância para a macroeconomia brasileira.",
+   "falta": "Deve incluir explicitamente “credit boom”, “credit‑to‑GDP gap”, “financial cycle” como blocos secundários obrigatórios."
+  },
+  {
+   "area": "geral",
+   "problema": "O protocolo pede registro de validação fora da amostra, mas as strings de busca não garantem que os estudos selecionados tenham realmente realizado validação out‑of‑sample ou comparado com períodos sem crise.",
+   "falta": "Deve exigir que a busca inclua termos como “out‑of‑sample”, “real‑time data”, “vintage data” e filtre resultados por estudos que descrevam explicitamente validação temporal."
+  },
+  {
+   "area": "geral",
+   "problema": "Não há orientação sobre como garantir a integridade das fontes (ex.: verificação de DOI, exclusão de duplicatas, critério de qualidade dos documentos de trabalho) nem sobre a aplicação consistente dos filtros de idioma e período.",
+   "falta": "Deve estabelecer procedimentos de verificação de DOI/URL, critério de qualidade (peer‑review, institucional), e instruções claras para deduplicação e aplicação de filtros de idioma/período."
+  },
+  {
+   "area": "A1",
+   "problema": "definição de evento e horizonte não especificada",
+   "falta": "critério operacional de recessão/colapso e horizonte 24‑48 meses claramente definido"
+  }
+ ],
+ "erro": null,
+ "resposta": "We need to output up to 5 defects, each line in format:\n\nDEFEITO | area | problema concreto | o que falta ou deveria ser acrescentado\n\nAreas are given: A1 to A10. Need to map each defect to an area.\n\nWe need to examine the provided snippet (TRECHO 4 de 5) and identify concrete defects: clarity, verifiability, coverage, coherence with objective.\n\nPotential defects:\n\n1. Definição de horizonte 24-48 meses não especificada claramente: the strings include \"24 months\" OR \"48 months\" OR horizon, but horizon not defined (e.g., months, quarters). So lack of explicit horizon definition.\n\n2. Cobertura insuficiente de blocos específicos: the strings list many indicators but not explicitly covering all required blocks (e.g., B6, B7, B10). Also missing explicit inclusion of \"não crise\" terms for contrast.\n\n3. Falta de clareza na definição do evento: \"recessão brasileira 2014-2016\" is example but not a formal definition of \"grande recessão ou colapso\". Need operational definition (e.g., two consecutive quarters of negative GDP growth, etc.) and criteria for \"colapso\".\n\n4. Falta de verificação de fontes: the protocol requires verification of DOI/URL, but the strings do not include mechanisms to ensure source integrity; also no mention of checking for grey literature vs academic.\n\n5. Inadequação de escopo de países: includes \"Brazil\", \"Latin America\", \"emerging markets\", but not specific to \"economia parecida com a brasileira\" (e.g., other emerging markets with similar structure). Also missing explicit criteria for comparability.\n\nWe need up to 5 defects, each line.\n\nLet's craft each line:\n\nDefeito 1: A1 | definição do evento e horizonte | O horizonte de 24‑48 meses e a definição de “grande recessão ou colapso” não são especificados de forma operacional (ex.: critérios de crescimento negativo, profundidade, duração). | Deve incluir critério claro de evento (ex.: recesão técnica, queda de PIB > X% por Y trimestres) e horizonte mensurável (ex.: 24‑48 meses antes do início da crise).\n\nDefeito 2: A9 | estratégia de busca e cobertura | As strings de busca não contemplam termos de contraste (“no crisis”, “successful prevention”) nem combinam blocos B6/B7/B10 de forma explícita, limitando a cobertura dos indicadores relevantes. | Deve acrescentar combinações que incluam termos de “no crisis”, “prevention”, e variáveis específicas de B6 (empresas, famílias, emprego), B7 (investimento, produtividade, empresas) e B10 (política e instituições).\n\nDefeito 3: A2 | macro e ciclos | Não há menção a ciclos de crédito, ciclo financeiro ou “credit‑to‑GDP gap” como parte essencial da definição de recessão/colapso, reduzindo a relevância para a macroeconomia brasileira. | Deve incluir explicitamente “credit boom”, “credit‑to‑GDP gap”, “financial cycle” como blocos secundários obrigatórios.\n\nDefeito 4: A8 | econometria e validação | O protocolo pede registro de validação fora da amostra, mas as strings de busca não garantem que os estudos selecionados tenham realmente realizado validação out‑of‑sample ou comparado com períodos sem crise. | Deve exigir que a busca inclua termos como “out‑of‑sample”, “real‑time data”, “vintage data” e filtre resultados por estudos que descrevam explicitamente validação temporal.\n\nDefeito 5: A10 | integridade das fontes e clareza de execução | Não há orientação sobre como garantir a integridade das fontes (ex.: verificação de DOI, exclusão de duplicatas, critério de qualidade dos documentos de trabalho) nem sobre a aplicação consistente dos filtros de idioma e período. | Deve estabelecer procedimentos de verificação de DOI/URL, critério de qualidade (peer‑review, institucional), e instruções claras para deduplicação e aplicação de filtros de idioma/período.\n\nCheck format: each line: DEFEITO | area | problema concreto | o que falta ou deveria ser acrescentado\n\nMake sure area codes correspond to given list: A1, A2, A3, A4, A5, A6, A7, A8, A9, A10.\n\nOur defects map:\n\n1. A1 (definição do evento e horizonte)\n2. A9 (estratégia de busca e co",
+ "quando": "28/12 01:56"
+}
