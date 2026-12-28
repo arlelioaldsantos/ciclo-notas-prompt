@@ -1028,3 +1028,8 @@ RuntimeError: dictionary changed size during iteration
 28/12 11:52:11 gerando candidata cirurgica com requesty:google/gemma-4-31b-it, estrategia S3
 28/12 11:54:12 gerador requesty:google/gemma-4-31b-it falhou: HTTP 429: {"error":{"origin":"provider","message":"The provider is rate-limiting requests for this model. All fallbacks were exhausted, retry shortly or add more providers/models to your routing polic
 28/12 11:54:12 gerando candidata cirurgica com groq:qwen/qwen3.8-27b, estrategia S3
+28/12 11:56:13 gerador groq:qwen/qwen3.8-27b falhou: HTTP 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `[org]` service tier `on_demand` on output tokens per minute (OTPM): Limit 1000, Requested 4197. The reque
+28/12 11:56:13 gerando candidata cirurgica com groq:openai/gpt-oss-120b, estrategia S3
+28/12 11:56:13 gerador groq:openai/gpt-oss-120b falhou: contexto pequeno: HTTP 413: {"error":{"message":"Request too large for model `openai/gpt-oss-120b` in organization `[org]` service tier `on_demand` on tokens per minute
+28/12 11:56:13 ciclo 93: nenhum gerador disponivel agora
+28/12 11:56:13 rodada de fundo v082_MATRIZ: 4 avaliadores pendentes disponiveis
