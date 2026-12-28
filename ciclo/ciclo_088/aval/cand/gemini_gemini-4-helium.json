@@ -1,0 +1,54 @@
+{
+ "label": "gemini:gemini-4-helium",
+ "tentativas": [
+  {
+   "t": "28/12 06:50:03",
+   "texto": "{\"A1\": {\"nota\": 8.4, \"defeito\": \"Mantém faixas imprecisas e sem corte canônico único (queda de 3% a 4%, colapso de 7% a 10%), não operacionaliza numericamente 'queda relevante do PIB per capita', 'ativos problemáticos acima de limiar', 'repressão financeira' nem 'dificuldade de rolagem', sobrepõe fronteiras exatas entre H1/H2/H3 (12, 24 e 36 meses) e omite regra de exclusão de janelas pós-crise e de mapeamento de horizontes anuais (t+2 a t+4).\"}, \"A2\": {\"nota\": 7.3, \"defeito\": \"Apesar da boa seção de integração de ciclos, omite na lista de indicadores de 24-48m variáveis macro estruturais centrais (hiato do produto em tempo real, FBCF/investimento, PTF/produtividade, ciclo de construção/estoques e inércia inflacionária), não define parâmetros lambda de referência para o filtro HP unilateral (negócios vs crédito) nem justifica a defasagem curta de 0-3 trimestres atribuída ao ciclo de commodities.\"}, \"A3\": {\"nota\": 7.0, \"defeito\": \"Os blocos B3 e B9 são curtos e sem operacionalização nem fallbacks (B9 ocupa uma única frase); faltam taxa de juros neutra/hiato monetário, prêmio a termo vs expectativas, agregados monetários, instrumentos macroprudenciais, nexo banco-soberano (exposição bancária a títulos públicos), separação crédito direcionado vs livre e métricas bancárias clássicas (NPL, loan-to-deposit, adequação de capital e funding não-core).\"}, \"A4\": {\"nota\": 7.9, \"defeito\": \"Embora bem calibrado para dívida em moeda local, omite resultado primário estrutural e impulso fiscal, ajustes estoque-fluxo (SFA), composição da base de investidores (residentes vs não residentes), rigidez de despesas obrigatórias, operações quase-fiscais, dívida subnacional e limiares operacionais objetivos para estresse de rolagem (ex.: bid-to-cover, razão de rolagem) e passivos contingentes.\"}, \"A5\": {\"nota\": 8.1, \"defeito\": \"Forte cobertura de B1 e B5, mas em B8 não indica proxies operacionais para separar choques de oferta e de demanda de commodities (ex.: índice de Kilian ou SVAR), além de omitir índice de abertura financeira (ex.: Chinn-Ito, apesar de exigido na seção 2), métrica composta de adequação de reservas (ex.: ARA/FMI ou Guidotti-Greenspan), desvios de paridade coberta de juros e exposição explícita ao ciclo de parceiros comerciais.\"}, \"A6\": {\"nota\": 8.2, \"defeito\": \"Seção B6/B7 muito detalhada com fallbacks e informalidade, porém desalinha-se da cota B7 ao omitir indicadores de investimento (FBCF), produtividade total dos fatores e margens setoriais, ignora composição de dívida das famílias por indexador/imobiliário (fixa vs pós-fixada) e não alerta que registros de crédito (como SCR) têm histórico curto para crises das décadas de 1980-90.\"}, \"A7\": {\"nota\": 8.3, \"defeito\": \"Boa operacionalização de B10 e exigência de interações, mas apenas pede para marcar endogeneidade como 'não tratada' sem especificar estratégias aceitáveis de identificação causal, omite indicadores de agitação social/protestos e transições de rating soberano, e não alerta para revisões retroativas e ausência pré-1996 de índices subjetivos (WGI, V-Dem, ICRG) em testes de tempo real.\"}, \"A8\": {\"nota\": 7.1, \"defeito\": \"Omite armadilhas clássicas de previsão de crises em 24-48m: exclusão de janela pós-crise (viés pós-crise de Bussière-Fratzscher), correção de autocorrelação por horizontes sobrepostos (HAC/Driscoll-Kraay), dependência transversal entre países em choques globais, testes formais de acurácia relativa (Diebold-Mariano/Clark-West), calibração probabilística (log-loss/curva), modelos de frequência mista (MIDAS), embargo/purging contra data leakage em CV temporal e critérios de desempate nas bordas do grau_evidencia (A/B/C).\"}, \"A9\": {\"nota\": 6.5, \"defeito\": \"Sem protocolo PRISMA completo com regras de triagem e parada por base (top-N), omite EconLit, Scopus e Web of Science e não trata limites técnicos do Google Scholar; traz apenas um exemplo de string em inglês com termos de horizonte estreitos ('24 months' OR '48 months' OR horizon, perdendo '2/3/4 years', '8-16 quarters', 'medium-term'), sem strings-modelo em PT/ES, sem mitigação de viés de publicação/citação no snowballing (10-20 artigos centrais) e sem desambiguação entre B6 e B7 nem rastreamento explícito da meta de 10% de casos sem crise/falsos alarmes.\"}, \"A10\": {\"nota\": 7.5, \"defeito\": \"Apresenta contradições e riscos práticos de execução: mantém artigo-âncora com data futura (23/12/2026) e dado de outubro/2026 no topo apesar da ressalva na seção 9; conflita entre permitir 'não verificado' (seção 8) e descartar item sem link verificável (seção 9); não define 'não lido' para campos como serve_24_48m/caso_sem_crise sob metadados; usa CSV ';' e Markdown '|' sem regra de escape para strings booleanas; traz risco de paywall inviabilizando exigência de página/tabela; prevê colagem manual de 200+ DOIs no contexto; e deixa a 'Matriz de conformidade' dentro do prompt.\"}}\nPARA_10_FALTA | A9 | Incluir EconLit, Scopus e Web of Science com regras de parada/triagem PRISMA (top-N por base e limites de query do Google Scholar), fornecer strings-modelo em PT/EN/ES com sinônimos completos de horizonte ('2 years', '3 years', '4 years', '8 quarters', '12 quarters', '16 quarters', 'medium-term', 'long-horizon'), adicionar estratégia ativa para resultados nulos/falhas de previsão reduzindo o viés de citação no snowballing, e separar explicitamente critérios de alocação entre B6 e B7 e o acompanhamento da meta de >=10% de casos sem crise/falsos alarmes nos lotes.",
+   "status": "recebida"
+  }
+ ],
+ "valido": true,
+ "concluido": true,
+ "notas": {
+  "A1": {
+   "nota": 8.4,
+   "defeito": "Mantém faixas imprecisas e sem corte canônico único (queda de 3% a 4%, colapso de 7% a 10%), não operacionaliza numericamente 'queda relevante do PIB per capita', 'ativos problemáticos acima de limiar', 'repressão financeira' nem 'dificuldade de rolagem', sobrepõe fronteiras exatas entre H1/H2/H3 (12, 24 e 36 meses) e omite regra de exclusão de janelas pós-crise e de mapeamento de horizontes anuais (t+2 a t+4)."
+  },
+  "A2": {
+   "nota": 7.3,
+   "defeito": "Apesar da boa seção de integração de ciclos, omite na lista de indicadores de 24-48m variáveis macro estruturais centrais (hiato do produto em tempo real, FBCF/investimento, PTF/produtividade, ciclo de construção/estoques e inércia inflacionária), não define parâmetros lambda de referência para o filtro HP unilateral (negócios vs crédito) nem justifica a defasagem curta de 0-3 trimestres atribuída ao ciclo de commodities."
+  },
+  "A3": {
+   "nota": 7.0,
+   "defeito": "Os blocos B3 e B9 são curtos e sem operacionalização nem fallbacks (B9 ocupa uma única frase); faltam taxa de juros neutra/hiato monetário, prêmio a termo vs expectativas, agregados monetários, instrumentos macroprudenciais, nexo banco-soberano (exposição bancária a títulos públicos), separação crédito direcionado vs livre e métricas bancárias clássicas (NPL, loan-to-deposit, adequação de capital e funding não-core)."
+  },
+  "A4": {
+   "nota": 7.9,
+   "defeito": "Embora bem calibrado para dívida em moeda local, omite resultado primário estrutural e impulso fiscal, ajustes estoque-fluxo (SFA), composição da base de investidores (residentes vs não residentes), rigidez de despesas obrigatórias, operações quase-fiscais, dívida subnacional e limiares operacionais objetivos para estresse de rolagem (ex.: bid-to-cover, razão de rolagem) e passivos contingentes."
+  },
+  "A5": {
+   "nota": 8.1,
+   "defeito": "Forte cobertura de B1 e B5, mas em B8 não indica proxies operacionais para separar choques de oferta e de demanda de commodities (ex.: índice de Kilian ou SVAR), além de omitir índice de abertura financeira (ex.: Chinn-Ito, apesar de exigido na seção 2), métrica composta de adequação de reservas (ex.: ARA/FMI ou Guidotti-Greenspan), desvios de paridade coberta de juros e exposição explícita ao ciclo de parceiros comerciais."
+  },
+  "A6": {
+   "nota": 8.2,
+   "defeito": "Seção B6/B7 muito detalhada com fallbacks e informalidade, porém desalinha-se da cota B7 ao omitir indicadores de investimento (FBCF), produtividade total dos fatores e margens setoriais, ignora composição de dívida das famílias por indexador/imobiliário (fixa vs pós-fixada) e não alerta que registros de crédito (como SCR) têm histórico curto para crises das décadas de 1980-90."
+  },
+  "A7": {
+   "nota": 8.3,
+   "defeito": "Boa operacionalização de B10 e exigência de interações, mas apenas pede para marcar endogeneidade como 'não tratada' sem especificar estratégias aceitáveis de identificação causal, omite indicadores de agitação social/protestos e transições de rating soberano, e não alerta para revisões retroativas e ausência pré-1996 de índices subjetivos (WGI, V-Dem, ICRG) em testes de tempo real."
+  },
+  "A8": {
+   "nota": 7.1,
+   "defeito": "Omite armadilhas clássicas de previsão de crises em 24-48m: exclusão de janela pós-crise (viés pós-crise de Bussière-Fratzscher), correção de autocorrelação por horizontes sobrepostos (HAC/Driscoll-Kraay), dependência transversal entre países em choques globais, testes formais de acurácia relativa (Diebold-Mariano/Clark-West), calibração probabilística (log-loss/curva), modelos de frequência mista (MIDAS), embargo/purging contra data leakage em CV temporal e critérios de desempate nas bordas do grau_evidencia (A/B/C)."
+  },
+  "A9": {
+   "nota": 6.5,
+   "defeito": "Sem protocolo PRISMA completo com regras de triagem e parada por base (top-N), omite EconLit, Scopus e Web of Science e não trata limites técnicos do Google Scholar; traz apenas um exemplo de string em inglês com termos de horizonte estreitos ('24 months' OR '48 months' OR horizon, perdendo '2/3/4 years', '8-16 quarters', 'medium-term'), sem strings-modelo em PT/ES, sem mitigação de viés de publicação/citação no snowballing (10-20 artigos centrais) e sem desambiguação entre B6 e B7 nem rastreamento explícito da meta de 10% de casos sem crise/falsos alarmes."
+  },
+  "A10": {
+   "nota": 7.5,
+   "defeito": "Apresenta contradições e riscos práticos de execução: mantém artigo-âncora com data futura (23/12/2026) e dado de outubro/2026 no topo apesar da ressalva na seção 9; conflita entre permitir 'não verificado' (seção 8) e descartar item sem link verificável (seção 9); não define 'não lido' para campos como serve_24_48m/caso_sem_crise sob metadados; usa CSV ';' e Markdown '|' sem regra de escape para strings booleanas; traz risco de paywall inviabilizando exigência de página/tabela; prevê colagem manual de 200+ DOIs no contexto; e deixa a 'Matriz de conformidade' dentro do prompt."
+  }
+ }
+}
