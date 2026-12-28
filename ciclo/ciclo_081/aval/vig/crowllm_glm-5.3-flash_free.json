@@ -6,7 +6,61 @@
    "status": "erro",
    "erro": "watchdog 240s exceeded",
    "classe": "outro erro"
+  },
+  {
+   "t": "27/12 22:28:41",
+   "status": "erro",
+   "erro": "HTTP 500: {\"error\":{\"message\":\"The upstream model service is temporarily unavailable. Please try again in a few moments. (request id: 202612280125499876915238268d9d6ky0VO9gZ)\",\"type\":\"api_error\",\"para",
+   "classe": "fora do ar ou instavel"
+  },
+  {
+   "t": "27/12 22:30:34",
+   "texto": "{\"A1\": {\"nota\": 8.5, \"defeito\": \"Definições operacionais de eventos são detalhadas e testáveis, com hierarquia clara para eventos sobrepostos. Porém, a integração do horizonte 24-48 meses dentro das próprias definições de evento é implícita; não há especificação de qual defasagem típica cada tipo de evento (recessão vs. colapso) tende a apresentar nos indicadores antecedentes.\"}, \"A2\": {\"nota\": 7.0, \"defeito\": \"A integração de ciclos econômicos e financeiros é conceitualmente sólida (ciclo de crédito 8-15 anos vs. ciclo de negócios 3-5 anos), mas a operacionalização das métricas de datação para cada ciclo é genérica ('ex.: hiato crédito/PIB') sem especificar limiares mínimos de evidência ou regras de sincronização entre ciclos.\"}, \"A3\": {\"nota\": 8.5, \"defeito\": \"Cobertura abrangente de indicadores monetários, de juros e crédito, com especificação de transformações e mecanismos de transmissão. Defeito menor: não estabelece hierarquia entre indicadores primários e secundários para o horizonte 24-48 meses, dificultando priorização na ausência de dados completos.\"}, \"A4\": {\"nota\": 8.5, \"defeito\": \"Detalhamento robusto de indicadores fiscais e de dívida, incluindo diferenciação entre estresse doméstico e crises de dívida externa. Falta especificação de limiares operacionais para 'leilões desertos' e 'encurtamento abrupto de prazos' que ativariam o indicador de estresse.\"}, \"A5\": {\"nota\": 8.5, \"defeito\": \"Excelente cobertura de indicadores externos, câmbio e commodities com mecanismos de transmissão explícitos. Defeito: não especifica como tratar choques de oferta (energia, commodities) que são intrinsecamente difíceis de antecipar 24-48 meses antes.\"}, \"A6\": {\"nota\": 8.5, \"defeito\": \"Detalhamento obrigatório de fragilidade empresarial, vulnerabilidade familiar e emprego/informalidade com fallbacks bem especificados. Defeito: a regra de exclusão flexível ('cobertura secundária de balanços') pode permitir inclusão de estudos com indicadores muito agregados que não capturam a dinâmica micro de 24-48 meses.\"}, \"A7\": {\"nota\": 8.0, \"defeito\": \"Operacionalização de indicadores políticos e institucionais é a mais detalhada do prompt, com métricas de jure vs. de facto e protocolo de cobertura. Defeito: a exigência de interação quantitativa entre variáveis políticas e macroeconômicas pode ser excessiva para estudos descritivos, potencialmente excluindo evidências relevantes sobre mecanismos de transmissão.\"}, \"A8\": {\"nota\": 9.0, \"defeito\": \"Framework econométrico muito robusto com validação OOS, dados de tempo real, safeguards contra overfitting e métricas completas. Defeito menor: não especifica como tratar estudos que usam múltiplas metodologias no mesmo artigo (ex.: probit E machine learning), dificultando a classificação do método principal.\"}, \"A9\": {\"nota\": 9.0, \"defeito\": \"Estratégia de busca diversificada em três línguas com strings booleanas, filtros, protocolo de documentação e meta de 200+ estudos com cotas mínimas por bloco. Defeito: a meta de 200 estudos únicos pode ser irrealista para o horizonte 24-48 meses especificamente, incentivando inclusão de estudos marginais para atingir a meta.\"}, \"A10\": {\"nota\": 9.0, \"defeito\": \"Integridade das fontes exemplar com verificação de DOI/URL, pré-registro do protocolo, honestidade rigorosa e execução em lotes estruturada. Defeito: a distinção entre 'metadados', 'resumo' e 'texto completo' pode ser comprometida em implementações reais onde IAs podem superestimar o nível de leitura realizado.\"}}",
+   "status": "recebida"
   }
  ],
- "valido": false
+ "valido": true,
+ "concluido": true,
+ "notas": {
+  "A1": {
+   "nota": 8.5,
+   "defeito": "Definições operacionais de eventos são detalhadas e testáveis, com hierarquia clara para eventos sobrepostos. Porém, a integração do horizonte 24-48 meses dentro das próprias definições de evento é implícita; não há especificação de qual defasagem típica cada tipo de evento (recessão vs. colapso) tende a apresentar nos indicadores antecedentes."
+  },
+  "A2": {
+   "nota": 7.0,
+   "defeito": "A integração de ciclos econômicos e financeiros é conceitualmente sólida (ciclo de crédito 8-15 anos vs. ciclo de negócios 3-5 anos), mas a operacionalização das métricas de datação para cada ciclo é genérica ('ex.: hiato crédito/PIB') sem especificar limiares mínimos de evidência ou regras de sincronização entre ciclos."
+  },
+  "A3": {
+   "nota": 8.5,
+   "defeito": "Cobertura abrangente de indicadores monetários, de juros e crédito, com especificação de transformações e mecanismos de transmissão. Defeito menor: não estabelece hierarquia entre indicadores primários e secundários para o horizonte 24-48 meses, dificultando priorização na ausência de dados completos."
+  },
+  "A4": {
+   "nota": 8.5,
+   "defeito": "Detalhamento robusto de indicadores fiscais e de dívida, incluindo diferenciação entre estresse doméstico e crises de dívida externa. Falta especificação de limiares operacionais para 'leilões desertos' e 'encurtamento abrupto de prazos' que ativariam o indicador de estresse."
+  },
+  "A5": {
+   "nota": 8.5,
+   "defeito": "Excelente cobertura de indicadores externos, câmbio e commodities com mecanismos de transmissão explícitos. Defeito: não especifica como tratar choques de oferta (energia, commodities) que são intrinsecamente difíceis de antecipar 24-48 meses antes."
+  },
+  "A6": {
+   "nota": 8.5,
+   "defeito": "Detalhamento obrigatório de fragilidade empresarial, vulnerabilidade familiar e emprego/informalidade com fallbacks bem especificados. Defeito: a regra de exclusão flexível ('cobertura secundária de balanços') pode permitir inclusão de estudos com indicadores muito agregados que não capturam a dinâmica micro de 24-48 meses."
+  },
+  "A7": {
+   "nota": 8.0,
+   "defeito": "Operacionalização de indicadores políticos e institucionais é a mais detalhada do prompt, com métricas de jure vs. de facto e protocolo de cobertura. Defeito: a exigência de interação quantitativa entre variáveis políticas e macroeconômicas pode ser excessiva para estudos descritivos, potencialmente excluindo evidências relevantes sobre mecanismos de transmissão."
+  },
+  "A8": {
+   "nota": 9.0,
+   "defeito": "Framework econométrico muito robusto com validação OOS, dados de tempo real, safeguards contra overfitting e métricas completas. Defeito menor: não especifica como tratar estudos que usam múltiplas metodologias no mesmo artigo (ex.: probit E machine learning), dificultando a classificação do método principal."
+  },
+  "A9": {
+   "nota": 9.0,
+   "defeito": "Estratégia de busca diversificada em três línguas com strings booleanas, filtros, protocolo de documentação e meta de 200+ estudos com cotas mínimas por bloco. Defeito: a meta de 200 estudos únicos pode ser irrealista para o horizonte 24-48 meses especificamente, incentivando inclusão de estudos marginais para atingir a meta."
+  },
+  "A10": {
+   "nota": 9.0,
+   "defeito": "Integridade das fontes exemplar com verificação de DOI/URL, pré-registro do protocolo, honestidade rigorosa e execução em lotes estruturada. Defeito: a distinção entre 'metadados', 'resumo' e 'texto completo' pode ser comprometida em implementações reais onde IAs podem superestimar o nível de leitura realizado."
+  }
+ }
 }
