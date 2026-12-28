@@ -1,0 +1,37 @@
+{
+ "label": "gemini:gemini-3.1-flash-lite",
+ "tipo": "longo",
+ "trecho": 2,
+ "n_trechos": 5,
+ "ok": true,
+ "defeitos": [
+  {
+   "area": "A1",
+   "problema": "Falta critério de seleção para o que constitui \"grande recessão ou colapso\"",
+   "falta": "Definir limiares quantitativos (ex: queda do PIB > X%, duração > Y trimestres) para evitar inclusão de crises menores."
+  },
+  {
+   "area": "A8",
+   "problema": "Ausência de diretriz sobre a validade estatística dos modelos de alerta",
+   "falta": "Exigir que o prompt filtre estudos que reportem métricas de performance (AUC-ROC, precisão/recall, testes fora da amostra) para evitar falsos positivos."
+  },
+  {
+   "area": "A9",
+   "problema": "Falta de restrição geográfica ou de similaridade econômica para a busca",
+   "falta": "Adicionar filtro de \"economias emergentes com histórico de instabilidade ou alta inflação\" para garantir comparabilidade com o Brasil."
+  },
+  {
+   "area": "A10",
+   "problema": "Excesso de blocos sem hierarquia de importância para o horizonte de 24-48 meses",
+   "falta": "Estabelecer uma priorização ou \"peso\" para indicadores que possuem maior poder preditivo comprovado em janelas longas versus indicadores de curto prazo."
+  },
+  {
+   "area": "A2",
+   "problema": "Omissão da dinâmica de \"ciclos financeiros\" versus \"ciclos econômicos\"",
+   "falta": "Exigir que a busca foque na interação entre o ciclo financeiro (crédito/ativos) e o ciclo real, que costumam ter defasagens distintas de 24-48 meses."
+  }
+ ],
+ "erro": null,
+ "resposta": "DEFEITO | A1 | Falta critério de seleção para o que constitui \"grande recessão ou colapso\" | Definir limiares quantitativos (ex: queda do PIB > X%, duração > Y trimestres) para evitar inclusão de crises menores.\nDEFEITO | A8 | Ausência de diretriz sobre a validade estatística dos modelos de alerta | Exigir que o prompt filtre estudos que reportem métricas de performance (AUC-ROC, precisão/recall, testes fora da amostra) para evitar falsos positivos.\nDEFEITO | A9 | Falta de restrição geográfica ou de similaridade econômica para a busca | Adicionar filtro de \"economias emergentes com histórico de instabilidade ou alta inflação\" para garantir comparabilidade com o Brasil.\nDEFEITO | A10 | Excesso de blocos sem hierarquia de importância para o horizonte de 24-48 meses | Estabelecer uma priorização ou \"peso\" para indicadores que possuem maior poder preditivo comprovado em janelas longas versus indicadores de curto prazo.\nDEFEITO | A2 | Omissão da dinâmica de \"ciclos financeiros\" versus \"ciclos econômicos\" | Exigir que a busca foque na interação entre o ciclo financeiro (crédito/ativos) e o ciclo real, que costumam ter defasagens distintas de 24-48 meses.",
+ "quando": "28/12 05:53"
+}

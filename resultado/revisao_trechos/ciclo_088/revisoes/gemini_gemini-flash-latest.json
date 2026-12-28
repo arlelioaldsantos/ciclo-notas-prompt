@@ -1,0 +1,37 @@
+{
+ "label": "gemini:gemini-flash-latest",
+ "tipo": "longo",
+ "trecho": 5,
+ "n_trechos": 5,
+ "ok": true,
+ "defeitos": [
+  {
+   "area": "A10",
+   "problema": "O trecho exige manter o mesmo cabeçalho e colunas na entrega dos lotes, mas não define quais campos compõem esse schema",
+   "falta": "Especificação explícita do cabeçalho obrigatório (ex.: id_lote, autor_ano, titulo, veiculo, doi_url, bloco, horizonte, nivel_leitura, grau_evidencia)"
+  },
+  {
+   "area": "A10",
+   "problema": "As categorias exigidas para classificação (\"nível de leitura\" e \"grau de evidência\") não têm taxonomia padronizada no trecho",
+   "falta": "Definição clara dos valores válidos para nível de leitura (ex.: metadados, resumo, texto integral) e para grau de evidência (ex.: empírico causal, preditivo fora da amostra, descritivo)"
+  },
+  {
+   "area": "A9",
+   "problema": "O dimensionamento dos lotes (8 lotes de 20 a 30 estudos geram entre 160 e 240 itens) não garante matematicamente o piso da meta de 200+ estudos únicos",
+   "falta": "Regra explícita de ajuste dinâmico do número de lotes ou piso mínimo rígido por lote (ex.: mínimo 26 estudos/lote) até atingir o total consolidado de 200+"
+  },
+  {
+   "area": "A10",
+   "problema": "A regra de verificação instrui a descartar o estudo se houver divergência entre título e DOI/URL, sem prever busca ativa da URL/DOI correta",
+   "falta": "Protocolo de contingência que instrua buscar o identificador correto na base antes do descarte sumário do estudo potencialmente relevante"
+  },
+  {
+   "area": "A10",
+   "problema": "A matriz de conformidade cita seções externas (seções 1 a 7) não contidas no prompt de execução, gerando ruído de contexto para a IA",
+   "falta": "Substituição do texto descritivo da matriz por instruções operacionais diretas ou checklist de validação pós-execução"
+  }
+ ],
+ "erro": null,
+ "resposta": "DEFEITO | A10 | O trecho exige manter o mesmo cabeçalho e colunas na entrega dos lotes, mas não define quais campos compõem esse schema | Especificação explícita do cabeçalho obrigatório (ex.: id_lote, autor_ano, titulo, veiculo, doi_url, bloco, horizonte, nivel_leitura, grau_evidencia)\nDEFEITO | A10 | As categorias exigidas para classificação (\"nível de leitura\" e \"grau de evidência\") não têm taxonomia padronizada no trecho | Definição clara dos valores válidos para nível de leitura (ex.: metadados, resumo, texto integral) e para grau de evidência (ex.: empírico causal, preditivo fora da amostra, descritivo)\nDEFEITO | A9 | O dimensionamento dos lotes (8 lotes de 20 a 30 estudos geram entre 160 e 240 itens) não garante matematicamente o piso da meta de 200+ estudos únicos | Regra explícita de ajuste dinâmico do número de lotes ou piso mínimo rígido por lote (ex.: mínimo 26 estudos/lote) até atingir o total consolidado de 200+\nDEFEITO | A10 | A regra de verificação instrui a descartar o estudo se houver divergência entre título e DOI/URL, sem prever busca ativa da URL/DOI correta | Protocolo de contingência que instrua buscar o identificador correto na base antes do descarte sumário do estudo potencialmente relevante\nDEFEITO | A10 | A matriz de conformidade cita seções externas (seções 1 a 7) não contidas no prompt de execução, gerando ruído de contexto para a IA | Substituição do texto descritivo da matriz por instruções operacionais diretas ou checklist de validação pós-execução",
+ "quando": "28/12 05:53"
+}
