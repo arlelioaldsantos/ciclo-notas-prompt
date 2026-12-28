@@ -1,8 +1,8 @@
 {
  "regra": "Exclui do painel avaliadores que nao sao de fronteira e deram 0 ou nota <= 5 em qualquer area da versao vigente. Avaliadores de fronteira nunca sao excluidos. Decisao do usuario em 27/12/2026.",
  "versao_referencia": "v022_S5",
- "atualizado": "27/12 20:23",
- "total_excluidos": 8,
+ "atualizado": "27/12 21:20",
+ "total_excluidos": 9,
  "excluidos": {
   "cohere:command-r7b-12-2024": {
    "areas_ate_5": {
@@ -26,6 +26,22 @@
    },
    "menor_nota": 4.0,
    "media": 7.47
+  },
+  "grexlabs:auto:free": {
+   "areas_ate_5": {
+    "A1": 0.0,
+    "A2": 0.0,
+    "A3": 0.0,
+    "A4": 0.0,
+    "A5": 0.0,
+    "A6": 0.0,
+    "A7": 0.0,
+    "A8": 0.0,
+    "A9": 0.0,
+    "A10": 0.0
+   },
+   "menor_nota": 0.0,
+   "media": 0.0
   },
   "kenari:laguna-xs-2-1:free": {
    "areas_ate_5": {

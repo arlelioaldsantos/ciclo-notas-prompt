@@ -772,3 +772,18 @@ RuntimeError: dictionary changed size during iteration
 27/12 20:25:46 candidata de orcarouter:z-ai/glm-5.3-flash-free: edicoes: 1 de 8 blocos aplicados; blocos nao localizados: 7
 27/12 21:10:50 ciclo 79: vigente mantida; ganho -0.07 pares 8
 27/12 21:10:50 rodada de fundo v022_S5: 90 avaliadores pendentes disponiveis
+27/12 21:20:51 erro no ciclo: dictionary changed size during iteration
+Traceback (most recent call last):
+  File "/home/runner/work/ciclo-notas-prompt/ciclo-notas-prompt/ciclo_melhoria.py", line 1539, in main
+    if not (s and (s.get('valido') or s.get('concluido') or s.get('tentativas'))): return False
+                           ^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/ciclo-notas-prompt/ciclo-notas-prompt/ciclo_melhoria.py", line 1194, in escrever_relatorio
+    jsave(EST_P, st); return 'interrompida'
+                                            
+  File "/home/runner/work/ciclo-notas-prompt/ciclo-notas-prompt/ciclo_melhoria.py", line 1194, in <genexpr>
+    jsave(EST_P, st); return 'interrompida'
+                                            
+RuntimeError: dictionary changed size during iteration
+
+27/12 21:21:43 diagnostico feito por regolo:qwen3.5-122b
+27/12 21:21:43 gerando candidata cirurgica com vaaya:openai/gpt-oss-120b:free, estrategia S6
