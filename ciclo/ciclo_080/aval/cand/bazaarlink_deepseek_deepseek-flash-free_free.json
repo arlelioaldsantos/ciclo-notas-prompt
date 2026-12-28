@@ -1,0 +1,54 @@
+{
+ "label": "bazaarlink:deepseek/deepseek-flash-free:free",
+ "tentativas": [
+  {
+   "t": "27/12 21:23:04",
+   "texto": "{\"A1\": {\"nota\": 9.0, \"defeito\": \"A hierarquia de eventos sobrepostos e os limiares múltiplos são bem especificados, mas falta uma regra explícita de como tratar eventos cujo início datado difere entre definições (ex.: pico do PIB vs. mês da crise cambial) ao calcular o horizonte de 24-48 meses.\"}, \"A2\": {\"nota\": 8.5, \"defeito\": \"A integração de ciclos (crédito, negócios, commodities, político-orçamentário) é exigida, mas não há instrução para registrar a fase do ciclo no momento da disponibilidade do indicador, o que pode gerar ambiguidade na medição do horizonte.\"}, \"A3\": {\"nota\": 8.0, \"defeito\": \"B3 e B4 cobrem bem juros, crédito e bancos, mas falta exigência explícita de registrar a defasagem de publicação das séries de crédito e a distinção entre crédito total e crédito livre para o cálculo do hiato crédito/PIB.\"}, \"A4\": {\"nota\": 9.0, \"defeito\": \"A distinção entre estresse doméstico e crise de dívida externa e a exigência de composição por indexador são fortes, mas não há instrução para padronizar a definição de dívida bruta vs. líquida entre países, o que compromete a comparabilidade.\"}, \"A5\": {\"nota\": 8.5, \"defeito\": \"Os indicadores adicionais (desalinhamento cambial, conta corrente, dívida de curto prazo/reservas) são bem especificados, mas falta exigência de registrar a metodologia de cálculo do câmbio real de equilíbrio, que varia entre fontes e afeta o sinal esperado.\"}, \"A6\": {\"nota\": 9.0, \"defeito\": \"O detalhamento de fragilidade corporativa, famílias, informalidade e fallbacks é excelente, mas a definição de empresas zumbis (ICR<1 por 3 anos e idade>10) é uma escolha específica que pode não ser comparável entre estudos; falta instrução para registrar divergências quando o estudo usar definição alternativa.\"}, \"A7\": {\"nota\": 8.5, \"defeito\": \"A operacionalização de B10 é muito detalhada, mas há risco de sobrecarga: exige métricas de jure e de facto, interações e endogeneidade para cada estudo, o que pode levar a muitos 'não mensurável' e reduzir a utilidade prática da extração.\"}, \"A8\": {\"nota\": 9.0, \"defeito\": \"A cobertura de métodos e critérios de validação (OOS, tempo real, overfitting, métricas, desbalanceamento) é rigorosa, mas falta exigência explícita de registrar o esquema de validação cruzada temporal (janela expansiva vs. rolante) e o tratamento de dependência serial nos erros.\"}, \"A9\": {\"nota\": 8.5, \"defeito\": \"A estratégia de busca é abrangente e multilíngue, com pré-registro e deduplicação, mas a meta de 200 estudos é orientativa e as cotas por bloco somam mais de 200, o que pode incentivar preenchimento com itens fracos apesar da ressalva; falta instrução sobre como priorizar quando o volume de hits for muito grande.\"}, \"A10\": {\"nota\": 9.0, \"defeito\": \"As regras de integridade, verificação de DOI/URL e distinção de níveis de leitura são fortes, mas a data futura do artigo de opinião (23/12/2026) é tratada como hipótese, porém não há instrução explícita para verificar se o próprio artigo existe ou é fictício antes de usá-lo como ponto de partida.\"}}",
+   "status": "recebida"
+  }
+ ],
+ "valido": true,
+ "concluido": true,
+ "notas": {
+  "A1": {
+   "nota": 9.0,
+   "defeito": "A hierarquia de eventos sobrepostos e os limiares múltiplos são bem especificados, mas falta uma regra explícita de como tratar eventos cujo início datado difere entre definições (ex.: pico do PIB vs. mês da crise cambial) ao calcular o horizonte de 24-48 meses."
+  },
+  "A2": {
+   "nota": 8.5,
+   "defeito": "A integração de ciclos (crédito, negócios, commodities, político-orçamentário) é exigida, mas não há instrução para registrar a fase do ciclo no momento da disponibilidade do indicador, o que pode gerar ambiguidade na medição do horizonte."
+  },
+  "A3": {
+   "nota": 8.0,
+   "defeito": "B3 e B4 cobrem bem juros, crédito e bancos, mas falta exigência explícita de registrar a defasagem de publicação das séries de crédito e a distinção entre crédito total e crédito livre para o cálculo do hiato crédito/PIB."
+  },
+  "A4": {
+   "nota": 9.0,
+   "defeito": "A distinção entre estresse doméstico e crise de dívida externa e a exigência de composição por indexador são fortes, mas não há instrução para padronizar a definição de dívida bruta vs. líquida entre países, o que compromete a comparabilidade."
+  },
+  "A5": {
+   "nota": 8.5,
+   "defeito": "Os indicadores adicionais (desalinhamento cambial, conta corrente, dívida de curto prazo/reservas) são bem especificados, mas falta exigência de registrar a metodologia de cálculo do câmbio real de equilíbrio, que varia entre fontes e afeta o sinal esperado."
+  },
+  "A6": {
+   "nota": 9.0,
+   "defeito": "O detalhamento de fragilidade corporativa, famílias, informalidade e fallbacks é excelente, mas a definição de empresas zumbis (ICR<1 por 3 anos e idade>10) é uma escolha específica que pode não ser comparável entre estudos; falta instrução para registrar divergências quando o estudo usar definição alternativa."
+  },
+  "A7": {
+   "nota": 8.5,
+   "defeito": "A operacionalização de B10 é muito detalhada, mas há risco de sobrecarga: exige métricas de jure e de facto, interações e endogeneidade para cada estudo, o que pode levar a muitos 'não mensurável' e reduzir a utilidade prática da extração."
+  },
+  "A8": {
+   "nota": 9.0,
+   "defeito": "A cobertura de métodos e critérios de validação (OOS, tempo real, overfitting, métricas, desbalanceamento) é rigorosa, mas falta exigência explícita de registrar o esquema de validação cruzada temporal (janela expansiva vs. rolante) e o tratamento de dependência serial nos erros."
+  },
+  "A9": {
+   "nota": 8.5,
+   "defeito": "A estratégia de busca é abrangente e multilíngue, com pré-registro e deduplicação, mas a meta de 200 estudos é orientativa e as cotas por bloco somam mais de 200, o que pode incentivar preenchimento com itens fracos apesar da ressalva; falta instrução sobre como priorizar quando o volume de hits for muito grande."
+  },
+  "A10": {
+   "nota": 9.0,
+   "defeito": "As regras de integridade, verificação de DOI/URL e distinção de níveis de leitura são fortes, mas a data futura do artigo de opinião (23/12/2026) é tratada como hipótese, porém não há instrução explícita para verificar se o próprio artigo existe ou é fictício antes de usá-lo como ponto de partida."
+  }
+ }
+}

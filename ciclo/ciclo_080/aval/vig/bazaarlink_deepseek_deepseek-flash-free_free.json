@@ -1,0 +1,54 @@
+{
+ "label": "bazaarlink:deepseek/deepseek-flash-free:free",
+ "tentativas": [
+  {
+   "t": "27/12 21:23:12",
+   "texto": "{\"A1\": {\"nota\": 9.0, \"defeito\": \"A hierarquia de eventos sobrepostos é útil, mas a regra de datação do 'colapso' combina critérios alternativos (crise sistêmica OU queda >7-10%) sem definir qual prevalece quando só um deles é atendido, gerando ambiguidade na classificação.\"}, \"A2\": {\"nota\": 8.5, \"defeito\": \"A integração de ciclos (crédito 8-15 anos vs. negócios 3-5 anos) é bem especificada, mas falta instrução sobre como tratar a defasagem de publicação dos dados de PIB (revisões e vintages) na datação do ciclo de negócios, o que afeta o cálculo do horizonte.\"}, \"A3\": {\"nota\": 9.0, \"defeito\": \"Cobertura ampla de juros, crédito, shadow banking e interconexão, mas não há exigência explícita de registrar a defasagem de publicação das séries de crédito (tipicamente 1-2 meses) nem de distinguir crédito em moeda local de externo no cálculo do hiato crédito/PIB.\"}, \"A4\": {\"nota\": 9.5, \"defeito\": \"Nenhum relevante; o bloco distingue corretamente estresse doméstico de crise de dívida externa e exige composição por indexador, prazo médio e gross financing needs, que são exatamente os canais relevantes para dívida em moeda local.\"}, \"A5\": {\"nota\": 8.5, \"defeito\": \"B1 e B5 são detalhados, mas falta exigir registro da qualidade/liquidez das reservas em métrica operacional (ex.: reservas excluindo ouro e ativos ilíquidos) e não há instrução sobre como tratar regimes de câmbio administrado na construção do índice de pressão cambial.\"}, \"A6\": {\"nota\": 9.0, \"defeito\": \"Fallbacks para EBITDA e zumbis são bem especificados, mas a definição de empresa zumbi (ICR<1 por 3 anos e idade>10) é uma escolha canônica que deveria ser explicitamente marcada como testável, pois a literatura usa variações (ex.: juros < lucro operacional por 2 anos) que alteram a prevalência.\"}, \"A7\": {\"nota\": 9.5, \"defeito\": \"Nenhum relevante; a operacionalização de jure vs. de facto, o protocolo de disponibilidade e a exigência de interação quantitativa e contraste com não crise são rigorosos e raros em prompts dessa natureza.\"}, \"A8\": {\"nota\": 9.0, \"defeito\": \"Cobre OOS, vintages, overfitting e métricas, mas não exige explicitamente o registro do esquema de validação temporal (expanding vs. rolling) nem a data de corte da janela OOS, o que impede comparar estudos com desempenho aparentemente semelhante.\"}, \"A9\": {\"nota\": 8.5, \"defeito\": \"Strings, filtros, bases e cotas são bem especificados, mas a meta de 200 estudos com cotas por bloco pode induzir preenchimento com itens de baixa relevância em blocos com pouca evidência (ex.: B11 com 6), apesar da ressalva de registrar lacunas; falta também instrução sobre limite de resultados por string para viabilizar triagem.\"}, \"A10\": {\"nota\": 9.0, \"defeito\": \"Integridade, pré-registro e verificação de DOI são fortes, mas o prompt cita um artigo de opinião datado de 23/12/2026 (data futura) como ponto de partida; embora instrua não usá-lo como filtro, a presença de uma data futura no texto pode gerar confusão sobre o marco temporal da busca e deveria ser explicitamente anotada como inconsistência.\"}}",
+   "status": "recebida"
+  }
+ ],
+ "valido": true,
+ "concluido": true,
+ "notas": {
+  "A1": {
+   "nota": 9.0,
+   "defeito": "A hierarquia de eventos sobrepostos é útil, mas a regra de datação do 'colapso' combina critérios alternativos (crise sistêmica OU queda >7-10%) sem definir qual prevalece quando só um deles é atendido, gerando ambiguidade na classificação."
+  },
+  "A2": {
+   "nota": 8.5,
+   "defeito": "A integração de ciclos (crédito 8-15 anos vs. negócios 3-5 anos) é bem especificada, mas falta instrução sobre como tratar a defasagem de publicação dos dados de PIB (revisões e vintages) na datação do ciclo de negócios, o que afeta o cálculo do horizonte."
+  },
+  "A3": {
+   "nota": 9.0,
+   "defeito": "Cobertura ampla de juros, crédito, shadow banking e interconexão, mas não há exigência explícita de registrar a defasagem de publicação das séries de crédito (tipicamente 1-2 meses) nem de distinguir crédito em moeda local de externo no cálculo do hiato crédito/PIB."
+  },
+  "A4": {
+   "nota": 9.5,
+   "defeito": "Nenhum relevante; o bloco distingue corretamente estresse doméstico de crise de dívida externa e exige composição por indexador, prazo médio e gross financing needs, que são exatamente os canais relevantes para dívida em moeda local."
+  },
+  "A5": {
+   "nota": 8.5,
+   "defeito": "B1 e B5 são detalhados, mas falta exigir registro da qualidade/liquidez das reservas em métrica operacional (ex.: reservas excluindo ouro e ativos ilíquidos) e não há instrução sobre como tratar regimes de câmbio administrado na construção do índice de pressão cambial."
+  },
+  "A6": {
+   "nota": 9.0,
+   "defeito": "Fallbacks para EBITDA e zumbis são bem especificados, mas a definição de empresa zumbi (ICR<1 por 3 anos e idade>10) é uma escolha canônica que deveria ser explicitamente marcada como testável, pois a literatura usa variações (ex.: juros < lucro operacional por 2 anos) que alteram a prevalência."
+  },
+  "A7": {
+   "nota": 9.5,
+   "defeito": "Nenhum relevante; a operacionalização de jure vs. de facto, o protocolo de disponibilidade e a exigência de interação quantitativa e contraste com não crise são rigorosos e raros em prompts dessa natureza."
+  },
+  "A8": {
+   "nota": 9.0,
+   "defeito": "Cobre OOS, vintages, overfitting e métricas, mas não exige explicitamente o registro do esquema de validação temporal (expanding vs. rolling) nem a data de corte da janela OOS, o que impede comparar estudos com desempenho aparentemente semelhante."
+  },
+  "A9": {
+   "nota": 8.5,
+   "defeito": "Strings, filtros, bases e cotas são bem especificados, mas a meta de 200 estudos com cotas por bloco pode induzir preenchimento com itens de baixa relevância em blocos com pouca evidência (ex.: B11 com 6), apesar da ressalva de registrar lacunas; falta também instrução sobre limite de resultados por string para viabilizar triagem."
+  },
+  "A10": {
+   "nota": 9.0,
+   "defeito": "Integridade, pré-registro e verificação de DOI são fortes, mas o prompt cita um artigo de opinião datado de 23/12/2026 (data futura) como ponto de partida; embora instrua não usá-lo como filtro, a presença de uma data futura no texto pode gerar confusão sobre o marco temporal da busca e deveria ser explicitamente anotada como inconsistência."
+  }
+ }
+}

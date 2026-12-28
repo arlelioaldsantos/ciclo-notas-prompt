@@ -1,0 +1,63 @@
+<<<INSERIR_DEPOIS
+PROTOCOLO DE BUSCA COM STRINGS E FILTROS:
+===TEXTO
+( i) a string booleana utilizada, com aspas e operadores AND/OR, por exemplo: ("early warning" OR "leading indicators") AND ("currency crisis" OR "sudden stops") AND (Brazil OR "Latin America" OR "emerging markets") AND ("24 months" OR "48 months" OR horizon);
+(ii) filtros aplicados (idioma, tipo de publicação, período de publicação);
+(iii) número de resultados obtidos e quantos foram triados;
+(iv) base consultada. Esse registro é obrigatório na coluna "observacoes" ou em lista anexa ao lote.
+**NOVO REQUISITO:** Antes da execução, registre em um documento de pré‑registro (data, bases, strings exatas, critérios de elegibilidade e deduplicação) e anexe ao lote. As strings devem ser salvas em texto plano e versionadas. O protocolo de deduplicação deve especificar: (a) normalização de DOI (minúsculas, sem “https://doi.org/”); (b) normalização de título (sem acentos, pontuação, case‑insensitive) + sobrenome do primeiro autor + ano; (c) tratamento de working papers vs. versão publicada. Cada lote deve incluir um resumo das etapas de deduplicação e o número final de registros únicos. 
+>>>FIM
+
+<<<SUBSTITUIR
+7. META, COTAS, INCLUSÃO, EXCLUSÃO E DEDUPLICAÇÃO
+Meta: pelo menos 200 estudos ÚNICOS e relevantes. Cotas são MÍNIMOS ORIENTATIVOS; se um bloco tiver pouca evidência de qualidade, registre a lacuna em vez de completar com itens fracos.
+===POR
+7. META, COTAS, INCLUSÃO, EXCLUSÃO E DEDUPLICAÇÃO
+Meta: **orientativa** de 200 estudos ÚNICOS e relevantes; a meta não é mandatória, priorize qualidade e registre lacunas quando a evidência for escassa. Cotas são MÍNIMOS ORIENTATIVOS; se um bloco tiver pouca evidência de qualidade, registre a lacuna em vez de completar com itens fracos. **Inclua** no protocolo de cada lote: (a) número total de hits iniciais por string; (b) número de registros após filtros de idioma e tipo; (c) número de registros deduplicados; (d) justificativa para eventuais exclusões que não atendam aos critérios de inclusão. 
+>>>FIM
+
+<<<INSERIR_DEPOIS
+2. PAÍSES COMPARÁVEIS, EPISÓDIOS E CASOS SEM CRISE
+Critérios de comparabilidade (registre quais cada estudo atende): emergente ou renda média; exportador relevante de commodities; câmbio flutuante ou administrado com flexibilidade; metas de inflação ou política monetária ativa; dívida pública relevante em moeda local e mercado doméstico de títulos; conta de capital relativamente aberta; histórico de inflação alta ou crises. Priorize dívida pública majoritariamente em moeda local.
+===TEXTO
+**NOVO SUB‑ITEM – REGIMES MACROECONÔMICOS:** Para cada estudo, registre explicitamente o regime cambial (fixo, administrado, flutuante), o regime fiscal (presença de teto de gastos, metas de resultado primário, regras de dívida) e o regime institucional (nível de independência do Banco Central – jure e de facto, grau de fragmentação legislativa, índice de incerteza de política econômica). Indique se o estudo testa a validade dos indicadores de A6 (empresas, famílias e emprego) e A7 (política e instituições) em economias que compartilham esses regimes com o Brasil. Quando o estudo inclui análise de interação entre regimes (ex.: “câmbio flutuante × independência do BC”), registre a métrica de interação e o sinal esperado. Caso o estudo não diferencie regimes, anote “não mensurável – ausência de variáveis de regime”. 
+>>>FIM
+
+<<<INSERIR_DEPOIS
+INTEGRAÇÃO DE CICLOS ECONÔMICOS E FINANCEIROS:
+O estudo deve especificar como diferentes ciclos (ciclo de negócios, ciclo de crédito financeiro, ciclo de commodities e ciclo político‑orçamentário) se sobrepõem e interagem. Registre se a crise resulta do desacoplamento entre o ciclo de crédito (mais longo, 8 a 15 anos) e o ciclo de negócios (mais curto, 3 a 5 anos), gerando desaceleração severa quando a fase de desalavancagem coincide com o vale do ciclo de negócios. Exija, quando o estudo permitir, métricas operacionais de datação de cada ciclo (ex.: hiato crédito/PIB para o ciclo de crédito; pico‑vale para o ciclo de negócios; termos de troca para o ciclo de commodities; ano eleitoral e regras fiscais para o político‑orçamentário). Se o estudo não operacionalizar a sobreposição, registre “não mensurável” e especifique a lacuna.
+===TEXTO
+**COMPLEMENTO OPERACIONAL:** Para cada ciclo, inclua as seguintes métricas padronizadas:  
+- **Ciclo de crédito:** hiato crédito/PIB (diferença entre crédito total e nível “potencial” estimado por regressão de longo prazo);  
+- **Ciclo de negócios:** amplitude pico‑vale do PIB real (valor absoluto da variação entre máximas e mínimas trimestrais);  
+- **Ciclo de commodities:** termos de troca (exportações de commodities/valor das importações) e índice de preços de commodities (S&P GSCI);  
+- **Ciclo político‑orçamentário:** indicador de “ano eleitoral” (dummy 1 nos anos de eleição) e índice de rigidez fiscal (percentual de gasto obrigatório sobre PIB).  
+Quando a fonte da métrica não estiver disponível para o país estudado, registre “não mensurável” e indique a fonte alternativa (ex.: estimativas do BIS, FMI ou Banco Central). 
+>>>FIM
+
+<<<INSERIR_DEPOIS
+B1 Externo: juros e taxas longas de economias desenvolvidas, índice do dólar, aversão a risco (VIX, prêmios de risco), fluxos de capital, conta corrente, balança de pagamentos detalhada (transferências de renda, serviços, erros e omissões), dívida externa de curto prazo sobre reservas, reservas em meses de importação e qualidade/liquidez das reservas internacionais, posição de investimento internacional, EMBI e CDS soberano.
+===TEXTO
+**INDICADORES ADICIONAIS REQUERIDOS:** Incluir também (a) desalinhamento do câmbio real (câmbio real sobre taxa de câmbio de equilíbrio de longo prazo, fonte: Banco Central ou IMF ICR); (b) déficit corrente como percentagem do PIB (fonte: Balança de Pagamentos da UNCTAD ou Banco Central); (c) relação dívida externa de curto prazo sobre reservas (dívida de curto prazo em dólares dividido por reservas em dólares, fonte: FMI World Debt Database). Para cada indicador, descreva o mecanismo de transmissão que justifica a defasagem de 24‑48 meses (ex.: “desalinhamento cambial → deterioração da conta corrente → pressão sobre reservas → crise cambial”). 
+>>>FIM
+
+<<<INSERIR_DEPOIS
+B5 Câmbio: câmbio real e desalinhamento, volatilidade, reservas, intervenções, prêmio de risco cambial.
+===TEXTO
+**OPERACIONALIZAÇÃO DETALHADA:** Para cada sub‑indicador, indique: (i) fonte pública (ex.: Banco Central do Brasil – série “câmbio real”, FMI ICP, Bloomberg); (ii) frequência (mensal); (iii) defasagem típica de publicação (1‑2 meses); (iv) transformação (z‑score de 12‑meses, variação percentual anual); (v) sinal esperado (ex.: aumento > 2 σ indica risco de crise cambial) e horizonte de teste (24‑48 meses). Quando houver intervenções, registre o volume (US$ bn) e a data; se não houver dados de intervenções, anote “não mensurável”. 
+>>>FIM
+
+<<<INSERIR_DEPOIS
+B10 POLÍTICA E INSTITUIÇÕES — OPERACIONALIZAÇÃO, INTERAÇÃO E PROTOCOLO DE DADOS (DETALHAMENTO OBRIGATÓRIO)
+Mecanismo de transmissão 24-48m: Deteriorações institucionais e instabilidade política corroem a capacidade de resposta a choques fiscais e macroeconômicos, afetam o horizonte de investimento produtivo e desancoram expectativas antes que a crise produtiva se materialize.
+===TEXTO
+**EXIGÊNCIA DE TESTE DE VALIDADE EM ECONOMIAS COM REGIMES COMPARÁVEIS:** Para cada estudo que inclui indicadores de B10, verifique se ele (i) testa a eficácia dos indicadores de A6 (empresas, famílias e emprego) e A7 (política e instituições) em países que compartilham regimes cambiais, fiscais e institucionais semelhantes ao Brasil; (ii) reporta interações quantitativas entre variáveis políticas e macroeconômicas (ex.: “polarização × independência do BC”, “rigidez fiscal × câmbio real”). Quando o estudo fornece resultados de tais testes, registre a métrica de interação, sinal esperado e horizonte (24‑48 meses). Caso o estudo não diferencie regimes, anote “não mensurável – ausência de variáveis de regime”. 
+>>>FIM
+
+<<<SUBSTITUIR
+6. ESTRATÉGIA DE BUSCA COMBINADA E DIVERSIFICADA
+Combine bloco + evento + horizonte + país em três línguas.
+===POR
+6. ESTRATÉGIA DE BUSCA COMBINADA E DIVERSIFICADA
+Combine bloco + evento + horizonte + país em três línguas. **ADICIONAL:** Priorize a captura de estudos que (i) explicitamente comparam diferentes regimes macroeconômicos (câmbio, fiscal, institucional) e (ii) testam a robustez dos indicadores de A6 e A7 em economias com regimes semelhantes ao Brasil. Inclua termos de busca como “regime cambial”, “regra fiscal”, “independência do banco central”, “interação política‑econômica”, “false alarm” e “no crisis”. Registre, para cada estudo, se a análise de regime está presente e o resultado da comparação (ex.: “indicador X válido em regime flutuante, não em regime fixo”). 
+>>>FIM
