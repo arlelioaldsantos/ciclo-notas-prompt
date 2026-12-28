@@ -1,0 +1,54 @@
+{
+ "label": "flm:auto",
+ "tentativas": [
+  {
+   "t": "28/12 10:37:41",
+   "texto": "{\"A1\": {\"nota\": 9.5, \"defeito\": \"A definição de 'colapso' como 'queda acumulada do PIB acima de 7% a 10%' é ampla e pode sobrepor-se a recessões cíclicas profundas sem crise sistêmica; a hierarquia pré-definida ajuda, mas o limiar de 7-10% pode capturar episódios de recessão severa não sistêmica, exigindo calibragem fina para o contexto brasileiro.\"}, \"A2\": {\"nota\": 8.5, \"defeito\": \"A integração de ciclos (negócios, crédito, commodities, político-orçamentário) é bem descrita conceptualmente, mas a operacionalização prática de como esses ciclos se sobrepõem e interagem em um modelo de previsão 24-48 meses ainda é vaga; falta especificar fórmulas de sincronização ou defasagens quantitativas entre os ciclos.\"}, \"A3\": {\"nota\": 9.0, \"defeito\": \"Os blocos B3 e B4 cobrem juro básico, inclinação da curva e crédito, mas a interação entre juro real (r-g), composição da dívida (pós-fixada vs prefixada) e expectativas de inflação no horizonte 24-48 meses em economias emergentes com dívida majoritariamente em moeda local tem pouca detalhe operacional; a distinção entre estresse doméstico e crise externa de rolagem poderia ser mais afiada.\"}, \"A4\": {\"nota\": 8.0, \"defeito\": \"O bloco B2 discute dívida bruta/PIB e composição indexadora, mas falta um protocolo operacional concreto de como medir a 'necessidade grossa de financiamento' e os indicadores de sustentabilidade fiscal em tempo real para o horizonte 24-48 meses; a diferença entre estresse doméstico e crise de dívida externa não vem com métricas de limiar claras para aplicação no Brasil.\"}, \"A5\": {\"nota\": 9.2, \"defeito\": \"Os indicadores externos (juros globais, dólar, VIX, fluxos de capital) e commodities estão bem definidos, mas a ligação mecânica de como esses fatores se acumulam por 24-48 meses antes de desencadear uma crise no Brasil falta um modelo de transmissão quantitativa; a relação 'aperto global → real appreciation → conta corrente deteriorada' é descrita mas não quantificada para o horizonte alvo.\"}, \"A6\": {\"nota\": 7.5, \"defeito\": \"O detalhamento de fragilidade de empresas e famílias é extenso, mas a aplicação prática de indicadores como 'empresas zumbis' e 'DSR' em dados de economia emergente com alta informalidade depende de fallbacks (crédito bancário/PIB, inadimplência por setor) que ainda não foram operacionalizados com séries históricas consistentes para o horizonte 24-48 meses; a validação com casos sem crise é mínima no texto.\"}, \"A7\": {\"nota\": 6.5, \"defeito\": \"O bloco B10 é o mais detalhado tecnicamente, mas a operacionalização de indicadores como polarização política × independência do BC ou fragmentação × cumprimento fiscal como variáveis preditivas 24-48 meses ainda está em estágio de protocolo; falta um modelo de interação quantitativa testado ou exemplos concretos de como essas interações operam na previsão.\"}, \"A8\": {\"nota\": 9.8, \"defeito\": \"Nenhum relevante. O item 5 cobre validação fora da amostra, tempo real vs revisado, sobreajuste, métricas e estabilidade cross-country com precisão cirúrgica. Os critérios são completos e não deixam lacunas operacionais significativas.\"}, \"A9\": {\"nota\": 7.0, \"defeito\": \"A estratégia de busca combina blocos + evento + horizonte + país em três línguas e usa strings booleanas, mas o protocolo de cobertura de 200+ estudos é mais uma meta orientativa do que um plano de execução detalhado com frequência de busca, critérios de inclusão dinâmica e mecanismo de bola de neve estruturado; o registro de strings por combinação é exigido mas a logística de triagem de hits não está especificada.\"}, \"A10\": {\"nota\": 8.5, \"defeito\": \"As regras de honestidade e integridade são sólidas, mas a execução em lotes planejados (item 10) depende de memória acumulada ou ferramenta externa para evitar repetição; o texto não especifica como garantir a dedupicação automática ou o controle de versão entre lotes, o risco de duplicatas é alto em coleta manual.\"}}PARA_10_FALTA | A7 | O texto descreve o bloco B10 com muitos indicadores operacionais, mas não fornece um modelo de interação quantitativa concreto (ex.: coeficientes de interação polarização × independência do BC) testado para o horizonte 24-48 meses, nem exemplos de como essas interações mudam o sinal de alerta em períodos sem crise; falta especificar a forma de comparação cross-country desses índices de interação em estudos empíricos.",
+   "status": "recebida"
+  }
+ ],
+ "valido": true,
+ "concluido": true,
+ "notas": {
+  "A1": {
+   "nota": 9.5,
+   "defeito": "A definição de 'colapso' como 'queda acumulada do PIB acima de 7% a 10%' é ampla e pode sobrepor-se a recessões cíclicas profundas sem crise sistêmica; a hierarquia pré-definida ajuda, mas o limiar de 7-10% pode capturar episódios de recessão severa não sistêmica, exigindo calibragem fina para o contexto brasileiro."
+  },
+  "A2": {
+   "nota": 8.5,
+   "defeito": "A integração de ciclos (negócios, crédito, commodities, político-orçamentário) é bem descrita conceptualmente, mas a operacionalização prática de como esses ciclos se sobrepõem e interagem em um modelo de previsão 24-48 meses ainda é vaga; falta especificar fórmulas de sincronização ou defasagens quantitativas entre os ciclos."
+  },
+  "A3": {
+   "nota": 9.0,
+   "defeito": "Os blocos B3 e B4 cobrem juro básico, inclinação da curva e crédito, mas a interação entre juro real (r-g), composição da dívida (pós-fixada vs prefixada) e expectativas de inflação no horizonte 24-48 meses em economias emergentes com dívida majoritariamente em moeda local tem pouca detalhe operacional; a distinção entre estresse doméstico e crise externa de rolagem poderia ser mais afiada."
+  },
+  "A4": {
+   "nota": 8.0,
+   "defeito": "O bloco B2 discute dívida bruta/PIB e composição indexadora, mas falta um protocolo operacional concreto de como medir a 'necessidade grossa de financiamento' e os indicadores de sustentabilidade fiscal em tempo real para o horizonte 24-48 meses; a diferença entre estresse doméstico e crise de dívida externa não vem com métricas de limiar claras para aplicação no Brasil."
+  },
+  "A5": {
+   "nota": 9.2,
+   "defeito": "Os indicadores externos (juros globais, dólar, VIX, fluxos de capital) e commodities estão bem definidos, mas a ligação mecânica de como esses fatores se acumulam por 24-48 meses antes de desencadear uma crise no Brasil falta um modelo de transmissão quantitativa; a relação 'aperto global → real appreciation → conta corrente deteriorada' é descrita mas não quantificada para o horizonte alvo."
+  },
+  "A6": {
+   "nota": 7.5,
+   "defeito": "O detalhamento de fragilidade de empresas e famílias é extenso, mas a aplicação prática de indicadores como 'empresas zumbis' e 'DSR' em dados de economia emergente com alta informalidade depende de fallbacks (crédito bancário/PIB, inadimplência por setor) que ainda não foram operacionalizados com séries históricas consistentes para o horizonte 24-48 meses; a validação com casos sem crise é mínima no texto."
+  },
+  "A7": {
+   "nota": 6.5,
+   "defeito": "O bloco B10 é o mais detalhado tecnicamente, mas a operacionalização de indicadores como polarização política × independência do BC ou fragmentação × cumprimento fiscal como variáveis preditivas 24-48 meses ainda está em estágio de protocolo; falta um modelo de interação quantitativa testado ou exemplos concretos de como essas interações operam na previsão."
+  },
+  "A8": {
+   "nota": 9.8,
+   "defeito": "Nenhum relevante. O item 5 cobre validação fora da amostra, tempo real vs revisado, sobreajuste, métricas e estabilidade cross-country com precisão cirúrgica. Os critérios são completos e não deixam lacunas operacionais significativas."
+  },
+  "A9": {
+   "nota": 7.0,
+   "defeito": "A estratégia de busca combina blocos + evento + horizonte + país em três línguas e usa strings booleanas, mas o protocolo de cobertura de 200+ estudos é mais uma meta orientativa do que um plano de execução detalhado com frequência de busca, critérios de inclusão dinâmica e mecanismo de bola de neve estruturado; o registro de strings por combinação é exigido mas a logística de triagem de hits não está especificada."
+  },
+  "A10": {
+   "nota": 8.5,
+   "defeito": "As regras de honestidade e integridade são sólidas, mas a execução em lotes planejados (item 10) depende de memória acumulada ou ferramenta externa para evitar repetição; o texto não especifica como garantir a dedupicação automática ou o controle de versão entre lotes, o risco de duplicatas é alto em coleta manual."
+  }
+ }
+}

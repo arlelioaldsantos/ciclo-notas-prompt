@@ -1,0 +1,54 @@
+{
+ "label": "agnes:agnes-3.0-flash",
+ "tentativas": [
+  {
+   "t": "28/12 10:36:51",
+   "texto": "{\"A1\": {\"nota\": 9.5, \"defeito\": \"A definição de 'colapso' depende de um limiar de queda de PIB de 7-10% ou crise sistêmica, o que pode ser estrito demais para capturar recessões graves sem quebra bancária aguda; falta uma métrica quantitativa unificada para 'grande recessão' que não dependa exclusivamente da duração ou de múltiplos desvios-padrão.\"}, \"A2\": {\"nota\": 8.0, \"defeito\": \"A seção de integração de ciclos exige a quantificação do 'desacoplamento' ou sobreposição, mas não fornece exemplos de índices de sincronização específicos (ex: indicador de coincidência de Phillips ou defasagem ótima de correlação), deixando a implementação ambígua para a IA.\"}, \"A3\": {\"nota\": 7.5, \"defeito\": \"Não define explicitamente a métrica de 'juros nominais elevados' ou o limiar de estresse no mercado de capitais para emergentes, dependendo de variáveis genéricas como a inclinação da curva de juros sem um benchmark histórico claro para o Brasil ou comparáveis.\"}, \"A4\": {\"nota\": 8.5, \"defeito\": \"Falta a especificação de como tratar o 'rollover risk' quantitativamente, além do prêmio sobre títulos prefixados; não inclui a razão entre dívida de curto prazo e reservas nem o estoque de dívida no exterior como variáveis antecedentes obrigatórias no bloco fiscal.\"}, \"A5\": {\"nota\": 9.0, \"defeito\": \"Nenhuma falha relevante crítica; a cobertura de commodities e termos de troca é extensa, embora falhe em especificar o tratamento de choques de oferta vs demanda para preços de energia, limitando-se a 'choques de oferta e de demanda mundial' sem métrica operacional.\"}, \"A6\": {\"nota\": 7.0, \"defeito\": \"A seção de empresas zumbis define a operação estritamente, mas a exigência de fallbacks para dados de EBITDA pode levar a proxies ruins; falta a inclusão de variáveis de produtividade setorial ou defasagem específica entre balança microfinanceira e desemprego estrutural no horizonte 24-48m.\"}, \"A7\": {\"nota\": 9.0, \"defeito\": \"A operacionalização de política e instituições é forte, mas falta a exigência de dados de 'governance' que capturem a qualidade da burocracia no nível subnacional ou setorial, focando apenas em indicadores nacionais agregados como WGI e V-Dem.\"}, \"A8\": {\"nota\": 8.5, \"defeito\": \"Exige registro de métricas como AUROC e Brier Score, mas não especifica o tratamento de erros de múltiplas comparações ou a correção para viés de seleção de variáveis em amostras pequenas (small sample bias) de emergentes, apenas menciona Lasso/Elastic-Net genericamente.\"}, \"A9\": {\"nota\": 6.0, \"defeito\": \"A meta de 200 estudos é ambiciosa e as cotas mínimas somam mais que o total disponível em qualidade; a estratégia de busca não detalha como garantir a recuperação de 'estudos de não crise' (casos de sucesso preventivo), que são escassos na literatura, tornando a meta de 10% de contraste potencialmente inatingível ou forçada com baixa qualidade.\"}, \"A10\": {\"nota\": 8.0, \"defeito\": \"A exigência de verificação de DOI e URL é rigorosa, mas a instrução de 'colar a lista no prompt' caso a ferramenta não guarde memória é operacionalmente frágil e não define um protocolo de erro para quando o DOI retornado não corresponder ao título, apenas dizer 'descarte', o que pode perder estudos valiosos com erros de digitação.\"}}\nPARA_10_FALTA | A9 | Especificar um protocolo de busca dedicada para 'casos de não crise' (estudos de sucesso preventivo ou falsos positivos) com fontes alternativas (relatórios de bancos centrais sobre períodos estáveis) para garantir a meta de contraste sem sacrificar a qualidade dos estudos de crise.",
+   "status": "recebida"
+  }
+ ],
+ "valido": true,
+ "concluido": true,
+ "notas": {
+  "A1": {
+   "nota": 9.5,
+   "defeito": "A definição de 'colapso' depende de um limiar de queda de PIB de 7-10% ou crise sistêmica, o que pode ser estrito demais para capturar recessões graves sem quebra bancária aguda; falta uma métrica quantitativa unificada para 'grande recessão' que não dependa exclusivamente da duração ou de múltiplos desvios-padrão."
+  },
+  "A2": {
+   "nota": 8.0,
+   "defeito": "A seção de integração de ciclos exige a quantificação do 'desacoplamento' ou sobreposição, mas não fornece exemplos de índices de sincronização específicos (ex: indicador de coincidência de Phillips ou defasagem ótima de correlação), deixando a implementação ambígua para a IA."
+  },
+  "A3": {
+   "nota": 7.5,
+   "defeito": "Não define explicitamente a métrica de 'juros nominais elevados' ou o limiar de estresse no mercado de capitais para emergentes, dependendo de variáveis genéricas como a inclinação da curva de juros sem um benchmark histórico claro para o Brasil ou comparáveis."
+  },
+  "A4": {
+   "nota": 8.5,
+   "defeito": "Falta a especificação de como tratar o 'rollover risk' quantitativamente, além do prêmio sobre títulos prefixados; não inclui a razão entre dívida de curto prazo e reservas nem o estoque de dívida no exterior como variáveis antecedentes obrigatórias no bloco fiscal."
+  },
+  "A5": {
+   "nota": 9.0,
+   "defeito": "Nenhuma falha relevante crítica; a cobertura de commodities e termos de troca é extensa, embora falhe em especificar o tratamento de choques de oferta vs demanda para preços de energia, limitando-se a 'choques de oferta e de demanda mundial' sem métrica operacional."
+  },
+  "A6": {
+   "nota": 7.0,
+   "defeito": "A seção de empresas zumbis define a operação estritamente, mas a exigência de fallbacks para dados de EBITDA pode levar a proxies ruins; falta a inclusão de variáveis de produtividade setorial ou defasagem específica entre balança microfinanceira e desemprego estrutural no horizonte 24-48m."
+  },
+  "A7": {
+   "nota": 9.0,
+   "defeito": "A operacionalização de política e instituições é forte, mas falta a exigência de dados de 'governance' que capturem a qualidade da burocracia no nível subnacional ou setorial, focando apenas em indicadores nacionais agregados como WGI e V-Dem."
+  },
+  "A8": {
+   "nota": 8.5,
+   "defeito": "Exige registro de métricas como AUROC e Brier Score, mas não especifica o tratamento de erros de múltiplas comparações ou a correção para viés de seleção de variáveis em amostras pequenas (small sample bias) de emergentes, apenas menciona Lasso/Elastic-Net genericamente."
+  },
+  "A9": {
+   "nota": 6.0,
+   "defeito": "A meta de 200 estudos é ambiciosa e as cotas mínimas somam mais que o total disponível em qualidade; a estratégia de busca não detalha como garantir a recuperação de 'estudos de não crise' (casos de sucesso preventivo), que são escassos na literatura, tornando a meta de 10% de contraste potencialmente inatingível ou forçada com baixa qualidade."
+  },
+  "A10": {
+   "nota": 8.0,
+   "defeito": "A exigência de verificação de DOI e URL é rigorosa, mas a instrução de 'colar a lista no prompt' caso a ferramenta não guarde memória é operacionalmente frágil e não define um protocolo de erro para quando o DOI retornado não corresponder ao título, apenas dizer 'descarte', o que pode perder estudos valiosos com erros de digitação."
+  }
+ }
+}

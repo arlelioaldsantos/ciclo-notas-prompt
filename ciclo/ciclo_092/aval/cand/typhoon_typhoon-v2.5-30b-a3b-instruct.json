@@ -1,0 +1,54 @@
+{
+ "label": "typhoon:typhoon-v2.5-30b-a3b-instruct",
+ "tentativas": [
+  {
+   "t": "28/12 10:38:45",
+   "texto": "{\"A1\": {\"nota\": 9.5, \"defeito\": \"A definição do evento é extremamente rigorosa, mas o uso de múltiplos limiares (3%, 4%, 5%) sem justificativa clara para a escolha do valor ótimo cria ambiguidade operacional; seria melhor apresentar uma análise de sensibilidade ou uma recomendação baseada em evidência empírica.\"}, \"A2\": {\"nota\": 9.0, \"defeito\": \"A integração de ciclos é bem estruturada, mas a exigência de \\\"quantificação da sobreposição\\\" via índices de sincronização ou defasagens específicas é excessivamente técnica e inviável para muitos estudos empíricos, o que pode gerar lacunas injustificadas na cobertura.\"}, \"A3\": {\"nota\": 9.3, \"defeito\": \"Os blocos B3 e B4 são detalhados, mas a distinção entre \\\"composição e indexação dos títulos sob custódia\\\" e \\\"rolagem da dívida\\\" carece de clareza metodológica sobre como esses indicadores são calculados em tempo real e como se relacionam com o horizonte de 24-48 meses.\"}, \"A4\": {\"nota\": 9.2, \"defeito\": \"O bloco B2 é abrangente, mas a inclusão de \\\"passivos contingentes\\\" e \\\"diferença entre r e g\\\" sem definição operacional clara de como medir \\\"r\\\" e \\\"g\\\" em tempo real pode levar a inconsistências na extração.\"}, \"A5\": {\"nota\": 9.1, \"defeito\": \"A cobertura de fluxos de capital e EMBI/CDS é robusta, mas a exigência de \\\"qualidade/liquidez das reservas internacionais\\\" carece de métrica operacional padronizada, tornando difícil a replicação.\"}, \"A6\": {\"nota\": 8.8, \"defeito\": \"Os fallbacks para dados micro são bem pensados, mas a definição de \\\"empresas zumbis\\\" como ICR < 1 por 3 anos consecutivos ignora a possibilidade de recuperação temporária e pode gerar falsos positivos em contextos de alta volatilidade.\"}, \"A7\": {\"nota\": 8.5, \"defeito\": \"A operacionalização de B10 é detalhada, mas a exigência de \\\"interação quantitativa\\\" entre variáveis políticas e macroeconômicas em todos os estudos é inviável, pois muitos trabalhos são descritivos ou exploratórios, não causais.\"}, \"A8\": {\"nota\": 9.4, \"defeito\": \"A cobertura de métodos e validação é excelente, mas a exigência de \\\"estabilidade cross-country e quebras estruturais\\\" sem fornecer um protocolo claro de como testar isso (ex: testes de Chow, breakpoints) pode levar a avaliações subjetivas.\"}, \"A9\": {\"nota\": 8.7, \"defeito\": \"A estratégia de busca é abrangente, mas a meta de 200 estudos únicos é ambiciosa demais para um horizonte tão específico (24-48 meses) e pode induzir à inclusão de estudos de baixa qualidade para atender a cotas.\"}, \"A10\": {\"nota\": 9.6, \"defeito\": \"As regras de integridade são rigorosas, mas a exigência de \\\"verificação bibliográfica\\\" por DOI/URL em todas as linhas é impraticável em larga escala, especialmente com documentos de trabalho e relatórios institucionais que não têm DOI fixo.\"}}\n\nPARA_10_FALTA | A7 | A exigência de interação quantitativa entre variáveis políticas e macroeconômicas em todos os estudos é inviável e desnecessária; basta que o estudo avalie a associação ou a influência política, mesmo de forma descritiva, desde que a lacuna seja registrada.",
+   "status": "recebida"
+  }
+ ],
+ "valido": true,
+ "concluido": true,
+ "notas": {
+  "A1": {
+   "nota": 9.5,
+   "defeito": "A definição do evento é extremamente rigorosa, mas o uso de múltiplos limiares (3%, 4%, 5%) sem justificativa clara para a escolha do valor ótimo cria ambiguidade operacional; seria melhor apresentar uma análise de sensibilidade ou uma recomendação baseada em evidência empírica."
+  },
+  "A2": {
+   "nota": 9.0,
+   "defeito": "A integração de ciclos é bem estruturada, mas a exigência de \"quantificação da sobreposição\" via índices de sincronização ou defasagens específicas é excessivamente técnica e inviável para muitos estudos empíricos, o que pode gerar lacunas injustificadas na cobertura."
+  },
+  "A3": {
+   "nota": 9.3,
+   "defeito": "Os blocos B3 e B4 são detalhados, mas a distinção entre \"composição e indexação dos títulos sob custódia\" e \"rolagem da dívida\" carece de clareza metodológica sobre como esses indicadores são calculados em tempo real e como se relacionam com o horizonte de 24-48 meses."
+  },
+  "A4": {
+   "nota": 9.2,
+   "defeito": "O bloco B2 é abrangente, mas a inclusão de \"passivos contingentes\" e \"diferença entre r e g\" sem definição operacional clara de como medir \"r\" e \"g\" em tempo real pode levar a inconsistências na extração."
+  },
+  "A5": {
+   "nota": 9.1,
+   "defeito": "A cobertura de fluxos de capital e EMBI/CDS é robusta, mas a exigência de \"qualidade/liquidez das reservas internacionais\" carece de métrica operacional padronizada, tornando difícil a replicação."
+  },
+  "A6": {
+   "nota": 8.8,
+   "defeito": "Os fallbacks para dados micro são bem pensados, mas a definição de \"empresas zumbis\" como ICR < 1 por 3 anos consecutivos ignora a possibilidade de recuperação temporária e pode gerar falsos positivos em contextos de alta volatilidade."
+  },
+  "A7": {
+   "nota": 8.5,
+   "defeito": "A operacionalização de B10 é detalhada, mas a exigência de \"interação quantitativa\" entre variáveis políticas e macroeconômicas em todos os estudos é inviável, pois muitos trabalhos são descritivos ou exploratórios, não causais."
+  },
+  "A8": {
+   "nota": 9.4,
+   "defeito": "A cobertura de métodos e validação é excelente, mas a exigência de \"estabilidade cross-country e quebras estruturais\" sem fornecer um protocolo claro de como testar isso (ex: testes de Chow, breakpoints) pode levar a avaliações subjetivas."
+  },
+  "A9": {
+   "nota": 8.7,
+   "defeito": "A estratégia de busca é abrangente, mas a meta de 200 estudos únicos é ambiciosa demais para um horizonte tão específico (24-48 meses) e pode induzir à inclusão de estudos de baixa qualidade para atender a cotas."
+  },
+  "A10": {
+   "nota": 9.6,
+   "defeito": "As regras de integridade são rigorosas, mas a exigência de \"verificação bibliográfica\" por DOI/URL em todas as linhas é impraticável em larga escala, especialmente com documentos de trabalho e relatórios institucionais que não têm DOI fixo."
+  }
+ }
+}

@@ -1,0 +1,54 @@
+{
+ "label": "kado:kado",
+ "tentativas": [
+  {
+   "t": "28/12 10:36:44",
+   "texto": "{\"A1\": {\"nota\": 8.5, \"defeito\": \"A hierarquia de eventos sobrepostos e os limiares são bem definidos, mas a regra de datação do 'início' do evento não fixa se é o pico, o primeiro trimestre de queda ou a data de reconhecimento, o que afeta o cálculo do horizonte.\"}, \"A2\": {\"nota\": 8.0, \"defeito\": \"A integração de ciclos é exigida, mas não há instrução para registrar a fase do ciclo de negócios no momento da emissão do sinal (pico, expansão, vale), o que é essencial para separar indicador antecedente de coincidente.\"}, \"A3\": {\"nota\": 8.5, \"defeito\": \"B3 e B4 são detalhados, mas falta exigir a distinção entre expansão de crédito em moeda local versus externa e a mensuração do hiato de crédito com filtro unilateral em tempo real.\"}, \"A4\": {\"nota\": 9.0, \"defeito\": \"Cobre composição por indexador, prazo médio e estresse doméstico, mas não exige registrar a distinção entre dívida bruta e líquida e o tratamento de passivos contingentes e créditos com o BC.\"}, \"A5\": {\"nota\": 8.5, \"defeito\": \"B1 e B8 são abrangentes, mas falta exigir a decomposição da conta corrente entre renda primária e secundária e a mensuração do desalinhamento cambial com metodologias alternativas (FEER, BEER).\"}, \"A6\": {\"nota\": 9.0, \"defeito\": \"Detalhamento de zumbis, ICR, DSR e informalidade é forte, mas a definição de zumbi (ICR<1 por 3 anos e idade>10) é uma escolha canônica que deveria ser explicitamente marcada como testável, não fixa.\"}, \"A7\": {\"nota\": 9.0, \"defeito\": \"B10 é o bloco mais bem operacionalizado, mas falta exigir o registro da defasagem de publicação dos índices (V-Dem, WGI, ICRG) e o tratamento de revisões retroativas que afetam a data de disponibilidade do sinal.\"}, \"A8\": {\"nota\": 9.0, \"defeito\": \"Cobre OOS, vintages, overfitting e métricas, mas não exige o registro do esquema de validação temporal exato (expansiva vs. rolante) nem a comparação com benchmarks ingênuos (random walk, probit simples).\"}, \"A9\": {\"nota\": 8.5, \"defeito\": \"Strings, bases e cotas são detalhadas, mas a meta de 'até 200' com cotas mínimas somando mais de 200 cria inconsistência interna e não há regra para priorizar quando a soma das cotas excede a meta.\"}, \"A10\": {\"nota\": 9.0, \"defeito\": \"Regras de integridade e execução em lotes são sólidas, mas falta exigir o registro do número de hits e da data de busca por string em cada lote, não apenas na coluna de observações.\"}}}\nPARA_10_FALTA | A2 | Exigir o registro explícito da fase do ciclo de negócios (pico, expansão, vale) no momento da emissão do sinal, com métrica operacional de datação em tempo real, para separar indicador antecedente de coincidente.",
+   "status": "recebida"
+  }
+ ],
+ "valido": true,
+ "concluido": true,
+ "notas": {
+  "A1": {
+   "nota": 8.5,
+   "defeito": "A hierarquia de eventos sobrepostos e os limiares são bem definidos, mas a regra de datação do 'início' do evento não fixa se é o pico, o primeiro trimestre de queda ou a data de reconhecimento, o que afeta o cálculo do horizonte."
+  },
+  "A2": {
+   "nota": 8.0,
+   "defeito": "A integração de ciclos é exigida, mas não há instrução para registrar a fase do ciclo de negócios no momento da emissão do sinal (pico, expansão, vale), o que é essencial para separar indicador antecedente de coincidente."
+  },
+  "A3": {
+   "nota": 8.5,
+   "defeito": "B3 e B4 são detalhados, mas falta exigir a distinção entre expansão de crédito em moeda local versus externa e a mensuração do hiato de crédito com filtro unilateral em tempo real."
+  },
+  "A4": {
+   "nota": 9.0,
+   "defeito": "Cobre composição por indexador, prazo médio e estresse doméstico, mas não exige registrar a distinção entre dívida bruta e líquida e o tratamento de passivos contingentes e créditos com o BC."
+  },
+  "A5": {
+   "nota": 8.5,
+   "defeito": "B1 e B8 são abrangentes, mas falta exigir a decomposição da conta corrente entre renda primária e secundária e a mensuração do desalinhamento cambial com metodologias alternativas (FEER, BEER)."
+  },
+  "A6": {
+   "nota": 9.0,
+   "defeito": "Detalhamento de zumbis, ICR, DSR e informalidade é forte, mas a definição de zumbi (ICR<1 por 3 anos e idade>10) é uma escolha canônica que deveria ser explicitamente marcada como testável, não fixa."
+  },
+  "A7": {
+   "nota": 9.0,
+   "defeito": "B10 é o bloco mais bem operacionalizado, mas falta exigir o registro da defasagem de publicação dos índices (V-Dem, WGI, ICRG) e o tratamento de revisões retroativas que afetam a data de disponibilidade do sinal."
+  },
+  "A8": {
+   "nota": 9.0,
+   "defeito": "Cobre OOS, vintages, overfitting e métricas, mas não exige o registro do esquema de validação temporal exato (expansiva vs. rolante) nem a comparação com benchmarks ingênuos (random walk, probit simples)."
+  },
+  "A9": {
+   "nota": 8.5,
+   "defeito": "Strings, bases e cotas são detalhadas, mas a meta de 'até 200' com cotas mínimas somando mais de 200 cria inconsistência interna e não há regra para priorizar quando a soma das cotas excede a meta."
+  },
+  "A10": {
+   "nota": 9.0,
+   "defeito": "Regras de integridade e execução em lotes são sólidas, mas falta exigir o registro do número de hits e da data de busca por string em cada lote, não apenas na coluna de observações."
+  }
+ }
+}
