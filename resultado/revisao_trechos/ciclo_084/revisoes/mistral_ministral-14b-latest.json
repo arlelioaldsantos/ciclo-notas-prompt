@@ -1,0 +1,37 @@
+{
+ "label": "mistral:ministral-14b-latest",
+ "tipo": "longo",
+ "trecho": 2,
+ "n_trechos": 5,
+ "ok": true,
+ "defeitos": [
+  {
+   "area": "A1",
+   "problema": "Falta **definição explícita do evento-alvo** (ex.: recessão ≥X% de queda no PIB por Y trimestres consecutivos, ou colapso financeiro com default soberano ou crise de balanço de pagamentos) e **critério de severidade** para diferenciar crises leves de grandes recessões, o que prejudica a comparabilidade entre estudos e a validação dos indicadores.",
+   "falta": ""
+  },
+  {
+   "area": "A9",
+   "problema": "**Ausência de critérios para seleção de estudos** (ex.: priorizar papers com amostra mínima de 3 crises, metodologia robusta como *horse race* entre indicadores, ou validação *out-of-sample*). Sem isso, a coleta pode incluir trabalhos com **amostras enviesadas** (ex.: só crises dos anos 2000) ou metodologias frágeis (ex.: regressões *ad hoc* sem testes de estabilidade).",
+   "falta": ""
+  },
+  {
+   "area": "A8",
+   "problema": "**Falta de padronização para avaliar a robustez econométrica** dos indicadores. Não há orientação sobre:",
+   "falta": ""
+  },
+  {
+   "area": "A10",
+   "problema": "**Risco de duplicação ou omissão de fontes** por falta de **protocolo claro para integridade dos dados**:",
+   "falta": ""
+  },
+  {
+   "area": "A3",
+   "problema": "**Desbalanceamento entre blocos monetário/creditício e fiscal**:",
+   "falta": ""
+  }
+ ],
+ "erro": null,
+ "resposta": "DEFEITO | **A1** | Falta **definição explícita do evento-alvo** (ex.: recessão ≥X% de queda no PIB por Y trimestres consecutivos, ou colapso financeiro com default soberano ou crise de balanço de pagamentos) e **critério de severidade** para diferenciar crises leves de grandes recessões, o que prejudica a comparabilidade entre estudos e a validação dos indicadores.\n\n---\nDEFEITO | **A9** | **Ausência de critérios para seleção de estudos** (ex.: priorizar papers com amostra mínima de 3 crises, metodologia robusta como *horse race* entre indicadores, ou validação *out-of-sample*). Sem isso, a coleta pode incluir trabalhos com **amostras enviesadas** (ex.: só crises dos anos 2000) ou metodologias frágeis (ex.: regressões *ad hoc* sem testes de estabilidade).\n\n---\nDEFEITO | **A8** | **Falta de padronização para avaliar a robustez econométrica** dos indicadores. Não há orientação sobre:\n- **Testes de estabilidade** (ex.: *recursive/rolling windows*, *placebo tests* para falsos positivos);\n- **Métricas de desempenho** (ex.: *hit rate*, *false alarm rate*, *lead time* médio);\n- **Tratamento de endogeneidade** (ex.: IVs, *threshold models*, ou controle por choques exógenos).\n\n---\nDEFEITO | **A10** | **Risco de duplicação ou omissão de fontes** por falta de **protocolo claro para integridade dos dados**:\n- Não especifica como lidar com **revisões de séries históricas** (ex.: PIB revisado pelo IBGE vs. dados iniciais usados no estudo);\n- Não define **priorização entre fontes primárias (BCB, IBGE) vs. secundárias (FMI, Banco Mundial)** em casos de discrepância;\n- **Falta de checklist** para verificar se o estudo usa dados **desagregados** (ex.: crédito por setor) ou **agregados** (que podem mascarar sinais).\n\n---\nDEFEITO | **A3/A4** | **Desbalanceamento entre blocos monetário/creditício e fiscal**:\n- **B3 (Monetário)** é superficial: não inclui **indicadores de liquidez bancária sistêmica** (ex.: *LCR*, *NSFR*) ou **medidas de estresse no mercado interbancário** (ex.: *EONIA* vs. *Selic* em crises passadas);\n- **B2 (Fiscal)** ignora **indicadores de solvência intertemporal** (ex.: *debt-to-GDP* com projeções de crescimento potencial) e **risco de *debt overhang*** (ex.: relação dívida/PIB *neto de ativos públicos*).\n\n---\n*(Nota: Os outros blocos como B5, B8, B9 estão bem detalhados, mas o foco aqui foi nos 5 defeitos críticos que comprometem a **replicabilidade**, **cobertura** e **rigor metodológico** da coleta.)*",
+ "quando": "28/12 01:36"
+}

@@ -1,0 +1,37 @@
+{
+ "label": "blockrun:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning",
+ "tipo": "longo",
+ "trecho": 3,
+ "n_trechos": 5,
+ "ok": true,
+ "defeitos": [
+  {
+   "area": "A9",
+   "problema": "A estratégia de busca e cobertura não especifica como a IA deve filtrar estudos por horizonte 24-48 meses em bases de dados de economia emergente, nem define palavras-chave, filtros de tempo real ou critérios de inclusão para garantir cobertura de 200+ estudos relevantes para a economia brasileira.",
+   "falta": "Deveria acrescentar: lista de bases e palavras-chave específicas para Brasil/LatAm (ex.: BNDES, IPEA, FMI, BIS, CEMLA, OECD Stats, dados de tempo real do BCB), operadores de busca para \"leading indicators\", \"pre-recession\", \"24 months horizon\", \"recession predictors\" com filtro de horizonte, e protocolo de verificação de publicação oficial vs. dados revisados."
+  },
+  {
+   "area": "A1",
+   "problema": "A classificação de horizontes (H0 a HX) é teórica, mas não traz exemplos concretos ou regras de mapeamento para o horizonte alvo 24-48 meses em estudos de economia brasileira, dificultando a verificação automática se um estudo cumpre o requisito de lead time.",
+   "falta": "Deveria acrescentar: tabela de mapeamento direto entre tipos de resultado (ex.: \"probabilidade de crise em 24-36 meses\", \"forecast horizon 4 trimestres\", \"lead time 2-4 anos\") e a classe H1/H2/H3, com exemplos de como converter janelas acumuladas ou forecast horizons emhorizonte pontual para o critério serve_24_48m."
+  },
+  {
+   "area": "A3",
+   "problema": "A seção de fallbacks para variáveis de balanço corporativo (EBITDA, ICR, dívida/PIB) lista alternativas genéricas (BIS, OCDE, BC central) mas não prioriza fontes de tempo real ou de acesso aberto disponíveis imediatamente para a economia brasileira, limitando a aplicabilidade prática da IA.",
+   "falta": "Deveria acrescentar: fontes específicas e de acesso público para Brasil (ex.: SCR do Banco Central do Brasil, Sistema de Informações de Crédito, dados de demonstrações financeiras da CVM, Pesquisa de Endividamento das Famílias IBGE/FGV), com instruções de como extrair séries históricas ou vintages disponíveis em tempo real."
+  },
+  {
+   "area": "A8",
+   "problema": "Os critérios de validação econométrica (OOS, dados de tempo real, overfitting, métricas) são listados genericamente sem pesos ou pontuação mínima exigida para o horizonte 24-48 meses, o que permite que estudos com validação apenas in-sample ou com amostra muito pequena sejam aceitos indevidamente.",
+   "falta": "Deveria acrescentar: requisito mínimo de validação fora da amostra (OOS) com janela expansiva ou rolante cobrindo pelo menos 2 ciclos completos, e pontuação de evidência: estudos sem validação OOS ou com < 10 eventos positivos recebem evidência máxima B, não A, independentemente do método usado."
+  },
+  {
+   "area": "A6",
+   "problema": "A definição de indicadores de empresas, famílias e emprego foca em variáveis padrão mas não estabelece como a IA deve lidar com a informalidade extrema e a estrutura de setores típicos da economia brasileira, nem especifica quais proxies são aceitáveis para dados de \"tempo real\" em",
+   "falta": ""
+  }
+ ],
+ "erro": null,
+ "resposta": "DEFEITO | A9 | A estratégia de busca e cobertura não especifica como a IA deve filtrar estudos por horizonte 24-48 meses em bases de dados de economia emergente, nem define palavras-chave, filtros de tempo real ou critérios de inclusão para garantir cobertura de 200+ estudos relevantes para a economia brasileira. | Deveria acrescentar: lista de bases e palavras-chave específicas para Brasil/LatAm (ex.: BNDES, IPEA, FMI, BIS, CEMLA, OECD Stats, dados de tempo real do BCB), operadores de busca para \"leading indicators\", \"pre-recession\", \"24 months horizon\", \"recession predictors\" com filtro de horizonte, e protocolo de verificação de publicação oficial vs. dados revisados.\n\nDEFEITO | A1 | A classificação de horizontes (H0 a HX) é teórica, mas não traz exemplos concretos ou regras de mapeamento para o horizonte alvo 24-48 meses em estudos de economia brasileira, dificultando a verificação automática se um estudo cumpre o requisito de lead time. | Deveria acrescentar: tabela de mapeamento direto entre tipos de resultado (ex.: \"probabilidade de crise em 24-36 meses\", \"forecast horizon 4 trimestres\", \"lead time 2-4 anos\") e a classe H1/H2/H3, com exemplos de como converter janelas acumuladas ou forecast horizons emhorizonte pontual para o critério serve_24_48m.\n\nDEFEITO | A3 | A seção de fallbacks para variáveis de balanço corporativo (EBITDA, ICR, dívida/PIB) lista alternativas genéricas (BIS, OCDE, BC central) mas não prioriza fontes de tempo real ou de acesso aberto disponíveis imediatamente para a economia brasileira, limitando a aplicabilidade prática da IA. | Deveria acrescentar: fontes específicas e de acesso público para Brasil (ex.: SCR do Banco Central do Brasil, Sistema de Informações de Crédito, dados de demonstrações financeiras da CVM, Pesquisa de Endividamento das Famílias IBGE/FGV), com instruções de como extrair séries históricas ou vintages disponíveis em tempo real.\n\nDEFEITO | A8 | Os critérios de validação econométrica (OOS, dados de tempo real, overfitting, métricas) são listados genericamente sem pesos ou pontuação mínima exigida para o horizonte 24-48 meses, o que permite que estudos com validação apenas in-sample ou com amostra muito pequena sejam aceitos indevidamente. | Deveria acrescentar: requisito mínimo de validação fora da amostra (OOS) com janela expansiva ou rolante cobrindo pelo menos 2 ciclos completos, e pontuação de evidência: estudos sem validação OOS ou com < 10 eventos positivos recebem evidência máxima B, não A, independentemente do método usado.\n\nDEFEITO | A6 | A definição de indicadores de empresas, famílias e emprego foca em variáveis padrão mas não estabelece como a IA deve lidar com a informalidade extrema e a estrutura de setores típicos da economia brasileira, nem especifica quais proxies são aceitáveis para dados de \"tempo real\" em",
+ "quando": "28/12 01:37"
+}

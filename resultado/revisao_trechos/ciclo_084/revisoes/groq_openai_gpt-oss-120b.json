@@ -1,0 +1,37 @@
+{
+ "label": "groq:openai/gpt-oss-120b",
+ "tipo": "longo",
+ "trecho": 4,
+ "n_trechos": 5,
+ "ok": true,
+ "defeitos": [
+  {
+   "area": "A1",
+   "problema": "O trecho não fornece definição operacional clara do “evento” (recessão ou crise) nem especifica explicitamente os horizontes de 24‑48 meses a serem testados",
+   "falta": "Incluir definição precisa do evento (ex.: queda do PIB ≥ 2 % em dois trimestres consecutivos) e exemplos de como codificar o horizonte (ex.: “24 months”, “48 months”, “2‑year ahead”)"
+  },
+  {
+   "area": "A9",
+   "problema": "As strings de busca apresentam o placeholder genérico “horizon” sem listar variações numéricas ou sinônimos em cada idioma, o que pode gerar buscas incompletas ou inconsistentes",
+   "falta": "Detalhar todas as expressões a serem usadas (ex.: “24 months”, “24‑month ahead”, “two‑year horizon”, “24 meses”, “48 meses”) e garantir que estejam incluídas nas combinações booleanas"
+  },
+  {
+   "area": "A8",
+   "problema": "Não há critérios nem métricas específicas para a validação econométrica (ex.: out‑of‑sample, cross‑validation) que sustentem a classificação do grau de evidência",
+   "falta": "Definir procedimentos de validação (ex.: split‑sample, rolling‑window, métricas de erro) e como eles influenciam o “grau_evidencia” na tabela de extração"
+  },
+  {
+   "area": "A9",
+   "problema": "As cotas mínimas por bloco são apresentadas sem justificativa metodológica nem indicação de como assegurar cobertura equilibrada das áreas macroeconômicas",
+   "falta": "Incluir racional para cada cota (ex.: base em literatura, distribuição setorial) e mecanismo de monitoramento para garantir que nenhuma área fique sub‑representada"
+  },
+  {
+   "area": "A10",
+   "problema": "O protocolo de deduplicação considera apenas DOI ou título normalizado, ignorando preprints, versões em repositórios diferentes ou identificadores alternativos, o que pode levar a duplicidades ocultas",
+   "falta": "Expandir a regra de deduplicação para incluir arXiv IDs, SSRN numbers, e comparar metadados (autores, ano, título) mesmo sem DOI, registrando a versão mantida e a descartada."
+  }
+ ],
+ "erro": null,
+ "resposta": "DEFEITO | A1 | O trecho não fornece definição operacional clara do “evento” (recessão ou crise) nem especifica explicitamente os horizontes de 24‑48 meses a serem testados | Incluir definição precisa do evento (ex.: queda do PIB ≥ 2 % em dois trimestres consecutivos) e exemplos de como codificar o horizonte (ex.: “24 months”, “48 months”, “2‑year ahead”)  \n\nDEFEITO | A9 | As strings de busca apresentam o placeholder genérico “horizon” sem listar variações numéricas ou sinônimos em cada idioma, o que pode gerar buscas incompletas ou inconsistentes | Detalhar todas as expressões a serem usadas (ex.: “24 months”, “24‑month ahead”, “two‑year horizon”, “24 meses”, “48 meses”) e garantir que estejam incluídas nas combinações booleanas  \n\nDEFEITO | A8 | Não há critérios nem métricas específicas para a validação econométrica (ex.: out‑of‑sample, cross‑validation) que sustentem a classificação do grau de evidência | Definir procedimentos de validação (ex.: split‑sample, rolling‑window, métricas de erro) e como eles influenciam o “grau_evidencia” na tabela de extração  \n\nDEFEITO | A9 | As cotas mínimas por bloco são apresentadas sem justificativa metodológica nem indicação de como assegurar cobertura equilibrada das áreas macroeconômicas | Incluir racional para cada cota (ex.: base em literatura, distribuição setorial) e mecanismo de monitoramento para garantir que nenhuma área fique sub‑representada  \n\nDEFEITO | A10 | O protocolo de deduplicação considera apenas DOI ou título normalizado, ignorando preprints, versões em repositórios diferentes ou identificadores alternativos, o que pode levar a duplicidades ocultas | Expandir a regra de deduplicação para incluir arXiv IDs, SSRN numbers, e comparar metadados (autores, ano, título) mesmo sem DOI, registrando a versão mantida e a descartada.",
+ "quando": "28/12 01:36"
+}

@@ -1,8 +1,8 @@
 {
  "regra": "Exclui do painel avaliadores que nao sao de fronteira e deram 0 ou nota <= 5 em qualquer area da versao vigente. Avaliadores de fronteira nunca sao excluidos. Decisao do usuario em 27/12/2026.",
  "versao_referencia": "v082_MATRIZ",
- "atualizado": "28/12 00:38",
- "total_excluidos": 2,
+ "atualizado": "28/12 01:36",
+ "total_excluidos": 3,
  "excluidos": {
   "cohere:command-r7b-12-2024": {
    "areas_ate_5": {
@@ -19,6 +19,13 @@
    },
    "menor_nota": 0.0,
    "media": 0.0
+  },
+  "openrouter:liquid/lfm-3-1.7b:free": {
+   "areas_ate_5": {
+    "A9": 4.5
+   },
+   "menor_nota": 4.5,
+   "media": 7.4
   },
   "vlmrun:qwen/qwen3.5-0.8b": {
    "areas_ate_5": {

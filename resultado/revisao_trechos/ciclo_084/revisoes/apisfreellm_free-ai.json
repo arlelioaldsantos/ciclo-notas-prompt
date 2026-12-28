@@ -1,0 +1,37 @@
+{
+ "label": "apisfreellm:free-ai",
+ "tipo": "longo",
+ "trecho": 4,
+ "n_trechos": 5,
+ "ok": true,
+ "defeitos": [
+  {
+   "area": "A9",
+   "problema": "A estratégia de busca não especifica os operadores booleanos exatos ou a lógica de combinação entre os blocos (ex: AND/OR entre blocos), apenas menciona \"combinação\" sem detalhar a estrutura lógica da query para garantir reprodutibilidade.",
+   "falta": "Definir a lógica exata de combinação entre blocos (ex: interseção ou união) e os operadores booleanos específicos para cada string de busca."
+  },
+  {
+   "area": "A10",
+   "problema": "O protocolo de busca não define critérios claros para a exclusão de estudos que não reportam dados de tempo real ou dados vintage, essenciais para a validação de indicadores antecedentes.",
+   "falta": "Especificar filtros explícitos para dados de tempo real e vintage data nos critérios de inclusão/exclusão."
+  },
+  {
+   "area": "A1",
+   "problema": "A definição de \"horizonte 24-48 meses\" não é operacionalizada nas strings de busca, podendo resultar na inclusão de estudos com horizontes diferentes.",
+   "falta": "Adicionar termos específicos de horizonte temporal (ex: \"24 months\", \"48 months\") às strings de busca em todas as línguas."
+  },
+  {
+   "area": "A9",
+   "problema": "A estratégia de busca não menciona a utilização de filtros de data ou período de publicação, o que pode levar à inclusão de estudos irrelevantes temporalmente.",
+   "falta": "Definir filtros de período de publicação nas strings de busca e no protocolo de execução."
+  },
+  {
+   "area": "A10",
+   "problema": "O protocolo não especifica como lidar com a duplicação de estudos entre bases de dados (ex: NBER e SSRN), além da deduplicação por DOI.",
+   "falta": "Definir um método de deduplicação cruzada entre bases de dados para evitar duplicação de registros."
+  }
+ ],
+ "erro": null,
+ "resposta": "DEFEITO | A9 | A estratégia de busca não especifica os operadores booleanos exatos ou a lógica de combinação entre os blocos (ex: AND/OR entre blocos), apenas menciona \"combinação\" sem detalhar a estrutura lógica da query para garantir reprodutibilidade. | Definir a lógica exata de combinação entre blocos (ex: interseção ou união) e os operadores booleanos específicos para cada string de busca.\nDEFEITO | A10 | O protocolo de busca não define critérios claros para a exclusão de estudos que não reportam dados de tempo real ou dados vintage, essenciais para a validação de indicadores antecedentes. | Especificar filtros explícitos para dados de tempo real e vintage data nos critérios de inclusão/exclusão.\nDEFEITO | A1 | A definição de \"horizonte 24-48 meses\" não é operacionalizada nas strings de busca, podendo resultar na inclusão de estudos com horizontes diferentes. | Adicionar termos específicos de horizonte temporal (ex: \"24 months\", \"48 months\") às strings de busca em todas as línguas.\nDEFEITO | A9 | A estratégia de busca não menciona a utilização de filtros de data ou período de publicação, o que pode levar à inclusão de estudos irrelevantes temporalmente. | Definir filtros de período de publicação nas strings de busca e no protocolo de execução.\nDEFEITO | A10 | O protocolo não especifica como lidar com a duplicação de estudos entre bases de dados (ex: NBER e SSRN), além da deduplicação por DOI. | Definir um método de deduplicação cruzada entre bases de dados para evitar duplicação de registros.",
+ "quando": "28/12 01:36"
+}

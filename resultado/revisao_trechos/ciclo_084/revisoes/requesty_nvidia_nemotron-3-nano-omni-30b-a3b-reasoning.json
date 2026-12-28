@@ -1,0 +1,37 @@
+{
+ "label": "requesty:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning",
+ "tipo": "longo",
+ "trecho": 1,
+ "n_trechos": 5,
+ "ok": true,
+ "defeitos": [
+  {
+   "area": "A1",
+   "problema": "Limiares de recessão, grande recessão e colapso são descritos de forma genérica sem valores numéricos ou regras claras de volatilidade (ex.: múltiplos de desvio‑padrão)",
+   "falta": "Definir explicitamente os limiares (ex.: % de queda do PIB, número de desvios‑padrão) e o procedimento de cálculo da volatilidade para garantir operacionalidade e verificabilidade."
+  },
+  {
+   "area": "A9",
+   "problema": "Ausência de estratégia de busca real (bases de dados, períodos, idiomas, critérios de inclusão) e de garantia de coleta de pelo menos 200 estudos",
+   "falta": "Especificar bases de dados (Scopus, Web of Science, RePEc), período de publicação, filtros de idioma e critérios de seleção, além de definir como garantir a cobertura de 200+ estudos."
+  },
+  {
+   "area": "A2",
+   "problema": "Não há orientação sobre como identificar e registrar períodos “sem crise” para contraste, nem campos no formato de extração para indicar “caso_sem_crise”",
+   "falta": "Incluir no protocolo de extração um critério claro para selecionar períodos de comparabilidade (ex.: mesma faixa de vulnerabilidade sem crise) e campos específicos para marcar “caso_sem_crise”, “falsos_alarmes” e “principais_achados”."
+  },
+  {
+   "area": "A8",
+   "problema": "A hierarquia de eventos e a necessidade de registrar múltiplos eventos sobrepostos não são refletidas nos campos de extração, gerando ambiguidade",
+   "falta": "Criar campos estruturados para “evento_previsto” e “evento_principal” conforme a hierarquia, com instruções claras sobre como registrar eventos sobrepostos e evitar dupla contagem."
+  },
+  {
+   "area": "A1",
+   "problema": "Falta definição de métricas operacionais para datação de ciclos (crédito, negócios, commodities, político‑orçamentário) e de como integrar essas informações nos estudos",
+   "falta": "Exigir que cada estudo forneça, no mínimo, uma métrica de datação para cada ciclo relevante (ex.: hiato crédito/PIB, pico‑vale do ciclo de negócios) e especificar como registrar essas métricas na base de dados."
+  }
+ ],
+ "erro": null,
+ "resposta": "We need to output lines in format:\n\nDEFEITO | area | problema concreto | o que falta ou deveria ser acrescentado\n\nWe must identify up to 5 defects, each on its own line, exactly in that format. Areas are given: A1 to A10. We need to map each defect to an area.\n\nWe need to examine the provided prompt excerpt and find concrete defects: clarity, verifiability, coverage, coherence with objective.\n\nPotential defects:\n\n1. Definição de eventos e horizontes (A1) – the criteria for recession, great recession, collapse are vague, thresholds not specified, need explicit numeric thresholds and operationalization. Also need to define month/quarter start, and incorporate volatility multiples. The prompt says \"todos os limiares são ESCOLHAS A TESTAR\" but doesn't specify how to choose them, nor how to test. So defect: lack of clear operational definitions and thresholds, making verification impossible.\n\n2. Cobertura de países e episódios (A9) – the list of candidate episodes is extensive but not systematic; also no criteria for selecting which episodes to include, no mention of search strategy, databases, time window, language, etc. So defect: insufficient search strategy and coverage, no clear criteria for inclusion, no mention of 200+ studies requirement.\n\n3. Contraste entre crise e não crise (A2, A6, A7) – the prompt demands that at least 10% of studies treat false alarms, but the current structure does not specify how to identify \"não crise\" periods, nor how to ensure contrast. Also no guidance on how to ensure that variables are not just correlated with crisis but also with non-crisis periods. So defect: lack of explicit method for selecting non-crisis comparative periods, making the contrast unverifiable.\n\n4. Hierarquia de eventos e classificação (A8) – the hierarchy is defined but not integrated into data extraction fields; also not clear how to handle overlapping events, how to record \"evento_previsto\" vs \"evento_principal\". The prompt says \"registre TODOS os eventos preenchidos no campo 'evento_previsto', mas atribua o evento principal segundo essa hierarquia.\" But there is no specification of fields in the extraction template, making it ambiguous. So defect: ambiguous data collection fields for overlapping events, reducing verifiability.\n\n5. Integração de ciclos (A1) – the requirement to specify how different cycles overlap and provide operational metrics for each cycle is not clearly operationalized; the prompt says \"exija, quando o estudo permitir, métricas operacionais de datação de cada ciclo\". But there is no guidance on how to extract or verify these metrics, nor how to handle studies that do not provide them. So defect: lack of clear criteria for measuring and recording cycle overlap, making the integration unverifiable.\n\nWe need up to 5 defects, each line with area, concrete problem, and what should be added.\n\nLet's assign areas:\n\n- Defect 1: A1 (definição do evento e horizontes) – unclear operational thresholds, need explicit numeric criteria and volatility multiples.\n\n- Defect 2: A9 (estratégia de busca e cobertura) – no clear search methodology, databases, time frame, language, inclusion criteria, no guarantee of 200+ studies.\n\n- Defect 3: A2 (países comparáveis, ciclos) – insufficient guidance on selecting non-crisis comparative periods, no definition of \"caso_sem_crise\" fields, making contrast unverifiable.\n\n- Defect 4: A8 (econometria e validação) – ambiguous handling of overlapping events and hierarchy, no clear fields for recording multiple events and main event, hindering verification.\n\n- Defect 5: A1 (integração de ciclos) – lack of operational metrics for cycle overlap (credit cycle, business cycle, etc.) and how to record them, making integration unverifiable.\n\nWe need exactly 5 lines, each with format: DEFEITO | area | problema concreto | o que falta ou deveria ser acrescentado\n\nMake sure each line is one line, no extra spaces? Probably okay.\n\nLet's craft each line concisely.\n\nLine 1:\n\nDEFEITO | A1 | Limiares de",
+ "quando": "28/12 01:37"
+}

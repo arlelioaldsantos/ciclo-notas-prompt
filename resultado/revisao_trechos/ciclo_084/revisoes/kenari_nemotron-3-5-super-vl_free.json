@@ -1,0 +1,32 @@
+{
+ "label": "kenari:nemotron-3-5-super-vl:free",
+ "tipo": "longo",
+ "trecho": 3,
+ "n_trechos": 5,
+ "ok": true,
+ "defeitos": [
+  {
+   "area": "A6",
+   "problema": "Exige métricas de balanço micro (EBITDA, ICR, empresas zumbis) para todos os estudos, mas depois permite não excluir estudos macro que usam apenas agregados de crédito e desemprego, sem dizer como preencher os campos obrigatórios nesses casos.",
+   "falta": "Definir campos alternativos ou \"não aplicável\" para estudos macro e especificar quais micro métricas são obrigatórias versus opcionais quando não há dados de empresa."
+  },
+  {
+   "area": "A1",
+   "problema": "A classificação de horizonte trata apenas exemplos de janelas de 24 e 36 meses, mas não orienta janelas que se sobrepõem parcialmente ao alvo (ex.: 18–30, 24–60 ou 12–48 meses).",
+   "falta": "Acrescentar regras para janelas que cruzam H2/H3, definindo quando serve_24_48m é \"sim\", \"parcial\" ou \"não\" com base na sobreposição com 24–48 meses."
+  },
+  {
+   "area": "A10",
+   "problema": "Menciona dados em tempo real versus revisados, mas não indica repositórios de vintages, calendários oficiais de divulgação nem procedimento para verificar a defasagem de publicação por país.",
+   "falta": "Listar fontes de séries em tempo real/vintages (ex.: arquivos de bancos centrais, IMF, OECD) e passo a passo para confirmar a data de disponibilidade real do indicador."
+  },
+  {
+   "area": "A8",
+   "problema": "Lista métricas econométricas a registrar, mas não estabelece critério mínimo de desempenho predit",
+   "falta": ""
+  }
+ ],
+ "erro": null,
+ "resposta": "The user wants me to review a specific excerpt (TRECHO 3 of 5) of a research prompt for AIs with real search capabilities. The goal is to collect studies on leading indicators of great recession or collapse with 24-48 months advance in an economy similar to Brazil's.\n\nI need to point out concrete defects (up to 5), one line per defect, exactly in this format:\nDEFEITO | area | problema concreto | o que falta ou deveria ser acrescentado\n\nAreas: A1 to A10 as listed.\n\nConstraints:\n- No notes\n- Do not invent studies, authors, DOIs, or numbers\n- Respond only with the lines in the format\n- Up to 5 defects\n- One line per defect\n- Exactly the format: DEFEITO | area | problema concreto | o que falta ou deveria ser acrescentado\n\nLet me analyze the excerpt carefully.\n\nThe excerpt covers:\n- B6/B7: Companies, families, employment (detail mandatory on fragility, informality, fallbacks)\n- Mechanism of transmission 24-48m\n- Indicators for corporate financial fragility (leverage, interest coverage, zombie firms, liquidity/FX, demography/capacity)\n- Fallbacks for emerging markets when EBITDA data missing\n- Family vulnerability (debt, DSR, default/savings, confidence/consumption)\n- Employment, wages, informality\n- Informality and transmission channel\n- Flexible exclusion rule\n- 4. Separation by horizon (H0 to H3, HX)\n- 5. Methods, robust validation, econometric traps\n\nNow, what are concrete defects relative to the objective (collecting studies on leading indicators 24-48 months ahead in Brazil-like economy)?\n\nDefect 1: The excerpt mixes company-level microdata (EBITDA, ICR, zombie firms) with macro studies but doesn't clarify how to handle studies that use only aggregate macro proxies vs. firm-level data. The \"flexible exclusion rule\" says don't exclude if macro-focused, but then demands micro metrics. This creates incoherence. Area: A3 (monetary, credit, financial) or A6 (companies, families, employment) or A8 (econometrics/validation). Let's think. The problem is that the prompt asks for \"métrica operacional, transformação, sinal esperado e horizonte\" for each indicator, but then says if study is macro-focused, don't exclude. This is contradictory: if the study doesn't have firm-level EBITDA, how to register the required fields? Area A3 or A6. Let's pick A6 (empresas, famílias e emprego) because it's about the micro indicators. Or A8? The defect is lack of clarity on how to extract/register micro metrics from macro-only studies. Area A6 seems right.\n\nDefect 2: The horizon separation section (H0-H3) defines H2 as 24-36 and H3 as 36-48, but the objective is 24-48 months. The rule \"classify by upper limit only as partial\" and \"next 24 months does not prove 24-48\" is okay, but there's a concrete defect: it doesn't specify how to handle studies that test horizons like 18-30 months or 24-60 months that straddle the target window. It only mentions \"next 24 months\" and \"next 36 months\". It lacks guidance on overlapping or partially covering windows. Area A1 (definição do evento e horizontes 24-48 meses). Problem: não trata janelas que se sobrepõem parcialmente ao alvo (ex.: 18-30 ou 24-60 meses), apenas exemplos de 24 e 36 meses. O que falta: regras para janelas que cruzam parcialmente H2/H3 e como classificar serve_24_48m nesses casos.\n\nDefect 3: The excerpt requires real-time vs revised data (vintages) but doesn't specify which vintage sources or how to verify publication lag for Brazil-like economies (e.g., IBGE, Banco Central). It mentions \"defasagem de publicação oficial\" but doesn't list official release calendars or data vintage repositories. Area A10 (integridade das fontes e clareza de execucao) or A9 (estrategia de busca e cobertura 200+). Actually A10 is about source integrity and execution clarity. Problem: não especifica repositórios de vintages, calendários de divulgação oficiais nem procedimento para verificar defasagem de publicação por país. O que falta: lista de fontes de vintages/arquivos históricos e passo a passo para confirmar a d",
+ "quando": "28/12 01:37"
+}

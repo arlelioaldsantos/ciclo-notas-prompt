@@ -1,0 +1,37 @@
+{
+ "label": "groq:qwen/qwen3.8-27b",
+ "tipo": "longo",
+ "trecho": 5,
+ "n_trechos": 5,
+ "ok": true,
+ "defeitos": [
+  {
+   "area": "A10",
+   "problema": "O trecho não define critérios objetivos para o \"grau de evidência\" nem para o \"nível de leitura\", tornando a classificação subjetiva e inconsistente entre lotes",
+   "falta": "Definir escalas claras (ex: 1-5) para evidência e leitura, com exemplos concretos de o que enquadra em cada nível"
+  },
+  {
+   "area": "A9",
+   "problema": "A meta de 200+ estudos é mencionada na matriz de conformidade, mas o trecho de execução não especifica como distribuir essa cota mínima entre os 8 lotes para garantir cobertura equilibrada",
+   "falta": "Estabelecer cotas mínimas por lote ou por bloco temático que somem ao menos 200 estudos únicos"
+  },
+  {
+   "area": "A1",
+   "problema": "A referência ao \"artigo de opinião de 23/12/2026\" como hipótese é confusa e não explica como tratar estudos que usam dados futuros ou projeções nesse horizonte específico",
+   "falta": "Especificar como filtrar ou rotular estudos que utilizam dados projetados vs. dados históricos reais para o horizonte 24-48 meses"
+  },
+  {
+   "area": "A10",
+   "problema": "A regra de \"não repetir itens\" depende de memória ou colagem manual, o que é frágil em sessões longas e não impede duplicatas sutis (mesmo estudo, DOI diferente)",
+   "falta": "Incluir um passo obrigatório de deduplicação por título normalizado e autor, não apenas por DOI, antes de cada novo lote"
+  },
+  {
+   "area": "A8",
+   "problema": "A matriz afirma que A8 está atendida, mas o trecho de execução não exige que cada estudo inclua explicitamente os métodos de validação (ex: out-of-sample, robustez) na extração",
+   "falta": "Adicionar colunas obrigatórias na tabela de saída para \"método de validação\" e \"teste de robustez realizado\""
+  }
+ ],
+ "erro": null,
+ "resposta": "DEFEITO | A10 | O trecho não define critérios objetivos para o \"grau de evidência\" nem para o \"nível de leitura\", tornando a classificação subjetiva e inconsistente entre lotes | Definir escalas claras (ex: 1-5) para evidência e leitura, com exemplos concretos de o que enquadra em cada nível\nDEFEITO | A9 | A meta de 200+ estudos é mencionada na matriz de conformidade, mas o trecho de execução não especifica como distribuir essa cota mínima entre os 8 lotes para garantir cobertura equilibrada | Estabelecer cotas mínimas por lote ou por bloco temático que somem ao menos 200 estudos únicos\nDEFEITO | A1 | A referência ao \"artigo de opinião de 23/12/2026\" como hipótese é confusa e não explica como tratar estudos que usam dados futuros ou projeções nesse horizonte específico | Especificar como filtrar ou rotular estudos que utilizam dados projetados vs. dados históricos reais para o horizonte 24-48 meses\nDEFEITO | A10 | A regra de \"não repetir itens\" depende de memória ou colagem manual, o que é frágil em sessões longas e não impede duplicatas sutis (mesmo estudo, DOI diferente) | Incluir um passo obrigatório de deduplicação por título normalizado e autor, não apenas por DOI, antes de cada novo lote\nDEFEITO | A8 | A matriz afirma que A8 está atendida, mas o trecho de execução não exige que cada estudo inclua explicitamente os métodos de validação (ex: out-of-sample, robustez) na extração | Adicionar colunas obrigatórias na tabela de saída para \"método de validação\" e \"teste de robustez realizado\"",
+ "quando": "28/12 01:36"
+}

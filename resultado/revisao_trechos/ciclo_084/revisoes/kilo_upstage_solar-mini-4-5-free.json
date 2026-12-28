@@ -1,0 +1,37 @@
+{
+ "label": "kilo:upstage/solar-mini-4-5-free",
+ "tipo": "longo",
+ "trecho": 3,
+ "n_trechos": 5,
+ "ok": true,
+ "defeitos": [
+  {
+   "area": "A1",
+   "problema": "O trecho define bem H0-H3/HX e a regra de não dedução de horizonte, mas não fixa o evento-alvo (recessão vs. colapso), o critério de início/fim, a frequência e a janela de antecedência exata, nem como tratar eventos que começam dentro da janela ou têm definições divergentes",
+   "falta": "Acrescentar definição operacional do evento (ex.: queda de PIB/recessão técnica vs. colapso), data de referência do início, regra para eventos sobrepostos e para estudos com horizonte parcial, e explicitar que serve_24_48m exige teste efetivo nessa faixa"
+  },
+  {
+   "area": "A9",
+   "problema": "O trecho trata fallbacks e fontes por domínio, mas não descreve a estratégia de busca (bases, consultas, sinônimos, critérios de inclusão/exclusão, triagem), nem como se garante cobertura de 200+ estudos e representatividade de economias parecidas com a brasileira",
+   "falta": "Incluir protocolo de busca com bases/strings/limiares de data, critérios de elegibilidade, registro de triagem e contagem por estrato, além de regra para preencher lacunas de cobertura e documentar estudos excluídos"
+  },
+  {
+   "area": "A8",
+   "problema": "A lista de métodos e critérios é extensa, mas não define como classificar a força da evidência, como reconciliar múltiplos estudos com especificações diferentes, nem como tratar viés de sobrevivência, viés de antecipação e seleção de amostra na síntese",
+   "falta": "Acrescentar rubricas de evidência (por exemplo, níveis por OOS, eventos positivos, vintages, estabilidade), regra de síntese/heterogeneidade e obrigatoriedade de anotar limitações de amostra e especificação em vez de apenas listar métodos"
+  },
+  {
+   "area": "A3",
+   "problema": "A seção de empresas/famílias cobre alavancagem, ICR, zumbis, dívida em moeda estrangeira e inadimplência, mas não articula canais monetários/financeiros mais amplos (política monetária, condições de crédito, funding/liquidez, contágio bancário) nem como eles entram no mecanismo de 24-48 meses",
+   "falta": "Acrescentar indicadores e canais de crédito/funding/liquidez e condições financeiras, com regra para distinguir antecedentes de respostas a política monetária e para integrar ao mecanismo micro sem duplicar ou confundir causas"
+  },
+  {
+   "area": "A10",
+   "problema": "O trecho exige fonte e limitação em fallbacks e menciona vintages, mas não estabelece regras claras de rastreabilidade (ID do estudo, versão/vintage, página/tabela, data de acesso), verificação de dados primários, tratamento de estudos sem dados suficientes e padronização da execução da coleta",
+   "falta": "Acrescentar campos obrigatórios de rastreabilidade e verificação, regra para estudo não verificável ou com dados incompletos, procedimento de checagem cruzada e template de registro com responsáveis/prazos e critério de qualidade por fonte"
+  }
+ ],
+ "erro": null,
+ "resposta": "DEFEITO | A1 definição do evento e horizontes 24-48 meses | O trecho define bem H0-H3/HX e a regra de não dedução de horizonte, mas não fixa o evento-alvo (recessão vs. colapso), o critério de início/fim, a frequência e a janela de antecedência exata, nem como tratar eventos que começam dentro da janela ou têm definições divergentes | Acrescentar definição operacional do evento (ex.: queda de PIB/recessão técnica vs. colapso), data de referência do início, regra para eventos sobrepostos e para estudos com horizonte parcial, e explicitar que serve_24_48m exige teste efetivo nessa faixa\nDEFEITO | A9 estrategia de busca e cobertura 200+ | O trecho trata fallbacks e fontes por domínio, mas não descreve a estratégia de busca (bases, consultas, sinônimos, critérios de inclusão/exclusão, triagem), nem como se garante cobertura de 200+ estudos e representatividade de economias parecidas com a brasileira | Incluir protocolo de busca com bases/strings/limiares de data, critérios de elegibilidade, registro de triagem e contagem por estrato, além de regra para preencher lacunas de cobertura e documentar estudos excluídos\nDEFEITO | A8 econometria e validacao | A lista de métodos e critérios é extensa, mas não define como classificar a força da evidência, como reconciliar múltiplos estudos com especificações diferentes, nem como tratar viés de sobrevivência, viés de antecipação e seleção de amostra na síntese | Acrescentar rubricas de evidência (por exemplo, níveis por OOS, eventos positivos, vintages, estabilidade), regra de síntese/heterogeneidade e obrigatoriedade de anotar limitações de amostra e especificação em vez de apenas listar métodos\nDEFEITO | A3 monetaria, credito e financeiro | A seção de empresas/famílias cobre alavancagem, ICR, zumbis, dívida em moeda estrangeira e inadimplência, mas não articula canais monetários/financeiros mais amplos (política monetária, condições de crédito, funding/liquidez, contágio bancário) nem como eles entram no mecanismo de 24-48 meses | Acrescentar indicadores e canais de crédito/funding/liquidez e condições financeiras, com regra para distinguir antecedentes de respostas a política monetária e para integrar ao mecanismo micro sem duplicar ou confundir causas\nDEFEITO | A10 integridade das fontes e clareza de execucao | O trecho exige fonte e limitação em fallbacks e menciona vintages, mas não estabelece regras claras de rastreabilidade (ID do estudo, versão/vintage, página/tabela, data de acesso), verificação de dados primários, tratamento de estudos sem dados suficientes e padronização da execução da coleta | Acrescentar campos obrigatórios de rastreabilidade e verificação, regra para estudo não verificável ou com dados incompletos, procedimento de checagem cruzada e template de registro com responsáveis/prazos e critério de qualidade por fonte",
+ "quando": "28/12 01:38"
+}

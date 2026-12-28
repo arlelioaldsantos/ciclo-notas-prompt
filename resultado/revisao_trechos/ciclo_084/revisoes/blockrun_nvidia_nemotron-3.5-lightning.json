@@ -1,0 +1,37 @@
+{
+ "label": "blockrun:nvidia/nemotron-3.5-lightning",
+ "tipo": "longo",
+ "trecho": 1,
+ "n_trechos": 5,
+ "ok": true,
+ "defeitos": [
+  {
+   "area": "A1",
+   "problema": "O horizonte de 24 a 48 meses para indicadores antecedentes não é operacionalizado como critério de seleção ou validação dos estudos encontrados; a definição foca em datação de eventos, mas não em como filtrar/verificar indicadores que de fato antecedem o evento com esse lead time específico.",
+   "falta": "Especificar um protocolo de verificação: exigir que cada estudo informe o horizon de lead time dos indicadores em relação ao pico/vale do PIB, e incluir campos na extração para \"meses_de_antecedencia\" e \"validacao_horizon\", rejeitando ou marcando estudos sem esse dado."
+  },
+  {
+   "area": "A9",
+   "problema": "A lista de episódios candidatos (Brasil 1980-83, etc.) e o requisito de 10% de estudos sobre falsos alarmes não vêm com critérios de busca real explícitos (palavras-chave, bases, operadores, filtros de data, inclusão/exclusão), o que torna a coleta \"por busca real\" vaga e repetível.",
+   "falta": "Definir o protocolo de busca: bases (Scopus, Web of Science, NBER, FMI, BIS, etc.), strings de busca por área (ex.: \"leading indicators recession Brazil 1990\", \"early warning system sudden stop\"), filtros de idioma/ano, e um critério mínimo de descrição do horizon de lead time nos estudos selecionados."
+  },
+  {
+   "area": "A8",
+   "problema": "Não há um modelo de extração ou checklist padronizado para validar se os indicadores realmente têm poder preditivo de 24-48 meses; o prompt pede \"verificar e extrair\" mas não especifica quais estatísticas (ROC, AUC, coeficientes, testes out-of-sample) conferir, o que compromete a verifiabilidade científica dos resultados.",
+   "falta": "Criar um checklist de validação: test estatísticos de significância, testes de out-of-sample ou rolling window, métricas de acerto/alerta antecipado, e exigir que cada estudo extraído informe esses resultados ou, se não houver, marcar como \"sem validacao estatistica\"."
+  },
+  {
+   "area": "A7",
+   "problema": "O eixo de contraste entre crise e não-crise (obrigatório) é descrito teoricamente, mas não há instrução sobre como a IA deve localizar ou avaliar estudos que de fato incluam períodos \"sem crise\" ou falsos alarmes; o risco é uma coleta sesgada apenas por episódios de crise.",
+   "falta": "Instruir a IA a, para cada estudo, buscar e registrar explicitamente um ou mais períodos de vulnerabilidade semelhante sem crise (ou falha do modelo em períodos tranquilos), e preencher campos \"caso_sem_crise\", \"falsos_alarmes\" e \"principais_achados\" com dados reais do estudo, sob pena de exclusão da base."
+  },
+  {
+   "area": "A5",
+   "problema": "A definição de crise cambial e parada súbita usa parâmetros genéricos (2 ou 3 desvios-padrão) sem ancoragem na volatilidade histórica do Brasil ou dos países comparáveis listados, o que dificulta a filtragem automática ou a comparação entre episódios.",
+   "falta": "Substituir parâmetros fixos por fórmulas relativas: \"desvio-padrão da variação do câmbio nos 5 anos anteriores ao evento\" ou \"percentil 9"
+  }
+ ],
+ "erro": null,
+ "resposta": "DEFEITO | A1 | O horizonte de 24 a 48 meses para indicadores antecedentes não é operacionalizado como critério de seleção ou validação dos estudos encontrados; a definição foca em datação de eventos, mas não em como filtrar/verificar indicadores que de fato antecedem o evento com esse lead time específico. | Especificar um protocolo de verificação: exigir que cada estudo informe o horizon de lead time dos indicadores em relação ao pico/vale do PIB, e incluir campos na extração para \"meses_de_antecedencia\" e \"validacao_horizon\", rejeitando ou marcando estudos sem esse dado.\nDEFEITO | A9 | A lista de episódios candidatos (Brasil 1980-83, etc.) e o requisito de 10% de estudos sobre falsos alarmes não vêm com critérios de busca real explícitos (palavras-chave, bases, operadores, filtros de data, inclusão/exclusão), o que torna a coleta \"por busca real\" vaga e repetível. | Definir o protocolo de busca: bases (Scopus, Web of Science, NBER, FMI, BIS, etc.), strings de busca por área (ex.: \"leading indicators recession Brazil 1990\", \"early warning system sudden stop\"), filtros de idioma/ano, e um critério mínimo de descrição do horizon de lead time nos estudos selecionados.\nDEFEITO | A8 | Não há um modelo de extração ou checklist padronizado para validar se os indicadores realmente têm poder preditivo de 24-48 meses; o prompt pede \"verificar e extrair\" mas não especifica quais estatísticas (ROC, AUC, coeficientes, testes out-of-sample) conferir, o que compromete a verifiabilidade científica dos resultados. | Criar um checklist de validação: test estatísticos de significância, testes de out-of-sample ou rolling window, métricas de acerto/alerta antecipado, e exigir que cada estudo extraído informe esses resultados ou, se não houver, marcar como \"sem validacao estatistica\".\nDEFEITO | A7 | O eixo de contraste entre crise e não-crise (obrigatório) é descrito teoricamente, mas não há instrução sobre como a IA deve localizar ou avaliar estudos que de fato incluam períodos \"sem crise\" ou falsos alarmes; o risco é uma coleta sesgada apenas por episódios de crise. | Instruir a IA a, para cada estudo, buscar e registrar explicitamente um ou mais períodos de vulnerabilidade semelhante sem crise (ou falha do modelo em períodos tranquilos), e preencher campos \"caso_sem_crise\", \"falsos_alarmes\" e \"principais_achados\" com dados reais do estudo, sob pena de exclusão da base.\nDEFEITO | A5 | A definição de crise cambial e parada súbita usa parâmetros genéricos (2 ou 3 desvios-padrão) sem ancoragem na volatilidade histórica do Brasil ou dos países comparáveis listados, o que dificulta a filtragem automática ou a comparação entre episódios. | Substituir parâmetros fixos por fórmulas relativas: \"desvio-padrão da variação do câmbio nos 5 anos anteriores ao evento\" ou \"percentil 9",
+ "quando": "28/12 01:37"
+}

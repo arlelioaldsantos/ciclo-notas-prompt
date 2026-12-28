@@ -1,0 +1,37 @@
+{
+ "label": "tokenharbor:deepseek-v4-flash:free",
+ "tipo": "longo",
+ "trecho": 5,
+ "n_trechos": 5,
+ "ok": true,
+ "defeitos": [
+  {
+   "area": "A9",
+   "problema": "A estratégia de busca não especifica bases de dados, operadores booleanos ou termos de busca em português/inglês para cada bloco temático, apenas descreve lotes genéricos",
+   "falta": "Acrescentar strings de busca explícitas, combinações de palavras-chave e filtros por base (ex.: Scopus, Web of Science, RePEc) para cada lote"
+  },
+  {
+   "area": "A1",
+   "problema": "A matriz de conformidade afirma que A1 está \"atendido\", mas o trecho não define operacionalmente o que conta como \"grande recessão\" ou \"colapso\" (ex.: queda do PIB, duração, profundidade) nem como datar o evento",
+   "falta": "Acrescentar critérios quantitativos e datáveis (ex.: contração do PIB real por 2+ trimestres, queda acumulada mínima) e regra para fixar o marco t0 do evento"
+  },
+  {
+   "area": "A8",
+   "problema": "Não há critérios de validação estatística para aceitar um estudo como evidência de antecedência de 24-48 meses (ex.: janela de previsão, pseudo-out-of-sample, comparação com baseline)",
+   "falta": "Acrescentar exigência de que o estudo reporte horizonte de previsão explícito e métricas de desempenho (ex.: AUC, taxa de falso alarme) para o horizonte alvo"
+  },
+  {
+   "area": "A10",
+   "problema": "A regra de \"não encontrado\" não especifica onde procurar (quais bases, quantas tentativas, quais termos) nem como registrar a busca negativa de forma verificável",
+   "falta": "Acrescentar um template de registro de busca negativa com campos para base, data, string usada e resultado (0 retornos) e exigir que cada \"não encontrado\" seja acompanhado desse registro"
+  },
+  {
+   "area": "A2",
+   "problema": "O trecho não define como integrar ciclos econômicos e financeiros para o horizonte de 24-48 meses, nem como distinguir indicadores cíclicos de tendência ou choques idiossincráticos",
+   "falta": "Acrescentar critérios de inclusão/exclusão para estudos que misturam frequências (mensal vs. trimestral) e regra para tratar dessazonalização e filtros (ex.: HP, band-pass) na extração de indicadores"
+  }
+ ],
+ "erro": null,
+ "resposta": "DEFEITO | A9 | A estratégia de busca não especifica bases de dados, operadores booleanos ou termos de busca em português/inglês para cada bloco temático, apenas descreve lotes genéricos | Acrescentar strings de busca explícitas, combinações de palavras-chave e filtros por base (ex.: Scopus, Web of Science, RePEc) para cada lote\nDEFEITO | A1 | A matriz de conformidade afirma que A1 está \"atendido\", mas o trecho não define operacionalmente o que conta como \"grande recessão\" ou \"colapso\" (ex.: queda do PIB, duração, profundidade) nem como datar o evento | Acrescentar critérios quantitativos e datáveis (ex.: contração do PIB real por 2+ trimestres, queda acumulada mínima) e regra para fixar o marco t0 do evento\nDEFEITO | A8 | Não há critérios de validação estatística para aceitar um estudo como evidência de antecedência de 24-48 meses (ex.: janela de previsão, pseudo-out-of-sample, comparação com baseline) | Acrescentar exigência de que o estudo reporte horizonte de previsão explícito e métricas de desempenho (ex.: AUC, taxa de falso alarme) para o horizonte alvo\nDEFEITO | A10 | A regra de \"não encontrado\" não especifica onde procurar (quais bases, quantas tentativas, quais termos) nem como registrar a busca negativa de forma verificável | Acrescentar um template de registro de busca negativa com campos para base, data, string usada e resultado (0 retornos) e exigir que cada \"não encontrado\" seja acompanhado desse registro\nDEFEITO | A2 | O trecho não define como integrar ciclos econômicos e financeiros para o horizonte de 24-48 meses, nem como distinguir indicadores cíclicos de tendência ou choques idiossincráticos | Acrescentar critérios de inclusão/exclusão para estudos que misturam frequências (mensal vs. trimestral) e regra para tratar dessazonalização e filtros (ex.: HP, band-pass) na extração de indicadores",
+ "quando": "28/12 01:38"
+}

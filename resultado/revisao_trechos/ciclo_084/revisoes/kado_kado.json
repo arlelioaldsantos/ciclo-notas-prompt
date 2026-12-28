@@ -1,0 +1,37 @@
+{
+ "label": "kado:kado",
+ "tipo": "longo",
+ "trecho": 4,
+ "n_trechos": 5,
+ "ok": true,
+ "defeitos": [
+  {
+   "area": "A9",
+   "problema": "A lista de termos mistura blocos (B1–B11) sem mapear cada termo ao bloco correspondente, impedindo verificar se as cotas por bloco serão atingidas",
+   "falta": "Falta tabela termo→bloco e checagem de cobertura por bloco antes de rodar as strings"
+  },
+  {
+   "area": "A9",
+   "problema": "A string-exemplo usa \"24 months\" OR \"48 months\" como filtro textual, o que exclui estudos que testam horizontes em trimestres, anos ou janelas (ex.: \"2-4 years\", \"8 quarters\") e não há instrução para converter horizontes",
+   "falta": "Falta regra explícita de conversão de horizontes (meses↔trimestres↔anos) e inclusão de variantes numéricas e textuais na string"
+  },
+  {
+   "area": "A10",
+   "problema": "O protocolo exige registrar hits e triados, mas não define limites (data de corte, número máximo por base, ordem de execução) nem critério de parada, tornando o registro não reprodutível",
+   "falta": "Falta especificar data de execução, limites por base, ordem e critério de encerramento da busca"
+  },
+  {
+   "area": "A9",
+   "problema": "As bases listadas incluem Google Scholar e Semantic Scholar sem instrução sobre como lidar com resultados não determinísticos/ordenados por relevância, o que impede replicação da contagem de hits",
+   "falta": "Falta regra para registrar parâmetros (ordenamento, paginação, filtros de UI) ou substituir por bases com query reprodutível"
+  },
+  {
+   "area": "A8",
+   "problema": "O trecho não exige que a busca priorize estudos com validação fora da amostra e dados em tempo real (vintage), apesar de o grau_evidencia depender disso, deixando a coleta enviesada para dentro da amostra",
+   "falta": "Falta incluir termos e filtros obrigatórios de \"out-of-sample\", \"real-time/vintage data\" e \"pseudo-real-time\" na estratégia, com cota mínima por bloco"
+  }
+ ],
+ "erro": null,
+ "resposta": "DEFEITO | A9 estratégia de busca e cobertura 200+ | A lista de termos mistura blocos (B1–B11) sem mapear cada termo ao bloco correspondente, impedindo verificar se as cotas por bloco serão atingidas | Falta tabela termo→bloco e checagem de cobertura por bloco antes de rodar as strings\nDEFEITO | A9 estratégia de busca e cobertura 200+ | A string-exemplo usa \"24 months\" OR \"48 months\" como filtro textual, o que exclui estudos que testam horizontes em trimestres, anos ou janelas (ex.: \"2-4 years\", \"8 quarters\") e não há instrução para converter horizontes | Falta regra explícita de conversão de horizontes (meses↔trimestres↔anos) e inclusão de variantes numéricas e textuais na string\nDEFEITO | A10 integridade das fontes e clareza de execução | O protocolo exige registrar hits e triados, mas não define limites (data de corte, número máximo por base, ordem de execução) nem critério de parada, tornando o registro não reprodutível | Falta especificar data de execução, limites por base, ordem e critério de encerramento da busca\nDEFEITO | A9 estratégia de busca e cobertura 200+ | As bases listadas incluem Google Scholar e Semantic Scholar sem instrução sobre como lidar com resultados não determinísticos/ordenados por relevância, o que impede replicação da contagem de hits | Falta regra para registrar parâmetros (ordenamento, paginação, filtros de UI) ou substituir por bases com query reprodutível\nDEFEITO | A8 econometria e validação | O trecho não exige que a busca priorize estudos com validação fora da amostra e dados em tempo real (vintage), apesar de o grau_evidencia depender disso, deixando a coleta enviesada para dentro da amostra | Falta incluir termos e filtros obrigatórios de \"out-of-sample\", \"real-time/vintage data\" e \"pseudo-real-time\" na estratégia, com cota mínima por bloco",
+ "quando": "28/12 01:36"
+}

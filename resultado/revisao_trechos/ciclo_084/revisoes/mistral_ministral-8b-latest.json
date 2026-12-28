@@ -1,0 +1,37 @@
+{
+ "label": "mistral:ministral-8b-latest",
+ "tipo": "longo",
+ "trecho": 4,
+ "n_trechos": 5,
+ "ok": true,
+ "defeitos": [
+  {
+   "area": "A9",
+   "problema": "**Falta especificação clara de como serão combinados os blocos (evento, horizonte, país) com as línguas**",
+   "falta": "**Deve detalhar a lógica de combinação (ex.: \"OR\" entre línguas para cada bloco/evento/horizonte, ou priorização de termos por relevância em cada idioma) e evitar redundâncias entre listas (ex.: \"emerging markets\" aparece apenas no inglês, mas \"América Latina\" no espanhol/português)."
+  },
+  {
+   "area": "A9",
+   "problema": "**Strings booleanas não explicitam operadores lógicos para contrastes (crise vs. não crise)**",
+   "falta": "**Acrescente cláusulas como `\"(\"crise\" OR \"recessão\") NOT (\"no crisis\" OR \"tranquil periods\")`** para garantir que a busca exclua *a priori* estudos sobre períodos estáveis, e inclua variações como `\"false alarms\" AND (\"crise\" OR \"recessão\")` para avaliar precisão."
+  },
+  {
+   "area": "A9",
+   "problema": "**Falta cobertura sistemática de *horizonte* (24–48 meses) nas strings**",
+   "falta": "**Inclua termos temporais explícitos como `\"lead time\"`, `\"forecast horizon\"`, `\"24-month lead\"`, `\"48-month lead\"`, ou `\"early warning system\"` seguido de intervalos numéricos (ex.: `\"early warning system\" AND (\"24 months\" OR \"3 years\")` para evitar estudos com horizontes curtos ou não especificados."
+  },
+  {
+   "area": "A8",
+   "problema": "**Critério de *validacao_fora_amostra* não é operacionalizado na busca**",
+   "falta": "**Acrescente termos como `\"out-of-sample\"`, `\"real-time forecasting\"`, `\"emerging markets\"`, ou `\"Brazil-like economies\"` nas strings para filtrar estudos que testem generalização fora da amostra original, e registre na tabela se o estudo atende ao critério (ex.: \"sim\" se há teste em países emergentes comparáveis)."
+  },
+  {
+   "area": "A10",
+   "problema": "**Falta garantia de integridade das fontes *cinzentas* (FMI, BIS, etc.)**",
+   "falta": "**Especifique que as strings para documentos institucionais devem incluir operadores como `site:fmi.org` + `\"working paper\"`, `source:bis.org` + `\"discussion paper\"`, e que os filtros de período (ex.: \"2000–2023\") devem ser aplicados *após* a coleta inicial para evitar exclusão de relatórios recentes por data de publicação na base."
+  }
+ ],
+ "erro": null,
+ "resposta": "DEFEITO | **A9** | **Falta especificação clara de como serão combinados os blocos (evento, horizonte, país) com as línguas** | **Deve detalhar a lógica de combinação (ex.: \"OR\" entre línguas para cada bloco/evento/horizonte, ou priorização de termos por relevância em cada idioma) e evitar redundâncias entre listas (ex.: \"emerging markets\" aparece apenas no inglês, mas \"América Latina\" no espanhol/português).**\n\nDEFEITO | **A9** | **Strings booleanas não explicitam operadores lógicos para contrastes (crise vs. não crise)** | **Acrescente cláusulas como `\"(\"crise\" OR \"recessão\") NOT (\"no crisis\" OR \"tranquil periods\")`** para garantir que a busca exclua *a priori* estudos sobre períodos estáveis, e inclua variações como `\"false alarms\" AND (\"crise\" OR \"recessão\")` para avaliar precisão.**\n\nDEFEITO | **A9** | **Falta cobertura sistemática de *horizonte* (24–48 meses) nas strings** | **Inclua termos temporais explícitos como `\"lead time\"`, `\"forecast horizon\"`, `\"24-month lead\"`, `\"48-month lead\"`, ou `\"early warning system\"` seguido de intervalos numéricos (ex.: `\"early warning system\" AND (\"24 months\" OR \"3 years\")` para evitar estudos com horizontes curtos ou não especificados.**\n\nDEFEITO | **A8** | **Critério de *validacao_fora_amostra* não é operacionalizado na busca** | **Acrescente termos como `\"out-of-sample\"`, `\"real-time forecasting\"`, `\"emerging markets\"`, ou `\"Brazil-like economies\"` nas strings para filtrar estudos que testem generalização fora da amostra original, e registre na tabela se o estudo atende ao critério (ex.: \"sim\" se há teste em países emergentes comparáveis).**\n\nDEFEITO | **A10** | **Falta garantia de integridade das fontes *cinzentas* (FMI, BIS, etc.)** | **Especifique que as strings para documentos institucionais devem incluir operadores como `site:fmi.org` + `\"working paper\"`, `source:bis.org` + `\"discussion paper\"`, e que os filtros de período (ex.: \"2000–2023\") devem ser aplicados *após* a coleta inicial para evitar exclusão de relatórios recentes por data de publicação na base.**",
+ "quando": "28/12 01:37"
+}
