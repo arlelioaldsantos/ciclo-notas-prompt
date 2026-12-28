@@ -100,7 +100,8 @@
   "ciclo 84: S2 por zai:glm-4.7-flash",
   "ciclo 85: S3 por regolo:qwen3.5-122b",
   "ciclo 86: S4 por sealion:aisingapore/Nemotron-SEA-LION-v4.8-120B-A12B",
-  "ciclo 87: S5 por gemini:gemini-3.5-flash"
+  "ciclo 87: S5 por gemini:gemini-3.5-flash",
+  "ciclo 88: S6 por gemini:gemini-3.8-flash"
  ],
  "historico": [
   {
@@ -4209,10 +4210,222 @@
    "resultado": "candidata rejeitada na validação",
    "candidata": "rejeitada",
    "fim": "28/12 05:33"
+  },
+  {
+   "ciclo": 88,
+   "inicio": "28/12 05:43",
+   "vigente_antes": "v082_MATRIZ",
+   "dir": "ciclo/ciclo_088",
+   "gerador": "gemini:gemini-3.8-flash",
+   "estrategia": "S6",
+   "candidata": "c088_S6",
+   "comparacao": {
+    "painel": 120,
+    "validos_cand": 55,
+    "validos_vig": 59,
+    "pares": 52,
+    "cortados_saneamento": [
+     "blockrun:nvidia/nemotron-3.5-lightning"
+    ],
+    "invalidos_cand": {
+     "blockrun:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": "sem resposta",
+     "cohere:command-a-reasoning-08-2025": "sem resposta",
+     "llmkiwi:auto": "sem resposta",
+     "malibu:glm-5.3-flash-uncensored": "sem resposta",
+     "mixlayer:qwen/qwen3.5-4b-free": "sem resposta",
+     "nvidia:moonshotai/kimi-k3.1-pro": "sem resposta",
+     "openrouter:~z-ai/glm-latest:free": "sem resposta",
+     "opper:gemini/gemma-4-31b": "sem resposta",
+     "plugsky:plugsky-lite": "sem resposta",
+     "regolo:apertus-70b": "sem resposta",
+     "supertoken:supertoken/deepseek-v4.1-flash": "sem resposta",
+     "tokenharbor:deepseek-v4-flash:free": "sem resposta",
+     "unorouter:qwen3.8-27b:free": "sem resposta",
+     "cohere:command-a-plus-05-2026": "sem resposta",
+     "crowllm:deepseek-v4-flash-0731:free": "sem resposta",
+     "kilo:particle-ai/particle-1:free": "sem resposta",
+     "opper:gemini/gemma-4-26b-moe": "sem resposta",
+     "plugsky:plugsky-micro": "sem resposta",
+     "supertoken:supertoken/GLM-5.3-Flash": "sem resposta",
+     "tokenharbor:deepseek-v4.1-flash:free": "sem resposta",
+     "unorouter:gpt-6:free": "sem resposta",
+     "cohere:command-a-03-2025": "sem resposta",
+     "openrouter:z-ai/glm-5.3:free": "sem resposta",
+     "openrouter:google/gemma-4-31b-it:free": "sem resposta",
+     "tokenharbor:mimo-v2.5:free": "sem resposta",
+     "unorouter:gemini-3.6-flash:free": "sem resposta",
+     "cohere:command-r-08-2024": "sem resposta",
+     "crowllm:glm-5.3-flash:free": "sem resposta",
+     "gemini:gemini-3.7-flash": "sem resposta",
+     "tokenharbor:mimo-v2.6-flash:free": "sem resposta",
+     "unorouter:gemini-3.5-flash-lite:free": "sem resposta",
+     "cohere:c4ai-aya-expanse-32b": "sem resposta",
+     "gemini:gemini-3.5-flash": "sem resposta",
+     "regolo:qwen3.5-9b": "sem JSON final (resposta truncada ou fora do formato)",
+     "unorouter:gemini-flash-lite-latest:free": "sem resposta",
+     "cohere:tiny-aya-fire": "sem resposta",
+     "crowllm:glm-4.6v-flash:free": "sem resposta",
+     "gemini:gemma-4-31b-it": "sem resposta",
+     "unorouter:gemini-3.1-flash-lite:free": "sem resposta",
+     "cohere:tiny-aya-earth": "sem resposta",
+     "gemini:gemini-3.8-flash": "sem resposta",
+     "cohere:command-r-plus-08-2024": "sem resposta",
+     "gemini:gemini-3-flash-preview": "sem resposta"
+    },
+    "invalidos_vig": {
+     "cohere:command-a-reasoning-08-2025": "sem resposta",
+     "llmkiwi:auto": "sem resposta",
+     "malibu:glm-5.3-flash-uncensored": "sem resposta",
+     "mixlayer:qwen/qwen3.5-4b-free": "sem resposta",
+     "nvidia:moonshotai/kimi-k3.1-pro": "sem resposta",
+     "openrouter:~z-ai/glm-latest:free": "sem resposta",
+     "opper:gemini/gemma-4-31b": "sem resposta",
+     "plugsky:plugsky-lite": "sem resposta",
+     "regolo:apertus-70b": "sem resposta",
+     "tokenharbor:deepseek-v4-flash:free": "sem resposta",
+     "unorouter:qwen3.8-27b:free": "sem resposta",
+     "cohere:command-a-plus-05-2026": "sem resposta",
+     "opper:gemini/gemma-4-26b-moe": "sem resposta",
+     "plugsky:plugsky-micro": "sem resposta",
+     "supertoken:supertoken/GLM-5.3-Flash": "sem resposta",
+     "tokenharbor:deepseek-v4.1-flash:free": "sem resposta",
+     "unorouter:gpt-6:free": "sem resposta",
+     "cohere:command-a-03-2025": "sem resposta",
+     "flopmesh:qwen/qwen2.5-14b-instruct": "sem resposta",
+     "nvidia:stepfun-ai/step-5-preview": "sem resposta",
+     "openrouter:z-ai/glm-5.3:free": "sem resposta",
+     "kilo:nvidia/nemotron-3.5-lightning:free": "sem JSON final (resposta truncada ou fora do formato)",
+     "openrouter:google/gemma-4-31b-it:free": "sem resposta",
+     "tokenharbor:mimo-v2.5:free": "sem resposta",
+     "unorouter:gemini-3.6-flash:free": "sem resposta",
+     "cohere:command-r-08-2024": "sem resposta",
+     "gemini:gemini-3.7-flash": "sem resposta",
+     "tokenharbor:mimo-v2.6-flash:free": "sem resposta",
+     "unorouter:gemini-3.5-flash-lite:free": "sem resposta",
+     "cohere:c4ai-aya-expanse-32b": "sem resposta",
+     "crowllm:minimax-m2.7:free": "sem resposta",
+     "gemini:gemini-3.5-flash": "sem resposta",
+     "openrouter:nvidia/nemotron-3.5-lightning:free": "sem JSON final (resposta truncada ou fora do formato)",
+     "unorouter:gemini-flash-lite-latest:free": "sem resposta",
+     "cohere:tiny-aya-fire": "sem resposta",
+     "gemini:gemma-4-31b-it": "sem resposta",
+     "unorouter:gemini-3.1-flash-lite:free": "sem resposta",
+     "cohere:tiny-aya-earth": "sem resposta",
+     "gemini:gemini-3.8-flash": "sem resposta",
+     "gemini:gemini-3-flash-preview": "sem resposta"
+    },
+    "media_cand": 8.873,
+    "media_vig": 8.881,
+    "ganho_pareado": -0.008,
+    "mediana_ganho": -0.05,
+    "cand_melhor_em": 20,
+    "vig_melhor_em": 28,
+    "por_area": {
+     "A1": [
+      9.29,
+      9.25
+     ],
+     "A2": [
+      8.72,
+      8.79
+     ],
+     "A3": [
+      8.8,
+      8.8
+     ],
+     "A4": [
+      8.86,
+      8.93
+     ],
+     "A5": [
+      8.79,
+      8.96
+     ],
+     "A6": [
+      8.8,
+      8.72
+     ],
+     "A7": [
+      8.92,
+      8.86
+     ],
+     "A8": [
+      8.94,
+      8.92
+     ],
+     "A9": [
+      8.69,
+      8.47
+     ],
+     "A10": [
+      9.01,
+      9.01
+     ]
+    },
+    "min_cand": 3.5,
+    "min_vig": 5.2,
+    "vence": false,
+    "encerrada_por_limite_de_tempo": true,
+    "ausentes": [
+     "malibu:glm-5.3-flash-uncensored",
+     "nvidia:stepfun-ai/step-5-preview",
+     "nvidia:z-ai/glm-5.3-flash",
+     "gemini:gemini-3.7-flash",
+     "nvidia:qwen/qwen4-35b-a3b",
+     "gemini:gemini-3.5-flash",
+     "kilo:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+     "nvidia:minimaxai/minimax-m3.1-flash",
+     "openrouter:nvidia/nemotron-3.5-lightning:free",
+     "crowllm:glm-4.6v-flash:free",
+     "gemini:gemma-4-31b-it",
+     "kilo:~recursive/flint-latest:free",
+     "nvidia:nvidia/nemotron-3.5-bolt-e4b",
+     "openrouter:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+     "crowllm:typhoon-v2.5-30b-a3b-instruct",
+     "gemini:gemini-3.8-flash",
+     "kilo:kilo-auto/free",
+     "nvidia:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning",
+     "openrouter:openrouter/free",
+     "regolo:glm5.3",
+     "cohere:command-r-plus-08-2024",
+     "crowllm:particle-1-uncensored:free",
+     "gemini:gemini-3-flash-preview",
+     "kilo:recursive/flint-v1.1:free",
+     "nvidia:poolside/laguna-xs-2.1",
+     "openrouter:google/gemma-4-26b-a4b-it:free",
+     "regolo:qwen3.5-122b",
+     "cohere:tiny-aya-global",
+     "crowllm:nemotron-3.5-lightning-30b-a3b-uncensored:free"
+    ]
+   },
+   "decisao_acumulada": {
+    "pares_acumulados": 52,
+    "alvo_pares": 30,
+    "fatias": 2,
+    "max_fatias": 5,
+    "ganho": -0.008,
+    "desvio_diferencas": 0.425,
+    "erro_padrao": 0.059,
+    "limiar": 0.17,
+    "decisao": "manter",
+    "motivo": "alvo de pares atingido"
+   },
+   "fatias_coleta": 2,
+   "rejeitadas_antes": [
+    {
+     "gerador": "mistral:ministral-14b-latest",
+     "estrategia": "S6",
+     "problemas": [
+      "8 blocos de edicao, nenhum trecho localizado no prompt atual"
+     ]
+    }
+   ],
+   "resultado": "vigente mantida apos votos acumulados (52 pares, ganho -0.008, limiar 0.17; alvo de pares atingido)",
+   "fim": "28/12 07:53"
   }
  ],
  "ger_idx": 26,
- "est_idx": 5,
+ "est_idx": 6,
  "falhas_estrategia": {},
  "ger_falhas": {
   "groq:openai/gpt-oss-120b": "contexto pequeno: HTTP 413: {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-120b` in organization `[org]` service tier `on_demand` on tokens per minute",
@@ -4247,8 +4460,8 @@
  "inicio": "24/12 00:36",
  "github": {
   "job_aberto": "52245577472-1-1798441864",
-  "minutos_job_parcial": 223,
-  "minutos_usados": 2885,
+  "minutos_job_parcial": 228,
+  "minutos_usados": 2890,
   "teto_minutos": 1000000.0,
   "minutos_fechados": 2662,
   "jobs": [
@@ -4472,50 +4685,5 @@
  "matriz_tentada": [
   "v022_S5"
  ],
- "matriz_idx": 3,
- "em_curso": {
-  "ciclo": 88,
-  "dir": "ciclo/ciclo_088",
-  "fase": "comparando",
-  "vigente_antes": "v082_MATRIZ",
-  "inicio": "28/12 05:43",
-  "g": {
-   "gerador": "gemini:gemini-3.8-flash",
-   "estrategia": "S6",
-   "estrategia_desc": "Comparabilidade e regimes: detalhe como regimes cambiais, fiscais e institucionais diferentes mudam os antecedentes, e peca estudos que testem se indicadores de A6 e A7 funcionam em economias comparaveis ao Brasil.",
-   "rejeitadas": [
-    {
-     "gerador": "mistral:ministral-14b-latest",
-     "estrategia": "S6",
-     "problemas": [
-      "8 blocos de edicao, nenhum trecho localizado no prompt atual"
-     ]
-    }
-   ]
-  },
-  "comparacao_inicio": 1798452520.9067073
- },
- "candidata_pendente": {
-  "nome": "c088_S6",
-  "ciclo": 88,
-  "dir": "ciclo/ciclo_088",
-  "vigente": "v082_MATRIZ",
-  "estrategia": "S6",
-  "gerador": "gemini:gemini-3.8-flash",
-  "fatias": 2,
-  "inicio": "28/12 06:23",
-  "ultima": {
-   "pares_acumulados": 28,
-   "alvo_pares": 30,
-   "fatias": 1,
-   "max_fatias": 5,
-   "ganho": 0.012,
-   "desvio_diferencas": 0.456,
-   "erro_padrao": 0.086,
-   "limiar": 0.172,
-   "decisao": "coletar",
-   "motivo": "28 de 30 pares"
-  },
-  "atualizado": "28/12 07:08"
- }
+ "matriz_idx": 3
 }
