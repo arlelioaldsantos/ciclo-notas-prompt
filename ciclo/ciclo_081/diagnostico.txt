@@ -1,0 +1,42 @@
+(diagnostico por cohere:command-a-03-2025)
+**DIAGNÓSTICO DAS 3 ÁREAS MAIS FRACAS:**
+
+**A9 - Estratégia de Busca e Cobertura (200+ estudos):**  
+**Defeitos procedentes:**  
+- **Falta de protocolo estruturado e pré-registrado para strings booleanas** ([6.0], [6.5]).  
+- **Ausência de plano sistemático para garantir 200 estudos únicos** ([6.0]).  
+- **Risco de insustentabilidade da meta devido a restrições de dados** ([6.5]).  
+
+**Correções cirúrgicas no prompt:**  
+- **Seção 6, Protocolo de Busca:** Adicionar exigência de pré-registro das strings booleanas específicas para cada bloco/evento/horizonte/país, com exemplo concreto de string (ex.: `"early warning" AND ("currency crisis" OR "sudden stops") AND (Brazil OR "Latin America") AND ("24 months" OR "48 months")`).  
+- **Seção 7, Meta e Cotas:** Incluir subseção "Plano de Contingência para 200 Estudos" com estratégia de priorização de bases (ex.: FMI, BIS, SciELO) e critérios de expansão de strings para blocos com baixa recuperação (ex.: B8 commodities).  
+
+**A2 - Macro e Ciclos:**  
+**Defeitos procedentes:**  
+- **Falta de métricas operacionais para datação de ciclos** ([7.0], [7.5]).  
+- **Ausência de modelo formal de sobreposição entre ciclos** ([7.0]).  
+- **Inconsistência entre blocos e cotas** ([7.5]).  
+
+**Correções cirúrgicas no prompt:**  
+- **Seção 1d, Integração de Ciclos:** Acrescentar exigência de métricas específicas para cada ciclo (ex.: hiato crédito/PIB para ciclo de crédito, termos de troca para commodities) e modelo de sincronização (ex.: correlação cruzada ou VAR estrutural).  
+- **Seção 3, Blocos de Indicadores:** Em B6/B7, adicionar subseção "Indicadores Líderes de Atividade Agregada" (ex.: PMI, confiança empresarial) e harmonizar escopo com cotas da Seção 7.  
+
+**A5 - Externo, Câmbio e Commodities:**  
+**Defeitos procedentes:**  
+- **Ausência de indicadores clássicos de vulnerabilidade cambial** ([7.5]).  
+- **Falta de limiares quantitativos para indicadores externos** ([7.5]).  
+- **Desintegração entre choques de commodities e vulnerabilidade externa** ([7.5]).  
+
+**Correções cirúrgicas no prompt:**  
+- **Seção 3, Bloco B1:** Incluir indicadores omitidos (ex.: déficit em conta corrente/PIB, dívida externa curta/reservas) e exigir limiares (ex.: dívida externa > 100% reservas).  
+- **Seção 3, Bloco B8:** Detalhar métricas operacionais para commodities (ex.: volatilidade de preços, elasticidade da demanda global) e integrar com B1 via canal conta corrente → crise cambial.  
+
+**Resumo das Alterações Propostas:**  
+| **Área** | **Seção do Prompt** | **Correção** |  
+|----------|---------------------|-----------------------------|  
+| A9       | 6 (Protocolo de Busca) | Pré-registro de strings booleanas e plano de contingência |  
+| A2       | 1d (Integração de Ciclos) | Métricas operacionais e modelo de sincronização |  
+| A2       | 3 (Blocos B6/B7) | Adicionar indicadores líderes de atividade agregada |  
+| A5       | 3 (Blocos B1/B8) | Incluir indicadores clássicos e limiares quantitativos |  
+
+Essas correções mantêm a estrutura original, mas resolvem os defeitos críticos identificados.

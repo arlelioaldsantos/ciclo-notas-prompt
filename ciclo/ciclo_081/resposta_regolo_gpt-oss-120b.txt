@@ -1,0 +1,80 @@
+<<<INSERIR_DEPOIS
+PROTOCOLO DE BUSCA COM STRINGS E FILTROS:
+===TEXTO
+Antes de iniciar a coleta, registre em um repositório público de pré‑registro (por exemplo, OSF ou Open Science Framework) a lista completa de strings booleanas que serão utilizadas, discriminadas por bloco, evento, horizonte e país. Cada registro deve incluir a data de criação, a versão da string e o racional de escolha, permitindo reprodução exata da busca.  
+
+Além disso, anote o plano de deduplicação (por DOI normalizado e por título) e o critério de prioridade entre bases (ver Plano de Contingência abaixo). Este pré‑registro será anexado ao lote 1 como “protocolo_de_busca.pdf”.  
+>>>FIM
+
+<<<INSERIR_DEPOIS
+(iii) número de resultados obtidos e quantos foram triados;
+(iv) base consultada. Esse registro é obrigatório na coluna "observacoes" ou em lista anexa ao lote.
+===TEXTO
+**Plano de Contingência para 200 Estudos Únicos** – Caso a busca inicial não recupere 200 estudos distintos, siga a hierarquia abaixo até atingir a meta:  
+1. Priorize bases de alto‑impacto (FMI Working Papers, BIS Papers, OCDE Working Papers, NBER, SSRN, Google Scholar, Scopus, Web of Science, SciELO, Redalyc).  
+2. Expanda as strings booleanas acrescentando sinônimos e termos de “falsos alarmes”, “no crisis”, “successful prevention” e variações regionais (ex.: “parada súbita”, “sudden stop”).  
+3. Reduza o filtro de idioma para incluir apenas português e inglês (excluindo espanhol temporariamente) para aumentar a cobertura.  
+4. Se ainda houver déficit, inclua literatura cinzenta de bancos centrais latino‑americanos e relatórios de agências multilaterais, registrando a fonte e a data de acesso.  
+5. Documente todas as iterações no campo “observacoes” e atualize o contador de estudos únicos a cada rodada.  
+>>>FIM
+
+<<<SUBSTITUIR
+Exija, quando o estudo permitir, métricas operacionais de datação de cada ciclo (ex.: hiato crédito/PIB para o ciclo de crédito; pico-vale para o ciclo de negócios; termos de troca para o ciclo de commodities; ano eleitoral e regras fiscais para o político-orçamentário).
+===POR
+Exija, quando o estudo permitir, métricas operacionais de datação de cada ciclo, acompanhadas de um modelo explícito de sobreposição:  
+- **Ciclo de crédito** – hiato crédito/PIB ou razão crédito‑total/PIB, com janela de 8‑15 anos;  
+- **Ciclo de negócios** – algoritmo de picos‑vales (Harding‑Pagan) ou método de filtragem HP (λ = 100), identificando fases de expansão e contração;  
+- **Ciclo de commodities** – termos de troca e volatilidade anualizada dos principais produtos exportados;  
+- **Ciclo político‑orçamentário** – ano eleitoral, presença de tetos de gasto e índice de rigidez fiscal.  
+
+Para quantificar a sobreposição, utilize **correlação cruzada** ou **modelo VAR estrutural** entre as séries temporais dos indicadores acima, reportando o lag máximo de influência (em trimestres) e o coeficiente de contribuição de cada ciclo ao evento estudado.  
+>>>FIM
+
+<<<INSERIR_DEPOIS
+B1 Externo: juros e taxas longas de economias desenvolvidas, índice do dólar, aversão a risco (VIX, prêmios de risco), fluxos de capital, conta corrente, balança de pagamentos detalhada (transferências de renda, serviços, erros e omissões), dívida externa de curto prazo sobre reservas, reservas em meses de importação e qualidade/liquidez das reservas internacionais, posição de investimento internacional, EMBI e CDS soberano.
+===TEXTO
+**Indicadores adicionais e limiares quantitativos** – Inclua também:  
+- Déficit em conta corrente (% do PIB) e sua evolução (crescente ≥ 2 % do PIB ao longo de 12 meses indica vulnerabilidade);  
+- Dívida externa total (% do PIB) e dívida externa de curto prazo (% de reservas), com alerta quando a razão dívida‑curto‑prazo / reservas > 1,0;  
+- Concentração de exportações (Índice de Herfindahl‑Hirschman ≥ 0,25) e sua variação;  
+- Desalinhamento cambial real (câmbio real > 1,5 ×  média de 5 anos) como gatilho de pressão sobre a conta corrente.  
+
+Registre para cada estudo a fonte (por exemplo, Banco Central do Brasil, FMI, World Bank) e o horizonte de publicação, bem como o limiar adotado para classificar o indicador como “alto risco”.  
+>>>FIM
+
+<<<INSERIR_DEPOIS
+B8 Commodities e termos de troca: índices de commodities, termos de troca, petróleo, concentração de exportações; inclua choques de oferta e de demanda mundial e seus canais de transmissão.
+===TEXTO
+**Métricas operacionais e limiares** – Para cada commodity principal (soja, minério de ferro, petróleo) registre:  
+- Volatilidade anualizada dos preços (desvio‑padrão %);  
+- Elasticidade da demanda global (Δ exportação / Δ preço) estimada a partir de bases do UNCTAD;  
+- Queda de preço ≥ 30 % em 12 meses ou aumento da volatilidade ≥ 20 % como sinal de choque;  
+- Termos de troca (preço das exportações / preço das importações) e sua variação (queda > 15 % em 24 meses).  
+
+Integre esses indicadores ao bloco B1 via canal “conta corrente → pressão cambial”, anotando a fonte (BIS Commodity Statistics, IMF Primary Commodity Prices, CEPI) e o horizonte de efeito (24‑48 meses).  
+>>>FIM
+
+<<<INSERIR_DEPOIS
+7. META, COTAS, INCLUSÃO, EXCLUSÃO E DEDUPLICAÇÃO
+===TEXTO
+**Subseção 7.1 – Plano de Contingência para 200 Estudos**  
+Caso a soma das cotas mínimas não alcance 200 estudos únicos, siga a estratégia abaixo:  
+1. **Prioridade de bases** – Primeiro, bases indexadas (Scopus, Web of Science, JSTOR); segundo, repositórios de trabalho (SSRN, RePEc, NBER, Working Papers do FMI/BIS/OCDE); terceiro, bases regionais (SciELO, Redalyc, CEPAL, IPEA).  
+2. **Expansão de strings** – Para blocos com baixa recuperação (ex.: B8 commodities, B10 política), adicione termos genéricos (“early warning”, “risk indicator”, “forecast”) e sinônimos em português, inglês e espanhol.  
+3. **Cota flexível** – Permita que blocos com menos de 10 estudos atendam a uma cota mínima de 5, desde que a qualidade (evidência empírica, validação OOS) seja “A” ou “B”.  
+4. **Documentação** – Cada rodada de expansão deve ser registrada em “observacoes” com número de hits, número de estudos triados e justificativa da inclusão.  
+
+Esta subseção garante a viabilidade da meta de 200 estudos sem comprometer a qualidade metodológica.  
+>>>FIM
+
+<<<INSERIR_DEPOIS
+B5 Câmbio: câmbio real e desalinhamento, volatilidade, reservas, intervenções, prêmio de risco cambial.
+===TEXTO
+**Limiar de desalinhamento cambial** – Defina como alerta crítico quando o câmbio real (índice de paridade de poder de compra ajustado) exceder 1,5 ×  a média móvel de 5 anos ou quando a variação mensal acumulada nos últimos 12 meses for superior a 20 %. Registre a fonte (Banco Central do Brasil, IMF International Financial Statistics) e indique se o estudo utiliza o indicador como variável explicativa para crises com horizonte de 24‑48 meses.  
+>>>FIM
+
+<<<INSERIR_DEPOIS
+B6/B7 — EMPRESAS, FAMÍLIAS E EMPREGO (DETALHAMENTO OBRIGATÓRIO DE FRAGILIDADE, INFORMALIDADE E FALLBACKS)
+===TEXTO
+**Indicador de vulnerabilidade externa integrado** – Para conectar B1 e B6/B7, inclua a razão “dívida externa de curto prazo / reservas” como variável de controle nos modelos de fragilidade de empresas e famílias, reportando o limiar (> 1,0) e a sua influência estatística (coeficiente e p‑valor) nos resultados de 24‑48 meses. Essa integração operacionaliza o canal “conta corrente → dívida corporativa/familiar”.  
+>>>FIM
