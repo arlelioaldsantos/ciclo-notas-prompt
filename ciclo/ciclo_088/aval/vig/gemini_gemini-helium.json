@@ -1,0 +1,60 @@
+{
+ "label": "gemini:gemini-helium",
+ "tentativas": [
+  {
+   "t": "28/12 06:41:51",
+   "status": "erro",
+   "erro": "watchdog 240s exceeded",
+   "classe": "outro erro"
+  },
+  {
+   "t": "28/12 06:44:00",
+   "texto": "{\"A1\": {\"nota\": 8.4, \"defeito\": \"Mantém limiares qualitativos sem faixa numérica em alguns critérios ('desvalorização nominal forte', 'inflação muito alta', 'média recente'), sobrepõe fronteiras exatas entre H0/H1/H2/H3 (meses 12, 24 e 36), não define janela de exclusão pós-crise/cool-down para evitar dupla contagem em crises prolongadas ou duplas, nem especifica se desvios-padrão devem usar janela unilateral/rolante para evitar viés de antecipação.\"}, \"A2\": {\"nota\": 6.7, \"defeito\": \"Não dedica bloco nem operacionalização para indicadores reais clássicos de ciclo macro e tendência (hiato do produto, PIB potencial, produtividade total dos fatores, FBCF/investimento agregado, poupança doméstica, restrições de oferta e índices antecedentes compostos como CLI/IBC-Br), além de fixar durações rígidas de ciclos (8-15 e 3-5 anos) sem tratar o ciclo financeiro global, viés de ponta de filtros bilaterais ou métricas de concordância de pontos de virada.\"}, \"A3\": {\"nota\": 7.2, \"defeito\": \"Omite indicadores críticos de vulnerabilidade monetária, bancária e financeira em 24-48 meses e específicos de emergentes/Brasil: crédito direcionado vs. livre, nexo bancos-soberano (doom loop), solvência/rentabilidade bancária (CET1, provisões, cobertura), razão empréstimos/depósitos e funding não-core, descasamento cambial/de prazo bancário, DSR privado agregado, juro neutro (r - r*), agregados monetários (M2/M3) e razões preço/renda de imóveis.\"}, \"A4\": {\"nota\": 7.6, \"defeito\": \"Não inclui em B2 o resultado primário estrutural/ajustado ao ciclo, crescimento real do gasto primário vs. PIB/receita (mesmo constando no ponto de partida), elasticidade/receitas extraordinárias, rigidez orçamentária (citada apenas em B10), base de detentores da dívida (residentes vs. não residentes), defasagem entre custo marginal de emissão e custo médio do estoque, colchão de liquidez do Tesouro e passivos implícitos/quase-fiscais de estatais e previdência.\"}, \"A5\": {\"nota\": 7.4, \"defeito\": \"Não especifica metodologias de desalinhamento cambial (BEER/FEER, PPP, Balassa-Samuelson), reservas líquidas ajustadas por swaps e passivos cambiais (ou métrica ARA do FMI), composição dos fluxos de capital (IED vs. portfólio/curto prazo), parcela da dívida pública em moeda local detida por estrangeiros, ciclo dos parceiros comerciais (ex.: China/EUA), dependência fiscal de commodities nem desagregação por grupo de commodities (energia, metais, agro).\"}, \"A6\": {\"nota\": 7.8, \"defeito\": \"Omite lucratividade/margens corporativas, concentração de vencimentos de dívida em 24-36 meses, recuperações judiciais/falências, riqueza e distribuição da dívida das famílias por faixa de renda e modalidade (rotativo, consignado, imobiliário), taxa de participação, horas trabalhadas, rotatividade (ex.: CAGED) e produtividade por hora; além de fundir B6/B7 na Seção 3 sem operacionalizar investimento agregado e produtividade, que aparecem separados na Seção 7.\"}, \"A7\": {\"nota\": 7.9, \"defeito\": \"Não incorpora instabilidade social/protestos, popularidade governamental, risco geopolítico (GPR) nem risco regulatório e intervenção em preços administrados; não alerta para viés de halo/revisão retrospectiva em índices subjetivos (WGI, ICRG, V-Dem) nem para colinearidade entre ciclo eleitoral e horizonte 24-48m; e contradiz a Seção 8 ao limitar estudos apenas descritivos ao grau máximo C em vez de D.\"}, \"A8\": {\"nota\": 7.0, \"defeito\": \"Não exige correção para horizontes sobrepostos e autocorrelação de erros (Newey-West, Driscoll-Kraay, block bootstrap), tratamento de viés pós-crise (multinomial logit de Bussière-Fratzscher), dependência transversal/choques globais em painel, avaliação de calibração e função de utilidade assimétrica (Alessi-Detken), testes formais contra benchmark (Diebold-Mariano, Clark-West, DeLong), viés de parâmetros incidentais em eventos raros ou controle de vazamento de dados em ML; também omite projeções locais (Jordà) e BVAR/TVP-VAR.\"}, \"A9\": {\"nota\": 6.8, \"defeito\": \"Carece de fluxo estruturado estilo PRISMA com motivos de exclusão, regra de paginação/parada por base e discussão de viés de publicação; omite nos termos de busca métodos centrais, nomes de outros países comparáveis da Seção 2, expressões de horizonte longo (36 meses, 8-16 trimestres, medium-term) e termos de B2/B4/B5 (DSR, r-g, GFN, doom loop, fiscal dominance); e as cotas mínimas dos lotes 2 (35), 3 (32), 4 (36) e 6 (34) superam o teto declarado de 20-30 estudos por lote.\"}, \"A10\": {\"nota\": 6.5, \"defeito\": \"Apresenta inconsistências e vazamentos de auditoria que prejudicam a execução: mantém rótulos internos 'A7 e A6' na Seção 2 e uma 'Matriz de conformidade' ao final; cita artigo de data futura (23/12/2026) com dado de outubro/2026 sem rotulá-lo como cenário hipotético no cabeçalho; contradiz o grau máximo para estudos descritivos (C em B10 vs. D na Seção 8) e cotas vs. tamanho dos lotes; sobrecarrega a coluna observacoes sem log de busca separado; não exige checagem de retratações (Crossmark/Retraction Watch) nem distinção entre API de metadados e acesso real ao texto; e permite CSV com ';' ou '|' sem regra de escape para texto livre.\"}}\nPARA_10_FALTA | A10 | Remover a Matriz de conformidade final e os rótulos internos 'A7 e A6' da Seção 2, rotular desde o cabeçalho o artigo de 23/12/2026 como cenário hipotético/fictício, unificar a regra de grau para estudos descritivos (C vs. D), compatibilizar cotas dos lotes com o teto de 20-30 estudos (ou ampliar lotes/redistribuir), separar o log de busca da coluna observacoes com checagem de retratações (Crossmark/Retraction Watch) e distinção entre API de metadados e acesso ao texto, e definir formato tabular sem quebra de delimitadores (CSV RFC 4180 com escape ou JSONL).",
+   "status": "recebida"
+  }
+ ],
+ "valido": true,
+ "concluido": true,
+ "notas": {
+  "A1": {
+   "nota": 8.4,
+   "defeito": "Mantém limiares qualitativos sem faixa numérica em alguns critérios ('desvalorização nominal forte', 'inflação muito alta', 'média recente'), sobrepõe fronteiras exatas entre H0/H1/H2/H3 (meses 12, 24 e 36), não define janela de exclusão pós-crise/cool-down para evitar dupla contagem em crises prolongadas ou duplas, nem especifica se desvios-padrão devem usar janela unilateral/rolante para evitar viés de antecipação."
+  },
+  "A2": {
+   "nota": 6.7,
+   "defeito": "Não dedica bloco nem operacionalização para indicadores reais clássicos de ciclo macro e tendência (hiato do produto, PIB potencial, produtividade total dos fatores, FBCF/investimento agregado, poupança doméstica, restrições de oferta e índices antecedentes compostos como CLI/IBC-Br), além de fixar durações rígidas de ciclos (8-15 e 3-5 anos) sem tratar o ciclo financeiro global, viés de ponta de filtros bilaterais ou métricas de concordância de pontos de virada."
+  },
+  "A3": {
+   "nota": 7.2,
+   "defeito": "Omite indicadores críticos de vulnerabilidade monetária, bancária e financeira em 24-48 meses e específicos de emergentes/Brasil: crédito direcionado vs. livre, nexo bancos-soberano (doom loop), solvência/rentabilidade bancária (CET1, provisões, cobertura), razão empréstimos/depósitos e funding não-core, descasamento cambial/de prazo bancário, DSR privado agregado, juro neutro (r - r*), agregados monetários (M2/M3) e razões preço/renda de imóveis."
+  },
+  "A4": {
+   "nota": 7.6,
+   "defeito": "Não inclui em B2 o resultado primário estrutural/ajustado ao ciclo, crescimento real do gasto primário vs. PIB/receita (mesmo constando no ponto de partida), elasticidade/receitas extraordinárias, rigidez orçamentária (citada apenas em B10), base de detentores da dívida (residentes vs. não residentes), defasagem entre custo marginal de emissão e custo médio do estoque, colchão de liquidez do Tesouro e passivos implícitos/quase-fiscais de estatais e previdência."
+  },
+  "A5": {
+   "nota": 7.4,
+   "defeito": "Não especifica metodologias de desalinhamento cambial (BEER/FEER, PPP, Balassa-Samuelson), reservas líquidas ajustadas por swaps e passivos cambiais (ou métrica ARA do FMI), composição dos fluxos de capital (IED vs. portfólio/curto prazo), parcela da dívida pública em moeda local detida por estrangeiros, ciclo dos parceiros comerciais (ex.: China/EUA), dependência fiscal de commodities nem desagregação por grupo de commodities (energia, metais, agro)."
+  },
+  "A6": {
+   "nota": 7.8,
+   "defeito": "Omite lucratividade/margens corporativas, concentração de vencimentos de dívida em 24-36 meses, recuperações judiciais/falências, riqueza e distribuição da dívida das famílias por faixa de renda e modalidade (rotativo, consignado, imobiliário), taxa de participação, horas trabalhadas, rotatividade (ex.: CAGED) e produtividade por hora; além de fundir B6/B7 na Seção 3 sem operacionalizar investimento agregado e produtividade, que aparecem separados na Seção 7."
+  },
+  "A7": {
+   "nota": 7.9,
+   "defeito": "Não incorpora instabilidade social/protestos, popularidade governamental, risco geopolítico (GPR) nem risco regulatório e intervenção em preços administrados; não alerta para viés de halo/revisão retrospectiva em índices subjetivos (WGI, ICRG, V-Dem) nem para colinearidade entre ciclo eleitoral e horizonte 24-48m; e contradiz a Seção 8 ao limitar estudos apenas descritivos ao grau máximo C em vez de D."
+  },
+  "A8": {
+   "nota": 7.0,
+   "defeito": "Não exige correção para horizontes sobrepostos e autocorrelação de erros (Newey-West, Driscoll-Kraay, block bootstrap), tratamento de viés pós-crise (multinomial logit de Bussière-Fratzscher), dependência transversal/choques globais em painel, avaliação de calibração e função de utilidade assimétrica (Alessi-Detken), testes formais contra benchmark (Diebold-Mariano, Clark-West, DeLong), viés de parâmetros incidentais em eventos raros ou controle de vazamento de dados em ML; também omite projeções locais (Jordà) e BVAR/TVP-VAR."
+  },
+  "A9": {
+   "nota": 6.8,
+   "defeito": "Carece de fluxo estruturado estilo PRISMA com motivos de exclusão, regra de paginação/parada por base e discussão de viés de publicação; omite nos termos de busca métodos centrais, nomes de outros países comparáveis da Seção 2, expressões de horizonte longo (36 meses, 8-16 trimestres, medium-term) e termos de B2/B4/B5 (DSR, r-g, GFN, doom loop, fiscal dominance); e as cotas mínimas dos lotes 2 (35), 3 (32), 4 (36) e 6 (34) superam o teto declarado de 20-30 estudos por lote."
+  },
+  "A10": {
+   "nota": 6.5,
+   "defeito": "Apresenta inconsistências e vazamentos de auditoria que prejudicam a execução: mantém rótulos internos 'A7 e A6' na Seção 2 e uma 'Matriz de conformidade' ao final; cita artigo de data futura (23/12/2026) com dado de outubro/2026 sem rotulá-lo como cenário hipotético no cabeçalho; contradiz o grau máximo para estudos descritivos (C em B10 vs. D na Seção 8) e cotas vs. tamanho dos lotes; sobrecarrega a coluna observacoes sem log de busca separado; não exige checagem de retratações (Crossmark/Retraction Watch) nem distinção entre API de metadados e acesso real ao texto; e permite CSV com ';' ou "
+  }
+ }
+}
