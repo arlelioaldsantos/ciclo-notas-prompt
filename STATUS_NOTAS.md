@@ -1,6 +1,6 @@
 # Status das notas do prompt de coleta de estudos
 
-Atualizado em 29/12/2026 02:14 (horário de Brasília). Este resumo é gerado automaticamente pelo GitHub a cada 12 horas, sem custo.
+Atualizado em 29/12/2026 14:47 (horário de Brasília). Este resumo é gerado automaticamente pelo GitHub a cada 12 horas, sem custo.
 
 Meta atual (desde 28/12/2026, por decisão do usuário): média de pelo menos 9,5 em cada área, contando somente os avaliadores de fronteira. A meta anterior (mínima 9,5 e média 9,9 em cada área, todos os avaliadores) foi substituída. Os avaliadores não conhecem as metas.
 
@@ -8,7 +8,40 @@ Meta atual (desde 28/12/2026, por decisão do usuário): média de pelo menos 9,
 
 Desde 29/12/2026, por decisão do usuário, a nota não é mais uma impressão geral de 0 a 10. Há uma lista fixa e congelada de 100 exigências (10 por área, arquivo regua/exigencias_v1.json), derivada da tarefa de coleta de estudos e não do conteúdo da versão vigente. Cada avaliador de fronteira marca cada exigência como ATENDIDA, PARCIAL ou AUSENTE e cita o trecho que comprova; o código confere se a citação existe no texto, e citação não encontrada, ou tirada apenas da seção final de matriz de conformidade, conta como AUSENTE. A nota da área é 10 vezes (atendidas + metade das parciais) dividido pelo total de exigências da área. As notas da régua nova NÃO são comparáveis com as notas antigas. A meta continua sendo média de pelo menos 9,5 em cada área entre os avaliadores de fronteira, agora com pelo menos 20 avaliadores de fronteira completos.
 
-A régua nova ainda não rodou.
+- Versão vigente na régua nova: **v082_MATRIZ**; avaliadores de fronteira completos: **6**; média geral: **8,18**
+- Meta atingida na régua nova: **não**
+
+| Área | média (régua nova) | falta para 9,5 |
+|---|---|---|
+| A1 | 8,33 | 1,17 |
+| A2 | 7,25 | 2,25 |
+| A3 | 7,58 | 1,92 |
+| A4 | 7,42 | 2,08 |
+| A5 | 8,75 | 0,75 |
+| A6 | 8,25 | 1,25 |
+| A7 | 6,67 | 2,83 |
+| A8 | 8,25 | 1,25 |
+| A9 | 9,83 | 0,00 |
+| A10 | 9,42 | 0,08 |
+
+Exigências mais perdidas (perda média: 1 = ausente, 0,5 = parcial):
+
+- A7.08: 1,00 (6 avaliadores)
+- A2.09: 0,83 (6 avaliadores)
+- A3.10: 0,83 (6 avaliadores)
+- A4.10: 0,83 (6 avaliadores)
+- A8.05: 0,83 (6 avaliadores)
+- A2.05: 0,75 (6 avaliadores)
+- A2.07: 0,75 (6 avaliadores)
+- A7.05: 0,75 (6 avaliadores)
+- A1.08: 0,67 (6 avaliadores)
+- A3.06: 0,67 (6 avaliadores)
+
+Calibração: em andamento.
+
+- v082_MATRIZ: 4 avaliadores completos, média geral 8,45
+- v022_S5: 4 avaliadores completos, média geral 8,34
+- v2: 4 avaliadores completos, média geral 8,07
 
 ## Resultados da régua antiga (impressão geral de 0 a 10, apenas histórico)
 
@@ -60,7 +93,7 @@ Sugestões 'para chegar a 9,5' dos avaliadores de fronteira: 0 responderam (vers
 
 ## Tendência em relação ao status anterior
 
-Status anterior: 29/12/2026 01:09 (Brasília), ciclo 95, versão v082_MATRIZ.
+Status anterior: 29/12/2026 02:14 (Brasília), ciclo 94, versão v082_MATRIZ.
 
 | Indicador | anterior | atual | diferença |
 |---|---|---|---|
@@ -181,3 +214,4 @@ _Comentário complementar de IA gratuita não incluído (regolo:gpt-oss-120b fal
 | 28/12/2026 23:11 | 94 | v082_MATRIZ | 41 | 8,70 | 8,90 | 6,00 |
 | 29/12/2026 01:09 | 95 | v082_MATRIZ | 41 | 8,70 | 8,90 | 6,00 |
 | 29/12/2026 02:14 | 94 | v082_MATRIZ | 41 | 8,70 | 8,90 | 6,00 |
+| 29/12/2026 14:47 | 94 | v082_MATRIZ | 41 | 8,70 | 8,90 | 6,00 |
