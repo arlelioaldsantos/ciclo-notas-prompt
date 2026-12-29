@@ -254,13 +254,13 @@ def rodar_provs(C, labs, fn, limite_ts):
             th.join(timeout=5)
 
 def confiavel(s):
-    af = [v for v in s['itens'].values() if v.get('citacao')]
+    af = [v for v in s['itens'].values() if v['status'] != 'AUSENTE' or not v['verificado']]  # so o que o avaliador afirmou cumprir
     if not af:
         return False
     ruins = sum(1 for v in af if not v['verificado'])
     rep = {}
     for v in af:
-        q = _norm(v['citacao']); rep[q] = rep.get(q, 0) + 1
+        q = _norm(v.get('citacao') or ''); rep[q] = rep.get(q, 0) + 1
     return ruins / len(af) <= MAX_NAO_VERIF and max(rep.values()) <= MAX_REPETE
 
 def vistos(C, pasta):
