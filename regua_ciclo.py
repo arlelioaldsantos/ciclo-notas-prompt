@@ -8,7 +8,9 @@ from pathlib import Path
 REGUA_P = Path('regua/exigencias_v1.json')
 RDIR = Path('regua/avaliacoes')
 EST_R = Path('ciclo/regua/estado_regua.json')
-GRUPOS = [['A1', 'A2', 'A3', 'A4', 'A5'], ['A6', 'A7', 'A8', 'A9', 'A10']]
+GRUPOS = [['A1', 'A2'], ['A3', 'A4'], ['A5', 'A6'], ['A7', 'A8'], ['A9', 'A10']]
+MAX_NAO_VERIF = 0.30   # avaliador com mais citacoes inexistentes que isso nao conta
+MAX_REPETE = 15        # mesma citacao usada em mais exigencias que isso nao conta
 MIN_FRONTEIRA_META = 20
 PARES_ALVO = 20
 PARES_MAX = 30
@@ -21,6 +23,8 @@ CAP_ROT = 4
 ASPAS = ''.join(chr(c) for c in (42, 95, 96, 34, 0x201c, 0x201d, 0x2018, 0x2019, 39, 0xab, 0xbb))
 
 def _norm(t):
+    t = re.sub(r'\\u([0-9a-fA-F]{4})', lambda m: chr(int(m.group(1), 16)), t or '')
+    t = t.replace('\\"', '"').replace('\\n', ' ')
     t = unicodedata.normalize('NFKD', t or '')
     t = ''.join(c for c in t if not unicodedata.combining(c)).lower()
     t = ''.join(c for c in t if c not in ASPAS)
@@ -148,44 +152,57 @@ def avaliar(C, regua, h, lab, versao, texto, destino, limite_ts=None):
         s = {'label': lab, 'versao': versao, 'hash': h, 'grupos': {}}
     if s.get('completo'):
         return s
-    ids_por_grupo = [[it['id'] for a in g for it in regua['areas'][a]] for g in GRUPOS]
-    for gi, g in enumerate(GRUPOS):
-        gs = s['grupos'].get(str(gi)) or {}
-        if gs.get('completo'):
+    def lidos_ate_agora():
+        t = {}
+        for g in s['grupos'].values():
+            for k, v in (g.get('itens') or {}).items():
+                t.setdefault(k, tuple(v))
+        return t
+    for g in GRUPOS:
+        chave = '+'.join(g)
+        ids = [it['id'] for a in g for it in regua['areas'][a]]
+        ja = lidos_ate_agora()
+        if all(k in ja for k in ids):
             continue
         if C.prazo_atingido() or (limite_ts and time.time() > limite_ts):
             break
+        gs = s['grupos'].get(chave) or {}
         if C.provedor_bloqueado(lab.split(':')[0]):
-            gs['erro'] = 'provedor sem cota'; s['grupos'][str(gi)] = gs; break
-        ids = ids_por_grupo[gi]
-        melhor = {k: tuple(v) for k, v in (gs.get('itens') or {}).items()}
+            gs['erro'] = 'provedor sem cota'; s['grupos'][chave] = gs; break
+        melhor = {k: ja[k] for k in ids if k in ja}
+        falhou = False
         for tent in range(2):
             t, err = C.chamar(lab, pedido(regua, texto, g), 8000, tentativas=1, espera_cota=False, limite_ts=limite_ts)
             if not t:
-                gs['erro'] = err
+                gs['erro'] = err; falhou = True
                 if (err or '').startswith(('cota', 'descontinuado', 'contexto')) or err == 'prazo':
                     break
+                if tent == 0 and '429' in (err or ''):
+                    time.sleep(65)
                 continue
+            falhou = False
             lidos = ler_resposta(t, set(ids))
-            for k, v in lidos.items():
-                melhor[k] = v
+            if not lidos:
+                gs['amostra'] = t[:200] + ' [...] ' + t[-200:]
+            melhor.update(lidos)
             if all(k in melhor for k in ids):
+                gs.pop('erro', None); gs.pop('amostra', None)
                 break
         gs['itens'] = {k: list(v) for k, v in melhor.items()}
         gs['completo'] = all(k in melhor for k in ids)
         gs['quando'] = C.now_s()
-        s['grupos'][str(gi)] = gs
+        s['grupos'][chave] = gs
         C.jsave(destino, s)
-    todos = {}
-    for gi in range(len(GRUPOS)):
-        for k, v in ((s['grupos'].get(str(gi)) or {}).get('itens') or {}).items():
-            todos[k] = tuple(v)
+        if falhou:
+            break
+    todos = lidos_ate_agora()
     ids_all = [it['id'] for a in regua['areas'] for it in regua['areas'][a]]
     if all(k in todos for k in ids_all):
         ver = verificar(C, todos, texto)
         s['itens'] = ver
         s['notas'] = notas_de(regua, ver)
         s['completo'] = True
+        s['confiavel'] = confiavel(s)
         s['citacoes_nao_verificadas'] = sum(1 for v in ver.values() if not v['verificado'])
     else:
         s['completo'] = False
@@ -236,11 +253,37 @@ def rodar_provs(C, labs, fn, limite_ts):
         while th.is_alive() and not C.prazo_atingido() and time.time() < limite_ts:
             th.join(timeout=5)
 
+def confiavel(s):
+    af = [v for v in s['itens'].values() if v.get('citacao')]
+    if not af:
+        return False
+    ruins = sum(1 for v in af if not v['verificado'])
+    rep = {}
+    for v in af:
+        q = _norm(v['citacao']); rep[q] = rep.get(q, 0) + 1
+    return ruins / len(af) <= MAX_NAO_VERIF and max(rep.values()) <= MAX_REPETE
+
+def vistos(C, pasta):
+    return {s['label'] for s in (C.jload(f) or {} for f in Path(pasta).glob('*.json')) if s.get('completo') and s.get('label')}
+
+def reverificar(C, regua, st):
+    for v in st['versoes']:
+        texto = None
+        for f in (C.ROOT / RDIR / v).glob('*.json'):
+            s = C.jload(f) or {}
+            if not s.get('completo'):
+                continue
+            texto = texto or txt_versao(C, st, v)
+            todos = {k: tuple(x) for g in s['grupos'].values() for k, x in (g.get('itens') or {}).items()}
+            s['itens'] = verificar(C, todos, texto); s['notas'] = notas_de(regua, s['itens'])
+            s['citacoes_nao_verificadas'] = sum(1 for x in s['itens'].values() if not x['verificado'])
+            s['confiavel'] = confiavel(s); C.jsave(f, s)
+
 def completos(C, pasta):
     out = {}
     for f in Path(pasta).glob('*.json'):
         s = C.jload(f) or {}
-        if s.get('completo') and s.get('label') and C.eh_fronteira(s['label']):
+        if s.get('completo') and s.get('label') and C.eh_fronteira(s['label']) and confiavel(s):
             out[s['label']] = s
     return out
 
@@ -276,6 +319,7 @@ def calibrar(C, regua, h, st, limite_ts):
     cal['rodada'] = rodada
     salvar(C, st)
     alvo = 24
+    antes = sum(len(completos(C, pasta_v(C, v))) for v in CALIB if v in st['versoes'])
     for v in CALIB:
         if v not in st['versoes']:
             C.log(f'calibracao: versao {v} nao encontrada'); continue
@@ -284,7 +328,7 @@ def calibrar(C, regua, h, st, limite_ts):
         faltam = alvo - len(completos(C, pasta))
         if faltam <= 0:
             continue
-        ja = set(completos(C, pasta))
+        ja = vistos(C, pasta)
         labs = ordem_painel(C, ja, rodada)[:max(faltam + 8, 12)]
         C.log(f'calibracao {v}: {len(ja)} completos; chamando {len(labs)} modelos de fronteira')
         rodar_provs(C, labs, lambda l, pasta=pasta, texto=texto, v=v: avaliar(C, regua, h, l, v, texto, pasta / (C.safe(l) + '.json'), limite_ts), limite_ts)
@@ -294,7 +338,11 @@ def calibrar(C, regua, h, st, limite_ts):
     res = {v: stats(C, regua, pasta_v(C, v)) for v in CALIB if v in st['versoes']}
     cal['resultados'] = {v: {'n': r['n'], 'media_geral': r['media_geral'], 'por_area': {a: r['por_area'][a]['media'] for a in r['por_area']}} for v, r in res.items()}
     prontos = len(res) == len(CALIB) and all(r['n'] >= MIN_FRONTEIRA_META for r in res.values())
-    if prontos or rodada >= 6:
+    novos = sum(r['n'] for r in res.values()) - antes
+    if not prontos and not novos and not C.prazo_atingido():
+        C.log('calibracao: nenhum voto novo valido; espera de 20 min pelas cotas')
+        time.sleep(max(0, min(1200, limite_ts - time.time())))
+    if prontos or rodada >= 60:
         v2 = res.get('v2', {}).get('media_geral'); v82 = res.get('v082_MATRIZ', {}).get('media_geral')
         flags = []
         if v2 is not None and v82 is not None and v2 >= v82:
@@ -477,6 +525,7 @@ def rodar(C):
         raise RuntimeError('hash da regua mudou em relacao ao estado; parar para nao misturar reguas')
     if st.get('encerrado'):
         C.log(f"regua: ja encerrado: {st['encerrado']}"); return
+    reverificar(C, regua, st)
     C.cotas_dos_registros()
     C.log(f"REGUA OBJETIVA ativa (hash {h[:12]}); vigente {st['vigente']}; fronteira capaz {len(fronteira(C))}")
     threading.Thread(target=C.vigia_commit, args=([C.estado()],), daemon=True).start()  # salva o andamento a cada 5 minutos
@@ -488,12 +537,12 @@ def rodar(C):
             motivo = C.PARAR['motivo'] or 'fim do tempo deste job'; break
         try:
             if not calibrar(C, regua, h, st, fim_util):
-                motivo = 'calibracao incompleta; continua na proxima rodada'; break
+                continue
             vig = st['vigente']
             S = stats(C, regua, pasta_v(C, vig))
             if S['n'] < MIN_FRONTEIRA_META + 4:
                 texto = txt_versao(C, st, vig)
-                ja = set(completos(C, pasta_v(C, vig)))
+                ja = vistos(C, pasta_v(C, vig))
                 labs = ordem_painel(C, ja, int(time.time()) % 7)[:30]
                 lim = min(fim_util, time.time() + FATIA_SEG)
                 if labs:
