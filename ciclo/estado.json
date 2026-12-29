@@ -106,7 +106,8 @@
   "ciclo 90: S8 por mistral:ministral-14b-latest",
   "ciclo 91: PACOTE_10 por requesty:google/gemma-4-31b-it",
   "ciclo 92: PACOTE_10 por requesty:google/gemma-4-31b-it",
-  "ciclo 93: S3 por regolo:qwen3.8-27b"
+  "ciclo 93: S3 por regolo:qwen3.8-27b",
+  "ciclo 94: S4 por regolo:qwen3.8-27b"
  ],
  "historico": [
   {
@@ -4892,10 +4893,153 @@
    "fatias_coleta": 1,
    "resultado": "vigente mantida apos votos acumulados (32 pares, ganho 0.012, limiar 0.139; alvo de pares atingido)",
    "fim": "28/12 22:43"
+  },
+  {
+   "ciclo": 94,
+   "inicio": "28/12 22:53",
+   "vigente_antes": "v082_MATRIZ",
+   "dir": "ciclo/ciclo_094",
+   "gerador": "regolo:qwen3.8-27b",
+   "estrategia": "S4",
+   "candidata": "c094_S4",
+   "comparacao": {
+    "painel": 60,
+    "validos_cand": 36,
+    "validos_vig": 38,
+    "pares": 34,
+    "cortados_saneamento": [
+     "kenari:lfm-3-1-7b:free",
+     "meganova:FallenMerick/MN-Violet-Lotus-12B"
+    ],
+    "invalidos_cand": {
+     "cohere:command-a-03-2025": "sem resposta",
+     "kenari:nemotron-3-5-lightning:free": "sem JSON final (resposta truncada ou fora do formato)",
+     "llmkiwi:auto": "sem resposta",
+     "nvidia:moonshotai/kimi-k3.1-pro": "sem resposta",
+     "opper:gemini/gemma-4-31b": "sem resposta",
+     "requesty:google/gemma-4-31b-it": "sem resposta",
+     "tokenharbor:deepseek-v4.1-flash:free": "sem resposta",
+     "unorouter:gemini-3.6-flash:free": "sem resposta",
+     "cohere:command-r7b-arabic-02-2025": "sem resposta",
+     "crowllm:nemotron-3.5-super-vl:free": "sem resposta",
+     "openrouter:z-ai/glm-5.3:free": "sem resposta",
+     "opper:gemini/gemma-4-26b-moe": "sem resposta",
+     "requesty:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": "sem resposta",
+     "tokenharbor:mimo-v2.6-flash:free": "sem resposta",
+     "unorouter:qwen3.8-27b:free": "sem resposta",
+     "cohere:tiny-aya-water": "sem resposta",
+     "flopmesh:qwen/qwen2.5-14b-instruct": "sem resposta",
+     "kenari:glm-4-7-flash:free": "sem JSON final (resposta truncada ou fora do formato)",
+     "meganova:FallenMerick/MN-Violet-Lotus-12B": "R2 nota uniforme 0.0 em tudo com defeitos genericos e sem comentario especifico",
+     "openrouter:google/gemma-4-31b-it:free": "sem resposta",
+     "requesty:nvidia/nemotron-3.5-lightning-30b-a3b": "sem resposta"
+    },
+    "invalidos_vig": {
+     "cohere:command-a-03-2025": "sem resposta",
+     "llmkiwi:auto": "sem resposta",
+     "nvidia:moonshotai/kimi-k3.1-pro": "sem resposta",
+     "opper:gemini/gemma-4-31b": "sem resposta",
+     "tokenharbor:deepseek-v4.1-flash:free": "sem resposta",
+     "unorouter:gemini-3.6-flash:free": "sem resposta",
+     "vaaya:deepseek/deepseek-v4.1-flash:free": "sem resposta",
+     "cohere:command-r7b-arabic-02-2025": "sem resposta",
+     "crowllm:nemotron-3.5-super-vl:free": "sem resposta",
+     "openrouter:z-ai/glm-5.3:free": "sem resposta",
+     "opper:gemini/gemma-4-26b-moe": "sem resposta",
+     "requesty:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": "sem resposta",
+     "tokenharbor:mimo-v2.6-flash:free": "sem resposta",
+     "unorouter:qwen3.8-27b:free": "sem resposta",
+     "cohere:tiny-aya-water": "sem resposta",
+     "crowllm:glm-5.3-flash:free": "sem resposta",
+     "openrouter:google/gemma-4-31b-it:free": "sem resposta",
+     "requesty:nvidia/nemotron-3.5-lightning-30b-a3b": "sem resposta"
+    },
+    "media_cand": 8.799,
+    "media_vig": 8.808,
+    "ganho_pareado": -0.009,
+    "mediana_ganho": 0.0,
+    "cand_melhor_em": 14,
+    "vig_melhor_em": 16,
+    "por_area": {
+     "A1": [
+      9.17,
+      9.26
+     ],
+     "A2": [
+      8.58,
+      8.64
+     ],
+     "A3": [
+      8.73,
+      8.79
+     ],
+     "A4": [
+      8.73,
+      8.71
+     ],
+     "A5": [
+      8.65,
+      8.74
+     ],
+     "A6": [
+      8.84,
+      8.69
+     ],
+     "A7": [
+      8.75,
+      8.66
+     ],
+     "A8": [
+      8.81,
+      8.92
+     ],
+     "A9": [
+      8.79,
+      8.56
+     ],
+     "A10": [
+      9.04,
+      9.0
+     ]
+    },
+    "min_cand": 6.0,
+    "min_vig": 6.5,
+    "vence": false,
+    "encerrada_por_limite_de_tempo": true,
+    "ausentes": [
+     "nvidia:moonshotai/kimi-k3.1-pro",
+     "nvidia:nvidia/nemotron-3.5-super-vl-120b-a12b",
+     "nvidia:stepfun-ai/step-5-preview"
+    ]
+   },
+   "decisao_acumulada": {
+    "pares_acumulados": 34,
+    "alvo_pares": 30,
+    "fatias": 1,
+    "max_fatias": 5,
+    "ganho": -0.009,
+    "desvio_diferencas": 0.361,
+    "erro_padrao": 0.062,
+    "limiar": 0.124,
+    "decisao": "manter",
+    "motivo": "alvo de pares atingido"
+   },
+   "fatias_coleta": 1,
+   "rejeitadas_antes": [
+    {
+     "gerador": "requesty:google/gemma-4-31b-it",
+     "estrategia": "PACOTE_10",
+     "problemas": [
+      "numeros novos (possivelmente inventados): 50"
+     ]
+    }
+   ],
+   "resultado": "vigente mantida apos votos acumulados (34 pares, ganho -0.009, limiar 0.124; alvo de pares atingido)",
+   "fim": "28/12 23:58"
   }
  ],
  "ger_idx": 1,
- "est_idx": 3,
+ "est_idx": 4,
  "falhas_estrategia": {},
  "ger_falhas": {
   "groq:openai/gpt-oss-120b": "contexto pequeno: HTTP 413: {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-120b` in organization `[org]` service tier `on_demand` on tokens per minute",
@@ -4931,8 +5075,8 @@
  "inicio": "24/12 00:36",
  "github": {
   "job_aberto": "52406695383-1-1798499805",
-  "minutos_job_parcial": 223,
-  "minutos_usados": 3852,
+  "minutos_job_parcial": 228,
+  "minutos_usados": 3857,
   "teto_minutos": 1000000.0,
   "minutos_fechados": 3629,
   "jobs": [
@@ -5173,46 +5317,5 @@
  ],
  "matriz_idx": 3,
  "pacote_para": "v082_MATRIZ",
- "pacote_ultimo_ciclo": 94,
- "em_curso": {
-  "ciclo": 94,
-  "dir": "ciclo/ciclo_094",
-  "fase": "comparando",
-  "vigente_antes": "v082_MATRIZ",
-  "inicio": "28/12 22:53",
-  "pacote_rejeitadas": [
-   {
-    "gerador": "requesty:google/gemma-4-31b-it",
-    "estrategia": "PACOTE_10",
-    "problemas": [
-     "numeros novos (possivelmente inventados): 50"
-    ]
-   }
-  ],
-  "g": {
-   "gerador": "regolo:qwen3.8-27b",
-   "estrategia": "S4",
-   "estrategia_desc": "Mecanismos de transmissao: explique por que empresas, familias, emprego, politica e instituicoes antecedem grandes recessoes em 24 a 48 meses (canais, defasagens, estoques acumulados) e converta isso em instrucoes de busca e de extracao verificaveis.",
-   "rejeitadas": [
-    {
-     "gerador": "requesty:google/gemma-4-31b-it",
-     "estrategia": "PACOTE_10",
-     "problemas": [
-      "numeros novos (possivelmente inventados): 50"
-     ]
-    }
-   ]
-  },
-  "comparacao_inicio": 1798510408.5066745
- },
- "candidata_pendente": {
-  "nome": "c094_S4",
-  "ciclo": 94,
-  "dir": "ciclo/ciclo_094",
-  "vigente": "v082_MATRIZ",
-  "estrategia": "S4",
-  "gerador": "regolo:qwen3.8-27b",
-  "fatias": 1,
-  "inicio": "28/12 23:13"
- }
+ "pacote_ultimo_ciclo": 94
 }
