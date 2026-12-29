@@ -1,0 +1,60 @@
+{
+ "label": "blockrun:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning",
+ "tentativas": [
+  {
+   "t": "28/12 22:03:56",
+   "status": "erro",
+   "erro": "HTTP 429: {\"error\":{\"message\":\"Free model capacity exhausted — retry shortly, or use a paid model (from $0.002/request). Email hello@blockrun.ai for help. To get an answer now, use the paid model qwen",
+   "classe": "limite de taxa (429)"
+  },
+  {
+   "t": "28/12 22:06:08",
+   "texto": "{\"A1\": {\"nota\": 9.2, \"defeito\": \"Os limiares de grande recessão (3% a 5%) e colapso (7% a 10%) são intervalos a testar, sem definição ex ante do valor de corte para datação operacional única.\"}, \"A2\": {\"nota\": 8.0, \"defeito\": \"Não especifica métrica estatística para mensurar desacoplamento entre ciclo de crédito e ciclo de negócios nem critério de ruptura para declarar desacoplamento severo.\"}, \"A3\": {\"nota\": 9.1, \"defeito\": \"Não define limiares numéricos ex ante para hiato crédito/PIB ou spread de juros que disparam alerta, deixando como 'a testar' sem parâmetros de referência.\"}, \"A4\": {\"nota\": 9.0, \"defeito\": \"Não estabelece um limiar único de sustentabilidade fiscal (ex.: r-g ou necessidade bruta de financiamento) nem regra de agregação dos indicadores de dívida.\"}, \"A5\": {\"nota\": 9.0, \"defeito\": \"Não especifica como combinar indicadores externos em índice composto de pressão nem define limiar de conta corrente ou IIP para vulnerabilidade externa crítica.\"}, \"A6\": {\"nota\": 9.1, \"defeito\": \"Não indica fonte pública única nem frequência mínima para a série de empresas zumbis em economias emergentes, dependendo de fallbacks com viés de sobrevivência não corrigido.\"}, \"A7\": {\"nota\": 8.5, \"defeito\": \"Não especifica fonte operacional única nem série mínima para índice de polarização política em todos os países candidatos, deixando lacunas de cobertura não resolvidas.\"}, \"A8\": {\"nota\": 8.5, \"defeito\": \"Não estabelece número mínimo de observações fora da amostra por evento nem teste formal de estabilidade de parâmetros (ex.: teste de Chow) para quebras estruturais entre regimes cambiais.\"}, \"A9\": {\"nota\": 9.0, \"defeito\": \"Não especifica quantas buscas por string/base serão realizadas nem como será controlado o viés de publicação (publication bias) na seleção dos 200 estudos.\"}, \"A10\": {\"nota\": 9.2, \"defeito\": \"Não prevê mecanismo de auditoria independente ou segunda verificação cega dos DOIs/URLs antes da inclusão na tabela final.\"}}\nPARA_10_FALTA | A2 | Especificar um índice de correlação móvel entre ciclo de crédito e ciclo de negócios para identificar desacoplamento.\nPARA_10_FALTA | A2 | Definir critério de ruptura (ex.: desvio padrão do hiato) para classificar desacoplamento severo.\nPARA_10_FALTA | A2 | Incluir datação de ciclos de commodities com filtro unilateral para evitar look-ahead bias.\nPARA_10_FALTA | A2 | Especificar como o ciclo político-orçamentário se sobrepõe ao ciclo de negócios em anos eleitorais.\nPARA_10_FALTA | A2 | Exigir métrica de duração e amplitude para cada ciclo (pico-vale) em todos os estudos.\nPARA_10_FALTA | A2 | Definir variável de controle para desacoplamento nas regressões de previsão.\nPARA_10_FALTA | A2 | Incluir análise de ondas (wavelet) ou decomposição espectral para separar ciclos de diferentes frequências.\nPARA_10_FALTA | A2 | Registrar se o estudo testa interação entre hiato de crédito e hiato do produto.\nPARA_10_FALTA | A2 | Especificar janela de observação mínima para identificar ciclo de crédito de 8 a 15 anos.\nPARA_10_FALTA | A2 | Exigir teste de estabilidade dos parâmetros de ciclo entre países emergentes comparáveis.",
+   "status": "recebida"
+  }
+ ],
+ "valido": true,
+ "concluido": true,
+ "notas": {
+  "A1": {
+   "nota": 9.2,
+   "defeito": "Os limiares de grande recessão (3% a 5%) e colapso (7% a 10%) são intervalos a testar, sem definição ex ante do valor de corte para datação operacional única."
+  },
+  "A2": {
+   "nota": 8.0,
+   "defeito": "Não especifica métrica estatística para mensurar desacoplamento entre ciclo de crédito e ciclo de negócios nem critério de ruptura para declarar desacoplamento severo."
+  },
+  "A3": {
+   "nota": 9.1,
+   "defeito": "Não define limiares numéricos ex ante para hiato crédito/PIB ou spread de juros que disparam alerta, deixando como 'a testar' sem parâmetros de referência."
+  },
+  "A4": {
+   "nota": 9.0,
+   "defeito": "Não estabelece um limiar único de sustentabilidade fiscal (ex.: r-g ou necessidade bruta de financiamento) nem regra de agregação dos indicadores de dívida."
+  },
+  "A5": {
+   "nota": 9.0,
+   "defeito": "Não especifica como combinar indicadores externos em índice composto de pressão nem define limiar de conta corrente ou IIP para vulnerabilidade externa crítica."
+  },
+  "A6": {
+   "nota": 9.1,
+   "defeito": "Não indica fonte pública única nem frequência mínima para a série de empresas zumbis em economias emergentes, dependendo de fallbacks com viés de sobrevivência não corrigido."
+  },
+  "A7": {
+   "nota": 8.5,
+   "defeito": "Não especifica fonte operacional única nem série mínima para índice de polarização política em todos os países candidatos, deixando lacunas de cobertura não resolvidas."
+  },
+  "A8": {
+   "nota": 8.5,
+   "defeito": "Não estabelece número mínimo de observações fora da amostra por evento nem teste formal de estabilidade de parâmetros (ex.: teste de Chow) para quebras estruturais entre regimes cambiais."
+  },
+  "A9": {
+   "nota": 9.0,
+   "defeito": "Não especifica quantas buscas por string/base serão realizadas nem como será controlado o viés de publicação (publication bias) na seleção dos 200 estudos."
+  },
+  "A10": {
+   "nota": 9.2,
+   "defeito": "Não prevê mecanismo de auditoria independente ou segunda verificação cega dos DOIs/URLs antes da inclusão na tabela final."
+  }
+ }
+}

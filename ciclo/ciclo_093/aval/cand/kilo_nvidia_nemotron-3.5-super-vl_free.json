@@ -1,0 +1,54 @@
+{
+ "label": "kilo:nvidia/nemotron-3.5-super-vl:free",
+ "tentativas": [
+  {
+   "t": "28/12 22:02:24",
+   "texto": "{\"A1\": {\"nota\": 9.6, \"defeito\": \"nao especifica regra unica de datacao do inicio do evento quando multiplos indicadores convergem em meses diferentes, gerando ambiguidade na janela 24-48m\"}, \"A2\": {\"nota\": 9.1, \"defeito\": \"nao estabelece parametros minimos obrigatorios de amplitude e duracao para datacao de cada ciclo (negocios, credito, commodities, politico-orcamentario), deixando a integracao dependente de cada estudo\"}, \"A3\": {\"nota\": 9.4, \"defeito\": \"nao fixa limiares numericos para hiato credito/PIB e inclinacao da curva de juros que definam sinal de alerta, deixando a criterio de cada estudo\"}, \"A4\": {\"nota\": 9.5, \"defeito\": \"nao estabelece limiares numericos de divida bruta/PIB ou (r-g) para classificar insustentabilidade fiscal, nem regra para diferenciar estresse domestico e externo\"}, \"A5\": {\"nota\": 9.4, \"defeito\": \"nao fixa limiares numericos para indice de pressao cambial, reservas em meses de importacao ou desalinhamento cambial que definam alerta no horizonte 24-48m\"}, \"A6\": {\"nota\": 9.7, \"defeito\": \"nao estabelece limiares numericos de DSR familiar ou ICR corporativo que definam fragilidade, nem fontes publicas detalhadas para todos os paises comparaveis alem de CEDLAS/World Bank\"}, \"A7\": {\"nota\": 9.6, \"defeito\": \"nao fixa limiares numericos de polarizacao, fragmentacao legislativa ou independencia do BC que definam sinal de alerta institucional\"}, \"A8\": {\"nota\": 9.5, \"defeito\": \"nao especifica tamanho minimo de janela rolante/expansiva nem testes formais de estabilidade de parametros entre regimes cambiais e monetarios\"}, \"A9\": {\"nota\": 9.3, \"defeito\": \"nao define data de corte de busca, periodo de publicacao nem numero minimo de hits por string, deixando esses parametros para o protocolo do pesquisador\"}, \"A10\": {\"nota\": 9.7, \"defeito\": \"nao especifica procedimento para resolver divergencia entre metadados do DOI e conteudo do texto completo, nem ferramenta de gerenciamento de referencias para deduplicacao\"}}\nPARA_10_FALTA | A2 | Definir parametros minimos obrigatorios de amplitude e duracao para cada ciclo (negocios, credito, commodities, politico-orcamentario) e regra de integracao quando sinais conflitam.\nPARA_10_FALTA | A2 | Especificar metodo de datacao padrao para ciclo de negocios (ex.: Harding-Pagan ou CODACE) com criterio de pico-vale uniforme entre estudos.\nPARA_10_FALTA | A2 | Estabelecer parametros de hiato credito/PIB (desvio padrao e janela de filtro) para identificar fase de expansao ou desalavancagem.\nPARA_10_FALTA | A2 | Definir filtro unilateral ou z-score para ciclo de commodities com variacao minima de termos de troca em 12/36 meses.\nPARA_10_FALTA | A2 | Criar protocolo para ciclo politico-orcamentario que inclua ano eleitoral, clausulas de escape e viés de projetacao fiscal com datas fixas.\nPARA_10_FALTA | A2 | Registrar defasagem em meses entre picos e vales dos ciclos e metrica de sincronizacao (correlacao de hiatos ou co-movimento) em comparacoes cross-country.\nPARA_10_FALTA | A2 | Exigir classificacao da fase (inicio, pico, vale) de cada ciclo na data de inicio do evento, com fonte e metodo de datacao.\nPARA_10_FALTA | A2 | Diferenciar ciclo de credito financeiro (8 a 15 anos) do ciclo de negocios (3 a 5 anos) com criterio de desacoplamento quando desalavancagem coincide com vale do ciclo de negocios.\nPARA_10_FALTA | A2 | Estabelecer regra para classificar o estudo como \"nao mensuravel\" quando nao operacionalizar sobreposicao de ciclos, sem exclui-lo automaticamente.\nPARA_10_FALTA | A2 | Definir limiar de amplitude minima (ex.: desvio padrao do PIB) e duracao minima (trimestres) para cada ciclo, aplicavel a todos os paises da amostra.",
+   "status": "recebida"
+  }
+ ],
+ "valido": true,
+ "concluido": true,
+ "notas": {
+  "A1": {
+   "nota": 9.6,
+   "defeito": "nao especifica regra unica de datacao do inicio do evento quando multiplos indicadores convergem em meses diferentes, gerando ambiguidade na janela 24-48m"
+  },
+  "A2": {
+   "nota": 9.1,
+   "defeito": "nao estabelece parametros minimos obrigatorios de amplitude e duracao para datacao de cada ciclo (negocios, credito, commodities, politico-orcamentario), deixando a integracao dependente de cada estudo"
+  },
+  "A3": {
+   "nota": 9.4,
+   "defeito": "nao fixa limiares numericos para hiato credito/PIB e inclinacao da curva de juros que definam sinal de alerta, deixando a criterio de cada estudo"
+  },
+  "A4": {
+   "nota": 9.5,
+   "defeito": "nao estabelece limiares numericos de divida bruta/PIB ou (r-g) para classificar insustentabilidade fiscal, nem regra para diferenciar estresse domestico e externo"
+  },
+  "A5": {
+   "nota": 9.4,
+   "defeito": "nao fixa limiares numericos para indice de pressao cambial, reservas em meses de importacao ou desalinhamento cambial que definam alerta no horizonte 24-48m"
+  },
+  "A6": {
+   "nota": 9.7,
+   "defeito": "nao estabelece limiares numericos de DSR familiar ou ICR corporativo que definam fragilidade, nem fontes publicas detalhadas para todos os paises comparaveis alem de CEDLAS/World Bank"
+  },
+  "A7": {
+   "nota": 9.6,
+   "defeito": "nao fixa limiares numericos de polarizacao, fragmentacao legislativa ou independencia do BC que definam sinal de alerta institucional"
+  },
+  "A8": {
+   "nota": 9.5,
+   "defeito": "nao especifica tamanho minimo de janela rolante/expansiva nem testes formais de estabilidade de parametros entre regimes cambiais e monetarios"
+  },
+  "A9": {
+   "nota": 9.3,
+   "defeito": "nao define data de corte de busca, periodo de publicacao nem numero minimo de hits por string, deixando esses parametros para o protocolo do pesquisador"
+  },
+  "A10": {
+   "nota": 9.7,
+   "defeito": "nao especifica procedimento para resolver divergencia entre metadados do DOI e conteudo do texto completo, nem ferramenta de gerenciamento de referencias para deduplicacao"
+  }
+ }
+}
