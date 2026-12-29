@@ -286,6 +286,7 @@ def reverificar(C, regua, st):
 def familia(lab):
     """Mesmo modelo em provedores diferentes e um jurado so."""
     n = lab.split(':', 1)[1].lower().split('/')[-1]
+    n = re.sub(r'(:free|-free)$', '', n)
     n = re.sub(r':free$|-free$|-uncensored|-\d{4}(?=$|-)|-120b-a12b|-\d+b(?:-it)?$|-0731|-1214', '', n)
     return n.replace('qwen4-35b-a3b', 'qwen4-35b')
 
