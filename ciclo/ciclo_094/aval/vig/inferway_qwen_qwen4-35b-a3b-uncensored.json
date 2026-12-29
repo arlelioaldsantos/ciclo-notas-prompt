@@ -1,0 +1,54 @@
+{
+ "label": "inferway:qwen/qwen4-35b-a3b-uncensored",
+ "tentativas": [
+  {
+   "t": "28/12 23:16:18",
+   "texto": "{\"A1\": {\"nota\": 8.7, \"defeito\": \"A definição de horizonte mede a distância entre a disponibilidade do indicador e o início do evento, mas não fixa regra para estudos que datam o horizonte a partir do pico/ano-base da previsão nem trata sobreposições entre faixas (ex.: janela 18-30 meses ou '24-42 meses'); também não ancora 'grande recessão' em hiato do produto ou percentis de growth-at-risk.\"}, \"A2\": {\"nota\": 8.0, \"defeito\": \"Não exige critérios operacionais de datação das fases de cada ciclo (Bry-Boschan, filtro HP, tendência) nem registro de hiato do produto/crescimento potencial; a tese de desacoplamento entre ciclo de crédito e ciclo de negócios é afirmada como hipótese sem teste nem métrica de desacoplamento.\"}, \"A3\": {\"nota\": 7.6, \"defeito\": \"B3 e B4 são os blocos mais curtos do prompt: sem detalhamento obrigatório, sem limiares, sem sinal esperado/horizonte por variável e sem indicadores de solidez bancária (NPL, capital adequacy, Z-score, loan/deposit, spreads de funding).\"}, \"A4\": {\"nota\": 8.4, \"defeito\": \"Faltam métricas explícitas de sustentabilidade da dívida (IMF LDA, déficit primário estabilizador, trajetória alternativa de dívida), dívidas contingentes de estatais e governos subnacionais e passivos previdenciários implícitos.\"}, \"A5\": {\"nota\": 7.8, \"defeito\": \"Sem índice composto de condições financeiras globais (FCVI) e sem medidas de exposição específica do país-alvo (cesta de exportações, demanda chinesa, participação por parceiro), além de FDI, remessas e composição cambial da dívida externa.\"}, \"A6\": {\"nota\": 7.9, \"defeito\": \"Numeração inconsistente: B6/B7 = empresas, famílias e emprego na seção 3, mas B7 = 'investimento, produtividade e empresas' nas cotas, e não há nenhum indicador de investimento/produtividade (fixação de capital bruto, TFP, capital/trabalho) exigido em lugar algum.\"}, \"A7\": {\"nota\": 8.6, \"defeito\": \"Não exige estratégia de identificação causal para as variáveis políticas (instrumentos, estudos de evento, regressões com efeitos fixos por país) nem inclui indicadores de desordem social, capacidade estatal e populismo como antecedentes.\"}, \"A8\": {\"nota\": 8.3, \"defeito\": \"Não pede testes de comparação entre modelos (Diebold-Mariano), combinação/averaging de previsões nem a função de perda assimétrica usada para calibrar limiares de alarme; também não exige registro do número de países/episódios fora da amostra.\"}, \"A9\": {\"nota\": 8.5, \"defeito\": \"Sem fluxo tipo PRISMA com contagens por estágio (identificação, triagem por título/resumo, elegibilidade, inclusão) e sem bases de citações relevantes (Scopus, Web of Science, EconLit) nem critério de rastreio de citações.\"}, \"A10\": {\"nota\": 8.8, \"defeito\": \"Não exige registrar data da busca e versão das bases nem formato de citação normalizado do produto final; as regras de verificação não dizem o que fazer com estudos atrás de paywall ou sem DOI (apenas URL de repositório).\"}}\n\nPARA_10_FALTA | A3 | Falta exigir métricas de solidez bancária como antecedentes obrigatórios em B4: inadimplência/NPL por setor, capital adequacy, Z-score bancário e loan/deposit ratio.\nPARA_10_FALTA | A3 | Falta definir limiares operacionais para o hiato crédito/PIB (ex.: 2 p.p. acima da tendência, padrão Drehmann-Jorgensen) em vez de apenas nomear a variável.\nPARA_10_FALTA | A3 | Falta exigir a decomposição do crédito por segmento (pessoal, empresarial, imobiliário, micro/pequena empresa) com fonte e frequência de publicação.\nPARA_10_FALTA | A3 | Falta incluir spreads interbancários, custo de funding e spread de CDS bancários como indicadores de estresse do sistema financeiro.\nPARA_10_FALTA | A3 | Falta exigir o registro explícito da proporção de crédito em moeda estrangeiro sem hedge e sua evolução 24-48 meses antes do evento.\nPARA_10_FALTA | A3 | Falta pedir métricas de alavancagem do sistema bancário (loans/deposits, leverage ratio) com série temporal e defasagem de publicação declarada.\nPARA_10_FALTA | A3 | Falta exigir o registro do regime de política monetária (metas de inflação, flutuação, câmbio administrado) como variável de controle em B3.\nPARA_10_FALTA | A3 | Falta incluir a taxa de juros real ex ante (juro nominal menos expectativa de inflação) como indicador obrigatório de B3, e não apenas o juro real realizado.\nPARA_10_FALTA | A3 | Falta pedir índices compostos de condições financeiras (IFCI do FMI, financial conditions index nacional) com composição e periodicidade explicitadas.\nPARA_10_FALTA | A3 | Falta exigir a identificação da fonte e da defasagem de publicação do crédito não bancário/shadow banking (BIS, FSB, dados nacionais).\nPARA_10_FALTA | A3 | Falta incluir medidas de interconexão bancária (exposições interbancárias, medidas de rede, concentração por contraparte) com métrica operacional.\nPARA_10_FALTA | A3 | Falta exigir, para cada variável de B3 e B4, os campos 'sinal esperado' e 'horizonte testado', como já é obrigatório em B10 e B6/B7.\nPARA_10_FALTA | A3 | Falta definir fallbacks obrigatórios para B3/B4 quando não houver dados setoriais (ex.: SCR do BC, CEMLA, relatórios financeiros do BIS).\nPARA_10_FALTA | A3 | Falta pedir a interação quantitativa entre aperto monetário, crescimento do crédito e dívida soberana, com registro de coeficientes e sinais.\nPARA_10_FALTA | A3 | Falta exigir métricas de sensibilidade do sistema bancário a choque de juros (duration gap, repricing, proporção de taxas flutuantes).\nPARA_10_FALTA | A3 | Falta incluir a dinâmica de depósitos (fuga de depósitos, custo médio dos depósitos, concentração por depositante) como antecedente de crise bancária.\nPARA_10_FALTA | A3 | Falta exigir o registro da defasagem de publicação de cada série de B3/B4 (ex.: crédito do BC com 40-60 dias) para o cálculo correto do horizonte.\nPARA_10_FALTA | A3 | Falta definir critério de inclusão/exclusão específico para estudos de B3/B4 e justificar a cota mínima de 12 (B3) e 22 (B4) por mecanismo de transmissão.\nPARA_10_FALTA | A3 | Falta pedir o registro do limiar de alarme usado por cada estudo em B3/B4 (z-score, percentil, regra de sinal) e sua taxa de falsos alarmes associada.\nPARA_10_FALTA | A3 | Falta exigir a comparação entre modelos de B3/B4 e benchmarks (regra simples, média histórica) para avaliar o valor incremental dos indicadores monetários e de crédito.",
+   "status": "recebida"
+  }
+ ],
+ "valido": true,
+ "concluido": true,
+ "notas": {
+  "A1": {
+   "nota": 8.7,
+   "defeito": "A definição de horizonte mede a distância entre a disponibilidade do indicador e o início do evento, mas não fixa regra para estudos que datam o horizonte a partir do pico/ano-base da previsão nem trata sobreposições entre faixas (ex.: janela 18-30 meses ou '24-42 meses'); também não ancora 'grande recessão' em hiato do produto ou percentis de growth-at-risk."
+  },
+  "A2": {
+   "nota": 8.0,
+   "defeito": "Não exige critérios operacionais de datação das fases de cada ciclo (Bry-Boschan, filtro HP, tendência) nem registro de hiato do produto/crescimento potencial; a tese de desacoplamento entre ciclo de crédito e ciclo de negócios é afirmada como hipótese sem teste nem métrica de desacoplamento."
+  },
+  "A3": {
+   "nota": 7.6,
+   "defeito": "B3 e B4 são os blocos mais curtos do prompt: sem detalhamento obrigatório, sem limiares, sem sinal esperado/horizonte por variável e sem indicadores de solidez bancária (NPL, capital adequacy, Z-score, loan/deposit, spreads de funding)."
+  },
+  "A4": {
+   "nota": 8.4,
+   "defeito": "Faltam métricas explícitas de sustentabilidade da dívida (IMF LDA, déficit primário estabilizador, trajetória alternativa de dívida), dívidas contingentes de estatais e governos subnacionais e passivos previdenciários implícitos."
+  },
+  "A5": {
+   "nota": 7.8,
+   "defeito": "Sem índice composto de condições financeiras globais (FCVI) e sem medidas de exposição específica do país-alvo (cesta de exportações, demanda chinesa, participação por parceiro), além de FDI, remessas e composição cambial da dívida externa."
+  },
+  "A6": {
+   "nota": 7.9,
+   "defeito": "Numeração inconsistente: B6/B7 = empresas, famílias e emprego na seção 3, mas B7 = 'investimento, produtividade e empresas' nas cotas, e não há nenhum indicador de investimento/produtividade (fixação de capital bruto, TFP, capital/trabalho) exigido em lugar algum."
+  },
+  "A7": {
+   "nota": 8.6,
+   "defeito": "Não exige estratégia de identificação causal para as variáveis políticas (instrumentos, estudos de evento, regressões com efeitos fixos por país) nem inclui indicadores de desordem social, capacidade estatal e populismo como antecedentes."
+  },
+  "A8": {
+   "nota": 8.3,
+   "defeito": "Não pede testes de comparação entre modelos (Diebold-Mariano), combinação/averaging de previsões nem a função de perda assimétrica usada para calibrar limiares de alarme; também não exige registro do número de países/episódios fora da amostra."
+  },
+  "A9": {
+   "nota": 8.5,
+   "defeito": "Sem fluxo tipo PRISMA com contagens por estágio (identificação, triagem por título/resumo, elegibilidade, inclusão) e sem bases de citações relevantes (Scopus, Web of Science, EconLit) nem critério de rastreio de citações."
+  },
+  "A10": {
+   "nota": 8.8,
+   "defeito": "Não exige registrar data da busca e versão das bases nem formato de citação normalizado do produto final; as regras de verificação não dizem o que fazer com estudos atrás de paywall ou sem DOI (apenas URL de repositório)."
+  }
+ }
+}

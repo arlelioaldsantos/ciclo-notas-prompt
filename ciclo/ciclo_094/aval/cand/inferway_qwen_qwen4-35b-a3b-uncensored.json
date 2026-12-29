@@ -1,0 +1,54 @@
+{
+ "label": "inferway:qwen/qwen4-35b-a3b-uncensored",
+ "tentativas": [
+  {
+   "t": "28/12 23:14:51",
+   "texto": "{\"A1\": {\"nota\": 8.5, \"defeito\": \"Não define se um estudo que testa apenas 24-36 meses (H2 isolado) conta como serve_24_48m='sim', nem exige registro da data de fim e da duração do evento, apenas do início.\"}, \"A2\": {\"nota\": 8.5, \"defeito\": \"Não exige registro da cronologia de ciclos efetivamente usada por país (Bry-Boschan, Markov-switching, CODACE/OECD) nem definição operacional de hiato do produto/produto potencial como campo obrigatório.\"}, \"A3\": {\"nota\": 7.0, \"defeito\": \"B3 e B4 têm uma linha cada, sem datasets canônicos de crise bancária (Laeven-Valencia), tipologias de boom de crédito, medidas de risco sistêmico (CoVaR/MES) ou variáveis macroprudenciais.\"}, \"A4\": {\"nota\": 8.0, \"defeito\": \"Omite dívida subnacional e contingentes de estatais, dinâmica previdenciária e a exigência de uma análise de sustentabilidade formal (IMC-DSA/Artigo IV) como campo obrigatório.\"}, \"A5\": {\"nota\": 7.5, \"defeito\": \"Não ancora B5/B8 em conjuntos canônicos de vulnerabilidade externa (Ghosh-Kamtinsky-Patel, EWS do FMI) nem exige decomposição do choque de commodity em preço x volume e concentração geográfica.\"}, \"A6\": {\"nota\": 8.0, \"defeito\": \"Não nomeia bases micro cross-country (Enterprise Surveys, Orbis/Amadeus, BIS debt) nem exige indicadores de fluxo do mercado de trabalho (contratação/demissão, realocação de emprego).\"}, \"A7\": {\"nota\": 8.5, \"defeito\": \"Faltam índices de retrocesso democrático/regime (V-Dem Democracy, Polity) e medidas de desordem social/protestos, além de estudos-âncora que ancorem o bloco.\"}, \"A8\": {\"nota\": 8.0, \"defeito\": \"Não exige comparação com benchmarks (naive/AR) nem teste formal de superioridade preditiva (Diebold-Mariano), nem especificação de função de perda assimétrica.\"}, \"A9\": {\"nota\": 8.0, \"defeito\": \"Sem protocolo PRISMA/avaliação de risco de viés e triagem dupla com confiabilidade interavaliadores; faltam bases-chave (Scopus, Web of Science, EconLit) e campos de busca por string.\"}, \"A10\": {\"nota\": 8.5, \"defeito\": \"A 'Matriz de conformidade' final é autoavaliação, não instrução operacional, e a tabela de extração não exige data da busca/verificação por linha.\"}}\n\nPARA_10_FALTA | A3 | Nomear explicitamente os datasets de crise bancária/financeira de referência (Laeven-Valencia, Laeven-Lundia) como fonte obrigatória de datação de eventos no bloco B4.\nPARA_10_FALTA | A3 | Exigir o registro da tipologia do boom de crédito (crédito-led, imobiliário, atacado/wholesale) em cada estudo incluído em B4.\nPARA_10_FALTA | A3 | Incluir medidas de risco sistêmico (CoVaR, ΔCoVaR, MES, SRISK) com definição operacional, transformação e sinal esperado antes da crise.\nPARA_10_FALTA | A3 | Especificar o método de cálculo do hiato crédito/PIB (HP unilateral, filtro de Brunner et al., Drehmann-Trestler) como campo obrigatório de extração.\nPARA_10_FALTA | A3 | Exigir registro dos índices de condições financeiras (FCI) usados, com seus componentes e pesos, e a fonte do índice.\nPARA_10_FALTA | A3 | Adicionar variáveis macroprudenciais (LTV, LCR, NSFR, provisionamento, reservas obrigatórias, contraciclicalidade) como indicadores antecedentes testáveis.\nPARA_10_FALTA | A3 | Nomear as fontes de crédito setorial e cambial (SCR do BCB, BIS credit-to-GDP, CEMLA) para os indicadores de B4 em emergentes.\nPARA_10_FALTA | A3 | Definir limiares explícitos para inadimplência e ativos problemáticos (NPL ratio) que caracterizem estresse pré-crise bancária.\nPARA_10_FALTA | A3 | Incluir indicadores do mercado monetário e interbancário (spread interbancário-Selic, volume negociado, EONIA/CETES) como sinais de tensão financeira.\nPARA_10_FALTA | A3 | Exigir registro das séries de expectativas de juros e inflação com fonte identificada (Focus do BCB, surveys do FMI/Consensus Economics).\nPARA_10_FALTA | A3 | Pedir a curva de juros real (termo real de nx anos) e a decomposição Fisher nominal-real como indicadores de B3.\nPARA_10_FALTA | A3 | Adicionar métricas de funding e liquidez bancária (loan/deposit ratio, participação de funding de atacado, dependência de depósito público).\nPARA_10_FALTA | A3 | Incluir indicadores de estrutura e concentração bancária (HHI de ativos, quota de mercado dos cinco maiores) como variável de fragilidade.\nPARA_10_FALTA | A3 | Exigir registro da posição cambial aberta do sistema bancário e do mismatch de moeda (FX open position / short-term FX to total loans).\nPARA_10_FALTA | A3 | Incluir crédito habitacional e preços de imóveis com relação LTV média como canal de transmissão de 24-48 meses.\nPARA_10_FALTA | A3 | Definir proxy operacional de crédito não bancário/shadow banking (crédito de securitizadoras, fintechs, leasing, factoring) com fonte.\nPARA_10_FALTA | A3 | Cobrir a intermediação não bancária tradicional (seguradoras, fundos de pensão, BNDES e bancos públicos de desenvolvimento) como parte de B4.\nPARA_10_FALTA | A3 | Exigir que o estudo registre teste de antecedência causal entre crédito e produto (Granger, impulse response, VAR) e não apenas correlação.\nPARA_10_FALTA | A3 | Pedir comparação de desempenho de EWS financeiros contra benchmarks (sinal único, probit, modelo AR) com métricas reportadas por horizonte.\nPARA_10_FALTA | A3 | Exigir o registro do limiar de alarme e da janela de validade do sinal (signal window, meses de antecedência do alarme) em cada estudo de B3/B4.",
+   "status": "recebida"
+  }
+ ],
+ "valido": true,
+ "concluido": true,
+ "notas": {
+  "A1": {
+   "nota": 8.5,
+   "defeito": "Não define se um estudo que testa apenas 24-36 meses (H2 isolado) conta como serve_24_48m='sim', nem exige registro da data de fim e da duração do evento, apenas do início."
+  },
+  "A2": {
+   "nota": 8.5,
+   "defeito": "Não exige registro da cronologia de ciclos efetivamente usada por país (Bry-Boschan, Markov-switching, CODACE/OECD) nem definição operacional de hiato do produto/produto potencial como campo obrigatório."
+  },
+  "A3": {
+   "nota": 7.0,
+   "defeito": "B3 e B4 têm uma linha cada, sem datasets canônicos de crise bancária (Laeven-Valencia), tipologias de boom de crédito, medidas de risco sistêmico (CoVaR/MES) ou variáveis macroprudenciais."
+  },
+  "A4": {
+   "nota": 8.0,
+   "defeito": "Omite dívida subnacional e contingentes de estatais, dinâmica previdenciária e a exigência de uma análise de sustentabilidade formal (IMC-DSA/Artigo IV) como campo obrigatório."
+  },
+  "A5": {
+   "nota": 7.5,
+   "defeito": "Não ancora B5/B8 em conjuntos canônicos de vulnerabilidade externa (Ghosh-Kamtinsky-Patel, EWS do FMI) nem exige decomposição do choque de commodity em preço x volume e concentração geográfica."
+  },
+  "A6": {
+   "nota": 8.0,
+   "defeito": "Não nomeia bases micro cross-country (Enterprise Surveys, Orbis/Amadeus, BIS debt) nem exige indicadores de fluxo do mercado de trabalho (contratação/demissão, realocação de emprego)."
+  },
+  "A7": {
+   "nota": 8.5,
+   "defeito": "Faltam índices de retrocesso democrático/regime (V-Dem Democracy, Polity) e medidas de desordem social/protestos, além de estudos-âncora que ancorem o bloco."
+  },
+  "A8": {
+   "nota": 8.0,
+   "defeito": "Não exige comparação com benchmarks (naive/AR) nem teste formal de superioridade preditiva (Diebold-Mariano), nem especificação de função de perda assimétrica."
+  },
+  "A9": {
+   "nota": 8.0,
+   "defeito": "Sem protocolo PRISMA/avaliação de risco de viés e triagem dupla com confiabilidade interavaliadores; faltam bases-chave (Scopus, Web of Science, EconLit) e campos de busca por string."
+  },
+  "A10": {
+   "nota": 8.5,
+   "defeito": "A 'Matriz de conformidade' final é autoavaliação, não instrução operacional, e a tabela de extração não exige data da busca/verificação por linha."
+  }
+ }
+}

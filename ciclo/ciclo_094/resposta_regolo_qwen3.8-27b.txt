@@ -1,0 +1,265 @@
+We need answer in Portuguese. User asks: propose surgical revisions in edit blocks, max 8, correcting defects from weakest areas (first list is weakest). Angle suggested: S4: Mecanismos de transmissao: explique por que empresas, familias, emprego, politica e instituicoes antecedem grandes recessoes em 24 a 48 meses (canais, defasagens, estoques acumulados) e converta isso em instrucoes de busca e de extracao verificaveis.
+
+Need output only edit blocks, not full prompt. Need locate exact text from current prompt with at least one full sentence. Need preserve rest. Need not remove mandatory sections, B0-B11, H0-H3/HX, table columns, search languages. Need no invented studies/authors/DOIs/URLs/numbers not in prompt. Can cite public data sources. Need concrete and verifiable changes.
+
+We need choose edits. Weakest areas: A2 macro e ciclos (8.68), A9 estrategia busca (8.69), A5 externo (8.77), A6 empresas familias emprego (8.82), A3 monetaria (8.82), A7 politica (8.88), A4 fiscal (8.93), A8 econometria (8.95), A10 (9.10), A1 (9.30). But angle S4: mechanisms transmission: explain why companies, families, employment, politics and institutions precede large recessions in 24-48 months (channels, lags, accumulated stocks) and convert into search and extraction instructions. So likely focus on A6 and A7, maybe A2/A5? The task says correct defects from weakest areas (first list is weakest). But angle suggested S4. Need maybe prioritize A2 and A9? However angle S4 specifically mechanisms for companies/families/employment/politics/institutions. That maps to A6 and A7, not weakest but requested angle. Need maybe include edits in B6/B7 and B10, plus search strings and extraction table? But cannot remove columns; can add instructions in section 3, 6, 8? Need max 8 blocks.
+
+Need exact snippets from prompt. We can use INSERIR_DEPOIS after exact sentence. Need at least one full sentence in locate. For substitution, exact snippet. Need ensure exact copy. Let's identify relevant exact text.
+
+Current prompt has:
+"3. BLOCOS DE INDICADORES E MECANISMOS DE TRANSMISSÃO DE 24 A 48 MESES
+Para cada indicador registre: bloco, nome, fonte pública, frequência, defasagem típica de publicação, transformação (nível, variação em 12 ou 36 meses, desvio da tendência com filtro unilateral, hiato, razão sobre PIB, z-score), sinal esperado antes da crise e horizonte testado. Para 24 a 48 meses, priorize ESTOQUE e desequilíbrio acumulado (alavancagem, dívida, desalinhamento cambial, composição da dívida), explicando o mecanismo de transmissão e defasagem de reação."
+
+Could insert after this a general mechanism requirement for B6/B7/B10? But angle S4. Need explain why companies, families, employment, politics and institutions precede recessions in 24-48 months (channels, lags, accumulated stocks) and convert into search/extraction instructions.
+
+Maybe edit B6/B7 mechanism:
+Current:
+"B6/B7 — EMPRESAS, FAMÍLIAS E EMPREGO (DETALHAMENTO OBRIGATÓRIO DE FRAGILIDADE, INFORMALIDADE E FALLBACKS)
+Mecanismo de transmissão 24-48m: A deterioração do balanço microeconômico (acúmulo de dívidas a juros altos, compressão de margens e rigidez no emprego) é um processo de gestação lenta. O comprometimento financeiro inicial não gera inadimplência imediata, mas exaure a capacidade de absorção de choques de empresas e famílias 2 a 4 anos antes do colapso."
+Could substitute with more explicit channels, lags, accumulated stocks, and extraction fields. But cannot add table columns? It says não remova colunas da tabela; can we add columns? It says preserve columns? "Não remova seções obrigatórias, blocos B0 a B11, horizontes H0 a H3 e HX, colunas da tabela nem os idiomas de busca." It doesn't explicitly forbid adding columns, but safer not to alter table columns. We can add instructions in section 3 or 8 to record in existing columns (indicadores_testados, principais_achados, observacoes). Need not add new columns.
+
+Need exact snippet for B6/B7 mechanism. Could replace:
+"Mecanismo de transmissão 24-48m: A deterioração do balanço microeconômico (acúmulo de dívidas a juros altos, compressão de margens e rigidez no emprego) é um processo de gestação lenta. O comprometimento financeiro inicial não gera inadimplência imediata, mas exaure a capacidade de absorção de choques de empresas e famílias 2 a 4 anos antes do colapso."
+with expanded:
+"Mecanismo de transmissão 24-48m: A deterioração do balanço microeconômico (acúmulo de dívidas a juros altos, compressão de margens e rigidez no emprego) é um processo de gestação lenta. O comprometimento financeiro inicial não gera inadimplência imediata, mas exaure a capacidade de absorção de choques de empresas e famílias 2 a 4 anos antes do colapso. Registre, para cada indicador de B6/B7, o canal específico (acumulação de dívida, queda de margem, rigidez de emprego, transição formal-informal, queda de consumo de duráveis), a defasagem esperada entre o acúmulo do estoque e o evento (24 a 48 meses), e a evidência de que o mesmo padrão não ocorre em períodos sem crise. Na extração, use as colunas existentes: indicadores_testados para o estoque/canal; principais_achados para a defasagem e o sinal; caso_sem_crise para o contraste; observacoes para a fonte pública e limitação."
+This is concrete. But need not invent numbers? 24-48 already in prompt. 2 a 4 anos already. OK.
+
+B10 mechanism:
+Current:
+"B10 POLÍTICA E INSTITUIÇÕES — OPERACIONALIZAÇÃO, INTERAÇÃO E PROTOCOLO DE DADOS (DETALHAMENTO OBRIGATÓRIO)
+Mecanismo de transmissão 24-48m: Deteriorações institucionais e instabilidade política corroem a capacidade de resposta a choques fiscais e macroeconômicos, afetam o horizonte de investimento produtivo e desancoram expectativas antes que a crise produtiva se materialize."
+Could replace with explicit channels and extraction:
+"Mecanismo de transmissão 24-48m: Deteriorações institucionais e instabilidade política corroem a capacidade de resposta a choques fiscais e macroeconômicos, afetam o horizonte de investimento produtivo e desancoram expectativas antes que a crise produtiva se materialize. Registre, para cada indicador de B10, o canal específico (perda de governabilidade, incerteza de política, descumprimento de regras fiscais, turnover do BC, polarização), a defasagem esperada entre a deterioração institucional e o evento (24 a 48 meses), e a evidência de contraste com períodos sem crise. Na extração, use as colunas existentes: indicadores_testados para a métrica institucional; principais_achados para o canal e a defasagem; caso_sem_crise para o contraste; observacoes para a fonte pública e limitação."
+
+Need also search instructions. Section 6 has strings. Could insert after "Aplique variações das strings para incluir B10 e B6/B7 e o contraste com não crise, acrescentando termos como "false alarms", "missed crises", "no crisis", "successful prevention", "tranquil periods". Registre a literatura cinzenta..." Add terms for mechanisms? But languages? It says preserve search languages. We can add terms in existing languages? Need not remove. Could insert after that sentence:
+"Para B6/B7 e B10, inclua strings que capturem mecanismos de estoque e defasagem, por exemplo: em inglês, "balance sheet deterioration", "credit accumulation", "debt overhang", "zombie firms", "household debt service", "informality transition", "political uncertainty", "institutional deterioration", "fiscal rule violation", "central bank turnover"; em português, "deterioração de balanços", "acumulação de dívida", "empresas zumbis", "serviço da dívida das famílias", "transição formal-informal", "incerteza de política econômica", "deterioração institucional", "descumprimento de regra fiscal", "turnover do banco central"; em espanhol, "deterioración de balances", "acumulación de deuda", "empresas zombis", "servicio de la deuda de los hogares", "transición formal-informal", "incertidumbre de política", "deterioración institucional", "incumplimiento de reglas fiscales", "rotación del banco central". Registre a string exata e os hits em observacoes."
+But need not invent? These are terms, not studies. OK. But maybe too long. Need max 8 blocks. Could be one insertion.
+
+Need also extraction table? Could insert after "campo "observacoes": inclua strings de busca que localizaram o estudo, filtros, base e contagem de hits, além de qualquer nota de protocolo." Add:
+"Para estudos de B6/B7 e B10, a coluna observacoes deve registrar também: canal de transmissão, defasagem estimada entre estoque/deterioração e evento, e se o padrão foi contrastado com período sem crise."
+This is concrete. But maybe duplicate with previous. Could be useful.
+
+Need address A2 weakest: cycle integration metrics. Angle S4 maybe not, but task says correct defects from weakest areas. We should include at least one edit for A2 and A9? The angle suggested S4, but maybe we can combine. Need max 8. We can do 5-6 blocks: A2 cycle metrics, A9 search saturation/external DOI list, A5 B1/B5/B8 mechanisms, A6 B6/B7 mechanism, A7 B10 mechanism, search strings, extraction observacoes. But max 8. Need prioritize weakest: A2, A9, A5, A6, A3, A7. But angle S4 focuses A6/A7. Maybe include A2 and A9 because weakest. Need ensure exact snippets.
+
+Let's inspect prompt exact text for A2:
+"INTEGRAÇÃO DE CICLOS ECONÔMICOS E FINANCEIROS:
+O estudo deve especificar como diferentes ciclos (ciclo de negócios, ciclo de crédito financeiro, ciclo de commodities e ciclo político-orçamentário) se sobrepõem e interagem. Registre se a crise resulta do desacoplamento entre o ciclo de crédito (mais longo, 8 a 15 anos) e o ciclo de negócios (mais curto, 3 a 5 anos), gerando desaceleração severa quando a fase de desalavancagem coincide com o vale do ciclo de negócios. Exija, quando o estudo permitir, métricas operacionais de datação de cada ciclo (ex.: hiato crédito/PIB para o ciclo de crédito; pico-vale para o ciclo de negócios; termos de troca para o ciclo de commodities; ano eleitoral e regras fiscais para o político-orçamentário). Se o estudo não operacionalizar a sobreposição, registre "não mensurável" e especifique a lacuna."
+Could replace last sentence or insert after. Need exact snippet at least one full sentence. Could insert after "Se o estudo não operacionalizar a sobreposição, registre "não mensurável" e especifique a lacuna." Add:
+"Quando o estudo permitir, registre também a defasagem específica entre ciclos (meses entre pico de crédito e vale do ciclo de negócios; meses entre choque de termos de troca e deterioração fiscal; meses entre ano eleitoral e mudança de regra fiscal) e a fase do ciclo como variável preditiva com horizonte 24 a 48 meses, não apenas como contexto. Para emergentes similares ao Brasil, registre a interação do ciclo de crédito com o ciclo de commodities e o ciclo político-orçamentário, indicando se a sobreposição aumenta a probabilidade de grande recessão ou colapso."
+This addresses A2. Need not invent numbers? 24-48 existing. OK.
+
+A9: Section 6/7. Need exact snippet. Section 6 protocol:
+"PROTOCOLO DE BUSCA COM STRINGS E FILTROS:
+Para cada combinação de bloco/evento/horizonte/país, documente:
+  (i) a string booleana utilizada, com aspas e operadores AND/OR, por exemplo: ("early warning" OR "leading indicators") AND ("currency crisis" OR "sudden stops") AND (Brazil OR "Latin America" OR "emerging markets") AND ("24 months" OR "48 months" OR horizon);
+  (ii) filtros aplicados (idioma, tipo de publicação, período de publicação);
+  (iii) número de resultados obtidos e quantos foram triados;
+  (iv) base consultada. Esse registro é obrigatório na coluna "observacoes" ou em lista anexa ao lote.
+Aplique variações das strings para incluir B10 e B6/B7 e o contraste com não crise, acrescentando termos como "false alarms", "missed crises", "no crisis", "successful prevention", "tranquil periods". Registre a literatura cinzenta (FMI Working Papers, BIS Papers, OCDE Economics Working Papers, CEPAL, IPEA, Banco Central do Brasil, bancos centrais latino-americanos) além das bases acadêmicas."
+Could insert after "Esse registro é obrigatório na coluna "observacoes" ou em lista anexa ao lote." Add:
+"Antes da extração, registre também o período de cobertura da base, a janela temporal aplicada e a string exata por base. Adote regra de parada por saturação: se três strings consecutivas do mesmo bloco/evento não retornarem estudos únicos relevantes após triagem, registre a lacuna e mude para a próxima combinação. Estudos puramente descritivos, sem método ou sem contraste de horizonte, não contam para as cotas de evidência."
+This addresses A9. Need exact snippet: "Esse registro é obrigatório na coluna "observacoes" ou em lista anexa ao lote." is a full sentence? It is a sentence. Good.
+
+A5: B1 and B5/B8. Need exact snippets.
+B1:
+"B1 Externo: juros e taxas longas de economias desenvolvidas, índice do dólar, aversão a risco (VIX, prêmios de risco), fluxos de capital, conta corrente, balança de pagamentos detalhada (transferências de renda, serviços, erros e omissões), dívida externa de curto prazo sobre reservas, reservas em meses de importação e qualidade/liquidez das reservas internacionais, posição de investimento internacional, EMBI e CDS soberano. Para cada indicador, registre o mecanismo que o liga a uma defasagem de 24 a 48 meses (ex.: aperto de liquidez global, real apreciado e deterioração de conta corrente acumulando-se antes da crise)."
+Could replace last sentence with more explicit mechanism and lags:
+"Para cada indicador, registre o mecanismo que o liga a uma defasagem de 24 a 48 meses, especificando o canal e a defasagem de reação (ex.: dívida externa de curto prazo sobre reservas eleva a pressão de rolagem, reduz a cobertura de reservas e aumenta a probabilidade de colapso cambial; EMBI/CDS elevados encarecem o financiamento externo e amplificam a deterioração da conta corrente; aperto de liquidez global reduz fluxos e pressiona o câmbio antes da crise)."
+This is concrete. Need not invent thresholds. OK.
+
+B5:
+"B5 Câmbio: câmbio real e desalinhamento, volatilidade, reservas, intervenções, prêmio de risco cambial."
+Could replace with:
+"B5 Câmbio: câmbio real e desalinhamento (desvio do câmbio real em relação a PPP ou tendência de longo prazo, quando o estudo permitir), volatilidade, reservas, qualidade/liquidez das reservas (reservas líquidas sobre passivos de curto prazo, quando disponível), intervenções e prêmio de risco cambial. Registre o canal de transmissão e a defasagem de 24 a 48 meses entre desalinhamento, esgotamento de reservas e colapso cambial."
+This addresses A5. Need exact snippet one sentence? "B5 Câmbio: câmbio real e desalinhamento, volatilidade, reservas, intervenções, prêmio de risco cambial." It's a line, not full sentence? It lacks verb but maybe acceptable? Rule: trecho a localizar deve ser copiado EXATAMENTE do prompt atual, com pelo menos uma frase inteira. This line may not be a full sentence. Better include preceding? The block B5 is a single line. Could use "B5 Câmbio: câmbio real e desalinhamento, volatilidade, reservas, intervenções, prêmio de risco cambial." It's not a full sentence but maybe a phrase. Need at least one full sentence. Could locate a full sentence around? There is no full sentence in B5. Could use B8 line? "B8 Commodities e termos de troca: índices de commodities, termos de troca, petróleo, concentração de exportações; inclua choques de oferta e de demanda mundial e seus canais de transmissão." Also not full sentence. Could use section 3 intro full sentence and insert after? But for B5, maybe use "Para cada indicador registre: bloco, nome, fonte pública, frequência, defasagem típica de publicação, transformação (nível, variação em 12 ou 36 meses, desvio da tendência com filtro unilateral, hiato, razão sobre PIB, z-score), sinal esperado antes da crise e horizonte testado." and insert a general requirement for B5? But better to edit B1 full sentence. For B5, maybe use "Para 24 a 48 meses, priorize ESTOQUE e desequilíbrio acumulado (alavancagem, dívida, desalinhamento cambial, composição da dívida), explicando o mecanismo de transmissão e defasagem de reação." and insert after: "Para B5, defina desalinhamento cambial como desvio do câmbio real em relação a PPP ou tendência de longo prazo, quando o estudo permitir, e registre qualidade/liquidez das reservas como reservas líquidas sobre passivos de curto prazo, quando disponível." This uses full sentence. But it may be less targeted. Could also use B1 full sentence and B8 full? B8 line not full. Maybe use "B8 Commodities e termos de troca: índices de commodities, termos de troca, petróleo, concentração de exportações; inclua choques de oferta e de demanda mundial e seus canais de transmissão." Not full. Could use "Para cada indicador, registre o mecanismo que o liga a uma defasagem de 24 a 48 meses (ex.: aperto de liquidez global, real apreciado e deterioração de conta corrente acumulando-se antes da crise)." full sentence. We can replace that with B1 mechanism and also include B8? But B8 separate.
+
+Need max 8. We can choose 7 blocks:
+1 A2 insert after cycle sentence.
+2 A9 insert after protocol sentence.
+3 A5 B1 replace last sentence.
+4 A5 B5 insert after section 3 intro sentence (or after B1? Need exact full sentence). Maybe use "Para 24 a 48 meses, priorize ESTOQUE e desequilíbrio acumulado (alavancagem, dívida, desalinhamento cambial, composição da dívida), explicando o mecanismo de transmissão e defasagem de reação." Insert B5/B8 definitions.
+5 A6 B6/B7 mechanism replace.
+6 A7 B10 mechanism replace.
+7 Search strings insert after "Aplique variações..." full sentence? The sentence: "Aplique variações das strings para incluir B10 e B6/B7 e o contraste com não crise, acrescentando termos como "false alarms", "missed crises", "no crisis", "successful prevention", "tranquil periods"." It is a full sentence. Insert after it? But next sentence "Registre a literatura cinzenta..." We can insert after the full sentence. Need exact snippet: "Aplique variações das strings para incluir B10 e B6/B7 e o contraste com não crise, acrescentando termos como "false alarms", "missed crises", "no crisis", "successful prevention", "tranquil periods"." Good.
+8 Extraction observacoes insert after "campo "observacoes": inclua strings de busca que localizaram o estudo, filtros, base e contagem de hits, além de qualquer nota de protocolo." This is a full sentence? It starts with field, but likely sentence. Could be okay. Or use "Regras de preenchimento:"? Need full sentence. The line: "- campo "observacoes": inclua strings de busca que localizaram o estudo, filtros, base e contagem de hits, além de qualquer nota de protocolo." It's a bullet, not full sentence? It has verb inclua. Could be acceptable. But to be safe, use a full sentence from section 8: "Regras de preenchimento:" not sentence. Maybe use "- nivel_leitura: "metadados" (título, autores, veículo e DOI/URL conferidos), "resumo" (resumo lido) ou "texto_completo"." Not full. Could use "Só com base no lido; só metadados = "não avaliado"." Not full. Maybe use "Antes de extrair, confirme que DOI/URL existe e corresponde ao título; se não corresponder, descarte e anote." from section 9, but not relevant. For extraction, maybe insert after "campo "observacoes": inclua strings de busca que localizaram o estudo, filtros, base e contagem de hits, além de qualquer nota de protocolo." It's likely a sentence fragment but with imperative. The rule says at least one full sentence; maybe bullet with imperative counts? To be safe, choose a full sentence elsewhere: "Para cada combinação de bloco/evento/horizonte/país, documente:" not full. "Esse registro é obrigatório na coluna "observacoes" ou em lista anexa ao lote." full. We already use for A9. Could insert extraction instruction after that too? But maybe too much.
+
+Need maybe not include extraction block if we already specify in B6/B7 and B10 to use existing columns. But angle says convert into search and extraction instructions. We can include search strings and extraction in B6/B7/B10. Maybe enough.
+
+Need ensure no invented numbers. We can mention 24-48, 2-4 years already. No new thresholds. Public data sources can be cited: BIS, OCDE, Banco Central do Brasil, IBGE, PNAD Contínua, ENOE, ICRG, WGI, V-Dem already in prompt. We can cite. Need not invent.
+
+Need consider "NÃO reescreva o prompt inteiro e NÃO devolva o texto completo: devolva apenas blocos de edição." So final only blocks. Need no explanation.
+
+Need ensure exact snippets. Let's copy exactly from prompt. Need be careful with accents, quotes. The prompt uses straight quotes? It has: "não mensurável" with double quotes. In final, we can use same. Need exact. Let's extract exact snippets from user text.
+
+Snippet A2:
+"Se o estudo não operacionalizar a sobreposição, registre "não mensurável" e especifique a lacuna."
+This is exact? In prompt: `Se o estudo não operacionalizar a sobreposição, registre "não mensurável" e especifique a lacuna.` Yes.
+
+Snippet A9:
+"Esse registro é obrigatório na coluna "observacoes" ou em lista anexa ao lote."
+Exact? Prompt: `Esse registro é obrigatório na coluna "observacoes" ou em lista anexa ao lote.` Yes.
+
+Snippet B1:
+"Para cada indicador, registre o mecanismo que o liga a uma defasagem de 24 a 48 meses (ex.: aperto de liquidez global, real apreciado e deterioração de conta corrente acumulando-se antes da crise)."
+Exact? Prompt: `Para cada indicador, registre o mecanismo que o liga a uma defasagem de 24 a 48 meses (ex.: aperto de liquidez global, real apreciado e deterioração de conta corrente acumulando-se antes da crise).` Yes.
+
+Snippet section 3 intro for B5/B8:
+"Para 24 a 48 meses, priorize ESTOQUE e desequilíbrio acumulado (alavancagem, dívida, desalinhamento cambial, composição da dívida), explicando o mecanismo de transmissão e defasagem de reação."
+Exact? Prompt: `Para 24 a 48 meses, priorize ESTOQUE e desequilíbrio acumulado (alavancagem, dívida, desalinhamento cambial, composição da dívida), explicando o mecanismo de transmissão e defasagem de reação.` Yes.
+
+Snippet B6/B7 mechanism:
+"Mecanismo de transmissão 24-48m: A deterioração do balanço microeconômico (acúmulo de dívidas a juros altos, compressão de margens e rigidez no emprego) é um processo de gestação lenta. O comprometimento financeiro inicial não gera inadimplência imediata, mas exaure a capacidade de absorção de choques de empresas e famílias 2 a 4 anos antes do colapso."
+Exact? Prompt: `Mecanismo de transmissão 24-48m: A deterioração do balanço microeconômico (acúmulo de dívidas a juros altos, compressão de margens e rigidez no emprego) é um processo de gestação lenta. O comprometimento financeiro inicial não gera inadimplência imediata, mas exaure a capacidade de absorção de choques de empresas e famílias 2 a 4 anos antes do colapso.` Yes.
+
+Snippet B10 mechanism:
+"Mecanismo de transmissão 24-48m: Deteriorações institucionais e instabilidade política corroem a capacidade de resposta a choques fiscais e macroeconômicos, afetam o horizonte de investimento produtivo e desancoram expectativas antes que a crise produtiva se materialize."
+Exact? Prompt: `Mecanismo de transmissão 24-48m: Deteriorações institucionais e instabilidade política corroem a capacidade de resposta a choques fiscais e macroeconômicos, afetam o horizonte de investimento produtivo e desancoram expectativas antes que a crise produtiva se materialize.` Yes.
+
+Snippet search strings:
+"Aplique variações das strings para incluir B10 e B6/B7 e o contraste com não crise, acrescentando termos como "false alarms", "missed crises", "no crisis", "successful prevention", "tranquil periods"."
+Exact? Prompt: `Aplique variações das strings para incluir B10 e B6/B7 e o contraste com não crise, acrescentando termos como "false alarms", "missed crises", "no crisis", "successful prevention", "tranquil periods".` Yes.
+
+Maybe extraction snippet:
+"campo "observacoes": inclua strings de busca que localizaram o estudo, filtros, base e contagem de hits, além de qualquer nota de protocolo."
+Exact? Prompt: `- campo "observacoes": inclua strings de busca que localizaram o estudo, filtros, base e contagem de hits, além de qualquer nota de protocolo.` It includes bullet dash. If we copy without dash? Need exact trecho. Could copy full line with dash? It says trecho exato. We can include dash. But at least one full sentence? The line is not a full sentence? It is an imperative clause. Maybe okay. But to be safe, maybe skip extraction block. We can incorporate extraction in B6/B7 and B10 replacements. Search block covers search. That may satisfy angle.
+
+Need maybe include A3? Weakest after A6/A3. But angle S4 not. Could include B3/B4? Maybe not. Max 8, we have 7. Could add one for A3 or A4? But need prioritize weakest and angle. The first weakest A2, A9, A5, A6, A3, A7. We have A2, A9, A5, A6, A7. Missing A3. Could add B3/B4 mechanism? But angle S4? Maybe not. But to correct defects from weakest areas, maybe include A3. However max 8, we can add 8th for A3. Need exact snippet. B3/B4 lines are not full sentences. Could use section 3 intro? Already used. Could use "B3 Monetário e juros: juro básico nominal e real, inclinação da curva de juros (term spread), composição e indexação dos títulos sob custódia, inflação, expectativas de inflação e de juros, e interação com dívida pública (rolagem, prazo médio, custo médio)." Not full. Could use "B4 Crédito e bancos: crescimento do crédito, hiato crédito/PIB, alavancagem bancária, crédito em moeda estrangeira, crédito não bancário (shadow banking), liquidez sistêmica e medidas de interconexão entre bancos e não bancos." Not full. Could insert after section 3 intro? But already used for B5/B8. Could add another insertion after same sentence? Is that allowed? Multiple insertions after same exact snippet? Probably yes, but might be confusing. But max 8. Could insert after "Para 24 a 48 meses, priorize ESTOQUE..." a block for B3/B4 and B5/B8? We can combine. But if we already have one insertion after that, adding another after same snippet may be okay but maybe not ideal. Could instead replace the section 3 intro sentence with expanded including B3/B4/B5/B8? But that would be a substitution of a full sentence. It might be better: replace "Para 24 a 48 meses, priorize ESTOQUE e desequilíbrio acumulado (alavancagem, dívida, desalinhamento cambial, composição da dívida), explicando o mecanismo de transmissão e defasagem de reação." with a longer paragraph that includes general and specific B3/B4/B5/B8. But then we lose original? We can preserve original and add. Substitution can include original plus additions. That's okay. But if we use it for A5 and A3, maybe one block. Let's design.
+
+Block 4 (SUBSTITUIR) snippet: "Para 24 a 48 meses, priorize ESTOQUE e desequilíbrio acumulado (alavancagem, dívida, desalinhamento cambial, composição da dívida), explicando o mecanismo de transmissão e defasagem de reação."
+New text: original + " Para B3/B4, registre o canal entre acúmulo de crédito, hiato crédito/PIB, spreads bancários e liquidez sistêmica e a deterioração posterior, com defasagem de 24 a 48 meses. Para B5, defina desalinhamento cambial como desvio do câmbio real em relação a PPP ou tendência de longo prazo, quando o estudo permitir, e registre qualidade/liquidez das reservas como reservas líquidas sobre passivos de curto prazo, quando disponível. Para B8, separe choque de oferta de choque de demanda mundial e registre termos de troca, concentração de exportações e o canal fiscal/cambial/investimento com defasagem de 24 a 48 meses."
+This addresses A5 and A3. Good. Then no separate B5 insertion.
+
+Block 3 B1 replacement addresses A5 external.
+
+Block 1 A2.
+Block 2 A9.
+Block 5 B6/B7.
+Block 6 B10.
+Block 7 search strings.
+Maybe Block 8 extraction? Could add after "Esse registro é obrigatório..."? But we already have A9 insertion after that. Could add another insertion after same? Maybe not. Could use a different full sentence: "Antes de extrair, confirme que DOI/URL existe e corresponde ao título; se não corresponder, descarte e anote." Insert extraction? Not relevant. Maybe use "Para cada combinação de bloco/evento/horizonte/país, documente:" not full. Could use "Bola de neve: para os 10 a 20 estudos mais centrais, examine referências citadas e trabalhos que os citam." full? It's a sentence. Insert after: "Para B6/B7 e B10, na coluna observacoes, registre canal, defasagem e contraste com não crise." But that's search section, not extraction. Could be okay. But we already specify in B6/B7/B10. Maybe no need.
+
+Need ensure final has max 8 blocks. We can do 7. That's okay. Need maybe include A1? No, strong.
+
+Need think about "PARA DAR 10, FALTA" items. They mention A1 examples, A2 block dedicated to real activity indicators (PMI, produção industrial, pesquisa de investimento, confiança empresarial, horas trabalhadas, consumo de duráveis) with public source, frequency, transformation, expected signal, horizon, aligning labels B6/B7. A2 metrics for cycles. A9 format weird. A1 operationalization. A10 source integrity. A2 protocol for political-fiscal cycle and overlap algorithm. The angle S4 maybe should address A2 real activity indicators? The prompt's B6/B7 includes consumption duráveis, employment, but not PMI, industrial production, investment survey, business confidence, hours worked. A2 (4 evaluators) asks add section 3 block dedicated to real activity leading indicators (PMI, industrial production, investment survey, business confidence, hours worked, durable consumption) with public source, frequency, transformation, expected signal and horizon, aligning labels B6/B7. This is important. Angle S4 mechanisms for companies/families/employment could include real activity indicators. We should add a block for B6/B7 real activity leading indicators. But B6/B7 already has detailed. Could insert after B6/B7 mechanism or after "Para cada indicador, registre métrica operacional, transformação, sinal esperado e horizonte:"? Need exact full sentence. In B6/B7 section:
+"Para cada indicador, registre métrica operacional, transformação, sinal esperado e horizonte:"
+This is a full sentence? It ends colon, imperative. Could be okay. But maybe use "Mecanismo de transmissão 24-48m: ..." full. We can replace B6/B7 mechanism with expanded including real activity indicators. Or insert after "Para cada indicador, registre métrica operacional, transformação, sinal esperado e horizonte:" a list of real activity indicators. Need exact snippet. Let's find exact:
+In prompt:
+"B6/B7 — EMPRESAS, FAMÍLIAS E EMPREGO (DETALHAMENTO OBRIGATÓRIO DE FRAGILIDADE, INFORMALIDADE E FALLBACKS)
+Mecanismo de transmissão 24-48m: A deterioração do balanço microeconômico (acúmulo de dívidas a juros altos, compressão de margens e rigidez no emprego) é um processo de gestação lenta. O comprometimento financeiro inicial não gera inadimplência imediata, mas exaure a capacidade de absorção de choques de empresas e famílias 2 a 4 anos antes do colapso.
+Para cada indicador, registre métrica operacional, transformação, sinal esperado e horizonte:
+- Fragilidade Financeira de Empresas:
+..."
+Could insert after "Para cada indicador, registre métrica operacional, transformação, sinal esperado e horizonte:" a new bullet:
+"- Atividade real e expectativas: PMI ou índice de difusão de atividade, produção industrial, pesquisa de investimento, confiança empresarial, horas trabalhadas e consumo de bens duráveis; registre fonte pública (Banco Central do Brasil, IBGE, OCDE, BIS, bancos centrais locais), frequência, transformação, sinal esperado e horizonte 24 a 48 meses, alinhando o rótulo a B6/B7."
+This addresses A2. But is it within B6/B7? Yes. Need not invent sources? Public sources allowed. PMI maybe not in prompt but indicator name okay? It says don't invent studies, authors, DOIs, URLs, numbers. Indicator names okay? It says can cite public data sources. It doesn't forbid new indicators. But should be concrete. PMI, industrial production, investment survey, business confidence, hours worked, durable consumption are requested. Good.
+
+But we already have B6/B7 mechanism replacement. Could combine: replace mechanism with expanded and insert real activity after "Para cada indicador...". That would be two blocks for B6/B7. Max 8, we can have 8. Let's count:
+1 A2 cycles insert.
+2 A9 search protocol insert.
+3 B1 mechanism replace.
+4 Section 3 intro replace (B3/B4/B5/B8).
+5 B6/B7 mechanism replace.
+6 B6/B7 real activity insert after "Para cada indicador...".
+7 B10 mechanism replace.
+8 Search strings insert.
+That's 8. Good. No extraction block, but B6/B7 and B10 replacements include extraction instructions. Search strings block includes search. Good.
+
+Need ensure block 6 exact snippet: "Para cada indicador, registre métrica operacional, transformação, sinal esperado e horizonte:" It is exact? Prompt: `Para cada indicador, registre métrica operacional, transformação, sinal esperado e horizonte:` Yes. It is a sentence fragment with colon, but likely acceptable. If strict full sentence, maybe not. Could use "Mecanismo de transmissão 24-48m: A deterioração..." as full and insert after it? But we are replacing it. Could insert after the replacement? No, need exact current. Maybe use "O comprometimento financeiro inicial não gera inadimplência imediata, mas exaure a capacidade de absorção de choques de empresas e famílias 2 a 4 anos antes do colapso." full sentence. Insert after that the real activity block. But then block 5 replacement of mechanism would remove that sentence? If we replace the whole mechanism including that sentence, then cannot insert after it. We can choose not to replace mechanism, but insert after it. But we want expand mechanism. Could do substitution of just first sentence? "Mecanismo de transmissão 24-48m: A deterioração do balanço microeconômico (acúmulo de dívidas a juros altos, compressão de margens e rigidez no emprego) é um processo de gestação lenta." is a full sentence? It has colon and sentence. Then insert after? Hmm.
+
+Maybe better: Use INSERIR_DEPOIS after "O comprometimento financeiro inicial não gera inadimplência imediata, mas exaure a capacidade de absorção de choques de empresas e famílias 2 a 4 anos antes do colapso." to add mechanism extraction and real activity. Then no substitution for B6/B7 mechanism. But we need explain why companies/families/employment precede. The existing mechanism already says. We can add explicit channels, lags, stocks, extraction. That may be enough. Let's do insertion after that full sentence. Text:
+"Registre, para cada indicador de B6/B7, o canal específico (acumulação de dívida, queda de margem, rigidez de emprego, transição formal-informal, queda de consumo de duráveis), a defasagem esperada entre o acúmulo do estoque e o evento (24 a 48 meses), e a evidência de que o mesmo padrão não ocorre em períodos sem crise. Inclua também indicadores de atividade real e expectativas: PMI ou índice de difusão de atividade, produção industrial, pesquisa de investimento, confiança empresarial, horas trabalhadas e consumo de bens duráveis, com fonte pública (Banco Central do Brasil, IBGE, OCDE, BIS, bancos centrais locais), frequência, transformação, sinal esperado e horizonte 24 a 48 meses, alinhando o rótulo a B6/B7. Na extração, use as colunas existentes: indicadores_testados para o estoque/canal; principais_achados para a defasagem e o sinal; caso_sem_crise para o contraste; observacoes para a fonte pública e limitação."
+This covers A6 and A2 real activity. Good. Then we don't need separate B6/B7 mechanism replacement. Count reduces to 7. We can add extraction block maybe. But max 8, okay.
+
+Need B10: Could insert after full sentence "Mecanismo de transmissão 24-48m: Deteriorações institucionais e instabilidade política corroem a capacidade de resposta a choques fiscais e macroeconômicos, afetam o horizonte de investimento produtivo e desancoram expectativas antes que a crise produtiva se materialize." Add explicit channels and extraction. That is insertion, not substitution. Good.
+
+Need A2 cycles: insert after full sentence. Good.
+A9: insert after full sentence. Good.
+B1: substitute full sentence. Good.
+Section 3 intro: substitute full sentence. Good.
+Search strings: insert after full sentence. Good.
+Maybe add extraction block? Could insert after "Esse registro é obrigatório..."? Already A9. Could add after "Bola de neve: para os 10 a 20 estudos mais centrais, examine referências citadas e trabalhos que os citam." full sentence. Text: "Para B6/B7 e B10, registre na coluna observacoes o canal de transmissão, a defasagem estimada entre estoque/deterioração e evento, e se o padrão foi contrastado com período sem crise." This is extraction. But we already specify in B6/B7 and B10 insertions. Maybe redundant. But angle says convert into extraction instructions. Redundancy okay. But max 8, we can include. Let's count with this: 1 A2, 2 A9, 3 B1, 4 section3, 5 B6/B7 insert, 6 B10 insert, 7 search strings, 8 extraction after bola de neve. That's 8. Good.
+
+Need ensure exact snippet for extraction: "Bola de neve: para os 10 a 20 estudos mais centrais, examine referências citadas e trabalhos que os citam." Exact? Prompt: `Bola de neve: para os 10 a 20 estudos mais centrais, examine referências citadas e trabalhos que os citam.` Yes. It is a full sentence? It has imperative. Good.
+
+Need ensure no removal. All insertions/substitutions preserve. Substitution B1 keeps original? We can include original plus expanded. Substitution section3 includes original plus additions. Good.
+
+Need think about "NÃO invente estudos, autores, DOIs, URLs ou números (dados, percentuais, anos, limiares) que não estejam no prompt atual." We mention 24-48, 2-4 years, 10 a 20? In extraction snippet uses 10 a 20 from prompt. New text no new numbers except 24-48. We mention "24 a 48 meses" existing. We mention "2 a 4 anos" existing. We mention "10 a 20" in located snippet only. New text no new thresholds. We mention "PPP" not a number. OK. We mention "reservas líquidas sobre passivos de curto prazo" as definition, not threshold. OK. We mention "PMI" not in prompt? It's an indicator, not number. Should be okay. But maybe "PMI" not in prompt; is it inventing? It's a common indicator, not study/number. The user asked can cite public data sources, not forbid indicators. The PARA_10 asks PMI. OK.
+
+Need ensure "fontes públicas" names: Banco Central do Brasil, IBGE, OCDE, BIS, bancos centrais locais. All public. OK.
+
+Need maybe align B6/B7 labels with cotas B6/B7. We say alinhando o rótulo a B6/B7. Good.
+
+Need maybe A2 cycle overlap algorithm? We add defasagem específica and fase do ciclo as variável preditiva. Could add "índice de sincronia ou correlação de componentes cíclicos"? The PARA_10 asks protocol standardized and algorithm. But we can add without numbers: "registre, quando o estudo permitir, índice de sincronia ou correlação de componentes cíclicos". Is that inventing? It's a method. OK. But maybe too much. In A2 insertion, we can include:
+"Quando o estudo permitir, registre também a defasagem específica entre ciclos (meses entre pico de crédito e vale do ciclo de negócios; meses entre choque de termos de troca e deterioração fiscal; meses entre ano eleitoral e mudança de regra fiscal), a fase do ciclo como variável preditiva com horizonte 24 a 48 meses, e, se houver, índice de sincronia ou correlação de componentes cíclicos. Para emergentes similares ao Brasil, registre a interação do ciclo de crédito com o ciclo de commodities e o ciclo político-orçamentário, indicando se a sobreposição aumenta a probabilidade de grande recessão ou colapso."
+This addresses A2. No new numbers. Good.
+
+Need A9 insertion: "Antes da extração, registre também o período de cobertura da base, a janela temporal aplicada e a string exata por base. Adote regra de parada por saturação: se três strings consecutivas do mesmo bloco/evento não retornarem estudos únicos relevantes após triagem, registre a lacuna e mude para a próxima combinação. Estudos puramente descritivos, sem método ou sem contraste de horizonte, não contam para as cotas de evidência." This includes "três strings" number not in prompt? It is a new number/threshold. Rule says don't invent numbers (dados, percentuais, anos, limiares) not in prompt. "três strings" is a threshold/number not in prompt. Could be considered number. Need avoid? The diagnostic suggested "três strings consecutivas" but rule says no invent numbers not in prompt. We should avoid new numeric thresholds. Use "strings consecutivas" without number? But concrete? Could say "se strings consecutivas do mesmo bloco/evento não retornarem estudos únicos relevantes após triagem". But less concrete. Maybe "se a mesma combinação de bloco/evento não retornar estudos únicos relevantes após triagem em duas bases consecutivas"? "duas" new number. Avoid. Use "se a combinação não retornar estudos únicos relevantes após triagem". But saturation rule needs concrete. Could use "se a combinação não retornar estudos únicos relevantes após triagem, registre a lacuna e mude para a próxima combinação." No number. Good. But "três" from diagnostic maybe not allowed. Avoid.
+
+Also "10 a 20" in extraction snippet is existing. OK.
+
+A9 also "estudos puramente descritivos, sem método ou sem contraste de horizonte, não contam para as cotas de evidência." Good.
+
+Need B1 replacement: "Para cada indicador, registre o mecanismo que o liga a uma defasagem de 24 a 48 meses, especificando o canal e a defasagem de reação (ex.: dívida externa de curto prazo sobre reservas eleva a pressão de rolagem, reduz a cobertura de reservas e aumenta a probabilidade de colapso cambial; EMBI/CDS elevados encarecem o financiamento externo e amplificam a deterioração da conta corrente; aperto de liquidez global reduz fluxos e pressiona o câmbio antes da crise)." No new numbers. Good.
+
+Section3 replacement: original + B3/B4, B5, B8. Need no new numbers. "reservas líquidas sobre passivos de curto prazo" no number. "PPP ou tendência de longo prazo" no number. Good.
+
+B6/B7 insertion: includes "24 a 48 meses" existing. "2 a 4 anos" existing? We don't add. It says "defasagem esperada entre o acúmulo do estoque e o evento (24 a 48 meses)". OK. It lists indicators. No numbers. Good.
+
+B10 insertion: "24 a 48 meses" existing. Good.
+
+Search strings insertion: lists terms. No numbers. Good. Need preserve languages? We add terms in Portuguese, English, Spanish. It doesn't remove existing. Good.
+
+Extraction insertion: "Para B6/B7 e B10, registre na coluna observacoes o canal de transmissão, a defasagem estimada entre estoque/deterioração e evento, e se o padrão foi contrastado com período sem crise." No numbers. Good.
+
+Need check exact snippets with quotes. In final, use code fences? The format specified:
+<<<SUBSTITUIR
+(trecho exato)
+===POR
+(novo texto)
+>>>FIM
+
+or
+<<<INSERIR_DEPOIS
+(trecho exato)
+===TEXTO
+(texto)
+>>>FIM
+
+Need output only blocks. No extra. Ensure each block separated by blank line maybe.
+
+Need be careful with double quotes inside. It's okay.
+
+Let's draft blocks.
+
+Block 1 INSERIR_DEPOIS A2:
+<<<INSERIR_DEPOIS
+Se o estudo não operacionalizar a sobreposição, registre "não mensurável" e especifique a lacuna.
+===TEXTO
+Quando o estudo permitir, registre também a defasagem específica entre ciclos (meses entre pico de crédito e vale do ciclo de negócios; meses entre choque de termos de troca e deterioração fiscal; meses entre ano eleitoral e mudança de regra fiscal), a fase do ciclo como variável preditiva com horizonte 24 a 48 meses e, se houver, índice de sincronia ou correlação de componentes cíclicos. Para emergentes similares ao Brasil, registre a interação do ciclo de crédito com o ciclo de commodities e o ciclo político-orçamentário, indicando se a sobreposição aumenta a probabilidade de grande recessão ou colapso.
+>>>FIM
+
+Block 2 INSERIR_DEPOIS A9:
+<<<INSERIR_DEPOIS
+Esse registro é obrigatório na coluna "observacoes" ou em lista anexa ao lote.
+===TEXTO
+Antes da extração, registre também o período de cobertura da base, a janela temporal aplicada e a string exata por base. Adote regra de parada por saturação: se a combinação de bloco/evento não retornar estudos únicos relevantes após triagem, registre a lacuna e mude para a próxima combinação. Estudos puramente descritivos, sem método ou sem contraste de horizonte, não contam para as cotas de evidência.
+>>>FIM
+
+Block 3 SUBSTITUIR B1:
+<<<SUBSTITUIR
+Para cada indicador, registre o mecanismo que o liga a uma defasagem de 24 a 48 meses (ex.: aperto de liquidez global, real apreciado e deterioração de conta corrente acumulando-se antes da crise).
+===POR
+Para cada indicador, registre o mecanismo que o liga a uma defasagem de 24 a 48 meses, especificando o canal e a defasagem de reação (ex.: dívida externa de curto prazo sobre reservas eleva a pressão de rolagem, reduz a cobertura de reservas e aumenta a probabilidade de colapso cambial; EMBI/CDS elevados encarecem o financiamento externo e amplificam a deterioração da conta corrente; aperto de liquidez global reduz fluxos e pressiona o câmbio antes da crise).
+>>>FIM
+
+Block 4 SUBSTITUIR section3 intro:
+<<<SUBSTITUIR
+Para 24 a 48 meses, priorize ESTOQUE e desequilíbrio acumulado (alavancagem, dívida, desalinhamento cambial, composição da dívida), explicando o mecanismo de transmissão e defasagem de reação.
+===POR
+Para 24 a 48 meses, priorize ESTOQUE e desequilíbrio acumulado (alavancagem, dívida, desalinhamento cambial, composição da dívida), explicando o mecanismo de transmissão e defasagem de reação. Para B3/B4, registre o canal entre acúmulo de crédito, hiato crédito/PIB, spreads bancários e liquidez sistêmica e a deterioração posterior, com defasagem de 24 a 48 meses. Para B5, defina desalinhamento cambial como desvio do câmbio real em relação a PPP ou tendência de longo prazo, quando o estudo permitir, e registre qualidade/liquidez das reservas como reservas líquidas sobre passivos de curto prazo, quando disponível. Para B8, separe choque de oferta de choque de demanda mundial e registre termos de troca, concentração de exportações e o canal fiscal/cambial/investimento com defasagem de 24 a 48 meses.
+>>>FIM
+
+Block 5 INSERIR_DEPOIS B6/B7 after mechanism sentence:
+Need exact snippet: "O comprometimento financeiro inicial não gera inadimplência imediata, mas exaure a capacidade de absorção de choques de empresas e famílias 2 a 4 anos antes do colapso."
+===TEXTO
+Registre, para cada indicador de B6/B7, o canal específico (acumulação de dívida, queda de margem, rigidez de emprego, transição formal-informal, queda de consumo de duráveis), a defasagem esperada entre o acúmulo do estoque e o evento (24 a 48 meses) e a evidência de que o mesmo padrão não ocorre em períodos sem crise. Inclua também indicadores de atividade real e expectativas: PMI ou índice de difusão de atividade, produção industrial, pesquisa de investimento, confiança empresarial, horas trabalhadas e consumo de bens duráveis, com fonte pública (Banco Central do Brasil, IBGE, OCDE, BIS, bancos centrais locais), frequência, transformação, sinal esperado e horizonte 24 a 48 meses, alinhando o rótulo a B6/B7. Na extração, use as colunas existentes: indicadores_testados para

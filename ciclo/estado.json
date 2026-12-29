@@ -4931,8 +4931,8 @@
  "inicio": "24/12 00:36",
  "github": {
   "job_aberto": "52406695383-1-1798499805",
-  "minutos_job_parcial": 177,
-  "minutos_usados": 3806,
+  "minutos_job_parcial": 182,
+  "minutos_usados": 3811,
   "teto_minutos": 1000000.0,
   "minutos_fechados": 3629,
   "jobs": [
@@ -5177,7 +5177,7 @@
  "em_curso": {
   "ciclo": 94,
   "dir": "ciclo/ciclo_094",
-  "fase": "gerando",
+  "fase": "comparando",
   "vigente_antes": "v082_MATRIZ",
   "inicio": "28/12 22:53",
   "pacote_rejeitadas": [
@@ -5188,6 +5188,31 @@
      "numeros novos (possivelmente inventados): 50"
     ]
    }
-  ]
+  ],
+  "g": {
+   "gerador": "regolo:qwen3.8-27b",
+   "estrategia": "S4",
+   "estrategia_desc": "Mecanismos de transmissao: explique por que empresas, familias, emprego, politica e instituicoes antecedem grandes recessoes em 24 a 48 meses (canais, defasagens, estoques acumulados) e converta isso em instrucoes de busca e de extracao verificaveis.",
+   "rejeitadas": [
+    {
+     "gerador": "requesty:google/gemma-4-31b-it",
+     "estrategia": "PACOTE_10",
+     "problemas": [
+      "numeros novos (possivelmente inventados): 50"
+     ]
+    }
+   ]
+  },
+  "comparacao_inicio": 1798510408.5066745
+ },
+ "candidata_pendente": {
+  "nome": "c094_S4",
+  "ciclo": 94,
+  "dir": "ciclo/ciclo_094",
+  "vigente": "v082_MATRIZ",
+  "estrategia": "S4",
+  "gerador": "regolo:qwen3.8-27b",
+  "fatias": 1,
+  "inicio": "28/12 23:13"
  }
 }

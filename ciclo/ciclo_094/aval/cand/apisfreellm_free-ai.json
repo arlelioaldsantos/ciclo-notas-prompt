@@ -1,0 +1,59 @@
+{
+ "label": "apisfreellm:free-ai",
+ "tentativas": [
+  {
+   "t": "28/12 23:14:26",
+   "texto": "{\"A1\": {\"nota\": 0.0, \"defeito\": \"...\"}, \"A2\": {\"nota\": 0.0, \"defeito\": \"...\"}, \"A3\": {\"nota\": 0.0, \"defeito\": \"...\"}, \"A4\": {\"nota\": 0.0, \"defeito\": \"...\"}, \"A5\": {\"nota\": 0.0, \"defeito\": \"...\"}, \"A6\": {\"nota\": 0.0, \"defeito\": \"...\"}, \"A7\": {\"nota\": 0.0, \"defeito\": \"...\"}, \"A8\": {\"nota\": 0.0, \"defeito\": \"...\"}, \"A9\": {\"nota\": 0.0, \"defeito\": \"...\"}, \"A10\": {\"nota\": 0.0, \"defeito\": \"...\"}}\n\nPARA_10_FALTA | A1 | Faltam critérios explícitos para a datação de picos e vales de ciclos de crédito e de negócios que permitam alinhar temporalmente os indicadores de 24-48 meses com os eventos de crise, evitando viés de olhar para o passado.\nPARA_10_FALTA | A2 | Faltam definições operacionais claras para a integração quantitativa dos ciclos (ex.: como medir o \"desacoplamento\" entre ciclo de crédito e ciclo de negócios) além da descrição conceitual.\nPARA_10_FALTA | A3 | Faltam indicadores específicos de alavancagem do setor privado em moeda estrangeira e de exposição a riscos de taxa de juros para o setor bancário, essenciais para a transmissão de choques.\nPARA_10_FALTA | A4 | Faltam métricas de sustentabilidade da dívida além do nível total, como a estrutura de vencimentos e a dependência de financiamentos de curto prazo para rolagem.\nPARA_10_FALTA | A5 | Faltam indicadores de vulnerabilidade externa específicos para economias emergentes, como a posição de investimento internacional líquida e a cobertura de reservas contra passivos de curto prazo.\nPARA_10_FALTA | A6 | Faltam dados de balanço corporativo detalhados (como EBITDA e dívida líquida) para a maioria dos países emergentes, limitando a análise de fragilidade empresarial.\nPARA_10_FALTA | A7 | Faltam métricas objetivas e contínuas de incerteza política e independência do banco central para a maioria dos países emergentes, dependendo de proxies subjetivas ou esparsas.\nPARA_10_FALTA | A8 | Faltam critérios claros para a seleção de variáveis em modelos de alta dimensão (como Lasso/Elastic-Net) para evitar sobreajuste, especialmente com amostras pequenas de crises.\nPARA_10_FALTA | A9 | Faltam estratégias de busca específicas para literatura cinzenta e relatórios institucionais em línguas locais (português, espanhol) que não estão indexadas nas bases acadêmicas principais.\nPARA_10_FALTA | A10 | Faltam protocolos de verificação de dados em tempo real (vintages) para garantir que os indicadores não foram revisados, o que é crucial para a validade dos sinais de alerta antecipado.",
+   "status": "recebida"
+  },
+  {
+   "t": "28/12 23:14:57",
+   "texto": "{\"A1\": {\"nota\": 9.5, \"defeito\": \"A definição de 'Grande Recessão' mistura critérios de magnitude (queda acumulada) e duração, o que pode criar ambiguidade na classificação de episódios que são profundos mas curtos ou longos mas rasos, exigindo uma regra de priorização clara entre os dois critérios.\"}, \"A2\": {\"nota\": 9.0, \"defeito\": \"A integração de ciclos é bem descrita conceitualmente, mas falta uma especificação operacional de como medir a 'sincronia' ou 'desacoplamento' entre ciclos de diferentes frequências (ex.: ciclo de crédito vs. ciclo de negócios) para uso empírico direto.\"}, \"A3\": {\"nota\": 9.5, \"defeito\": \"Nenhum defeito relevante; a distinção entre estoque e fluxo e a especificação dos canais de transmissão são claras e adequadas ao horizonte de 24-48 meses.\"}, \"A4\": {\"nota\": 9.0, \"defeito\": \"A análise de dívida foca muito em indicadores de sustentabilidade (r-g) e estresse de rolagem, mas poderia ser mais explícita sobre a composição da dívida em moeda estrangeira vs. local como um fator de vulnerabilidade específica para emergentes.\"}, \"A5\": {\"nota\": 9.5, \"defeito\": \"A separação entre choques de oferta e demanda e a inclusão de termos de troca e reservas são robustas e bem operacionadas.\"}, \"A6\": {\"nota\": 9.0, \"defeito\": \"A definição de 'empresas zumbis' é rigorosa, mas o fallback para economias emergentes (uso de crédito bancário/PIB) é uma aproximação que pode introduzir viés de seleção não totalmente quantificado.\"}, \"A7\": {\"nota\": 9.5, \"defeito\": \"A operacionalização de variáveis políticas (EPU, IBC, fragmentação) é excelente, com distinção clara entre métricas de jure e de facto e protocolos de fallback.\"}, \"A8\": {\"nota\": 9.0, \"defeito\": \"A lista de métodos é abrangente, mas a regra de 'grau de evidência' para estudos com poucos eventos positivos (<10) é um pouco arbitrária e poderia beneficiar de uma justificativa mais robusta sobre o tratamento de desbalanceamento.\"}, \"A9\": {\"nota\": 8.5, \"defeito\": \"A estratégia de busca é detalhada, mas a meta de 200 estudos únicos pode ser difícil de atingir com a rigidez dos critérios de inclusão (especialmente para blocos menores como B11), risking a inclusão de estudos de menor qualidade para preencher cotas.\"}, \"A10\": {\"nota\": 9.5, \"defeito\": \"As regras de integridade, deduplicação e verificação de DOI/URL são muito fortes e práticas, garantindo alta confiabilidade dos dados extraídos.\"}}\n\nPARA_10_FALTA | A9 | Adicionar um critério de priorização de qualidade sobre quantidade para os blocos com menor disponibilidade de estudos (como B11 e B7), permitindo a redução da meta mínima para esses blocos específicos para evitar a inclusão de estudos fracos apenas para atingir o total de 200.",
+   "status": "recebida"
+  }
+ ],
+ "valido": true,
+ "concluido": true,
+ "notas": {
+  "A1": {
+   "nota": 9.5,
+   "defeito": "A definição de 'Grande Recessão' mistura critérios de magnitude (queda acumulada) e duração, o que pode criar ambiguidade na classificação de episódios que são profundos mas curtos ou longos mas rasos, exigindo uma regra de priorização clara entre os dois critérios."
+  },
+  "A2": {
+   "nota": 9.0,
+   "defeito": "A integração de ciclos é bem descrita conceitualmente, mas falta uma especificação operacional de como medir a 'sincronia' ou 'desacoplamento' entre ciclos de diferentes frequências (ex.: ciclo de crédito vs. ciclo de negócios) para uso empírico direto."
+  },
+  "A3": {
+   "nota": 9.5,
+   "defeito": "Nenhum defeito relevante; a distinção entre estoque e fluxo e a especificação dos canais de transmissão são claras e adequadas ao horizonte de 24-48 meses."
+  },
+  "A4": {
+   "nota": 9.0,
+   "defeito": "A análise de dívida foca muito em indicadores de sustentabilidade (r-g) e estresse de rolagem, mas poderia ser mais explícita sobre a composição da dívida em moeda estrangeira vs. local como um fator de vulnerabilidade específica para emergentes."
+  },
+  "A5": {
+   "nota": 9.5,
+   "defeito": "A separação entre choques de oferta e demanda e a inclusão de termos de troca e reservas são robustas e bem operacionadas."
+  },
+  "A6": {
+   "nota": 9.0,
+   "defeito": "A definição de 'empresas zumbis' é rigorosa, mas o fallback para economias emergentes (uso de crédito bancário/PIB) é uma aproximação que pode introduzir viés de seleção não totalmente quantificado."
+  },
+  "A7": {
+   "nota": 9.5,
+   "defeito": "A operacionalização de variáveis políticas (EPU, IBC, fragmentação) é excelente, com distinção clara entre métricas de jure e de facto e protocolos de fallback."
+  },
+  "A8": {
+   "nota": 9.0,
+   "defeito": "A lista de métodos é abrangente, mas a regra de 'grau de evidência' para estudos com poucos eventos positivos (<10) é um pouco arbitrária e poderia beneficiar de uma justificativa mais robusta sobre o tratamento de desbalanceamento."
+  },
+  "A9": {
+   "nota": 8.5,
+   "defeito": "A estratégia de busca é detalhada, mas a meta de 200 estudos únicos pode ser difícil de atingir com a rigidez dos critérios de inclusão (especialmente para blocos menores como B11), risking a inclusão de estudos de menor qualidade para preencher cotas."
+  },
+  "A10": {
+   "nota": 9.5,
+   "defeito": "As regras de integridade, deduplicação e verificação de DOI/URL são muito fortes e práticas, garantindo alta confiabilidade dos dados extraídos."
+  }
+ }
+}

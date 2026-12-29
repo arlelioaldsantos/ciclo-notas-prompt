@@ -1,0 +1,54 @@
+{
+ "label": "kado:kado",
+ "tentativas": [
+  {
+   "t": "28/12 23:13:38",
+   "texto": "{\"A1\": {\"nota\": 9.0, \"defeito\": \"A hierarquia de eventos sobrepostos e a regra de janela acumulada são boas, mas falta uma regra explícita para datar o 'início' do evento quando a definição é trimestral versus mensal e como tratar revisões de PIB na datação (vintage de contas nacionais).\"}, \"A2\": {\"nota\": 8.5, \"defeito\": \"A integração de ciclos é bem especificada conceitualmente, mas não define operacionalmente o filtro (HP unilateral, band-pass) nem o tratamento de ponto final para o hiato crédito/PIB e o ciclo de negócios, deixando a métrica de sobreposição ambígua.\"}, \"A3\": {\"nota\": 8.0, \"defeito\": \"B3 e B4 listam indicadores, mas não especificam a transformação do hiato crédito/PIB (filtro, lambda, janela) nem o tratamento de quebras regulatórias do crédito, o que compromete a comparabilidade cross-country.\"}, \"A4\": {\"nota\": 8.5, \"defeito\": \"B2 cobre composição e estresse doméstico, mas não define operacionalmente 'necessidade grossa de financiamento' nem o limiar de 'leilão deserto' ou 'encurtamento abrupto de prazo', deixando a métrica de estresse de rolagem sem regra de codificação.\"}, \"A5\": {\"nota\": 8.0, \"defeito\": \"B1 e B8 listam canais, mas não definem operacionalmente 'qualidade/liquidez das reservas' (que ativos contam) nem o desalinhamento cambial (PPP versus tendência, janela), gerando ambiguidade na extração.\"}, \"A6\": {\"nota\": 8.5, \"defeito\": \"Os fallbacks e a definição de zumbis são bons, mas falta regra para tratar o viés de sobrevivência das empresas listadas e para harmonizar informalidade entre PNAD, ENOE e CEDLAS, o que impede comparação direta.\"}, \"A7\": {\"nota\": 8.0, \"defeito\": \"B10 é detalhado, mas não define a transformação e o sinal esperado de cada índice (EPU, ICRG, V-Dem) de forma padronizada nem o tratamento de mudanças de metodologia das séries, o que ameaça a comparabilidade temporal.\"}, \"A8\": {\"nota\": 8.5, \"defeito\": \"A seção 5 é forte, mas não exige explicitamente a correção de viés de look-ahead na seleção de variáveis nem define o critério mínimo de tamanho de janela OOS para classificar grau A, deixando a avaliação de robustez parcialmente subjetiva.\"}, \"A9\": {\"nota\": 8.0, \"defeito\": \"As strings e cotas são bem especificadas, mas falta um critério de saturação quantificado (ex.: número de buscas sem novos estudos) e não há regra para lidar com sobreposição entre bases que infla contagens de hits.\"}, \"A10\": {\"nota\": 8.5, \"defeito\": \"As regras de integridade são sólidas, mas o texto não define o que fazer quando o DOI existe mas o acesso é pago e o resumo não está disponível, nem como registrar desvios do pré-registro de forma auditável.\"}}\nPARA_10_FALTA | A3 | Definir operacionalmente o hiato crédito/PIB (filtro, lambda, janela e tratamento de ponto final) e o tratamento de quebras regulatórias do crédito para garantir comparabilidade cross-country.",
+   "status": "recebida"
+  }
+ ],
+ "valido": true,
+ "concluido": true,
+ "notas": {
+  "A1": {
+   "nota": 9.0,
+   "defeito": "A hierarquia de eventos sobrepostos e a regra de janela acumulada são boas, mas falta uma regra explícita para datar o 'início' do evento quando a definição é trimestral versus mensal e como tratar revisões de PIB na datação (vintage de contas nacionais)."
+  },
+  "A2": {
+   "nota": 8.5,
+   "defeito": "A integração de ciclos é bem especificada conceitualmente, mas não define operacionalmente o filtro (HP unilateral, band-pass) nem o tratamento de ponto final para o hiato crédito/PIB e o ciclo de negócios, deixando a métrica de sobreposição ambígua."
+  },
+  "A3": {
+   "nota": 8.0,
+   "defeito": "B3 e B4 listam indicadores, mas não especificam a transformação do hiato crédito/PIB (filtro, lambda, janela) nem o tratamento de quebras regulatórias do crédito, o que compromete a comparabilidade cross-country."
+  },
+  "A4": {
+   "nota": 8.5,
+   "defeito": "B2 cobre composição e estresse doméstico, mas não define operacionalmente 'necessidade grossa de financiamento' nem o limiar de 'leilão deserto' ou 'encurtamento abrupto de prazo', deixando a métrica de estresse de rolagem sem regra de codificação."
+  },
+  "A5": {
+   "nota": 8.0,
+   "defeito": "B1 e B8 listam canais, mas não definem operacionalmente 'qualidade/liquidez das reservas' (que ativos contam) nem o desalinhamento cambial (PPP versus tendência, janela), gerando ambiguidade na extração."
+  },
+  "A6": {
+   "nota": 8.5,
+   "defeito": "Os fallbacks e a definição de zumbis são bons, mas falta regra para tratar o viés de sobrevivência das empresas listadas e para harmonizar informalidade entre PNAD, ENOE e CEDLAS, o que impede comparação direta."
+  },
+  "A7": {
+   "nota": 8.0,
+   "defeito": "B10 é detalhado, mas não define a transformação e o sinal esperado de cada índice (EPU, ICRG, V-Dem) de forma padronizada nem o tratamento de mudanças de metodologia das séries, o que ameaça a comparabilidade temporal."
+  },
+  "A8": {
+   "nota": 8.5,
+   "defeito": "A seção 5 é forte, mas não exige explicitamente a correção de viés de look-ahead na seleção de variáveis nem define o critério mínimo de tamanho de janela OOS para classificar grau A, deixando a avaliação de robustez parcialmente subjetiva."
+  },
+  "A9": {
+   "nota": 8.0,
+   "defeito": "As strings e cotas são bem especificadas, mas falta um critério de saturação quantificado (ex.: número de buscas sem novos estudos) e não há regra para lidar com sobreposição entre bases que infla contagens de hits."
+  },
+  "A10": {
+   "nota": 8.5,
+   "defeito": "As regras de integridade são sólidas, mas o texto não define o que fazer quando o DOI existe mas o acesso é pago e o resumo não está disponível, nem como registrar desvios do pré-registro de forma auditável."
+  }
+ }
+}

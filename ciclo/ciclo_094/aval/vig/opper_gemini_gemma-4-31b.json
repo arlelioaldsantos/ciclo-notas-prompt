@@ -1,0 +1,18 @@
+{
+ "label": "opper:gemini/gemma-4-31b",
+ "tentativas": [
+  {
+   "t": "28/12 23:15:30",
+   "status": "erro",
+   "erro": "HTTP 400: {\"error\":{\"code\":\"invalid_request_error\",\"message\":\"This request exceeds the model's per-minute input budget. Shorten the input or choose a fallback model.\"}}\n",
+   "classe": "outro erro"
+  },
+  {
+   "t": "28/12 23:17:31",
+   "status": "erro",
+   "erro": "HTTP 429: {\"error\":{\"code\":\"rate_limit_error\",\"message\":\"Free models are capped at 50 requests a day for accounts without a card. Retry after 00:00 UTC (in 21h 43m), or add a card to lift the cap: htt",
+   "classe": "limite de taxa (429)"
+  }
+ ],
+ "valido": false
+}
