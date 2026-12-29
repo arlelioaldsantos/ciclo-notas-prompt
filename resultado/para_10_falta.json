@@ -1,8 +1,8 @@
 {
  "versao": "v082_MATRIZ",
- "quando": "28/12 21:21",
- "diretas": 136,
- "total": 142,
+ "quando": "28/12 21:45",
+ "diretas": 152,
+ "total": 158,
  "grupos": [
   {
    "area": "A1",
@@ -47,6 +47,16 @@
    "diretas": 2
   },
   {
+   "area": "A1",
+   "n": 2,
+   "exemplo": "O texto não especifica os limiares numéricos (ex.: % queda PIB, trimestres) para definir recessão, grande recessão e colapso, apenas menciona que serão escolhidos.",
+   "avaliadores": [
+    "kenari:lfm-3-1-7b:free",
+    "xkiro:cohere/command-r-plus-08-2024"
+   ],
+   "diretas": 2
+  },
+  {
    "area": "A10",
    "n": 2,
    "exemplo": "A nota indica excelência na integridade das fontes e na clareza da execução, mas poderia ser ainda mais detalhada sobre como a integridade das fontes é verificada e documentada em cada estudo.",
@@ -87,12 +97,42 @@
    "diretas": 2
   },
   {
+   "area": "A2",
+   "n": 2,
+   "exemplo": "Falta um bloco específico de indicadores macroeconômicos agregados (PIB, hiato do produto, produção industrial, consumo, investimento) com mecanismos de transmissão de 24-48 meses e datação do ciclo de negócios, além da integração de ciclos já presente.",
+   "avaliadores": [
+    "supertoken:supertoken/GLM-5.3-Flash",
+    "xkiro:sensenova/sensenova-6.8-flash-lite"
+   ],
+   "diretas": 2
+  },
+  {
+   "area": "A2",
+   "n": 2,
+   "exemplo": "Exige métricas operacionais de datação dos ciclos, mas não especifica filtros unilaterais nem parâmetros para o hiato crédito/PIB (Basileia III) ou para o ciclo de negócios, deixando a operacionalização em aberto.",
+   "avaliadores": [
+    "vaaya:deepseek/deepseek-v4.1-flash:free",
+    "xkiro:recursive/flint-v1.1:free"
+   ],
+   "diretas": 1
+  },
+  {
    "area": "A6",
    "n": 2,
    "exemplo": "Para a área A6 (Empresas, famílias e emprego) chegar a 10, é necessário um detalhamento mais concreto sobre como a informalidade e a fragilidade financeira microeconômica se traduzem em sinais antecipados de crise em 24-48 meses, incluindo exemplos de indicadores operacionais e transformações que podem ser usadas para prever tais sinais.",
    "avaliadores": [
     "mistral:mistral-code-fim-latest",
     "regolo:apertus-70b"
+   ],
+   "diretas": 2
+  },
+  {
+   "area": "A6",
+   "n": 2,
+   "exemplo": "uma linha concreta dizendo o que falta no texto para a area Ax (a area em que voce deu a sua menor nota) chegar a 10: Incluir exemplos práticos de como aplicar os proxies para empresas zumbis e vulnerabilidade familiar em economias emergentes com dados incompletos, além de ilustrar com casos reais como a Argentina 2001 ou o Brasil 2015-16 como o que constitui 'alavancagem corporativa crítica' ou '",
+   "avaliadores": [
+    "nvidia:poolside/laguna-xs-2.1",
+    "xkiro:cohere/command-a-vision"
    ],
    "diretas": 2
   },
@@ -149,6 +189,24 @@
   {
    "area": "A1",
    "n": 1,
+   "exemplo": "Para atingir 10, seria útil incluir exemplos concretos de como os eventos são definidos e datados, além de uma discussão mais aprofundada sobre a integração de ciclos econômicos e financeiros.",
+   "avaliadores": [
+    "cloudflare:@cf/meta/llama-4-scout-17b-16e-instruct"
+   ],
+   "diretas": 1
+  },
+  {
+   "area": "A1",
+   "n": 1,
+   "exemplo": "Incluir exemplos específicos de como os ciclos se sobrepõem.",
+   "avaliadores": [
+    "cloudflare:@cf/qwen/qwen2.5-coder-32b-instruct"
+   ],
+   "diretas": 1
+  },
+  {
+   "area": "A1",
+   "n": 1,
    "exemplo": "nenhum relevante, pois a definicao operacional, hierarquia e horizontes estao plenamente detalhados.",
    "avaliadores": [
     "gemini:gemini-3.5-flash-lite"
@@ -161,15 +219,6 @@
    "exemplo": "o texto já atinge o nível 10",
    "avaliadores": [
     "kenari:glm-4-7-flash:free"
-   ],
-   "diretas": 1
-  },
-  {
-   "area": "A1",
-   "n": 1,
-   "exemplo": "O texto não especifica os limiares numéricos (ex.: % queda PIB, trimestres) para definir recessão, grande recessão e colapso, apenas menciona que serão escolhidos.",
-   "avaliadores": [
-    "kenari:lfm-3-1-7b:free"
    ],
    "diretas": 1
   },
@@ -244,52 +293,7 @@
     "sealion:aisingapore/Nemotron-SEA-LION-v4.8-120B-A12B"
    ],
    "diretas": 1
-  },
-  {
-   "area": "A1",
-   "n": 1,
-   "exemplo": "Definir claramente o conceito de 'grande recessão' e 'colapso' com critérios operacionais e exemplos específicos para evitar ambiguidade na identificação de eventos.",
-   "avaliadores": [
-    "synap:qwen3-coder-30b"
-   ],
-   "diretas": 1
-  },
-  {
-   "area": "A1",
-   "n": 1,
-   "exemplo": "Falta uma regra explícita para desambiguar eventos de longa duração que se sobrepõem dentro da janela de 24-48 meses (ex.: estagnação prolongada), incluindo critério de contagem de eventos positivos independentes na amostra para fins de estimação econométrica.",
-   "avaliadores": [
-    "vireonix:auto"
-   ],
-   "diretas": 1
-  },
-  {
-   "area": "A10",
-   "n": 1,
-   "exemplo": "Incluir protocolo auditável de verificação de DOI/URL, retratação e conflito de interesse, com data/hora e trilha de auditoria, e remover ou justificar a âncora em artigo de opinião datado no futuro (23/12/2026).",
-   "avaliadores": [
-    "dlnew:deepseek/deepseek-v4.1-flash-1214"
-   ],
-   "diretas": 1
-  },
-  {
-   "area": "A10",
-   "n": 1,
-   "exemplo": "Remover a Matriz de conformidade final e os rótulos internos 'A7 e A6' da Seção 2, rotular desde o cabeçalho o artigo de 23/12/2026 como cenário hipotético/fictício, unificar a regra de grau para estudos descritivos (C vs. D), compatibilizar cotas dos lotes com o teto de 20-30 estudos (ou ampliar lotes/redistribuir), separar o log de busca da coluna observacoes com checagem de retratações (Crossma",
-   "avaliadores": [
-    "gemini:gemini-helium"
-   ],
-   "diretas": 1
-  },
-  {
-   "area": "A10",
-   "n": 1,
-   "exemplo": "Falta um mecanismo de auditoria independente e pacote reprodutível (dados, código e verificação bibliográfica) para garantir que a execução siga o protocolo.",
-   "avaliadores": [
-    "kilo:reflection/beam-contributor"
-   ],
-   "diretas": 1
   }
  ],
- "consolidado": "**Consolidação das demandas (do mais frequente ao menos frequente)**  \n\n| # | Área | Nº de avaliadores que pedem a mesma correção | Correção concreta e cirúrgica a ser inserida no prompt |\n|---|------|----------------------------------------------|--------------------------------------------------------|\n| 1 | **A1 – Definição de eventos macro (recessão, grande recessão, colapso) e horizontes 24‑48 meses** | **16** | Inserir a subseção **“Definição Operacional de Eventos Macro”** contendo: <br>• **Critérios numéricos** – queda acumulada do PIB real ≥ 7 % em dois trimestres consecutivos = *recessão*; ≥ 10 % = *grande recessão*; ≥ 10 % + pressão cambial > 2 desvios‑padrão = *colapso*.<br>• **Hierarquia de eventos** – explicitar que o colapso engloba a grande recessão, que por sua vez engloba a recessão.<br>• **Exemplos reais** – tabelas curtas com, por exemplo, crise asiática 1997 (queda ≈ 9 %), crise argentina 2001 (queda ≈ 11 % + depreciação cambial), crise euro‑zona 2010 (queda ≈ 8 %).<br>• **Algoritmo de aplicação do horizonte** – para cada estudo, marcar “serve_24_48m” como *sim*, *parcial* ou *não* a partir da data de início do evento definido acima; incluir regra para eventos que se iniciam antes da janela (ex.: considerar a data de pico).<br>• **Desambiguação de sobreposições** – regra explícita: se dois eventos se sobrepuserem por > 12 meses, contar apenas o de maior magnitude e registrar o segundo como “evento secundário”. |\n| 2 | **A2 – Métricas operacionais e método de datação de ciclos (negócio, crédito, commodities, político‑orçamentário)** | **9** | Criar a subseção **“Métricas e Metodologia de Datação de Ciclos”** com: <br>• **Negócio** – filtro Hodrick‑Prescott (λ = 1600), pico‑vale com amplitude ≥ 5 % do PIB e duração mínima 6 meses; registrar data de início, fase (expansão/recessão) e amplitude.<br>• **Crédito** – teste de Drehmann‑Juselius (p < 0,05) e hiato crédito‑PIB ≥ 2 %; registrar data de início e ponto de inflexão.<br>• **Commodities** – filtro band‑pass 2‑8 anos, variação ≥ 10 % do índice de preços; registrar fase.<br>• **Político‑orçamentário** – variação trimestral do déficit primário > 2 % do PIB ou mudança de regime fiscal detectada por teste de Chow; registrar data.<br>• **Template de registro** – tabela padrão para cada ciclo com colunas: *Tipo, Data‑início, Data‑fim, Amplitude, Limiar usado, Fonte*. |\n| 3 | **A6 – Indicadores microeconômicos de fragilidade (informalidade, finanças familiares, emprego)** | **2** | Inserir a tabela **“Indicadores de Fragilidade Microeconômica (24‑48 meses)”** contendo, para cada indicador: <br>• **Indicador**, **Fonte pública**, **Frequência**, **Transformação necessária** (ex.: variação 12/36 meses, z‑score), **Sinal esperado** (↑ → risco), **Limite de alerta** (ex.: informalidade > 30 % da força‑de‑trabalho, NPL/total > 5 %). <br>Exemplos: taxa de informalidade (IBGE), razão NPL (Banco Central), margem de lucro das PMEs (RAIS), endividamento das famílias (IBGE/BC). |\n| 4 | **A7 – Protocolo de imputação / uso de proxies de alta frequência** | **2** | Acrescentar a subseção **“Procedimento de Imputação de Dados de Alta Frequência”** que: <br>• Define **proxies** – volatilidade implícita de índices de ações, spreads de CDS soberano, variação de taxas de juros de curto prazo.<br>• Descreve **método de imputação** – regressão múltipla com covariáveis de alta frequência, seguido de validação por teste de consistência temporal (ex.: correlação cruzada > 0,7).<br>• Exige **documentação** da escolha do proxy e do algoritmo, com código reproduzível. |\n| 5 | **A8 – Validação econométrica avançada** | **4** | Inserir a subseção **“Validação Econométrica Avançada”** que inclui: <br>• **Divisão de amostra** – 70 % treinamento, 30 % validação fora da amostra; relatório de performance (RMSE, R²).<br>• **Bootstrap** para intervalos de confiança dos coeficientes.<br>• **Testes de quebra estrutural"
+ "consolidado": "**1. A2 – Métricas operacionais para datação de ciclos** – **11 avaliadores**  \n*Correção:* inserir, na seção 3, um bloco que descreva, para cada tipo de ciclo (negócio, crédito, commodities e ciclo político‑orçamentário), o algoritmo a ser usado (ex.: filtro Hodrick‑Prescott ou band‑pass para negócios, teste de Drehmann‑Juselius para crédito, filtro HP para termos de troca), os parâmetros de pico‑vale (amplitude mínima, duração mínima) e a regra de registro da fase (início, pico, vale) no momento em que o evento‑colapso for identificado.  \n\n---\n\n**2. A1 – Definição quantitativa de recessão, grande recessão e colapso** – **8 avaliadores**  \n*Correção:* acrescentar ao texto uma definição única e obrigatória que fixe limites numéricos (ex.: queda do PIB real > 7 % a 10 % em dois trimestres consecutivos para “colapso”, 5 %‑7 % para “grande recessão”, 2 %‑5 % para “recessão”), indicar o horizonte de 24‑48 meses a que se refere cada categoria e apresentar, ao menos, dois casos reais (por exemplo, crise asiática 1997 e crise argentina 2001) que ilustrem a aplicação desses limiares.  \n\n---\n\n**3. A1 – Operacionalização do “evento previsto” e dos horizontes 24‑48 meses** – **7 avaliadores**  \n*Correção:* criar um protocolo passo‑a‑passo que (i) indique quais indicadores múltiplos (PIB, hiato do produto, pressão cambial, etc.) devem ser combinados para declarar o “evento previsto” quando não houver datação oficial; (ii) detalhe a forma de cálculo da janela de 24‑48 meses (defasagem de publicação, transformação em variação 12/36 meses ou z‑score); (iii) forneça exemplos concretos de aplicação em estudos de países emergentes, incluindo a marcação explícita de `serve_24_48m = sim/parcial/não` com referência à página/tabela correspondente.  \n\n---\n\n**4. A8 – Validação econométrica avançada** – **4 avaliadores**  \n*Correção:* ampliar a seção de validação para (i) incluir validação fora‑da‑amostra (hold‑out ou cross‑validation) com descrição dos conjuntos de teste; (ii) especificar testes formais de quebra estrutural (Chow, Quandt‑Andrews) para detectar mudanças de regime cambial ou monetário; (iii) listar procedimentos de controle de armadilhas econométricas (endogeneidade, autocorrelação, heterocedasticidade) e indicar como os resultados são reportados.  \n\n---\n\n**5. A2 – Bloco de indicadores antecedentes de atividade real** – **2 avaliadores**  \n*Correção:* acrescentar um sub‑item que liste indicadores como PMI, produção industrial, pesquisa de investimento, confiança empresarial, horas trabalhadas e consumo de bens duráveis; para cada um, indicar fonte pública, frequência (mensal/trimestral), transformação necessária (ex.: variação anual, z‑score) e sinal esperado (positivo/negativo) para o horizonte de 24‑48 meses.  \n\n---\n\n**6. A2 – Bloco de indicadores macroeconômicos agregados** – **2 avaliadores**  \n*Correção:* inserir uma tabela contendo PIB, hiato do produto, produção industrial, consumo e investimento, descrevendo (a) a frequência de divulgação, (b) a transformação adotada (ex.: crescimento trimestral, log‑diferença), (c) o mecanismo de transmissão esperado ao longo de 24‑48 meses e (d) a forma de integração com os ciclos já definidos (referência às cotas B6/B7).  \n\n---\n\n**7. A6 – Sinais antecipados de crise a partir da informalidade e fragilidade financeira microeconômica** – **2 avaliadores**  \n*Correção:* detalhar, na subseção 6.2, quais proxies devem ser usados para capturar informalidade (ex.: razão de trabalhadores informais, taxa de formalização) e vulnerabilidade financeira das famílias (ex.: razão dívida/receita, índice de liquidez), incluir exemplos de aplicação em economias emergentes (Argentina 2001, Brasil 2015‑16) e indicar como esses indicadores são transformados e inseridos na janela de 24‑48 meses.  \n\n---\n\n**8. A7 – Protocolo de imputação usando proxies de alta frequência** – **2 avaliadores**  \n*Correção:* definir, em um anexo, um procedimento padrão para substituir lacunas anuais de índices institucionais por variáveis de alta frequência (volatilidade de ativos, spreads de CDS, índices de volatilidade implícita), especificando (i) a metodologia de agregação (media móvel, regressão), (ii) critérios de aceitação (R² > 0,7) e (iii) como manter a comparabilidade temporal entre séries imputadas e originais.  \n\n---\n\n**9. A9 – Regra de ajuste dinâmico da meta de estudos** – **2 avaliadores**  \n*Correção:* acrescentar à seção 9 uma cláusula que permita (a) reduzir a meta de 200 estudos ou (b) reclassificar as cotas de busca caso a revisão bibliográfica revele que menos de 30 % da literatura oferece validação fora‑da‑amostra para o horizonte de 24‑48 meses em mercados emergentes"
 }
