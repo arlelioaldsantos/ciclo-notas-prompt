@@ -346,6 +346,615 @@
    },
    "completo": true,
    "quando": "29/12 03:07"
+  },
+  "A9+A10": {
+   "itens": {
+    "A9.01": [
+     "ATENDIDA",
+     "Combine bloco + evento + horizonte + país em três línguas."
+    ],
+    "A9.02": [
+     "ATENDIDA",
+     "Aplique variações das strings para incluir B10 e B6/B7 e o contraste com não crise, acrescentando termos como \"false alarms"
+    ],
+    "A9.03": [
+     "ATENDIDA",
+     "Meta: pelo menos 200 estudos ÚNICOS e relevantes."
+    ],
+    "A9.04": [
+     "ATENDIDA",
+     "Cotas mínimas: B0 métodos 25; B6 previsão de recessão e atividade/emprego 25; B1 externo e parada súbita 18; B2 fiscal e dívida 18; B3 monetário e juros 12; B4 crédito e bancos 22; B5 câmbio 18; B7 investimento, produtividade e empresas 10; B8 commodities e termos de troca 10; B9 preços de ativos 10; B10 política e instituições 18; B11 choques globais 6; Brasil, comparáveis, episódios e casos sem crise 15."
+    ],
+    "A9.05": [
+     "ATENDIDA",
+     "Bases e fontes: Google Scholar, Semantic Scholar, OpenAlex, Crossref, RePEc/IDEAS, NBER, SSRN, SciELO, Redalyc, repositórios de teses; documentos de trabalho e relatórios de FMI, Banco Mundial, BIS, OCDE, Banco Central do Brasil, IPEA, FGV, CEPAL e bancos centrais latino-americanos."
+    ],
+    "A9.06": [
+     "ATENDIDA",
+     "Aplique variações das strings para incluir B10 e B6/B7 e o contraste com não crise, acrescentando termos como \"false alarms"
+    ],
+    "A9.07": [
+     "ATENDIDA",
+     "Para cada combinação de bloco/evento/horizonte/país, documente: (i) a string booleana utilizada, com aspas e operadores AND/OR, por exemplo: (\"early warning\" OR \"leading indicators\") AND (\"currency crisis\" OR \"sudden stops\") AND (Brazil OR \"Latin America\" OR \"emerging markets\") AND (\"24 months\" OR \"48 months\" OR horizon); (ii) filtros aplicados (idioma, tipo de publicação, período de publicação); (iii) número de resultados obtidos e quantos foram triados; (iv) base consultada."
+    ],
+    "A9.08": [
+     "ATENDIDA",
+     "Bola de neve: para os 10 a 20 estudos mais centrais, examine referências citadas e trabalhos que os citam."
+    ],
+    "A9.09": [
+     "ATENDIDA",
+     "Deduplicação: por DOI normalizado (minúsculas, sem \"https://doi.org/\"); sem DOI, por título normalizado (minúsculas, sem acentos e pontuação) + sobrenome do primeiro autor + ano. Working paper e versão publicada contam como um único estudo: mantenha a publicada e anote a outra."
+    ],
+    "A10.01": [
+     "ATENDIDA",
+     "Tabela de Extração (uma linha por estudo; mesmas colunas e ordem em todos os lotes): id_lote | bloco_principal | blocos_secundarios | titulo | autores | ano | veiculo | tipo | DOI | URL | idioma | paises_amostra | periodo_amostra..."
+    ],
+    "A10.02": [
+     "ATENDIDA",
+     "Só inclua estudo localizado de fato, com DOI ou URL verificável. Nunca invente título, autor, ano, DOI, número ou resultado. Sem evidência para bloco, horizonte ou país: escreva \"não encontrado\" e diga onde procurou."
+    ],
+    "A10.03": [
+     "ATENDIDA",
+     "Tabela de Extração (uma linha por estudo; mesmas colunas e ordem em todos os lotes) com colunas fixas e ordem definida como id_lote | bloco_principal | blocos_secundarios | titulo | autores | ano | veiculo | tipo | DOI | URL..."
+    ],
+    "A10.04": [
+     "ATENDIDA",
+     "Regras de execução: use sempre o mesmo cabeçalho e ordem de colunas; identifique cada linha com id_lote no formato L<número>-<sequência> (ex.: L3-07); ao iniciar um lote, consulte a lista acumulada de DOIs e títulos já entregues..."
+    ],
+    "A10.05": [
+     "ATENDIDA",
+     "EXECUÇÃO EM LOTES PLANEJADA: Trabalhe em lotes estruturados de 20 a 30 estudos: Lote 1: B0 métodos e sistemas de alerta gerais (inclua estudos sobre falhas de previsão e falsos alarmes). Lote 2: previsão de recessão e atividade (B6 e B7)..."
+    ],
+    "A10.06": [
+     "ATENDIDA",
+     "Ao final de cada lote entregue: (i) tabela em CSV com separador \";\" ou Markdown com as mesmas colunas; (ii) contagem do lote por bloco, horizonte, nível de leitura e grau de evidência; (iii) lista de \"não encontrado\"; (iv) lista acumulada de DOIs e títulos para o próximo lote; (v) próximo lote sugerido."
+    ],
+    "A10.07": [
+     "ATENDIDA",
+     "Ao final, entregue consolidado com total de estudos únicos, totais por bloco, horizonte, nível de leitura e grau de evidência, quantos servem para 24 a 48 meses, quantos tratam de casos sem crise e as lacunas."
+    ],
+    "A10.08": [
+     "ATENDIDA",
+     "nivel_leitura: \"metadados\" (título, autores, veículo e DOI/URL conferidos), \"resumo\" (resumo lido) ou \"texto_completo\"."
+    ],
+    "A10.09": [
+     "ATENDIDA",
+     "grau_evidencia: A = avalia 24 a 48 meses, fora da amostra, com emergentes comparáveis; B = 12 a 24 meses, ou fora da amostra parcial, ou emergentes sem horizonte longo; C = horizonte curto, apenas dentro da amostra, ou só desenvolvidos; D = descritivo ou teórico. Só com base no lido; só metadados = \"não avaliado\"."
+    ],
+    "A10.10": [
+     "ATENDIDA",
+     "PROTOCOLO DE COBERTURA E DISPONIBILIDADE (B10): Para CADA índice político/institucional, registre: (i) país; (ii) série temporal efetivamente disponível; (iii) frequência; (iv) defasagem de publicação; (v) se o estudo usou dado real ou revisado. Se o índice não cobre o país/período, use os fallbacks listados acima e anote. Não inclua indicador sem fonte operacional identificada."
+    ],
+    "A9.10": [
+     "ATENDIDA",
+     "EIXO DE CONTRASTE ENTRE CRISE E NÃO CRISE (OBRIGATÓRIO): A coleta não pode ser organizada apenas por crises. Para cada estudo incluído, registre se ele compara explicitamente um episódio de grande recessão com um ou mais períodos vulneráveis sem crise..."
+    ]
+   },
+   "completo": true,
+   "quando": "29/12 03:09"
   }
- }
+ },
+ "itens": {
+  "A1.01": {
+   "status": "ATENDIDA",
+   "citacao": "grande recessão: queda acumulada do PIB real do pico ao vale de pelo menos 3% a 4%",
+   "verificado": true
+  },
+  "A1.02": {
+   "status": "ATENDIDA",
+   "citacao": "cronologias oficiais de ciclos (no Brasil, o comitê de datação de ciclos - CODACE) e regras algorítmicas de picos e vales (Harding-Pagan)",
+   "verificado": true
+  },
+  "A1.03": {
+   "status": "ATENDIDA",
+   "citacao": "Nowcasting e coincidentes ficam em H0.",
+   "verificado": true
+  },
+  "A1.04": {
+   "status": "ATENDIDA",
+   "citacao": "todos os limiares são ESCOLHAS A TESTAR",
+   "verificado": true
+  },
+  "A1.05": {
+   "status": "AUSENTE",
+   "citacao": "",
+   "verificado": true
+  },
+  "A1.06": {
+   "status": "ATENDIDA",
+   "citacao": "Diferencie com precisão recessão cíclica de crise sistêmica estrutural.",
+   "verificado": true
+  },
+  "A1.07": {
+   "status": "ATENDIDA",
+   "citacao": "Para cada evento, registre definição da literatura, regra de datação e mês/trimestre de início.",
+   "verificado": true
+  },
+  "A1.08": {
+   "status": "AUSENTE",
+   "citacao": "",
+   "verificado": true
+  },
+  "A1.09": {
+   "status": "AUSENTE",
+   "citacao": "",
+   "verificado": true
+  },
+  "A1.10": {
+   "status": "AUSENTE",
+   "citacao": "",
+   "verificado": true
+  },
+  "A2.01": {
+   "status": "AUSENTE",
+   "citacao": "",
+   "verificado": true
+  },
+  "A2.02": {
+   "status": "AUSENTE",
+   "citacao": "",
+   "verificado": true
+  },
+  "A2.03": {
+   "status": "AUSENTE",
+   "citacao": "",
+   "verificado": true
+  },
+  "A2.04": {
+   "status": "AUSENTE",
+   "citacao": "",
+   "verificado": true
+  },
+  "A2.05": {
+   "status": "AUSENTE",
+   "citacao": "",
+   "verificado": true
+  },
+  "A2.06": {
+   "status": "AUSENTE",
+   "citacao": "",
+   "verificado": true
+  },
+  "A2.07": {
+   "status": "AUSENTE",
+   "citacao": "",
+   "verificado": true
+  },
+  "A2.08": {
+   "status": "AUSENTE",
+   "citacao": "",
+   "verificado": true
+  },
+  "A2.09": {
+   "status": "AUSENTE",
+   "citacao": "",
+   "verificado": true
+  },
+  "A2.10": {
+   "status": "AUSENTE",
+   "citacao": "",
+   "verificado": true
+  },
+  "A3.01": {
+   "status": "PARCIAL",
+   "citacao": "juros altos nas economias desenvolvidas, guerras, energia cara, Selic em 13,75%",
+   "verificado": true
+  },
+  "A3.02": {
+   "status": "PARCIAL",
+   "citacao": "endividamento recorde de famílias e empresas",
+   "verificado": true
+  },
+  "A3.03": {
+   "status": "AUSENTE",
+   "citacao": "",
+   "verificado": true
+  },
+  "A3.04": {
+   "status": "AUSENTE",
+   "citacao": "",
+   "verificado": true
+  },
+  "A3.05": {
+   "status": "AUSENTE",
+   "citacao": "",
+   "verificado": true
+  },
+  "A3.06": {
+   "status": "AUSENTE",
+   "citacao": "",
+   "verificado": true
+  },
+  "A3.07": {
+   "status": "AUSENTE",
+   "citacao": "",
+   "verificado": true
+  },
+  "A3.08": {
+   "status": "AUSENTE",
+   "citacao": "",
+   "verificado": true
+  },
+  "A3.09": {
+   "status": "PARCIAL",
+   "citacao": "inflação acima da meta, gasto primário crescendo mais que o PIB",
+   "verificado": true
+  },
+  "A3.10": {
+   "status": "AUSENTE",
+   "citacao": "",
+   "verificado": true
+  },
+  "A4.01": {
+   "status": "AUSENTE",
+   "citacao": "dívida bruta em 83,7% do PIB (outubro de 2026), gasto primário crescendo mais que o PIB",
+   "verificado": false,
+   "motivo": "citacao nao encontrada no texto"
+  },
+  "A4.02": {
+   "status": "AUSENTE",
+   "citacao": "",
+   "verificado": true
+  },
+  "A4.03": {
+   "status": "PARCIAL",
+   "citacao": "gasto primário crescendo mais que o PIB",
+   "verificado": true
+  },
+  "A4.04": {
+   "status": "AUSENTE",
+   "citacao": "",
+   "verificado": true
+  },
+  "A4.05": {
+   "status": "AUSENTE",
+   "citacao": "",
+   "verificado": true
+  },
+  "A4.06": {
+   "status": "AUSENTE",
+   "citacao": "",
+   "verificado": true
+  },
+  "A4.07": {
+   "status": "AUSENTE",
+   "citacao": "",
+   "verificado": true
+  },
+  "A4.08": {
+   "status": "AUSENTE",
+   "citacao": "",
+   "verificado": true
+  },
+  "A4.09": {
+   "status": "AUSENTE",
+   "citacao": "",
+   "verificado": true
+  },
+  "A4.10": {
+   "status": "AUSENTE",
+   "citacao": "",
+   "verificado": true
+  },
+  "A5.01": {
+   "status": "AUSENTE",
+   "citacao": "",
+   "verificado": true
+  },
+  "A5.02": {
+   "status": "AUSENTE",
+   "citacao": "",
+   "verificado": true
+  },
+  "A5.03": {
+   "status": "PARCIAL",
+   "citacao": "Parada súbita (Sudden Stop): queda dos fluxos líquidos de capital acima de 2 desvios-padrão da média recente, acompanhada de queda do produto ou ajuste forte da conta corrente.",
+   "verificado": true
+  },
+  "A5.04": {
+   "status": "AUSENTE",
+   "citacao": "",
+   "verificado": true
+  },
+  "A5.05": {
+   "status": "AUSENTE",
+   "citacao": "",
+   "verificado": true
+  },
+  "A5.06": {
+   "status": "AUSENTE",
+   "citacao": "",
+   "verificado": true
+  },
+  "A5.07": {
+   "status": "AUSENTE",
+   "citacao": "",
+   "verificado": true
+  },
+  "A5.08": {
+   "status": "AUSENTE",
+   "citacao": "",
+   "verificado": true
+  },
+  "A5.09": {
+   "status": "AUSENTE",
+   "citacao": "",
+   "verificado": true
+  },
+  "A5.10": {
+   "status": "AUSENTE",
+   "citacao": "",
+   "verificado": true
+  },
+  "A6.01": {
+   "status": "AUSENTE",
+   "citacao": "",
+   "verificado": true
+  },
+  "A6.02": {
+   "status": "AUSENTE",
+   "citacao": "",
+   "verificado": true
+  },
+  "A6.03": {
+   "status": "AUSENTE",
+   "citacao": "",
+   "verificado": true
+  },
+  "A6.04": {
+   "status": "AUSENTE",
+   "citacao": "",
+   "verificado": true
+  },
+  "A6.05": {
+   "status": "AUSENTE",
+   "citacao": "",
+   "verificado": true
+  },
+  "A6.06": {
+   "status": "AUSENTE",
+   "citacao": "",
+   "verificado": true
+  },
+  "A6.07": {
+   "status": "AUSENTE",
+   "citacao": "",
+   "verificado": true
+  },
+  "A6.08": {
+   "status": "AUSENTE",
+   "citacao": "",
+   "verificado": true
+  },
+  "A6.09": {
+   "status": "AUSENTE",
+   "citacao": "",
+   "verificado": true
+  },
+  "A6.10": {
+   "status": "AUSENTE",
+   "citacao": "",
+   "verificado": true
+  },
+  "A7.01": {
+   "status": "ATENDIDA",
+   "citacao": "Deteriorações institucionais e instabilidade política corroem a capacidade de resposta a choques fiscais e macroeconômicos",
+   "verificado": true
+  },
+  "A7.02": {
+   "status": "AUSENTE",
+   "citacao": "",
+   "verificado": true
+  },
+  "A7.03": {
+   "status": "ATENDIDA",
+   "citacao": "Ciclos Eleitorais, Fragmentação e Governabilidade: ano do ciclo eleitoral; margem de governabilidade do executivo",
+   "verificado": true
+  },
+  "A7.04": {
+   "status": "AUSENTE",
+   "citacao": "Distinguir obrigatoriamente entre de jure e de facto",
+   "verificado": false,
+   "motivo": "citacao nao encontrada no texto"
+  },
+  "A7.05": {
+   "status": "AUSENTE",
+   "citacao": "",
+   "verificado": true
+  },
+  "A7.06": {
+   "status": "AUSENTE",
+   "citacao": "",
+   "verificado": true
+  },
+  "A7.07": {
+   "status": "AUSENTE",
+   "citacao": "",
+   "verificado": true
+  },
+  "A7.08": {
+   "status": "AUSENTE",
+   "citacao": "",
+   "verificado": true
+  },
+  "A7.09": {
+   "status": "AUSENTE",
+   "citacao": "",
+   "verificado": true
+  },
+  "A7.10": {
+   "status": "AUSENTE",
+   "citacao": "",
+   "verificado": true
+  },
+  "A8.01": {
+   "status": "AUSENTE",
+   "citacao": "",
+   "verificado": true
+  },
+  "A8.02": {
+   "status": "AUSENTE",
+   "citacao": "",
+   "verificado": true
+  },
+  "A8.03": {
+   "status": "AUSENTE",
+   "citacao": "",
+   "verificado": true
+  },
+  "A8.04": {
+   "status": "AUSENTE",
+   "citacao": "",
+   "verificado": true
+  },
+  "A8.05": {
+   "status": "AUSENTE",
+   "citacao": "",
+   "verificado": true
+  },
+  "A8.06": {
+   "status": "AUSENTE",
+   "citacao": "",
+   "verificado": true
+  },
+  "A8.07": {
+   "status": "AUSENTE",
+   "citacao": "",
+   "verificado": true
+  },
+  "A8.08": {
+   "status": "AUSENTE",
+   "citacao": "",
+   "verificado": true
+  },
+  "A8.09": {
+   "status": "AUSENTE",
+   "citacao": "",
+   "verificado": true
+  },
+  "A8.10": {
+   "status": "AUSENTE",
+   "citacao": "",
+   "verificado": true
+  },
+  "A9.01": {
+   "status": "ATENDIDA",
+   "citacao": "Combine bloco + evento + horizonte + país em três línguas.",
+   "verificado": true
+  },
+  "A9.02": {
+   "status": "ATENDIDA",
+   "citacao": "Aplique variações das strings para incluir B10 e B6/B7 e o contraste com não crise, acrescentando termos como \"false alarms",
+   "verificado": true
+  },
+  "A9.03": {
+   "status": "ATENDIDA",
+   "citacao": "Meta: pelo menos 200 estudos ÚNICOS e relevantes.",
+   "verificado": true
+  },
+  "A9.04": {
+   "status": "ATENDIDA",
+   "citacao": "Cotas mínimas: B0 métodos 25; B6 previsão de recessão e atividade/emprego 25; B1 externo e parada súbita 18; B2 fiscal e dívida 18; B3 monetário e juros 12; B4 crédito e bancos 22; B5 câmbio 18; B7 investimento, produtividade e empresas 10; B8 commodities e termos de troca 10; B9 preços de ativos 10; B10 política e instituições 18; B11 choques globais 6; Brasil, comparáveis, episódios e casos sem crise 15.",
+   "verificado": true
+  },
+  "A9.05": {
+   "status": "ATENDIDA",
+   "citacao": "Bases e fontes: Google Scholar, Semantic Scholar, OpenAlex, Crossref, RePEc/IDEAS, NBER, SSRN, SciELO, Redalyc, repositórios de teses; documentos de trabalho e relatórios de FMI, Banco Mundial, BIS, OCDE, Banco Central do Brasil, IPEA, FGV, CEPAL e bancos centrais latino-americanos.",
+   "verificado": true
+  },
+  "A9.06": {
+   "status": "ATENDIDA",
+   "citacao": "Aplique variações das strings para incluir B10 e B6/B7 e o contraste com não crise, acrescentando termos como \"false alarms",
+   "verificado": true
+  },
+  "A9.07": {
+   "status": "ATENDIDA",
+   "citacao": "Para cada combinação de bloco/evento/horizonte/país, documente: (i) a string booleana utilizada, com aspas e operadores AND/OR, por exemplo: (\"early warning\" OR \"leading indicators\") AND (\"currency crisis\" OR \"sudden stops\") AND (Brazil OR \"Latin America\" OR \"emerging markets\") AND (\"24 months\" OR \"48 months\" OR horizon); (ii) filtros aplicados (idioma, tipo de publicação, período de publicação); (iii) número de resultados obtidos e quantos foram triados; (iv) base consultada.",
+   "verificado": true
+  },
+  "A9.08": {
+   "status": "ATENDIDA",
+   "citacao": "Bola de neve: para os 10 a 20 estudos mais centrais, examine referências citadas e trabalhos que os citam.",
+   "verificado": true
+  },
+  "A9.09": {
+   "status": "ATENDIDA",
+   "citacao": "Deduplicação: por DOI normalizado (minúsculas, sem \"https://doi.org/\"); sem DOI, por título normalizado (minúsculas, sem acentos e pontuação) + sobrenome do primeiro autor + ano. Working paper e versão publicada contam como um único estudo: mantenha a publicada e anote a outra.",
+   "verificado": true
+  },
+  "A10.01": {
+   "status": "AUSENTE",
+   "citacao": "Tabela de Extração (uma linha por estudo; mesmas colunas e ordem em todos os lotes): id_lote | bloco_principal | blocos_secundarios | titulo | autores | ano | veiculo | tipo | DOI | URL | idioma | paises_amostra | periodo_amostra...",
+   "verificado": false,
+   "motivo": "citacao nao encontrada no texto"
+  },
+  "A10.02": {
+   "status": "AUSENTE",
+   "citacao": "Só inclua estudo localizado de fato, com DOI ou URL verificável. Nunca invente título, autor, ano, DOI, número ou resultado. Sem evidência para bloco, horizonte ou país: escreva \"não encontrado\" e diga onde procurou.",
+   "verificado": false,
+   "motivo": "citacao nao encontrada no texto"
+  },
+  "A10.03": {
+   "status": "AUSENTE",
+   "citacao": "Tabela de Extração (uma linha por estudo; mesmas colunas e ordem em todos os lotes) com colunas fixas e ordem definida como id_lote | bloco_principal | blocos_secundarios | titulo | autores | ano | veiculo | tipo | DOI | URL...",
+   "verificado": false,
+   "motivo": "citacao nao encontrada no texto"
+  },
+  "A10.04": {
+   "status": "ATENDIDA",
+   "citacao": "Regras de execução: use sempre o mesmo cabeçalho e ordem de colunas; identifique cada linha com id_lote no formato L<número>-<sequência> (ex.: L3-07); ao iniciar um lote, consulte a lista acumulada de DOIs e títulos já entregues...",
+   "verificado": true
+  },
+  "A10.05": {
+   "status": "AUSENTE",
+   "citacao": "EXECUÇÃO EM LOTES PLANEJADA: Trabalhe em lotes estruturados de 20 a 30 estudos: Lote 1: B0 métodos e sistemas de alerta gerais (inclua estudos sobre falhas de previsão e falsos alarmes). Lote 2: previsão de recessão e atividade (B6 e B7)...",
+   "verificado": false,
+   "motivo": "citacao nao encontrada no texto"
+  },
+  "A10.06": {
+   "status": "ATENDIDA",
+   "citacao": "Ao final de cada lote entregue: (i) tabela em CSV com separador \";\" ou Markdown com as mesmas colunas; (ii) contagem do lote por bloco, horizonte, nível de leitura e grau de evidência; (iii) lista de \"não encontrado\"; (iv) lista acumulada de DOIs e títulos para o próximo lote; (v) próximo lote sugerido.",
+   "verificado": true
+  },
+  "A10.07": {
+   "status": "ATENDIDA",
+   "citacao": "Ao final, entregue consolidado com total de estudos únicos, totais por bloco, horizonte, nível de leitura e grau de evidência, quantos servem para 24 a 48 meses, quantos tratam de casos sem crise e as lacunas.",
+   "verificado": true
+  },
+  "A10.08": {
+   "status": "ATENDIDA",
+   "citacao": "nivel_leitura: \"metadados\" (título, autores, veículo e DOI/URL conferidos), \"resumo\" (resumo lido) ou \"texto_completo\".",
+   "verificado": true
+  },
+  "A10.09": {
+   "status": "ATENDIDA",
+   "citacao": "grau_evidencia: A = avalia 24 a 48 meses, fora da amostra, com emergentes comparáveis; B = 12 a 24 meses, ou fora da amostra parcial, ou emergentes sem horizonte longo; C = horizonte curto, apenas dentro da amostra, ou só desenvolvidos; D = descritivo ou teórico. Só com base no lido; só metadados = \"não avaliado\".",
+   "verificado": true
+  },
+  "A10.10": {
+   "status": "ATENDIDA",
+   "citacao": "PROTOCOLO DE COBERTURA E DISPONIBILIDADE (B10): Para CADA índice político/institucional, registre: (i) país; (ii) série temporal efetivamente disponível; (iii) frequência; (iv) defasagem de publicação; (v) se o estudo usou dado real ou revisado. Se o índice não cobre o país/período, use os fallbacks listados acima e anote. Não inclua indicador sem fonte operacional identificada.",
+   "verificado": true
+  },
+  "A9.10": {
+   "status": "ATENDIDA",
+   "citacao": "EIXO DE CONTRASTE ENTRE CRISE E NÃO CRISE (OBRIGATÓRIO): A coleta não pode ser organizada apenas por crises. Para cada estudo incluído, registre se ele compara explicitamente um episódio de grande recessão com um ou mais períodos vulneráveis sem crise...",
+   "verificado": true
+  }
+ },
+ "notas": {
+  "A1": 6.0,
+  "A2": 0.0,
+  "A3": 1.5,
+  "A4": 0.5,
+  "A5": 0.5,
+  "A6": 0.0,
+  "A7": 2.0,
+  "A8": 0.0,
+  "A9": 10.0,
+  "A10": 6.0
+ },
+ "completo": true,
+ "confiavel": true,
+ "citacoes_nao_verificadas": 6
 }
