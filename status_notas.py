@@ -140,6 +140,53 @@ def main():
     L.append('# Status das notas do prompt de coleta de estudos\n')
     L.append(f"Atualizado em {agora.strftime('%d/%m/%Y %H:%M')} (horário de Brasília). Este resumo é gerado automaticamente pelo GitHub a cada 12 horas, sem custo.\n")
     L.append('Meta atual (desde 28/12/2026, por decisão do usuário): média de pelo menos 9,5 em cada área, contando somente os avaliadores de fronteira. A meta anterior (mínima 9,5 e média 9,9 em cada área, todos os avaliadores) foi substituída. Os avaliadores não conhecem as metas.\n')
+    # ---- regua objetiva (29/12/2026) ----
+    try:
+        rr = ROOT / 'regua' / 'resumo_regua.json'
+        er = ROOT / 'ciclo' / 'regua' / 'estado_regua.json'
+        L.append('## Régua objetiva (checklist de exigências)\n')
+        L.append('Desde 29/12/2026, por decisão do usuário, a nota não é mais uma impressão geral de 0 a 10. Há uma lista fixa e congelada de 100 exigências (10 por área, arquivo regua/exigencias_v1.json), derivada da tarefa de coleta de estudos e não do conteúdo da versão vigente. Cada avaliador de fronteira marca cada exigência como ATENDIDA, PARCIAL ou AUSENTE e cita o trecho que comprova; o código confere se a citação existe no texto, e citação não encontrada, ou tirada apenas da seção final de matriz de conformidade, conta como AUSENTE. A nota da área é 10 vezes (atendidas + metade das parciais) dividido pelo total de exigências da área. As notas da régua nova NÃO são comparáveis com as notas antigas. A meta continua sendo média de pelo menos 9,5 em cada área entre os avaliadores de fronteira, agora com pelo menos 20 avaliadores de fronteira completos.\n')
+        falha = ROOT / 'regua' / 'FALHA_REGUA.txt'
+        if falha.exists():
+            L.append('**Falha na régua objetiva registrada:** ' + falha.read_text().strip()[:300] + '\n')
+        if rr.exists() or er.exists():
+            est = json.loads(er.read_text()) if er.exists() else {}
+            res = json.loads(rr.read_text()) if rr.exists() else {}
+            S2 = res.get('stats') or {}
+            L.append(f"- Versão vigente na régua nova: **{est.get('vigente', '-')}**; avaliadores de fronteira completos: **{S2.get('n', 0)}**; média geral: **{f(S2.get('media_geral'))}**")
+            cal = est.get('calibracao') or {}
+            meta_ok = bool(S2.get('meta')) and not cal.get('regua_facil_demais')
+            L.append(f"- Meta atingida na régua nova: **{'sim' if meta_ok else 'não'}**\n")
+            if S2.get('por_area'):
+                L.append('| Área | média (régua nova) | falta para 9,5 |')
+                L.append('|---|---|---|')
+                for a in A:
+                    pa = S2['por_area'].get(a, {})
+                    L.append(f"| {a} | {f(pa.get('media'))} | {f(pa.get('falta'))} |")
+                L.append('')
+            mp = S2.get('mais_perdidas') or []
+            if mp:
+                L.append('Exigências mais perdidas (perda média: 1 = ausente, 0,5 = parcial):\n')
+                for k, pv, n_ in mp[:10]:
+                    L.append(f"- {k}: {f(pv)} ({n_} avaliadores)")
+                L.append('')
+            L.append(f"Calibração: {cal.get('situacao', 'pendente')}.\n")
+            for v, x in (cal.get('resultados') or {}).items():
+                L.append(f"- {v}: {x.get('n')} avaliadores completos, média geral {f(x.get('media_geral'))}")
+            if cal.get('concordancia_media'):
+                L.append('- Concordância média entre avaliadores por exigência: ' + ', '.join(f"{v} {f(x)}" for v, x in cal['concordancia_media'].items()))
+            if cal.get('alertas'):
+                L.append('\n**Alerta:** ' + '; '.join(cal['alertas']) + '. Enquanto houver alerta, a meta não é declarada atingida.')
+            L.append('')
+            pe = est.get('pendente')
+            if pe:
+                u = pe.get('ultima') or {}
+                L.append(f"Candidata pendente na régua nova: {pe.get('nome')}, área {pe.get('area')}, {u.get('pares_fronteira', 0)} pares de fronteira de {u.get('alvo_pares', 20)}.\n")
+        else:
+            L.append('A régua nova ainda não rodou.\n')
+    except Exception as e:
+        L.append(f'_Seção da régua objetiva indisponível ({type(e).__name__})._\n')
+    L.append('## Resultados da régua antiga (impressão geral de 0 a 10, apenas histórico)\n')
     L.append('## Situação atual\n')
     L.append(f"- Melhor versão vigente: **{vig}**")
     L.append(f"- Ciclo atual: **{st.get('ciclo')}** (ciclos concluídos registrados: {len(H)})")

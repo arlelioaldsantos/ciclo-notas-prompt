@@ -1818,11 +1818,15 @@ if __name__ == '__main__':
     elif '--guarda' in sys.argv:
         sys.exit(guarda())
     else:
+        # 29/12/2026: regua objetiva. Se falhar, NAO volta para a regua antiga.
         try:
-            import estrategia_saida as ES
+            import regua_ciclo as RC
+            RC.rodar(sys.modules[__name__])
         except Exception as e:
-            ES = None; log(f'estrategia_saida indisponivel, segue o ciclo anterior: {e}')
-        if ES is not None and ES.ATIVA:
-            ES.rodar(sys.modules[__name__])
-        else:
-            main()
+            log(f'FALHA NA REGUA OBJETIVA (sem volta para a regua antiga): {e}\n{traceback.format_exc()}')
+            try:
+                Path('regua').mkdir(exist_ok=True)
+                Path('regua/FALHA_REGUA.txt').write_text(f'{now_s()} falha na regua objetiva: {e}\n')
+            except Exception:
+                pass
+            sys.exit(1)

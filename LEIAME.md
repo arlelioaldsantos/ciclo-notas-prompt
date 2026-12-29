@@ -22,3 +22,8 @@ A pasta resultado/ tem relatorio_final.md, avaliacao_por_area.xlsx e melhor_vers
 - python3 ciclo_melhoria.py --guarda informa se o ciclo já encerrou.
 - python3 ciclo_melhoria.py --consolidar refaz a consolidação.
 - python3 verificar_sem_chaves.py confere que nenhuma chave aparece nos arquivos.
+
+
+## Régua objetiva (29/12/2026)
+
+Por decisão do usuário, a avaliação passou a usar uma lista fixa e congelada de 100 exigências (10 por área), em regua/exigencias_v1.json. Cada avaliador de fronteira marca cada exigência como ATENDIDA, PARCIAL ou AUSENTE, com citação literal conferida pelo código. A nota da área é 10 x (atendidas + 0,5 x parciais) / total. As notas da régua nova não são comparáveis com as da régua antiga. O estado da régua nova fica em ciclo/regua/estado_regua.json e as avaliações em regua/avaliacoes/. A primeira tarefa é a calibração com v082_MATRIZ, v022_S5 e v2. Se o código da régua nova falhar, o ciclo registra a falha e não volta para a régua antiga.
