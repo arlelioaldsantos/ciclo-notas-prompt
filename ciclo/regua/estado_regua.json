@@ -609,7 +609,7 @@
   "vigente": "v083_PAGA",
   "area": "A6",
   "gerador": "requesty:google/gemma-4-31b-it",
-  "fatias": 1,
+  "fatias": 2,
   "painel": [
    "inferway:qwen/qwen4-35b-a3b-uncensored",
    "requesty:google/gemma-4-31b-it",
@@ -635,34 +635,36 @@
    "gemini:gemma-4-31b-it",
    "nvidia:moonshotai/kimi-k3.1-pro",
    "openrouter:google/gemma-4-31b-it:free",
-   "crowllm:deepseek-v4-flash-0731:free"
+   "crowllm:deepseek-v4-flash-0731:free",
+   "nvidia:qwen/qwen4-35b-a3b",
+   "nvidia:stepfun-ai/step-5-preview"
   ],
   "inicio": "29/12 17:14",
   "hash": "39471f3f29f08ae9e076f6afc93be018ac284c928e48e2f8d5a1a4efe0e57ce1",
   "ultima": {
    "area_alvo": "A6",
-   "pares_fronteira": 3,
+   "pares_fronteira": 5,
    "alvo_pares": 6,
-   "fatias": 1,
-   "ganho_area": 3.333,
-   "erro_padrao_area": 2.833,
-   "limiar": 7.877,
-   "ganho_geral": 0.717,
+   "fatias": 2,
+   "ganho_area": 2.0,
+   "erro_padrao_area": 1.754,
+   "limiar": 4.875,
+   "ganho_geral": 0.41,
    "ganho_por_area": {
     "A1": 0.0,
-    "A2": 0.167,
-    "A3": 0.333,
-    "A4": 0.333,
-    "A5": 2.333,
-    "A6": 3.333,
-    "A7": 1.0,
-    "A8": -0.667,
+    "A2": 0.1,
+    "A3": 0.2,
+    "A4": 0.2,
+    "A5": 1.2,
+    "A6": 2.0,
+    "A7": 0.6,
+    "A8": -0.4,
     "A9": 0.0,
-    "A10": 0.333
+    "A10": 0.2
    },
    "areas_com_queda": [],
    "decisao": "coletar",
-   "motivo": "3 de 6 pares"
+   "motivo": "5 de 6 pares"
   }
  }
 }
