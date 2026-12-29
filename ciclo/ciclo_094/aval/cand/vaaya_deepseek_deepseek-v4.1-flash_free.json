@@ -1,0 +1,54 @@
+{
+ "label": "vaaya:deepseek/deepseek-v4.1-flash:free",
+ "tentativas": [
+  {
+   "t": "28/12 23:20:20",
+   "texto": "{\"A1\": {\"nota\": 9.5, \"defeito\": \"A hierarquia pré-definida para eventos sobrepostos é útil, mas não define como tratar eventos que se sobrepõem parcialmente no tempo (ex.: crise cambial que antecede crise bancária em 6 meses) nem como datar o 'início' quando diferentes definições apontam meses distintos.\"}, \"A2\": {\"nota\": 9.0, \"defeito\": \"A integração de ciclos é conceitualmente rica, mas não especifica como operacionalizar a 'sincronia' ou 'defasagem' entre ciclos quando as séries têm frequências diferentes (ex.: ciclo de crédito trimestral vs. ciclo político-orçamentário anual), nem como testar a sobreposição como variável preditiva em modelos de horizonte longo.\"}, \"A3\": {\"nota\": 9.0, \"defeito\": \"O bloco B3 trata monetário e juros de forma relativamente breve comparado a B4, e não detalha como a interação entre composição da dívida pública (pós-fixada) e transmissão monetária deve ser operacionalizada em modelos de 24-48 meses, apesar de o ponto de partida mencionar esse canal.\"}, \"A4\": {\"nota\": 9.5, \"defeito\": \"Embora distinga estresse doméstico de crises externas, não especifica limiares operacionais para 'leilões desertos' ou 'encurtamento abrupto de prazos', nem como medir repressão financeira em dívida local de forma comparável entre países.\"}, \"A5\": {\"nota\": 9.0, \"defeito\": \"O bloco B5 (câmbio) é menos detalhado que B1 e B8; não define operacionalmente 'prêmio de risco cambial' nem como medir intervenções cambiais de forma comparável entre regimes (fixo, administrado, flutuante) em horizontes de 24-48 meses.\"}, \"A6\": {\"nota\": 9.5, \"defeito\": \"O detalhamento de fallbacks é excelente, mas a definição de 'empresas zumbis' com ICR<1 por 3 anos e idade>10 anos é uma escolha específica que pode não ser comparável entre estudos; falta instrução sobre como harmonizar definições alternativas na extração.\"}, \"A7\": {\"nota\": 9.5, \"defeito\": \"O protocolo de cobertura e disponibilidade é rigoroso, mas não define como tratar a endogeneidade quando a instabilidade política é simultaneamente causa e consequência da deterioração macro em horizontes de 24-48 meses, nem especifica instrumentos ou estratégias de identificação aceitáveis.\"}, \"A8\": {\"nota\": 9.5, \"defeito\": \"A cobertura de métodos e critérios de validação é abrangente, mas não especifica como avaliar a estabilidade de parâmetros em amostras com poucos eventos positivos (menos de 10), nem define critérios mínimos de desempenho OOS (ex.: AUROC mínimo) para classificar um estudo como evidência grau A.\"}, \"A9\": {\"nota\": 9.0, \"defeito\": \"A estratégia de busca é detalhada, mas as cotas por bloco somam mais de 200 (25+25+18+18+12+22+18+10+10+10+18+6+15=207) sem explicar como um estudo que pertence a múltiplos blocos é contado uma única vez no total, o que pode gerar inconsistência entre cotas e meta.\"}, \"A10\": {\"nota\": 9.5, \"defeito\": \"As regras de integridade são fortes, mas o protocolo de pré-registro exige apenas 'uma linha' com data, bases, strings e critérios, sem especificar como registrar desvios de forma auditável nem como lidar com a data futura do artigo de opinião (23/12/2026) que, sendo posterior à execução, não pode ser usada como filtro temporal.\"}}\n\nPARA_10_FALTA | A2 | Especificar como operacionalizar e testar a sincronia e a defasagem entre ciclos de frequências diferentes (crédito trimestral, político-orçamentário anual) como variável preditiva em modelos de 24-48 meses, incluindo métricas de correlação cruzada ou índices de sincronia com tratamento de frequência mista.",
+   "status": "recebida"
+  }
+ ],
+ "valido": true,
+ "concluido": true,
+ "notas": {
+  "A1": {
+   "nota": 9.5,
+   "defeito": "A hierarquia pré-definida para eventos sobrepostos é útil, mas não define como tratar eventos que se sobrepõem parcialmente no tempo (ex.: crise cambial que antecede crise bancária em 6 meses) nem como datar o 'início' quando diferentes definições apontam meses distintos."
+  },
+  "A2": {
+   "nota": 9.0,
+   "defeito": "A integração de ciclos é conceitualmente rica, mas não especifica como operacionalizar a 'sincronia' ou 'defasagem' entre ciclos quando as séries têm frequências diferentes (ex.: ciclo de crédito trimestral vs. ciclo político-orçamentário anual), nem como testar a sobreposição como variável preditiva em modelos de horizonte longo."
+  },
+  "A3": {
+   "nota": 9.0,
+   "defeito": "O bloco B3 trata monetário e juros de forma relativamente breve comparado a B4, e não detalha como a interação entre composição da dívida pública (pós-fixada) e transmissão monetária deve ser operacionalizada em modelos de 24-48 meses, apesar de o ponto de partida mencionar esse canal."
+  },
+  "A4": {
+   "nota": 9.5,
+   "defeito": "Embora distinga estresse doméstico de crises externas, não especifica limiares operacionais para 'leilões desertos' ou 'encurtamento abrupto de prazos', nem como medir repressão financeira em dívida local de forma comparável entre países."
+  },
+  "A5": {
+   "nota": 9.0,
+   "defeito": "O bloco B5 (câmbio) é menos detalhado que B1 e B8; não define operacionalmente 'prêmio de risco cambial' nem como medir intervenções cambiais de forma comparável entre regimes (fixo, administrado, flutuante) em horizontes de 24-48 meses."
+  },
+  "A6": {
+   "nota": 9.5,
+   "defeito": "O detalhamento de fallbacks é excelente, mas a definição de 'empresas zumbis' com ICR<1 por 3 anos e idade>10 anos é uma escolha específica que pode não ser comparável entre estudos; falta instrução sobre como harmonizar definições alternativas na extração."
+  },
+  "A7": {
+   "nota": 9.5,
+   "defeito": "O protocolo de cobertura e disponibilidade é rigoroso, mas não define como tratar a endogeneidade quando a instabilidade política é simultaneamente causa e consequência da deterioração macro em horizontes de 24-48 meses, nem especifica instrumentos ou estratégias de identificação aceitáveis."
+  },
+  "A8": {
+   "nota": 9.5,
+   "defeito": "A cobertura de métodos e critérios de validação é abrangente, mas não especifica como avaliar a estabilidade de parâmetros em amostras com poucos eventos positivos (menos de 10), nem define critérios mínimos de desempenho OOS (ex.: AUROC mínimo) para classificar um estudo como evidência grau A."
+  },
+  "A9": {
+   "nota": 9.0,
+   "defeito": "A estratégia de busca é detalhada, mas as cotas por bloco somam mais de 200 (25+25+18+18+12+22+18+10+10+10+18+6+15=207) sem explicar como um estudo que pertence a múltiplos blocos é contado uma única vez no total, o que pode gerar inconsistência entre cotas e meta."
+  },
+  "A10": {
+   "nota": 9.5,
+   "defeito": "As regras de integridade são fortes, mas o protocolo de pré-registro exige apenas 'uma linha' com data, bases, strings e critérios, sem especificar como registrar desvios de forma auditável nem como lidar com a data futura do artigo de opinião (23/12/2026) que, sendo posterior à execução, não pode ser usada como filtro temporal."
+  }
+ }
+}

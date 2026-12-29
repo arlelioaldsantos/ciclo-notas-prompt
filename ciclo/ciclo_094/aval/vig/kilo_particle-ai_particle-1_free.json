@@ -1,0 +1,54 @@
+{
+ "label": "kilo:particle-ai/particle-1:free",
+ "tentativas": [
+  {
+   "t": "28/12 23:22:03",
+   "texto": "{\"A1\": {\"nota\": 8.5, \"defeito\": \"Não há regra para separar eventos exógenos (pandemia de 2020, guerra, choque de energia) dos endógenos: 2020 está na lista de episódios, mas nenhum indicador antecedente de 24-48 meses pode prevê-lo, e o texto não exige que esses casos sejam marcados como não elegíveis para teste de antecedência nem que a datação do evento use dados de tempo real (a datação por PIB revisado contamina o horizonte).\"}, \"A2\": {\"nota\": 7.8, \"defeito\": \"A integração de ciclos é exigida de forma qualitativa, mas falta o tratamento do problema central do ciclo de negócios em tempo real: não se exige método de estimação do produto potencial/hiato do produto nem se registra a instabilidade das revisões do hiato, de modo que o 'vale do ciclo' pode ser identificado apenas ex post, inflando artificialmente a antecedência de 24-48 meses.\"}, \"A3\": {\"nota\": 8.3, \"defeito\": \"Fica de fora a mensuração do grau de restrição monetária além da taxa básica (taxa-sombra, balanço do BC, hiato da taxa real frente à neutra) e não se exige microdados bancários (formação de NPL, provisão, capital por instituição), o que impede distinguir crédito crescendo por demanda de crédito crescendo por afrouxamento de padrões.\"}, \"A4\": {\"nota\": 8.4, \"defeito\": \"Não se exige função de reação fiscal nem impulso fiscal (resultado primário ajustado do ciclo) em tempo real, nem a decomposição da dinâmica da dívida entre juro, crescimento, câmbio e ajuste estoque-fluxo; também falta a dívida subnacional (estados e municípios), que é canal relevante no caso brasileiro.\"}, \"A5\": {\"nota\": 7.9, \"defeito\": \"Não se exige a decomposição dos fluxos de capital entre componentes push e pull nem a distinção entre fluxos brutos e líquidos, e não há métricas nomeadas de adequação de reservas (ARA EM, Guidotti-Greenspan) nem tratamento do repasse cambial à inflação, elo essencial entre desalinhamento cambial e a defasagem de 24-48 meses.\"}, \"A6\": {\"nota\": 8.6, \"defeito\": \"Os fallbacks são detalhados para empresas, mas não para famílias: o Debt Service Ratio não tem série oficial no Brasil e o texto não indica proxy alternativa; além disso, a definição de empresa zumbi exige dados de companhias listadas, o que enviesa a amostra para grandes empresas sem que o viés seja anotado, e não se exige a dimensão distributiva (endividamento por decil de renda).\"}, \"A7\": {\"nota\": 8.0, \"defeito\": \"Os índices institucionais subjetivos (WGI, ICRG, V-Dem) são tratados como medidas diretas: não se exige reportar margens de erro/intervalos de confiança, nem se alerta que V-Dem e WGI revisam retroativamente séries históricas, o que gera look-ahead bias incompatível com a exigência de dados de tempo real feita em A8.\"}, \"A8\": {\"nota\": 8.5, \"defeito\": \"Faltam salvaguardas específicas para horizontes múltiplos e sobrepostos: não se exige correção de erros-padrão clusterizados por país/ano em probit de painel com janelas de 24-48 meses, nem correção de viés de eventos raros (King-Zeng), nem comparação obrigatória contra benchmarks ingênuos (passeio aleatório, AR, modelo só com curva de juros), sem os quais AUROC alto não é interpretável.\"}, \"A9\": {\"nota\": 7.7, \"defeito\": \"A estratégia é rica em strings, mas não é reprodutível nem auditável: não se exige diagrama de fluxo tipo PRISMA com contagem em cada etapa de triagem, não se trata o limite de ~1000 resultados do Google Scholar nem a impossibilidade de reproduzir suas buscas, não há dupla triagem nem registro de data de acesso, e o sistema de cotas por bloco, ainda que rotulado como 'orientativo', induz preenchimento por quantidade em blocos com pouca evidência de qualidade.\"}, \"A10\": {\"nota\": 8.4, \"defeito\": \"O pré-registro é reduzido a 'uma linha', insuficiente para uma revisão de 200+ estudos, e não há regra para retratações, periódicos predatórios, conflito de interesse/financiamento dos estudos incluídos, nem para o caso em que o DOI resolve mas o conteúdo é pago (verificação de metadados confundida com verificação de conteúdo).\"}}\nPARA_10_FALTA | A9 | Exigir um fluxo de triagem auditável (PRISMA: hits por base e string, triados, elegíveis, incluídos, excluídos com motivo), dupla triagem com registro de divergência, data de acesso e log arquivado das buscas, mais regra explícita de que cota não preenchida se registra como lacuna em vez de ser completada.",
+   "status": "recebida"
+  }
+ ],
+ "valido": true,
+ "concluido": true,
+ "notas": {
+  "A1": {
+   "nota": 8.5,
+   "defeito": "Não há regra para separar eventos exógenos (pandemia de 2020, guerra, choque de energia) dos endógenos: 2020 está na lista de episódios, mas nenhum indicador antecedente de 24-48 meses pode prevê-lo, e o texto não exige que esses casos sejam marcados como não elegíveis para teste de antecedência nem que a datação do evento use dados de tempo real (a datação por PIB revisado contamina o horizonte)."
+  },
+  "A2": {
+   "nota": 7.8,
+   "defeito": "A integração de ciclos é exigida de forma qualitativa, mas falta o tratamento do problema central do ciclo de negócios em tempo real: não se exige método de estimação do produto potencial/hiato do produto nem se registra a instabilidade das revisões do hiato, de modo que o 'vale do ciclo' pode ser identificado apenas ex post, inflando artificialmente a antecedência de 24-48 meses."
+  },
+  "A3": {
+   "nota": 8.3,
+   "defeito": "Fica de fora a mensuração do grau de restrição monetária além da taxa básica (taxa-sombra, balanço do BC, hiato da taxa real frente à neutra) e não se exige microdados bancários (formação de NPL, provisão, capital por instituição), o que impede distinguir crédito crescendo por demanda de crédito crescendo por afrouxamento de padrões."
+  },
+  "A4": {
+   "nota": 8.4,
+   "defeito": "Não se exige função de reação fiscal nem impulso fiscal (resultado primário ajustado do ciclo) em tempo real, nem a decomposição da dinâmica da dívida entre juro, crescimento, câmbio e ajuste estoque-fluxo; também falta a dívida subnacional (estados e municípios), que é canal relevante no caso brasileiro."
+  },
+  "A5": {
+   "nota": 7.9,
+   "defeito": "Não se exige a decomposição dos fluxos de capital entre componentes push e pull nem a distinção entre fluxos brutos e líquidos, e não há métricas nomeadas de adequação de reservas (ARA EM, Guidotti-Greenspan) nem tratamento do repasse cambial à inflação, elo essencial entre desalinhamento cambial e a defasagem de 24-48 meses."
+  },
+  "A6": {
+   "nota": 8.6,
+   "defeito": "Os fallbacks são detalhados para empresas, mas não para famílias: o Debt Service Ratio não tem série oficial no Brasil e o texto não indica proxy alternativa; além disso, a definição de empresa zumbi exige dados de companhias listadas, o que enviesa a amostra para grandes empresas sem que o viés seja anotado, e não se exige a dimensão distributiva (endividamento por decil de renda)."
+  },
+  "A7": {
+   "nota": 8.0,
+   "defeito": "Os índices institucionais subjetivos (WGI, ICRG, V-Dem) são tratados como medidas diretas: não se exige reportar margens de erro/intervalos de confiança, nem se alerta que V-Dem e WGI revisam retroativamente séries históricas, o que gera look-ahead bias incompatível com a exigência de dados de tempo real feita em A8."
+  },
+  "A8": {
+   "nota": 8.5,
+   "defeito": "Faltam salvaguardas específicas para horizontes múltiplos e sobrepostos: não se exige correção de erros-padrão clusterizados por país/ano em probit de painel com janelas de 24-48 meses, nem correção de viés de eventos raros (King-Zeng), nem comparação obrigatória contra benchmarks ingênuos (passeio aleatório, AR, modelo só com curva de juros), sem os quais AUROC alto não é interpretável."
+  },
+  "A9": {
+   "nota": 7.7,
+   "defeito": "A estratégia é rica em strings, mas não é reprodutível nem auditável: não se exige diagrama de fluxo tipo PRISMA com contagem em cada etapa de triagem, não se trata o limite de ~1000 resultados do Google Scholar nem a impossibilidade de reproduzir suas buscas, não há dupla triagem nem registro de data de acesso, e o sistema de cotas por bloco, ainda que rotulado como 'orientativo', induz preenchimento por quantidade em blocos com pouca evidência de qualidade."
+  },
+  "A10": {
+   "nota": 8.4,
+   "defeito": "O pré-registro é reduzido a 'uma linha', insuficiente para uma revisão de 200+ estudos, e não há regra para retratações, periódicos predatórios, conflito de interesse/financiamento dos estudos incluídos, nem para o caso em que o DOI resolve mas o conteúdo é pago (verificação de metadados confundida com verificação de conteúdo)."
+  }
+ }
+}
