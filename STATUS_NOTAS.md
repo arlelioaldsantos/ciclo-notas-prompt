@@ -1,14 +1,21 @@
 # Status das notas do prompt de coleta de estudos
 
-Atualizado em 29/12/2026 01:09 (horário de Brasília). Este resumo é gerado automaticamente pelo GitHub a cada 12 horas, sem custo.
+Atualizado em 29/12/2026 02:14 (horário de Brasília). Este resumo é gerado automaticamente pelo GitHub a cada 12 horas, sem custo.
 
 Meta atual (desde 28/12/2026, por decisão do usuário): média de pelo menos 9,5 em cada área, contando somente os avaliadores de fronteira. A meta anterior (mínima 9,5 e média 9,9 em cada área, todos os avaliadores) foi substituída. Os avaliadores não conhecem as metas.
+
+## Régua objetiva (checklist de exigências)
+
+Desde 29/12/2026, por decisão do usuário, a nota não é mais uma impressão geral de 0 a 10. Há uma lista fixa e congelada de 100 exigências (10 por área, arquivo regua/exigencias_v1.json), derivada da tarefa de coleta de estudos e não do conteúdo da versão vigente. Cada avaliador de fronteira marca cada exigência como ATENDIDA, PARCIAL ou AUSENTE e cita o trecho que comprova; o código confere se a citação existe no texto, e citação não encontrada, ou tirada apenas da seção final de matriz de conformidade, conta como AUSENTE. A nota da área é 10 vezes (atendidas + metade das parciais) dividido pelo total de exigências da área. As notas da régua nova NÃO são comparáveis com as notas antigas. A meta continua sendo média de pelo menos 9,5 em cada área entre os avaliadores de fronteira, agora com pelo menos 20 avaliadores de fronteira completos.
+
+A régua nova ainda não rodou.
+
+## Resultados da régua antiga (impressão geral de 0 a 10, apenas histórico)
 
 ## Situação atual
 
 - Melhor versão vigente: **v082_MATRIZ**
-- Ciclo atual: **95** (ciclos concluídos registrados: 93)
-- Ciclo em andamento: 95 (fase: gerando, início 29/12 01:05)
+- Ciclo atual: **94** (ciclos concluídos registrados: 93)
 - Avaliadores de fronteira válidos (só eles contam agora): **41**
 - Todas as notas: média **8,70**, mediana **8,90**, mínima **6,00**
 - Meta atingida: **não**
@@ -43,6 +50,8 @@ Meta atual (desde 28/12/2026, por decisão do usuário): média de pelo menos 9,
 | A9 | 8,59 | 0,91 | não |
 | A10 | 8,87 | 0,63 | não |
 
+Sugestões 'para chegar a 9,5' dos avaliadores de fronteira: 0 responderam (versão v082_MATRIZ). Arquivo: resultado/para_9_5.md.
+
 ## Distância até as metas (referência antiga)
 
 - Áreas com média abaixo de 9,9: 10 de 10 (A1, A2, A3, A4, A5, A6, A7, A8, A9, A10)
@@ -51,7 +60,7 @@ Meta atual (desde 28/12/2026, por decisão do usuário): média de pelo menos 9,
 
 ## Tendência em relação ao status anterior
 
-Status anterior: 28/12/2026 23:11 (Brasília), ciclo 94, versão v082_MATRIZ.
+Status anterior: 29/12/2026 01:09 (Brasília), ciclo 95, versão v082_MATRIZ.
 
 | Indicador | anterior | atual | diferença |
 |---|---|---|---|
@@ -90,7 +99,7 @@ Versões promovidas: v019_S2 (ciclo 19, ganho pareado +0,470); v021_S4 (ciclo 21
 
 - Nenhuma candidata pendente juntando votos agora.
 
-'Para dar 10, falta': 158 avaliadores responderam a linha pedida; 5 complementados pelo defeito registrado na pior área (versão v082_MATRIZ, 29/12 01:05). Itens mais repetidos:
+'Para dar 10, falta': 158 avaliadores responderam a linha pedida; 5 complementados pelo defeito registrado na pior área (versão v082_MATRIZ, 29/12 01:33). Itens mais repetidos:
 
 - A2 (4 avaliadores): A descrição de como os estudos devem operacionalizar e medir a sobreposição e interação entre diferentes ciclos econômicos e financeiros (ex: ciclo de negócios, ciclo de crédito, ciclo de commodities) é teórica e não fornece exemplos concretos de métricas ou métodos para a busca.
 - A2 (3 avaliadores): Falta um protocolo padronizado de datação do ciclo político-orçamentário e um algoritmo explícito de sobreposição (ex.: índice de sincronia ou correlação de componentes cíclicos) entre ciclo de negócios, ciclo de crédito, ciclo de commodities e ciclo político-orçamentário.
@@ -171,3 +180,4 @@ _Comentário complementar de IA gratuita não incluído (regolo:gpt-oss-120b fal
 | 28/12/2026 17:40 | 93 | v082_MATRIZ | 97 | 8,89 | 9,00 | 6,00 |
 | 28/12/2026 23:11 | 94 | v082_MATRIZ | 41 | 8,70 | 8,90 | 6,00 |
 | 29/12/2026 01:09 | 95 | v082_MATRIZ | 41 | 8,70 | 8,90 | 6,00 |
+| 29/12/2026 02:14 | 94 | v082_MATRIZ | 41 | 8,70 | 8,90 | 6,00 |
