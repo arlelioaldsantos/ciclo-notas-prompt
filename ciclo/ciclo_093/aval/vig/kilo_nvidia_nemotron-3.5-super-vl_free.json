@@ -1,0 +1,54 @@
+{
+ "label": "kilo:nvidia/nemotron-3.5-super-vl:free",
+ "tentativas": [
+  {
+   "t": "28/12 21:59:33",
+   "texto": "{\"A1\": {\"nota\": 9.5, \"defeito\": \"mantém múltiplos limiares alternativos (3%, 4%, 5% para grande recessão; 2 ou 3 desvios-padrão para crise cambial) sem definir qual será o critério de corte definitivo na extração.\"}, \"A2\": {\"nota\": 8.5, \"defeito\": \"não padroniza a datação dos ciclos (crédito, negócios, commodities, político-orçamentário) entre estudos, aceitando \\\"não mensurável\\\" sem critério de imputação ou comparação.\"}, \"A3\": {\"nota\": 9.0, \"defeito\": \"não estabelece frequência mínima nem defasagem máxima de publicação para indicadores monetários e de crédito, aceitando séries de periodicidade não comparável.\"}, \"A4\": {\"nota\": 9.0, \"defeito\": \"não define limiar numérico uniforme para \\\"dificuldade de rolagem\\\" ou \\\"leilões desertos\\\" em dívida local, dependendo da definição de cada autor.\"}, \"A5\": {\"nota\": 9.0, \"defeito\": \"não especifica métrica quantitativa para qualidade e liquidez das reservas internacionais, deixando a operacionalização aberta.\"}, \"A6\": {\"nota\": 9.0, \"defeito\": \"não especifica procedimento de correção de viés de sobrevivência em dados de empresas listadas ao calcular ICR e alavancagem corporativa.\"}, \"A7\": {\"nota\": 9.5, \"defeito\": \"não estabelece regra de decisão quando métricas de independência do BC de jure e de facto divergem, apenas manda registrar ambas.\"}, \"A8\": {\"nota\": 9.0, \"defeito\": \"não define corte mínimo de desempenho (ex.: AUROC) para considerar um modelo de alerta antecipado como útil ou elegível.\"}, \"A9\": {\"nota\": 9.0, \"defeito\": \"não especifica número mínimo de buscas por bloco nem critério de parada caso a meta de 200 estudos não seja atingida com qualidade.\"}, \"A10\": {\"nota\": 9.5, \"defeito\": \"não prevê segunda verificação independente de DOI/URL por pesquisador diferente do extrator.\"}}\nPARA_10_FALTA | A2 | Uma tabela padronizada de datação de ciclos de negócios (pico e vale) por país e período, com fonte única (ex.: CODACE, NBER, CEMLA) aplicada a todos os estudos.\nPARA_10_FALTA | A2 | Uma regra de conversão explícita para transformar o hiato crédito/PIB em datação de ciclo de crédito (expansão, desalavancagem, turno) comparável entre países.\nPARA_10_FALTA | A2 | Uma métrica única de termos de troca para datação do ciclo de commodities (ex.: variação acumulada em 36 meses com filtro unilateral) aplicável a todos os exportadores da amostra.\nPARA_10_FALTA | A2 | Um protocolo de datação do ciclo político-orçamentário que vincule ano eleitoral, aprovação de orçamento e acionamento de cláusulas de escape a trimestres específicos.\nPARA_10_FALTA | A2 | Um critério de corte quantitativo para considerar que dois ciclos estão \\\"desacoplados\\\" (ex.: distância em meses entre pico de crédito e vale do PIB) e não apenas sobrepostos.\nPARA_10_FALTA | A2 | Uma regra de imputação ou exclusão para estudos que reportam \\\"não mensurável\\\" na sobreposição de ciclos, evitando perda sistemática de evidência.\nPARA_10_FALTA | A2 | Uma definição de janela mínima de observação (ex.: pelo menos dois ciclos completos) para que a datação de ciclo seja considerada válida na extração.\nPARA_10_FALTA | A2 | Um campo obrigatório para registrar a fonte da datação de cada ciclo (oficial, algorítmica ou não informada) por país e episódio.\nPARA_10_FALTA | A2 | Um procedimento de harmonização de frequência (trimestral versus anual) para ciclos de negócios e crédito antes de testar interações entre eles.\nPARA_10_FALTA | A2 | Um teste de robustez especificado ex-ante para verificar se a datação de ciclos altera a classificação de horizonte (H2 versus H3) dos indicadores.",
+   "status": "recebida"
+  }
+ ],
+ "valido": true,
+ "concluido": true,
+ "notas": {
+  "A1": {
+   "nota": 9.5,
+   "defeito": "mantém múltiplos limiares alternativos (3%, 4%, 5% para grande recessão; 2 ou 3 desvios-padrão para crise cambial) sem definir qual será o critério de corte definitivo na extração."
+  },
+  "A2": {
+   "nota": 8.5,
+   "defeito": "não padroniza a datação dos ciclos (crédito, negócios, commodities, político-orçamentário) entre estudos, aceitando \"não mensurável\" sem critério de imputação ou comparação."
+  },
+  "A3": {
+   "nota": 9.0,
+   "defeito": "não estabelece frequência mínima nem defasagem máxima de publicação para indicadores monetários e de crédito, aceitando séries de periodicidade não comparável."
+  },
+  "A4": {
+   "nota": 9.0,
+   "defeito": "não define limiar numérico uniforme para \"dificuldade de rolagem\" ou \"leilões desertos\" em dívida local, dependendo da definição de cada autor."
+  },
+  "A5": {
+   "nota": 9.0,
+   "defeito": "não especifica métrica quantitativa para qualidade e liquidez das reservas internacionais, deixando a operacionalização aberta."
+  },
+  "A6": {
+   "nota": 9.0,
+   "defeito": "não especifica procedimento de correção de viés de sobrevivência em dados de empresas listadas ao calcular ICR e alavancagem corporativa."
+  },
+  "A7": {
+   "nota": 9.5,
+   "defeito": "não estabelece regra de decisão quando métricas de independência do BC de jure e de facto divergem, apenas manda registrar ambas."
+  },
+  "A8": {
+   "nota": 9.0,
+   "defeito": "não define corte mínimo de desempenho (ex.: AUROC) para considerar um modelo de alerta antecipado como útil ou elegível."
+  },
+  "A9": {
+   "nota": 9.0,
+   "defeito": "não especifica número mínimo de buscas por bloco nem critério de parada caso a meta de 200 estudos não seja atingida com qualidade."
+  },
+  "A10": {
+   "nota": 9.5,
+   "defeito": "não prevê segunda verificação independente de DOI/URL por pesquisador diferente do extrator."
+  }
+ }
+}

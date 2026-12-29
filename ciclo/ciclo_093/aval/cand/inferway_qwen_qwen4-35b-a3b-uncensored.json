@@ -1,0 +1,54 @@
+{
+ "label": "inferway:qwen/qwen4-35b-a3b-uncensored",
+ "tentativas": [
+  {
+   "t": "28/12 22:00:30",
+   "texto": "{\"A1\": {\"nota\": 8.5, \"defeito\": \"Os limiares (queda de 3-5%, duração de 6-8 trimestres, colapso acima de 7-10%) são tratados como escolhas a testar, mas não são ancorados em definições canônicas da literatura (NBER, FMI, BCG) nem há regra para conciliar estudos que datam o evento por critérios diferentes (NBER vs CODACE vs FMI) ou que medem o horizonte a partir do pico em vez do início da recessão.\"}, \"A2\": {\"nota\": 8.0, \"defeito\": \"A integração de ciclos é exigida, mas não há bloco explícito para output gap/produto potencial (nem método de estimulação), nem exigência de quantificar a sobreposição ciclo de negócios × crédito × commodities fora de B10 e B6/B7; o ciclo político-orçamentário fica sem método de datação operacional (apenas 'ano eleitoral, regras fiscais e escape').\"}, \"A3\": {\"nota\": 6.8, \"defeito\": \"B3 e B4 são apenas listas de 5-7 variáveis, sem o protocolo de operacionalização (métrica, transformação, sinal esperado, horizonte, fallback) dado a B10 e B6/B7, e omitem indicadores clássicos de EWS em emergentes: M2/reservas, M2/crédito, NPL, capitalização (CET1), loan-to-deposit e crédito por setor.\"}, \"A4\": {\"nota\": 7.5, \"defeito\": \"B2 cobre resultado, dívida, indexadores, prazo, GFN e r-g, mas não exige métricas de sustentabilidade como saldo primário estabilizador da dívida, passivos implícitos (previdência), dívida subnacional/estatal ou estimativas de fiscal gap, nem pede a fonte oficial da série de dívida bruta.\"}, \"A5\": {\"nota\": 7.2, \"defeito\": \"B1/B5/B8 listam variáveis mas não especificam método para medir desalinhamento cambial real (EBA, macro-balance, JPCA), nem decomposição preço × volume das exportações, nem cesta de commodities específica do Brasil, nem composição por moeda e prazo da dívida externa.\"}, \"A6\": {\"nota\": 8.0, \"defeito\": \"O detalhamento de B6/B7 é bom, mas faltam taxa de insolvência/falência empresarial, investimento das empresas, aperto do mercado de trabalho (vagas por desempregado) e colchões de liquidez das famílias; além disso B6 e B7 funcionam como bloco único na seção 3 mas aparecem com rótulos distintos nas cotas da seção 7.\"}, \"A7\": {\"nota\": 8.5, \"defeito\": \"B10 é o bloco mais operacionalizado, mas não inclui protestos/greve como indicador distinto do bloqueio institucional, nem capacidade estatal/carga administrativa, nem dummy de mudança de regime; também não trata o caráter periódico de WGI/ICRG nem o viés de publicação dos índices subjetivos.\"}, \"A8\": {\"nota\": 8.3, \"defeito\": \"A seção 5 cobre métodos e métricas, mas não exige comparação com benchmarks simples (sinal univariado, random walk) nem teste de diferença entre AUROC/AUPRC de modelos concorrentes, e não menciona combinação de previsões/média de modelos nem função de perda explícita custo do alarme falso versus crise perdida.\"}, \"A9\": {\"nota\": 7.8, \"defeito\": \"A estratégia é ampla, mas não há fluxo de triagem tipo PRISMA com segundo revisor, nem busca manual em periódicos ou em bases de citação (Scopus/WoS), nem línguas além de PT/EN/ES; as cotas somam 207 mas não há cota mínima por horizonte (H2/H3) nem por país.\"}, \"A10\": {\"nota\": 8.5, \"defeito\": \"As regras de integridade são sólidas, mas o 'ponto de partida' ancora o prompt num artigo de opinião datado no futuro (23/12/2026) com números não verificáveis, e não há regra para textos de acesso pago nem exigência de arquivar log de busca com data/hora por estudo.\"}}\n\nPARA_10_FALTA | A3 | Incluir no prompt uma tabela obrigatória de operacionalização de B3/B4 com métrica, transformação, sinal esperado e horizonte 24-48m para cada variável, no mesmo padrão já usado em B10 e B6/B7.\nPARA_10_FALTA | A3 | Exigir o registro explícito de M2/reservas internacionais e M2/crédito como indicadores antecedentes clássicos de emergentes, com limiar e defasagem de publicação.\nPARA_10_FALTA | A3 | Pedir o registro do filtro usado no hiato crédito/PIB (HP, filtro unilateral, janela de 400 trimestres) e seus parâmetros, evitando comparações entre estudos com hiatos incomparáveis.\nPARA_10_FALTA | A3 | Adicionar a razão crédito problemático/total (NPL) como indicador antecedente de B4, e não apenas como critério de definição de crise bancária.\nPARA_10_FALTA | A3 | Incluir capitalização bancária (CET1), liquidez (LCR/NSFR) e loan-to-deposit ratio como variáveis de vulnerabilidade do sistema financeiro.\nPARA_10_FALTA | A3 | Exigir decomposição do crédito por setor (empresa, família, imobiliário, MPE) e por indexador (moeda local, câmbio, inflação), com fonte identificada.\nPARA_10_FALTA | A3 | Incluir a taxa de juros real ex post e o desvio da regra de Taylor como indicadores monetários antecedentes, com sinal esperado antes da crise.\nPARA_10_FALTA | A3 | Exigir a classificação do regime monetário de cada episódio (meta de inflação, âncora cambial, crawl) como variável de controle nas estimações.\nPARA_10_FALTA | A3 | Nomear as fontes de expectativas (Focus/BC, Consensus Economics, ASF) e registrar a defasagem de publicação de cada uma.\nPARA_10_FALTA | A3 | Especificar a operacionalização da inclinação da curva (10a-3m, 5a-1a) e o sinal esperado para horizonte de 24 a 48 meses.\nPARA_10_FALTA | A3 | Incluir medidas de interconexão sistêmica (exposições interbancárias, Concentração HHI do sistema bancário, CoVaR/ΔCoVaR) com fonte de dados exigida.\nPARA_10_FALTA | A3 | Definir proxies de shadow banking (securitização, FIDC, factoring, fundos de crédito) e suas fontes para economias emergentes.\nPARA_10_FALTA | A3 | Exigir métricas de liquidez sistêmica e do mercado de títulos públicos (lance, ágio, tempo até leilão) como parte de B3/B4, não só de B9.\nPARA_10_FALTA | A3 | Pedir a decomposição do crescimento do crédito em real, nominal e em moeda estrangeira, com o canal de transmissão de cada componente até a crise.\nPARA_10_FALTA | A3 | Cruzar explicitamente B3/B4 com B6/B7, exigindo que o estudo registre a interação crédito × endividamento de famílias e empresas.\nPARA_10_FALTA | A3 | Incluir rentabilidade bancária (NIM, ROA, custo/renda) como indicador de fragilidade pré-crise, com limiar e horizonte.\nPARA_10_FALTA | A3 | Adicionar o vínculo crédito-imobiliário (crédito habitacional/PIB, preços de imóveis) como canal de transmissão entre B4 e B9.\nPARA_10_FALTA | A3 | Definir fallbacks obrigatórios quando não houver dados bancários agregados (cadastro de crédito do BC, pesquisas de crédito BIS, World Bank Enterprise Surveys), anotando a limitação.\nPARA_10_FALTA | A3 | Exigir que cada linha de B3/B4 registre o número de eventos positivos e negativos usados na estimação, seguindo a regra de amostra mínima da seção 5.\nPARA_10_FALTA | A3 | Fixar cota mínima de estudos de B3 e B4 que testem explicitamente horizonte de 24 a 48 meses fora da amostra, e não apenas 12-24 meses.",
+   "status": "recebida"
+  }
+ ],
+ "valido": true,
+ "concluido": true,
+ "notas": {
+  "A1": {
+   "nota": 8.5,
+   "defeito": "Os limiares (queda de 3-5%, duração de 6-8 trimestres, colapso acima de 7-10%) são tratados como escolhas a testar, mas não são ancorados em definições canônicas da literatura (NBER, FMI, BCG) nem há regra para conciliar estudos que datam o evento por critérios diferentes (NBER vs CODACE vs FMI) ou que medem o horizonte a partir do pico em vez do início da recessão."
+  },
+  "A2": {
+   "nota": 8.0,
+   "defeito": "A integração de ciclos é exigida, mas não há bloco explícito para output gap/produto potencial (nem método de estimulação), nem exigência de quantificar a sobreposição ciclo de negócios × crédito × commodities fora de B10 e B6/B7; o ciclo político-orçamentário fica sem método de datação operacional (apenas 'ano eleitoral, regras fiscais e escape')."
+  },
+  "A3": {
+   "nota": 6.8,
+   "defeito": "B3 e B4 são apenas listas de 5-7 variáveis, sem o protocolo de operacionalização (métrica, transformação, sinal esperado, horizonte, fallback) dado a B10 e B6/B7, e omitem indicadores clássicos de EWS em emergentes: M2/reservas, M2/crédito, NPL, capitalização (CET1), loan-to-deposit e crédito por setor."
+  },
+  "A4": {
+   "nota": 7.5,
+   "defeito": "B2 cobre resultado, dívida, indexadores, prazo, GFN e r-g, mas não exige métricas de sustentabilidade como saldo primário estabilizador da dívida, passivos implícitos (previdência), dívida subnacional/estatal ou estimativas de fiscal gap, nem pede a fonte oficial da série de dívida bruta."
+  },
+  "A5": {
+   "nota": 7.2,
+   "defeito": "B1/B5/B8 listam variáveis mas não especificam método para medir desalinhamento cambial real (EBA, macro-balance, JPCA), nem decomposição preço × volume das exportações, nem cesta de commodities específica do Brasil, nem composição por moeda e prazo da dívida externa."
+  },
+  "A6": {
+   "nota": 8.0,
+   "defeito": "O detalhamento de B6/B7 é bom, mas faltam taxa de insolvência/falência empresarial, investimento das empresas, aperto do mercado de trabalho (vagas por desempregado) e colchões de liquidez das famílias; além disso B6 e B7 funcionam como bloco único na seção 3 mas aparecem com rótulos distintos nas cotas da seção 7."
+  },
+  "A7": {
+   "nota": 8.5,
+   "defeito": "B10 é o bloco mais operacionalizado, mas não inclui protestos/greve como indicador distinto do bloqueio institucional, nem capacidade estatal/carga administrativa, nem dummy de mudança de regime; também não trata o caráter periódico de WGI/ICRG nem o viés de publicação dos índices subjetivos."
+  },
+  "A8": {
+   "nota": 8.3,
+   "defeito": "A seção 5 cobre métodos e métricas, mas não exige comparação com benchmarks simples (sinal univariado, random walk) nem teste de diferença entre AUROC/AUPRC de modelos concorrentes, e não menciona combinação de previsões/média de modelos nem função de perda explícita custo do alarme falso versus crise perdida."
+  },
+  "A9": {
+   "nota": 7.8,
+   "defeito": "A estratégia é ampla, mas não há fluxo de triagem tipo PRISMA com segundo revisor, nem busca manual em periódicos ou em bases de citação (Scopus/WoS), nem línguas além de PT/EN/ES; as cotas somam 207 mas não há cota mínima por horizonte (H2/H3) nem por país."
+  },
+  "A10": {
+   "nota": 8.5,
+   "defeito": "As regras de integridade são sólidas, mas o 'ponto de partida' ancora o prompt num artigo de opinião datado no futuro (23/12/2026) com números não verificáveis, e não há regra para textos de acesso pago nem exigência de arquivar log de busca com data/hora por estudo."
+  }
+ }
+}

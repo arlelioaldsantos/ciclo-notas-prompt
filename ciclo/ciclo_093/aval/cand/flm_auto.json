@@ -1,0 +1,54 @@
+{
+ "label": "flm:auto",
+ "tentativas": [
+  {
+   "t": "28/12 21:59:02",
+   "texto": "{\"A1\": {\"nota\": 9.5, \"defeito\": \"A definição de 'colapso' e 'crise sistêmica' depende de limiares (PIB > 7-10%) que são marcados como 'escolhas a testar', mas a integração rigorosa com a hierarquia de eventos e a diferenciação precisa entre recessão cíclica e crise estrutural ainda requer operacionalização detalhada em cada estudo, o que pode gerar inconsistências entre episódios.\"}, \"A2\": {\"nota\": 9.0, \"defeito\": \"A integração de ciclos (crédito, negócios, commodities, político-orçamentário) tem parâmetros teóricos robustos, mas a aplicação prática exige que cada estudo especifique métodos de datação e defasagens; a falta de métricas de sincronização cross-country padronizadas no texto pode limitar a comparabilidade direta.\"}, \"A3\": {\"nota\": 8.5, \"defeito\": \"O bloco B3 cobre juro básico, inclinação da curva e inflação, mas a interação detalhada com a composição da dívida pública (pós-fixada vs prefixada) e os indicadores de estresse doméstico de rolagem (leilões desertos, encurtamento de prazo) ainda são descritos como mecanismos a serem operacionalizados pelos estudos, não como regras fixas do prompt.\"}, \"A4\": {\"nota\": 8.0, \"defeito\": \"O bloco B2 discute resultado primário, composição da dívida e estresse doméstico, mas a distinção entre estresse doméstico (moeda local) e crises de dívida externa não vem com um limiar operacional único; a aplicação depende da estrutura de cada caso, o que pode gerar subjetividade na classificação.\"}, \"A5\": {\"nota\": 9.0, \"defeito\": \"O eixo de contraste entre crise e não-crise é explicitamente exigido, mas a operacionalização de indicadores externos (juros globais, VIX, fluxos de capital) com defasagem de 24-48 meses e mecanismos de ligação ao cenário brasileiro ainda requer que cada estudo traduza esses canais, o que pode introduzir variabilidade na cobertura.\"}, \"A6\": {\"nota\": 7.5, \"defeito\": \"O detalhamento de B6/B7 é muito completo, mas a regra de fallback para dados de EBITDA/despesas financeiras por empresa em economias emergentes introduz múltiplas alternativas (crédito/PIB, razão dívida/PIB, ICR aproximado) que dependem da disponibilidade de dados específicos por país, podendo fragmentar a consistência dos indicadores.\"}, \"A7\": {\"nota\": 6.5, \"defeito\": \"Embora o protocolo B10 seja extremamente detalhado, a dependência de índices que podem não cobrir o período ou país (fallbacks necessários) e a complexidade de interações quantitativas (polarização × independência, fragmentação × regras fiscais) podem limitar a aplicabilidade prática se os dados subjacentes não estiverem disponíveis em série histórica contínua.\"}, \"A8\": {\"nota\": 9.5, \"defeito\": \"Os critérios de validação (OOS, tempo real vs revisado, overfitting, estabilidade cross-country) são rigorosos e bem definidos, mas a aplicação exigirá que cada estudo seja examinado individualmente; não há como garantir que todos os estudos incluídos terão relatado todas as salvaguardas solicitadas.\"}, \"A9\": {\"nota\": 8.5, \"defeito\": \"A estratégia de busca em três línguas com strings booleanas e filtros por bloco/evento/horizonte/país é robusta, mas a meta de 200+ estudos únicos exige um esforço de busca e triagem extensivo; o risco de sub-representação de literatura cinzuda ou estudos de países específicos existe se as strings não capturarem todos os variantes terminológicas.\"}, \"A10\": {\"nota\": 9.0, \"defeito\": \"As regras de integridade (verificação de DOI/URL, prerregistro, documentação por estudo) são claras e rigorosas, mas a execução prática em lotes de 20-30 estudos exigirá grande atenção para evitar falsos positivos na verificação bibliográfica, especialmente com paywalls, captchas ou metadados incompletos em bases diversas.\"}}PARA_10_FALTA | A7 | O texto não especifica como os índices políticos/institucionais serão padronizados quando houver divergência entre métricas de jure e de facto para o Brasil ou países comparáveis, nem define um fallback prioritário quando o índice desejado (ex: V-Dem ou WGI) não tiver série contínua disponível para o período analisado, o que compromete a operacionalização da cobertura mínima de 18 estudos no bloco A7.",
+   "status": "recebida"
+  }
+ ],
+ "valido": true,
+ "concluido": true,
+ "notas": {
+  "A1": {
+   "nota": 9.5,
+   "defeito": "A definição de 'colapso' e 'crise sistêmica' depende de limiares (PIB > 7-10%) que são marcados como 'escolhas a testar', mas a integração rigorosa com a hierarquia de eventos e a diferenciação precisa entre recessão cíclica e crise estrutural ainda requer operacionalização detalhada em cada estudo, o que pode gerar inconsistências entre episódios."
+  },
+  "A2": {
+   "nota": 9.0,
+   "defeito": "A integração de ciclos (crédito, negócios, commodities, político-orçamentário) tem parâmetros teóricos robustos, mas a aplicação prática exige que cada estudo especifique métodos de datação e defasagens; a falta de métricas de sincronização cross-country padronizadas no texto pode limitar a comparabilidade direta."
+  },
+  "A3": {
+   "nota": 8.5,
+   "defeito": "O bloco B3 cobre juro básico, inclinação da curva e inflação, mas a interação detalhada com a composição da dívida pública (pós-fixada vs prefixada) e os indicadores de estresse doméstico de rolagem (leilões desertos, encurtamento de prazo) ainda são descritos como mecanismos a serem operacionalizados pelos estudos, não como regras fixas do prompt."
+  },
+  "A4": {
+   "nota": 8.0,
+   "defeito": "O bloco B2 discute resultado primário, composição da dívida e estresse doméstico, mas a distinção entre estresse doméstico (moeda local) e crises de dívida externa não vem com um limiar operacional único; a aplicação depende da estrutura de cada caso, o que pode gerar subjetividade na classificação."
+  },
+  "A5": {
+   "nota": 9.0,
+   "defeito": "O eixo de contraste entre crise e não-crise é explicitamente exigido, mas a operacionalização de indicadores externos (juros globais, VIX, fluxos de capital) com defasagem de 24-48 meses e mecanismos de ligação ao cenário brasileiro ainda requer que cada estudo traduza esses canais, o que pode introduzir variabilidade na cobertura."
+  },
+  "A6": {
+   "nota": 7.5,
+   "defeito": "O detalhamento de B6/B7 é muito completo, mas a regra de fallback para dados de EBITDA/despesas financeiras por empresa em economias emergentes introduz múltiplas alternativas (crédito/PIB, razão dívida/PIB, ICR aproximado) que dependem da disponibilidade de dados específicos por país, podendo fragmentar a consistência dos indicadores."
+  },
+  "A7": {
+   "nota": 6.5,
+   "defeito": "Embora o protocolo B10 seja extremamente detalhado, a dependência de índices que podem não cobrir o período ou país (fallbacks necessários) e a complexidade de interações quantitativas (polarização × independência, fragmentação × regras fiscais) podem limitar a aplicabilidade prática se os dados subjacentes não estiverem disponíveis em série histórica contínua."
+  },
+  "A8": {
+   "nota": 9.5,
+   "defeito": "Os critérios de validação (OOS, tempo real vs revisado, overfitting, estabilidade cross-country) são rigorosos e bem definidos, mas a aplicação exigirá que cada estudo seja examinado individualmente; não há como garantir que todos os estudos incluídos terão relatado todas as salvaguardas solicitadas."
+  },
+  "A9": {
+   "nota": 8.5,
+   "defeito": "A estratégia de busca em três línguas com strings booleanas e filtros por bloco/evento/horizonte/país é robusta, mas a meta de 200+ estudos únicos exige um esforço de busca e triagem extensivo; o risco de sub-representação de literatura cinzuda ou estudos de países específicos existe se as strings não capturarem todos os variantes terminológicas."
+  },
+  "A10": {
+   "nota": 9.0,
+   "defeito": "As regras de integridade (verificação de DOI/URL, prerregistro, documentação por estudo) são claras e rigorosas, mas a execução prática em lotes de 20-30 estudos exigirá grande atenção para evitar falsos positivos na verificação bibliográfica, especialmente com paywalls, captchas ou metadados incompletos em bases diversas."
+  }
+ }
+}

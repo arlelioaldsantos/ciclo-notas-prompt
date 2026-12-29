@@ -4780,8 +4780,8 @@
  "inicio": "24/12 00:36",
  "github": {
   "job_aberto": "52406695383-1-1798499805",
-  "minutos_job_parcial": 102,
-  "minutos_usados": 3731,
+  "minutos_job_parcial": 107,
+  "minutos_usados": 3736,
   "teto_minutos": 1000000.0,
   "minutos_fechados": 3629,
   "jobs": [
@@ -5026,8 +5026,25 @@
  "em_curso": {
   "ciclo": 93,
   "dir": "ciclo/ciclo_093",
-  "fase": "gerando",
+  "fase": "comparando",
   "vigente_antes": "v082_MATRIZ",
-  "inicio": "28/12 21:45"
+  "inicio": "28/12 21:45",
+  "g": {
+   "gerador": "regolo:qwen3.8-27b",
+   "estrategia": "S3",
+   "estrategia_desc": "Prompt mestre mais modulos por bloco: um prompt mestre enxuto com as regras comuns (evento, horizonte, tabela, integridade) seguido de modulos curtos por bloco tematico, com modulos proprios e detalhados para empresas/familias/emprego e para politica/instituicoes. Tudo em um unico texto.",
+   "rejeitadas": []
+  },
+  "comparacao_inicio": 1798505891.9744627
+ },
+ "candidata_pendente": {
+  "nome": "c093_S3",
+  "ciclo": 93,
+  "dir": "ciclo/ciclo_093",
+  "vigente": "v082_MATRIZ",
+  "estrategia": "S3",
+  "gerador": "regolo:qwen3.8-27b",
+  "fatias": 1,
+  "inicio": "28/12 21:58"
  }
 }

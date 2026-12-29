@@ -1,0 +1,54 @@
+{
+ "label": "flm:auto",
+ "tentativas": [
+  {
+   "t": "28/12 21:58:45",
+   "texto": "{\"A1\": {\"nota\": 9.5, \"defeito\": \"A definição de 'colapso' e 'crise sistêmica' depende de limiares (PIB > 7-10%, crise financeira) que são marcados como 'escolhas a testar', o que pode gerar subjetividade se não houver padronização final entre estudos. Além disso, a hierarquia de classificação (colapso > crise dívida > etc.) é robusta, mas exige operação cuidadosa em extração.\"}, \"A2\": {\"nota\": 9.0, \"defeito\": \"A integração de ciclos (crédito, negócios, commodities, político-orçamentário) é bem descrita, mas o texto pede métricas operacionais de datação (ex.: hiato crédito/PIB) que ainda não foram efetivamente vinculadas a um protocolo de extração padronizado nos blocos seguintes, ficando como requisito implícito.\"}, \"A3\": {\"nota\": 8.5, \"defeito\": \"O bloco B3 (monetário e juros) lista indicadores (juro básico, inclinação da curva, inflação, expectativas) mas a conexão explícita com o horizonte de 24-48 meses via mecanismo de transmissão (ex.: aperto de liquidez global) é descrita de forma geral, sem limiares operacionais ou transformações estatísticas prontas para aplicação imediata.\"}, \"A4\": {\"nota\": 8.0, \"defeito\": \"O bloco B2 (fiscal e dívida) foca em estoques e composição da dívida, mas a distinção entre estresse doméstico (leilões desertos, encurtamento de prazo) e crise de dívida externa, além de indicadores de sustentabilidade fiscal 'além do resultado primário', carece de regras de codificação específicas para o horizonte 24-48m.\"}, \"A5\": {\"nota\": 8.8, \"defeito\": \"Blocos B1 e B8 cobrem externo, câmbio, commodities e termos de troca com boas variáveis (reservas, EMBI, termos de troca), mas a ligação desses indicadores ao horizonte de 24-48 meses através de mecanismos (ex.: real apreciado e deterioração de conta corrente) permanece em nível de hipótese, sem regras de codificação de sinais esperados.\"}, \"A6\": {\"nota\": 7.5, \"defeito\": \"O bloco B6/B7 tem excelente detalhamento de fragilidade empresarial e familiar, mas a regra de exclusão flexível e os fallbacks para dados de EBITDA/despesas financeiras são complexos. A exigência de contraste 'caso sem crise' para informalidade é forte, mas a operacionalização prática para extração em massa ainda não está totalmente definida nos protocolos de campo.\"}, \"A7\": {\"nota\": 6.5, \"defeito\": \"B10 é o bloco mais detalhado, mas sua execução depende de série temporais país-a-país e fallbacks que variam (Cukierman vs. turnover, EPU vs. V-Dem). A obrigatoriedade de registrar métricas de jure e de facto para cada indicador, além da interação quantitativa com blocos macro, cria um gargalo de padronização que dificulta a coleta automatizada.\"}, \"A8\": {\"nota\": 9.2, \"defeito\": \"A seção 5 (métodos e validação) é extremamente rigorosa e cobre todos os aspectos necessários (OOS, tempo real, overfitting, métricas). O defeito apontado é a dependência de o estudo ter realmente aplicado esses critérios; se o estudo não reportar métricas OOS ou usar dados revisados, a nota sofre, mas o texto fornece o roteiro correto.\"}, \"A9\": {\"nota\": 7.0, \"defeito\": \"A estratégia de busca (strings em 3 línguas, blocos+evento+horizonte+país, protocolo de busca) está bem definida, mas a meta de 200+ estudos únicos exige execução em lotes e verificação bibliográfica que, embora detalhada, ainda não foi operacionalizada no texto — há risco de sub ou super-cobertura se a execução não seguir rigorosamente as regras de deduplicação e fontes.\"}, \"A10\": {\"nota\": 8.5, \"defeito\": \"As regras de honestidade e integridade (seção 9) e a execução em lotes (seção 10) são claras e preventivas contra erros, mas a clareza de execução depende da capacidade do pesquisador de manter a lista acumulada de DOIs/títulos e seguir o protocolo de preregistro, o que exige disciplina externa ao próprio texto.\"}}PARA_10_FALTA | A7 | O texto não fornece séries temporais operacionais padronizadas e atualizadas para os índices políticos/institucionais (EPU, IBC de jure e de facto, regras fiscais, polarização, risco institucional) para os países comparáveis listados, tornando a coleta empírica desse bloco dependente de montagem manual de bases country-by-country, o que inviabiliza a meta de 200+ estudos sem um dicionário de fontes cross-country pré-construído.",
+   "status": "recebida"
+  }
+ ],
+ "valido": true,
+ "concluido": true,
+ "notas": {
+  "A1": {
+   "nota": 9.5,
+   "defeito": "A definição de 'colapso' e 'crise sistêmica' depende de limiares (PIB > 7-10%, crise financeira) que são marcados como 'escolhas a testar', o que pode gerar subjetividade se não houver padronização final entre estudos. Além disso, a hierarquia de classificação (colapso > crise dívida > etc.) é robusta, mas exige operação cuidadosa em extração."
+  },
+  "A2": {
+   "nota": 9.0,
+   "defeito": "A integração de ciclos (crédito, negócios, commodities, político-orçamentário) é bem descrita, mas o texto pede métricas operacionais de datação (ex.: hiato crédito/PIB) que ainda não foram efetivamente vinculadas a um protocolo de extração padronizado nos blocos seguintes, ficando como requisito implícito."
+  },
+  "A3": {
+   "nota": 8.5,
+   "defeito": "O bloco B3 (monetário e juros) lista indicadores (juro básico, inclinação da curva, inflação, expectativas) mas a conexão explícita com o horizonte de 24-48 meses via mecanismo de transmissão (ex.: aperto de liquidez global) é descrita de forma geral, sem limiares operacionais ou transformações estatísticas prontas para aplicação imediata."
+  },
+  "A4": {
+   "nota": 8.0,
+   "defeito": "O bloco B2 (fiscal e dívida) foca em estoques e composição da dívida, mas a distinção entre estresse doméstico (leilões desertos, encurtamento de prazo) e crise de dívida externa, além de indicadores de sustentabilidade fiscal 'além do resultado primário', carece de regras de codificação específicas para o horizonte 24-48m."
+  },
+  "A5": {
+   "nota": 8.8,
+   "defeito": "Blocos B1 e B8 cobrem externo, câmbio, commodities e termos de troca com boas variáveis (reservas, EMBI, termos de troca), mas a ligação desses indicadores ao horizonte de 24-48 meses através de mecanismos (ex.: real apreciado e deterioração de conta corrente) permanece em nível de hipótese, sem regras de codificação de sinais esperados."
+  },
+  "A6": {
+   "nota": 7.5,
+   "defeito": "O bloco B6/B7 tem excelente detalhamento de fragilidade empresarial e familiar, mas a regra de exclusão flexível e os fallbacks para dados de EBITDA/despesas financeiras são complexos. A exigência de contraste 'caso sem crise' para informalidade é forte, mas a operacionalização prática para extração em massa ainda não está totalmente definida nos protocolos de campo."
+  },
+  "A7": {
+   "nota": 6.5,
+   "defeito": "B10 é o bloco mais detalhado, mas sua execução depende de série temporais país-a-país e fallbacks que variam (Cukierman vs. turnover, EPU vs. V-Dem). A obrigatoriedade de registrar métricas de jure e de facto para cada indicador, além da interação quantitativa com blocos macro, cria um gargalo de padronização que dificulta a coleta automatizada."
+  },
+  "A8": {
+   "nota": 9.2,
+   "defeito": "A seção 5 (métodos e validação) é extremamente rigorosa e cobre todos os aspectos necessários (OOS, tempo real, overfitting, métricas). O defeito apontado é a dependência de o estudo ter realmente aplicado esses critérios; se o estudo não reportar métricas OOS ou usar dados revisados, a nota sofre, mas o texto fornece o roteiro correto."
+  },
+  "A9": {
+   "nota": 7.0,
+   "defeito": "A estratégia de busca (strings em 3 línguas, blocos+evento+horizonte+país, protocolo de busca) está bem definida, mas a meta de 200+ estudos únicos exige execução em lotes e verificação bibliográfica que, embora detalhada, ainda não foi operacionalizada no texto — há risco de sub ou super-cobertura se a execução não seguir rigorosamente as regras de deduplicação e fontes."
+  },
+  "A10": {
+   "nota": 8.5,
+   "defeito": "As regras de honestidade e integridade (seção 9) e a execução em lotes (seção 10) são claras e preventivas contra erros, mas a clareza de execução depende da capacidade do pesquisador de manter a lista acumulada de DOIs/títulos e seguir o protocolo de preregistro, o que exige disciplina externa ao próprio texto."
+  }
+ }
+}

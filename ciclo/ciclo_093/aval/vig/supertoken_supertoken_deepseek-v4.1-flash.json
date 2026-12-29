@@ -1,0 +1,54 @@
+{
+ "label": "supertoken:supertoken/deepseek-v4.1-flash",
+ "tentativas": [
+  {
+   "t": "28/12 22:00:04",
+   "texto": "{\"A1\":{\"defeito\":\"Define bem recessão, grande recessão, colapso, crises cambial/bancária/soberana/parada súbita, hierarquia e limiares a testar, mas não fixa qual datação é a de referência para medir o horizonte (início do trimestre de queda, pico do PIB ou eclosão financeira) nem qual limiar é o primário versus sensibilidade, o que pode mudar o H em até 2-3 trimestres.\",\"nota\":8.5},\"A10\":{\"defeito\":\"Regras de honestidade, verificação de DOI, pré-registro e lotes são claras, mas o pré-registro não tem campos nem prova de anterioridade à primeira busca, não há tratamento de retratações/fontes predatórias, nem de conflito entre versões do mesmo estudo, e a memória entre lotes depende de colar lista manualmente, o que é frágil para deduplicação.\",\"nota\":8.0},\"A2\":{\"defeito\":\"Exige métricas operacionais dos ciclos (hiato crédito/PIB, pico-vale, termos de troca, ano eleitoral), mas não pede controle explícito pela fase/amplitude do ciclo de negócios nem decomposição tendência-ciclo, então um indicador pode parecer antecedente 24-48m só por estar na fase de expansão.\",\"nota\":8.0},\"A3\":{\"defeito\":\"B3/B4 são os blocos menos operacionalizados: lista juros, curva e crédito, mas não define medidas de postura monetária (hiato da taxa real vs. neutra, resíduo de Taylor), decomposição do term spread, índice de condições financeiras, capital/liquidez/funding em USD por banco, exposição interbancária e não bancária, nem fontes e defasagens para cada uma; cota de B3 (12) é baixa frente a B4 (22).\",\"nota\":7.5},\"A4\":{\"defeito\":\"Cobre composição por indexador, prazo médio, GFN, r-g, leilões desertos e estresse doméstico, mas não fixa definição operacional de GFN e de 'rolagem difícil' (limiares), nem trata dívida subnacional, empresas estatais e passivos contingentes com métrica e fonte, nem pede decomposição contábil da variação da dívida.\",\"nota\":8.5},\"A5\":{\"defeito\":\"B1 é rico (PII, qualidade de reservas, EMBI/CDS), mas B8 é fino: não define método de desalinhamento cambial (REER/BEER/equilíbrio), não separa choque de preço de choque de volume nos termos de troca, não detalha composição de fluxos de capital (não residentes, swaps cambiais, controles) e deixa '2 desvios-padrão da média recente' sem janela definida.\",\"nota\":8.0},\"A6\":{\"defeito\":\"Detalhamento e fallbacks são fortes e o contraste com não crise é exigido, mas falta regra para harmonizar endividamento das famílias entre países (renda disponível vs. PIB, bruto vs. líquido), fonte e periodicidade do DSR, e não define como medir informalidade de forma comparável entre PNAD, ENOE e CEDLAS; cota de B7 (10) é baixa para empresas/investimento.\",\"nota\":8.5},\"A7\":{\"defeito\":\"Operacionalização é exemplar (jure/de facto, protocolo de cobertura, interação, endogeneidade, teto C para descritivos), mas não fixa padrão de identificação exigido (instrumento, choque exógeno, defasagem) nem regra de agregação/padronização dos índices entre países e ao longo de revisões de V-Dem/WGI/ICRG.\",\"nota\":8.5},\"A8\":{\"defeito\":\"Cobre métodos, OOS, vintages, overfitting, métricas e desbalanço, mas não exige benchmark obrigatório (random walk/climatologia vs. modelo), regra de separação treino-teste com embargo para horizontes sobrepostos, correção formal de múltiplos testes, métrica de calibração/custo de decisão nem tamanho mínimo de amostra por país.\",\"nota\":8.0},\"A9\":{\"defeito\":\"Estratégia, cotas, dedup e bola de neve estão bem especificados, mas falta protocolo de triagem reproduzível (dupla triagem, critério de desempate, registro de rejeitados e motivo), sintaxe por base com campos e filtros de data, e registro obrigatório de buscas com zero resultados além de 'não encontrado'; cotas somam ~200 sem piso de qualidade por bloco.\",\"nota\":8.0}}",
+   "status": "recebida"
+  }
+ ],
+ "valido": true,
+ "concluido": true,
+ "notas": {
+  "A1": {
+   "nota": 8.5,
+   "defeito": "Define bem recessão, grande recessão, colapso, crises cambial/bancária/soberana/parada súbita, hierarquia e limiares a testar, mas não fixa qual datação é a de referência para medir o horizonte (início do trimestre de queda, pico do PIB ou eclosão financeira) nem qual limiar é o primário versus sensibilidade, o que pode mudar o H em até 2-3 trimestres."
+  },
+  "A2": {
+   "nota": 8.0,
+   "defeito": "Exige métricas operacionais dos ciclos (hiato crédito/PIB, pico-vale, termos de troca, ano eleitoral), mas não pede controle explícito pela fase/amplitude do ciclo de negócios nem decomposição tendência-ciclo, então um indicador pode parecer antecedente 24-48m só por estar na fase de expansão."
+  },
+  "A3": {
+   "nota": 7.5,
+   "defeito": "B3/B4 são os blocos menos operacionalizados: lista juros, curva e crédito, mas não define medidas de postura monetária (hiato da taxa real vs. neutra, resíduo de Taylor), decomposição do term spread, índice de condições financeiras, capital/liquidez/funding em USD por banco, exposição interbancária e não bancária, nem fontes e defasagens para cada uma; cota de B3 (12) é baixa frente a B4 (22)."
+  },
+  "A4": {
+   "nota": 8.5,
+   "defeito": "Cobre composição por indexador, prazo médio, GFN, r-g, leilões desertos e estresse doméstico, mas não fixa definição operacional de GFN e de 'rolagem difícil' (limiares), nem trata dívida subnacional, empresas estatais e passivos contingentes com métrica e fonte, nem pede decomposição contábil da variação da dívida."
+  },
+  "A5": {
+   "nota": 8.0,
+   "defeito": "B1 é rico (PII, qualidade de reservas, EMBI/CDS), mas B8 é fino: não define método de desalinhamento cambial (REER/BEER/equilíbrio), não separa choque de preço de choque de volume nos termos de troca, não detalha composição de fluxos de capital (não residentes, swaps cambiais, controles) e deixa '2 desvios-padrão da média recente' sem janela definida."
+  },
+  "A6": {
+   "nota": 8.5,
+   "defeito": "Detalhamento e fallbacks são fortes e o contraste com não crise é exigido, mas falta regra para harmonizar endividamento das famílias entre países (renda disponível vs. PIB, bruto vs. líquido), fonte e periodicidade do DSR, e não define como medir informalidade de forma comparável entre PNAD, ENOE e CEDLAS; cota de B7 (10) é baixa para empresas/investimento."
+  },
+  "A7": {
+   "nota": 8.5,
+   "defeito": "Operacionalização é exemplar (jure/de facto, protocolo de cobertura, interação, endogeneidade, teto C para descritivos), mas não fixa padrão de identificação exigido (instrumento, choque exógeno, defasagem) nem regra de agregação/padronização dos índices entre países e ao longo de revisões de V-Dem/WGI/ICRG."
+  },
+  "A8": {
+   "nota": 8.0,
+   "defeito": "Cobre métodos, OOS, vintages, overfitting, métricas e desbalanço, mas não exige benchmark obrigatório (random walk/climatologia vs. modelo), regra de separação treino-teste com embargo para horizontes sobrepostos, correção formal de múltiplos testes, métrica de calibração/custo de decisão nem tamanho mínimo de amostra por país."
+  },
+  "A9": {
+   "nota": 8.0,
+   "defeito": "Estratégia, cotas, dedup e bola de neve estão bem especificados, mas falta protocolo de triagem reproduzível (dupla triagem, critério de desempate, registro de rejeitados e motivo), sintaxe por base com campos e filtros de data, e registro obrigatório de buscas com zero resultados além de 'não encontrado'; cotas somam ~200 sem piso de qualidade por bloco."
+  },
+  "A10": {
+   "nota": 8.0,
+   "defeito": "Regras de honestidade, verificação de DOI, pré-registro e lotes são claras, mas o pré-registro não tem campos nem prova de anterioridade à primeira busca, não há tratamento de retratações/fontes predatórias, nem de conflito entre versões do mesmo estudo, e a memória entre lotes depende de colar lista manualmente, o que é frágil para deduplicação."
+  }
+ }
+}

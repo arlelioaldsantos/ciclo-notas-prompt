@@ -1,0 +1,54 @@
+{
+ "label": "blockrun:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning",
+ "tentativas": [
+  {
+   "t": "28/12 21:59:55",
+   "texto": "{\"A1\":{\"nota\":9.0,\"defeito\":\"não exige que o indicador esteja disponível com pelo menos 24 meses de antecedência em relação ao início do evento para classificar serve_24_48m = 'sim'.\"},\"A2\":{\"nota\":8.5,\"defeito\":\"não padroniza parâmetros numéricos (filtro, amplitude mínima, duração mínima) para datação de ciclos de negócios, crédito, commodities e político-orçamentário entre os estudos.\"},\"A3\":{\"nota\":8.5,\"defeito\":\"não especifica limiares operacionais para hiato crédito/PIB, term spread ou alavancagem bancária que definam sinal de alerta.\"},\"A4\":{\"nota\":8.5,\"defeito\":\"não estabelece valores de corte para r-g, dívida/PIB ou necessidades brutas de financiamento que caracterizem estresse fiscal.\"},\"A5\":{\"nota\":8.5,\"defeito\":\"não define métrica operacional nem limiar para qualidade/liquidez das reservas internacionais e para choque de termos de troca.\"},\"A6\":{\"nota\":9.0,\"defeito\":\"exige dados de balanço por empresa (EBITDA, despesas financeiras) que são escassos para emergentes, tornando os fallbacks a regra e não a exceção.\"},\"A7\":{\"nota\":9.5,\"defeito\":\"não especifica procedimento de imputação ou exclusão quando índices institucionais não cobrem o país/período.\"},\"A8\":{\"nota\":9.0,\"defeito\":\"não estabelece um pacote mínimo obrigatório de métricas de validação fora da amostra (ex.: AUROC sozinho não basta).\"},\"A9\":{\"nota\":9.0,\"defeito\":\"não define regra de parada ou procedimento caso não sejam localizados 200 estudos únicos e relevantes.\"},\"A10\":{\"nota\":9.0,\"defeito\":\"não inclui mecanismo de auditoria independente ou declaração de conflitos de interesse da equipe de pesquisa.\"}}\nPARA_10_FALTA | A2 | definir parâmetros numéricos fixos (filtro de Baxter-King ou Hodrick-Prescott com lambda especificado, amplitude mínima de desvio do produto e duração mínima de pico a vale) para datação do ciclo de negócios.\nPARA_10_FALTA | A2 | especificar método e parâmetros (hiato crédito/PIB com tendência de Hodrick-Prescott, amplitude mínima e duração mínima) para datação do ciclo de crédito financeiro.\nPARA_10_FALTA | A2 | estabelecer regra de construção do ciclo de commodities (filtro unilateral, z-score ou desvio da tendência de 36 meses) com limiares de pico e vale.\nPARA_10_FALTA | A2 | definir métrica de ciclo político-orçamentário (ano eleitoral, cláusulas de escape, viés de projeção) com datação de pico e vale orçamentário.\nPARA_10_FALTA | A2 | registrar a defasagem em meses entre picos e vales dos diferentes ciclos para cada episódio da seção 2.\nPARA_10_FALTA | A2 | incluir métrica de sincronização cross-country (correlação de hiatos, co-movimento ou choque comum) quando houver comparação internacional.\nPARA_10_FALTA | A2 | determinar fase do ciclo (início, pico, vale) na data de início do evento para todos os quatro ciclos, com regra de decisão quando houver sobreposição contraditória.\nPARA_10_FALTA | A2 | especificar tratamento para países sem comitê oficial de datação de ciclos (regras algorítmicas de Harding-Pagan com parâmetros fixos).\nPARA_10_FALTA | A2 | exigir que a sobreposição entre ciclo de crédito (8-15 anos) e ciclo de negócios (3-5 anos) seja mensurada, não apenas descrita qualitativamente.\nPARA_10_FALTA | A2 | definir regra de classificação do evento quando ciclos apontam direções opostas (ex.: crédito em expansão e negócios em recessão).",
+   "status": "recebida"
+  }
+ ],
+ "valido": true,
+ "concluido": true,
+ "notas": {
+  "A1": {
+   "nota": 9.0,
+   "defeito": "não exige que o indicador esteja disponível com pelo menos 24 meses de antecedência em relação ao início do evento para classificar serve_24_48m = 'sim'."
+  },
+  "A2": {
+   "nota": 8.5,
+   "defeito": "não padroniza parâmetros numéricos (filtro, amplitude mínima, duração mínima) para datação de ciclos de negócios, crédito, commodities e político-orçamentário entre os estudos."
+  },
+  "A3": {
+   "nota": 8.5,
+   "defeito": "não especifica limiares operacionais para hiato crédito/PIB, term spread ou alavancagem bancária que definam sinal de alerta."
+  },
+  "A4": {
+   "nota": 8.5,
+   "defeito": "não estabelece valores de corte para r-g, dívida/PIB ou necessidades brutas de financiamento que caracterizem estresse fiscal."
+  },
+  "A5": {
+   "nota": 8.5,
+   "defeito": "não define métrica operacional nem limiar para qualidade/liquidez das reservas internacionais e para choque de termos de troca."
+  },
+  "A6": {
+   "nota": 9.0,
+   "defeito": "exige dados de balanço por empresa (EBITDA, despesas financeiras) que são escassos para emergentes, tornando os fallbacks a regra e não a exceção."
+  },
+  "A7": {
+   "nota": 9.5,
+   "defeito": "não especifica procedimento de imputação ou exclusão quando índices institucionais não cobrem o país/período."
+  },
+  "A8": {
+   "nota": 9.0,
+   "defeito": "não estabelece um pacote mínimo obrigatório de métricas de validação fora da amostra (ex.: AUROC sozinho não basta)."
+  },
+  "A9": {
+   "nota": 9.0,
+   "defeito": "não define regra de parada ou procedimento caso não sejam localizados 200 estudos únicos e relevantes."
+  },
+  "A10": {
+   "nota": 9.0,
+   "defeito": "não inclui mecanismo de auditoria independente ou declaração de conflitos de interesse da equipe de pesquisa."
+  }
+ }
+}
