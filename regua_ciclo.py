@@ -124,7 +124,7 @@ def verificar(C, itens, texto):
     for k, (s, cit) in itens.items():
         r = {'status': s, 'citacao': cit, 'verificado': True}
         if s in ('ATENDIDA', 'PARCIAL'):
-            q = _norm(cit).strip(' .')
+            q = _norm(re.sub(r'[\[\(]\s*(?:\.\.\.|…)\s*[\]\)]', '...', cit or '')).strip(' .')
             frags = [f.strip(' .') for f in re.split(r'\.\.\.|…', q)]
             frags = [f for f in frags if len(f) >= 15]
             if len(q) < 15 or not frags:
@@ -582,6 +582,13 @@ def rodar(C):
         raise RuntimeError('hash da regua mudou em relacao ao estado; parar para nao misturar reguas')
     if st.get('encerrado'):
         C.log(f"regua: ja encerrado: {st['encerrado']}"); return
+    nova = 'v083_PAGA'   # 29/12/2026: escolhida pelo usuario apos a rodada paga
+    if nova not in st['versoes'] and (C.ROOT / 'versoes' / f'prompt_{nova}.txt').exists():
+        st['versoes'][nova] = f'versoes/prompt_{nova}.txt'
+        st['historico'].append({'ciclo': 94, 'inicio': C.now_s(), 'fim': C.now_s(), 'vigente_antes': st['vigente'], 'estrategia': 'RODADA_PAGA', 'promovida': nova,
+                                'resultado': 'v083_PAGA adotada por decisao do usuario apos a rodada paga'})
+        st['vigente'] = nova; st.pop('pendente', None); salvar(C, st)
+        C.log(f'regua: vigente agora e {nova} (decisao do usuario)')
     reverificar(C, regua, st)
     tempo_longo(C)
     C.cotas_dos_registros()
