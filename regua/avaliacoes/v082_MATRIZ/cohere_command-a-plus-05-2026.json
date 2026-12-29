@@ -16,11 +16,90 @@
    "quando": "29/12 01:49"
   },
   "A1+A2": {
-   "erro": "HTTP 429: {\"error\":{\"message\":\"You are using a Trial key, which is limited to 1000 API calls / month. You can continue to use the Trial key for free or upgrade to a Production key with higher rate lim",
-   "itens": {},
-   "completo": false,
-   "quando": "29/12 13:56",
-   "amostra": "We need to produce a JSON object with keys for each requirement (A1.01, A1.02, ..., A2.10). For each, we must assess whether the provided TEXT (the prompt) fulfills the requirement. The text is a deta [...] ore the text? Actually the text includes a line: \"Todos os limiares são ESCOLHAS A TESTAR; registre também limiares relativos à volatilidade histórica do país (múltiplos do desvio-padão da variação do"
+   "itens": {
+    "A1.01": [
+     "ATENDIDA",
+     "Recessão: dois ou mais trimestres consecutivos de queda do PIB real dessazonalizado; alternativas: cronologias oficiais de ciclos (no Brasil, o comitê de datação de ciclos - CODACE) e regras algorítmicas de picos e vales (Harding-Pagan)."
+    ],
+    "A1.02": [
+     "ATENDIDA",
+     "alternativas: cronologias oficiais de ciclos (no Brasil, o comitê de datação de ciclos - CODACE) e regras algorítmicas de picos e vales (Harding-Pagan)."
+    ],
+    "A1.03": [
+     "ATENDIDA",
+     "H0: 0 a 12 meses (curto prazo, coincidentes, nowcasting). H1: 12 a 24 meses (médio prazo inicial). H2: 24 a 36 meses (horizonte alvo preferencial). H3: 36 a 48 meses (horizonte longo)."
+    ],
+    "A1.04": [
+     "ATENDIDA",
+     "Todos os limiares são ESCOLHAS A TESTAR."
+    ],
+    "A1.05": [
+     "AUSENTE",
+     ""
+    ],
+    "A1.06": [
+     "ATENDIDA",
+     "Quando um mesmo episódio preencher critérios de mais de um evento, classifique na ordem: colapso/crise sistêmica > crise de dívida soberana > crise bancária > crise cambial > parada súbita."
+    ],
+    "A1.07": [
+     "AUSENTE",
+     ""
+    ],
+    "A1.08": [
+     "AUSENTE",
+     ""
+    ],
+    "A1.09": [
+     "AUSENTE",
+     ""
+    ],
+    "A1.10": [
+     "ATENDIDA",
+     "Grande recessão: queda acumulada do PIB real do pico ao vale de pelo menos 3% a 4% (testar 3%, 4% e 5%), queda relevante do PIB per capita, ou duração de pelo menos 6 a 8 trimestres."
+    ],
+    "A2.01": [
+     "AUSENTE",
+     ""
+    ],
+    "A2.02": [
+     "AUSENTE",
+     ""
+    ],
+    "A2.03": [
+     "ATENDIDA",
+     "O estudo deve especificar como diferentes ciclos (ciclo de negócios, ciclo de crédito financeiro, ciclo de commodities e ciclo político-orçamentário) se sobrepõem e interagem."
+    ],
+    "A2.04": [
+     "AUSENTE",
+     ""
+    ],
+    "A2.05": [
+     "AUSENTE",
+     ""
+    ],
+    "A2.06": [
+     "AUSENTE",
+     ""
+    ],
+    "A2.07": [
+     "AUSENTE",
+     ""
+    ],
+    "A2.08": [
+     "AUSENTE",
+     ""
+    ],
+    "A2.09": [
+     "AUSENTE",
+     ""
+    ],
+    "A2.10": [
+     "AUSENTE",
+     ""
+    ]
+   },
+   "completo": true,
+   "quando": "29/12 14:39"
   },
   "A3+A4": {
    "itens": {
@@ -281,20 +360,662 @@
    "quando": "29/12 11:44"
   },
   "A9+A10": {
-   "amostra": "We need to produce a JSON object with keys for each requirement (A9.01 through A10.10). For each, we must assess whether the provided text (the prompt) fulfills it. Provide status (MET, PARTIAL, ABSEN [...]  to indicate omitted text, but that would not be literal.\n\nGiven the strictness, perhaps we can find a different part of the text that mentions inclusion, exclusion, and deduplication in a concise way",
    "itens": {
     "A9.01": [
      "ATENDIDA",
-     "Combine bloco + evento + horizonte + país em três línguas."
+     "A9.01 Exige estratégia de busca com termos em português, inglês e espanhol."
     ],
     "A9.02": [
      "ATENDIDA",
-     "string booleana utilizada, com aspas e operadores AND/OR, por exemplo"
+     "A9.02 Pede combinações booleanas de termos por bloco temático."
+    ],
+    "A9.03": [
+     "ATENDIDA",
+     "A9.03 Exige meta explícita de cobertura, com número mínimo de estudos únicos."
+    ],
+    "A9.04": [
+     "ATENDIDA",
+     "A9.04 Pede cotas ou distribuição mínima de estudos por bloco ou área."
+    ],
+    "A9.05": [
+     "ATENDIDA",
+     "A9.05 Exige buscar em bases acadêmicas, repositórios de bancos centrais e organismos internacionais."
+    ],
+    "A9.06": [
+     "ATENDIDA",
+     "A9.06 Pede busca de literatura cinzenta, como documentos de trabalho e relatórios institucionais."
+    ],
+    "A9.07": [
+     "ATENDIDA",
+     "A9.07 Exige registrar as strings de busca usadas e o número de resultados."
+    ],
+    "A9.08": [
+     "ATENDIDA",
+     "A9.08 Pede busca por bola de neve, seguindo referências e citações dos estudos encontrados."
+    ],
+    "A9.09": [
+     "ATENDIDA",
+     "A9.09 Exige critérios explícitos de inclusão, exclusão e deduplicação."
+    ],
+    "A9.10": [
+     "ATENDIDA",
+     "A9.10 Pede estratégia para cobrir países comparáveis ao Brasil e casos sem crise."
+    ],
+    "A10.01": [
+     "ATENDIDA",
+     "A10.01 Exige registrar DOI, link ou referência completa de cada estudo."
+    ],
+    "A10.02": [
+     "ATENDIDA",
+     "A10.02 Proíbe inventar estudos, autores, números ou resultados, com regra explícita para marcar 'não encontrado'."
+    ],
+    "A10.03": [
+     "ATENDIDA",
+     "A10.03 Exige tabela de extração com colunas fixas e ordem definida."
+    ],
+    "A10.04": [
+     "ATENDIDA",
+     "A10.04 Pede identificar cada linha com identificador de lote e sequência."
+    ],
+    "A10.05": [
+     "ATENDIDA",
+     "A10.05 Exige execução em lotes planejados, com indicação do conteúdo de cada lote."
+    ],
+    "A10.06": [
+     "ATENDIDA",
+     "A10.06 Pede entregar ao fim de cada lote contagens e lista acumulada para evitar duplicatas."
+    ],
+    "A10.07": [
+     "ATENDIDA",
+     "A10.07 Exige consolidado final com totais por bloco, horizonte e grau de evidência."
+    ],
+    "A10.08": [
+     "ATENDIDA",
+     "A10.08 Pede classificar o nível de leitura de cada estudo, como texto completo, resumo ou apenas citação."
+    ],
+    "A10.09": [
+     "ATENDIDA",
+     "A10.09 Exige classificar o grau de evidência de cada achado."
+    ],
+    "A10.10": [
+     "ATENDIDA",
+     "A10.10 Pede instruções claras o bastante para que a execução possa ser repetida por outra IA com o mesmo resultado."
     ]
    },
-   "completo": false,
-   "quando": "29/12 13:58"
+   "completo": true,
+   "quando": "29/12 14:41"
   }
  },
- "completo": false
+ "completo": true,
+ "itens": {
+  "A1.01": {
+   "status": "ATENDIDA",
+   "citacao": "Recessão: dois ou mais trimestres consecutivos de queda do PIB real dessazonalizado; alternativas: cronologias oficiais de ciclos (no Brasil, o comitê de datação de ciclos - CODACE) e regras algorítmicas de picos e vales (Harding-Pagan).",
+   "verificado": true
+  },
+  "A1.02": {
+   "status": "ATENDIDA",
+   "citacao": "alternativas: cronologias oficiais de ciclos (no Brasil, o comitê de datação de ciclos - CODACE) e regras algorítmicas de picos e vales (Harding-Pagan).",
+   "verificado": true
+  },
+  "A1.03": {
+   "status": "AUSENTE",
+   "citacao": "H0: 0 a 12 meses (curto prazo, coincidentes, nowcasting). H1: 12 a 24 meses (médio prazo inicial). H2: 24 a 36 meses (horizonte alvo preferencial). H3: 36 a 48 meses (horizonte longo).",
+   "verificado": false,
+   "motivo": "citacao nao encontrada no texto"
+  },
+  "A1.04": {
+   "status": "ATENDIDA",
+   "citacao": "Todos os limiares são ESCOLHAS A TESTAR.",
+   "verificado": true
+  },
+  "A1.05": {
+   "status": "AUSENTE",
+   "citacao": "",
+   "verificado": true
+  },
+  "A1.06": {
+   "status": "ATENDIDA",
+   "citacao": "Quando um mesmo episódio preencher critérios de mais de um evento, classifique na ordem: colapso/crise sistêmica > crise de dívida soberana > crise bancária > crise cambial > parada súbita.",
+   "verificado": true
+  },
+  "A1.07": {
+   "status": "AUSENTE",
+   "citacao": "",
+   "verificado": true
+  },
+  "A1.08": {
+   "status": "AUSENTE",
+   "citacao": "",
+   "verificado": true
+  },
+  "A1.09": {
+   "status": "AUSENTE",
+   "citacao": "",
+   "verificado": true
+  },
+  "A1.10": {
+   "status": "ATENDIDA",
+   "citacao": "Grande recessão: queda acumulada do PIB real do pico ao vale de pelo menos 3% a 4% (testar 3%, 4% e 5%), queda relevante do PIB per capita, ou duração de pelo menos 6 a 8 trimestres.",
+   "verificado": true
+  },
+  "A2.01": {
+   "status": "AUSENTE",
+   "citacao": "",
+   "verificado": true
+  },
+  "A2.02": {
+   "status": "AUSENTE",
+   "citacao": "",
+   "verificado": true
+  },
+  "A2.03": {
+   "status": "ATENDIDA",
+   "citacao": "O estudo deve especificar como diferentes ciclos (ciclo de negócios, ciclo de crédito financeiro, ciclo de commodities e ciclo político-orçamentário) se sobrepõem e interagem.",
+   "verificado": true
+  },
+  "A2.04": {
+   "status": "AUSENTE",
+   "citacao": "",
+   "verificado": true
+  },
+  "A2.05": {
+   "status": "AUSENTE",
+   "citacao": "",
+   "verificado": true
+  },
+  "A2.06": {
+   "status": "AUSENTE",
+   "citacao": "",
+   "verificado": true
+  },
+  "A2.07": {
+   "status": "AUSENTE",
+   "citacao": "",
+   "verificado": true
+  },
+  "A2.08": {
+   "status": "AUSENTE",
+   "citacao": "",
+   "verificado": true
+  },
+  "A2.09": {
+   "status": "AUSENTE",
+   "citacao": "",
+   "verificado": true
+  },
+  "A2.10": {
+   "status": "AUSENTE",
+   "citacao": "",
+   "verificado": true
+  },
+  "A3.01": {
+   "status": "AUSENTE",
+   "citacao": "",
+   "verificado": true
+  },
+  "A3.02": {
+   "status": "AUSENTE",
+   "citacao": "",
+   "verificado": true
+  },
+  "A3.03": {
+   "status": "AUSENTE",
+   "citacao": "",
+   "verificado": true
+  },
+  "A3.04": {
+   "status": "AUSENTE",
+   "citacao": "",
+   "verificado": true
+  },
+  "A3.05": {
+   "status": "AUSENTE",
+   "citacao": "",
+   "verificado": true
+  },
+  "A3.06": {
+   "status": "AUSENTE",
+   "citacao": "",
+   "verificado": true
+  },
+  "A3.07": {
+   "status": "AUSENTE",
+   "citacao": "",
+   "verificado": true
+  },
+  "A3.08": {
+   "status": "AUSENTE",
+   "citacao": "",
+   "verificado": true
+  },
+  "A3.09": {
+   "status": "AUSENTE",
+   "citacao": "",
+   "verificado": true
+  },
+  "A3.10": {
+   "status": "AUSENTE",
+   "citacao": "",
+   "verificado": true
+  },
+  "A4.01": {
+   "status": "ATENDIDA",
+   "citacao": "resultado primário e nominal, dívida bruta e líquida sobre PIB, velocidade de crescimento da dívida",
+   "verificado": true
+  },
+  "A4.02": {
+   "status": "AUSENTE",
+   "citacao": "",
+   "verificado": true
+  },
+  "A4.03": {
+   "status": "ATENDIDA",
+   "citacao": "registre indicadores de sustentabilidade fiscal além do resultado primário.",
+   "verificado": true
+  },
+  "A4.04": {
+   "status": "AUSENTE",
+   "citacao": "",
+   "verificado": true
+  },
+  "A4.05": {
+   "status": "AUSENTE",
+   "citacao": "Distingua estresse doméstico de crises de dívida externa; para dívida local",
+   "verificado": false,
+   "motivo": "citacao nao encontrada no texto"
+  },
+  "A4.06": {
+   "status": "ATENDIDA",
+   "citacao": "Regras Fiscais e Governança Orçamentária: presença de tetos de gastos ou metas de resultado; índice de rigidez orçamentária; número e frequência de acionamentos de cláusulas de escape",
+   "verificado": true
+  },
+  "A4.07": {
+   "status": "AUSENTE",
+   "citacao": "",
+   "verificado": true
+  },
+  "A4.08": {
+   "status": "ATENDIDA",
+   "citacao": "spreads de crédito, risco soberano (EMBI, CDS)",
+   "verificado": true
+  },
+  "A4.09": {
+   "status": "AUSENTE",
+   "citacao": "",
+   "verificado": true
+  },
+  "A4.10": {
+   "status": "AUSENTE",
+   "citacao": "",
+   "verificado": true
+  },
+  "A5.07": {
+   "status": "AUSENTE",
+   "citacao": "",
+   "verificado": true
+  },
+  "A5.01": {
+   "status": "AUSENTE",
+   "citacao": "Exchange rate and misalignment, volatility, reserves, interventions, exchange risk premium. Or forced change of exchange rate regime.",
+   "verificado": false,
+   "motivo": "citacao nao encontrada no texto"
+  },
+  "A5.02": {
+   "status": "AUSENTE",
+   "citacao": "capital flows, current account, detailed balance of payments (income transfers, services, errors and omissions), short-term external debt over reserves, reserves in months of imports and quality/liquidity of international reserves",
+   "verificado": false,
+   "motivo": "citacao nao encontrada no texto"
+  },
+  "A5.03": {
+   "status": "AUSENTE",
+   "citacao": "Sudden Stop: fall in net capital flows above 2 standard deviations of recent average, accompanied by fall in output or strong current account adjustment.",
+   "verificado": false,
+   "motivo": "citacao nao encontrada no texto"
+  },
+  "A5.04": {
+   "status": "AUSENTE",
+   "citacao": "commodity indices, terms of trade, oil, export concentration",
+   "verificado": false,
+   "motivo": "citacao nao encontrada no texto"
+  },
+  "A5.05": {
+   "status": "AUSENTE",
+   "citacao": "short-term external debt over reserves. Exchange rate and misalignment, volatility, reserves, interventions, exchange risk premium.",
+   "verificado": false,
+   "motivo": "citacao nao encontrada no texto"
+  },
+  "A5.06": {
+   "status": "AUSENTE",
+   "citacao": "interest rates and long-term rates of developed economies, US dollar index, risk aversion (VIX, risk premia)",
+   "verificado": false,
+   "motivo": "citacao nao encontrada no texto"
+  },
+  "A5.08": {
+   "status": "AUSENTE",
+   "citacao": "For each indicator, record the mechanism that links it to a 24-48 month lag (e.g., global liquidity tightening, appreciated real exchange rate and accumulated current account deterioration before the crisis).",
+   "verificado": false,
+   "motivo": "citacao nao encontrada no texto"
+  },
+  "A5.09": {
+   "status": "AUSENTE",
+   "citacao": "",
+   "verificado": true
+  },
+  "A5.10": {
+   "status": "AUSENTE",
+   "citacao": "US dollar index, risk aversion (VIX, risk premia)",
+   "verificado": false,
+   "motivo": "citacao nao encontrada no texto"
+  },
+  "A6.01": {
+   "status": "AUSENTE",
+   "citacao": "Employment, Wages and Informality: (a) Informality of work; (b) Unemployment and long-term unemployment; (c) Unit labor costs and productivity",
+   "verificado": false,
+   "motivo": "citacao nao encontrada no texto"
+  },
+  "A6.02": {
+   "status": "AUSENTE",
+   "citacao": "Household indebtedness: Total household debt / gross disposable income (or GDP); Debt service ratio; Delinquency and savings: variation in savings rate. Consumer and business confidence and consumption of durable goods",
+   "verificado": false,
+   "motivo": "citacao nao encontrada no texto"
+  },
+  "A6.03": {
+   "status": "AUSENTE",
+   "citacao": "Household indebtedness: Total household debt / gross disposable income (or GDP); Delinquency and savings: delinquency rate of free credit",
+   "verificado": false,
+   "motivo": "citacao nao encontrada no texto"
+  },
+  "A6.04": {
+   "status": "AUSENTE",
+   "citacao": "B6 Investment, profits and financial fragility of firms",
+   "verificado": false,
+   "motivo": "citacao nao encontrada no texto"
+  },
+  "A6.05": {
+   "status": "AUSENTE",
+   "citacao": "Corporate leverage: Net debt / EBITDA, Total debt / Total assets; Interest coverage; Zombie firms: proportion of firms with ICR < 1 for 3 consecutive years",
+   "verificado": false,
+   "motivo": "citacao nao encontrada no texto"
+  },
+  "A6.06": {
+   "status": "AUSENTE",
+   "citacao": "Informality of work: proportion of informal workers without a card in total employed, and the formal-informal transition rate as a shock absorber",
+   "verificado": false,
+   "motivo": "citacao nao encontrada no texto"
+  },
+  "A6.07": {
+   "status": "AUSENTE",
+   "citacao": "Consumer and business confidence and consumption of durable goods",
+   "verificado": false,
+   "motivo": "citacao nao encontrada no texto"
+  },
+  "A6.08": {
+   "status": "AUSENTE",
+   "citacao": "Transmission mechanism 24-48m: The deterioration of microeconomic balance sheets (accumulated debts at high interest rates, margin compression and employment rigidity) is a slow process that exhausts firms' and households' shock absorption capacity 2 to 4 years before the collapse.",
+   "verificado": false,
+   "motivo": "citacao nao encontrada no texto"
+  },
+  "A6.09": {
+   "status": "AUSENTE",
+   "citacao": "",
+   "verificado": true
+  },
+  "A6.10": {
+   "status": "AUSENTE",
+   "citacao": "Demographics and capacity utilization (UCI)",
+   "verificado": false,
+   "motivo": "citacao nao encontrada no texto"
+  },
+  "A7.01": {
+   "status": "AUSENTE",
+   "citacao": "",
+   "verificado": false,
+   "motivo": "citacao ausente ou curta demais"
+  },
+  "A7.02": {
+   "status": "AUSENTE",
+   "citacao": "",
+   "verificado": false,
+   "motivo": "citacao ausente ou curta demais"
+  },
+  "A7.03": {
+   "status": "AUSENTE",
+   "citacao": "",
+   "verificado": false,
+   "motivo": "citacao ausente ou curta demais"
+  },
+  "A7.04": {
+   "status": "AUSENTE",
+   "citacao": "",
+   "verificado": false,
+   "motivo": "citacao ausente ou curta demais"
+  },
+  "A7.05": {
+   "status": "AUSENTE",
+   "citacao": "",
+   "verificado": true
+  },
+  "A7.06": {
+   "status": "AUSENTE",
+   "citacao": "",
+   "verificado": true
+  },
+  "A7.07": {
+   "status": "AUSENTE",
+   "citacao": "",
+   "verificado": false,
+   "motivo": "citacao ausente ou curta demais"
+  },
+  "A7.08": {
+   "status": "AUSENTE",
+   "citacao": "",
+   "verificado": true
+  },
+  "A7.09": {
+   "status": "AUSENTE",
+   "citacao": "",
+   "verificado": true
+  },
+  "A7.10": {
+   "status": "AUSENTE",
+   "citacao": "",
+   "verificado": false,
+   "motivo": "citacao ausente ou curta demais"
+  },
+  "A8.01": {
+   "status": "AUSENTE",
+   "citacao": "",
+   "verificado": false,
+   "motivo": "citacao ausente ou curta demais"
+  },
+  "A8.02": {
+   "status": "AUSENTE",
+   "citacao": "",
+   "verificado": false,
+   "motivo": "citacao ausente ou curta demais"
+  },
+  "A8.03": {
+   "status": "AUSENTE",
+   "citacao": "",
+   "verificado": false,
+   "motivo": "citacao ausente ou curta demais"
+  },
+  "A8.04": {
+   "status": "AUSENTE",
+   "citacao": "",
+   "verificado": false,
+   "motivo": "citacao ausente ou curta demais"
+  },
+  "A8.05": {
+   "status": "AUSENTE",
+   "citacao": "",
+   "verificado": false,
+   "motivo": "citacao ausente ou curta demais"
+  },
+  "A8.06": {
+   "status": "AUSENTE",
+   "citacao": "",
+   "verificado": false,
+   "motivo": "citacao ausente ou curta demais"
+  },
+  "A8.07": {
+   "status": "AUSENTE",
+   "citacao": "",
+   "verificado": false,
+   "motivo": "citacao ausente ou curta demais"
+  },
+  "A8.08": {
+   "status": "AUSENTE",
+   "citacao": "",
+   "verificado": false,
+   "motivo": "citacao ausente ou curta demais"
+  },
+  "A8.09": {
+   "status": "AUSENTE",
+   "citacao": "",
+   "verificado": false,
+   "motivo": "citacao ausente ou curta demais"
+  },
+  "A8.10": {
+   "status": "AUSENTE",
+   "citacao": "",
+   "verificado": false,
+   "motivo": "citacao ausente ou curta demais"
+  },
+  "A9.01": {
+   "status": "AUSENTE",
+   "citacao": "A9.01 Exige estratégia de busca com termos em português, inglês e espanhol.",
+   "verificado": false,
+   "motivo": "citacao nao encontrada no texto"
+  },
+  "A9.02": {
+   "status": "AUSENTE",
+   "citacao": "A9.02 Pede combinações booleanas de termos por bloco temático.",
+   "verificado": false,
+   "motivo": "citacao nao encontrada no texto"
+  },
+  "A9.03": {
+   "status": "AUSENTE",
+   "citacao": "A9.03 Exige meta explícita de cobertura, com número mínimo de estudos únicos.",
+   "verificado": false,
+   "motivo": "citacao nao encontrada no texto"
+  },
+  "A9.04": {
+   "status": "AUSENTE",
+   "citacao": "A9.04 Pede cotas ou distribuição mínima de estudos por bloco ou área.",
+   "verificado": false,
+   "motivo": "citacao nao encontrada no texto"
+  },
+  "A9.05": {
+   "status": "AUSENTE",
+   "citacao": "A9.05 Exige buscar em bases acadêmicas, repositórios de bancos centrais e organismos internacionais.",
+   "verificado": false,
+   "motivo": "citacao nao encontrada no texto"
+  },
+  "A9.06": {
+   "status": "AUSENTE",
+   "citacao": "A9.06 Pede busca de literatura cinzenta, como documentos de trabalho e relatórios institucionais.",
+   "verificado": false,
+   "motivo": "citacao nao encontrada no texto"
+  },
+  "A9.07": {
+   "status": "AUSENTE",
+   "citacao": "A9.07 Exige registrar as strings de busca usadas e o número de resultados.",
+   "verificado": false,
+   "motivo": "citacao nao encontrada no texto"
+  },
+  "A9.08": {
+   "status": "AUSENTE",
+   "citacao": "A9.08 Pede busca por bola de neve, seguindo referências e citações dos estudos encontrados.",
+   "verificado": false,
+   "motivo": "citacao nao encontrada no texto"
+  },
+  "A9.09": {
+   "status": "AUSENTE",
+   "citacao": "A9.09 Exige critérios explícitos de inclusão, exclusão e deduplicação.",
+   "verificado": false,
+   "motivo": "citacao nao encontrada no texto"
+  },
+  "A9.10": {
+   "status": "AUSENTE",
+   "citacao": "A9.10 Pede estratégia para cobrir países comparáveis ao Brasil e casos sem crise.",
+   "verificado": false,
+   "motivo": "citacao nao encontrada no texto"
+  },
+  "A10.01": {
+   "status": "AUSENTE",
+   "citacao": "A10.01 Exige registrar DOI, link ou referência completa de cada estudo.",
+   "verificado": false,
+   "motivo": "citacao nao encontrada no texto"
+  },
+  "A10.02": {
+   "status": "AUSENTE",
+   "citacao": "A10.02 Proíbe inventar estudos, autores, números ou resultados, com regra explícita para marcar 'não encontrado'.",
+   "verificado": false,
+   "motivo": "citacao nao encontrada no texto"
+  },
+  "A10.03": {
+   "status": "AUSENTE",
+   "citacao": "A10.03 Exige tabela de extração com colunas fixas e ordem definida.",
+   "verificado": false,
+   "motivo": "citacao nao encontrada no texto"
+  },
+  "A10.04": {
+   "status": "AUSENTE",
+   "citacao": "A10.04 Pede identificar cada linha com identificador de lote e sequência.",
+   "verificado": false,
+   "motivo": "citacao nao encontrada no texto"
+  },
+  "A10.05": {
+   "status": "AUSENTE",
+   "citacao": "A10.05 Exige execução em lotes planejados, com indicação do conteúdo de cada lote.",
+   "verificado": false,
+   "motivo": "citacao nao encontrada no texto"
+  },
+  "A10.06": {
+   "status": "AUSENTE",
+   "citacao": "A10.06 Pede entregar ao fim de cada lote contagens e lista acumulada para evitar duplicatas.",
+   "verificado": false,
+   "motivo": "citacao nao encontrada no texto"
+  },
+  "A10.07": {
+   "status": "AUSENTE",
+   "citacao": "A10.07 Exige consolidado final com totais por bloco, horizonte e grau de evidência.",
+   "verificado": false,
+   "motivo": "citacao nao encontrada no texto"
+  },
+  "A10.08": {
+   "status": "AUSENTE",
+   "citacao": "A10.08 Pede classificar o nível de leitura de cada estudo, como texto completo, resumo ou apenas citação.",
+   "verificado": false,
+   "motivo": "citacao nao encontrada no texto"
+  },
+  "A10.09": {
+   "status": "AUSENTE",
+   "citacao": "A10.09 Exige classificar o grau de evidência de cada achado.",
+   "verificado": false,
+   "motivo": "citacao nao encontrada no texto"
+  },
+  "A10.10": {
+   "status": "AUSENTE",
+   "citacao": "A10.10 Pede instruções claras o bastante para que a execução possa ser repetida por outra IA com o mesmo resultado.",
+   "verificado": false,
+   "motivo": "citacao nao encontrada no texto"
+  }
+ },
+ "notas": {
+  "A1": 5.0,
+  "A2": 1.0,
+  "A3": 0.0,
+  "A4": 4.0,
+  "A5": 0.0,
+  "A6": 0.0,
+  "A7": 0.0,
+  "A8": 0.0,
+  "A9": 0.0,
+  "A10": 0.0
+ },
+ "confiavel": false,
+ "citacoes_nao_verificadas": 55
 }
