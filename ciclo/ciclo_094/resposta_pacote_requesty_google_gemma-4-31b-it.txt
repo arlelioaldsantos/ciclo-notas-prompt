@@ -1,0 +1,45 @@
+<<<SUBSTITUIR
+INTEGRAÇÃO DE CICLOS ECONÔMICOS E FINANCEIROS:
+O estudo deve especificar como diferentes ciclos (ciclo de negócios, ciclo de crédito financeiro, ciclo de commodities e ciclo político-orçamentário) se sobrepõem e interagem. Registre se a crise resulta do desacoplamento entre o ciclo de crédito (mais longo, 8 a 15 anos) e o ciclo de negócios (mais curto, 3 a 5 anos), gerando desaceleração severa quando a fase de desalavancagem coincide com o vale do ciclo de negócios. Exija, quando o estudo permitir, métricas operacionais de datação de cada ciclo (ex.: hiato crédito/PIB para o ciclo de crédito; pico-vale para o ciclo de negócios; termos de troca para o ciclo de commodities; ano eleitoral e regras fiscais para o político-orçamentário). Se o estudo não operacionalizar a sobreposição, registre "não mensurável" e especifique a lacuna.
+===POR
+INTEGRAÇÃO DE CICLOS ECONÔMICOS E FINANCEIROS:
+O estudo deve especificar como diferentes ciclos (negócios, crédito financeiro, commodities e político-orçamentário) se sobrepõem e interagem. 
+1. Protocolo de Datação e Sobreposição: Exija a datação do ciclo político-orçamentário (baseada em calendários eleitorais e ciclos de aprovação orçamentária) e a aplicação de um algoritmo explícito de sobreposição, como o índice de sincronia ou a correlação de componentes cíclicos (via filtro HP ou BK) entre os quatro ciclos.
+2. Métricas de Interação e Desacoplamento: Registre a medição do desacoplamento entre o ciclo de crédito e o de negócios (ex.: divergência persistente entre o hiato crédito/PIB e o hiato do produto). A crise deve ser analisada como resultado da interação dessas fases, especialmente quando a desalavancagem financeira coincide com o vale do ciclo de negócios.
+3. Operacionalização: Exija métricas como hiato crédito/PIB (crédito); pico-vale de PIB real (negócios); termos de troca (commodities); e dummies de ano eleitoral/cumprimento de metas fiscais (político-orçamentário). Se o estudo não operacionalizar a sobreposição via métricas testáveis, registre "não mensurável" e especifique a lacuna.
+>>>FIM
+
+<<<INSERIR_DEPOIS
+B6/B7 — EMPRESAS, FAMÍLIAS E EMPREGO (DETALHAMENTO OBRIGATÓRIO DE FRAGILIDADE, INFORMALIDADE E FALLBACKS)
+===TEXTO
+- Indicadores Antecedentes de Atividade Real (Alinhados a B6/B7):
+Para cada indicador, registre: fonte pública, frequência, transformação, sinal esperado e horizonte.
+  (a) PMI (Manufacturing/Services): Fonte: S&P Global/Caixin; Frequência: Mensal; Transformação: Nível (limiar 50) ou variação trimestral; Sinal: Queda sustentada; Horizonte: 12-24m.
+  (b) Produção Industrial: Fonte: Bancos Centrais/Institutos de Estatística; Frequência: Mensal; Transformação: Variação anualizada ou desvio da tendência; Sinal: Desaceleração; Horizonte: 12-24m.
+  (c) Pesquisa de Investimento e Confiança Empresarial: Fonte: Pesquisas nacionais (ex: CNI/FGV); Frequência: Mensal/Trimestral; Transformação: Z-score ou variação; Sinal: Queda; Horizonte: 18-36m.
+  (d) Horas Trabalhadas e Consumo de Bens Duráveis: Fonte: Dados de emprego/vendas no varejo; Frequência: Mensal; Transformação: Variação real; Sinal: Contração; Horizonte: 12-24m.
+>>>FIM
+
+<<<SUBSTITUIR
+PROTOCOLO DE BUSCA COM STRINGS E FILTROS:
+Para cada combinação de bloco/evento/horizonte/país, documente:
+  (i) a string booleana utilizada, com aspas e operadores AND/OR, por exemplo: ("early warning" OR "leading indicators") AND ("currency crisis" OR "sudden stops") AND (Brazil OR "Latin America" OR "emerging markets") AND ("24 months" OR "48 months" OR horizon);
+  (ii) filtros aplicados (idioma, tipo de publicação, período de publicação);
+  (iii) número de resultados obtidos e quantos foram triados;
+  (iv) base consultada. Esse registro é obrigatório na coluna "observacoes" ou em lista anexa ao lote.
+===POR
+PROTOCOLO DE BUSCA COM MATRIZ REPRODUZÍVEL:
+Para cada combinação de bloco/evento/horizonte/país, é obrigatória a entrega de uma matriz de strings booleanas que contenha:
+  (i) String Booleana: Com aspas e operadores AND/OR (ex: ("early warning" OR "leading indicators") AND ("currency crisis" OR "sudden stops") AND (Brazil OR "Latin America" OR "emerging markets") AND ("24 months" OR "48 months" OR horizon));
+  (ii) Filtros e Bases: Idioma, tipo de publicação, período e a base consultada (ex: Google Scholar, RePEc);
+  (iii) Fluxo de Triagem: Contagem de hits iniciais $\rightarrow$ número de resumos triados $\rightarrow$ número de estudos selecionados;
+  (iv) Alinhamento: Rótulo do bloco (B0-B11) e horizonte (H0-H3) correspondente.
+Esse registro deve constar na coluna "observacoes" ou em anexo técnico por lote para garantir a reprodutibilidade da busca.
+>>>FIM
+
+<<<SUBSTITUIR
+Meta: pelo menos 200 estudos ÚNICOS e relevantes. Cotas são MÍNIMOS ORIENTATIVOS; se um bloco tiver pouca evidência de qualidade, registre a lacuna em vez de completar com itens fracos.
+===POR
+Meta: pelo menos 200 estudos ÚNICOS e relevantes. Cotas são MÍNIMOS ORIENTATIVOS.
+Regra de Ajuste Dinâmico: Caso a busca real confirme que a literatura com validação fora da amostra (OOS) para o horizonte estrito de 24-48 meses em economias emergentes seja inferior ao esperado, a IA deve: (a) reduzir a meta global de 200 estudos ou (b) reclassificar as cotas dos blocos, priorizando a qualidade metodológica (Grau A/B) sobre a quantidade, registrando explicitamente a saturação da literatura encontrada. Se um bloco tiver pouca evidência de qualidade, registre a lacuna em vez de completar com itens fracos.
+>>>FIM
