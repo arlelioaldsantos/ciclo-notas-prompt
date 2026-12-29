@@ -1,6 +1,6 @@
 # Relatório do ciclo de melhoria do prompt de coleta de estudos
 
-Atualizado em 29/12/2026 01:37 (horário de Brasília). Em andamento; o ciclo segue até a meta ou até o teto de minutos do GitHub.
+Atualizado em 29/12/2026 01:38 (horário de Brasília). Em andamento; o ciclo segue até a meta ou até o teto de minutos do GitHub.
 
 Meta pedida: nota mínima 9,5 e média 9,9 em cada área. A meta não é informada aos avaliadores.
 
@@ -10,21 +10,21 @@ A versão v082_MATRIZ superou a anterior em comparação pareada às cegas (ganh
 
 Arquivos da melhor versão: resultado/melhor_versao.txt e resultado/melhor_versao.docx.
 
-Notas da vigente: 160 avaliadores válidos capazes de ler o texto inteiro (fronteira: 41); fonte: completa_v082_MATRIZ.
+Notas da vigente: 41 avaliadores válidos capazes de ler o texto inteiro (fronteira: 41); fonte: completa_v082_MATRIZ.
 
 | Área | Descrição | n | média | mediana | mínima | n fronteira | média fronteira | mínima fronteira |
 |---|---|---|---|---|---|---|---|---|
-| A1 | definicao do evento e horizontes 24-48 meses | 160 | 9,29 | 9,50 | 7,50 | 41 | 9,16 | 8,50 |
-| A2 | macro e ciclos | 160 | 8,68 | 8,90 | 7,00 | 41 | 8,50 | 7,00 |
-| A3 | monetaria, credito e financeiro | 160 | 8,82 | 9,00 | 7,00 | 41 | 8,60 | 7,00 |
-| A4 | fiscal e divida | 160 | 8,93 | 9,00 | 7,00 | 41 | 8,68 | 7,00 |
-| A5 | externo, cambio e commodities | 160 | 8,78 | 8,85 | 6,50 | 41 | 8,61 | 7,00 |
-| A6 | empresas, familias e emprego | 160 | 8,82 | 9,00 | 6,50 | 41 | 8,53 | 6,50 |
-| A7 | politica e instituicoes | 160 | 8,89 | 9,00 | 6,00 | 41 | 8,73 | 6,00 |
-| A8 | econometria e validacao | 160 | 8,95 | 9,00 | 7,00 | 41 | 8,72 | 7,00 |
-| A9 | estrategia de busca e cobertura 200+ | 160 | 8,70 | 8,85 | 6,50 | 41 | 8,59 | 6,50 |
-| A10 | integridade das fontes e clareza de execucao | 160 | 9,10 | 9,00 | 7,00 | 41 | 8,87 | 7,00 |
-| Todas | todas as notas | 160 | 8,90 | 9,00 | 6,00 | 41 | | |
+| A1 | definicao do evento e horizontes 24-48 meses | 41 | 9,16 | 9,20 | 8,50 | 41 | 9,16 | 8,50 |
+| A2 | macro e ciclos | 41 | 8,50 | 8,50 | 7,00 | 41 | 8,50 | 7,00 |
+| A3 | monetaria, credito e financeiro | 41 | 8,60 | 8,60 | 7,00 | 41 | 8,60 | 7,00 |
+| A4 | fiscal e divida | 41 | 8,68 | 8,80 | 7,00 | 41 | 8,68 | 7,00 |
+| A5 | externo, cambio e commodities | 41 | 8,61 | 8,60 | 7,00 | 41 | 8,61 | 7,00 |
+| A6 | empresas, familias e emprego | 41 | 8,53 | 8,90 | 6,50 | 41 | 8,53 | 6,50 |
+| A7 | politica e instituicoes | 41 | 8,73 | 9,00 | 6,00 | 41 | 8,73 | 6,00 |
+| A8 | econometria e validacao | 41 | 8,72 | 8,90 | 7,00 | 41 | 8,72 | 7,00 |
+| A9 | estrategia de busca e cobertura 200+ | 41 | 8,59 | 8,50 | 6,50 | 41 | 8,59 | 6,50 |
+| A10 | integridade das fontes e clareza de execucao | 41 | 8,87 | 9,00 | 7,00 | 41 | 8,87 | 7,00 |
+| Todas | todas as notas | 41 | 8,70 | 8,90 | 6,00 | 41 | | |
 
 Meta atingida com todos os válidos: não.
 
@@ -361,4 +361,4 @@ Rodada de fundo da versão vigente (incorporada a este processo): em andamento; 
 
 Minutos do GitHub usados (acumulado, com preparo, arredondado para cima): 3952 de 1000000.
 
-Provedores com cota diária esgotada agora: aethercomputee, bazaarlink, cheapllm, cloudflare, freeai, gemini, grexlabs, inferaft, kiosapi, orcarouter, regolo, synap, xkiro
+Provedores com cota diária esgotada agora: aethercomputee, bazaarlink, cheapllm, cloudflare, freeai, gemini, grexlabs, inferaft, kiosapi, orcarouter, synap, xkiro
