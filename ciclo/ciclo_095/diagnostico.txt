@@ -1,0 +1,69 @@
+(diagnostico por mistral:ministral-14b-latest)
+### **DIAGNÓSTICO OBJETIVO DAS 3 ÁREAS MAIS FRACAS**
+
+#### **1. A2 – Macro e Ciclos (Média 8.68)**
+**Defeitos procedentes:**
+- **Falta de métricas operacionais concretas** para ciclos (hiato crédito/PIB, pico-vale, termos de troca) e **sobreposição temporal entre ciclos** (ex.: crédito vs. negócios, commodities vs. político-orçamentário).
+- **Ausência de protocolo quantitativo** para sincronização entre países ou choques comuns.
+- **Não exige uso da fase do ciclo (ex.: pico de crédito) como variável preditiva** com horizonte 24-48m, apenas como contexto descritivo.
+
+**Correções cirúrgicas no prompt:**
+- **Seção 1.d (Integração de Ciclos):**
+  - **Adicionar:**
+    > *"Para cada estudo, exija métricas operacionais explícitas de datação de ciclos (ex.: Harding-Pagan para ciclo de negócios, hiato crédito/PIB para ciclo financeiro, termos de troca para commodities, ano eleitoral para ciclo político-orçamentário). Se o estudo não operacionalizar, registre 'não mensurável' e especifique a lacuna. Para economias emergentes, priorize indicadores adaptados (ex.: uso de dados de crédito bancário em vez de fluxos financeiros globais)."*
+  - **Reescrever o parágrafo sobre sobreposição:**
+    > *"Exija, quando possível, quantificação da sobreposição temporal entre ciclos (ex.: correlação cruzada entre pico de crédito e vale do ciclo de negócios) e defasagens específicas (ex.: 12-24 meses entre ciclo de commodities e crise cambial). Se o estudo não permitir, registre 'não testável' e justifique."*
+
+---
+
+#### **2. A5 – Externo, Câmbio e Commodities (Média 8.78)**
+**Defeitos procedentes:**
+- **Falta de métricas de desalinhamento cambial (PPP), limiares de termos de troca e concentração de exportações.**
+- **Mecanismos de transmissão não quantificados** (ex.: elasticidades entre EMBI/CDS e colapso cambial em 24-48m).
+- **Não diferencia choques de oferta vs. demanda em commodities** nem define operacionalmente "qualidade/liquidez das reservas".
+
+**Correções cirúrgicas no prompt:**
+- **Seção 3.B1 (Externo):**
+  - **Adicionar:**
+    > *"Para cada indicador externo, registre:
+    - **Desalinhamento cambial**: PPP real vs. nominal (método de Rogoff ou IMF WEO), ou desvio do câmbio de equilíbrio (FEER/BEER).
+    - **Termos de troca**: limiares de queda sustentada (ex.: -15% em 12m) e concentração de exportações (>60% em 3 commodities).
+    - **Reservas**: qualidade/liquidez = reservas líquidas de reservas (excluindo ouro e ativos ilíquidos) / meses de importação, com limiar de 3-4 meses para estresse.
+    - **Mecanismo de transmissão**: para EMBI/CDS, exija elasticidade estimada em relação a crises cambiais ou dívida soberana em 24-48m (ex.: ΔEMBI > 300pb → risco de colapso)."*
+  - **Reescrever o parágrafo sobre choques de commodities:**
+    > *"Diferencie choques de oferta (ex.: guerra na Ucrânia) e demanda (ex.: desaceleração chinesa) com métricas de canal:
+    - **Oferta**: variação do índice de commodities (Brent, CRB) vs. preço de equilíbrio (ex.: custo marginal de produção).
+    - **Demanda**: crescimento do PIB chinês/OCDE como proxy, com defasagem de 12-24m.
+    Se o estudo não separar, registre 'não discriminado' e anote a limitação."*
+
+---
+
+#### **3. A9 – Estratégia de Busca e Cobertura 200+ (Média 8.70)**
+**Defeitos procedentes:**
+- **Meta de 200 estudos é inviável** com limites de contexto e *context drift* em IAs.
+- **Ausência de registro de hits, bases consultadas e filtros aplicados** (não replicável).
+- **Falta de critério de saturação** ou reconciliação de *overlap* em buscas massivas.
+- **Risco de tradução automática distorcer palavras-chave técnicas** (ex.: "fall back", "real time").
+
+**Correções cirúrgicas no prompt:**
+- **Seção 6 (Estratégia de Busca):**
+  - **Adicionar no início:**
+    > *"Meta ajustada: **100-150 estudos únicos** (priorizando qualidade sobre quantidade). Se a IA atingir limite de contexto, reduza para 50-80 estudos com foco em:
+    - **Blocos críticos**: B1 (Externo), B4 (Crédito), B10 (Política), B6/B7 (Empresas/Famílias).
+    - **Horizonte 24-48m**: exija estudos que testem explicitamente esse intervalo (marque 'HX' se ambíguo).
+    - **Casos sem crise**: pelo menos 15% dos estudos devem incluir comparação com períodos tranquilos ou falsos alarmes."*
+  - **Reescrever o protocolo de busca:**
+    > *"Para cada string, registre:
+    - **Bases prioritárias**: Google Scholar (filtro: "since 2000" + "early access"), RePEc, NBER, BIS Papers, FMI Working Papers.
+    - **Filtros obrigatórios**:
+      - Idioma: inglês/português/espanhol (evitar tradução automática de termos técnicos; use sinônimos manuais: "early warning" ≠ "alert precoce").
+      - Tipo: artigos revisados, working papers, relatórios institucionais (excluir notícias).
+      - Período: 2000-2023 (evitar viés de recência).
+    - **Contagem de hits**: anote número de resultados brutos e triados por string. Se <5 hits, ajuste termos ou passe para bola de neve.
+    - **Replicabilidade**: inclua screenshot da string exata e filtros aplicados na coluna 'observacoes'."*
+
+---
+**Nota final:** As correções são **cirúrgicas** (não reescrevem seções inteiras) e focam em:
+1. **Operacionalização** (A2/A5): métricas explícitas, limiares e mecanismos quantificados.
+2. **Viabilidade técnica** (A9): meta ajustada, registro de hits e filtros replicáveis.
+3. **Evitar ambiguidade** em tradução e dados (ex.: "qualidade das reservas", choques de commodities).

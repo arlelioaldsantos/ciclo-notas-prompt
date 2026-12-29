@@ -1,54 +1,63 @@
 {
  "versao": "v082_MATRIZ",
- "quando": "28/12 23:06",
- "diretas": 155,
- "total": 161,
+ "quando": "29/12 00:08",
+ "diretas": 158,
+ "total": 163,
  "grupos": [
   {
-   "area": "A1",
-   "n": 4,
-   "exemplo": "Uma linha concreta dizendo o que falta no texto para a area A1 chegar a 10: A definição de colapso como crise sistêmica com queda de PIB >7% a 10% e a hierarquia de eventos precisam de mais exemplos reais de aplicação prática para validar a distinção entre recessão cíclica e crise estrutural.",
-   "avaliadores": [
-    "crowllm:laguna-xs-2.1:free",
-    "kenari:laguna-xs-2-1:free",
-    "meganova:BruhzWater/Sapphira-L3.3-70b-0.1",
-    "plugsky:plugsky-lite"
-   ],
-   "diretas": 4
-  },
-  {
    "area": "A2",
    "n": 4,
-   "exemplo": "Acrescentar na seção 3 um bloco dedicado a indicadores antecedentes de atividade real (PMI, produção industrial, pesquisa de investimento, confiança empresarial, horas trabalhadas, consumo de duráveis) com fonte pública, frequência, transformação, sinal esperado e horizonte, alinhando os rótulos dos blocos aos das cotas B6/B7 da seção 7.",
-   "avaliadores": [
-    "inferall:thinkingmachines/inkling-2-mini",
-    "kilo:particle-ai/particle-1:free",
-    "nvidia:z-ai/glm-5.3-flash",
-    "orcarouter:z-ai/glm-5.3-flash-free"
-   ],
-   "diretas": 4
-  },
-  {
-   "area": "A2",
-   "n": 3,
-   "exemplo": "Faltam métricas operacionais específicas para a sobreposição e interação dos ciclos econômicos e financeiros, além de definição de como medir a desacoplamento entre ciclo de crédito e ciclo de negócios.",
+   "exemplo": "A descrição de como os estudos devem operacionalizar e medir a sobreposição e interação entre diferentes ciclos econômicos e financeiros (ex: ciclo de negócios, ciclo de crédito, ciclo de commodities) é teórica e não fornece exemplos concretos de métricas ou métodos para a busca.",
    "avaliadores": [
     "cohere:command-a-reasoning-08-2025",
     "kilo:recursive/flint-v1.1:free",
-    "xkiro:recursive/flint-v1.1:free"
-   ],
-   "diretas": 2
-  },
-  {
-   "area": "A9",
-   "n": 3,
-   "exemplo": "uma linha concreta dizendo o que falta no texto para a area A9 chegar a 10`. The prompt repeats this format 30 times. I need to output exactly that line 30 times, or maybe each line can be slightly different? The prompt says: \"exatamente neste formato: PARA_10_FALTA | Ax | uma linha concreta dizendo o que falta no texto para a area Ax (a area em que voce deu a sua menor nota) chegar a 10\". And the",
-   "avaliadores": [
-    "gemini:gemini-flash-lite-latest",
-    "kenari:nemotron-3-5-lightning:free",
-    "requesty:nvidia/nemotron-3.5-lightning-30b-a3b"
+    "xkiro:recursive/flint-v1.1:free",
+    "zai:glm-4.6v-flash"
    ],
    "diretas": 3
+  },
+  {
+   "area": "A2",
+   "n": 3,
+   "exemplo": "Falta um protocolo padronizado de datação do ciclo político-orçamentário e um algoritmo explícito de sobreposição (ex.: índice de sincronia ou correlação de componentes cíclicos) entre ciclo de negócios, ciclo de crédito, ciclo de commodities e ciclo político-orçamentário.",
+   "avaliadores": [
+    "crowllm:nemotron-3.5-super-vl-120b-a12b:free",
+    "crowllm:nemotron-3.5-super-vl:free",
+    "dlnew:deepseek/deepseek-v4.1-flash-1214"
+   ],
+   "diretas": 3
+  },
+  {
+   "area": "A2",
+   "n": 3,
+   "exemplo": "incluir definições operacionais e métricas específicas para datação de ciclos de crédito, commodities, política-orçamentária e negócios, com exemplos de indicadores, fontes de dados e regras de cálculo para cada ciclo, demonstrando como a sobreposição entre ciclos pode gerar crises, e apresentando casos de estudo que mensuram a interação entre ciclos e crises.",
+   "avaliadores": [
+    "kado:kado",
+    "kilo:nvidia/nemotron-3.5-super-vl:free",
+    "openrouter:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free"
+   ],
+   "diretas": 3
+  },
+  {
+   "area": "A2",
+   "n": 3,
+   "exemplo": "Acrescentar na seção 3 um bloco dedicado a indicadores antecedentes de atividade real (PMI, produção industrial, pesquisa de investimento, confiança empresarial, horas trabalhadas, consumo de duráveis) com fonte pública, frequência, transformação, sinal esperado e horizonte, alinhando os rótulos dos blocos aos das cotas B6/B7 da seção 7.",
+   "avaliadores": [
+    "nvidia:z-ai/glm-5.3-flash",
+    "orcarouter:z-ai/glm-5.3-flash-free",
+    "supertoken:supertoken/GLM-5.3-Flash"
+   ],
+   "diretas": 3
+  },
+  {
+   "area": "A1",
+   "n": 2,
+   "exemplo": "uma linha concreta dizendo o que falta no texto para a area A1 chegar a 10: Incluir exemplos numéricos concretos de como aplicar os limiares de definição de eventos (ex.: queda de 3% do PIB real em 6 trimestres consecutivos) para tornar a operacionalização mais imediata.",
+   "avaliadores": [
+    "crowllm:laguna-xs-2.1:free",
+    "kenari:laguna-xs-2-1:free"
+   ],
+   "diretas": 2
   },
   {
    "area": "A1",
@@ -57,6 +66,26 @@
    "avaliadores": [
     "crowllm:typhoon-v2.5-30b-a3b-instruct",
     "typhoon:typhoon-v2.5-30b-a3b-instruct"
+   ],
+   "diretas": 2
+  },
+  {
+   "area": "A1",
+   "n": 2,
+   "exemplo": "Uma linha concreta dizendo o que falta no texto para a area A1 chegar a 10: A definição de colapso como crise sistêmica com queda de PIB >7% a 10% e a hierarquia de eventos precisam de mais exemplos reais de aplicação prática para validar a distinção entre recessão cíclica e crise estrutural.",
+   "avaliadores": [
+    "meganova:BruhzWater/Sapphira-L3.3-70b-0.1",
+    "plugsky:plugsky-lite"
+   ],
+   "diretas": 2
+  },
+  {
+   "area": "A1",
+   "n": 2,
+   "exemplo": "Incluir critérios operacionais para a datação de eventos em países comparáveis ao Brasil, especialmente em contextos institucionais diferentes.",
+   "avaliadores": [
+    "mistral:codestral-latest",
+    "mistral:mistral-code-fim-latest"
    ],
    "diretas": 2
   },
@@ -73,40 +102,10 @@
   {
    "area": "A2",
    "n": 2,
-   "exemplo": "Falta um protocolo padronizado de datação do ciclo político-orçamentário e um algoritmo explícito de sobreposição (ex.: índice de sincronia ou correlação de componentes cíclicos) entre ciclo de negócios, ciclo de crédito, ciclo de commodities e ciclo político-orçamentário.",
+   "exemplo": "Especificar método de datação de ciclos (filtro, turno, limiar) e fórmula para medir desacoplamento entre ciclo de crédito e ciclo de negócios.",
    "avaliadores": [
     "blockrun:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning",
-    "crowllm:nemotron-3.5-super-vl:free"
-   ],
-   "diretas": 2
-  },
-  {
-   "area": "A2",
-   "n": 2,
-   "exemplo": "Definir métricas operacionais específicas para datação de ciclos (ex.: uso de filtros HP, frequência de observação, critérios de hiato crédito/PIB) e exemplificar como o desacoplamento entre ciclos deve ser quantificado para atender ao requisito de integração de ciclos.\"}",
-   "avaliadores": [
-    "inferall:nvidia/nemotron-3.5-super-vl-120b-a12b",
-    "nvidia:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
-   ],
-   "diretas": 2
-  },
-  {
-   "area": "A2",
-   "n": 2,
-   "exemplo": "Um framework quantitativo (ex.: modelo de fatores dinâmicos ou VAR de ciclos) que especifique como sobrepor o ciclo de crédito (8-15 anos) ao ciclo de negócios (3-5 anos) na datação de crises.",
-   "avaliadores": [
-    "kenari:nemotron-3-5-super-vl:free",
     "supertoken:supertoken/deepseek-v4.1-flash"
-   ],
-   "diretas": 2
-  },
-  {
-   "area": "A2",
-   "n": 2,
-   "exemplo": "Falta um bloco específico de indicadores macroeconômicos agregados (PIB, hiato do produto, produção industrial, consumo, investimento) com mecanismos de transmissão de 24-48 meses e datação do ciclo de negócios, além da integração de ciclos já presente.",
-   "avaliadores": [
-    "sealion:aisingapore/Qwen-SEA-LION-v5-27B",
-    "xkiro:sensenova/sensenova-6.8-flash-lite"
    ],
    "diretas": 2
   },
@@ -116,7 +115,7 @@
    "exemplo": "Incluir protocolos detalhados e fontes alternativas padronizadas para obter indicadores microeconômicos de empresas e famílias em economias emergentes onde os dados são escassos, garantindo cobertura e qualidade suficientes para alcançar 10.",
    "avaliadores": [
     "cloudflare:@cf/openai/gpt-oss-120b",
-    "xkiro:cohere/aya-expanse-32b"
+    "vaaya:openai/gpt-oss-120b:free"
    ],
    "diretas": 2
   },
@@ -153,10 +152,10 @@
   {
    "area": "A9",
    "n": 2,
-   "exemplo": "Incluir matriz completa e reproduzível de strings booleanas por bloco/evento/horizonte/país, com filtros, bases, contagem de hits, triagem e alinhamento das cotas/rótulos B6/B7.",
+   "exemplo": "uma linha concreta dizendo o que falta no texto para a area A9 chegar a 10`. The prompt repeats this format 30 times. I need to output exactly that line 30 times, or maybe each line can be slightly different? The prompt says: \"exatamente neste formato: PARA_10_FALTA | Ax | uma linha concreta dizendo o que falta no texto para a area Ax (a area em que voce deu a sua menor nota) chegar a 10\". And the",
    "avaliadores": [
-    "kado:kado",
-    "regolo:deepseek-v4.1-flash"
+    "gemini:gemini-flash-lite-latest",
+    "requesty:nvidia/nemotron-3.5-lightning-30b-a3b"
    ],
    "diretas": 2
   },
@@ -169,25 +168,6 @@
     "xkiro:qwen/qwen3-max:free"
    ],
    "diretas": 2
-  },
-  {
-   "area": "A9",
-   "n": 2,
-   "exemplo": "Incluir protocolo de triagem reproduzível (fluxo tipo PRISMA com contagens por etapa, critérios de inclusão/exclusão aplicados por tela, regra de parada por string/base e balanceamento mínimo por idioma/base) para garantir que os 200+ estudos sejam rastreáveis e não dependam de seleção ad hoc.",
-   "avaliadores": [
-    "supertoken:supertoken/GLM-5.3-Flash",
-    "xkiro:stealth/glyph-cluster:free"
-   ],
-   "diretas": 2
-  },
-  {
-   "area": "A1",
-   "n": 1,
-   "exemplo": "Especificar se a classificação do evento 'Grande Recessão' prioriza o critério de magnitude (queda acumulada) ou de duração (número de trimestres) quando ambos não são simultaneamente atendidos, para evitar dupla contagem ou exclusão arbitrária de episódios.",
-   "avaliadores": [
-    "apisfreellm:free-ai"
-   ],
-   "diretas": 1
   },
   {
    "area": "A1",
@@ -210,7 +190,7 @@
   {
    "area": "A1",
    "n": 1,
-   "exemplo": "A seção sobre integração de ciclos econômicos e financeiros precisa oferecer métricas operacionais mais específicas para todos os ciclos mencionados, como ciclo de negócios, ciclo de crédito, ciclo de commodities e ciclo político-orçamentário, para garantir a aplicabilidade em contextos reais.",
+   "exemplo": "O texto não especifica claramente como os horizontes 24-48 meses serão aplicados a economias comparáveis ao Brasil, especialmente em termos de defasagem de publicação e transformação dos indicadores.",
    "avaliadores": [
     "flopmesh:qwen/qwen3-4b"
    ],
@@ -228,16 +208,7 @@
   {
    "area": "A1",
    "n": 1,
-   "exemplo": "o texto já atinge o nível 10",
-   "avaliadores": [
-    "kenari:glm-4-7-flash:free"
-   ],
-   "diretas": 1
-  },
-  {
-   "area": "A1",
-   "n": 1,
-   "exemplo": "A definição dos limiares de volatilidade histórica não foi implementada nos estudos analisados, apenas mencionada teoricamente.",
+   "exemplo": "O texto define eventos e horizontes, mas não fornece exemplos concretos de recessões reais no Brasil nem dados de início mensais/trimestrais para os blocos de ciclos.",
    "avaliadores": [
     "kenari:lfm-3-1-7b:free"
    ],
@@ -273,15 +244,6 @@
   {
    "area": "A1",
    "n": 1,
-   "exemplo": "Incluir critérios operacionais para a datação de eventos em países comparáveis ao Brasil, especialmente em relação a ciclos econômicos e financeiros.",
-   "avaliadores": [
-    "mistral:codestral-latest"
-   ],
-   "diretas": 1
-  },
-  {
-   "area": "A1",
-   "n": 1,
    "exemplo": "Uma regra explícita de decisão para adotar limiares finais (ex.: qual % de queda do PIB e qual SD de pressão cambial) e tratamento de eventos que começam antes da janela de 24-48m.",
    "avaliadores": [
     "nvidia:thinkingmachines/inkling-2-mini"
@@ -296,7 +258,43 @@
     "openrouter:~recursive/flint-latest:free"
    ],
    "diretas": 1
+  },
+  {
+   "area": "A1",
+   "n": 1,
+   "exemplo": "Adicionar requisito explícito de que a definição de evento seja testada para 24‑48 meses, incluindo exemplos de aplicação prática.",
+   "avaliadores": [
+    "regolo:gpt-oss-20b"
+   ],
+   "diretas": 1
+  },
+  {
+   "area": "A1",
+   "n": 1,
+   "exemplo": "detalhar o método de identificação do pico e do vale do PIB (e demais indicadores) para a definição de recessão e grande recessão, incluindo regras de datação trimestral, critérios de volatilidade (múltiplos de desvio-padrão) e exemplos de aplicação por país para garantir consistência na hierarquia de eventos.",
+   "avaliadores": [
+    "requesty:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+   ],
+   "diretas": 1
+  },
+  {
+   "area": "A1",
+   "n": 1,
+   "exemplo": "nenhum relevante",
+   "avaliadores": [
+    "sealion:aisingapore/Nemotron-SEA-LION-v4.8-120B-A12B"
+   ],
+   "diretas": 1
+  },
+  {
+   "area": "A1",
+   "n": 1,
+   "exemplo": "Uma definição mais precisa e operacional do conceito de 'grande recessão' e 'colapso', incluindo critérios claros para distinguir recessões cíclicas de crises sistêmicas estruturais.",
+   "avaliadores": [
+    "synap:qwen3-coder-30b"
+   ],
+   "diretas": 1
   }
  ],
- "consolidado": "**Consolidação das demandas (máx. 10 itens – do mais frequente ao menos frequente).**  \nPara cada item constam: **área(s) envolvida(s)**, **número de avaliadores que solicitaram** e a **correção concreta e cirúrgica** a ser inserida no texto.\n\n| # | Área(s) | Avaliadores | Correção concreta e cirúrgica sugerida |\n|---|---------|-------------|----------------------------------------|\n| 1 | **A1 & A2** | **16** | Criar um **quadro de métricas operacionais** que detalhe, para cada ciclo (negócios 3‑5 anos, crédito 8‑15 anos, commodities, político‑orçamentário),: <br>• Indicador de sobreposição (ex.: índice de sincronia ou correlação); <br>• Frequência de observação; <br>• Critério de hiato (ex.: hiato crédito / PIB); <br>• Procedimento de cálculo (ex.: filtro HP, VAR de fatores); <br>• Exemplo numérico de como quantificar o desacoplamento entre ciclo de crédito e ciclo de negócios. |\n| 2 | **A2 & A6 & A7** | **12** | Inserir um"
+ "consolidado": "**Consolidação das demandas (do mais frequente ao menos frequente)**  \n\n| # | Área | Nº de avaliadores que apontam a mesma necessidade | Correção concreta e cirúrgica a ser inserida no prompt |\n|---|------|---------------------------------------------------|--------------------------------------------------------|\n| 1 | **A1** – Definição e operacionalização de eventos macroeconômicos | **21** | • Inserir, em seção própria, um “Manual de Eventos” contendo: <br>  – Definições numéricas‑exatas para *recessão cíclica* (ex.: queda ≥ 3 % do PIB real em 6 trimestres consecutivos) e *grande recessão / colapso* (queda ≥ 7 % a ≤ 10 % do PIB). <br>  – Tabela com exemplos reais (Brasil 2015‑16, Argentina 2001, EUA 2008) mostrando data de início, pico e vale, cálculo do declínio percentual e horizonte de 24‑48 meses. <br>  – Regra de decisão explícita (fluxograma) para classificar um evento como “serve_24_48m = sim/parcial/não”, indicando a fonte/tabela onde o teste foi aplicado. <br>  – Procedimento padronizado para países comparáveis (lag de publicação, transformação de indicadores – variação 12/36 meses, z‑score, hiato – e janela de análise). |\n| 2 | **A2** – Operacionalização e mensuração de ciclos econômicos/financeiros e sua sobreposição | **12** | • Criar um anexo “Ciclos e Sobreposição” que, para cada ciclo (negócios, crédito, commodities, político‑orçamentário): <br>  – Apresente definição operacional, indicadores‑chave (ex.: índice de produção industrial, spread de crédito, preço de commodities, gasto fiscal), fontes públicas e periodicidade. <br>  – Forneça fórmula de cálculo (ex.: filtro Hodrick‑Prescott, método de turn‑point, limiar de 5 % de variação). <br>  – Defina índices de sobreposição: *Índice de Sincronia* (correlação de componentes cíclicos) e *Índice de Desacoplamento* (diferença normalizada entre ciclos de crédito e de negócios). <br>  – Inclua, ao final, um caso‑estudo resumido que demonstra como a coincidência dos ciclos gerou crise (ex.: 2008). |\n| 3 | **A2** – Bloco de indicadores antecedentes de atividade real | **3** | • Na seção 3, acrescentar um “Bloco de Indicadores Antecedentes” listando: PMI, produção industrial, pesquisa de investimento, confiança empresarial, horas trabalhadas, consumo de bens duráveis. <br>  – Para cada indicador: fonte pública, frequência (mensal/trimestral), transformação requerida (ex.: variação %‑12 meses, z‑score), sinal esperado (positivo/negativo) e horizonte de antecipação (6‑12 meses). <br>  – Alinhar os rótulos desses blocos aos das cotas B6/B7 da seção 7, garantindo consistência de nomenclatura. |\n| 4 | **A6** – Dados microeconômicos em economias emergentes | **4** | • Inserir um “Protocolo de Dados Micro” que: <br>  – Liste fontes alternativas padronizadas (Banco Central, institutos de estatística, bases de empresas‑listadas, pesquisas de household). <br>  – Defina critérios de cobertura mínima (≥ 70 % das empresas/famílias) e qualidade (documentação de metodologia, frequência). <br>  – Apresente exemplos práticos de proxies para “empresas zumbi” (razão dívida/EBITDA > 3) e “vulnerabilidade familiar” (razão dívida/consumo). <br>  – Ilustre com casos reais (Argentina 2001, Brasil 2015‑16) mostrando como aplicar os proxies quando os dados são incompletos. |\n| 5 | **A7** – Imputação e uso de proxies de alta frequência | **2** | • Adicionar um “Procedimento de Imputação de Alta Frequência” que: <br>  – Especifique quais proxies usar (volatilidade de ativos, spreads de CDS, índices de volatilidade implícita). <br>  – Defina método de preenchimento (regressão de séries temporais, Kalman filter) e critérios de aceitação (R² ≥ 0,8, preservação da comparabilidade anual). |\n| 6 | **A8** – Testes formais de quebra estrutural | **2** | • Incluir, na seção de análise de regime, a descrição passo‑a‑passo dos testes de quebra: <br>  – Teste de Chow (ponto de quebra pré‑especificado). <br>  – Teste de Quandt‑Andrews (busca automática de múltiplas quebras). <br>  – Critério de decisão (p‑valor < 0,05) e procedimento de re‑estimação dos parâmetros após a detecção. |\n| 7 | **A9** – Regra de ajuste dinâmico da meta de estudos | **2** | • Criar um “Mecanismo de Ajuste Dinâmico” que: <br>  – Reduza a meta de 200 estudos em 10 % a cada 6 meses se a taxa de validação fora‑da‑amostra (horizonte 24‑48 meses) ficar < 30 %. <br>  – Permita reclassificação de cotas (ex.: de “principal” para “exploratória”) quando a literatura disponível for insuficiente, com registro da decisão e justificativa. |\n| 8 | **A10** – Verificação da integridade das fontes | **2** | • Expandir a seção de integridade de fontes com um “Checklist de Verificação”: <br>  – Confirmação de autoria e revisão por pares. <br>  – Registro de data de acesso e URL permanente (doi). <br>  – Avaliação de consistência cruzada (comparar com base de dados independente). <br>  – Documentação de auditoria interna (assinatura digital do responsável). |\n\n*Obs.:* Cada item reúne todas as solicitações que pedem exatamente a mesma intervenção, evitando duplicidade e mantendo o limite de 10 itens. Nenhum número, estudo ou fonte foi inventado; apenas foram somados os avaliadores que já constam nas descrições fornecidas."
 }
