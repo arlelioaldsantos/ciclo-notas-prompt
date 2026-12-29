@@ -346,6 +346,611 @@
    },
    "completo": true,
    "quando": "29/12 17:21"
+  },
+  "A9+A10": {
+   "itens": {
+    "A9.01": [
+     "ATENDIDA",
+     "Combine bloco + evento + horizonte + país em três línguas. Português: indicadores antecedentes... Inglês: leading indicators... Espanhol: indicadores adelantados"
+    ],
+    "A9.02": [
+     "ATENDIDA",
+     "a string booleana utilizada, com aspas e operadores AND/OR, por exemplo: (\\\"early warning\\\" OR \\\"leading indicators\\\") AND (\\\"currency crisis\\\" OR \\\"sudden stops\\\")"
+    ],
+    "A9.03": [
+     "ATENDIDA",
+     "Meta: pelo menos 200 estudos ÚNICOS e relevantes."
+    ],
+    "A9.04": [
+     "ATENDIDA",
+     "Cotas mínimas: B0 métodos 25; B6 previsão de recessão e atividade/emprego 25; B1 externo e parada súbita 18; B2 fiscal e dívida 18"
+    ],
+    "A9.05": [
+     "ATENDIDA",
+     "Bases e fontes: Google Scholar, Semantic Scholar, OpenAlex, Crossref, RePEc/IDEAS, NBER, SSRN, SciELO, Redalyc, repositórios de teses; documentos de trabalho e relatórios de FMI, Banco Mundial, BIS, OCDE, Banco Central do Brasil"
+    ],
+    "A9.06": [
+     "ATENDIDA",
+     "Registre a literatura cinzenta (FMI Working Papers, BIS Papers, OCDE Economics Working Papers, CEPAL, IPEA, Banco Central do Brasil, bancos centrais latino-americanos)"
+    ],
+    "A9.07": [
+     "ATENDIDA",
+     "(i) a string booleana utilizada... (iii) número de resultados obtidos e quantos foram triados; (iv) base consultada."
+    ],
+    "A9.08": [
+     "ATENDIDA",
+     "Bola de neve: para os 10 a 20 estudos mais centrais, examine referências citadas e trabalhos que os citam."
+    ],
+    "A9.09": [
+     "ATENDIDA",
+     "Inclusão: artigo revisado por pares... Exclusão: notícias e textos de opinião... Deduplicação: por DOI normalizado (minúsculas, sem \\\"https://doi.org/\\\")"
+    ],
+    "A9.10": [
+     "ATENDIDA",
+     "Registre também países comparáveis ao Brasil e casos sem crise."
+    ],
+    "A10.01": [
+     "ATENDIDA",
+     "id_lote | bloco_principal | blocos_secundarios | titulo | autores | ano | veiculo | tipo | DOI | URL"
+    ],
+    "A10.02": [
+     "ATENDIDA",
+     "Nunca invente título, autor, ano, DOI, número ou resultado... Sem evidência para bloco, horizonte ou país: escreva \\\"não encontrado\\\""
+    ],
+    "A10.03": [
+     "ATENDIDA",
+     "TABELA DE EXTRAÇÃO (uma linha por estudo; mesmas colunas e ordem em todos os lotes)"
+    ],
+    "A10.04": [
+     "ATENDIDA",
+     "identifique cada linha com id_lote no formato L<número>-<sequência> (ex.: L3-07)"
+    ],
+    "A10.05": [
+     "ATENDIDA",
+     "Trabalhe em lotes estruturados de 20 a 30 estudos: Lote 1: B0 métodos e sistemas de alerta gerais... Lote 2: previsão de recessão"
+    ],
+    "A10.06": [
+     "ATENDIDA",
+     "Ao final de cada lote entregue: (ii) contagem do lote por bloco... (iv) lista acumulada de DOIs e títulos para o próximo lote"
+    ],
+    "A10.07": [
+     "ATENDIDA",
+     "Ao final, entregue consolidado com total de estudos únicos, totais por bloco, horizonte, nível de leitura e grau de evidência"
+    ],
+    "A10.08": [
+     "ATENDIDA",
+     "nivel_leitura: \\\"metadados\\\" (título, autores, veículo e DOI/URL conferidos), \\\"resumo\\\" (resumo lido) ou \\\"texto_completo\\\"."
+    ],
+    "A10.09": [
+     "ATENDIDA",
+     "grau_evidencia: A = avalia 24 a 48 meses, fora da amostra, com emergentes comparáveis; B = 12 a 24 meses"
+    ],
+    "A10.10": [
+     "ATENDIDA",
+     "Para cada combinação de bloco/evento/horizonte/país, documente: (i) a string booleana utilizada... (ii) filtros aplicados... (iii) número de resultados obtidos... (iv) base consultada."
+    ]
+   },
+   "completo": true,
+   "quando": "29/12 17:25"
   }
- }
+ },
+ "itens": {
+  "A1.01": {
+   "status": "ATENDIDA",
+   "citacao": "a) Recessão: dois ou mais trimestres consecutivos de queda do PIB real dessazonalizado; ... b) Grande recessão: queda acumulada do PIB real do pico ao vale de pelo menos 3% a 4%",
+   "verificado": true
+  },
+  "A1.02": {
+   "status": "ATENDIDA",
+   "citacao": "Para cada evento, registre definição da literatura, regra de datação, variável usada para medi-lo, evento previsto e mês/trimestre de início.",
+   "verificado": true
+  },
+  "A1.03": {
+   "status": "ATENDIDA",
+   "citacao": "Achados com horizonte de 24 a 48 meses (H2 e H3) são evidência de antecedência longa; achados de H0 e H1 devem ser classificados como curto prazo",
+   "verificado": true
+  },
+  "A1.04": {
+   "status": "ATENDIDA",
+   "citacao": "Todos os limiares são ESCOLHAS A TESTAR",
+   "verificado": true
+  },
+  "A1.05": {
+   "status": "ATENDIDA",
+   "citacao": "Para cada evento, registre definição da literatura, regra de datação, variável usada para medi-lo, evento previsto e mês/trimestre de início.",
+   "verificado": true
+  },
+  "A1.06": {
+   "status": "ATENDIDA",
+   "citacao": "Diferencie com precisão recessão cíclica de crise sistêmica estrutural.",
+   "verificado": true
+  },
+  "A1.07": {
+   "status": "ATENDIDA",
+   "citacao": "Para cada evento, registre definição da literatura, regra de datação, variável usada para medi-lo, evento previsto e mês/trimestre de início.",
+   "verificado": true
+  },
+  "A1.08": {
+   "status": "ATENDIDA",
+   "citacao": "Se a base estatística ou a metodologia de datação mudar... registre a mudança, reconstrua a datação com a série vigente à época",
+   "verificado": true
+  },
+  "A1.09": {
+   "status": "ATENDIDA",
+   "citacao": "Para 24 a 48 meses, priorize ESTOQUE e desequilíbrio acumulado... explicando o mecanismo de transmissão e defasagem de reação.",
+   "verificado": true
+  },
+  "A1.10": {
+   "status": "ATENDIDA",
+   "citacao": "b) Grande recessão: queda acumulada do PIB real do pico ao vale de pelo menos 3% a 4% (testar 3%, 4% e 5%)",
+   "verificado": true
+  },
+  "A2.01": {
+   "status": "PARCIAL",
+   "citacao": "compare sempre os indicadores com um modelo de referência simples (ex.: probit apenas com hiato e crescimento)",
+   "verificado": true
+  },
+  "A2.02": {
+   "status": "ATENDIDA",
+   "citacao": "Registre se a crise resulta do desacoplamento entre o ciclo de crédito (mais longo, 8 a 15 anos) e o ciclo de negócios (mais curto, 3 a 5 anos)",
+   "verificado": true
+  },
+  "A2.03": {
+   "status": "ATENDIDA",
+   "citacao": "O estudo deve especificar como diferentes ciclos (ciclo de negócios, ciclo de crédito financeiro, ciclo de commodities e ciclo político-orçamentário) se sobrepõem e interagem.",
+   "verificado": true
+  },
+  "A2.04": {
+   "status": "AUSENTE",
+   "citacao": "Exija, quando o estudo permitir, métricas operacionais de datação de cada ciclo (ex.: hiato crédito/PIB para o ciclo de crédito; pico-vale para o ciclo de negócios)",
+   "verificado": false,
+   "motivo": "citacao nao encontrada no texto"
+  },
+  "A2.05": {
+   "status": "ATENDIDA",
+   "citacao": "Classifique cada achado pela fase do ciclo de negócios no momento da previsão (expansão, desaceleração ou contração)",
+   "verificado": true
+  },
+  "A2.06": {
+   "status": "ATENDIDA",
+   "citacao": "para ciclos globais, o canal de transmissão às economias emergentes (juros externos, termos de troca, fluxos de capital).",
+   "verificado": true
+  },
+  "A2.07": {
+   "status": "ATENDIDA",
+   "citacao": "Registre também a duração e a amplitude dos ciclos estudados, quando informadas",
+   "verificado": true
+  },
+  "A2.08": {
+   "status": "ATENDIDA",
+   "citacao": "Para 24 a 48 meses, priorize ESTOQUE e desequilíbrio acumulado (alavancagem, dívida, desalinhamento cambial, composição da dívida)",
+   "verificado": true
+  },
+  "A2.09": {
+   "status": "ATENDIDA",
+   "citacao": "compare a capacidade preditiva dos indicadores entre fases (ex.: AUROC ou erro de previsão por fase), registrando em qual fase o indicador falha.",
+   "verificado": true
+  },
+  "A2.10": {
+   "status": "ATENDIDA",
+   "citacao": "Registre se o estudo utiliza dados de tempo real (vintages históricas disponíveis na data da previsão) ou dados revisados a posteriori",
+   "verificado": true
+  },
+  "A3.01": {
+   "status": "ATENDIDA",
+   "citacao": "juro básico nominal e real, inclinação da curva de juros (term spread), composição e indexação dos títulos sob custódia",
+   "verificado": true
+  },
+  "A3.02": {
+   "status": "ATENDIDA",
+   "citacao": "crescimento do crédito, hiato crédito/PIB, alavancagem bancária, crédito em moeda estrangeira",
+   "verificado": true
+  },
+  "A3.03": {
+   "status": "ATENDIDA",
+   "citacao": "indicadores de fragilidade bancária (capital, liquidez, inadimplência, exposição a risco)",
+   "verificado": true
+  },
+  "A3.04": {
+   "status": "ATENDIDA",
+   "citacao": "bolsa, preços de imóveis, spreads de crédito, risco soberano (EMBI, CDS), condições financeiras",
+   "verificado": true
+  },
+  "A3.05": {
+   "status": "ATENDIDA",
+   "citacao": "um índice agregado de condições financeiras ou de estresse financeiro",
+   "verificado": true
+  },
+  "A3.06": {
+   "status": "ATENDIDA",
+   "citacao": "Distinga choques monetários (surpresas de juros, mudanças de meta ou de regime, como metas de inflação ou dominância fiscal) de ciclos de crédito endógenos",
+   "verificado": true
+  },
+  "A3.07": {
+   "status": "ATENDIDA",
+   "citacao": "spreads de crédito, risco soberano (EMBI, CDS), condições financeiras, liquidez do mercado de títulos públicos",
+   "verificado": true
+  },
+  "A3.08": {
+   "status": "ATENDIDA",
+   "citacao": "Para cada indicador registre: bloco, nome, fonte pública, frequência, defasagem típica de publicação, transformação... e horizonte testado",
+   "verificado": true
+  },
+  "A3.09": {
+   "status": "ATENDIDA",
+   "citacao": "mudanças de meta ou de regime, como metas de inflação ou dominância fiscal",
+   "verificado": true
+  },
+  "A3.10": {
+   "status": "ATENDIDA",
+   "citacao": "Inclua crédito direcionado, público ou subsidiado quando relevante para emergentes",
+   "verificado": true
+  },
+  "A4.01": {
+   "status": "ATENDIDA",
+   "citacao": "resultado primário e nominal, dívida bruta e líquida sobre PIB, velocidade de crescimento da dívida",
+   "verificado": true
+  },
+  "A4.02": {
+   "status": "ATENDIDA",
+   "citacao": "composição por indexador (parcela pós-fixada, prefixada, indexada à inflação/câmbio), prazo médio",
+   "verificado": true
+  },
+  "A4.03": {
+   "status": "ATENDIDA",
+   "citacao": "para dívida local, registre indicadores de sustentabilidade fiscal além do resultado primário",
+   "verificado": true
+  },
+  "A4.04": {
+   "status": "ATENDIDA",
+   "citacao": "passivos contingentes, bancos públicos e empresas estatais",
+   "verificado": true
+  },
+  "A4.05": {
+   "status": "ATENDIDA",
+   "citacao": "Distinga estresse doméstico de crises de dívida externa",
+   "verificado": true
+  },
+  "A4.06": {
+   "status": "ATENDIDA",
+   "citacao": "presença de tetos de gastos ou metas de resultado; índice de rigidez orçamentária; número e frequência de acionamentos de cláusulas de escape",
+   "verificado": true
+  },
+  "A4.07": {
+   "status": "ATENDIDA",
+   "citacao": "a interação entre política fiscal e condições financeiras",
+   "verificado": true
+  },
+  "A4.08": {
+   "status": "ATENDIDA",
+   "citacao": "EMBI e CDS soberano",
+   "verificado": true
+  },
+  "A4.09": {
+   "status": "ATENDIDA",
+   "citacao": "Para cada indicador registre: bloco, nome, fonte pública, frequência, defasagem típica de publicação, transformação... e horizonte testado",
+   "verificado": true
+  },
+  "A4.10": {
+   "status": "ATENDIDA",
+   "citacao": "Inclua estudos sobre ajuste fiscal pró-cíclico ou consolidação antes de recessões",
+   "verificado": true
+  },
+  "A5.01": {
+   "status": "ATENDIDA",
+   "citacao": "B5 Câmbio: câmbio real e desalinhamento, volatilidade, reservas, intervenções, prêmio de risco cambial.",
+   "verificado": true
+  },
+  "A5.02": {
+   "status": "ATENDIDA",
+   "citacao": "B1 Externo: ... fluxos de capital, conta corrente, balança de pagamentos detalhada (transferências de renda, serviços, erros e omissões)",
+   "verificado": true
+  },
+  "A5.03": {
+   "status": "ATENDIDA",
+   "citacao": "Parada súbita (Sudden Stop): queda dos fluxos líquidos de capital acima de 2 desvios-padrão da média recente",
+   "verificado": true
+  },
+  "A5.04": {
+   "status": "ATENDIDA",
+   "citacao": "B8 Commodities e termos de troca: índices de commodities, termos de troca, petróleo, concentração de exportações",
+   "verificado": true
+  },
+  "A5.05": {
+   "status": "ATENDIDA",
+   "citacao": "B1 Externo: ... dívida externa de curto prazo sobre reservas, reservas em meses de importação e qualidade/liquidez das reservas internacionais",
+   "verificado": true
+  },
+  "A5.06": {
+   "status": "ATENDIDA",
+   "citacao": "B1 Externo: juros e taxas longas de economias desenvolvidas, índice do dólar, aversão a risco (VIX, prêmios de risco)",
+   "verificado": true
+  },
+  "A5.07": {
+   "status": "ATENDIDA",
+   "citacao": "Registre se o estudo distingue economias exportadoras de commodities de importadoras e inclua estudos sobre intervenções cambiais e controles de capital.",
+   "verificado": true
+  },
+  "A5.08": {
+   "status": "ATENDIDA",
+   "citacao": "Para cada indicador, registre o mecanismo que o liga a uma defasagem de 24 a 48 meses",
+   "verificado": true
+  },
+  "A5.09": {
+   "status": "ATENDIDA",
+   "citacao": "Registre se o estudo distingue economias exportadoras de commodities de importadoras e inclua estudos sobre intervenções cambiais e controles de capital.",
+   "verificado": true
+  },
+  "A5.10": {
+   "status": "ATENDIDA",
+   "citacao": "B1 Externo: juros e taxas longas de economias desenvolvidas, índice do dólar, aversão a risco (VIX, prêmios de risco)",
+   "verificado": true
+  },
+  "A6.01": {
+   "status": "ATENDIDA",
+   "citacao": "Emprego, Salários e Informalidade: ... Taxa de desemprego aberto, desemprego de longa duração (> 12 meses) e taxa de subutilização da força de trabalho",
+   "verificado": true
+  },
+  "A6.02": {
+   "status": "ATENDIDA",
+   "citacao": "Vulnerabilidade de Famílias: ... variação da taxa de poupança das famílias; (d) Confiança e Consumo: Índice de confiança do consumidor e consumo de bens duráveis.",
+   "verificado": true
+  },
+  "A6.03": {
+   "status": "ATENDIDA",
+   "citacao": "Endividamento das Famílias: Dívida Total das Famílias / Renda Disponível Bruta (ou PIB); ... Taxa de inadimplência de crédito livre",
+   "verificado": true
+  },
+  "A6.04": {
+   "status": "ATENDIDA",
+   "citacao": "Fragilidade Financeira de Empresas: (a) Alavancagem Corporativa: Dívida Líquida / EBITDA, Dívida Total / Ativo Total",
+   "verificado": true
+  },
+  "A6.05": {
+   "status": "ATENDIDA",
+   "citacao": "Empresas Zumbis (Zombie Firms): Operacionalizadas estritamente como a proporção de empresas com ICR < 1 (lucro operacional insuficiente para cobrir juros)",
+   "verificado": true
+  },
+  "A6.06": {
+   "status": "ATENDIDA",
+   "citacao": "Informalidade do Trabalho: Proporção de trabalhadores informais/sem carteira no total de ocupados, e a taxa de transição formal-informal como amortecedor pré-crise",
+   "verificado": true
+  },
+  "A6.07": {
+   "status": "PARCIAL",
+   "citacao": "Confiança e Consumo: Índice de confiança do consumidor e consumo de bens duráveis.",
+   "verificado": true
+  },
+  "A6.08": {
+   "status": "ATENDIDA",
+   "citacao": "O comprometimento financeiro inicial não gera inadimplência imediata, mas exaure a capacidade de absorção de choques de empresas e famílias 2 a 4 anos antes do colapso.",
+   "verificado": true
+  },
+  "A6.09": {
+   "status": "ATENDIDA",
+   "citacao": "Para B6/B7, inclua construção civil, estoques e demais componentes cíclicos da demanda privada quando estudados, e distinga efeitos de renda, riqueza e crédito sobre o consumo.",
+   "verificado": true
+  },
+  "A6.10": {
+   "status": "ATENDIDA",
+   "citacao": "Para B6/B7, inclua construção civil, estoques e demais componentes cíclicos da demanda privada quando estudados",
+   "verificado": true
+  },
+  "A7.01": {
+   "status": "ATENDIDA",
+   "citacao": "Métricas objetivas do ICRG (International Country Risk Guide), Worldwide Governance Indicators (WGI - Banco Mundial) ou V-Dem (qualidade burocrática, estado de direito, controle de corrupção, estabilidade governamental).",
+   "verificado": true
+  },
+  "A7.02": {
+   "status": "ATENDIDA",
+   "citacao": "Registre se o estudo avalia a interação quantitativa entre variáveis políticas e macroeconômicas \\u2014 por exemplo, polariza\\u00e7\\u00e3o \\u00d7 independ\\u00eancia do BC; fragmenta\\u00e7\\u00e3o \\u00d7 cumprimento de regras fiscais; incerteza \\u00d7 investimento",
+   "verificado": true
+  },
+  "A7.03": {
+   "status": "ATENDIDA",
+   "citacao": "Ciclos Eleitorais, Fragmenta\\u00e7\\u00e3o e Governabilidade: ano do ciclo eleitoral; margem de governabilidade do executivo; Fragmenta\\u00e7\\u00e3o Legislativa medida pelo N\\u00famero Efetivo de Partidos Parlamentares",
+   "verificado": true
+  },
+  "A7.04": {
+   "status": "ATENDIDA",
+   "citacao": "Independ\\u00eancia do Banco Central (IBC): Distinguir obrigatoriamente entre: (a) de jure: \\u00edndice de Cukierman/Grilli-Masciandaro-Tabellini, autonomia formal na legisla\\u00e7\\u00e3o, mandatos n\\u00e3o coincidentes; (b) de facto",
+   "verificado": true
+  },
+  "A7.05": {
+   "status": "ATENDIDA",
+   "citacao": "Trate reformas estruturais e mudan\\u00e7as regulat\\u00f3rias com defasagem registrada, inclua risco de mudan\\u00e7a de regras (quebra de contratos, mudan\\u00e7as legais)",
+   "verificado": true
+  },
+  "A7.06": {
+   "status": "ATENDIDA",
+   "citacao": "Inclua conflitos distributivos, protestos ou instabilidade social quando ligados a crises.",
+   "verificado": true
+  },
+  "A7.07": {
+   "status": "ATENDIDA",
+   "citacao": "Mecanismo de transmiss\\u00e3o 24-48m: Deteriora\\u00e7\\u00f5es institucionais e instabilidade pol\\u00edtica corroem a capacidade de resposta a choques fiscais e macroecon\\u00f4micos",
+   "verificado": true
+  },
+  "A7.08": {
+   "status": "ATENDIDA",
+   "citacao": "separe efeitos de institui\\u00e7\\u00f5es dos de pol\\u00edticas conjunturais, comparando pa\\u00edses com institui\\u00e7\\u00f5es semelhantes e pol\\u00edticas diferentes.",
+   "verificado": true
+  },
+  "A7.09": {
+   "status": "ATENDIDA",
+   "citacao": "inclua risco de mudan\\u00e7a de regras (quebra de contratos, mudan\\u00e7as legais)",
+   "verificado": true
+  },
+  "A7.10": {
+   "status": "ATENDIDA",
+   "citacao": "Para cada indicador de B10, registre obrigatoriamente a m\\u00e9trica operacional utilizada, a transforma\\u00e7\\u00e3o e a forma de compara\\u00e7\\u00e3o cross-country",
+   "verificado": true
+  },
+  "A8.01": {
+   "status": "ATENDIDA",
+   "citacao": "Valida\\u00e7\\u00e3o Fora da Amostra (Out-of-Sample - OOS): Diferencie estritamente desempenho dentro da amostra (in-sample fit) de valida\\u00e7\\u00e3o OOS",
+   "verificado": true
+  },
+  "A8.02": {
+   "status": "ATENDIDA",
+   "citacao": "M\\u00e9tricas Reportadas: Registre AUROC, AUPRC, Precis\\u00e3o, Revoca\\u00e7\\u00e3o (Recall), Taxa de Falsos Alarmes (False Positive Rate), Alarmes Perdidos (Type II Error)",
+   "verificado": true
+  },
+  "A8.03": {
+   "status": "PARCIAL",
+   "citacao": "Salvaguardas contra Sobreajuste (Overfitting): Registre se o estudo aplicou corre\\u00e7\\u00f5es para m\\u00faltiplos testes, sele\\u00e7\\u00e3o de vari\\u00e1veis via Lasso/Elastic-Net ou penaliza\\u00e7\\u00e3o de complexidade.",
+   "verificado": true
+  },
+  "A8.04": {
+   "status": "ATENDIDA",
+   "citacao": "Tempo Real vs. S\\u00e9ries Revisadas: Registre se o estudo utiliza dados de tempo real (vintages hist\\u00f3ricas dispon\\u00edveis na data da previs\\u00e3o) ou dados revisados a posteriori",
+   "verificado": true
+  },
+  "A8.05": {
+   "status": "ATENDIDA",
+   "citacao": "compare sempre os indicadores com um modelo de refer\\u00eancia simples (ex.: probit apenas com hiato e crescimento), reportando o ganho incremental sobre ele.",
+   "verificado": true
+  },
+  "A8.06": {
+   "status": "ATENDIDA",
+   "citacao": "Registre se o modelo foi testado em mudan\\u00e7as de regime cambial/monet\\u00e1rio e se os par\\u00e2metros se mant\\u00eam est\\u00e1veis entre economias emergentes compar\\u00e1veis.",
+   "verificado": true
+  },
+  "A8.07": {
+   "status": "ATENDIDA",
+   "citacao": "Registre se o modelo foi testado em mudan\\u00e7as de regime cambial/monet\\u00e1rio e se os par\\u00e2metros se mant\\u00eam est\\u00e1veis entre economias emergentes compar\\u00e1veis.",
+   "verificado": true
+  },
+  "A8.08": {
+   "status": "ATENDIDA",
+   "citacao": "Tabela de Extra\\u00e7\\u00e3o... paises_amostra | periodo_amostra | evento_previsto | definicao_do_evento | regime_cambial | horizonte_testado | serve_24_48m | justificativa_horizonte | indicadores_testados | metodo",
+   "verificado": true
+  },
+  "A8.09": {
+   "status": "ATENDIDA",
+   "citacao": "Valida\\u00e7\\u00e3o Fora da Amostra (Out-of-Sample - OOS): Diferencie estritamente desempenho dentro da amostra (in-sample fit) de valida\\u00e7\\u00e3o OOS",
+   "verificado": true
+  },
+  "A8.10": {
+   "status": "ATENDIDA",
+   "citacao": "Avalie a estabilidade do desempenho ao longo do tempo (sub-per\\u00edodos e janelas rolantes)",
+   "verificado": true
+  },
+  "A9.01": {
+   "status": "ATENDIDA",
+   "citacao": "Combine bloco + evento + horizonte + país em três línguas. Português: indicadores antecedentes... Inglês: leading indicators... Espanhol: indicadores adelantados",
+   "verificado": true
+  },
+  "A9.02": {
+   "status": "ATENDIDA",
+   "citacao": "a string booleana utilizada, com aspas e operadores AND/OR, por exemplo: (\\\"early warning\\\" OR \\\"leading indicators\\\") AND (\\\"currency crisis\\\" OR \\\"sudden stops\\\")",
+   "verificado": true
+  },
+  "A9.03": {
+   "status": "ATENDIDA",
+   "citacao": "Meta: pelo menos 200 estudos ÚNICOS e relevantes.",
+   "verificado": true
+  },
+  "A9.04": {
+   "status": "ATENDIDA",
+   "citacao": "Cotas mínimas: B0 métodos 25; B6 previsão de recessão e atividade/emprego 25; B1 externo e parada súbita 18; B2 fiscal e dívida 18",
+   "verificado": true
+  },
+  "A9.05": {
+   "status": "ATENDIDA",
+   "citacao": "Bases e fontes: Google Scholar, Semantic Scholar, OpenAlex, Crossref, RePEc/IDEAS, NBER, SSRN, SciELO, Redalyc, repositórios de teses; documentos de trabalho e relatórios de FMI, Banco Mundial, BIS, OCDE, Banco Central do Brasil",
+   "verificado": true
+  },
+  "A9.06": {
+   "status": "ATENDIDA",
+   "citacao": "Registre a literatura cinzenta (FMI Working Papers, BIS Papers, OCDE Economics Working Papers, CEPAL, IPEA, Banco Central do Brasil, bancos centrais latino-americanos)",
+   "verificado": true
+  },
+  "A9.07": {
+   "status": "ATENDIDA",
+   "citacao": "(i) a string booleana utilizada... (iii) número de resultados obtidos e quantos foram triados; (iv) base consultada.",
+   "verificado": true
+  },
+  "A9.08": {
+   "status": "ATENDIDA",
+   "citacao": "Bola de neve: para os 10 a 20 estudos mais centrais, examine referências citadas e trabalhos que os citam.",
+   "verificado": true
+  },
+  "A9.09": {
+   "status": "ATENDIDA",
+   "citacao": "Inclusão: artigo revisado por pares... Exclusão: notícias e textos de opinião... Deduplicação: por DOI normalizado (minúsculas, sem \\\"https://doi.org/\\\")",
+   "verificado": true
+  },
+  "A9.10": {
+   "status": "ATENDIDA",
+   "citacao": "Registre também países comparáveis ao Brasil e casos sem crise.",
+   "verificado": true
+  },
+  "A10.01": {
+   "status": "ATENDIDA",
+   "citacao": "id_lote | bloco_principal | blocos_secundarios | titulo | autores | ano | veiculo | tipo | DOI | URL",
+   "verificado": true
+  },
+  "A10.02": {
+   "status": "ATENDIDA",
+   "citacao": "Nunca invente título, autor, ano, DOI, número ou resultado... Sem evidência para bloco, horizonte ou país: escreva \\\"não encontrado\\\"",
+   "verificado": true
+  },
+  "A10.03": {
+   "status": "ATENDIDA",
+   "citacao": "TABELA DE EXTRAÇÃO (uma linha por estudo; mesmas colunas e ordem em todos os lotes)",
+   "verificado": true
+  },
+  "A10.04": {
+   "status": "ATENDIDA",
+   "citacao": "identifique cada linha com id_lote no formato L<número>-<sequência> (ex.: L3-07)",
+   "verificado": true
+  },
+  "A10.05": {
+   "status": "ATENDIDA",
+   "citacao": "Trabalhe em lotes estruturados de 20 a 30 estudos: Lote 1: B0 métodos e sistemas de alerta gerais... Lote 2: previsão de recessão",
+   "verificado": true
+  },
+  "A10.06": {
+   "status": "AUSENTE",
+   "citacao": "Ao final de cada lote entregue: (ii) contagem do lote por bloco... (iv) lista acumulada de DOIs e títulos para o próximo lote",
+   "verificado": false,
+   "motivo": "citacao nao encontrada no texto"
+  },
+  "A10.07": {
+   "status": "ATENDIDA",
+   "citacao": "Ao final, entregue consolidado com total de estudos únicos, totais por bloco, horizonte, nível de leitura e grau de evidência",
+   "verificado": true
+  },
+  "A10.08": {
+   "status": "ATENDIDA",
+   "citacao": "nivel_leitura: \\\"metadados\\\" (título, autores, veículo e DOI/URL conferidos), \\\"resumo\\\" (resumo lido) ou \\\"texto_completo\\\".",
+   "verificado": true
+  },
+  "A10.09": {
+   "status": "ATENDIDA",
+   "citacao": "grau_evidencia: A = avalia 24 a 48 meses, fora da amostra, com emergentes comparáveis; B = 12 a 24 meses",
+   "verificado": true
+  },
+  "A10.10": {
+   "status": "ATENDIDA",
+   "citacao": "Para cada combinação de bloco/evento/horizonte/país, documente: (i) a string booleana utilizada... (ii) filtros aplicados... (iii) número de resultados obtidos... (iv) base consultada.",
+   "verificado": true
+  }
+ },
+ "notas": {
+  "A1": 10.0,
+  "A2": 8.5,
+  "A3": 10.0,
+  "A4": 10.0,
+  "A5": 10.0,
+  "A6": 9.5,
+  "A7": 10.0,
+  "A8": 9.5,
+  "A9": 10.0,
+  "A10": 9.0
+ },
+ "completo": true,
+ "confiavel": true,
+ "citacoes_nao_verificadas": 2
 }
