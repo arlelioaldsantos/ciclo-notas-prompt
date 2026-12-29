@@ -181,7 +181,7 @@ def main():
             pe = est.get('pendente')
             if pe:
                 u = pe.get('ultima') or {}
-                L.append(f"Candidata pendente na régua nova: {pe.get('nome')}, área {pe.get('area')}, {u.get('pares_fronteira', 0)} pares de fronteira de {u.get('alvo_pares', 20)}.\n")
+                L.append(f"Candidata pendente na régua nova: {pe.get('nome')}, área {pe.get('area')}, {u.get('pares_fronteira', 0)} pares de fronteira de {u.get('alvo_pares', 6)}.\n")
         else:
             L.append('A régua nova ainda não rodou.\n')
     except Exception as e:
