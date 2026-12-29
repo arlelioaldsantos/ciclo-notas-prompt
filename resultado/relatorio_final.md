@@ -1,6 +1,6 @@
 # Relatório do ciclo de melhoria do prompt de coleta de estudos
 
-Atualizado em 29/12/2026 00:08 (horário de Brasília). Em andamento; o ciclo segue até a meta ou até o teto de minutos do GitHub.
+Atualizado em 29/12/2026 01:37 (horário de Brasília). Em andamento; o ciclo segue até a meta ou até o teto de minutos do GitHub.
 
 Meta pedida: nota mínima 9,5 e média 9,9 em cada área. A meta não é informada aos avaliadores.
 
@@ -310,8 +310,8 @@ gemini:gemini-3.5-flash-lite, gemini:gemini-flash-lite-latest, openrouter:nvidia
 - inferaft:deepseek-v4.1-flash: cota diaria esgotada
 - plugsky:plugsky-micro: limite de taxa (429)
 - crowllm:minimax-m2.7:free: descontinuado ou 404
-- crowllm:solar-mini4:free: fora do ar ou instavel
-- crowllm:glm-4.6v-flash:free: outro erro
+- crowllm:solar-mini4:free: contexto pequeno
+- crowllm:glm-4.6v-flash:free: fora do ar ou instavel
 - crowllm:particle-1-uncensored:free: fora do ar ou instavel
 - crowllm:particle-1:free: fora do ar ou instavel
 - xkiro:cohere/command-a-translate: contexto pequeno
@@ -357,8 +357,8 @@ gemini:gemini-3.5-flash-lite, gemini:gemini-flash-lite-latest, openrouter:nvidia
 
 Modelos no pool atual: 314. Capazes de ler o prompt inteiro: 265. Incapazes: 49.
 
-Rodada de fundo da versão vigente (incorporada a este processo): em andamento; ultima fatia em 29/12 00:08.
+Rodada de fundo da versão vigente (incorporada a este processo): em andamento; ultima fatia em 29/12 01:37.
 
-Minutos do GitHub usados (acumulado, com preparo, arredondado para cima): 3862 de 1000000.
+Minutos do GitHub usados (acumulado, com preparo, arredondado para cima): 3952 de 1000000.
 
-Provedores com cota diária esgotada agora: aethercomputee, bazaarlink, cheapllm, cloudflare, freeai, gemini, grexlabs, inferaft, kiosapi, orcarouter, synap, xkiro
+Provedores com cota diária esgotada agora: aethercomputee, bazaarlink, cheapllm, cloudflare, freeai, gemini, grexlabs, inferaft, kiosapi, orcarouter, regolo, synap, xkiro
