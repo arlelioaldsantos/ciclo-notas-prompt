@@ -479,7 +479,7 @@ def rodar(C):
         C.log(f"regua: ja encerrado: {st['encerrado']}"); return
     C.cotas_dos_registros()
     C.log(f"REGUA OBJETIVA ativa (hash {h[:12]}); vigente {st['vigente']}; fronteira capaz {len(fronteira(C))}")
-    threading.Thread(target=C.vigia_commit, args=([None],), daemon=True).start()
+    threading.Thread(target=C.vigia_commit, args=([C.estado()],), daemon=True).start()  # salva o andamento a cada 5 minutos
     fim_util = C.JOB_FIM - 300
     motivo = None
     erros = 0
