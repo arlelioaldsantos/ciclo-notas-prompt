@@ -17,12 +17,58 @@
    "status": "erro",
    "erro": "cota diaria esgotada: provedor sem cota ate o proximo reinicio",
    "classe": "cota diaria esgotada"
+  },
+  {
+   "t": "28/12 21:16:59",
+   "texto": "{\"A1\": {\"nota\": 9.5, \"defeito\": \"Integracao de sobreposicao de ciclos nao fully operationalizada em formula de classificacao de horizonte, deixando variabilidade na pratica, embora protocolo especifique registro de nao mensuravel.\"}, \"A2\": {\"nota\": 9.0, \"defeito\": \"Operacionalizacao da sobreposicao de ciclos (credito vs negocios vs commodities vs politico) e prescrita, mas nao mathematizada para atribuicao automatica de horizonte, dependendo do pesquisador.\"}, \"A3\": {\"nota\": 9.5, \"defeito\": \"Mecanismos de fallback para indicadores de credito em economias emergentes dependem da disponibilidade de dados, limitando comparabilidade cross-country, embora protocolo note a limitacao.\"}, \"A4\": {\"nota\": 9.0, \"defeito\": \"Menos explicita a interacao entre regras fiscais e variaveis politicas no horizonte 24-48m, embora blocos B2 e B10 cubram aspectos relacionados.\"}, \"A5\": {\"nota\": 9.0, \"defeito\": \"Integracao de choques de commodities com definicao de parada sudita poderia ser mais explicita no mecanismo de transmissao de 24-48m, embora blocos B1 e B8 estejam bem definidos.\"}, \"A6\": {\"nota\": 9.5, \"defeito\": \"Definicao estrita de empresas zumbis (ICR<1 por 3 anos) pode excluir muitas firmas em mercados emergentes, forçando proxies com viés de sobrevivencia anotado, afetando robustez.\"}, \"A7\": {\"nota\": 9.0, \"defeito\": \"Indices institucionais (polarizacao, governanca) podem nao ter series continuas para todos os paises comparaveis, e protocolo reconhece fallbacks mas nao resolve todas as lacunas de dados.\"}, \"A8\": {\"nota\": 9.5, \"defeito\": \"Criteria de validacao sao especificados, mas nao sao enforceados na fase de busca/extraçao; auditoria autoavaliada pelo revisor pode levar a implementacao inconsistente.\"}, \"A9\": {\"nota\": 9.0, \"defeito\": \"Cotas sao minimos orientativos; o prompt reconhece qualidade sobre quantidade, mas nao fornece mecanismo mecanico para garantir 200 estudos unicos de alta qualidade sem curadoria manual, risco de sub-cobertura.\"}, \"A10\": {\"nota\": 9.5, \"defeito\": \"Execucao em lotes planejados assume memoria da ferramenta ou lista externa; protocolo nota dependencia procedural 'se a ferramenta nao guardar memoria, cole essa lista', introduzindo risco de repeticao/omissao em escalas grandes.\"}PARA_10_FALTA | A2 | matematicacao formal da sobreposicao de ciclos (credito vs negocios vs commodities vs politico) com formulas de classificacao de horizonte automatica para atribuicao consistente de 24-48 meses.",
+   "status": "recebida"
   }
  ],
- "valido": false,
- "falha_conteudo": "sem JSON final (resposta truncada ou fora do formato)",
+ "valido": true,
  "fundo": {
-  "dia": "2026-12-28",
+  "dia": "2026-12-29",
   "rodadas": 1
+ },
+ "notas": {
+  "A1": {
+   "nota": 9.5,
+   "defeito": "Integracao de sobreposicao de ciclos nao fully operationalizada em formula de classificacao de horizonte, deixando variabilidade na pratica, embora protocolo especifique registro de nao mensuravel."
+  },
+  "A2": {
+   "nota": 9.0,
+   "defeito": "Operacionalizacao da sobreposicao de ciclos (credito vs negocios vs commodities vs politico) e prescrita, mas nao mathematizada para atribuicao automatica de horizonte, dependendo do pesquisador."
+  },
+  "A3": {
+   "nota": 9.5,
+   "defeito": "Mecanismos de fallback para indicadores de credito em economias emergentes dependem da disponibilidade de dados, limitando comparabilidade cross-country, embora protocolo note a limitacao."
+  },
+  "A4": {
+   "nota": 9.0,
+   "defeito": "Menos explicita a interacao entre regras fiscais e variaveis politicas no horizonte 24-48m, embora blocos B2 e B10 cubram aspectos relacionados."
+  },
+  "A5": {
+   "nota": 9.0,
+   "defeito": "Integracao de choques de commodities com definicao de parada sudita poderia ser mais explicita no mecanismo de transmissao de 24-48m, embora blocos B1 e B8 estejam bem definidos."
+  },
+  "A6": {
+   "nota": 9.5,
+   "defeito": "Definicao estrita de empresas zumbis (ICR<1 por 3 anos) pode excluir muitas firmas em mercados emergentes, forçando proxies com viés de sobrevivencia anotado, afetando robustez."
+  },
+  "A7": {
+   "nota": 9.0,
+   "defeito": "Indices institucionais (polarizacao, governanca) podem nao ter series continuas para todos os paises comparaveis, e protocolo reconhece fallbacks mas nao resolve todas as lacunas de dados."
+  },
+  "A8": {
+   "nota": 9.5,
+   "defeito": "Criteria de validacao sao especificados, mas nao sao enforceados na fase de busca/extraçao; auditoria autoavaliada pelo revisor pode levar a implementacao inconsistente."
+  },
+  "A9": {
+   "nota": 9.0,
+   "defeito": "Cotas sao minimos orientativos; o prompt reconhece qualidade sobre quantidade, mas nao fornece mecanismo mecanico para garantir 200 estudos unicos de alta qualidade sem curadoria manual, risco de sub-cobertura."
+  },
+  "A10": {
+   "nota": 9.5,
+   "defeito": "Execucao em lotes planejados assume memoria da ferramenta ou lista externa; protocolo nota dependencia procedural 'se a ferramenta nao guardar memoria, cole essa lista', introduzindo risco de repeticao/omissao em escalas grandes."
+  }
  }
 }
