@@ -1,0 +1,54 @@
+{
+ "label": "crowllm:glm-5.3-flash:free",
+ "tentativas": [
+  {
+   "t": "28/12 23:38:51",
+   "texto": "{\n  \"A1\": {\"nota\": 9.0, \"defeito\": \"Definições de eventos são detalhadas e hierarquizadas, mas a datação de 'grande recessão' e 'colapso' ainda depende de limiares a testar sem critério de escolha pré-especificado (ex.: como decidir entre 3%, 4% e 5% antes de ver os dados).\"},\n  \"A2\": {\"nota\": 8.5, \"defeito\": \"Integração de ciclos é bem operacionalizada, mas falta especificar como extrair o componente cíclico (filtro HP, banda passante, etc.) e como tratar a revisão das séries na datação dos ciclos.\"},\n  \"A3\": {\"nota\": 9.0, \"defeito\": \"Cobertura monetária/crédito é ampla, mas não exige métricas de estresse de liquidez interbancária (ex.: spreads overnight, volumes de redesconto) nem testes de não linearidade na transmissão crédito-PIB.\"},\n  \"A4\": {\"nota\": 8.8, \"defeito\": \"Bloco fiscal é robusto, mas não define explicitamente como comparar sustentabilidade da dívida entre países com diferentes moedas e maturidades (ex.: métrica padronizada de gross financing needs como % do PIB e regra de threshold).\"},\n  \"A5\": {\"nota\": 8.7, \"defeito\": \"Externo e commodities são bem cobertos, mas falta exigir a separação entre choques permanentes e temporários de termos de troca e o uso de séries de preços de commodities específicas do país (índice de commodities do BCB) como validação.\"},\n  \"A6\": {\"nota\": 9.2, \"defeito\": \"Detalhamento de empresas/famílias/emprego é excelente, mas a definição de empresas zumbis com ICR<1 por 3 anos e idade>10 anos é rígida e pode excluir estudos relevantes que usam definições alternativas sem registro explícito de sensibilidade.\"},\n  \"A7\": {\"nota\": 9.3, \"defeito\": \"B10 é o mais operacionalizado, mas não exige checagem de robustez com múltiplas métricas de polarização (ex.: V-Dem vs. Manifesto Project) nem trata explicitamente o viés de publicação em índices subjetivos.\"},\n  \"A8\": {\"nota\": 8.9, \"defeito\": \"Validação é rigorosa, mas não exige explicitamente a comparação com modelos ingênuos (random walk, AR(1)) como benchmark mínimo nem a calibração de limiares por custo de erro Tipo I vs. Tipo II.\"},\n  \"A9\": {\"nota\": 8.6, \"defeito\": \"Estratégia de busca é diversificada, mas a meta de 200 estudos não é justificada por estimativa de saturação da literatura e não há plano de busca estruturado por string para cada bloco com número mínimo de bases por combinação.\"},\n  \"A10\": {\"nota\": 9.1, \"defeito\": \"Integridade é forte, mas falta prever auditoria independente ou dupla extração de uma amostra dos estudos para controle de qualidade e um plano de resolução de divergências entre revisores.\"}\n}\nPARA_10_FALTA | A9 | Falta incluir uma justificativa empírica ou estatística para a meta de 200 estudos (ex.: curva de saturação ou estimativa de tamanho do universo) e um protocolo que especifique, para cada bloco, o número mínimo de bases a consultar e a combinação exata de strings com contagem de hits por base.",
+   "status": "recebida"
+  }
+ ],
+ "valido": true,
+ "concluido": true,
+ "notas": {
+  "A1": {
+   "nota": 9.0,
+   "defeito": "Definições de eventos são detalhadas e hierarquizadas, mas a datação de 'grande recessão' e 'colapso' ainda depende de limiares a testar sem critério de escolha pré-especificado (ex.: como decidir entre 3%, 4% e 5% antes de ver os dados)."
+  },
+  "A2": {
+   "nota": 8.5,
+   "defeito": "Integração de ciclos é bem operacionalizada, mas falta especificar como extrair o componente cíclico (filtro HP, banda passante, etc.) e como tratar a revisão das séries na datação dos ciclos."
+  },
+  "A3": {
+   "nota": 9.0,
+   "defeito": "Cobertura monetária/crédito é ampla, mas não exige métricas de estresse de liquidez interbancária (ex.: spreads overnight, volumes de redesconto) nem testes de não linearidade na transmissão crédito-PIB."
+  },
+  "A4": {
+   "nota": 8.8,
+   "defeito": "Bloco fiscal é robusto, mas não define explicitamente como comparar sustentabilidade da dívida entre países com diferentes moedas e maturidades (ex.: métrica padronizada de gross financing needs como % do PIB e regra de threshold)."
+  },
+  "A5": {
+   "nota": 8.7,
+   "defeito": "Externo e commodities são bem cobertos, mas falta exigir a separação entre choques permanentes e temporários de termos de troca e o uso de séries de preços de commodities específicas do país (índice de commodities do BCB) como validação."
+  },
+  "A6": {
+   "nota": 9.2,
+   "defeito": "Detalhamento de empresas/famílias/emprego é excelente, mas a definição de empresas zumbis com ICR<1 por 3 anos e idade>10 anos é rígida e pode excluir estudos relevantes que usam definições alternativas sem registro explícito de sensibilidade."
+  },
+  "A7": {
+   "nota": 9.3,
+   "defeito": "B10 é o mais operacionalizado, mas não exige checagem de robustez com múltiplas métricas de polarização (ex.: V-Dem vs. Manifesto Project) nem trata explicitamente o viés de publicação em índices subjetivos."
+  },
+  "A8": {
+   "nota": 8.9,
+   "defeito": "Validação é rigorosa, mas não exige explicitamente a comparação com modelos ingênuos (random walk, AR(1)) como benchmark mínimo nem a calibração de limiares por custo de erro Tipo I vs. Tipo II."
+  },
+  "A9": {
+   "nota": 8.6,
+   "defeito": "Estratégia de busca é diversificada, mas a meta de 200 estudos não é justificada por estimativa de saturação da literatura e não há plano de busca estruturado por string para cada bloco com número mínimo de bases por combinação."
+  },
+  "A10": {
+   "nota": 9.1,
+   "defeito": "Integridade é forte, mas falta prever auditoria independente ou dupla extração de uma amostra dos estudos para controle de qualidade e um plano de resolução de divergências entre revisores."
+  }
+ }
+}
