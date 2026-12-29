@@ -1,14 +1,15 @@
 {
  "regua": "exigencias_v1",
  "hash": "39471f3f29f08ae9e076f6afc93be018ac284c928e48e2f8d5a1a4efe0e57ce1",
- "vigente": "v083_PAGA",
+ "vigente": "v085_FINAL",
  "versoes": {
   "v2": "versoes/prompt_v2.txt",
   "v019_S2": "versoes/prompt_v019_S2.txt",
   "v021_S4": "versoes/prompt_v021_S4.txt",
   "v022_S5": "versoes/prompt_v022_S5.txt",
   "v082_MATRIZ": "versoes/prompt_v082_MATRIZ.txt",
-  "v083_PAGA": "versoes/prompt_v083_PAGA.txt"
+  "v083_PAGA": "versoes/prompt_v083_PAGA.txt",
+  "v085_FINAL": "versoes/prompt_v085_FINAL.txt"
  },
  "historico": [
   {
@@ -19,6 +20,15 @@
    "estrategia": "RODADA_PAGA",
    "promovida": "v083_PAGA",
    "resultado": "v083_PAGA adotada por decisao do usuario apos a rodada paga"
+  },
+  {
+   "ciclo": 95,
+   "inicio": "29/12 19:38",
+   "fim": "29/12 19:38",
+   "vigente_antes": "v083_PAGA",
+   "estrategia": "RODADA_PAGA_2",
+   "promovida": "v085_FINAL",
+   "resultado": "v085_FINAL registrada como versao final por decisao do usuario; candidata gratuita c095 abandonada"
   }
  ],
  "ciclo": 95,
@@ -602,69 +612,5 @@
   "motivo": "fim do tempo deste job",
   "quando": "29/12 15:37"
  },
- "pendente": {
-  "nome": "c095_AREA_A6",
-  "ciclo": 95,
-  "dir": "ciclo/regua/ciclo_095",
-  "vigente": "v083_PAGA",
-  "area": "A6",
-  "gerador": "requesty:google/gemma-4-31b-it",
-  "fatias": 3,
-  "painel": [
-   "inferway:qwen/qwen4-35b-a3b-uncensored",
-   "requesty:google/gemma-4-31b-it",
-   "tokenharbor:deepseek-v4-flash:free",
-   "zai:glm-4.7-flash",
-   "tokenharbor:deepseek-v4.1-flash:free",
-   "crowllm:nemotron-3.5-super-vl-120b-a12b:free",
-   "dlnew:deepseek/deepseek-v4.1-flash-1214",
-   "gemini:gemini-3.7-flash",
-   "malibu:glm-5.3-flash-uncensored",
-   "nvidia:minimaxai/minimax-m3.1-flash",
-   "openrouter:~z-ai/glm-latest:free",
-   "opper:gemini/gemma-4-31b",
-   "unorouter:qwen3.8-27b:free",
-   "cohere:command-a-03-2025",
-   "crowllm:glm-5.3-flash:free",
-   "gemini:gemini-3.6-flash",
-   "unorouter:gemini-3.6-flash:free",
-   "gemini:gemini-3.5-flash",
-   "openrouter:z-ai/glm-5.3:free",
-   "unorouter:gpt-6:free",
-   "crowllm:nemotron-3.5-super-vl:free",
-   "gemini:gemma-4-31b-it",
-   "nvidia:moonshotai/kimi-k3.1-pro",
-   "openrouter:google/gemma-4-31b-it:free",
-   "crowllm:deepseek-v4-flash-0731:free",
-   "nvidia:qwen/qwen4-35b-a3b",
-   "nvidia:stepfun-ai/step-5-preview"
-  ],
-  "inicio": "29/12 17:14",
-  "hash": "39471f3f29f08ae9e076f6afc93be018ac284c928e48e2f8d5a1a4efe0e57ce1",
-  "ultima": {
-   "area_alvo": "A6",
-   "pares_fronteira": 6,
-   "alvo_pares": 6,
-   "fatias": 3,
-   "ganho_area": 1.833,
-   "erro_padrao_area": 1.441,
-   "limiar": 3.705,
-   "ganho_geral": 0.333,
-   "ganho_por_area": {
-    "A1": -0.167,
-    "A2": 0.083,
-    "A3": 0.167,
-    "A4": 0.0,
-    "A5": 0.917,
-    "A6": 1.833,
-    "A7": 0.667,
-    "A8": -0.333,
-    "A9": -0.167,
-    "A10": 0.333
-   },
-   "areas_com_queda": [],
-   "decisao": "coletar",
-   "motivo": "6 de 6 pares"
-  }
- }
+ "encerrado": "encerrado por decisao do usuario em 29/12 19:38"
 }
