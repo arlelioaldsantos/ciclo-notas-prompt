@@ -139,25 +139,44 @@ def main():
     L = []
     L.append('# Status das notas do prompt de coleta de estudos\n')
     L.append(f"Atualizado em {agora.strftime('%d/%m/%Y %H:%M')} (horário de Brasília). Este resumo é gerado automaticamente pelo GitHub a cada 12 horas, sem custo.\n")
-    L.append('Metas: nota mínima 9,5 e média 9,9 em cada área. Os avaliadores não conhecem as metas.\n')
+    L.append('Meta atual (desde 28/12/2026, por decisão do usuário): média de pelo menos 9,5 em cada área, contando somente os avaliadores de fronteira. A meta anterior (mínima 9,5 e média 9,9 em cada área, todos os avaliadores) foi substituída. Os avaliadores não conhecem as metas.\n')
     L.append('## Situação atual\n')
     L.append(f"- Melhor versão vigente: **{vig}**")
     L.append(f"- Ciclo atual: **{st.get('ciclo')}** (ciclos concluídos registrados: {len(H)})")
     ec = st.get('em_curso')
     if ec: L.append(f"- Ciclo em andamento: {ec.get('ciclo')} (fase: {ec.get('fase')}, início {ec.get('inicio')})")
-    L.append(f"- Avaliadores válidos: **{S['n']}**, dos quais **{S['fronteira_n']}** de fronteira")
+    L.append(f"- Avaliadores de fronteira válidos (só eles contam agora): **{S['n']}**")
     t = S['todas']
     L.append(f"- Todas as notas: média **{f(t['media'])}**, mediana **{f(t['mediana'])}**, mínima **{f(t['minima'])}**")
     L.append(f"- Meta atingida: **{'sim' if S['meta'] else 'não'}**\n")
     L.append('## Notas por área\n')
-    L.append('| Área | Descrição | n | média | mediana | mínima | n fronteira | média fronteira | falta para média 9,9 | notas abaixo de 9,5 |')
-    L.append('|---|---|---|---|---|---|---|---|---|---|')
+    L.append('| Área | Descrição | n | média | mediana | mínima | n fronteira | média fronteira | falta para média 9,5 |')
+    L.append('|---|---|---|---|---|---|---|---|')
     for a in A:
         p = S['por_area'][a]
         abaixo = sum(1 for v in notas.values() if v[a]['nota'] < META_MIN)
-        L.append(f"| {a} | {NOMES[a]} | {p['n']} | {f(p['media'])} | {f(p['mediana'])} | {f(p['minima'])} | {p['n_fronteira']} | {f(p['media_fronteira'])} | {f(max(0, META_MEDIA - p['media'])) if p['media'] is not None else '-'} | {abaixo} |")
+        L.append(f"| {a} | {NOMES[a]} | {p['n']} | {f(p['media'])} | {f(p['mediana'])} | {f(p['minima'])} | {p['n_fronteira']} | {f(p['media_fronteira'])} | {f(max(0, 9.5 - p['media'])) if p['media'] is not None else '-'} |")
     L.append('')
-    L.append('## Distância até as metas\n')
+    L.append('## Meta: média 9,5 por área (somente fronteira)\n')
+    L.append('| Área | média de fronteira | falta para 9,5 | atingiu |')
+    L.append('|---|---|---|---|')
+    for a in A:
+        m_ = S['por_area'][a]['media']
+        L.append(f"| {a} | {f(m_)} | {f(max(0, 9.5 - m_)) if m_ is not None else '-'} | {'sim' if m_ is not None and m_ >= 9.5 else 'não'} |")
+    L.append('')
+    try:
+        fj = ROOT / 'resultado' / 'para_9_5.json'
+        if fj.exists():
+            d95 = json.loads(fj.read_text())
+            L.append(f"Sugestões 'para chegar a 9,5' dos avaliadores de fronteira: {d95.get('responderam_para_9_5', 0)} responderam (versão {d95.get('versao')}). Arquivo: resultado/para_9_5.md.")
+            for a in sorted(A, key=lambda a: -(d95['areas'].get(a, {}).get('falta_para_9_5') or 0))[:3]:
+                gs = d95['areas'].get(a, {}).get('grupos') or []
+                if gs:
+                    L.append(f"- {a}: " + ' / '.join(g['exemplo'][:200] for g in gs[:2]))
+            L.append('')
+    except Exception:
+        pass
+    L.append('## Distância até as metas (referência antiga)\n')
     falta_media = [a for a in A if S['por_area'][a]['media'] is None or S['por_area'][a]['media'] < META_MEDIA]
     falta_min = [a for a in A if S['por_area'][a]['minima'] is None or S['por_area'][a]['minima'] < META_MIN]
     L.append(f"- Áreas com média abaixo de 9,9: {len(falta_media)} de 10" + (f" ({', '.join(falta_media)})" if falta_media else ''))

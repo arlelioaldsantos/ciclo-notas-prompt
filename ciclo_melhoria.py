@@ -255,6 +255,8 @@ def chamar(lab, prompt, max_tokens=12000, tentativas=3, espera_cota=False, limit
 # ---------------- saneamento do painel (decisao do usuario em 27/12/2026) ----------------
 CORTE_NOTA = 5.0
 CORTE_ATIVO = True
+SO_FRONTEIRA = os.environ.get('CICLO_SO_FRONTEIRA', '1') != '0'
+META_MEDIA_FRONTEIRA = 9.5
 
 def eh_fronteira(lab):
     return CA.is_frontier(lab.split(':', 1)[1])
@@ -304,6 +306,9 @@ def notas_da_versao(st, versao):
     if CORTE_ATIVO:
         cortados = cortes_painel(st, st.get('vigente') or versao)
         out = {k: v for k, v in out.items() if k not in cortados}
+    if SO_FRONTEIRA:
+        # decisao do usuario em 28/12/2026: so modelos de fronteira contam (dados dos demais ficam guardados)
+        out = {k: v for k, v in out.items() if eh_fronteira(k)}
     return out
 
 def juntar_defeitos(st):
@@ -1320,7 +1325,11 @@ def stats_versao(st, versao):
     res['todas'] = {'media': round(statistics.mean(todos), 3) if todos else None, 'mediana': statistics.median(todos) if todos else None,
                     'minima': min(todos) if todos else None, 'n': len(todos)}
     res['fronteira_n'] = sum(1 for k in notas if CA.is_frontier(k.split(':', 1)[1]))
-    res['meta'] = bool(notas) and all(res['por_area'][a]['minima'] >= 9.5 and res['por_area'][a]['media'] >= 9.9 for a in A)
+    if SO_FRONTEIRA:
+        # nova meta (28/12/2026): media >= 9,5 em cada area, somente entre avaliadores de fronteira
+        res['meta'] = bool(notas) and all(res['por_area'][a]['media'] is not None and res['por_area'][a]['media'] >= META_MEDIA_FRONTEIRA for a in A)
+    else:
+        res['meta'] = bool(notas) and all(res['por_area'][a]['minima'] >= 9.5 and res['por_area'][a]['media'] >= 9.9 for a in A)
     return res
 
 # ---------------- melhor versao e relatorio ----------------
@@ -1458,7 +1467,7 @@ def montar_xlsx_final(st):
         ws.append([a, NOMES[a], p['n'], p['media'], p['mediana'], p['minima'], p['n_fronteira'], p['media_fronteira'], p['minima_fronteira']])
     t = S['todas']
     ws.append(['Todas', 'todas as notas', S['n'], t['media'], t['mediana'], t['minima'], S['fronteira_n']])
-    ws.append([]); ws.append(['Meta pedida', 'mínima 9,5 e média 9,9 em cada área']); ws.append(['Meta atingida', 'sim' if S['meta'] else 'não'])
+    ws.append([]); ws.append(['Meta pedida', 'média 9,5 em cada área, somente entre avaliadores de fronteira' if SO_FRONTEIRA else 'mínima 9,5 e média 9,9 em cada área']); ws.append(['Meta atingida', 'sim' if S['meta'] else 'não'])
     ws.append(['Fonte das notas', S['fonte']])
     ws.column_dimensions['A'].width = 12; ws.column_dimensions['B'].width = 44
     notas = notas_da_versao(st, vig)
@@ -1507,6 +1516,8 @@ def fundo_situacao_modelo(s, dia):
 def fundo_pendentes(st, versao, so_disponiveis=True):
     out = fundo_dir(st, versao); dia = _dia_utc(); pend = []
     for lab in CAPAZES:
+        if SO_FRONTEIRA and not eh_fronteira(lab):
+            continue
         s = jload(out / (safe(lab) + '.json'))
         if fundo_situacao_modelo(s, dia) != 'pendente': continue
         if so_disponiveis and provedor_bloqueado(lab.split(':')[0]): continue

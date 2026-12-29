@@ -77,7 +77,10 @@ def elegiveis(C, st):
         cortados = set(C.cortes_painel(st))
     except Exception:
         cortados = set()
-    return [l for l in C.CAPAZES if l not in cortados]
+    el = [l for l in C.CAPAZES if l not in cortados]
+    if getattr(C, 'SO_FRONTEIRA', False):
+        el = [l for l in el if C.eh_fronteira(l)]
+    return el
 
 def painel_rotativo(C, st, ja, fatia):
     """Novos avaliadores para esta fatia: rodizio por roteador, teto por roteador, fronteira primeiro."""
@@ -198,8 +201,17 @@ def avaliar_decisao(C, cdir, fatias):
 EXTRA_PARA10 = ("DEPOIS do objeto JSON, escreva mais uma linha, exatamente neste formato:\n"
                 "PARA_10_FALTA | Ax | uma linha concreta dizendo o que falta no texto para a area Ax (a area em que voce deu a sua menor nota) chegar a 10\n")
 
+EXTRA_PARA95 = ("DEPOIS do objeto JSON, para CADA area em que voce deu nota abaixo de 9,5, escreva uma linha, exatamente neste formato:\n"
+                "PARA_9_5 | Ax | a mudanca concreta que falta no texto para a area Ax chegar a 9,5\n"
+                "Se todas as areas tiverem 9,5 ou mais, escreva: PARA_9_5 | nenhuma\n")
+
 def rubrica(C):
     R = C.AR.RUBRICA
+    if getattr(C, 'SO_FRONTEIRA', False):
+        marca = '=== TEXTO A AVALIAR ==='
+        if marca in R:
+            return R.replace(marca, EXTRA_PARA95 + chr(10) + marca, 1)
+        return R + chr(10) + EXTRA_PARA95
     marca = '=== TEXTO A AVALIAR ==='
     if marca in R:
         return R.replace(marca, EXTRA_PARA10 + '\n' + marca, 1)
@@ -491,6 +503,9 @@ def ordem_geradores(C, st):
         (bons if fr and not ruim else reserva).append(g)
     bons.sort(key=lambda g: (g not in PREFERIDOS, taxa(g), -ok.get(g, 0)))
     reserva.sort(key=lambda g: (taxa(g), -ok.get(g, 0)))
+    if getattr(C, 'SO_FRONTEIRA', False):
+        # 28/12/2026: sem reserva de modelos pequenos; so fronteira
+        return bons
     return bons + reserva
 
 # ------------------------------------------------------------------ PACOTE_10 (28/12/2026)
@@ -627,6 +642,14 @@ def _decidir(C, st, ec, pend, r, info):
         C.rodada_completa(st, novo)
     else:
         h['resultado'] = f"vigente mantida apos votos acumulados ({info['pares_acumulados']} pares, ganho {info.get('ganho')}, limiar {info.get('limiar')}; {info['motivo']})"
+    if info.get('area_alvo'):
+        h['area_alvo'] = info['area_alvo']
+        if info['decisao'] == 'promover' and h.get('promovida'):
+            h['resultado'] = f"candidata venceu na area {info['area_alvo']} (ganho {info.get('ganho_area')}, limiar {info.get('limiar')}, {info['pares_fronteira']} pares de fronteira, ganho geral {info.get('ganho_geral')}) e virou vigente"
+        else:
+            h['resultado'] = f"vigente mantida; area {info['area_alvo']}: ganho {info.get('ganho_area')}, limiar {info.get('limiar')}, {info['pares_fronteira']} pares de fronteira; {info['motivo']}"
+        st.setdefault('area_tentativas', []).append({'ciclo': n, 'area': info['area_alvo'], 'versao': pend['vigente'],
+                                                     'promovida': bool(h.get('promovida')), 'ganho_area': info.get('ganho_area'), 'quando': C.now_s()})
     C.log(f"ciclo {n}: decisao acumulada {info['decisao']}; {h['resultado']}")
     _fechar_ciclo(C, st, ec, h)
 
@@ -642,7 +665,7 @@ def _fatia(C, st, ec, pend):
     cand = (cdir / 'candidata.txt').read_text(encoding='utf-8')
     base = (C.ROOT / st['versoes'][pend['vigente']]).read_text(encoding='utf-8')
     C.log(f"votos acumulados {pend['nome']}: fatia {pend['fatias']}; painel {len(pan)} ({len(novos)} novos)")
-    antes = len(estatistica_pares(C, cdir)[0])
+    antes = len(estatistica_areas(C, cdir)[0]) if getattr(C, 'SO_FRONTEIRA', False) else len(estatistica_pares(C, cdir)[0])
     while True:
         r, sit = C.comparar(st, cdir, cand, base=base)
         if sit != 'repetir':
@@ -651,12 +674,18 @@ def _fatia(C, st, ec, pend):
         registrar_falhas(C, cdir, pan)
     except Exception as e:
         C.log(f'cooldown: {e}')
-    depois = len(estatistica_pares(C, cdir)[0])
+    depois = len(estatistica_areas(C, cdir)[0]) if getattr(C, 'SO_FRONTEIRA', False) else len(estatistica_pares(C, cdir)[0])
     if depois == antes and pend['fatias'] > 0:
         # fatia sem nenhum par novo nao conta para o limite de fatias
         pend['fatias'] -= 1
         pend['fatias_sem_par'] = pend.get('fatias_sem_par', 0) + 1
-    info = avaliar_decisao(C, cdir, pend['fatias'])
+    if getattr(C, 'SO_FRONTEIRA', False):
+        if not pend.get('area_alvo'):
+            notas_ = C.notas_da_versao(st, st['vigente'])
+            pend['area_alvo'] = min(C.A, key=lambda a: statistics.mean(v[a]['nota'] for v in notas_.values())) if notas_ else 'A2'
+        info = avaliar_decisao_area(C, cdir, pend['fatias'], pend['area_alvo'])
+    else:
+        info = avaliar_decisao(C, cdir, pend['fatias'])
     pend['ultima'] = info; pend['atualizado'] = C.now_s()
     st['candidata_pendente'] = pend
     C.jsave(PEND_P, pend)
@@ -687,6 +716,8 @@ def _nova_pendente(C, st, ec, g):
     C.tsave(C.ROOT / 'versoes' / f'cand_{nome}.txt', g['cand'])
     pend = {'nome': nome, 'ciclo': n, 'dir': ec['dir'], 'vigente': st['vigente'], 'estrategia': g['estrategia'],
             'gerador': g.get('gerador'), 'fatias': 0, 'inicio': C.now_s()}
+    if g.get('area_alvo'):
+        pend['area_alvo'] = g['area_alvo']
     ec['fase'] = 'comparando'
     st['candidata_pendente'] = pend
     C.jsave(C.EST_P, st)
@@ -795,37 +826,23 @@ def rodar(C):
             n = ec['ciclo']; cdir = C.ROOT / ec['dir']
             if ec['fase'] == 'gerando':
                 g = None
-                feitas = st.setdefault('matriz_tentada', [])
-                if vig not in feitas and MARCA_MATRIZ.lower() not in C.vigente_txt(st).lower():
+                if getattr(C, 'SO_FRONTEIRA', False):
                     try:
-                        gm = gerar_matriz(C, st, cdir)
+                        g = gerar_area(C, st, cdir, n)
                     except Exception as e:
-                        gm = {'cand': None}; C.log(f'matriz falhou: {e}')
-                    if gm.get('cand'):
-                        g = gm
-                        feitas.append(vig)
-                    elif gm.get('rejeitadas'):
-                        feitas.append(vig)
-                        ec['matriz_rejeitadas'] = gm['rejeitadas']
-                    C.jsave(C.EST_P, st)
-                if g is None and quer_pacote(C, st, n):
-                    st['pacote_para'] = vig; st['pacote_ultimo_ciclo'] = n
-                    C.jsave(C.EST_P, st)
-                    try:
-                        gp = gerar_pacote(C, st, cdir, n)
-                    except Exception as e:
-                        gp = {'cand': None}; C.log(f'pacote falhou: {e}')
-                    if gp.get('cand'):
-                        g = gp
-                    elif gp.get('rejeitadas'):
-                        ec['pacote_rejeitadas'] = gp['rejeitadas']
-                if g is None:
-                    try:
-                        agregar_para10(C, st)
-                    except Exception as e:
-                        C.log(f'para_10_falta: {e}')
+                        C.log(f'geracao por area falhou: {e}')
+                        g = {'gerador': None, 'estrategia': 'AREA', 'cand': None}
+                    if not g.get('cand') and g.get('rejeitadas'):
+                        st.setdefault('area_tentativas', []).append({'ciclo': n, 'area': g.get('area_alvo'), 'versao': vig,
+                                                                     'promovida': False, 'rejeitada': True, 'quando': C.now_s()})
+                        ec['g'] = {'gerador': g['rejeitadas'][-1]['gerador'], 'estrategia': g['estrategia'], 'rejeitadas': g['rejeitadas']}
+                        ec['fase'] = 'rejeitada'
+                        C.jsave(C.EST_P, st)
+                else:
                     g = C.gerar(st, cdir)
-                if not g.get('cand') and not g.get('gerador'):
+                if ec['fase'] == 'rejeitada':
+                    pass
+                elif not g.get('cand') and not g.get('gerador'):
                     C.log(f'ciclo {n}: nenhum gerador disponivel agora')
                     st.pop('em_curso', None); st['ciclo'] = n - 1
                     C.jsave(C.EST_P, st)
@@ -833,7 +850,8 @@ def rodar(C):
                     if not C.trabalho_disponivel(st):
                         motivo_saida = 'cotas'; break
                     continue
-                ec['g'] = {k: g.get(k) for k in ('gerador', 'estrategia', 'estrategia_desc', 'rejeitadas')}
+                if ec['fase'] != 'rejeitada' or not ec.get('g'):
+                    ec['g'] = {k: g.get(k) for k in ('gerador', 'estrategia', 'estrategia_desc', 'rejeitadas')}
                 if ec.get('pacote_rejeitadas'):
                     ec['g']['rejeitadas'] = (ec['g'].get('rejeitadas') or []) + ec['pacote_rejeitadas']
                 if ec.get('matriz_rejeitadas'):
@@ -880,3 +898,238 @@ def rodar(C):
     C.registrar_minutos(st); C.jsave(C.EST_P, st)
     C.PARAR['fim_processo'] = True
     C.log(f"fim do job: {st['ultima_saida']['motivo']}; minutos usados {C.minutos_totais(st)}")
+
+
+# ------------------------------------------------------------------ estrategia so fronteira, meta media 9,5 por area (28/12/2026)
+F95_MD = F95_JSON = None
+PARES_ALVO_F = 20
+PARES_MAX_F = 30
+MIN_PARES_CORTE_F = 10
+PISO_F = 0.10
+QUEDA_MAX_OUTRA = 0.10
+CRESCIMENTO_MAX = 250
+
+def _init_f(C):
+    global F95_MD, F95_JSON
+    F95_MD = C.RES / 'para_9_5.md'
+    F95_JSON = C.RES / 'para_9_5.json'
+
+RE_95 = re.compile(r'PARA[_ ]?9[_ ]?5\s*\**\s*\|?\s*\**\s*(A(?:10|[1-9]))\b\s*\**\s*[:|\-]?\s*(.+)', re.I)
+LIXO_95 = re.compile(r'mudanca concreta que falta|mudança concreta que falta|PARA_9_5|nenhum relevante|j[áa] atinge|^nenhuma\b|I need to|output', re.I)
+
+def extrair_95(s):
+    out = {}
+    for t in [x.get('texto') for x in s.get('tentativas', []) if x.get('texto')]:
+        for l in t.split(chr(10)):
+            m = RE_95.search(l)
+            if not m:
+                continue
+            txt = m.group(2).strip().strip('"').strip()
+            if len(txt) >= 12 and not LIXO_95.search(txt):
+                out[m.group(1).upper()] = txt[:400]
+    return out
+
+def agregar_para95(C, st, consolidar_area=None):
+    _init_f(C)
+    vig = st['vigente']
+    arquivos = []
+    rd = st['avaliacoes_completas'].get(vig)
+    if rd:
+        arquivos += glob.glob(str(C.AVAL / rd / 'modelos' / '*.json'))
+    for h in st['historico']:
+        if h.get('vigente_antes') == vig and h.get('dir'):
+            arquivos += glob.glob(str(C.ROOT / h['dir'] / 'aval' / 'vig' / '*.json'))
+    p = st.get('candidata_pendente')
+    if p and p.get('vigente') == vig:
+        arquivos += glob.glob(str(C.ROOT / p['dir'] / 'aval' / 'vig' / '*.json'))
+    por_area = {a: {} for a in C.A}
+    respondentes = set()
+    for f in arquivos:
+        s = C.jload(f, {}) or {}
+        lab = s.get('label')
+        if not lab or not C.eh_fronteira(lab) or C.incapaz(lab):
+            continue
+        try:
+            C.extrai_valida(s)
+        except Exception:
+            continue
+        if not s.get('valido'):
+            continue
+        x = extrair_95(s)
+        if x:
+            respondentes.add(lab)
+        for a, txt in x.items():
+            por_area[a][lab] = txt
+    notas = C.notas_da_versao(st, vig)
+    medias = {a: (statistics.mean(v[a]['nota'] for v in notas.values()) if notas else None) for a in C.A}
+    res = {'versao': vig, 'quando': C.now_s(), 'avaliadores_fronteira': len(notas), 'responderam_para_9_5': len(respondentes), 'areas': {}}
+    L = ['# Para chegar a 9,5 (somente avaliadores de fronteira)', '',
+         f"Atualizado em {C.now_s()} (horario de Brasilia). Versao vigente: {vig}. Avaliadores de fronteira: {len(notas)}; com sugestoes PARA_9_5: {len(respondentes)}.", '']
+    for a in sorted(C.A, key=lambda a: medias[a] if medias[a] is not None else 0):
+        itens = [{'lab': k, 'txt': v} for k, v in sorted(por_area[a].items())]
+        grupos = agrupar({it['lab']: {'area': a, 'falta': it['txt'], 'fonte': 'para_9_5'} for it in itens}) if itens else []
+        m = medias[a]
+        res['areas'][a] = {'media_fronteira': round(m, 3) if m is not None else None,
+                           'falta_para_9_5': round(max(0.0, 9.5 - m), 3) if m is not None else None,
+                           'sugestoes': len(itens), 'grupos': grupos[:12]}
+        L.append(f"## {a} {C.NOMES[a]}: media de fronteira {m:.2f}, falta {max(0.0, 9.5 - m):.2f} para 9,5; {len(itens)} sugestoes" if m is not None else f"## {a}")
+        L.append('')
+        for g in grupos[:8]:
+            L.append(f"- {g['n']} avaliadores: {g['exemplo']}")
+        if not grupos:
+            L.append('- Ainda sem sugestoes PARA_9_5 nesta area.')
+        L.append('')
+    C.tsave(F95_MD, chr(10).join(L) + chr(10))
+    C.jsave(F95_JSON, res)
+    return res
+
+def escolher_area(C, st, res95):
+    """Area com maior distancia da media de fronteira para 9,5; pula area cujas duas ultimas tentativas falharam."""
+    gaps = {a: (res95['areas'][a]['falta_para_9_5'] or 0) for a in C.A}
+    ordem = sorted(C.A, key=lambda a: -gaps[a])
+    hist = st.get('area_tentativas', [])
+    for a in ordem:
+        if gaps[a] <= 0:
+            continue
+        ult = [h for h in hist if h.get('area') == a and h.get('versao') == st['vigente']][-2:]
+        if len(ult) == 2 and all(not h.get('promovida') for h in ult):
+            outras = [b for b in ordem if b != a and gaps[b] > 0]
+            # so pula se alguma outra area ainda nao falhou duas vezes seguidas
+            if any(not (len([h for h in hist if h.get('area') == b and h.get('versao') == st['vigente']][-2:]) == 2 and
+                        all(not h.get('promovida') for h in [h for h in hist if h.get('area') == b and h.get('versao') == st['vigente']][-2:])) for b in outras):
+                continue
+        return a
+    return ordem[0]
+
+def gerar_area(C, st, cdir, n):
+    base = C.vigente_txt(st)
+    try:
+        res95 = agregar_para95(C, st)
+    except Exception as e:
+        C.log(f'para_9_5: {e}'); res95 = {'areas': {a: {'falta_para_9_5': 0, 'grupos': []} for a in C.A}}
+        notas = C.notas_da_versao(st, st['vigente'])
+        for a in C.A:
+            if notas:
+                res95['areas'][a]['falta_para_9_5'] = round(max(0.0, 9.5 - statistics.mean(v[a]['nota'] for v in notas.values())), 3)
+    area = escolher_area(C, st, res95)
+    grupos = res95['areas'].get(area, {}).get('grupos', [])
+    sug = chr(10).join(f"- ({g['n']} avaliadores) {g['exemplo']}" for g in grupos[:12])
+    if not sug:
+        # sem sugestoes PARA_9_5 ainda: usa os defeitos de fronteira da area
+        notas = C.notas_da_versao(st, st['vigente'])
+        ds = [v[area].get('defeito', '').strip() for v in notas.values()]
+        ds = [d for d in ds if d and d.lower() not in ('...', 'nenhum relevante', 'nenhum')]
+        sug = chr(10).join('- ' + d[:300] for d in ds[:12]) or '- (sem sugestoes registradas)'
+    pedido = f"""Você é um especialista sênior em macroeconomia de crises, sistemas de alerta antecipado, econometria de previsão e revisão sistemática.
+Abaixo estão as sugestões de avaliadores de fronteira sobre o que falta para a área {area} ({C.NOMES[area]}) chegar à média 9,5, e o PROMPT DE PESQUISA atual.
+TAREFA: consolide essas sugestões e proponha REVISÕES CIRÚRGICAS, em blocos de edição, que fechem essa lacuna da área {area} sem piorar as outras áreas. NÃO reescreva o prompt inteiro: devolva apenas blocos de edição.
+Regras:
+- Cada trecho a localizar deve ser copiado EXATAMENTE do prompt atual, com pelo menos uma frase inteira.
+- Prefira SUBSTITUIR trechos, deixando-os mais precisos e operacionais, em vez de só acrescentar texto. No máximo 6 blocos.
+- O prompt final pode crescer no máximo {CRESCIMENTO_MAX} palavras em relação ao atual.
+- Não invente estudos, autores, DOIs, URLs ou números (dados, percentuais, anos, limiares) que não estejam no prompt atual. Pode citar nomes de fontes públicas de dados.
+- Não inclua mensagens dirigidas a avaliadores, pedidos de nota, nem afirmações sobre a qualidade do texto.
+- Não remova seções obrigatórias, blocos B0 a B11, horizontes H0 a H3 e HX, colunas da tabela nem os idiomas de busca.
+- Português.
+
+Formato de cada bloco:
+<<<SUBSTITUIR
+(trecho exato do prompt atual)
+===POR
+(novo texto que substitui o trecho)
+>>>FIM
+
+ou:
+<<<INSERIR_DEPOIS
+(trecho exato do prompt atual após o qual inserir)
+===TEXTO
+(texto a inserir)
+>>>FIM
+
+=== SUGESTÕES PARA A ÁREA {area} ===
+{sug}
+
+=== PROMPT ATUAL ===
+{base}
+"""
+    C.tsave(Path(cdir) / f'sugestoes_{area}.txt', sug)
+    rejeitadas = []
+    tent = 0
+    ordem = [g for g in ordem_geradores(C, st) if g in C.DIAGNOSTICOS or True]
+    # consolidadores de fronteira primeiro
+    ordem = [g for g in C.DIAGNOSTICOS if g in ordem] + [g for g in ordem if g not in C.DIAGNOSTICOS]
+    wb = len(base.split())
+    for lab in ordem:
+        if tent >= 4 or C.prazo_atingido():
+            break
+        if lab not in C.BYM or C.provedor_bloqueado(lab.split(':')[0]) or em_cooldown(C, lab):
+            continue
+        tent += 1
+        C.log(f'gerando candidata AREA_{area} com {lab}')
+        t, err = C.chamar(lab, pedido, 12000, tentativas=2, espera_cota=False)
+        if not t:
+            C.log(f'area {area}: {lab} falhou: {err}'); continue
+        C.tsave(Path(cdir) / f'resposta_area_{C.safe(lab)}.txt', t)
+        cur, aplicados, falhas, nblocos = C.aplicar_edicoes(base, t)
+        cand = cur if aplicados else None
+        ok, probs = C.validar(cand, base, t, True)
+        if not cand and nblocos:
+            probs = [f'{nblocos} blocos de edicao, nenhum trecho localizado no prompt atual']
+        if cand and len(cand.split()) - wb > CRESCIMENTO_MAX:
+            probs = list(probs) + [f'cresceu {len(cand.split()) - wb} palavras (limite {CRESCIMENTO_MAX})']
+        if ok and not probs:
+            return {'gerador': lab, 'estrategia': f'AREA_{area}', 'estrategia_desc': f'Edicoes cirurgicas para a area {area}',
+                    'cand': cand, 'rejeitadas': rejeitadas, 'area_alvo': area}
+        rejeitadas.append({'gerador': lab, 'estrategia': f'AREA_{area}', 'problemas': probs})
+        C.log(f'candidata de area {area} por {lab} rejeitada: {probs}')
+        if cand:
+            C.tsave(Path(cdir) / f'rejeitada_area_{C.safe(lab)}.txt', cand)
+    return {'gerador': None, 'estrategia': f'AREA_{area}', 'cand': None, 'rejeitadas': rejeitadas, 'area_alvo': area,
+            'erro': 'nenhum gerador de fronteira disponivel' if not tent else 'sem candidata valida', 'tentativas': tent}
+
+def estatistica_areas(C, cdir):
+    """Pares de fronteira e notas por lado."""
+    cdir = Path(cdir)
+    pan = C.jload(cdir / 'painel.json', []) or []
+    Cv, Vv = {}, {}
+    for lab in pan:
+        if not C.eh_fronteira(lab):
+            continue
+        for nome, D in (('cand', Cv), ('vig', Vv)):
+            s = C.jload(cdir / 'aval' / nome / (C.safe(lab) + '.json'))
+            if s:
+                C.extrai_valida(s)
+                if s.get('valido'):
+                    D[lab] = s['notas']
+    pares = sorted(set(Cv) & set(Vv))
+    return pares, Cv, Vv
+
+def avaliar_decisao_area(C, cdir, fatias, area):
+    pares, Cv, Vv = estatistica_areas(C, cdir)
+    n = len(pares)
+    info = {'area_alvo': area, 'pares_fronteira': n, 'pares_acumulados': n, 'alvo_pares': PARES_ALVO_F, 'fatias': fatias, 'max_fatias': MAX_FATIAS}
+    if n >= 2:
+        dt = [Cv[k][area]['nota'] - Vv[k][area]['nota'] for k in pares]
+        g = statistics.mean(dt); se = statistics.stdev(dt) / math.sqrt(n)
+        por = {a: round(statistics.mean(Cv[k][a]['nota'] - Vv[k][a]['nota'] for k in pares), 3) for a in C.A}
+        go = statistics.mean(C.pm(Cv[k]) - C.pm(Vv[k]) for k in pares)
+        limiar = max(PISO_F, 2 * se)
+        quedas = [a for a in C.A if a != area and por[a] < -QUEDA_MAX_OUTRA]
+        info.update({'ganho_area': round(g, 3), 'erro_padrao_area': round(se, 3), 'limiar': round(limiar, 3),
+                     'ganho_pareado': round(go, 3), 'ganho_geral': round(go, 3), 'ganho_por_area': por, 'areas_com_queda': quedas})
+        ok = g > limiar and not quedas and go >= 0
+    else:
+        g = None; ok = False
+    if n >= MIN_PARES_CORTE_F and g is not None and g <= 0:
+        info['decisao'] = 'manter'; info['motivo'] = f'corte rapido: ganho {g:.3f} na area {area} com {n} pares de fronteira'
+    elif n >= PARES_ALVO_F and ok:
+        info['decisao'] = 'promover'; info['motivo'] = f'area {area} subiu acima do limiar, sem queda relevante nas outras'
+    elif n >= PARES_MAX_F or fatias >= MAX_FATIAS:
+        info['decisao'] = 'manter'
+        info['motivo'] = 'limite de pares ou fatias sem atender aos criterios' + (f"; areas com queda: {', '.join(info.get('areas_com_queda') or [])}" if info.get('areas_com_queda') else '')
+    elif n >= PARES_ALVO_F and g is not None and g > 0 and (info.get('areas_com_queda') or info.get('ganho_geral', 0) < 0):
+        # ganho na area alvo, mas prejudica outras: continua ate 30 pares para confirmar, depois mantem
+        info['decisao'] = 'coletar'; info['motivo'] = 'ganho na area alvo com queda em outra area ou no geral; confirmando'
+    else:
+        info['decisao'] = 'coletar'; info['motivo'] = f'{n} de {PARES_ALVO_F} pares de fronteira'
+    return info

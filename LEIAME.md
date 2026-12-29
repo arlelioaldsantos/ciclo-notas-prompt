@@ -10,7 +10,7 @@ O job grava o estado e envia commits a cada 5 minutos e ao terminar. Se o job fo
 
 ## Limite de minutos
 
-O estado soma os minutos de cada job, incluindo o preparo e arredondando para cima. Ao chegar perto de 1.700 minutos, ou quando a meta (mínima 9,5 e média 9,9 em cada área) for atingida, o ciclo consolida os resultados e as execuções seguintes saem em poucos segundos.
+O estado soma os minutos de cada job, incluindo o preparo e arredondando para cima. Ao chegar perto de 1.700 minutos, ou quando a meta (desde 28/12/2026: média de pelo menos 9,5 em cada área, somente entre os avaliadores de fronteira; antes era mínima 9,5 e média 9,9 em cada área) for atingida, o ciclo consolida os resultados e as execuções seguintes saem em poucos segundos.
 
 ## Resultados
 
