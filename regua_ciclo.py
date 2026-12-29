@@ -288,7 +288,7 @@ def familia(lab):
     n = lab.split(':', 1)[1].lower().split('/')[-1]
     n = re.sub(r'(:free|-free)$', '', n)
     n = re.sub(r':free$|-free$|-uncensored|-\d{4}(?=$|-)|-120b-a12b|-\d+b(?:-it)?$|-0731|-1214', '', n)
-    return n.replace('qwen4-35b-a3b', 'qwen4-35b')
+    return n.replace('qwen4-35b-a3b', 'qwen4-35b').replace('gemini-helium', 'gemini-4-helium')
 
 def completos(C, pasta, por_familia=True):
     out = {}
