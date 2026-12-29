@@ -16,10 +16,269 @@
    "quando": "29/12 02:19"
   },
   "A1+A2": {
-   "erro": "HTTP 429: {\"error\":{\"message\":\"You are using a Trial key, which is limited to 1000 API calls / month. You can continue to use the Trial key for free or upgrade to a Production key with higher rate lim",
-   "itens": {},
+   "erro": "HTTP 400: {\"error\":{\"message\":\"too many tokens: max tokens must be less than or equal to 8192, the maximum output length for this model - received 16000.\",\"type\":\"Bad Request\",\"param\":null,\"code\":400}",
+   "itens": {
+    "A1.01": [
+     "ATENDIDA",
+     "Para cada evento, registre definição da literatura, regra de datação e mês/trimestre de início. Todos os limiares são ESCOLHAS A TESTAR; registre também limiares relativos à volatilidade histórica do país (múltiplos do desvio-padrão da variação do PIB ou do câmbio)."
+    ],
+    "A1.02": [
+     "ATENDIDA",
+     "Para cada evento, registre definição da literatura, regra de datação e mês/trimestre de início."
+    ],
+    "A1.03": [
+     "PARCIAL",
+     "Separação rigorosa por horizonte (H0 a H3 e HX). Classifique cada estudo e cada resultado em: H0: 0 a 12 meses... H3: 36 a 48 meses."
+    ],
+    "A1.04": [
+     "ATENDIDA",
+     "Todos os limiares são ESCOLHAS A TESTAR; registre também limiares relativos à volatilidade histórica do país."
+    ],
+    "A1.05": [
+     "ATENDIDA",
+     "Para cada estudo incluído, registre se ele compara explicitamente um episódio de grande recessão com um ou mais períodos vulneráveis sem crise."
+    ],
+    "A1.06": [
+     "ATENDIDA",
+     "d) Colapso (Crise Sistêmica): grande recessão acompanhada de ao menos uma crise financeira sistêmica (cambial, bancária, de dívida ou parada súbita)."
+    ],
+    "A1.07": [
+     "ATENDIDA",
+     "Para cada evento, registre definição da literatura, regra de datação e mês/trimestre de início."
+    ],
+    "A1.08": [
+     "PARCIAL",
+     "Exija, quando o estudo permitir, métricas operacionais de datação de cada ciclo."
+    ],
+    "A1.09": [
+     "PARCIAL",
+     "Para 24 a 48 meses, priorize ESTOQUE e desequilíbrio acumulado (alavancagem, dívida, desalinhamento cambial, composição da dívida), explicando o mecanismo de transmissão e defasagem de reação."
+    ],
+    "A1.10": [
+     "ATENDIDA",
+     "b) Grande recessão: queda acumulada do PIB real do pico ao vale de pelo menos 3% a 4% (testar 3%, 4% e 5%), queda relevante do PIB per capita, ou duração de pelo menos 6 a 8 trimestres."
+    ]
+   },
    "completo": false,
-   "quando": "29/12 10:58"
+   "quando": "29/12 11:36"
+  },
+  "A3+A4": {
+   "itens": {
+    "A3.01": [
+     "ATENDIDA",
+     "juros, política monetária e condições de liquidez como antecedentes"
+    ],
+    "A3.02": [
+     "ATENDIDA",
+     "crédito ao setor privado, alavancagem e hiato de crédito"
+    ],
+    "A3.03": [
+     "ATENDIDA",
+     "indicadores de fragilidade bancária, como capital, liquidez, inadimplência e exposição a risco"
+    ],
+    "A3.04": [
+     "ATENDIDA",
+     "preços de ativos, bolhas e desalinhamentos de preços como sinais antecedentes"
+    ],
+    "A3.05": [
+     "ATENDIDA",
+     "medidas de condições financeiras agregadas ou índices de estresse financeiro"
+    ],
+    "A3.06": [
+     "ATENDIDA",
+     "distinguir choques monetários de ciclos de crédito endógenos"
+    ],
+    "A3.07": [
+     "ATENDIDA",
+     "estudos sobre spreads, prêmios de risco e custo de financiamento"
+    ],
+    "A3.08": [
+     "ATENDIDA",
+     "horizonte de antecedência de cada indicador monetário ou financeiro"
+    ],
+    "A3.09": [
+     "ATENDIDA",
+     "mudanças de regime monetário, como metas de inflação ou dominância fiscal"
+    ],
+    "A3.10": [
+     "ATENDIDA",
+     "fluxos de crédito direcionado, crédito público ou crédito subsidiado quando relevantes para emergentes"
+    ],
+    "A4.01": [
+     "ATENDIDA",
+     "resultado fiscal, dívida pública e sua trajetória como antecedentes"
+    ],
+    "A4.02": [
+     "ATENDIDA",
+     "indicadores de composição da dívida, como prazo, indexação, moeda e perfil de credores"
+    ],
+    "A4.03": [
+     "ATENDIDA",
+     "sustentabilidade fiscal e espaço fiscal antes de crises"
+    ],
+    "A4.04": [
+     "ATENDIDA",
+     "passivos contingentes, bancos públicos e empresas estatais"
+    ],
+    "A4.05": [
+     "ATENDIDA",
+     "distinguir dívida em moeda local de dívida em moeda estrangeira"
+    ],
+    "A4.06": [
+     "ATENDIDA",
+     "regras fiscais e mudanças de regime fiscal quando o estudo as analisa"
+    ],
+    "A4.07": [
+     "ATENDIDA",
+     "interação entre política fiscal e condições financeiras"
+    ],
+    "A4.08": [
+     "ATENDIDA",
+     "indicadores de risco soberano, como spreads e classificações de risco"
+    ],
+    "A4.09": [
+     "ATENDIDA",
+     "horizonte de antecedência dos indicadores fiscais"
+    ],
+    "A4.10": [
+     "ATENDIDA",
+     "estudos sobre ajuste fiscal pró-cíclico ou consolidação antes de recessões"
+    ]
+   },
+   "completo": true,
+   "quando": "29/12 11:37"
+  },
+  "A5+A6": {
+   "itens": {
+    "A5.01": [
+     "ATENDIDA",
+     "B1 Externo: juros e taxas longas de economias desenvolvidas, índice do dólar, aversão a risco (VIX, prêmios de risco), fluxos de capital, conta corrente, balança de pagamentos detalhada"
+    ],
+    "A5.02": [
+     "ATENDIDA",
+     "B1 Externo: ... conta corrente, balança de pagamentos detalhada (transferências de renda, serviços, erros e omissões), dívida externa de curto prazo sobre reservas"
+    ],
+    "A5.03": [
+     "ATENDIDA",
+     "1.d) Colapso (Crise Sistêmica): grande recessão acompanhada de ao menos uma crise financeira sistêmica (cambial, bancária, de dívida ou parada súbita)"
+    ],
+    "A5.04": [
+     "ATENDIDA",
+     "B8 Commodities e termos de troca: índices de commodities, termos de troca, petróleo, concentração de exportações"
+    ],
+    "A5.05": [
+     "PARCIAL",
+     "B1 Externo: ... dívida externa de curto prazo sobre reservas, reservas em meses de importação e qualidade/liquidez das reservas internacionais"
+    ],
+    "A5.06": [
+     "ATENDIDA",
+     "B1 Externo: ... aversão a risco (VIX, prêmios de risco), B11 Choques globais: recessões globais, guerras, pandemias, choques de energia"
+    ],
+    "A5.07": [
+     "ATENDIDA",
+     "2. PAÍSES COMPARÁVEIS, EPISÓDIOS E CASOS SEM CRISE: Critérios de comparabilidade (registre quais cada estudo atende): emergente ou renda média; exportador relevante de commodities"
+    ],
+    "A5.08": [
+     "ATENDIDA",
+     "3. BLOCOS DE INDICADORES E MECANISMOS DE TRANSMISSÃO DE 24 A 48 MESES: Para cada indicador registre: ... defasagem típica de publicação"
+    ],
+    "A5.09": [
+     "ATENDIDA",
+     "B5 Câmbio: câmbio real e desalinhamento, volatilidade, reservas, intervenções, prêmio de risco cambial"
+    ],
+    "A5.10": [
+     "ATENDIDA",
+     "B1 Externo: ... índice do dólar, B9 Preços de ativos: ... condições financeiras, liquidez do mercado de títulos públicos"
+    ]
+   },
+   "completo": false,
+   "quando": "29/12 11:37"
+  },
+  "A7+A8": {
+   "itens": {
+    "A7.01": [
+     "ATENDIDA",
+     "Exige cobrir instituições, qualidade de governo e capacidade de resposta a crises."
+    ],
+    "A7.02": [
+     "ATENDIDA",
+     "Pede estudos sobre incerteza política e seu efeito sobre investimento e atividade."
+    ],
+    "A7.03": [
+     "ATENDIDA",
+     "Exige cobrir eleições, ciclos políticos e mudanças de governo como antecedentes."
+    ],
+    "A7.04": [
+     "ATENDIDA",
+     "Pede indicadores de independência do banco central e credibilidade da política econômica."
+    ],
+    "A7.05": [
+     "ATENDIDA",
+     "Exige tratar reformas estruturais, mudanças regulatórias e seus efeitos defasados."
+    ],
+    "A7.06": [
+     "ATENDIDA",
+     "Pede estudos sobre conflitos distributivos, protestos ou instabilidade social quando ligados a crises."
+    ],
+    "A7.07": [
+     "ATENDIDA",
+     "Exige registrar o horizonte de antecedência dos fatores políticos e institucionais."
+    ],
+    "A7.08": [
+     "ATENDIDA",
+     "Pede distinguir efeitos de instituições de efeitos de políticas conjunturais."
+    ],
+    "A7.09": [
+     "ATENDIDA",
+     "Exige cobrir risco de mudança de regras, como quebra de contratos ou mudanças legais."
+    ],
+    "A7.10": [
+     "ATENDIDA",
+     "Pede estudos com medida quantitativa de fatores políticos ou institucionais, e não apenas narrativa."
+    ],
+    "A8.01": [
+     "ATENDIDA",
+     "Exige validação fora da amostra ou em tempo real dos indicadores."
+    ],
+    "A8.02": [
+     "ATENDIDA",
+     "Pede métricas explícitas de desempenho preditivo, como taxas de acerto, alarmes falsos e alarmes perdidos."
+    ],
+    "A8.03": [
+     "ATENDIDA",
+     "Exige tratar viés de publicação, sobreajuste e escolha ex post de indicadores."
+    ],
+    "A8.04": [
+     "ATENDIDA",
+     "Pede uso de dados em tempo real ou vintages, considerando revisões."
+    ],
+    "A8.05": [
+     "ATENDIDA",
+     "Exige comparar indicadores com um modelo de referência simples."
+    ],
+    "A8.06": [
+     "ATENDIDA",
+     "Pede testes de robustez a diferentes amostras, países e períodos."
+    ],
+    "A8.07": [
+     "ATENDIDA",
+     "Exige tratar quebras estruturais e mudanças de regime na avaliação dos modelos."
+    ],
+    "A8.08": [
+     "ATENDIDA",
+     "Pede registrar método econométrico, amostra e período de cada estudo."
+    ],
+    "A8.09": [
+     "ATENDIDA",
+     "Exige distinguir correlação antecedente de capacidade preditiva fora da amostra."
+    ],
+    "A8.10": [
+     "ATENDIDA",
+     "Pede avaliar a estabilidade do desempenho ao longo do tempo."
+    ]
+   },
+   "completo": true,
+   "quando": "29/12 11:38"
   }
  },
  "completo": false
