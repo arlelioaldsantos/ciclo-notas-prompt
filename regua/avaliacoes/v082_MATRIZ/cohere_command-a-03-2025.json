@@ -16,31 +16,30 @@
    "quando": "29/12 02:19"
   },
   "A1+A2": {
-   "erro": "HTTP 400: {\"error\":{\"message\":\"too many tokens: max tokens must be less than or equal to 8192, the maximum output length for this model - received 16000.\",\"type\":\"Bad Request\",\"param\":null,\"code\":400}",
    "itens": {
     "A1.01": [
      "ATENDIDA",
-     "Para cada evento, registre definição da literatura, regra de datação e mês/trimestre de início. Todos os limiares são ESCOLHAS A TESTAR; registre também limiares relativos à volatilidade histórica do país."
+     "Para cada evento, registre definição da literatura, regra de datação e mês/trimestre de início. Todos os limiares são ESCOLHAS A TESTAR; registre também limiares relativos à volatilidade histórica do país (múltiplos do desvio-padrão da variação do PIB ou do câmbio)."
     ],
     "A1.02": [
      "ATENDIDA",
-     "Para cada evento, registre definição da literatura, regra de datação e mês/trimestre de início."
+     "a) Recessão: dois ou mais trimestres consecutivos de queda do PIB real dessazonalizado; alternativas: cronologias oficiais de ciclos (no Brasil, o comitê de datação de ciclos - CODACE) e regras algorítmicas de picos e vales (Harding-Pagan)."
     ],
     "A1.03": [
-     "PARCIAL",
-     "Separação rigorosa por horizonte (H0 a H3 e HX) classifica estudos por horizonte temporal, mas não distingue explicitamente 24-48 meses de antecedência com regra clara."
+     "ATENDIDA",
+     "3. BLOCOS DE INDICADORES E MECANISMOS DE TRANSMISSÃO DE 24 A 48 MESES"
     ],
     "A1.04": [
      "ATENDIDA",
-     "Todos os limiares são ESCOLHAS A TESTAR; registre também limiares relativos à volatilidade histórica do país."
+     "Trate cada afirmação como HIPÓTESE TESTÁVEL."
     ],
     "A1.05": [
      "ATENDIDA",
-     "Para cada estudo incluído, registre se ele compara explicitamente um episódio de grande recessão com um ou mais períodos vulneráveis sem crise."
+     "Para cada indicador registre: bloco, nome, fonte pública, frequência, defasagem típica de publicação, transformação (nível, variação em 12 ou 36 meses, desvio da tendência com filtro unilateral, hiato, razão sobre PIB, z-score), sinal esperado antes da crise e horizonte testado."
     ],
     "A1.06": [
      "ATENDIDA",
-     "d) Colapso (Crise Sistêmica): grande recessão acompanhada de ao menos uma crise financeira sistêmica (cambial, bancária, de dívida ou parada súbita)."
+     "c) Colapso (Crise Sistêmica): grande recessão acompanhada de ao menos uma crise financeira sistêmica (cambial, bancária, de dívida ou parada súbita), ou queda acumulada do PIB acima de 7% a 10%."
     ],
     "A1.07": [
      "ATENDIDA",
@@ -48,19 +47,59 @@
     ],
     "A1.08": [
      "PARCIAL",
-     "Registre se o estudo utiliza dados de tempo real (vintages históricas disponíveis na data da previsão) ou dados revisados a posteriori."
+     "Registre se o estudo utiliza dados de tempo real (vintages históricas disponíveis na data da previsão) ou dados revisados a posteriori (que introduzem viés de antecipação)."
     ],
     "A1.09": [
-     "PARCIAL",
-     "Para 24 a 48 meses, priorize ESTOQUE e desequilíbrio acumulado... explicando o mecanismo de transmissão e defasagem de reação."
+     "ATENDIDA",
+     "Para 24 a 48 meses, priorize ESTOQUE e desequilíbrio acumulado (alavancagem, dívida, desalinhamento cambial, composição da dívida), explicando o mecanismo de transmissão e defasagem de reação."
     ],
     "A1.10": [
      "ATENDIDA",
-     "b) Grande recessão: queda acumulada do PIB real do pico ao vale de pelo menos 3% a 4% (testar 3%, 4% e 5%)."
+     "b) Grande recessão: queda acumulada do PIB real do pico ao vale de pelo menos 3% a 4% (testar 3%, 4% e 5%), queda relevante do PIB per capita, ou duração de pelo menos 6 a 8 trimestres."
+    ],
+    "A2.01": [
+     "ATENDIDA",
+     "INTEGRAÇÃO DE CICLOS ECONÔMICOS E FINANCEIROS: O estudo deve especificar como diferentes ciclos (ciclo de negócios, ciclo de crédito financeiro, ciclo de commodities e ciclo político-orçamentário) se sobrepõem e interagem."
+    ],
+    "A2.02": [
+     "ATENDIDA",
+     "INTEGRAÇÃO DE CICLOS ECONÔMICOS E FINANCEIROS: O estudo deve especificar como diferentes ciclos (ciclo de negócios, ciclo de crédito financeiro, ciclo de commodities e ciclo político-orçamentário) se sobrepõem e interagem."
+    ],
+    "A2.03": [
+     "ATENDIDA",
+     "INTEGRAÇÃO DE CICLOS ECONÔMICOS E FINANCEIROS: O estudo deve especificar como diferentes ciclos (ciclo de negócios, ciclo de crédito financeiro, ciclo de commodities e ciclo político-orçamentário) se sobrepõem e interagem."
+    ],
+    "A2.04": [
+     "ATENDIDA",
+     "Exija, quando o estudo permitir, métricas operacionais de datação de cada ciclo (ex.: hiato crédito/PIB para o ciclo de crédito; pico-vale para o ciclo de negócios; termos de troca para o ciclo de commodities; ano eleitoral e regras fiscais para o político-orçamentário)."
+    ],
+    "A2.05": [
+     "ATENDIDA",
+     "Distinga grandes recessões sem crise financeira aguda (recessão cíclica profunda)."
+    ],
+    "A2.06": [
+     "ATENDIDA",
+     "Bases e fontes: Google Scholar, Semantic Scholar, OpenAlex, Crossref, RePEc/IDEAS, NBER, SSRN, SciELO, Redalyc, repositórios de teses; documentos de trabalho e relatórios de FMI, Banco Mundial, BIS, OCDE, Banco Central do Brasil, IPEA, FGV, CEPAL e bancos centrais latino-americanos."
+    ],
+    "A2.07": [
+     "ATENDIDA",
+     "Registre a duração e a amplitude dos ciclos estudados quando o estudo as informa."
+    ],
+    "A2.08": [
+     "ATENDIDA",
+     "Para 24 a 48 meses, priorize ESTOQUE e desequilíbrio acumulado (alavancagem, dívida, desalinhamento cambial, composição da dívida), explicando o mecanismo de transmissão e defasagem de reação."
+    ],
+    "A2.09": [
+     "ATENDIDA",
+     "Compare a capacidade preditiva de indicadores em diferentes fases do ciclo."
+    ],
+    "A2.10": [
+     "ATENDIDA",
+     "Registre se o estudo utiliza dados de tempo real (vintages históricas disponíveis na data da previsão) ou dados revisados a posteriori (que introduzem viés de antecipação)."
     ]
    },
-   "completo": false,
-   "quando": "29/12 13:58"
+   "completo": true,
+   "quando": "29/12 14:38"
   },
   "A3+A4": {
    "itens": {
@@ -156,7 +195,7 @@
     ],
     "A5.02": [
      "ATENDIDA",
-     "B1 Externo: ... conta corrente, balança de pagamentos detalhada (transferências de renda, serviços, erros e omissões), dívida externa de curto prazo sobre reservas, reservas em meses de importação"
+     "B1 Externo: ... conta corrente, balança de pagamentos detalhada (transferências de renda, serviços, erros e omissões), dívida externa de curto prazo sobre reservas"
     ],
     "A5.03": [
      "ATENDIDA",
@@ -167,7 +206,7 @@
      "B8 Commodities e termos de troca: índices de commodities, termos de troca, petróleo, concentração de exportações"
     ],
     "A5.05": [
-     "ATENDIDA",
+     "PARCIAL",
      "B1 Externo: ... dívida externa de curto prazo sobre reservas, reservas em meses de importação e qualidade/liquidez das reservas internacionais"
     ],
     "A5.06": [
@@ -180,19 +219,19 @@
     ],
     "A5.08": [
      "ATENDIDA",
-     "3. BLOCOS DE INDICADORES E MECANISMOS DE TRANSMISSÃO DE 24 A 48 MESES: Para cada indicador registre: ... defasagem típica de publicação, transformação (nível, variação em 12 ou 36 meses, desvio da tendência com filtro unilateral, hiato, razão sobre PIB, z-score)"
+     "3. BLOCOS DE INDICADORES E MECANISMOS DE TRANSMISSÃO DE 24 A 48 MESES: Para cada indicador registre: ... defasagem típica de publicação"
     ],
     "A5.09": [
-     "ATENDIDA",
+     "PARCIAL",
      "B5 Câmbio: câmbio real e desalinhamento, volatilidade, reservas, intervenções, prêmio de risco cambial"
     ],
     "A5.10": [
      "ATENDIDA",
-     "B1 Externo: ... índice do dólar, aversão a risco (VIX, prêmios de risco), B9 Preços de ativos: bolsa, preços de imóveis, spreads de crédito, risco soberano (EMBI, CDS), condições financeiras"
+     "B1 Externo: ... índice do dólar, B9 Preços de ativos: bolsa, preços de imóveis, spreads de crédito, risco soberano (EMBI, CDS), condições financeiras"
     ]
    },
    "completo": false,
-   "quando": "29/12 13:59"
+   "quando": "29/12 14:38"
   },
   "A7+A8": {
    "itens": {
