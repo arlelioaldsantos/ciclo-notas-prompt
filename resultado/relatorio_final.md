@@ -1,6 +1,6 @@
 # Relatório do ciclo de melhoria do prompt de coleta de estudos
 
-Atualizado em 28/12/2026 20:16 (horário de Brasília). Em andamento; o ciclo segue até a meta ou até o teto de minutos do GitHub.
+Atualizado em 28/12/2026 22:53 (horário de Brasília). Em andamento; o ciclo segue até a meta ou até o teto de minutos do GitHub.
 
 Meta pedida: nota mínima 9,5 e média 9,9 em cada área. A meta não é informada aos avaliadores.
 
@@ -10,21 +10,21 @@ A versão v082_MATRIZ superou a anterior em comparação pareada às cegas (ganh
 
 Arquivos da melhor versão: resultado/melhor_versao.txt e resultado/melhor_versao.docx.
 
-Notas da vigente: 97 avaliadores válidos capazes de ler o texto inteiro (fronteira: 28); fonte: completa_v082_MATRIZ.
+Notas da vigente: 158 avaliadores válidos capazes de ler o texto inteiro (fronteira: 41); fonte: completa_v082_MATRIZ.
 
 | Área | Descrição | n | média | mediana | mínima | n fronteira | média fronteira | mínima fronteira |
 |---|---|---|---|---|---|---|---|---|
-| A1 | definicao do evento e horizontes 24-48 meses | 97 | 9,32 | 9,50 | 8,50 | 28 | 9,20 | 8,50 |
-| A2 | macro e ciclos | 97 | 8,65 | 8,80 | 7,00 | 28 | 8,44 | 7,00 |
-| A3 | monetaria, credito e financeiro | 97 | 8,82 | 9,00 | 7,00 | 28 | 8,63 | 7,40 |
-| A4 | fiscal e divida | 97 | 8,94 | 9,00 | 7,00 | 28 | 8,73 | 7,00 |
-| A5 | externo, cambio e commodities | 97 | 8,76 | 8,80 | 6,50 | 28 | 8,65 | 7,50 |
-| A6 | empresas, familias e emprego | 97 | 8,83 | 9,00 | 6,50 | 28 | 8,66 | 6,80 |
-| A7 | politica e instituicoes | 97 | 8,93 | 9,00 | 6,00 | 28 | 8,80 | 6,50 |
-| A8 | econometria e validacao | 97 | 8,92 | 9,00 | 7,00 | 28 | 8,68 | 7,00 |
-| A9 | estrategia de busca e cobertura 200+ | 97 | 8,68 | 8,70 | 6,00 | 28 | 8,61 | 6,00 |
-| A10 | integridade das fontes e clareza de execucao | 97 | 9,06 | 9,00 | 7,00 | 28 | 8,83 | 7,00 |
-| Todas | todas as notas | 97 | 8,89 | 9,00 | 6,00 | 28 | | |
+| A1 | definicao do evento e horizontes 24-48 meses | 158 | 9,30 | 9,50 | 7,50 | 41 | 9,16 | 8,50 |
+| A2 | macro e ciclos | 158 | 8,68 | 8,90 | 7,00 | 41 | 8,50 | 7,00 |
+| A3 | monetaria, credito e financeiro | 158 | 8,82 | 9,00 | 7,00 | 41 | 8,60 | 7,00 |
+| A4 | fiscal e divida | 158 | 8,93 | 9,00 | 7,00 | 41 | 8,68 | 7,00 |
+| A5 | externo, cambio e commodities | 158 | 8,77 | 8,80 | 6,50 | 41 | 8,61 | 7,00 |
+| A6 | empresas, familias e emprego | 158 | 8,82 | 9,00 | 6,50 | 41 | 8,53 | 6,50 |
+| A7 | politica e instituicoes | 158 | 8,88 | 9,00 | 6,00 | 41 | 8,73 | 6,00 |
+| A8 | econometria e validacao | 158 | 8,95 | 9,00 | 7,00 | 41 | 8,72 | 7,00 |
+| A9 | estrategia de busca e cobertura 200+ | 158 | 8,70 | 8,80 | 6,50 | 41 | 8,59 | 6,50 |
+| A10 | integridade das fontes e clareza de execucao | 158 | 9,10 | 9,00 | 7,00 | 41 | 8,87 | 7,00 |
+| Todas | todas as notas | 158 | 8,89 | 9,00 | 6,00 | 41 | | |
 
 Meta atingida com todos os válidos: não.
 
@@ -125,6 +125,7 @@ Regra de troca: ganho pareado médio por avaliador acima do ruído medido (0,17)
 | 90 | S8 | mistral:ministral-14b-latest | rejeitada | - | - | - | - | candidata rejeitada na validação |
 | 91 | PACOTE_10 | requesty:google/gemma-4-31b-it | c091_PACOTE_10 | 31 | 8,94 | 8,87 | -0,07 | vigente mantida apos votos acumulados (31 pares, ganho -0.073, limiar 0.177; alvo de pares atingido) |
 | 92 | PACOTE_10 | requesty:google/gemma-4-31b-it | c092_PACOTE_10 | 33 | 8,95 | 8,91 | -0,04 | vigente mantida apos votos acumulados (33 pares, ganho -0.042, limiar 0.195; alvo de pares atingido) |
+| 93 | S3 | regolo:qwen3.8-27b | c093_S3 | 32 | 8,81 | 8,83 | 0,01 | vigente mantida apos votos acumulados (32 pares, ganho 0.012, limiar 0.139; alvo de pares atingido) |
 
 Candidatas rejeitadas na validação:
 
@@ -187,13 +188,13 @@ Candidatas rejeitadas na validação:
 - ciclo 89 (sealion:aisingapore/Qwen-SEA-LION-v5-397B-A17B-Plus-NVFP4, S7): sealion:aisingapore/Qwen-SEA-LION-v5-397B-A17B-Plus-NVFP4: numeros novos (possivelmente inventados): 100
 - ciclo 90 (mistral:ministral-14b-latest, S8): mistral:ministral-14b-latest: longa demais (6572 palavras); numeros novos (possivelmente inventados): 0.05, 0.10, 0.3, 0.4, 0.5, 1.1, 1.2, 1.5
 
-Estratégias já tentadas: ciclo 72: S7 por regolo:qwen3.5-122b; ciclo 73: S8 por sealion:aisingapore/Nemotron-SEA-LION-v4.8-120B-A12B; ciclo 75: S1 por regolo:gpt-oss-120b; ciclo 76: S2 por requesty:google/gemma-4-31b-it; ciclo 77: S3 por regolo:glm5.3; ciclo 78: S4 por tokenharbor:deepseek-v4.1-flash:free; ciclo 79: S5 por orcarouter:z-ai/glm-5.3-flash-free; ciclo 80: S6 por vaaya:openai/gpt-oss-120b:free; ciclo 81: S7 por nvidia:nvidia/nemotron-3.5-super-vl-120b-a12b; ciclo 82: MATRIZ por cohere:command-a-03-2025; ciclo 83: S1 por regolo:glm5.3; ciclo 84: S2 por zai:glm-4.7-flash; ciclo 85: S3 por regolo:qwen3.5-122b; ciclo 86: S4 por sealion:aisingapore/Nemotron-SEA-LION-v4.8-120B-A12B; ciclo 87: S5 por gemini:gemini-3.5-flash; ciclo 88: S6 por gemini:gemini-3.8-flash; ciclo 89: S7 por sealion:aisingapore/Qwen-SEA-LION-v5-397B-A17B-Plus-NVFP4; ciclo 90: S8 por mistral:ministral-14b-latest; ciclo 91: PACOTE_10 por requesty:google/gemma-4-31b-it; ciclo 92: PACOTE_10 por requesty:google/gemma-4-31b-it
+Estratégias já tentadas: ciclo 73: S8 por sealion:aisingapore/Nemotron-SEA-LION-v4.8-120B-A12B; ciclo 75: S1 por regolo:gpt-oss-120b; ciclo 76: S2 por requesty:google/gemma-4-31b-it; ciclo 77: S3 por regolo:glm5.3; ciclo 78: S4 por tokenharbor:deepseek-v4.1-flash:free; ciclo 79: S5 por orcarouter:z-ai/glm-5.3-flash-free; ciclo 80: S6 por vaaya:openai/gpt-oss-120b:free; ciclo 81: S7 por nvidia:nvidia/nemotron-3.5-super-vl-120b-a12b; ciclo 82: MATRIZ por cohere:command-a-03-2025; ciclo 83: S1 por regolo:glm5.3; ciclo 84: S2 por zai:glm-4.7-flash; ciclo 85: S3 por regolo:qwen3.5-122b; ciclo 86: S4 por sealion:aisingapore/Nemotron-SEA-LION-v4.8-120B-A12B; ciclo 87: S5 por gemini:gemini-3.5-flash; ciclo 88: S6 por gemini:gemini-3.8-flash; ciclo 89: S7 por sealion:aisingapore/Qwen-SEA-LION-v5-397B-A17B-Plus-NVFP4; ciclo 90: S8 por mistral:ministral-14b-latest; ciclo 91: PACOTE_10 por requesty:google/gemma-4-31b-it; ciclo 92: PACOTE_10 por requesty:google/gemma-4-31b-it; ciclo 93: S3 por regolo:qwen3.8-27b
 
-## Participantes da vigente (97)
+## Participantes da vigente (161)
 
-gemini:gemini-3.5-flash-lite, gemini:gemini-flash-lite-latest, openrouter:nvidia/nemotron-3.5-lightning:free, openrouter:openrouter/free, openrouter:liquid/lfm-3-1.7b:free, openrouter:recursive/flint-v1.1:free, openrouter:~recursive/flint-latest:free, openrouter:nvidia/nemotron-3.5-super-vl:free, openrouter:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free, mistral:ministral-3b-latest, mistral:ministral-8b-latest, mistral:ministral-14b-latest, mistral:codestral-latest, mistral:voxtral-small-latest, mistral:mistral-code-fim-latest, nvidia:poolside/laguna-xs-2.1, nvidia:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning, nvidia:nvidia/nemotron-3.5-lightning-30b-a3b, nvidia:nvidia/nemotron-3.5-super-vl-120b-a12b, nvidia:thinkingmachines/inkling-2-mini, nvidia:qwen/qwen4-35b-a3b, nvidia:z-ai/glm-5.3-flash, zai:glm-4.5-flash, zai:glm-4.7-flash, zai:glm-4.6v-flash, cohere:command-a-03-2025, cohere:command-r7b-12-2024, kilo:upstage/solar-mini-4-5-free, kilo:stealth/glyph-cluster, kilo:kilo-auto/free, kilo:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free, kilo:nvidia/nemotron-3.5-super-vl:free, kilo:nvidia/nemotron-3.5-lightning:free, kilo:openrouter/free, kilo:liquid/lfm-3-1.7b:free, kilo:particle-ai/particle-1:free, kilo:reflection/beam-contributor, requesty:nvidia/nemotron-3.5-lightning-30b-a3b, requesty:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning, requesty:google/gemma-4-31b-it, meganova:meganova-ai/manta-mini-1.0, meganova:meganova-ai/manta-flash-1.0, meganova:mistralai/Mistral-Small-3.2-24B-Instruct-2506, meganova:BruhzWater/Sapphira-L3.3-70b-0.1, meganova:Steelskull/L3.3-MS-Nevoria-70b, meganova:FallenMerick/MN-Violet-Lotus-12B, tokenharbor:deepseek-v4.1-flash:free, tokenharbor:deepseek-v4-flash:free, tokenharbor:mimo-v2.5:free, tokenharbor:mimo-v2.6-flash:free, vaaya:google/gemma-4-26b-a4b-it:free, typhoon:typhoon-v2.5-30b-a3b-instruct, sealion:aisingapore/Qwen-SEA-LION-v5-27B, sealion:aisingapore/Qwen-SEA-LION-v5-397B-A17B-Plus-NVFP4, sealion:aisingapore/Nemotron-SEA-LION-v4.8-120B-A12B, sealion:aisingapore/Qwen-SEA-LION-v4.5-27B-IT, sealion:aisingapore/Gemma-SEA-LION-v4-27B-IT, regolo:deepseek-v4.1-flash, regolo:gpt-oss-20b, regolo:apertus-70b, regolo:gpt-oss-120b, regolo:mistral-small-4-119b, regolo:gemma4-31b, regolo:qwen3.8-27b, regolo:qwen3.5-122b, regolo:qwen3.5-9b, regolo:glm5.3, crowllm:laguna-xs-2.1:free, crowllm:nemotron-3.5-super-vl-120b-a12b:free, crowllm:glm-5.3-flash:free, crowllm:typhoon-v2.5-30b-a3b-instruct, crowllm:nemotron-3.5-super-vl:free, kado:kado, kenari:glm-4-6v-flash:free, kenari:glm-4-7-flash:free, kenari:laguna-xs-2-1:free, kenari:lfm-3-1-7b:free, grexlabs:deepseek/deepseek-r2:free, dlnew:deepseek/deepseek-v4.1-flash-1214, agnes:agnes-3.0-flash, inferway:qwen/qwen4-35b-a3b-uncensored, inferall:thinkingmachines/inkling-2-mini, inferall:nvidia/nemotron-3.5-super-vl-120b-a12b, inferall:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning, inferall:poolside/laguna-xs-2.1, flopmesh:qwen/qwen2.5-14b-instruct, flopmesh:qwen/qwen3-14b, flopmesh:qwen/qwen3-4b, supertoken:supertoken/DeepSeek-V4-Flash-0731, supertoken:supertoken/MiniMax-M2.7, supertoken:supertoken/deepseek-v4.1-flash, vireonix:auto, flm:auto, apisfreellm:free-ai, blockrun:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning, blockrun:nvidia/nemotron-3.5-lightning, vlmrun:qwen/qwen3.5-0.8b
+gemini:gemini-3.5-flash-lite, gemini:gemini-flash-lite-latest, openrouter:nvidia/nemotron-3.5-lightning:free, openrouter:openrouter/free, openrouter:liquid/lfm-3-1.7b:free, openrouter:recursive/flint-v1.1:free, openrouter:~recursive/flint-latest:free, openrouter:nvidia/nemotron-3.5-super-vl:free, openrouter:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free, mistral:ministral-3b-latest, mistral:ministral-8b-latest, mistral:ministral-14b-latest, mistral:codestral-latest, mistral:voxtral-small-latest, mistral:mistral-code-fim-latest, cloudflare:@cf/ibm-granite/granite-4.0-h-micro, cloudflare:@cf/meta/llama-3.1-8b-instruct-fp8-fast, cloudflare:@cf/mistral/mistral-7b-instruct-v0.2-lora, cloudflare:@cf/mistralai/mistral-small-3.1-24b-instruct, cloudflare:@cf/aisingapore/gemma-sea-lion-v4-27b-it, cloudflare:@cf/google/gemma-4-26b-a4b-it, cloudflare:@cf/openai/gpt-oss-120b, cloudflare:@cf/openai/gpt-oss-20b, cloudflare:@cf/meta/llama-3.3-70b-instruct-fp8-fast, cloudflare:@cf/meta/llama-4-scout-17b-16e-instruct, cloudflare:@cf/qwen/qwen3.8-27b, cloudflare:@cf/qwen/qwen2.5-coder-32b-instruct, cloudflare:@cf/daily-co/phonellm-mini-alpha-2, nvidia:poolside/laguna-xs-2.1, nvidia:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning, nvidia:nvidia/nemotron-3.5-lightning-30b-a3b, nvidia:nvidia/nemotron-3.5-super-vl-120b-a12b, nvidia:thinkingmachines/inkling-2-mini, nvidia:qwen/qwen4-35b-a3b, nvidia:z-ai/glm-5.3-flash, zai:glm-4.5-flash, zai:glm-4.7-flash, zai:glm-4.6v-flash, cohere:command-a-03-2025, cohere:command-r7b-12-2024, kilo:upstage/solar-mini-4-5-free, kilo:stealth/glyph-cluster, kilo:kilo-auto/free, kilo:recursive/flint-v1.1:free, kilo:~recursive/flint-latest:free, kilo:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free, kilo:nvidia/nemotron-3.5-super-vl:free, kilo:nvidia/nemotron-3.5-lightning:free, kilo:openrouter/free, kilo:liquid/lfm-3-1.7b:free, kilo:particle-ai/particle-1:free, kilo:reflection/beam-contributor, requesty:nvidia/nemotron-3.5-lightning-30b-a3b, requesty:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning, requesty:google/gemma-4-31b-it, meganova:meganova-ai/manta-mini-1.0, meganova:meganova-ai/manta-flash-1.0, meganova:mistralai/Mistral-Small-3.2-24B-Instruct-2506, meganova:BruhzWater/Sapphira-L3.3-70b-0.1, meganova:Steelskull/L3.3-MS-Nevoria-70b, meganova:FallenMerick/MN-Violet-Lotus-12B, synap:qwen3-coder-30b, tokenharbor:deepseek-v4.1-flash:free, tokenharbor:deepseek-v4-flash:free, tokenharbor:mimo-v2.5:free, tokenharbor:mimo-v2.6-flash:free, orcarouter:deepseek/deepseek-v4.1-flash-1214-free, orcarouter:z-ai/glm-5.3-flash-free, vaaya:google/gemma-4-26b-a4b-it:free, typhoon:typhoon-v2.5-30b-a3b-instruct, sealion:aisingapore/Qwen-SEA-LION-v5-27B, sealion:aisingapore/Qwen-SEA-LION-v5-397B-A17B-Plus-NVFP4, sealion:aisingapore/Nemotron-SEA-LION-v4.8-120B-A12B, sealion:aisingapore/Qwen-SEA-LION-v4.5-27B-IT, sealion:aisingapore/Gemma-SEA-LION-v4-27B-IT, plugsky:plugsky-lite, regolo:deepseek-v4.1-flash, regolo:gpt-oss-20b, regolo:apertus-70b, regolo:gpt-oss-120b, regolo:mistral-small-4-119b, regolo:gemma4-31b, regolo:qwen3.8-27b, regolo:qwen3.5-122b, regolo:qwen3.5-9b, regolo:glm5.3, crowllm:laguna-xs-2.1:free, crowllm:deepseek-v4-flash-0731:free, crowllm:nemotron-3.5-lightning-30b-a3b-uncensored:free, crowllm:nemotron-3.5-super-vl-120b-a12b:free, crowllm:glm-5.3-flash:free, crowllm:typhoon-v2.5-30b-a3b-instruct, crowllm:nemotron-3.5-super-vl:free, xkiro:qwen/qwen3.8-omni-flash:free, xkiro:qwen/qwen3.8-max:free, xkiro:qwen/qwen3.8-max-preview:free, xkiro:qwen/qwen3.7-max:free, xkiro:qwen/qwen3.7-plus:free, xkiro:qwen/qwen3.7-flash:free, xkiro:qwen/qwen3.6-plus:free, xkiro:qwen/qwen3.6-max-preview:free, xkiro:qwen/qwen3.6-27b:free, xkiro:qwen/qwen3.5-plus:free, xkiro:qwen/qwen3.5-omni-plus:free, xkiro:qwen/qwen3.6-35b-a3b:free, xkiro:qwen/qwen3.5-flash:free, xkiro:qwen/qwen3.5-397b-a17b:free, xkiro:qwen/qwen3.5-omni-flash:free, xkiro:qwen/qwen3-max:free, xkiro:qwen/qwen-plus-2025-07-28:free, xkiro:qwen/qwen3-coder-plus:free, xkiro:qwen/qwen3-vl-plus:free, xkiro:qwen/qwen3-omni-flash:free, xkiro:stealth/crux-alpha:free, xkiro:stealth/glyph-cluster:free, xkiro:stealth/iceman:free, xkiro:reflection/beam-contributor:free, xkiro:recursive/flint-v1.1:free, xkiro:sensenova/sensenova-6.8-flash-lite, xkiro:cohere/command-a-plus, xkiro:cohere/north-mini-code, xkiro:cohere/command-a-reasoning, xkiro:cohere/command-a-vision, xkiro:cohere/command-a, xkiro:cohere/north-small-translate, xkiro:cohere/command-r-plus-08-2024, xkiro:cohere/command-r-08-2024, xkiro:cohere/command-r7b-12-2024, xkiro:cohere/aya-expanse-32b, kado:kado, kenari:glm-4-6v-flash:free, kenari:glm-4-7-flash:free, kenari:laguna-xs-2-1:free, kenari:lfm-3-1-7b:free, kenari:nemotron-3-5-lightning:free, kenari:nemotron-3-5-super-vl:free, kenari:nemotron-3-nano-omni-30b-a3b-reasoning:free, kenari:solar-mini-4-5:free, grexlabs:zhipu/glm-5.3:free, grexlabs:deepseek/deepseek-r2:free, dlnew:deepseek/deepseek-v4.1-flash-1214, agnes:agnes-3.0-flash, inferway:qwen/qwen4-35b-a3b-uncensored, inferall:thinkingmachines/inkling-2-mini, inferall:nvidia/nemotron-3.5-super-vl-120b-a12b, inferall:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning, inferall:poolside/laguna-xs-2.1, flopmesh:qwen/qwen2.5-14b-instruct, flopmesh:qwen/qwen3-14b, flopmesh:qwen/qwen3-4b, supertoken:supertoken/DeepSeek-V4-Flash-0731, supertoken:supertoken/GLM-5.3-Flash, supertoken:supertoken/MiniMax-M2.7, supertoken:supertoken/deepseek-v4.1-flash, vireonix:auto, flm:auto, freeai:auto, apisfreellm:free-ai, blockrun:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning, blockrun:nvidia/nemotron-3.5-lightning, vlmrun:qwen/qwen3.5-0.8b
 
-## Ausentes e motivos (223)
+## Ausentes e motivos (159)
 
 - groq:openai/gpt-oss-120b: contexto pequeno
 - groq:qwen/qwen3.8-27b: contexto pequeno
@@ -218,20 +219,7 @@ gemini:gemini-3.5-flash-lite, gemini:gemini-flash-lite-latest, openrouter:nvidia
 - openrouter:google/gemma-4-31b-it:free: limite de taxa (429)
 - openrouter:z-ai/glm-5.3:free: limite de taxa (429)
 - openrouter:~z-ai/glm-latest:free: limite de taxa (429)
-- cloudflare:@cf/ibm-granite/granite-4.0-h-micro: ainda nao chamado
-- cloudflare:@cf/meta/llama-3.1-8b-instruct-fp8-fast: ainda nao chamado
-- cloudflare:@cf/mistral/mistral-7b-instruct-v0.2-lora: ainda nao chamado
-- cloudflare:@cf/zai-org/glm-4.7-flash: ainda nao chamado
-- cloudflare:@cf/mistralai/mistral-small-3.1-24b-instruct: ainda nao chamado
-- cloudflare:@cf/aisingapore/gemma-sea-lion-v4-27b-it: ainda nao chamado
-- cloudflare:@cf/google/gemma-4-26b-a4b-it: ainda nao chamado
-- cloudflare:@cf/openai/gpt-oss-120b: ainda nao chamado
-- cloudflare:@cf/openai/gpt-oss-20b: ainda nao chamado
-- cloudflare:@cf/meta/llama-3.3-70b-instruct-fp8-fast: ainda nao chamado
-- cloudflare:@cf/meta/llama-4-scout-17b-16e-instruct: ainda nao chamado
-- cloudflare:@cf/qwen/qwen3.8-27b: ainda nao chamado
-- cloudflare:@cf/qwen/qwen2.5-coder-32b-instruct: ainda nao chamado
-- cloudflare:@cf/daily-co/phonellm-mini-alpha-2: ainda nao chamado
+- cloudflare:@cf/zai-org/glm-4.7-flash: sem JSON final (resposta truncada ou fora do formato)
 - nvidia:nvidia/nemotron-3.5-bolt-e4b: outro erro
 - nvidia:stepfun-ai/step-5-preview: outro erro
 - nvidia:minimaxai/minimax-m3.1-flash: outro erro
@@ -248,8 +236,6 @@ gemini:gemini-3.5-flash-lite, gemini:gemini-flash-lite-latest, openrouter:nvidia
 - cohere:tiny-aya-earth: limite de taxa (429)
 - cohere:tiny-aya-fire: limite de taxa (429)
 - cohere:tiny-aya-water: limite de taxa (429)
-- kilo:recursive/flint-v1.1:free: outro erro
-- kilo:~recursive/flint-latest:free: outro erro
 - aihorde:koboldcpp/gemma-4-31B-it-heretic: incapaz de ler o prompt inteiro: AI Horde: o pool envia max_context_length=1024; nao le o prompt inteiro (~2.700 palavras)
 - aihorde:koboldcpp/gemma-4-E4B-it-Q4_K_M: incapaz de ler o prompt inteiro: AI Horde: o pool envia max_context_length=1024; nao le o prompt inteiro (~2.700 palavras)
 - aihorde:koboldcpp/gemma-4-E4B-it: incapaz de ler o prompt inteiro: AI Horde: o pool envia max_context_length=1024; nao le o prompt inteiro (~2.700 palavras)
@@ -297,105 +283,58 @@ gemini:gemini-3.5-flash-lite, gemini:gemini-flash-lite-latest, openrouter:nvidia
 - aihorde:koboldcpp/debug-gemma-4-E4B-it-ultra-uncensored-heretic-Q5_K_M: incapaz de ler o prompt inteiro: AI Horde: o pool envia max_context_length=1024; nao le o prompt inteiro (~2.700 palavras)
 - meganova:Sao10K/L3-70B-Euryale-v2.1: incapaz de ler o prompt inteiro: contexto excedido: o provedor recusa o pedido inteiro (janela de 8.192 tokens)
 - meganova:Sao10K/L3-8B-Stheno-v3.2: incapaz de ler o prompt inteiro: contexto excedido: o provedor recusa o pedido inteiro (janela de 8.192 tokens)
-- synap:qwen3-coder-30b: ainda nao chamado
-- bazaarlink:nvidia/nemotron-3.5-lightning-free:free: ainda nao chamado
-- bazaarlink:reflection/beam-contributor:free: ainda nao chamado
-- bazaarlink:qwen/qwen3.7-flash:free: ainda nao chamado
-- bazaarlink:deepseek/deepseek-flash-free:free: ainda nao chamado
-- bazaarlink:stealth/glyph-cluster:free: ainda nao chamado
-- kiosapi:zai/glm-4.7-flash: ainda nao chamado
-- kiosapi:google/gemma-4-26b: ainda nao chamado
-- kiosapi:aisingapore/sea-lion-27b: ainda nao chamado
-- unorouter:gpt-6:free: limite de taxa (429)
-- unorouter:gemini-3.1-flash-lite:free: limite de taxa (429)
-- unorouter:qwen3.8-27b:free: contexto pequeno
-- unorouter:gemini-flash-lite-latest:free: limite de taxa (429)
-- unorouter:gemini-3.6-flash:free: limite de taxa (429)
+- bazaarlink:nvidia/nemotron-3.5-lightning-free:free: sem JSON final (resposta truncada ou fora do formato)
+- bazaarlink:reflection/beam-contributor:free: cota diaria esgotada
+- bazaarlink:qwen/qwen3.7-flash:free: cota diaria esgotada
+- bazaarlink:deepseek/deepseek-flash-free:free: cota diaria esgotada
+- bazaarlink:stealth/glyph-cluster:free: cota diaria esgotada
+- kiosapi:zai/glm-4.7-flash: contexto pequeno
+- kiosapi:google/gemma-4-26b: contexto pequeno
+- kiosapi:aisingapore/sea-lion-27b: contexto pequeno
+- unorouter:gpt-6:free: descontinuado ou 404
+- unorouter:gemini-3.1-flash-lite:free: contexto pequeno
+- unorouter:qwen3.8-27b:free: limite de taxa (429)
+- unorouter:gemini-flash-lite-latest:free: contexto pequeno
+- unorouter:gemini-3.6-flash:free: contexto pequeno
 - unorouter:gemini-3.5-flash-lite:free: limite de taxa (429)
-- orcarouter:deepseek/deepseek-v4.1-flash-1214-free: ainda nao chamado
-- orcarouter:z-ai/glm-5.3-flash-free: ainda nao chamado
 - llmkiwi:auto: outro erro
-- cheapllm:qwen4-35b-a3b: ainda nao chamado
-- aethercomputee:mimo-2.6-flash: ainda nao chamado
-- aethercomputee:deepseek-v4.1-flash: ainda nao chamado
-- aethercomputee:glm-5.4: ainda nao chamado
-- aethercomputee:claude-fable-5.2: ainda nao chamado
-- aethercomputee:glm-5.3-flash: ainda nao chamado
-- vaaya:openai/gpt-oss-120b:free: cota diaria esgotada
-- vaaya:deepseek/deepseek-v4.1-flash:free: cota diaria esgotada
-- vaaya:openai/gpt-oss-20b:free: cota diaria esgotada
-- inferaft:deepseek-v4.1-flash: ainda nao chamado
-- plugsky:plugsky-lite: limite de taxa (429)
+- cheapllm:qwen4-35b-a3b: cota diaria esgotada
+- aethercomputee:mimo-2.6-flash: cota diaria esgotada
+- aethercomputee:deepseek-v4.1-flash: cota diaria esgotada
+- aethercomputee:glm-5.4: cota diaria esgotada
+- aethercomputee:claude-fable-5.2: cota diaria esgotada
+- aethercomputee:glm-5.3-flash: cota diaria esgotada
+- vaaya:openai/gpt-oss-120b:free: fora do ar ou instavel
+- vaaya:deepseek/deepseek-v4.1-flash:free: fora do ar ou instavel
+- vaaya:openai/gpt-oss-20b:free: fora do ar ou instavel
+- inferaft:deepseek-v4.1-flash: cota diaria esgotada
 - plugsky:plugsky-micro: limite de taxa (429)
-- crowllm:deepseek-v4-flash-0731:free: outro erro
 - crowllm:minimax-m2.7:free: descontinuado ou 404
-- crowllm:nemotron-3.5-lightning-30b-a3b-uncensored:free: outro erro
 - crowllm:nemotron-3.5-lightning-30b-a3b:free: outro erro
 - crowllm:solar-mini4:free: fora do ar ou instavel
 - crowllm:glm-4.6v-flash:free: outro erro
 - crowllm:particle-1-uncensored:free: fora do ar ou instavel
 - crowllm:particle-1:free: fora do ar ou instavel
-- xkiro:qwen/qwen3.8-omni-flash:free: ainda nao chamado
-- xkiro:qwen/qwen3.8-max:free: ainda nao chamado
-- xkiro:qwen/qwen3.8-max-preview:free: ainda nao chamado
-- xkiro:qwen/qwen3.7-max:free: ainda nao chamado
-- xkiro:qwen/qwen3.7-plus:free: ainda nao chamado
-- xkiro:qwen/qwen3.7-flash:free: ainda nao chamado
-- xkiro:qwen/qwen3.6-plus:free: ainda nao chamado
-- xkiro:qwen/qwen3.6-max-preview:free: ainda nao chamado
-- xkiro:qwen/qwen3.6-27b:free: ainda nao chamado
-- xkiro:qwen/qwen3.5-plus:free: ainda nao chamado
-- xkiro:qwen/qwen3.5-omni-plus:free: ainda nao chamado
-- xkiro:qwen/qwen3.6-35b-a3b:free: ainda nao chamado
-- xkiro:qwen/qwen3.5-flash:free: ainda nao chamado
-- xkiro:qwen/qwen3.5-397b-a17b:free: ainda nao chamado
-- xkiro:qwen/qwen3.5-omni-flash:free: ainda nao chamado
-- xkiro:qwen/qwen3-max:free: ainda nao chamado
-- xkiro:qwen/qwen-plus-2025-07-28:free: ainda nao chamado
-- xkiro:qwen/qwen3-coder-plus:free: ainda nao chamado
-- xkiro:qwen/qwen3-vl-plus:free: ainda nao chamado
-- xkiro:qwen/qwen3-omni-flash:free: ainda nao chamado
-- xkiro:stealth/crux-alpha:free: ainda nao chamado
-- xkiro:stealth/glyph-cluster:free: ainda nao chamado
-- xkiro:stealth/iceman:free: ainda nao chamado
-- xkiro:reflection/beam-contributor:free: ainda nao chamado
-- xkiro:recursive/flint-v1.1:free: ainda nao chamado
-- xkiro:sensenova/sensenova-6.8-flash-lite: ainda nao chamado
-- xkiro:cohere/command-a-plus: ainda nao chamado
-- xkiro:cohere/north-mini-code: ainda nao chamado
-- xkiro:cohere/command-a-reasoning: ainda nao chamado
-- xkiro:cohere/command-a-vision: ainda nao chamado
-- xkiro:cohere/command-a: ainda nao chamado
-- xkiro:cohere/command-a-translate: ainda nao chamado
-- xkiro:cohere/north-small-translate: ainda nao chamado
-- xkiro:cohere/command-r-plus-08-2024: ainda nao chamado
-- xkiro:cohere/command-r-08-2024: ainda nao chamado
-- xkiro:cohere/command-r7b-12-2024: ainda nao chamado
-- xkiro:cohere/aya-expanse-32b: ainda nao chamado
-- xkiro:cohere/aya-vision-32b: ainda nao chamado
-- xkiro:cohere/tiny-aya-global: ainda nao chamado
-- xkiro:cohere/tiny-aya-earth: ainda nao chamado
-- xkiro:cohere/tiny-aya-fire: ainda nao chamado
-- xkiro:cohere/tiny-aya-water: ainda nao chamado
-- opper:gemini/gemma-4-26b-moe: limite de taxa (429)
-- opper:gemini/gemma-4-31b: limite de taxa (429)
-- kenari:nemotron-3-5-lightning:free: sem JSON final (resposta truncada ou fora do formato)
-- kenari:nemotron-3-5-super-vl:free: ainda nao chamado
-- kenari:nemotron-3-nano-omni-30b-a3b-reasoning:free: ainda nao chamado
-- kenari:solar-mini-4-5:free: ainda nao chamado
+- xkiro:cohere/command-a-translate: contexto pequeno
+- xkiro:cohere/aya-vision-32b: cota diaria esgotada
+- xkiro:cohere/tiny-aya-global: cota diaria esgotada
+- xkiro:cohere/tiny-aya-earth: cota diaria esgotada
+- xkiro:cohere/tiny-aya-fire: cota diaria esgotada
+- xkiro:cohere/tiny-aya-water: cota diaria esgotada
+- opper:gemini/gemma-4-26b-moe: outro erro
+- opper:gemini/gemma-4-31b: outro erro
 - clod:clod/qwen3p5-9b: contexto pequeno
 - clod:clod/gemma-4-31b-it: contexto pequeno
 - clod:clod/trinity-mini: contexto pequeno
 - grexlabs:auto:free: outro erro
 - grexlabs:deepseek/deepseek-v4:free: contexto pequeno
-- grexlabs:nvidia/nemotron-3-ultra-550b:free: descontinuado ou 404
+- grexlabs:nvidia/nemotron-3-ultra-550b:free: contexto pequeno
 - grexlabs:meta/llama-3.2-3b:free: sem JSON final (resposta truncada ou fora do formato)
 - grexlabs:google/gemma-3-4b:free: sem JSON final (resposta truncada ou fora do formato)
 - grexlabs:meta/llama-3-70b:free: sem JSON final (resposta truncada ou fora do formato)
 - grexlabs:mistralai/mistral-small-2409:free: sem JSON final (resposta truncada ou fora do formato)
 - grexlabs:meta/llama-4-maverick:free: sem JSON final (resposta truncada ou fora do formato)
 - grexlabs:moonshotai/kimi-k4:free: sem JSON final (resposta truncada ou fora do formato)
-- grexlabs:zhipu/glm-5.3:free: contexto pequeno
 - grexlabs:nvidia/nemotron-3-ultra-550b-a55b:free: contexto pequeno
 - grexlabs:baidu/ernie-5.5-flash-preview:free: sem JSON final (resposta truncada ou fora do formato)
 - grexlabs:nvidia/nemotron-3.5-super-vl:free: outro erro
@@ -405,13 +344,11 @@ gemini:gemini-3.5-flash-lite, gemini:gemini-flash-lite-latest, openrouter:nvidia
 - grexlabs:recursive/flint-v1.0:free: sem JSON final (resposta truncada ou fora do formato)
 - grexlabs:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free: sem JSON final (resposta truncada ou fora do formato)
 - grexlabs:google/gemma-4-31b-it:free: sem JSON final (resposta truncada ou fora do formato)
-- grexlabs:google/gemma-4-26b-a4b-it:free: limite de taxa (429)
+- grexlabs:google/gemma-4-26b-a4b-it:free: cota diaria esgotada
 - malibu:glm-5.3-flash-uncensored: limite de taxa (429)
 - tensornet:qwen/qwen3-14b: contexto pequeno
-- supertoken:supertoken/GLM-5.3-Flash: outro erro
 - mixlayer:qwen/qwen3.5-4b-free: limite de taxa (429)
 - pollinations:openai-fast: contexto pequeno
-- freeai:auto: ainda nao chamado
 - openrouter:nvidia/nemotron-3-ultra-550b-a55b:free: fora do cadastro atual do pool (descontinuado ou removido)
 - cloudflare:@cf/meta/llama-3.2-3b-instruct: fora do cadastro atual do pool (descontinuado ou removido)
 - nvidia:nvidia/nemotron-3-ultra-550b-a55b: fora do cadastro atual do pool (descontinuado ou removido)
@@ -421,8 +358,8 @@ gemini:gemini-3.5-flash-lite, gemini:gemini-flash-lite-latest, openrouter:nvidia
 
 Modelos no pool atual: 314. Capazes de ler o prompt inteiro: 265. Incapazes: 49.
 
-Rodada de fundo da versão vigente (incorporada a este processo): sem avaliadores pendentes disponiveis agora.
+Rodada de fundo da versão vigente (incorporada a este processo): em andamento; ultima fatia em 28/12 22:53.
 
-Minutos do GitHub usados (acumulado, com preparo, arredondado para cima): 3629 de 1000000.
+Minutos do GitHub usados (acumulado, com preparo, arredondado para cima): 3787 de 1000000.
 
-Provedores com cota diária esgotada agora: aethercomputee, bazaarlink, cheapllm, cloudflare, freeai, gemini, inferaft, inferall, kenari, kiosapi, malibu, orcarouter, regolo, supertoken, synap, vaaya, xkiro
+Provedores com cota diária esgotada agora: aethercomputee, bazaarlink, cheapllm, cloudflare, freeai, gemini, grexlabs, inferaft, kiosapi, orcarouter, synap, xkiro

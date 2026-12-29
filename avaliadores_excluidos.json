@@ -1,8 +1,8 @@
 {
  "regra": "Exclui do painel avaliadores que nao sao de fronteira e deram 0 ou nota <= 5 em qualquer area da versao vigente. Avaliadores de fronteira nunca sao excluidos. Decisao do usuario em 27/12/2026.",
  "versao_referencia": "v082_MATRIZ",
- "atualizado": "28/12 20:16",
- "total_excluidos": 5,
+ "atualizado": "28/12 22:53",
+ "total_excluidos": 7,
  "excluidos": {
   "cohere:command-r7b-12-2024": {
    "areas_ate_5": {
@@ -52,6 +52,30 @@
    "media": 7.4
   },
   "vlmrun:qwen/qwen3.5-0.8b": {
+   "areas_ate_5": {
+    "A1": 0.0,
+    "A2": 0.0,
+    "A3": 0.0,
+    "A4": 0.0,
+    "A5": 0.0,
+    "A6": 0.0,
+    "A7": 0.0,
+    "A8": 0.0,
+    "A9": 0.0,
+    "A10": 0.0
+   },
+   "menor_nota": 0.0,
+   "media": 0.0
+  },
+  "xkiro:cohere/command-r-08-2024": {
+   "areas_ate_5": {
+    "A9": 5.0,
+    "A10": 4.5
+   },
+   "menor_nota": 4.5,
+   "media": 6.75
+  },
+  "xkiro:cohere/command-r7b-12-2024": {
    "areas_ate_5": {
     "A1": 0.0,
     "A2": 0.0,
