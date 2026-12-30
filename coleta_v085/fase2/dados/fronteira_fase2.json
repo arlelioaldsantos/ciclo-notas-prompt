@@ -484,7 +484,7 @@
   },
   "motivo": "evidencia_24_48m",
   "falhas": {
-   "sealion": 4,
+   "sealion": 5,
    "tokenharbor": 3,
    "zai": 2
   },
@@ -1226,7 +1226,7 @@
   "motivo": "evidencia_24_48m",
   "falhas": {
    "nvidia": 1,
-   "sealion": 5,
+   "sealion": 6,
    "crowllm": 2,
    "zai": 3
   },
@@ -1858,7 +1858,7 @@
   },
   "motivo": "evidencia_24_48m",
   "falhas": {
-   "sealion": 4,
+   "sealion": 5,
    "zai": 1
   },
   "agregado": {
@@ -2373,7 +2373,7 @@
   "motivo": "evidencia_24_48m",
   "falhas": {
    "zai": 1,
-   "sealion": 2
+   "sealion": 3
   }
  },
  "N0539": {
@@ -2846,7 +2846,7 @@
   "motivo": "evidencia_24_48m",
   "falhas": {
    "zai": 1,
-   "sealion": 2
+   "sealion": 3
   }
  },
  "N0181": {
@@ -3396,7 +3396,7 @@
   "motivo": "evidencia_24_48m",
   "falhas": {
    "zai": 1,
-   "sealion": 2
+   "sealion": 3
   }
  },
  "N1532": {
@@ -3717,12 +3717,136 @@
     },
     "modelo": "tokenharbor:deepseek-v4.1-flash:free",
     "nivel": "resumo"
+   },
+   "crowllm": {
+    "dados": {
+     "trata_do_tema": true,
+     "pais_amostra": null,
+     "periodo_amostra": null,
+     "evento": {
+      "valor": "crise_bancaria",
+      "trecho": "systemic banking risk",
+      "local": "Titulo",
+      "trecho_verificado": false,
+      "usar_como_evidencia": false
+     },
+     "definicao_evento": null,
+     "indicadores": [
+      {
+       "nome": "microprudential information from largest bank holding companies",
+       "antecedencia_meses": null,
+       "horizonte_classe": "HX",
+       "trecho": "monitors microprudential information from the largest bank holding companies",
+       "local": "Resumo",
+       "trecho_verificado": true,
+       "usar_como_evidencia": true
+      }
+     ],
+     "metodo": {
+      "valor": "hybrid class of models incorporating structural characteristics and feedback amplification mechanism, regressing institutional imbalances using optimal lag method, with medium-term and short-term forecasting specifications",
+      "trecho": "builds on existing microprudential and macroprudential early warning systems (EWSs) to develop a new, hybrid class of models for systemic risk, incorporating the structural characteristics of the financial system and a feedback amplification mechanism. The models explain financial stress using both public and proprietary supervisory data from systemically important institutions, regressing institutional imbalances using an optimal lag method",
+      "local": "Resumo",
+      "verificacao": "ok_sem_espacos",
+      "trecho_verificado": true,
+      "usar_como_evidencia": true
+     },
+     "desempenho": null,
+     "fora_da_amostra": null,
+     "serve_24_48m": "parcial",
+     "justificativa_horizonte": {
+      "valor": "The study develops medium-term forecasting specifications for systemic banking risk without specifying exact horizon in months",
+      "trecho": "SAFE develops a set of medium-term forecasting specifications that gives policymakers enough time to take ex-ante policy action",
+      "local": "Resumo",
+      "verificacao": "ok_sem_espacos",
+      "trecho_verificado": true,
+      "usar_como_evidencia": true
+     },
+     "causas_da_crise": [
+      "credito_bancos",
+      "produtividade_estrutura"
+     ],
+     "anotacoes": [
+      {
+       "tipo": "mecanismo",
+       "texto": "O estudo incorpora um mecanismo de amplificação por feedback nas características estruturais do sistema financeiro, sugerindo que desequilíbrios institucionais podem se auto-reforçar.",
+       "especulacao": true,
+       "trecho": "incorporating the structural characteristics of the financial system and a feedback amplification mechanism",
+       "local": "Resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "ideia_indicador",
+       "texto": "O uso de dados de supervisão proprietários das maiores instituições sistemicamente importantes pode criar indicadores mais precisos, mas de acesso restrito.",
+       "especulacao": true,
+       "trecho": "using both public and proprietary supervisory data from systemically important institutions",
+       "local": "Resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "pergunta_aberta",
+       "texto": "O horizonte de médio prazo não é quantificado em meses ou anos, deixando em aberto qual a antecedência exata para ação de política.",
+       "especulacao": false,
+       "trecho": "medium-term forecasting specifications that gives policymakers enough time to take ex-ante policy action",
+       "local": "Resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "sinal_cotidiano",
+       "texto": "Observar a saúde microprudencial dos maiores conglomerados bancários pode servir como sinal antecipado de estresse macrofinanceiro.",
+       "especulacao": true,
+       "trecho": "monitors microprudential information from the largest bank holding companies to anticipate the buildup of macroeconomic stresses",
+       "local": "Resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "analogia",
+       "texto": "O modelo híbrido SAFE se assemelha a sistemas de alerta que combinam indicadores bancários individuais com variáveis macroeconômicas, como os usados em testes de estresse.",
+       "especulacao": true,
+       "trecho": "builds on existing microprudential and macroprudential early warning systems (EWSs) to develop a new, hybrid class of models",
+       "local": "Resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "brasil",
+       "texto": "Para o Brasil, a abordagem sugere monitorar de perto os maiores bancos sistemicamente importantes com dados de supervisão para antecipar crises bancárias.",
+       "especulacao": true,
+       "trecho": "monitors microprudential information from the largest bank holding companies",
+       "local": "Resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "se_verdade_entao",
+       "texto": "Se as especificações de médio prazo realmente fornecem tempo suficiente para ação ex-ante, então a eficácia depende da rapidez da implementação de políticas macroprudenciais.",
+       "especulacao": true,
+       "trecho": "medium-term forecasting specifications that gives policymakers enough time to take ex-ante policy action",
+       "local": "Resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "surpresa",
+       "texto": "O método de lag ótimo para regressar desequilíbrios institucionais é uma escolha metodológica incomum em sistemas de alerta precoce.",
+       "especulacao": true,
+       "trecho": "regressing institutional imbalances using an optimal lag method",
+       "local": "Resumo",
+       "trecho_verificado": true
+      }
+     ],
+     "_titulo": "SAFE: An early warning system for systemic banking risk",
+     "evento_normalizado": "crise_bancaria",
+     "ajustes_codigo": [],
+     "_trechos": 4,
+     "_trechos_ok": 3,
+     "_anot_trechos": 8,
+     "_anot_trechos_ok": 8
+    },
+    "modelo": "crowllm:nemotron-3-ultra-550b-a55b:free",
+    "nivel": "resumo"
    }
   },
   "motivo": "evidencia_24_48m",
   "falhas": {
    "zai": 1,
-   "sealion": 2,
+   "sealion": 3,
    "crowllm": 1
   }
  },
@@ -4182,7 +4306,7 @@
   "motivo": "evidencia_24_48m",
   "falhas": {
    "zai": 1,
-   "sealion": 2
+   "sealion": 3
   }
  },
  "N0605": {
@@ -4586,9 +4710,9 @@
   },
   "motivo": "evidencia_24_48m",
   "falhas": {
-   "sealion": 2,
-   "crowllm": 1,
-   "nvidia": 2
+   "sealion": 3,
+   "crowllm": 2,
+   "nvidia": 3
   }
  },
  "N1712": {
@@ -5175,7 +5299,7 @@
    "zai": 1,
    "nvidia": 1,
    "crowllm": 1,
-   "sealion": 2
+   "sealion": 3
   }
  },
  "N1812": {
@@ -5743,7 +5867,10 @@
     "nivel": "resumo"
    }
   },
-  "motivo": "evidencia_24_48m"
+  "motivo": "evidencia_24_48m",
+  "falhas": {
+   "sealion": 1
+  }
  },
  "N0301": {
   "leituras": {
@@ -6199,7 +6326,10 @@
     "nivel": "resumo"
    }
   },
-  "motivo": "evidencia_24_48m"
+  "motivo": "evidencia_24_48m",
+  "falhas": {
+   "sealion": 1
+  }
  },
  "N1393": {
   "leituras": {
@@ -6702,7 +6832,10 @@
     "nivel": "resumo"
    }
   },
-  "motivo": "evidencia_24_48m"
+  "motivo": "evidencia_24_48m",
+  "falhas": {
+   "sealion": 1
+  }
  },
  "N0362": {
   "leituras": {
@@ -7209,7 +7342,10 @@
     "nivel": "resumo"
    }
   },
-  "motivo": "evidencia_24_48m"
+  "motivo": "evidencia_24_48m",
+  "falhas": {
+   "sealion": 1
+  }
  },
  "N1383": {
   "leituras": {
@@ -7691,7 +7827,10 @@
     "nivel": "resumo"
    }
   },
-  "motivo": "evidencia_24_48m"
+  "motivo": "evidencia_24_48m",
+  "falhas": {
+   "sealion": 1
+  }
  },
  "N0546": {
   "leituras": {
@@ -8023,7 +8162,8 @@
   "motivo": "evidencia_24_48m",
   "falhas": {
    "zai": 1,
-   "nvidia": 1
+   "nvidia": 2,
+   "sealion": 1
   }
  },
  "N0563": {
@@ -8531,7 +8671,8 @@
   },
   "motivo": "evidencia_24_48m",
   "falhas": {
-   "crowllm": 1
+   "crowllm": 1,
+   "sealion": 1
   }
  },
  "N0907": {
@@ -8736,8 +8877,9 @@
   },
   "motivo": "evidencia_24_48m",
   "falhas": {
-   "crowllm": 2,
-   "nvidia": 2
+   "crowllm": 3,
+   "nvidia": 2,
+   "sealion": 1
   }
  },
  "N1528": {
@@ -9196,7 +9338,8 @@
   },
   "motivo": "evidencia_24_48m",
   "falhas": {
-   "tokenharbor": 1
+   "tokenharbor": 1,
+   "sealion": 1
   }
  },
  "N1803": {
@@ -9637,7 +9780,7 @@
   "motivo": "evidencia_24_48m",
   "falhas": {
    "sealion": 1,
-   "crowllm": 2,
+   "crowllm": 3,
    "nvidia": 1
   }
  },
@@ -10770,7 +10913,7 @@
   },
   "motivo": "evidencia_24_48m",
   "falhas": {
-   "tokenharbor": 2
+   "tokenharbor": 3
   }
  },
  "N1827": {
@@ -11408,8 +11551,8 @@
   "falhas": {
    "sealion": 1,
    "zai": 1,
-   "crowllm": 3,
-   "nvidia": 2
+   "crowllm": 4,
+   "nvidia": 3
   }
  },
  "N1111": {
@@ -12720,7 +12863,7 @@
   "falhas": {
    "zai": 1,
    "sealion": 2,
-   "nvidia": 1
+   "nvidia": 2
   }
  },
  "N1041": {
@@ -14380,6 +14523,179 @@
     },
     "modelo": "nvidia:nvidia/nemotron-3-ultra-550b-a55b",
     "nivel": "resumo"
+   },
+   "tokenharbor": {
+    "dados": {
+     "trata_do_tema": false,
+     "pais_amostra": {
+      "valor": "Estados Unidos",
+      "trecho": "The model is applied to US data over the forecasting period 1971-2002",
+      "local": "Resumo",
+      "trecho_verificado": true,
+      "usar_como_evidencia": true
+     },
+     "periodo_amostra": {
+      "valor": "1971-2002",
+      "trecho": "The model is applied to US data over the forecasting period 1971-2002",
+      "local": "Resumo",
+      "trecho_verificado": true,
+      "usar_como_evidencia": true
+     },
+     "evento": {
+      "valor": "recessao",
+      "trecho": "despite a failure in predicting the early nineties recession, the objective of raising the capital requirements in anticipation of a recessions is in general satisfied",
+      "local": "Resumo",
+      "trecho_verificado": true,
+      "usar_como_evidencia": true
+     },
+     "definicao_evento": {
+      "valor": "Recessão, identificada como fase do ciclo econômico (business cycle phases); o texto não detalha critério de datação",
+      "trecho": "The model rests on the relationship existing between default rates and the business cycle phases",
+      "local": "Resumo",
+      "trecho_verificado": true,
+      "usar_como_evidencia": true
+     },
+     "indicadores": [
+      {
+       "nome": "Previsão do ciclo econômico (business cycle forecast) usada para modelar probabilidades de default",
+       "antecedencia_meses": null,
+       "horizonte_classe": "HX",
+       "trecho": "proposes a modelisation of the default probabilities which is based on a business cycle forecast over the credit horizon",
+       "local": "Resumo",
+       "trecho_verificado": true,
+       "usar_como_evidencia": true
+      }
+     ],
+     "metodo": {
+      "valor": "Modelo forward-looking de requisitos de capital variáveis no tempo, baseado na relação entre taxas de default e fases do ciclo econômico, com modelagem das probabilidades de default a partir de previsão do ciclo no horizonte de crédito",
+      "trecho": "proposes a modelisation of the default probabilities which is based on a business cycle forecast over the credit horizon",
+      "local": "Resumo",
+      "trecho_verificado": true,
+      "usar_como_evidencia": true
+     },
+     "desempenho": {
+      "valor": "Falha em prever a recessão do início dos anos 1990, mas em geral atinge o objetivo de elevar requisitos de capital antecipando recessões",
+      "trecho": "despite a failure in predicting the early nineties recession, the objective of raising the capital requirements in anticipation of a recessions is in general satisfied",
+      "local": "Resumo",
+      "trecho_verificado": true,
+      "usar_como_evidencia": true
+     },
+     "fora_da_amostra": {
+      "valor": "nao_informado",
+      "trecho": "The model is applied to US data over the forecasting period 1971-2002",
+      "local": "Resumo",
+      "trecho_verificado": true,
+      "usar_como_evidencia": true
+     },
+     "serve_24_48m": "nao_informado",
+     "justificativa_horizonte": {
+      "valor": "O texto menciona previsão do ciclo no 'credit horizon' e antecipação de recessões, mas não informa a distância em meses entre indicador e início da recessão",
+      "trecho": "based on a business cycle forecast over the credit horizon",
+      "local": "Resumo",
+      "trecho_verificado": true,
+      "usar_como_evidencia": true
+     },
+     "causas_da_crise": [],
+     "anotacoes": [
+      {
+       "tipo": "surpresa",
+       "texto": "O modelo falhou justamente em prever a recessão do início dos anos 1990, mas o resumo considera o objetivo geral satisfeito; o fracasso é tratado como exceção, não como refutação.",
+       "especulacao": false,
+       "trecho": "despite a failure in predicting the early nineties recession, the objective of raising the capital requirements in anticipation of a recessions is in general satisfied",
+       "local": "Resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "contradicao",
+       "texto": "O estudo sugere que é possível reduzir a prociclicidade dos requisitos de capital mesmo dentro de um arcabouço sensível a risco, o que contraria a visão de que risco e ciclo são objetivos necessariamente conflitantes.",
+       "especulacao": false,
+       "trecho": "there is room for dampening procyclicality of capital requirements even within a risk-sensitive framework",
+       "local": "Resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "mecanismo",
+       "texto": "A cadeia proposta é: prever a fase do ciclo no horizonte de crédito, traduzir isso em probabilidades de default e, com base nelas, elevar requisitos de capital antes da recessão.",
+       "especulacao": false,
+       "trecho": "The model rests on the relationship existing between default rates and the business cycle phases",
+       "local": "Resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "pergunta_aberta",
+       "texto": "O resumo não diz qual é o 'credit horizon' usado na previsão do ciclo, deixando em aberto se a antecipação é de meses ou de anos.",
+       "especulacao": false,
+       "trecho": "based on a business cycle forecast over the credit horizon",
+       "local": "Resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "ideia_indicador",
+       "texto": "Seria possível testar a taxa de default observada como indicador antecedente direto de recessão, já que o modelo assume relação estável entre defaults e fases do ciclo.",
+       "especulacao": true,
+       "trecho": "the relationship existing between default rates and the business cycle phases",
+       "local": "Resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "se_verdade_entao",
+       "texto": "Se requisitos de capital podem ser elevados antecipando recessões, então bancos precisariam de folga de capital em expansões, o que implica custo de crédito maior no auge do ciclo.",
+       "especulacao": true,
+       "trecho": "raising the capital requirements in anticipation of a recessions",
+       "local": "Resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "brasil",
+       "texto": "Para o Brasil, a ideia de requisitos de capital variáveis com o ciclo sugere que o regulador poderia exigir mais capital antes de recessões, mas a dependência de previsão do ciclo é um ponto frágil em economias voláteis.",
+       "especulacao": true,
+       "trecho": "introducing risk-sensitive capital requirements and avoiding at the same time procyclical effects",
+       "local": "Resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "agro",
+       "texto": "Se o crédito rural for tratado como crédito bancário sujeito a requisitos de capital cíclicos, períodos de alta de commodities poderiam coincidir com exigência maior de capital e encarecimento do financiamento agrícola.",
+       "especulacao": true,
+       "trecho": "raising the capital requirements in anticipation of a recessions",
+       "local": "Resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "sinal_cotidiano",
+       "texto": "Um observador notaria bancos apertando padrões de crédito e elevando spreads antes de recessões reconhecidas, como sinal de que requisitos de capital anticíclicos estariam operando.",
+       "especulacao": true,
+       "trecho": "raising the capital requirements in anticipation of a recessions",
+       "local": "Resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "analogia",
+       "texto": "A lógica lembra provisões dinâmicas usadas em alguns países, que acumulam reservas em boas fases para cobrir perdas em fases ruins.",
+       "especulacao": true,
+       "trecho": "avoiding at the same time procyclical effects",
+       "local": "Resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "surpresa",
+       "texto": "O título menciona o Novo Acordo de Basileia, mas o resumo não informa se o modelo foi incorporado ou testado no arcabouço regulatório final.",
+       "especulacao": false,
+       "trecho": "finds application within the New Basel Capital Accord (NBCA) framework",
+       "local": "Resumo",
+       "trecho_verificado": true
+      }
+     ],
+     "_titulo": "A forward-looking model for time-varying capital requirements and the New Basel Capital Accord",
+     "evento_normalizado": "recessao",
+     "ajustes_codigo": [],
+     "_trechos": 9,
+     "_trechos_ok": 9,
+     "_anot_trechos": 11,
+     "_anot_trechos_ok": 11
+    },
+    "modelo": "tokenharbor:deepseek-v4.1-flash:free",
+    "nivel": "resumo"
    }
   },
   "motivo": "evidencia_24_48m",
@@ -15467,6 +15783,115 @@
     },
     "modelo": "tokenharbor:deepseek-v4.1-flash:free",
     "nivel": "resumo"
+   },
+   "crowllm": {
+    "dados": {
+     "trata_do_tema": true,
+     "pais_amostra": null,
+     "periodo_amostra": null,
+     "evento": {
+      "valor": "crise_bancaria",
+      "trecho": "The banking and currency crises of the last two decades inflicted substantial financial, economic, and social damage on the countries in which they originated.",
+      "local": "resumo",
+      "trecho_verificado": true,
+      "usar_como_evidencia": true
+     },
+     "definicao_evento": null,
+     "indicadores": [],
+     "metodo": {
+      "valor": "Revisão de literatura teórica sobre crises cambiais para extrair indicadores potenciais sugeridos pela teoria.",
+      "trecho": "An analysis of the traditional and recent literature on currency crises is performed in order to extract potential early warning indicators that are suggested by theory.",
+      "local": "resumo",
+      "trecho_verificado": true,
+      "usar_como_evidencia": true
+     },
+     "desempenho": {
+      "valor": "Resultados mistos, mas um tanto encorajadores para pesquisas futuras.",
+      "trecho": "The results are mixed, but somewhat encouraging for further research in this field.",
+      "local": "resumo",
+      "trecho_verificado": true,
+      "usar_como_evidencia": true
+     },
+     "fora_da_amostra": null,
+     "serve_24_48m": "nao_informado",
+     "justificativa_horizonte": null,
+     "causas_da_crise": [],
+     "anotacoes": [
+      {
+       "tipo": "surpresa",
+       "texto": "O estudo avalia indicadores de alerta antecipado para crises bancárias e cambiais, mas encontra apenas resultados 'mistos, mas um tanto encorajadores', sugerindo que a previsão confiável ainda é limitada.",
+       "especulacao": false,
+       "trecho": "The results are mixed, but somewhat encouraging for further research in this field.",
+       "local": "resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "mecanismo",
+       "texto": "O mecanismo metodológico combina revisão de literatura teórica sobre crises cambiais com a extração de indicadores potenciais sugeridos pela teoria.",
+       "especulacao": false,
+       "trecho": "An analysis of the traditional and recent literature on currency crises is performed in order to extract potential early warning indicators that are suggested by theory.",
+       "local": "resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "analogia",
+       "texto": "A crítica aos sistemas de alerta usados por instituições internacionais cria uma analogia entre a pesquisa acadêmica e a prática de política, revelando possíveis lacunas.",
+       "especulacao": true,
+       "trecho": "Furthermore, the analysis is extended to a critique of systems of early warning indicators currently used by international institutions.",
+       "local": "resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "pergunta_aberta",
+       "texto": "Quais indicadores específicos se mostraram mais promissores? O resumo não revela quais variáveis foram testadas nem seus desempenhos individuais.",
+       "especulacao": true,
+       "trecho": "",
+       "local": "resumo",
+       "trecho_verificado": null
+      },
+      {
+       "tipo": "ideia_indicador",
+       "texto": "Seria útil testar indicadores que combinem vulnerabilidades bancárias e cambiais, dado que o estudo aborda ambos os tipos de crise.",
+       "especulacao": true,
+       "trecho": "",
+       "local": "resumo",
+       "trecho_verificado": null
+      },
+      {
+       "tipo": "brasil",
+       "texto": "Para o Brasil, que já enfrentou crises bancárias e cambiais nas últimas décadas, a avaliação da eficiência de indicadores de alerta é diretamente relevante.",
+       "especulacao": true,
+       "trecho": "The banking and currency crises of the last two decades inflicted substantial financial, economic, and social damage on the countries in which they originated.",
+       "local": "resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "contradicao",
+       "texto": "Resultados mistos contradizem a expectativa de que indicadores de alerta antecipado possam prever crises com alta precisão, sugerindo limitações inerentes.",
+       "especulacao": false,
+       "trecho": "The results are mixed, but somewhat encouraging for further research in this field.",
+       "local": "resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "se_verdade_entao",
+       "texto": "Se os indicadores atuais são apenas 'um tanto encorajadores', então os formuladores de política não devem depender exclusivamente deles para prevenir crises.",
+       "especulacao": true,
+       "trecho": "The results are mixed, but somewhat encouraging for further research in this field.",
+       "local": "resumo",
+       "trecho_verificado": true
+      }
+     ],
+     "_titulo": "The efficiency of early warning indicators for financial crises",
+     "evento_normalizado": "crise_bancaria",
+     "ajustes_codigo": [],
+     "_trechos": 3,
+     "_trechos_ok": 3,
+     "_anot_trechos": 6,
+     "_anot_trechos_ok": 6
+    },
+    "modelo": "crowllm:nemotron-3-ultra-550b-a55b:free",
+    "nivel": "resumo"
    }
   },
   "motivo": "evidencia_24_48m",
@@ -16346,6 +16771,113 @@
     },
     "modelo": "crowllm:nemotron-3-ultra-550b-a55b:free",
     "nivel": "resumo"
+   },
+   "nvidia": {
+    "dados": {
+     "trata_do_tema": false,
+     "pais_amostra": null,
+     "periodo_amostra": null,
+     "evento": {
+      "valor": "outro",
+      "trecho": "crisis economica de America Latina; la crisis del endeudamiento externo",
+      "local": "Resumo",
+      "trecho_verificado": false,
+      "usar_como_evidencia": false
+     },
+     "definicao_evento": null,
+     "indicadores": [],
+     "metodo": null,
+     "desempenho": null,
+     "fora_da_amostra": null,
+     "serve_24_48m": "nao",
+     "justificativa_horizonte": {
+      "valor": "O texto nao testa indicadores antecedentes com horizonte de previsao; e um documento de analise de politica sobre a crise da divida externa.",
+      "trecho": "Analiza la naturaleza y alcance de la crisis economica de America Latina; la asimetria del proceso de ajuste en curso y la necesidad de un enfoque alternativo",
+      "local": "Resumo",
+      "trecho_verificado": true,
+      "usar_como_evidencia": true
+     },
+     "causas_da_crise": [
+      "fiscal_divida",
+      "cambio",
+      "credito_bancos"
+     ],
+     "anotacoes": [
+      {
+       "tipo": "pergunta_aberta",
+       "texto": "O documento não apresenta testes empíricos de indicadores antecedentes, limitando-se a uma análise descritiva da crise da dívida dos anos 1980.",
+       "especulacao": false,
+       "trecho": "Analiza la naturaleza y alcance de la crisis economica de America Latina",
+       "local": "Resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "mecanismo",
+       "texto": "Sugere-se que a assimetria do ajuste recai sobre os países devedores, enquanto credores não compartilham o ônus.",
+       "especulacao": true,
+       "trecho": "la asimetria del proceso de ajuste en curso y la necesidad de un enfoque alternativo",
+       "local": "Resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "analogia",
+       "texto": "A crise do endividamento externo latino-americana ecoa crises de dívida soberana recentes, como a grega, onde o ajuste assimétrico também predominou.",
+       "especulacao": true,
+       "trecho": "la crisis del endeudamiento externo",
+       "local": "Resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "brasil",
+       "texto": "Para o Brasil, a lição histórica é que a coordenação regional pode fortalecer a negociação de dívidas, mas depende de convergência política.",
+       "especulacao": true,
+       "trecho": "la accion internacional de la region ante la crisis del endeudamiento externo",
+       "local": "Resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "ideia_indicador",
+       "texto": "Um indicador útil seria o grau de coordenação política regional medido por declarações conjuntas ou fundos de reserva compartilhados.",
+       "especulacao": true,
+       "trecho": "la evolucion reciente de los procesos de integracion y cooperacion regionales",
+       "local": "Resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "sinal_cotidiano",
+       "texto": "Notícias sobre reuniões de ministros da fazenda da região ou criação de linhas de swap cambial sinalizam tentativas de resposta coordenada.",
+       "especulacao": true,
+       "trecho": "la concertacion regional ante los problemas de comercio internacional",
+       "local": "Resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "contradicao",
+       "texto": "O texto pressupõe que a integração regional ajuda na crise, mas a história mostra que blocos comerciais podem fragilizar-se em choques externos.",
+       "especulacao": true,
+       "trecho": "la evolucion reciente de los procesos de integracion y cooperacion regionales",
+       "local": "Resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "se_verdade_entao",
+       "texto": "Se a ação internacional conjunta fosse eficaz, haveria menos necessidade de ajustes recessivos unilaterais impostos pelo FMI.",
+       "especulacao": true,
+       "trecho": "la accion internacional de la region ante la crisis del endeudamiento externo",
+       "local": "Resumo",
+       "trecho_verificado": true
+      }
+     ],
+     "_titulo": "Bases para una respuesta de América Latina a la crisis económica internacional",
+     "evento_normalizado": "outro",
+     "ajustes_codigo": [],
+     "_trechos": 2,
+     "_trechos_ok": 1,
+     "_anot_trechos": 8,
+     "_anot_trechos_ok": 8
+    },
+    "modelo": "nvidia:nvidia/nemotron-3-ultra-550b-a55b",
+    "nivel": "resumo"
    }
   },
   "motivo": "evidencia_24_48m"
@@ -17097,6 +17629,121 @@
      "_anot_trechos_ok": 8
     },
     "modelo": "tokenharbor:deepseek-v4.1-flash:free",
+    "nivel": "resumo"
+   },
+   "crowllm": {
+    "dados": {
+     "trata_do_tema": true,
+     "pais_amostra": {
+      "valor": "20 países da OECD",
+      "trecho": "The same algorithms are applied to 20 OECD countries with an emphasis on out-of-sample testing",
+      "local": "resumo",
+      "trecho_verificado": true,
+      "usar_como_evidencia": true
+     },
+     "periodo_amostra": null,
+     "evento": {
+      "valor": "recessao",
+      "trecho": "evaluating recession risks in OECD countries",
+      "local": "resumo",
+      "trecho_verificado": false,
+      "usar_como_evidencia": false
+     },
+     "definicao_evento": null,
+     "indicadores": [],
+     "metodo": {
+      "valor": "Comparação de métodos de machine learning convencionais com algoritmo 'Doombot' que usa força bruta para testar combinações de variáveis e impõe restrições narrativas; teste out-of-sample com janela rolante incluindo crise financeira global",
+      "trecho": "compares models selected by conventional machine-learning methods with a customised algorithm, ‘Doombot’, which uses ‘brute force’ to test combinations of variables and imposes restrictions so that predictions are consistent with a coherent economic narrative",
+      "local": "resumo",
+      "trecho_verificado": true,
+      "usar_como_evidencia": true
+     },
+     "desempenho": null,
+     "fora_da_amostra": {
+      "valor": "sim",
+      "trecho": "emphasis on out-of-sample testing using a rolling origin, including a window for the Global Financial Crisis",
+      "local": "resumo",
+      "trecho_verificado": true,
+      "usar_como_evidencia": true
+     },
+     "serve_24_48m": "nao_informado",
+     "justificativa_horizonte": null,
+     "causas_da_crise": [],
+     "anotacoes": [
+      {
+       "tipo": "surpresa",
+       "texto": "O algoritmo Doombot, mesmo com restrições adicionais, supera métodos de machine learning sem restrições em desempenho out-of-sample.",
+       "especulacao": false,
+       "trecho": "Despite the imposition of additional restrictions, Doombot is found to the best performing algorithm",
+       "local": "resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "mecanismo",
+       "texto": "Restrições de julgamento impõem narrativa econômica coerente, mitigando a crítica de 'caixa preta' do machine learning.",
+       "especulacao": false,
+       "trecho": "these constraints provide a more coherent economic narrative and so mitigate the common ‘black box’ criticism of machine-learning methods",
+       "local": "resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "pergunta_aberta",
+       "texto": "Quais variáveis financeiras e de ciclo de negócios específicas foram testadas nas combinações de força bruta?",
+       "especulacao": true,
+       "trecho": "explains recession risks using a variety of financial and business cycle variables",
+       "local": "resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "ideia_indicador",
+       "texto": "Testar combinações de variáveis com restrições narrativas pode ser replicado para sistemas de alerta antecipado em outras economias.",
+       "especulacao": true,
+       "trecho": "test combinations of variables and imposes restrictions so that predictions are consistent with a coherent economic narrative",
+       "local": "resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "brasil",
+       "texto": "Aplicação ao Brasil exigiria adaptação do conjunto de variáveis da OECD para contexto emergente.",
+       "especulacao": true,
+       "trecho": "The same algorithms are applied to 20 OECD countries with an emphasis on out-of-sample testing",
+       "local": "resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "analogia",
+       "texto": "Abordagem lembra outros sistemas de alerta baseados em ML, mas com inovação de restrições econômicas explícitas.",
+       "especulacao": true,
+       "trecho": "customised algorithm, ‘Doombot’, which uses ‘brute force’ to test combinations of variables",
+       "local": "resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "contradicao",
+       "texto": "Contrariando a intuição de que restrições reduzem flexibilidade, elas melhoram o desempenho out-of-sample.",
+       "especulacao": false,
+       "trecho": "Further testing confirms the imposition of judgmental constraints tends to improve rather than hinder out-of-sample performance",
+       "local": "resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "se_verdade_entao",
+       "texto": "Se restrições narrativas melhoram previsão, a teoria econômica deve guiar a seleção de features em ML para crises.",
+       "especulacao": true,
+       "trecho": "imposition of judgmental constraints tends to improve rather than hinder out-of-sample performance",
+       "local": "resumo",
+       "trecho_verificado": true
+      }
+     ],
+     "_titulo": "Doombot versus other machine-learning methods for evaluating recession risks in OECD countries",
+     "evento_normalizado": "recessao",
+     "ajustes_codigo": [],
+     "_trechos": 4,
+     "_trechos_ok": 3,
+     "_anot_trechos": 8,
+     "_anot_trechos_ok": 8
+    },
+    "modelo": "crowllm:nemotron-3-ultra-550b-a55b:free",
     "nivel": "resumo"
    }
   },
@@ -18145,6 +18792,153 @@
      "_anot_trechos_ok": 5
     },
     "modelo": "tokenharbor:deepseek-v4.1-flash:free",
+    "nivel": "texto_completo_recortado"
+   },
+   "crowllm": {
+    "dados": {
+     "trata_do_tema": false,
+     "pais_amostra": {
+      "valor": "Australia, Canada, France, Great-Britain, Italy, Japan, Norway, Sweden, United States",
+      "trecho": "The underlying panel of the study consists of nine industrialized countries: Australia, Canada, France, Great-Britain, Italy, Japan, Norway, Sweden, and United States.",
+      "local": "[p.28]",
+      "trecho_verificado": true,
+      "usar_como_evidencia": true
+     },
+     "periodo_amostra": {
+      "valor": "1953-2008",
+      "trecho": "The baseline dataset covers the period from 1953 to 2008.",
+      "local": "[p.28]",
+      "trecho_verificado": true,
+      "usar_como_evidencia": true
+     },
+     "evento": {
+      "valor": "outro",
+      "trecho": "Figure 3.1 presents the results of my baseline specification. It shows the cumulative effects on GDP and private consumption from year 0 to year 4 in response to a fiscal consolidation shock",
+      "local": "[p.81]",
+      "trecho_verificado": false,
+      "usar_como_evidencia": false
+     },
+     "definicao_evento": {
+      "valor": "Cumulative response of GDP and private consumption over 0-4 years after a fiscal consolidation shock normalized to 1% of GDP CAPB increase",
+      "trecho": "The respective responses are normalized so that the CAPB rises by 1% of GDP in year 0.",
+      "local": "[p.81]",
+      "trecho_verificado": true,
+      "usar_como_evidencia": true
+     },
+     "indicadores": [
+      {
+       "nome": "private debt-to-GDP ratio",
+       "antecedencia_meses": 0,
+       "horizonte_classe": "H0",
+       "trecho": "Private debt to GDP End-of-year amount of outstanding domestic currency lending by domestic banks to domestic households and nonfinancial corporations to GDP",
+       "local": "[p.105]",
+       "trecho_verificado": false,
+       "usar_como_evidencia": false
+      }
+     ],
+     "metodo": {
+      "valor": "Local projections with state-dependent effects (high vs low private debt) and narrative fiscal consolidation shocks",
+      "trecho": "I combine the approach suggested by Jordà and Taylor (2016) with the forecast error-approach proposed by Auerbach and Gorodnichenko (2012).",
+      "local": "[p.83]",
+      "trecho_verificado": true,
+      "usar_como_evidencia": true
+     },
+     "desempenho": {
+      "valor": "GDP and consumption responses significantly larger in high private debt states; differences significant for 3 of 5 years for GDP and all 5 years for consumption",
+      "trecho": "The response differences in GDP and private consumption are statistically significant for most of the periods. For GDP the differences are significant for 3 out of the 5 years, while they are significant for all 5 periods when inspecting the changes in private consumption.",
+      "local": "[p.82]",
+      "trecho_verificado": true,
+      "usar_como_evidencia": true
+     },
+     "fora_da_amostra": {
+      "valor": "nao_informado",
+      "trecho": "",
+      "local": ""
+     },
+     "serve_24_48m": "nao",
+     "justificativa_horizonte": {
+      "valor": "Study tests fiscal consolidation effects over 0-4 years conditional on contemporaneous private debt state, not indicators predicting recession/crisis 24-48 months ahead",
+      "trecho": "Figure 3.1 presents the results of my baseline specification. It shows the cumulative effects on GDP and private consumption from year 0 to year 4 in response to a fiscal consolidation shock",
+      "local": "[p.81]",
+      "trecho_verificado": false,
+      "usar_como_evidencia": false
+     },
+     "causas_da_crise": [],
+     "anotacoes": [
+      {
+       "tipo": "mecanismo",
+       "texto": "O estudo sugere que alto endividamento privado amplifica os efeitos contracionistas da consolidação fiscal, pois o consumo cai mais forte quando as famílias estão alavancadas.",
+       "especulacao": false,
+       "trecho": "When private debt is below average, GDP shows a mild and insignificant reduction. Contrary, fiscal consolidations undertaken when private leverage is high lead to a significant decline in GDP",
+       "local": "[p.81]",
+       "trecho_verificado": false
+      },
+      {
+       "tipo": "surpresa",
+       "texto": "Consolidações fiscais baseadas em aumento de impostos têm efeitos muito mais negativos no PIB em estados de alto endividamento privado do que consolidações baseadas em cortes de gastos.",
+       "especulacao": false,
+       "trecho": "Tax-based −5.20∗∗∗ −0.59 −4.85∗∗∗ −1.37. Spending-based −0.72∗∗ −0.21 −1.38∗∗∗ −0.32",
+       "local": "[p.89]",
+       "trecho_verificado": false
+      },
+      {
+       "tipo": "contradicao",
+       "texto": "Ao contrário do objetivo de reduzir dívida pública, a austeridade em cenários de alto endividamento privado aumenta a dívida pública em mais de 4 p.p. ao final do horizonte.",
+       "especulacao": false,
+       "trecho": "In high private debt states, the public debt burden shows a persistent and significant increase which accumulates to a rise of more than 4 percentage points at the end of the forecast horizon.",
+       "local": "[p.92]",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "pergunta_aberta",
+       "texto": "Por que o investimento privado reage negativamente apenas em estados de alto endividamento privado, dado que o endividamento das famílias não deveria afetar diretamente decisões de investimento das firmas?",
+       "especulacao": true,
+       "trecho": "Private investment increases slightly when the consolidation is undertaken in a period of low private debt. However, this increase is not statistically significant. In high private debt states, investment decreases significantly by more than 2% in the first two years.",
+       "local": "[p.89]",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "ideia_indicador",
+       "texto": "A razão dívida privada/PIB poderia servir como indicador de vulnerabilidade para avaliar o custo macroeconômico de políticas de austeridade, não necessariamente para prever crises.",
+       "especulacao": true,
+       "trecho": "The result of private debt-dependent costs of fiscal consolidations is robust to different definitions of private debt overhang.",
+       "local": "[p.85]",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "brasil",
+       "texto": "Para o Brasil, onde a dívida das famílias subiu nos últimos anos, o estudo alerta que eventuais ajustes fiscais podem ter efeitos recessivos mais fortes se o endividamento privado estiver elevado.",
+       "especulacao": true,
+       "trecho": "fiscal consolidations implemented in high private debt states are always a drag on private economic activity, irrespective of the state of the business cycle or the government debt level.",
+       "local": "[p.92]",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "sinal_cotidiano",
+       "texto": "Quando famílias estão muito endividadas, até anúncios de aumento de impostos ou corte de benefícios geram queda imediata no consumo, pois as famílias antecipam menor renda disponível.",
+       "especulacao": true,
+       "trecho": "Private consumption expenditures do not show a significant change in a low debt state. However, in a high private debt state consumption falls significantly such that expenditures are 3% lower after five years.",
+       "local": "[p.81]",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "analogia",
+       "texto": "O padrão encontrado se assemelha à crise europeia pós-2010, onde países com alto endividamento privado (Espanha, Irlanda) sofreram contrações mais severas sob austeridade.",
+       "especulacao": true,
+       "trecho": "Similar long-lasting, but non-permanent, negative effects of fiscal consolidations are found by Alesina and Ardagna (2010), Guajardo, Leigh, and Pescatori (2014), and Jordà and Taylor (2016).",
+       "local": "[p.81]",
+       "trecho_verificado": true
+      }
+     ],
+     "_titulo": "Household debt and the macroeconomy",
+     "evento_normalizado": "outro",
+     "ajustes_codigo": [],
+     "_trechos": 8,
+     "_trechos_ok": 5,
+     "_anot_trechos": 8,
+     "_anot_trechos_ok": 6
+    },
+    "modelo": "crowllm:nemotron-3-ultra-550b-a55b:free",
     "nivel": "texto_completo_recortado"
    }
   },
@@ -21784,6 +22578,131 @@
     },
     "modelo": "crowllm:nemotron-3-ultra-550b-a55b:free",
     "nivel": "resumo"
+   },
+   "nvidia": {
+    "dados": {
+     "trata_do_tema": false,
+     "pais_amostra": null,
+     "periodo_amostra": null,
+     "evento": {
+      "valor": "outro",
+      "trecho": "housing bubble bursts",
+      "local": "Resumo",
+      "trecho_verificado": false,
+      "usar_como_evidencia": false
+     },
+     "definicao_evento": null,
+     "indicadores": [],
+     "metodo": {
+      "valor": "Experimentos para identificar efeitos de tratamento de quatro features de ML: nao-linearidades, regularizacao, validacao cruzada e funcao de perda alternativa, em ambientes data-rich e data-poor",
+      "trecho": "We distinguish four so‐called features (nonlinearities, regularization, cross‐validation, and alternative loss function) and study their behavior in both the data‐rich and data‐poor environments. To do so, we design experiments that allow to identify the “treatment” effects of interest.",
+      "local": "Resumo",
+      "trecho_verificado": true,
+      "usar_como_evidencia": true
+     },
+     "desempenho": null,
+     "fora_da_amostra": null,
+     "serve_24_48m": "nao_informado",
+     "justificativa_horizonte": {
+      "valor": "O estudo nao testa horizonte de previsao para recessao ou crise macrofinanceira; foca em ganhos de previsao macroeconomica geral associados a incerteza, estresse financeiro e estouro de bolha imobiliaria",
+      "trecho": "The forecasting gains of nonlinear techniques are associated with high macroeconomic uncertainty, financial stress and housing bubble bursts.",
+      "local": "Resumo",
+      "trecho_verificado": true,
+      "usar_como_evidencia": true
+     },
+     "causas_da_crise": [],
+     "anotacoes": [
+      {
+       "tipo": "surpresa",
+       "texto": "A nao-linearidade e apontada como o verdadeiro 'game changer' para previsao macroeconomica, superando regularizacao e validacao cruzada como fontes de ganho do ML.",
+       "especulacao": false,
+       "trecho": "nonlinearity is the true game changer for macroeconomic prediction",
+       "local": "Resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "mecanismo",
+       "texto": "Os ganhos de tecnicas nao-lineares de ML surgem especificamente em periodos de alta incerteza macroeconomica, estresse financeiro e estouro de bolhas imobiliarias.",
+       "especulacao": false,
+       "trecho": "forecasting gains of nonlinear techniques are associated with high macroeconomic uncertainty, financial stress and housing bubble bursts",
+       "local": "Resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "contradicao",
+       "texto": "O modelo de fatores padrao continua sendo a melhor regularizacao, contrariando a expectativa de que metodos de ML superariam abordagens classicas de reducao de dimensionalidade.",
+       "especulacao": false,
+       "trecho": "the standard factor model remains the best regularization",
+       "local": "Resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "ideia_indicador",
+       "texto": "A deteccao de regimes nao-lineares via ML poderia servir como indicador antecedente de periodos de estresse financeiro e estouro de bolhas.",
+       "especulacao": true,
+       "trecho": "",
+       "local": "Resumo",
+       "trecho_verificado": null
+      },
+      {
+       "tipo": "pergunta_aberta",
+       "texto": "Quais variaveis macroeconomicas especificas se beneficiam mais da nao-linearidade do ML durante episodios de crise financeira?",
+       "especulacao": true,
+       "trecho": "",
+       "local": "Resumo",
+       "trecho_verificado": null
+      },
+      {
+       "tipo": "analogia",
+       "texto": "A utilidade da nao-linearidade do ML em crises lembra a importancia de modelos de mudanca de regime para capturar dinamicas nao-lineares em crises bancarias e cambiais.",
+       "especulacao": true,
+       "trecho": "",
+       "local": "Resumo",
+       "trecho_verificado": null
+      },
+      {
+       "tipo": "sinal_cotidiano",
+       "texto": "Quando bolhas imobiliarias estouram, modelos lineares falham sistematicamente, mas tecnicas de ML com nao-linearidades capturam a dinamica abrupta.",
+       "especulacao": false,
+       "trecho": "housing bubble bursts. Furthermore, ML nonlinearities are helpful",
+       "local": "Resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "se_verdade_entao",
+       "texto": "Se a nao-linearidade e a chave, a selecao de indicadores para alerta precoce deve priorizar variaveis com relacoes nao-lineares conhecidas com crises, como credito/PIB e spreads.",
+       "especulacao": true,
+       "trecho": "",
+       "local": "Resumo",
+       "trecho_verificado": null
+      },
+      {
+       "tipo": "brasil",
+       "texto": "Para o Brasil, a nao-linearidade do ML pode melhorar previsoes em ciclos de commodities e periodos de incerteza politica, onde relacoes lineares se rompem.",
+       "especulacao": true,
+       "trecho": "",
+       "local": "Resumo",
+       "trecho_verificado": null
+      },
+      {
+       "tipo": "agro",
+       "texto": "Tecnicas nao-lineares de ML poderiam capturar melhor os efeitos de boom-bust de precos de commodities sobre credito rural e renda agricola do que modelos lineares.",
+       "especulacao": true,
+       "trecho": "",
+       "local": "Resumo",
+       "trecho_verificado": null
+      }
+     ],
+     "_titulo": "How is machine learning useful for macroeconomic forecasting?",
+     "evento_normalizado": "outro",
+     "ajustes_codigo": [],
+     "_trechos": 3,
+     "_trechos_ok": 2,
+     "_anot_trechos": 4,
+     "_anot_trechos_ok": 4
+    },
+    "modelo": "nvidia:nvidia/nemotron-3-ultra-550b-a55b",
+    "nivel": "resumo"
    }
   },
   "motivo": "melhor_da_causa:politica_instituicoes"
@@ -22188,7 +23107,10 @@
     "nivel": "resumo"
    }
   },
-  "motivo": "melhor_da_causa:politica_instituicoes"
+  "motivo": "melhor_da_causa:politica_instituicoes",
+  "falhas": {
+   "nvidia": 1
+  }
  },
  "N0633": {
   "leituras": {
@@ -22569,6 +23491,141 @@
     },
     "modelo": "crowllm:nemotron-3-ultra-550b-a55b:free",
     "nivel": "resumo"
+   },
+   "nvidia": {
+    "dados": {
+     "trata_do_tema": false,
+     "pais_amostra": {
+      "valor": "Argentina e Uruguay",
+      "trecho": "crisis bancarias en Argentina y Uruguay a principios del siglo xxi",
+      "local": "Resumo",
+      "trecho_verificado": true,
+      "usar_como_evidencia": true
+     },
+     "periodo_amostra": {
+      "valor": "início do século XXI",
+      "trecho": "a principios del siglo xxi",
+      "local": "Resumo",
+      "trecho_verificado": true,
+      "usar_como_evidencia": true
+     },
+     "evento": {
+      "valor": "crise_bancaria",
+      "trecho": "crisis bancarias en Argentina y Uruguay",
+      "local": "Resumo",
+      "trecho_verificado": true,
+      "usar_como_evidencia": true
+     },
+     "definicao_evento": null,
+     "indicadores": [],
+     "metodo": {
+      "valor": "análise histórica das crises bancárias",
+      "trecho": "mediante un análisis histórico de las crisis bancarias",
+      "local": "Resumo",
+      "trecho_verificado": true,
+      "usar_como_evidencia": true
+     },
+     "desempenho": null,
+     "fora_da_amostra": {
+      "valor": "nao_informado",
+      "trecho": "El objetivo de este artículo es subrayar la naturaleza contracíclica de la banca pública comercial. Esto se hará mediante un análisis histórico de las crisis bancarias",
+      "local": "Resumo",
+      "trecho_verificado": true,
+      "usar_como_evidencia": true
+     },
+     "serve_24_48m": "nao",
+     "justificativa_horizonte": {
+      "valor": "O estudo não testa indicadores preditivos com horizonte de previsão; faz análise histórica do papel da banca pública durante crises bancárias na Argentina e Uruguai no início do século XXI.",
+      "trecho": "El objetivo de este artículo es subrayar la naturaleza contracíclica de la banca pública comercial. Esto se hará mediante un análisis histórico de las crisis bancarias en Argentina y Uruguay a principios del siglo xxi",
+      "local": "Resumo",
+      "trecho_verificado": true,
+      "usar_como_evidencia": true
+     },
+     "causas_da_crise": [],
+     "anotacoes": [
+      {
+       "tipo": "mecanismo",
+       "texto": "O texto sugere que a banca pública no Uruguai minimizou riscos do sistema financeiro que em parte provocaram a crise de 2002, indicando um mecanismo preventivo.",
+       "especulacao": false,
+       "trecho": "jugó un papel fundamental en la minimización de los riesgos del sistema financiero que en parte provocaron la crisis de 2002",
+       "local": "Resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "outro",
+       "texto": "Na Argentina a banca pública foi crucial na resolução da crise, enquanto no Uruguai teve papel menor na resolução mas fundamental na prevenção, mostrando papéis assimétricos em países vizinhos.",
+       "especulacao": false,
+       "trecho": "en Argentina varios actores cruciales dentro de las exitosas políticas de resolución de crisis y de reestructuración financiera; mientras en Uruguay, la banca pública comercial tuvo un papel menor durante la fase de resolución de la crisis",
+       "local": "Resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "pergunta_aberta",
+       "texto": "Por que a banca pública assumiu papéis tão diferentes na resolução de crises em dois países sul-americanos com crises bancárias contemporâneas?",
+       "especulacao": true,
+       "trecho": "en Argentina varios actores cruciales dentro de las exitosas políticas de resolución de crisis y de reestructuración financiera; mientras en Uruguay, la banca pública comercial tuvo un papel menor durante la fase de resolución de la crisis",
+       "local": "Resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "ideia_indicador",
+       "texto": "A natureza contracíclica da banca pública comercial poderia ser monitorada como indicador de resiliência do sistema financeiro ante choques.",
+       "especulacao": true,
+       "trecho": "subrayar la naturaleza contracíclica de la banca pública comercial",
+       "local": "Resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "brasil",
+       "texto": "O Brasil possui grandes bancos públicos (BNDES, Caixa, Banco do Brasil) que frequentemente atuam de forma contracíclica; uma análise similar poderia revelar seu papel em crises passadas e futuras.",
+       "especulacao": true,
+       "trecho": "naturaleza contracíclica de la banca pública comercial",
+       "local": "Resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "sinal_cotidiano",
+       "texto": "Observadores atentos notariam que bancos públicos aumentam crédito em recessões, sinalizando resposta de política e possivelmente amortecendo a queda da atividade.",
+       "especulacao": true,
+       "trecho": "naturaleza contracíclica de la banca pública comercial",
+       "local": "Resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "outro",
+       "texto": "Se a banca pública minimiza riscos sistêmicos que provocam crises, então fortalecer sua governança e capitalização poderia reduzir a frequência de crises bancárias.",
+       "especulacao": true,
+       "trecho": "minimización de los riesgos del sistema financiero que en parte provocaron la crisis de 2002",
+       "local": "Resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "analogia",
+       "texto": "A crise uruguaia de 2002 lembra outras crises de mercados emergentes onde paradas súbitas e colapsos bancários interagem, como a asiática de 1997.",
+       "especulacao": true,
+       "trecho": "que en parte provocaron la crisis de 2002",
+       "local": "Resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "surpresa",
+       "texto": "Surpreende que no Uruguai a banca pública tenha tido papel menor na resolução da crise, mas fundamental na prevenção dos riscos que a causaram, contrariando a expectativa de protagonismo em ambas as fases.",
+       "especulacao": false,
+       "trecho": "papel menor durante la fase de resolución de la crisis, pero jugó un papel fundamental en la minimización de los riesgos",
+       "local": "Resumo",
+       "trecho_verificado": true
+      }
+     ],
+     "_titulo": "El papel de la banca pública en las crisis financieras de Argentina y Uruguay",
+     "evento_normalizado": "crise_bancaria",
+     "ajustes_codigo": [],
+     "_trechos": 6,
+     "_trechos_ok": 6,
+     "_anot_trechos": 9,
+     "_anot_trechos_ok": 9
+    },
+    "modelo": "nvidia:nvidia/nemotron-3-ultra-550b-a55b",
+    "nivel": "resumo"
    }
   },
   "motivo": "melhor_da_causa:politica_instituicoes"
@@ -22875,7 +23932,7 @@
   "motivo": "melhor_da_causa:politica_instituicoes",
   "falhas": {
    "sealion": 1,
-   "nvidia": 1
+   "nvidia": 2
   }
  },
  "S0154": {
@@ -23129,7 +24186,7 @@
   "motivo": "melhor_da_causa:energia_clima_pandemia",
   "falhas": {
    "sealion": 1,
-   "nvidia": 2
+   "nvidia": 3
   }
  },
  "S0849": {
@@ -23346,7 +24403,7 @@
   "motivo": "melhor_da_causa:energia_clima_pandemia",
   "falhas": {
    "sealion": 1,
-   "nvidia": 2
+   "nvidia": 3
   }
  },
  "N0999": {
@@ -23635,7 +24692,7 @@
   },
   "motivo": "melhor_da_causa:produtividade_estrutura",
   "falhas": {
-   "sealion": 1
+   "sealion": 2
   }
  },
  "N0978": {
@@ -23967,7 +25024,7 @@
   },
   "motivo": "melhor_da_causa:produtividade_estrutura",
   "falhas": {
-   "sealion": 1
+   "sealion": 2
   }
  },
  "N0918": {
@@ -24212,8 +25269,8 @@
   },
   "motivo": "melhor_da_causa:produtividade_estrutura",
   "falhas": {
-   "sealion": 1,
-   "nvidia": 2
+   "sealion": 2,
+   "nvidia": 3
   }
  }
 }
