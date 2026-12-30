@@ -72070,5 +72070,338 @@
    ],
    "erros": []
   }
+ },
+ "N0758": {
+  "A": {
+   "dados": {
+    "trata_do_tema": false,
+    "pais_amostra": null,
+    "periodo_amostra": null,
+    "evento": {
+     "valor": "outro",
+     "trecho": "financial intermediaries or banks borrow from the world market",
+     "local": "Resumo",
+     "trecho_verificado": true,
+     "usar_como_evidencia": true
+    },
+    "definicao_evento": null,
+    "indicadores": [],
+    "metodo": null,
+    "desempenho": null,
+    "fora_da_amostra": null,
+    "serve_24_48m": "nao",
+    "justificativa_horizonte": {
+     "valor": "O texto descreve um modelo teórico sobre política monetária e não testa a precedência de indicadores para recessões em janelas de 24 a 48 meses.",
+     "trecho": "We analyze conventional and unconventional monetary policies in a dynamic small open-economy model",
+     "local": "Resumo",
+     "trecho_verificado": true,
+     "usar_como_evidencia": true
+    },
+    "_titulo": "Financial Frictions and Unconventional Monetary Policy in Emerging Economies",
+    "evento_normalizado": "outro",
+    "ajustes_codigo": [],
+    "_trechos": 2,
+    "_trechos_ok": 2
+   },
+   "modelo": "agnes:agnes-3.0-flash",
+   "provedor": "agnes",
+   "erros": [
+    "opper:gemini/gemma-4-31b HTTP 429: {\"error\":{\"code\":\"rate_limit_error\",\"message\":\"Free models are capped at 50 requ",
+    "typhoon:typhoon-v2.5-30b-a3b-instruct resposta invalida: falta serve_24_48m",
+    "zai:glm-4.7-flash HTTP 429: {\"error\":{\"code\":\"1305\",\"message\":\"The service may be temporarily overloaded, pl"
+   ],
+   "nivel": "resumo"
+  }
+ },
+ "N0954": {
+  "A": {
+   "dados": {
+    "trata_do_tema": false,
+    "pais_amostra": null,
+    "periodo_amostra": null,
+    "evento": {
+     "valor": "outro",
+     "trecho": "Queda de preco de ativos, estouro de bolha ou bust de PRECOS DE IMOVEIS, sozinhos, NAO sao esse evento: nesse caso evento = \"outro\" e serve_24_48m NUNCA pode ser \"sim\".",
+     "local": "Titulo",
+     "trecho_verificado": false,
+     "usar_como_evidencia": false
+    },
+    "definicao_evento": null,
+    "indicadores": [],
+    "metodo": null,
+    "desempenho": null,
+    "fora_da_amostra": {
+     "valor": "nao_informado",
+     "trecho": "El estudio se enfoca en examinar el efecto de las políticas monetarias no convencionales en el ciclo económico, explorando su conexión con las fases del ciclo y su correlación con indicadores macroeconómicos clave.",
+     "local": "Resumo",
+     "trecho_verificado": true,
+     "usar_como_evidencia": true
+    },
+    "serve_24_48m": "nao",
+    "justificativa_horizonte": {
+     "valor": "O texto não testa explicitamente um horizonte de 24 a 48 meses entre o indicador e o início da recessão ou crise macrofinanceira, nem menciona janela acumulada que cubra esse intervalo.",
+     "trecho": "El estudio se enfoca en examinar el efecto de las políticas monetarias no convencionales en el ciclo económico, explorando su conexión con las fases del ciclo y su correlación con indicadores macroeconómicos clave.",
+     "local": "Resumo",
+     "trecho_verificado": true,
+     "usar_como_evidencia": true
+    },
+    "_titulo": "Impacto de la política monetaria no convencional sobre el ciclo económico",
+    "evento_normalizado": "outro",
+    "ajustes_codigo": [],
+    "_trechos": 3,
+    "_trechos_ok": 2
+   },
+   "modelo": "plugsky:plugsky-lite",
+   "provedor": "plugsky",
+   "erros": [],
+   "nivel": "resumo"
+  }
+ },
+ "N1391": {
+  "A": {
+   "dados": {
+    "trata_do_tema": true,
+    "pais_amostra": {
+     "valor": "Área do Euro (EMU), agregado de 11 países: Áustria, Bélgica, França, Alemanha, Holanda, Itália, Irlanda, Luxemburgo, Portugal, Finlândia e Espanha",
+     "trecho": "This database includes the initial eleven countries: Austria, Belgium, France, Germany, Holland, Italy, Ireland, Luxemburg, Portugal, Finland, and Spain.",
+     "local": "p.17",
+     "trecho_verificado": true,
+     "usar_como_evidencia": true
+    },
+    "periodo_amostra": {
+     "valor": "1970:1 - 2000:4",
+     "trecho": "Using aggregate data for the Euro area over the period 1970:1 - 2000:4, we applied linear regression as well as nonlinear models to examine the predictive accuracy of the term spread-output growth relationship.",
+     "local": "p.2",
+     "trecho_verificado": true,
+     "usar_como_evidencia": true
+    },
+    "evento": {
+     "valor": "recessao",
+     "trecho": "Moreover probit models that use the EMU and US yield spreads are successful in predicting EMU recessions.",
+     "local": "p.2",
+     "trecho_verificado": false,
+     "usar_como_evidencia": false
+    },
+    "definicao_evento": {
+     "valor": "Recessão definida pela regra de Fair (1993): trimestre t está em recessão quando tem crescimento negativo e há pelo menos dois trimestres consecutivos de crescimento negativo na janela de t a t+4. Datas: 1974:4-1975:1, 1980:4-1981:1, 1982:3-1982:4 e 1992:3-1993:2.",
+     "trecho": "quarter t is in recession when it has negative growth and there are at least two consecutive quarters of negative growth in the window from t to t +4.",
+     "local": "p.14",
+     "trecho_verificado": true,
+     "usar_como_evidencia": true
+    },
+    "indicadores": [
+     {
+      "nome": "Term spread (yield spread) da área do Euro (10-year government bond yield menos 3-month interest rate on deposits)",
+      "antecedencia_meses": 3,
+      "horizonte_classe": "H0",
+      "trecho": "Overall the estimation output, as is shown in Table 7, suggests the ability of the Euro area and US yield curves to predict recessions in EMU three quarters ahead.",
+      "local": "p.14",
+      "verificacao": "ok_sem_espacos",
+      "trecho_verificado": true,
+      "usar_como_evidencia": true
+     },
+     {
+      "nome": "US yield spread (term spread dos EUA)",
+      "antecedencia_meses": 3,
+      "horizonte_classe": "H0",
+      "trecho": "Overall the estimation output, as is shown in Table 7, suggests the ability of the Euro area and US yield curves to predict recessions in EMU three quarters ahead.",
+      "local": "p.14",
+      "verificacao": "ok_sem_espacos",
+      "trecho_verificado": true,
+      "usar_como_evidencia": true
+     },
+     {
+      "nome": "Term spread da área do Euro para previsão de crescimento real do PIB (horizontes k = 1 a 12 trimestres)",
+      "antecedencia_meses": null,
+      "horizonte_classe": "HX",
+      "trecho": "We start by specifying linear leading indicator models for the annualized real GDP growth over the next k quarters",
+      "local": "p.5",
+      "trecho_verificado": true,
+      "usar_como_evidencia": true
+     }
+    ],
+    "metodo": {
+     "valor": "Regressão linear e modelos não lineares (change point e threshold) para crescimento do PIB; modelos probit (com e sem defasagem da variável dependente) para probabilidade de recessão; avaliação out-of-sample com MSPE, MAPE e testes de Diebold-Mariano e sign test.",
+     "trecho": "we applied linear regression as well as nonlinear models to examine the predictive accuracy of the term spread-output growth relationship",
+     "local": "p.2",
+     "trecho_verificado": true,
+     "usar_como_evidencia": true
+    },
+    "desempenho": {
+     "valor": "Modelos probit preveem recessões três trimestres à frente; modelo (9) prevê recessões de 1974:4-1975:1, 1980:4-1981:1 e 1982:3-1982:4 com probabilidade acima de 50% e a recessão de 1992 com mais de 80%; modelo (10) produz probabilidades em torno de 70% e melhora o pseudo R2. Out-of-sample: modelo (9) probabilidade de 51,52% no 3º trimestre de 1992 subindo a 88,96% em 1993:2; modelo (10) 57,27% em 1992:3 e máximo de 91,22%.",
+     "trecho": "The models predict three quarters ahead major recessions during the sample period.",
+     "local": "p.15",
+     "trecho_verificado": true,
+     "usar_como_evidencia": true
+    },
+    "fora_da_amostra": {
+     "valor": "sim",
+     "trecho": "We also examine the “out-of-sample” prediction of future recessions and check whether the recession of 1992, when the EMS was disintegrated, could be predicted.",
+     "local": "p.15",
+     "verificacao": "ok_sem_espacos",
+     "trecho_verificado": true,
+     "usar_como_evidencia": true
+    },
+    "serve_24_48m": "nao",
+    "justificativa_horizonte": {
+     "valor": "Para recessão, o estudo testa explicitamente apenas três trimestres à frente (3 meses), abaixo de 24 meses. Para crescimento do PIB, os horizontes vão até 12 trimestres (36 meses), mas o evento previsto é crescimento real, não recessão ou crise macrofinanceira.",
+     "trecho": "The models predict three quarters ahead major recessions during the sample period.",
+     "local": "p.15",
+     "trecho_verificado": true,
+     "usar_como_evidencia": true
+    },
+    "_titulo": "Predicting real growth and the probability of recession in the Euro area using the yield spread",
+    "evento_normalizado": "recessao",
+    "ajustes_codigo": [],
+    "_trechos": 11,
+    "_trechos_ok": 10
+   },
+   "modelo": "tokenharbor:deepseek-v4.1-flash:free",
+   "provedor": "tokenharbor",
+   "erros": [],
+   "nivel": "texto_completo_recortado"
+  }
+ },
+ "N0869": {
+  "A": {
+   "dados": {
+    "trata_do_tema": true,
+    "pais_amostra": {
+     "valor": "20 advanced economies",
+     "trecho": "Using panel data on 20 advanced economies between the years 1980-2014",
+     "local": "[p.2]",
+     "trecho_verificado": true,
+     "usar_como_evidencia": true
+    },
+    "periodo_amostra": {
+     "valor": "1980-2014",
+     "trecho": "between the years 1980-2014",
+     "local": "[p.2]",
+     "trecho_verificado": true,
+     "usar_como_evidencia": true
+    },
+    "evento": {
+     "valor": "recessao",
+     "trecho": "financial instability and crisis",
+     "local": "[p.1]",
+     "trecho_verificado": true,
+     "usar_como_evidencia": true
+    },
+    "definicao_evento": {
+     "valor": "credit booms have been associated with financial instability and crisis for as long as 800 years",
+     "trecho": "credit booms have been associated with financial instability and crisis for as long as 800 years",
+     "local": "[p.1]",
+     "trecho_verificado": true,
+     "usar_como_evidencia": true
+    },
+    "indicadores": [
+     {
+      "nome": "public debt growth",
+      "antecedencia_meses": null,
+      "horizonte_classe": "H2",
+      "trecho": "public debt growth seems to pose a larger problem for economic growth in the short-term",
+      "local": "[p.34]",
+      "trecho_verificado": true,
+      "usar_como_evidencia": true
+     },
+     {
+      "nome": "household debt growth",
+      "antecedencia_meses": null,
+      "horizonte_classe": "H3",
+      "trecho": "household debt growth pose a larger problem for growth in the longer run compared to the short run",
+      "local": "[p.34]",
+      "trecho_verificado": true,
+      "usar_como_evidencia": true
+     },
+     {
+      "nome": "corporate debt growth",
+      "antecedencia_meses": null,
+      "horizonte_classe": "H3",
+      "trecho": "corporate debt affects growth negatively, mainly through the capital channel",
+      "local": "[p.34]",
+      "trecho_verificado": true,
+      "usar_como_evidencia": true
+     },
+     {
+      "nome": "total private debt growth",
+      "antecedencia_meses": null,
+      "horizonte_classe": "H3",
+      "trecho": "growth of total private debt growth seems to be driven by household debt",
+      "local": "[p.34]",
+      "trecho_verificado": false,
+      "usar_como_evidencia": false
+     },
+     {
+      "nome": "total debt growth",
+      "antecedencia_meses": null,
+      "horizonte_classe": "H2",
+      "trecho": "there is a relationship between both public and private debt and growth",
+      "local": "[p.2]",
+      "trecho_verificado": true,
+      "usar_como_evidencia": true
+     },
+     {
+      "nome": "credit to households",
+      "antecedencia_meses": null,
+      "horizonte_classe": "H2",
+      "trecho": "credit to households",
+      "local": "[p.4]",
+      "trecho_verificado": false,
+      "usar_como_evidencia": false
+     },
+     {
+      "nome": "credit to non-financial corporations",
+      "antecedencia_meses": null,
+      "horizonte_classe": "H2",
+      "trecho": "credit to non-financial corporations",
+      "local": "[p.4]",
+      "trecho_verificado": true,
+      "usar_como_evidencia": true
+     }
+    ],
+    "metodo": {
+     "valor": "system GMM estimator and a bias corrected OLS estimator",
+     "trecho": "estimated using both a system GMM estimator and a bias corrected OLS estimator",
+     "local": "[p.2]",
+     "trecho_verificado": true,
+     "usar_como_evidencia": true
+    },
+    "desempenho": {
+     "valor": "negative nonlinear relationships between growth of public and private debt and GDP growth",
+     "trecho": "reductions of debt are associated with higher GDP growth, while debt accumulation is associated with lower GDP growth",
+     "local": "[p.2]",
+     "trecho_verificado": true,
+     "usar_como_evidencia": true
+    },
+    "fora_da_amostra": {
+     "valor": "nao_informado",
+     "trecho": "null",
+     "local": "null",
+     "trecho_verificado": false,
+     "usar_como_evidencia": false
+    },
+    "serve_24_48m": "nao",
+    "justificativa_horizonte": {
+     "valor": "The study tests short-term and long-term effects using annual data and 5-year non-overlapping averages. No explicit 24-48 month horizon test is described for specific recession/crisis events. Horizons are H0-H3 based on data frequency, not a fixed 24-48 month window for crisis prediction.",
+     "trecho": "Both short- and long-term effects are considered in the model.",
+     "local": "[p.2]",
+     "trecho_verificado": true,
+     "usar_como_evidencia": true
+    },
+    "_titulo": "Government, Household and Corporate Debt - The Effect on Growth",
+    "evento_normalizado": "recessao",
+    "ajustes_codigo": [],
+    "_trechos": 15,
+    "_trechos_ok": 12
+   },
+   "modelo": "flm:auto",
+   "provedor": "flm",
+   "erros": [
+    "sealion:aisingapore/Nemotron-SEA-LION-v4.8-120B-A12B resposta invalida: falta serve_24_48m",
+    "sealion:aisingapore/Qwen-SEA-LION-v5-27B watchdog 60s exceeded",
+    "sealion:aisingapore/Qwen-SEA-LION-v5-397B-A17B-Plus-NVFP4 watchdog 60s exceeded"
+   ],
+   "nivel": "texto_completo_recortado"
+  }
  }
 }
