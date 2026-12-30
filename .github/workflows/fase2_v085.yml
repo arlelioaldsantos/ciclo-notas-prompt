@@ -1,6 +1,8 @@
 name: fase2-v085
 on:
   workflow_dispatch:
+  schedule:
+    - cron: '20 0 * * *'   # 21:20 Brasilia, depois da renovacao das cotas gratuitas
 permissions:
   contents: write
   actions: write
