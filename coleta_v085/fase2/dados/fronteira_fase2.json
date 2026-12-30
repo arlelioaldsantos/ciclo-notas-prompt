@@ -5218,6 +5218,199 @@
     },
     "modelo": "crowllm:nemotron-3-ultra-550b-a55b:free",
     "nivel": "resumo"
+   },
+   "nvidia": {
+    "dados": {
+     "trata_do_tema": true,
+     "pais_amostra": {
+      "valor": "18 países: centros financeiros avançados, exportadores de commodities, hubs de manufatura, emergentes endividados",
+      "trecho": "applied across an 18-country panel, strategically categorized into advanced financial centers, commodity exporters, global manufacturing hubs, and debt-distressed emerging markets",
+      "local": "Resumo",
+      "trecho_verificado": true,
+      "usar_como_evidencia": true
+     },
+     "periodo_amostra": null,
+     "evento": {
+      "valor": "recessao",
+      "trecho": "Predictive Risk Assessment Modeling for Recession Forecasting with Machine Learning (Random Forest), Markov-Switching VAR (MS-VAR), and Dynamic Probit models",
+      "local": "Resumo",
+      "trecho_verificado": true,
+      "usar_como_evidencia": true
+     },
+     "definicao_evento": null,
+     "indicadores": [
+      {
+       "nome": "Curva de juros invertida",
+       "antecedencia_meses": null,
+       "horizonte_classe": "HX",
+       "trecho": "triggered by inverted yield curves and rising credit spreads enhanced macro-financial testing is activated",
+       "local": "Resumo",
+       "trecho_verificado": true,
+       "usar_como_evidencia": true
+      },
+      {
+       "nome": "Spreads de crédito em alta",
+       "antecedencia_meses": null,
+       "horizonte_classe": "HX",
+       "trecho": "triggered by inverted yield curves and rising credit spreads enhanced macro-financial testing is activated",
+       "local": "Resumo",
+       "trecho_verificado": true,
+       "usar_como_evidencia": true
+      },
+      {
+       "nome": "Preço do petróleo abaixo de US$ 40/bbl",
+       "antecedencia_meses": null,
+       "horizonte_classe": "HX",
+       "trecho": "Monte Carlo simulations indicate an 82% recession risk if oil prices drop below $40/bbl amid high global interest rates",
+       "local": "Resumo",
+       "trecho_verificado": true,
+       "usar_como_evidencia": true
+      },
+      {
+       "nome": "Taxas de juros globais elevadas",
+       "antecedencia_meses": null,
+       "horizonte_classe": "HX",
+       "trecho": "Monte Carlo simulations indicate an 82% recession risk if oil prices drop below $40/bbl amid high global interest rates",
+       "local": "Resumo",
+       "trecho_verificado": true,
+       "usar_como_evidencia": true
+      },
+      {
+       "nome": "Índice de Estresse Financeiro (FSI) customizado",
+       "antecedencia_meses": null,
+       "horizonte_classe": "HX",
+       "trecho": "the study constructs a customized Financial Stress Index (FSI) applied across an 18-country panel",
+       "local": "Resumo",
+       "trecho_verificado": true,
+       "usar_como_evidencia": true
+      },
+      {
+       "nome": "Volatilidade cambial e esgotamento de reservas",
+       "antecedencia_meses": null,
+       "horizonte_classe": "HX",
+       "trecho": "driven by exchange rate volatility and reserve depletion rather than interbank illiquidity",
+       "local": "Resumo",
+       "trecho_verificado": true,
+       "usar_como_evidencia": true
+      }
+     ],
+     "metodo": {
+      "valor": "Múltiplos frameworks de simulação: ABM, CGE, Monte Carlo, Stress Testing macrofinanceiro, ML (Random Forest), MS-VAR, Dynamic Probit, e construção de FSI",
+      "trecho": "the research synthesizes structural frameworks including Simulation Frameworks namely Agent-Based Modeling (ABM) for Behavioral Contagion, Computable General Equilibrium (CGE) for Sectorial Dynamics, Monte Carlo Stochastic Simulation",
+      "local": "Resumo",
+      "trecho_verificado": true,
+      "usar_como_evidencia": true
+     },
+     "desempenho": {
+      "valor": "Simulações Monte Carlo indicam 82% de risco de recessão se petróleo < US$ 40/bbl com juros altos; FSI pico +3,8 a +5,5; agricultura cresce 18% e manufatura/MSMEs 12% em modelo CGE de diversificação",
+      "trecho": "Monte Carlo simulations indicate an 82% recession risk if oil prices drop below $40/bbl amid high global interest rates",
+      "local": "Resumo",
+      "trecho_verificado": true,
+      "usar_como_evidencia": true
+     },
+     "fora_da_amostra": null,
+     "serve_24_48m": "nao_informado",
+     "justificativa_horizonte": null,
+     "causas_da_crise": [
+      "externa_commodities",
+      "cambio",
+      "fiscal_divida",
+      "credito_bancos",
+      "juros_inflacao",
+      "choques_contagio"
+     ],
+     "anotacoes": [
+      {
+       "tipo": "surpresa",
+       "texto": "Exportadores de commodities têm picos de estresse financeiro impulsionados por volatilidade cambial e perda de reservas, não por iliquidez interbancária, o que contraria a narrativa padrão de crises bancárias.",
+       "especulacao": false,
+       "trecho": "driven by exchange rate volatility and reserve depletion rather than interbank illiquidity",
+       "local": "Resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "mecanismo",
+       "texto": "A transmissão varia conforme o modelo econômico: países dependentes de recursos enfrentam inflação importada e desvalorização, enquanto pânicos regionais em economias em desenvolvimento disparam falências bancárias sistêmicas.",
+       "especulacao": false,
+       "trecho": "Transmission mechanisms vary by economic model: resource-dependent states face imported inflation and currency devaluation, while regional panics in developing economies can trigger systemic bank failures (FSI +5.2)",
+       "local": "Resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "brasil",
+       "texto": "O Brasil aparece como exportador de commodities com FSI entre +3,8 e +4,1 em quedas de preços, sugerindo vulnerabilidade a choques de termos de troca, fuga de capitais e necessidade de defesa cambial ativa.",
+       "especulacao": true,
+       "trecho": "commodity exporters (Brazil, Russia, Nigeria) experience FSI peaks between +3.8 and +4.1 during price crashes",
+       "local": "Resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "agro",
+       "texto": "O modelo CGE de diversificação estrutural mostra que a agricultura cresce 18% e absorve mão de obra deslocada, funcionando como amortecedor setorial mesmo em instabilidade extrema do petróleo.",
+       "especulacao": false,
+       "trecho": "a CGE model of structural diversification demonstrates agricultural resilience which grows by 18%, absorbing displaced labor",
+       "local": "Resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "ideia_indicador",
+       "texto": "O FSI customizado por categorias de modelo econômico (centros financeiros, exportadores de commodities, hubs de manufatura, emergentes endividados) pode servir como indicador antecedente setorializado para monitoramento de risco.",
+       "especulacao": true,
+       "trecho": "the study constructs a customized Financial Stress Index (FSI) applied across an 18-country panel, strategically categorized into advanced financial centers, commodity exporters, global manufacturing hubs, and debt-distressed emerging markets",
+       "local": "Resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "se_verdade_entao",
+       "texto": "Se a simulação Monte Carlo acerta ao projetar 82% de chance de recessão com petróleo abaixo de US$ 40 e juros globais altos, então o monitoramento conjunto desses dois fatores seria um sinal de alerta simples e potente para bancos centrais.",
+       "especulacao": true,
+       "trecho": "Monte Carlo simulations indicate an 82% recession risk if oil prices drop below $40/bbl amid high global interest rates",
+       "local": "Resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "contradicao",
+       "texto": "O estudo contesta explicitamente a dependência tradicional de indicadores macroeconômicos defasados e intervenções genéricas, propondo frameworks estruturais e respostas políticas adaptadas a cada modelo econômico.",
+       "especulacao": false,
+       "trecho": "Challenging the traditional reliance on lagging macroeconomic indicators and generic policy interventions, the research synthesizes structural frameworks",
+       "local": "Resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "sinal_cotidiano",
+       "texto": "Curvas de juros invertidas e spreads de crédito em alta disparam testes de estresse macrofinanceiro quando a probabilidade de recessão atinge 30-49%, sinais observáveis em tempo real por qualquer analista de mercado.",
+       "especulacao": false,
+       "trecho": "When recession probabilities hit 30-49% triggered by inverted yield curves and rising credit spreads enhanced macro-financial testing is activated",
+       "local": "Resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "pergunta_aberta",
+       "texto": "O resumo termina abruptamente em 'While advanced economies experience rapid interbank li', deixando incompleta a comparação entre economias avançadas e em desenvolvimento quanto à velocidade de contágio interbancário.",
+       "especulacao": false,
+       "trecho": "While advanced economies experience rapid interbank li",
+       "local": "Resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "analogia",
+       "texto": "A categorização dos 18 países em quatro arquétipos (centros financeiros, exportadores de commodities, hubs de manufatura, emergentes endividados) funciona como uma taxonomia de vulnerabilidades estruturais, semelhante a classificar pacientes por fatores de risco pré-existentes.",
+       "especulacao": true,
+       "trecho": "strategically categorized into advanced financial centers, commodity exporters, global manufacturing hubs, and debt-distressed emerging markets",
+       "local": "Resumo",
+       "trecho_verificado": true
+      }
+     ],
+     "_titulo": "ECONOMIC RECESSIONS: TRIGGERS, TRANSMISSION MECHANISMS, AND STRATEGY FRAMEWORKS OF RESILIENT RECOVERY",
+     "evento_normalizado": "recessao",
+     "ajustes_codigo": [],
+     "_trechos": 10,
+     "_trechos_ok": 10,
+     "_anot_trechos": 10,
+     "_anot_trechos_ok": 10
+    },
+    "modelo": "nvidia:nvidia/nemotron-3-ultra-550b-a55b",
+    "nivel": "resumo"
    }
   },
   "motivo": "evidencia_24_48m",
