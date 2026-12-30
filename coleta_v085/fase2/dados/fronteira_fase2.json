@@ -8446,7 +8446,207 @@
   }
  },
  "S0696": {
-  "leituras": {},
+  "leituras": {
+   "tokenharbor": {
+    "dados": {
+     "trata_do_tema": true,
+     "pais_amostra": {
+      "valor": "Estados Unidos",
+      "trecho": "It’s official, the U.S. entered a recession a year ago in December 2007.",
+      "local": "p.2",
+      "trecho_verificado": true,
+      "usar_como_evidencia": true
+     },
+     "periodo_amostra": {
+      "valor": "1960 a 2008 (dados de crescimento monetário e PIB); episódios de energia de 1947 a 2008",
+      "trecho": "Figure 1 shows the growth rate of the Federal Reserve Board of Governors’ measure of the monetary base, adjusted for reserve requirement changes, since 1960 along with the growth rate of nominal gross domestic product (GDP).",
+      "local": "p.2",
+      "trecho_verificado": true,
+      "usar_como_evidencia": true
+     },
+     "evento": {
+      "valor": "recessao",
+      "trecho": "It’s official, the U.S. entered a recession a year ago in December 2007.",
+      "local": "p.2",
+      "trecho_verificado": true,
+      "usar_como_evidencia": true
+     },
+     "definicao_evento": {
+      "valor": "Datação oficial de recessão pelo NBER (pico em dezembro de 2007, após expansão iniciada em novembro de 2001)",
+      "trecho": "The National Bureau of Economic Research, the official arbiter for dating business cycle developments, announced on December 6, 2008 that the economy had reached a peak in December 2007",
+      "local": "p.2",
+      "trecho_verificado": true,
+      "usar_como_evidencia": true
+     },
+     "indicadores": [
+      {
+       "nome": "Crescimento da base monetária ajustada (Federal Reserve)",
+       "antecedencia_meses": null,
+       "horizonte_classe": "HX",
+       "trecho": "The general picture is that the monetary base slows before or during every major slowing in GDP.",
+       "local": "p.2",
+       "trecho_verificado": true,
+       "usar_como_evidencia": true
+      },
+      {
+       "nome": "Crescimento do M1 ajustado por sweep balances",
+       "antecedencia_meses": null,
+       "horizonte_classe": "HX",
+       "trecho": "The measure of money used for purchases of goods, services and assets, called M1, adjusted for sweep balances that would have otherwise been held in M1, slowed from over 8 percent in 2004 to about 2.5 percent in most of 2005",
+       "local": "p.3",
+       "trecho_verificado": true,
+       "usar_como_evidencia": true
+      },
+      {
+       "nome": "Preço relativo da energia (log do PPI de combustíveis deflacionado pelo deflator do PCE)",
+       "antecedencia_meses": null,
+       "horizonte_classe": "HX",
+       "trecho": "Figure 2 shows an index of the relative price of energy constructed as the logarithm of the producer price index for fuel power and related products deflated by the personal consumption expenditure deflator",
+       "local": "p.4",
+       "trecho_verificado": true,
+       "usar_como_evidencia": true
+      }
+     ],
+     "metodo": {
+      "valor": "Análise narrativa/comparativa de séries históricas (base monetária, PIB nominal, M1, preço relativo da energia) e comparação com episódios anteriores de recessão (1973-75, 1980, 1981-82, 1990-91)",
+      "trecho": "The general picture is that the monetary base slows before or during every major slowing in GDP.",
+      "local": "p.2",
+      "trecho_verificado": true,
+      "usar_como_evidencia": true
+     },
+     "desempenho": null,
+     "fora_da_amostra": null,
+     "serve_24_48m": "nao",
+     "justificativa_horizonte": {
+      "valor": "O estudo não testa horizonte de 24 a 48 meses; a única defasagem quantificada é de dois a três trimestres (6 a 9 meses) entre crescimento monetário e PIB, e o foco é a recessão iniciada em dezembro de 2007",
+      "trecho": "With a lead of two to three quarters, given the size of the recent surge in money growth, nominal and real GDP growth can be expected to accelerate",
+      "local": "p.4",
+      "trecho_verificado": true,
+      "usar_como_evidencia": true
+     },
+     "causas_da_crise": [
+      "juros_inflacao",
+      "energia_clima_pandemia",
+      "credito_bancos"
+     ],
+     "anotacoes": [
+      {
+       "tipo": "contradicao",
+       "texto": "O autor argumenta que a crise financeira não causou a recessão, pois o pior da crise só veio em setembro de 2008, bem depois do início da recessão em dezembro de 2007. Isso inverte a narrativa comum de que a crise financeira precedeu e causou a recessão.",
+       "especulacao": false,
+       "trecho": "This was well after the recession actually began and so is a poor culprit for the cause of the latest recession.",
+       "local": "p.2",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "surpresa",
+       "texto": "O texto atribui a recessão principalmente à desaceleração do crescimento monetário, que já dava sinais desde o final de 2006, e não à crise de crédito. A base monetária teria crescido apenas 1,1% no segundo trimestre de 2008.",
+       "especulacao": false,
+       "trecho": "The slowing continued until monetary base growth reached a mere 1.1 percent rate of growth in the second quarter of 2008.",
+       "local": "p.3",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "mecanismo",
+       "texto": "O texto descreve uma cadeia: desaceleração monetária reforçou a crise de execuções hipotecárias ao interromper a valorização dos imóveis e ao apertar o crédito para compra e refinanciamento de casas.",
+       "especulacao": false,
+       "trecho": "The foreclosure crisis was reinforced by the slowing in money growth that also ended the rapid appreciation which investors had counted on to make their housing investments profitable.",
+       "local": "p.2",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "analogia",
+       "texto": "O autor compara o choque de energia de 2007-08 ao episódio de 1990 (invasão do Kuwait), quando a reversão dos preços do petróleo em cinco meses coincidiu com o fim da recessão. Sugere que a queda rápida do petróleo desde julho de 2008 pode encurtar a recessão atual.",
+       "especulacao": false,
+       "trecho": "So it took an oil price reversal for only 5 months from October to March to end the recession. Oil prices are falling faster in the current recession from their peak in July 2008.",
+       "local": "p.5",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "surpresa",
+       "texto": "Apesar da retórica de estímulo do Fed, o crescimento da base monetária continuou desacelerando durante o primeiro ano da crise financeira. O texto sugere que provisões de crédito privado do Fed vieram à custa do crédito ao governo federal.",
+       "especulacao": false,
+       "trecho": "Unfortunately those provisions came at the expense of the credit the Fed provides to the federal government through purchases of government securities.",
+       "local": "p.3",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "pergunta_aberta",
+       "texto": "O estudo deixa em aberto se a deterioração substancial das condições financeiras, apesar das ações dramáticas do Fed entre setembro e dezembro de 2008, daria à recessão um novo caráter.",
+       "especulacao": false,
+       "trecho": "If financial conditions deteriorate substantially, however, despite the Fed’s dramatic actions from September 2008 to December 2008, then the recession that has had other causes so far would take on a new character.",
+       "local": "p.6",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "ideia_indicador",
+       "texto": "O texto sugere monitorar o preço relativo da energia (PPI de combustíveis deflacionado pelo deflator do PCE) como indicador de pressão recessiva, com a ressalva de que choques desde os anos 1990 tendem a reverter em um a dois anos.",
+       "especulacao": true,
+       "trecho": "Since the mid-1990s there have been several episodes of sharp increases and decreases in energy prices, generally larger than 20 percent in absolute value and lasting usually one to two years.",
+       "local": "p.5",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "se_verdade_entao",
+       "texto": "Se a recessão foi causada principalmente pelo Fed e agravada pelo petróleo, então a aceleração monetária de setembro de 2008 e a queda do petróleo deveriam encerrar a recessão no primeiro ou segundo trimestre de 2009. Isso exige que a crise financeira não tenha efeitos de crédito adicionais relevantes.",
+       "especulacao": true,
+       "trecho": "If the Fed caused the current recession and energy prices made it worse and longer, and if there were no other factors influencing it, then a quick end could be in sight, in the first or second quarter of 2009.",
+       "local": "p.6",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "analogia",
+       "texto": "O autor lembra que, mesmo no melhor cenário, a recuperação após a recessão de 1990-91 foi lenta, a chamada 'jobless recovery', com desemprego subindo de 6,8% para 7,8% quinze meses após o fim da recessão.",
+       "especulacao": false,
+       "trecho": "The unemployment rate of 6.8 percent at the end of the recession in March 1991 actually rose to 7.8 percent 15 months later in July 1992.",
+       "local": "p.6",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "contradicao",
+       "texto": "O texto afirma que não há evidência forte de que o crédito tenha caído mais do que a política monetária sozinha sugeriria, nem de deterioração do patrimônio bancário que induzisse desalavancagem significativa. Isso contrasta com a visão predominante de que a crise de crédito foi o motor da recessão.",
+       "especulacao": false,
+       "trecho": "So far there is no strong evidence that credit has declined more than monetary policy alone might suggest.",
+       "local": "p.6",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "brasil",
+       "texto": "Para o Brasil, a leitura sugere acompanhar a desaceleração monetária e o preço relativo da energia como possíveis sinais antecedentes de recessão, além de observar se choques de petróleo revertem rapidamente como nos episódios pós-1990.",
+       "especulacao": true,
+       "trecho": "",
+       "local": "p.5",
+       "trecho_verificado": null
+      },
+      {
+       "tipo": "agro",
+       "texto": "O agronegócio é sensível ao preço relativo da energia (insumos, combustíveis e fertilizantes) e ao crédito; o texto sugere que choques energéticos de 20% ou mais, com duração de um a dois anos, têm efeitos perceptíveis sobre produto e inflação.",
+       "especulacao": true,
+       "trecho": "In other words, large enough to have noticeable effects on output and inflation, but not usually fully permanent.",
+       "local": "p.5",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "sinal_cotidiano",
+       "texto": "Um observador curioso notaria a queda acentuada dos preços de combustíveis após julho de 2008 e a aceleração abrupta do balanço do Fed nas últimas duas semanas de setembro de 2008, sinais citados no texto como potencialmente decisivos para o fim da recessão.",
+       "especulacao": true,
+       "trecho": "Since early September 2008, the Fed has more than doubled its total assets and the monetary base in an effort to boost total credit in the economy.",
+       "local": "p.3",
+       "trecho_verificado": true
+      }
+     ],
+     "_titulo": "Is the financial crisis causing a recession?",
+     "evento_normalizado": "recessao",
+     "ajustes_codigo": [],
+     "_trechos": 9,
+     "_trechos_ok": 9,
+     "_anot_trechos": 12,
+     "_anot_trechos_ok": 12
+    },
+    "modelo": "tokenharbor:deepseek-v4.1-flash:free",
+    "nivel": "texto_completo"
+   }
+  },
   "motivo": "melhor_da_causa:credito_bancos",
   "falhas": {
    "sealion": 1,
@@ -8455,7 +8655,249 @@
   }
  },
  "N1219": {
-  "leituras": {},
+  "leituras": {
+   "tokenharbor": {
+    "dados": {
+     "trata_do_tema": false,
+     "pais_amostra": {
+      "valor": "Estados Unidos (dados e modelo estimado com dados dos EUA)",
+      "trecho": "This model is a special case of the model estimated in Christiano, Motto and Rostagno (2006) using US data.",
+      "local": "p.18",
+      "trecho_verificado": true,
+      "usar_como_evidencia": true
+     },
+     "periodo_amostra": {
+      "valor": "S&P500 mensal de 1870 até início de 2006; regra de Taylor estimada com dados dos EUA do pós-guerra",
+      "trecho": "Figure 1 displays monthly observations on the S&P500 (converted into real terms using the CPI) for the period 1870 to early 2006.",
+      "local": "p.8",
+      "trecho_verificado": true,
+      "usar_como_evidencia": true
+     },
+     "evento": {
+      "valor": "outro",
+      "trecho": "Note the recent dramatic boom and bust. Two other pronounced “boom-bust” episodes are evident: the one that begins in the early 1920s and busts near the start of the Great Depression",
+      "local": "p.8",
+      "trecho_verificado": true,
+      "usar_como_evidencia": true
+     },
+     "definicao_evento": {
+      "valor": "Ciclos de boom-bust no mercado de ações (S&P500 real), com fase de boom e fase de bust; o bust é associado a fraqueza econômica, incluindo em um caso a maior recessão registrada na história dos EUA, mas o evento previsto pelo indicador é o boom-bust do preço de ações",
+      "trecho": "The boom phase is associated with strong output, employment, consumption and investment, while there is substantial economic weakness (in one case, the biggest recorded recession in US history) in the bust phase.",
+      "local": "p.8",
+      "verificacao": "ok_sem_espacos",
+      "trecho_verificado": true,
+      "usar_como_evidencia": true
+     },
+     "indicadores": [
+      {
+       "nome": "Crescimento do crédito",
+       "antecedencia_meses": null,
+       "horizonte_classe": "HX",
+       "trecho": "In our model, boom-bust episodes are correlated with strong credit growth.",
+       "local": "p.10",
+       "trecho_verificado": true,
+       "usar_como_evidencia": true
+      },
+      {
+       "nome": "Agregados monetários (M2 e outros)",
+       "antecedencia_meses": null,
+       "horizonte_classe": "HX",
+       "trecho": "They show, for example, that credit grew very rapidly during the 1920s, but M2 showed weak and declining growth.",
+       "local": "p.15",
+       "trecho_verificado": true,
+       "usar_como_evidencia": true
+      },
+      {
+       "nome": "Sinal (signal) sobre produtividade futura",
+       "antecedencia_meses": 12,
+       "horizonte_classe": "H1",
+       "trecho": "It really only generates a boom-bust pattern in consumption, investment, employment and output when the signal is about a shock that will occur four quarters in the future.",
+       "local": "p.13",
+       "verificacao": "ok_sem_espacos",
+       "trecho_verificado": true,
+       "usar_como_evidencia": true
+      },
+      {
+       "nome": "Sinal (signal) sobre produtividade futura — caso de 3 anos",
+       "antecedencia_meses": 36,
+       "horizonte_classe": "H2",
+       "trecho": "we considered an example in which there is a period of 3 years from the date of the signal to the bust. Figure 7 displays simulation results for the case when s = 12.",
+       "local": "p.22",
+       "verificacao": "ok_sem_espacos",
+       "trecho_verificado": true,
+       "usar_como_evidencia": true
+      },
+      {
+       "nome": "Sinal (signal) sobre produtividade futura — caso de 2 anos (modelo bimestral)",
+       "antecedencia_meses": 24,
+       "horizonte_classe": "H2",
+       "trecho": "Thus, there is a signal that technology will improve two years in the future, a signal that in the end turns out to be false.",
+       "local": "p.49",
+       "trecho_verificado": true,
+       "usar_como_evidencia": true
+      }
+     ],
+     "metodo": {
+      "valor": "Simulações de modelos DSGE (RBC e monetário com salários rígidos, regra de Taylor estimada e modelo alternativo de mercado de trabalho) com choque de 'signal' sobre produtividade futura que se revela falso",
+      "trecho": "Our results are based on model simulations, and so the credibility of the findings depends on the plausibility of our model.",
+      "local": "p.10",
+      "trecho_verificado": false,
+      "usar_como_evidencia": false
+     },
+     "desempenho": {
+      "valor": "No modelo com salários rígidos e meta de inflação, o produto reage em excesso ao sinal: no pico, alta superior a três vezes a do equilíbrio Ramsey; no modelo alternativo de mercado de trabalho, alta de 0,85% no pico versus 0,47% no Ramsey",
+      "trecho": "The percent increase in output, at its peak, is over three times the corresponding Ramsey increase.",
+      "local": "p.50",
+      "trecho_verificado": true,
+      "usar_como_evidencia": true
+     },
+     "fora_da_amostra": {
+      "valor": "nao_informado",
+      "trecho": "Our results are based on model simulations, and so the credibility of the findings depends on the plausibility of our model.",
+      "local": "p.10",
+      "trecho_verificado": false,
+      "usar_como_evidencia": false
+     },
+     "serve_24_48m": "nao",
+     "justificativa_horizonte": {
+      "valor": "O estudo testa horizontes de 4 trimestres (12 meses), 2 anos (24 meses) e 3 anos (36 meses) entre o sinal e o bust, mas o evento previsto é um boom-bust do preço de ações (com bust associado a fraqueza econômica), não explicitamente uma recessão ou crise macrofinanceira como evento previsto pelo indicador",
+      "trecho": "we considered an example in which there is a period of 3 years from the date of the signal to the bust.",
+      "local": "p.22",
+      "verificacao": "ok_sem_espacos",
+      "trecho_verificado": true,
+      "usar_como_evidencia": true
+     },
+     "causas_da_crise": [
+      "credito_bancos",
+      "juros_inflacao",
+      "politica_instituicoes"
+     ],
+     "anotacoes": [
+      {
+       "tipo": "surpresa",
+       "texto": "O estudo sugere que o próprio regime de meta de inflação, combinado com salários rígidos, pode amplificar ciclos de boom-bust no mercado de ações, em vez de apenas estabilizá-los.",
+       "especulacao": false,
+       "trecho": "The analysis suggests that it is desirable to modify the standard inflation targeting approach to monetary policy in favor of a policy that does not promote boom-busts.",
+       "local": "p.10",
+       "trecho_verificado": false
+      },
+      {
+       "tipo": "contradicao",
+       "texto": "O modelo RBC puro não consegue gerar simultaneamente alta no preço do capital e alta no investimento após um sinal de produtividade futura, o que contraria a intuição de que booms de investimento elevam o preço do capital.",
+       "especulacao": false,
+       "trecho": "So, our real business cycle model cannot simultaneously generate a rise in the price of capital and a rise in investment, in response to a signal about future productivity.",
+       "local": "p.13",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "mecanismo",
+       "texto": "O mecanismo central é um sinal imperfeito sobre produtividade futura: agentes investem racionalmente esperando melhora tecnológica, mas o sinal às vezes é falso e o bust começa quando isso é descoberto.",
+       "especulacao": false,
+       "trecho": "Occasionally, the signal turns out to be false and the bust phase of the cycle begins when people find this out.",
+       "local": "p.8",
+       "trecho_verificado": false
+      },
+      {
+       "tipo": "mecanismo",
+       "texto": "A expansão monetária gerada após o sinal de produtividade futura produz o boom no preço das ações, com pouca volatilidade dos juros reais e alta persistência do ciclo.",
+       "especulacao": false,
+       "trecho": "The monetary expansion produced in the wake of a signal about higher future productivity generates a boom in the stock price.",
+       "local": "p.13",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "ideia_indicador",
+       "texto": "O estudo propõe que a política monetária não apenas mire a inflação, mas também 'leane contra o vento', apertando quando o crescimento do crédito é forte.",
+       "especulacao": false,
+       "trecho": "a policy which not only targets inflation, but also ‘leans against the wind’ by tightening monetary policy when credit growth is strong would reduce some of the costs associated with pure inflation targeting.",
+       "local": "p.10",
+       "trecho_verificado": false
+      },
+      {
+       "tipo": "ideia_indicador",
+       "texto": "Incluir o crescimento do crédito na regra de política (coeficiente 3) faz o aperto monetário durante o boom e aproxima a resposta do equilíbrio eficiente.",
+       "especulacao": false,
+       "trecho": "Figure 21 shows what happens when we include credit growth in the policy rule, (3.11), with a coefficient of 3.",
+       "local": "p.53",
+       "trecho_verificado": false
+      },
+      {
+       "tipo": "surpresa",
+       "texto": "Crédito e agregados monetários podem divergir: nos anos 1920 o crédito cresceu muito rapidamente enquanto o M2 mostrava crescimento fraco e declinante.",
+       "especulacao": false,
+       "trecho": "They show, for example, that credit grew very rapidly during the 1920s, but M2 showed weak and declining growth.",
+       "local": "p.15",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "analogia",
+       "texto": "O estudo compara três episódios históricos de boom-bust: o recente (até 2006), o dos anos 1920 que estoura no início da Grande Depressão e o dos anos 1950 que estoura nos anos 1970.",
+       "especulacao": false,
+       "trecho": "Two other pronounced “boom-bust” episodes are evident: the one that begins in the early 1920s and busts near the start of the Great Depression, and another one that begins in the mid 1950s and busts in the 1970s.",
+       "local": "p.8",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "pergunta_aberta",
+       "texto": "O texto deixa em aberto se a associação entre boom no mercado de ações e economia real reflete causalidade do mercado para a economia, o inverso, ou um fator comum como a natureza da política monetária.",
+       "especulacao": false,
+       "trecho": "Does this association reflect causality going from volatility in the stock market to the real economy, or does causality go the other way?",
+       "local": "p.8",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "se_verdade_entao",
+       "texto": "Se a política de meta de inflação realmente promove boom-busts via salários rígidos, então bancos centrais precisariam monitorar crédito e preços de ativos além da inflação.",
+       "especulacao": true,
+       "trecho": "",
+       "local": "p.10",
+       "trecho_verificado": null
+      },
+      {
+       "tipo": "brasil",
+       "texto": "Para o Brasil, a implicação seria que o regime de metas de inflação com crédito crescendo forte poderia amplificar ciclos de boom-bust, sugerindo acompanhar o crescimento do crédito como alerta.",
+       "especulacao": true,
+       "trecho": "",
+       "local": "p.10",
+       "trecho_verificado": null
+      },
+      {
+       "tipo": "agro",
+       "texto": "No agronegócio, um boom de crédito e preços de ativos poderia levar a excesso de investimento e ajuste posterior, com impacto em custo de insumos e crédito rural.",
+       "especulacao": true,
+       "trecho": "",
+       "local": "p.10",
+       "trecho_verificado": null
+      },
+      {
+       "tipo": "sinal_cotidiano",
+       "texto": "Um observador notaria crédito crescendo forte enquanto agregados monetários mais amplos (como M2) ficam fracos, sinal de descompasso entre crédito e dinheiro.",
+       "especulacao": true,
+       "trecho": "",
+       "local": "p.15",
+       "trecho_verificado": null
+      },
+      {
+       "tipo": "surpresa",
+       "texto": "O modelo RBC só gera boom-bust quando o sinal é sobre choque 4 trimestres à frente; com sinal de 12 trimestres, os agentes 'tiram férias' por 8 trimestres antes de trabalhar.",
+       "especulacao": false,
+       "trecho": "If the signal is about a shock, say, 12 quarters in the future, agents go on an 8 quarter vacation and then begin working roughly in the 9th quarter.",
+       "local": "p.13",
+       "trecho_verificado": true
+      }
+     ],
+     "_titulo": "Monetary policy and stock market boom-bust cycles",
+     "evento_normalizado": "outro",
+     "ajustes_codigo": [],
+     "_trechos": 13,
+     "_trechos_ok": 11,
+     "_anot_trechos": 10,
+     "_anot_trechos_ok": 6
+    },
+    "modelo": "tokenharbor:deepseek-v4.1-flash:free",
+    "nivel": "texto_completo_recortado"
+   }
+  },
   "motivo": "melhor_da_causa:credito_bancos",
   "falhas": {
    "sealion": 1,
