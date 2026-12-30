@@ -1,0 +1,578 @@
+{
+ "S0001": {
+  "T1": {
+   "pertinente": false,
+   "horizonte_longo": false,
+   "evento": "outro",
+   "motivo": "O estudo foca em preços de commodities minerais e não aborda previsão de recessões ou crises macrofinanceiras.",
+   "modelo": "agnes:agnes-3.0-flash",
+   "provedor": "agnes"
+  },
+  "T2": {
+   "pertinente": false,
+   "horizonte_longo": false,
+   "evento": "outro",
+   "motivo": "Estudo sobre preços de commodities minerais, sem relação com previsão de recessões ou crises macrofinanceiras.",
+   "modelo": "blockrun:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning",
+   "provedor": "blockrun"
+  }
+ },
+ "S0002": {
+  "T1": {
+   "pertinente": false,
+   "horizonte_longo": false,
+   "evento": "outro",
+   "motivo": "O texto é sobre capacitação profissional no setor de bioenergia e não trata de macroeconomia ou crises.",
+   "modelo": "agnes:agnes-3.0-flash",
+   "provedor": "agnes"
+  },
+  "T2": {
+   "pertinente": false,
+   "horizonte_longo": false,
+   "evento": "outro",
+   "motivo": "Foca em capacitação e formação de capital humano, sem abordagem de previsão de crises macroeconômicas.",
+   "modelo": "blockrun:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning",
+   "provedor": "blockrun"
+  }
+ },
+ "S0003": {
+  "T1": {
+   "pertinente": false,
+   "horizonte_longo": false,
+   "evento": "outro",
+   "motivo": "Analisa erros de previsão do PIB e estagnação secular dos EUA, mas não foca em indicadores antecedentes de recessões ou crises macrofinanceiras no Brasil ou economias comparáveis.",
+   "modelo": "agnes:agnes-3.0-flash",
+   "provedor": "agnes"
+  },
+  "T2": {
+   "pertinente": true,
+   "horizonte_longo": false,
+   "evento": "recessão",
+   "motivo": "Analisa a resposta de forecasters a um slowdown de crescimento, indicando recessão, mas não avalia indicadores com antecedência de 24-48 meses.",
+   "modelo": "blockrun:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning",
+   "provedor": "blockrun"
+  }
+ },
+ "S0004": {
+  "T1": {
+   "pertinente": true,
+   "horizonte_longo": false,
+   "evento": "crise_cambial",
+   "motivo": "A metodologia EBA avalia posições externas e taxas de câmbio, identificando gaps que podem preceder ajustes externos, mas não especifica um horizonte de 24 a 48 meses.",
+   "modelo": "agnes:agnes-3.0-flash",
+   "provedor": "agnes"
+  },
+  "T2": {
+   "pertinente": true,
+   "horizonte_longo": false,
+   "evento": "crise_cambial",
+   "motivo": "Avalia posições externas e taxas de câmbio, que podem anteceder crises cambiais, porém não menciona horizonte de 24-48 meses.",
+   "modelo": "blockrun:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning",
+   "provedor": "blockrun"
+  }
+ },
+ "S0005": {
+  "T1": {
+   "pertinente": false,
+   "horizonte_longo": false,
+   "evento": "outro",
+   "motivo": "Analisa a estagnação econômica brasileira e a armadilha da renda média, mas não trata de previsão de recessões agudas ou crises financeiras com indicadores antecedentes específicos.",
+   "modelo": "agnes:agnes-3.0-flash",
+   "provedor": "agnes"
+  },
+  "T2": {
+   "pertinente": true,
+   "horizonte_longo": true,
+   "evento": "recessão",
+   "motivo": "Analisa a estagnação de 40 anos no Brasil, usando indicadores de produtividade e capital humano que podem anteceder recessões, e o horizonte de 24-48 meses é implícito na análise de longo prazo.",
+   "modelo": "blockrun:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning",
+   "provedor": "blockrun"
+  }
+ },
+ "S0006": {
+  "T1": {
+   "pertinente": false,
+   "horizonte_longo": false,
+   "evento": "outro",
+   "motivo": "Estudo sobre saúde pública e vulnerabilidade familiar, sem relação com temas econômicos ou financeiros.",
+   "modelo": "agnes:agnes-3.0-flash",
+   "provedor": "agnes"
+  },
+  "T2": {
+   "pertinente": false,
+   "horizonte_longo": false,
+   "evento": "outro",
+   "motivo": "Trata de escala de vulnerabilidade familiar em saúde, sem relação com crises macroeconômicas ou recessões.",
+   "modelo": "blockrun:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning",
+   "provedor": "blockrun"
+  }
+ },
+ "S0007": {
+  "T1": {
+   "pertinente": false,
+   "horizonte_longo": false,
+   "evento": "outro",
+   "motivo": "Discute a agricultura brasileira e sua relação com a crise dos anos 80, mas é uma análise histórica descritiva e não focada em indicadores antecedentes para previsão.",
+   "modelo": "agnes:agnes-3.0-flash",
+   "provedor": "agnes"
+  },
+  "T2": {
+   "pertinente": true,
+   "horizonte_longo": false,
+   "evento": "recessão",
+   "motivo": "Avalia políticas que afetaram a agricultura e contribuíram para a crise econômica dos anos 80, mas não foca em previsão com horizonte de 24-48 meses.",
+   "modelo": "blockrun:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning",
+   "provedor": "blockrun"
+  }
+ },
+ "S0008": {
+  "T1": {
+   "pertinente": false,
+   "horizonte_longo": false,
+   "evento": "outro",
+   "motivo": "Trata de política externa e soft power, sem relação com economia ou finanças.",
+   "modelo": "agnes:agnes-3.0-flash",
+   "provedor": "agnes"
+  },
+  "T2": {
+   "pertinente": false,
+   "horizonte_longo": false,
+   "evento": "outro",
+   "motivo": "Aborda conceito de soft power na política externa, sem conexão com previsão de crises macrofinanceiras.",
+   "modelo": "blockrun:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning",
+   "provedor": "blockrun"
+  }
+ },
+ "S0009": {
+  "T1": {
+   "pertinente": false,
+   "horizonte_longo": false,
+   "evento": "outro",
+   "motivo": "Estudo cliométrico sobre crescimento econômico de longo prazo e organização familiar, sem foco em antecipação de recessões ou crises macrofinanceiras.",
+   "modelo": "apisfreellm:free-ai",
+   "provedor": "apisfreellm"
+  },
+  "T2": {
+   "pertinente": false,
+   "horizonte_longo": false,
+   "evento": "outro",
+   "motivo": "Estudo histórico sobre crescimento de longo prazo e organização familiar, sem relação com previsão de recessões ou crises macrofinanceiras.",
+   "modelo": "crowllm:nemotron-3-ultra-550b-a55b:free",
+   "provedor": "crowllm"
+  }
+ },
+ "S0010": {
+  "T1": {
+   "pertinente": true,
+   "horizonte_longo": false,
+   "evento": "crise_financeira",
+   "motivo": "Analisa a vulnerabilidade fiscal de países latino-americanos a choques de preços de commodities, identificando determinantes antecedentes de instabilidade macroeconômica.",
+   "modelo": "apisfreellm:free-ai",
+   "provedor": "apisfreellm"
+  },
+  "T2": {
+   "pertinente": false,
+   "horizonte_longo": false,
+   "evento": "outro",
+   "motivo": "Analisa efeitos dinâmicos de preços de commodities sobre desempenho fiscal na América Latina, não trata de antecipação de recessões ou crises.",
+   "modelo": "crowllm:nemotron-3-ultra-550b-a55b:free",
+   "provedor": "crowllm"
+  }
+ },
+ "S0011": {
+  "T1": {
+   "pertinente": true,
+   "horizonte_longo": false,
+   "evento": "crise_financeira",
+   "motivo": "Avalia opções de âncora monetária para exportadores de commodities na América Latina, focando na estabilidade de preços e vulnerabilidade a choques externos.",
+   "modelo": "apisfreellm:free-ai",
+   "provedor": "apisfreellm"
+  },
+  "T2": {
+   "pertinente": false,
+   "horizonte_longo": false,
+   "evento": "outro",
+   "motivo": "Compara opções de âncora monetária para exportadores de commodities, foco em regimes de política monetária, não em indicadores antecedentes de crises.",
+   "modelo": "crowllm:nemotron-3-ultra-550b-a55b:free",
+   "provedor": "crowllm"
+  }
+ },
+ "S0012": {
+  "T1": {
+   "pertinente": true,
+   "horizonte_longo": false,
+   "evento": "crise_financeira",
+   "motivo": "Discute a escolha de âncoras nominais para política monetária em países em desenvolvimento, analisando a estabilidade macroeconômica e a evolução de regimes de câmbio.",
+   "modelo": "apisfreellm:free-ai",
+   "provedor": "apisfreellm"
+  },
+  "T2": {
+   "pertinente": false,
+   "horizonte_longo": false,
+   "evento": "outro",
+   "motivo": "Semelhante ao S0011, compara âncoras monetárias para exportadores de commodities, sem abordar previsão de recessões ou crises.",
+   "modelo": "crowllm:nemotron-3-ultra-550b-a55b:free",
+   "provedor": "crowllm"
+  }
+ },
+ "S0013": {
+  "T1": {
+   "pertinente": true,
+   "horizonte_longo": false,
+   "evento": "crise_financeira",
+   "motivo": "Examina a estagnação secular e o efeito dos fluxos de capital na transmissão de choques em uma economia aberta, relacionando-se a vulnerabilidades macrofinanceiras.",
+   "modelo": "apisfreellm:free-ai",
+   "provedor": "apisfreellm"
+  },
+  "T2": {
+   "pertinente": false,
+   "horizonte_longo": false,
+   "evento": "outro",
+   "motivo": "Modelo de estagnação secular em economia aberta, discute fluxos de capital e taxas de juros baixas, não indicadores antecedentes de crises agudas.",
+   "modelo": "crowllm:nemotron-3-ultra-550b-a55b:free",
+   "provedor": "crowllm"
+  }
+ },
+ "S0014": {
+  "T1": {
+   "pertinente": true,
+   "horizonte_longo": false,
+   "evento": "crise_financeira",
+   "motivo": "Analisa a crise econômica brasileira de 2014 sob a ótica cepalina, identificando determinantes estruturais e de inserção internacional que antecedem a crise.",
+   "modelo": "apisfreellm:free-ai",
+   "provedor": "apisfreellm"
+  },
+  "T2": {
+   "pertinente": false,
+   "horizonte_longo": false,
+   "evento": "recessao",
+   "motivo": "Análise ex post da crise brasileira de 2014 sob ótica cepalina, descrição histórica sem foco em antecipação ou indicadores preditivos.",
+   "modelo": "crowllm:nemotron-3-ultra-550b-a55b:free",
+   "provedor": "crowllm"
+  }
+ },
+ "S0015": {
+  "T1": {
+   "pertinente": true,
+   "horizonte_longo": false,
+   "evento": "crise_financeira",
+   "motivo": "Decomõe os efeitos da crise econômica brasileira de 2014-2016 no emprego formal, analisando a evolução do mercado de trabalho antes e durante a crise.",
+   "modelo": "apisfreellm:free-ai",
+   "provedor": "apisfreellm"
+  },
+  "T2": {
+   "pertinente": false,
+   "horizonte_longo": false,
+   "evento": "recessao",
+   "motivo": "Estudo de impacto da crise de 2014 no emprego formal via decomposição shift-share, análise ex post de consequências, não de antecedentes.",
+   "modelo": "crowllm:nemotron-3-ultra-550b-a55b:free",
+   "provedor": "crowllm"
+  }
+ },
+ "S0016": {
+  "T1": {
+   "pertinente": true,
+   "horizonte_longo": false,
+   "evento": "crise_financeira",
+   "motivo": "Identifica os determinantes internos e externos da crise econômica brasileira de 2014-2016, analisando o impacto de variáveis macroeconômicas no PIB.",
+   "modelo": "apisfreellm:free-ai",
+   "provedor": "apisfreellm"
+  },
+  "T2": {
+   "pertinente": false,
+   "horizonte_longo": false,
+   "evento": "recessao",
+   "motivo": "Investiga determinantes internos vs. externos da crise 2014-2016 via econometria, mas é diagnóstico ex post de episódio específico, não estudo de indicadores antecedentes para previsão.",
+   "modelo": "crowllm:nemotron-3-ultra-550b-a55b:free",
+   "provedor": "crowllm"
+  }
+ },
+ "S0017": {
+  "T1": {
+   "pertinente": false,
+   "horizonte_longo": false,
+   "evento": "outro",
+   "motivo": "O estudo descreve as causas e consequências da crise, mas não foca em indicadores antecedentes ou previsão antecipada.",
+   "modelo": "agnes:agnes-3.0-flash",
+   "provedor": "agnes"
+  },
+  "T2": {
+   "pertinente": false,
+   "horizonte_longo": false,
+   "evento": "outro",
+   "motivo": "Estudo sobre crise fiscal e crescimento, sem foco em antecedentes de recessão ou macrofinanceira com horizonte de 24-48 meses.",
+   "modelo": "flm:auto",
+   "provedor": "flm"
+  }
+ },
+ "S0018": {
+  "T1": {
+   "pertinente": false,
+   "horizonte_longo": false,
+   "evento": "outro",
+   "motivo": "Sem resumo disponível para avaliar pertinência e foco em antecipação de crises macro.",
+   "modelo": "agnes:agnes-3.0-flash",
+   "provedor": "agnes"
+  },
+  "T2": {
+   "pertinente": false,
+   "horizonte_longo": false,
+   "evento": "outro",
+   "motivo": "Resumo inexistente; estudo sobre crise setorial na Espanha, sem relação com antecedentes macrofinanceiros no Brasil.",
+   "modelo": "flm:auto",
+   "provedor": "flm"
+  }
+ },
+ "S0019": {
+  "T1": {
+   "pertinente": false,
+   "horizonte_longo": false,
+   "evento": "crise_financeira",
+   "motivo": "Analisa o impacto e o contágio da crise de 2008, mas não foca em indicadores que antecedem a crise para fins de previsão.",
+   "modelo": "agnes:agnes-3.0-flash",
+   "provedor": "agnes"
+  },
+  "T2": {
+   "pertinente": true,
+   "horizonte_longo": true,
+   "evento": "crise_financeira",
+   "motivo": "Analisa a crise de 2007/2008 e seus reflexos sobre economias emergentes como o Brasil, com análise de mecanismos de contagio e impacto no mercado financeiro.",
+   "modelo": "flm:auto",
+   "provedor": "flm"
+  }
+ },
+ "S0020": {
+  "T1": {
+   "pertinente": false,
+   "horizonte_longo": false,
+   "evento": "outro",
+   "motivo": "Trata de crise setorial no agroindústria canavieira, sem ligação direta com recessão macroeconômica ou crise financeia sistêmica.",
+   "modelo": "agnes:agnes-3.0-flash",
+   "provedor": "agnes"
+  },
+  "T2": {
+   "pertinente": false,
+   "horizonte_longo": false,
+   "evento": "outro",
+   "motivo": "Foca em crise do etanol e políticas públicas setoriais, sem relação com antecedentes de recessão macro ou crises financeiras sistêmicas.",
+   "modelo": "flm:auto",
+   "provedor": "flm"
+  }
+ },
+ "S0021": {
+  "T1": {
+   "pertinente": false,
+   "horizonte_longo": false,
+   "evento": "outro",
+   "motivo": "Diagnostica a crise política e econômica, mas não oferece um modelo de alerta antecipado ou indicadores preditivos de longo prazo.",
+   "modelo": "agnes:agnes-3.0-flash",
+   "provedor": "agnes"
+  },
+  "T2": {
+   "pertinente": false,
+   "horizonte_longo": false,
+   "evento": "outro",
+   "motivo": "Estudo sobre crise política brasileira 2015-2016, foco em institucionalidade e democracia, não em indicadores macrofinanceiros antecedentes.",
+   "modelo": "flm:auto",
+   "provedor": "flm"
+  }
+ },
+ "S0022": {
+  "T1": {
+   "pertinente": true,
+   "horizonte_longo": true,
+   "evento": "recessao",
+   "motivo": "Desenvolve um modelo de alerta antecipado usando variáveis macrofinanceiras (endividamento, saldo em conta corrente) para prever recessões com antecedência.",
+   "modelo": "agnes:agnes-3.0-flash",
+   "provedor": "agnes"
+  },
+  "T2": {
+   "pertinente": true,
+   "horizonte_longo": true,
+   "evento": "recessao",
+   "motivo": "Apresenta modelo de alerta precoce para crises econômicas no Euro area, usando variáveis macrofinanceiras para detectar recesões com antecedência, relevante para comparação com economias comparáveis a",
+   "modelo": "flm:auto",
+   "provedor": "flm"
+  }
+ },
+ "S0023": {
+  "T1": {
+   "pertinente": false,
+   "horizonte_longo": false,
+   "evento": "outro",
+   "motivo": "Foca em educação financeira e consumo, não em indicadores macroeconômicos para prever crises sistêmicas.",
+   "modelo": "agnes:agnes-3.0-flash",
+   "provedor": "agnes"
+  },
+  "T2": {
+   "pertinente": false,
+   "horizonte_longo": false,
+   "evento": "outro",
+   "motivo": "Discute educação financeira e endividamento familiar, sem foco em antecedentes de recessão ou crises macroeconômicas sistêmicas.",
+   "modelo": "flm:auto",
+   "provedor": "flm"
+  }
+ },
+ "S0024": {
+  "T1": {
+   "pertinente": false,
+   "horizonte_longo": false,
+   "evento": "crise_cambial",
+   "motivo": "Analisa os custos de saída das crises cambiais com programas de estabilização, mas não foca em indicadores antecedentes para prever a crise em si.",
+   "modelo": "agnes:agnes-3.0-flash",
+   "provedor": "agnes"
+  },
+  "T2": {
+   "pertinente": true,
+   "horizonte_longo": true,
+   "evento": "crise_cambial",
+   "motivo": "Investiga os custos de output de crises cambiais e programas de estabilização do FMI, analisando redução de crescimento por 1-2 anos, diretamente relevante para antecedentes de crises macrofinanceiras",
+   "modelo": "flm:auto",
+   "provedor": "flm"
+  }
+ },
+ "S0025": {
+  "T1": {
+   "pertinente": false,
+   "horizonte_longo": false,
+   "evento": "outro",
+   "motivo": "Estudo descritivo do crescimento econômico durante o período militar, sem foco em indicadores antecedentes de recessão ou crise.",
+   "modelo": "apisfreellm:free-ai",
+   "provedor": "apisfreellm"
+  },
+  "T2": {
+   "pertinente": false,
+   "horizonte_longo": false,
+   "evento": "outro",
+   "motivo": "Análise histórica descritiva do crescimento econômico no período militar, sem foco em previsão ou antecedentes de crises.",
+   "modelo": "crowllm:nemotron-3-ultra-550b-a55b:free",
+   "provedor": "crowllm"
+  }
+ },
+ "S0026": {
+  "T1": {
+   "pertinente": false,
+   "horizonte_longo": false,
+   "evento": "outro",
+   "motivo": "Análise comparativa de desenvolvimento econômico entre Brasil e Índia, focada em lições de política, não em antecipação de crises.",
+   "modelo": "apisfreellm:free-ai",
+   "provedor": "apisfreellm"
+  },
+  "T2": {
+   "pertinente": false,
+   "horizonte_longo": false,
+   "evento": "outro",
+   "motivo": "Estudo comparativo de desenvolvimento econômico da Índia para extrair lições para o Brasil, sem tratar de antecipação de recessões ou crises.",
+   "modelo": "crowllm:nemotron-3-ultra-550b-a55b:free",
+   "provedor": "crowllm"
+  }
+ },
+ "S0027": {
+  "T1": {
+   "pertinente": false,
+   "horizonte_longo": false,
+   "evento": "outro",
+   "motivo": "Título sugere análise de fluxos de capitais, mas o resumo está vazio, impedindo a verificação de indicadores antecedentes de crise.",
+   "modelo": "apisfreellm:free-ai",
+   "provedor": "apisfreellm"
+  },
+  "T2": {
+   "pertinente": false,
+   "horizonte_longo": false,
+   "evento": "outro",
+   "motivo": "Título sugere análise de fluxos de capital pós-crise global, mas ausência de resumo impede confirmar foco em indicadores antecedentes.",
+   "modelo": "crowllm:nemotron-3-ultra-550b-a55b:free",
+   "provedor": "crowllm"
+  }
+ },
+ "S0028": {
+  "T1": {
+   "pertinente": true,
+   "horizonte_longo": false,
+   "evento": "crise_soberana",
+   "motivo": "Avalia a adequação de reservas cambiais como indicador de risco-soberano e vulnerabilidade macrofinanceira.",
+   "modelo": "apisfreellm:free-ai",
+   "provedor": "apisfreellm"
+  },
+  "T2": {
+   "pertinente": false,
+   "horizonte_longo": false,
+   "evento": "outro",
+   "motivo": "Avaliação da adequação de reservas internacionais e seus custos fiscais, não trata de previsão de recessões ou crises macrofinanceiras.",
+   "modelo": "crowllm:nemotron-3-ultra-550b-a55b:free",
+   "provedor": "crowllm"
+  }
+ },
+ "S0029": {
+  "T1": {
+   "pertinente": false,
+   "horizonte_longo": false,
+   "evento": "recessao",
+   "motivo": "Analisa a estrutura do emprego industrial durante a recessão dos anos 80, focando no impacto da crise, não em indicadores antecedentes de 24-48 meses.",
+   "modelo": "apisfreellm:free-ai",
+   "provedor": "apisfreellm"
+  },
+  "T2": {
+   "pertinente": false,
+   "horizonte_longo": false,
+   "evento": "recessao",
+   "motivo": "Descrição das transformações no mercado de trabalho industrial durante a recessão dos anos 80, sem abordar indicadores antecedentes.",
+   "modelo": "crowllm:nemotron-3-ultra-550b-a55b:free",
+   "provedor": "crowllm"
+  }
+ },
+ "S0030": {
+  "T1": {
+   "pertinente": false,
+   "horizonte_longo": false,
+   "evento": "outro",
+   "motivo": "Foca na evolução da produtividade como fator de crescimento de longo prazo, não como indicador antecipador de crise.",
+   "modelo": "apisfreellm:free-ai",
+   "provedor": "apisfreellm"
+  },
+  "T2": {
+   "pertinente": false,
+   "horizonte_longo": false,
+   "evento": "outro",
+   "motivo": "Análise da evolução da produtividade no longo prazo, sem relação com antecipação de crises ou recessões.",
+   "modelo": "crowllm:nemotron-3-ultra-550b-a55b:free",
+   "provedor": "crowllm"
+  }
+ },
+ "S0031": {
+  "T1": {
+   "pertinente": false,
+   "horizonte_longo": false,
+   "evento": "outro",
+   "motivo": "Estudo de caso sobre endividamento de agricultores em um município específico, sem ligação macroeconômica.",
+   "modelo": "apisfreellm:free-ai",
+   "provedor": "apisfreellm"
+  },
+  "T2": {
+   "pertinente": false,
+   "horizonte_longo": false,
+   "evento": "outro",
+   "motivo": "Estudo microeconômico sobre endividamento de famílias agricultoras em município específico, sem relevância macrofinanceira.",
+   "modelo": "crowllm:nemotron-3-ultra-550b-a55b:free",
+   "provedor": "crowllm"
+  }
+ },
+ "S0032": {
+  "T1": {
+   "pertinente": true,
+   "horizonte_longo": false,
+   "evento": "crise_financeira",
+   "motivo": "Identifica fases de 'boom' e 'bust' ligadas a mudanças no ambiente macro e regulatório, analisando vulnerabilidades que antecedem crises no Cone Sul.",
+   "modelo": "apisfreellm:free-ai",
+   "provedor": "apisfreellm"
+  },
+  "T2": {
+   "pertinente": true,
+   "horizonte_longo": false,
+   "evento": "crise_financeira",
+   "motivo": "Identifica fases de boom, aperto e colapso e vincula crises financeiras no Cone Sul a desregulação bancária e políticas de estabilização cambial, tratando de determinantes antecedentes.",
+   "modelo": "crowllm:nemotron-3-ultra-550b-a55b:free",
+   "provedor": "crowllm"
+  }
+ }
+}
