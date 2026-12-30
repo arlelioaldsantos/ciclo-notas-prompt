@@ -72242,6 +72242,37 @@
     "inferway:qwen/qwen4-35b-a3b-uncensored resposta invalida: falta trata_do_tema"
    ],
    "nivel": "resumo"
+  },
+  "C": {
+   "dados": {
+    "trata_do_tema": true,
+    "evento": {
+     "valor": "recessao",
+     "trecho": "literal copy 6-45 words",
+     "trecho_verificado": false,
+     "usar_como_evidencia": false
+    },
+    "serve_24_48m": "nao_informado",
+    "motivo": "one sentence",
+    "trecho": "literal copy 6-45 words sustaining horizon decision",
+    "_titulo": "Impacto de la política monetaria no convencional sobre el ciclo económico",
+    "evento_normalizado": "recessao",
+    "ajustes_codigo": [],
+    "trecho_verificado": false,
+    "usar_como_evidencia": false,
+    "indicadores": [],
+    "_trechos": 2,
+    "_trechos_ok": 0
+   },
+   "modelo": "nvidia:nvidia/nemotron-3.5-super-vl-120b-a12b",
+   "provedor": "nvidia",
+   "provedores_evitados": [
+    "plugsky",
+    "apisfreellm"
+   ],
+   "erros": [
+    "mixlayer:qwen/qwen3.5-4b-free HTTP 429: {\"error\":{\"message\":\"Rate limit exceeded\",\"type\":\"rate_limit_exceeded\",\"code\":\"r"
+   ]
   }
  },
  "N1391": {
@@ -72714,6 +72745,38 @@
    "provedor": "mistral",
    "erros": [],
    "nivel": "texto_completo_recortado"
+  },
+  "C": {
+   "dados": {
+    "trata_do_tema": false,
+    "evento": {
+     "valor": "outro",
+     "trecho": "Using panel data on 20 advanced economies between the years 1980-2014, this essay investigates the relationship between public (government) and private (household and corporate) debt growth and economic growth. This is done through a dynamic panel data model that is estimated using both a system GMM estimator and a bias corrected OLS estimator. Both short- and long-term effects are considered in the model. Potential non-linear effects are studied as well. In addition to GDP growth, the effect of debt on capital growth, TFP growth and private consumption growth is modeled in an effort to examine potential channels through which debt is likely to affect growth.",
+     "trecho_verificado": true,
+     "usar_como_evidencia": true
+    },
+    "serve_24_48m": "nao_informado",
+    "motivo": "O texto não menciona explicitamente um horizonte de 24 a 48 meses para testar recessão ou crise macrofinanceira, apenas referências a efeitos de curto e longo prazo com dados anuais e médias de cinco anos.",
+    "trecho": "Both short- and long-term effects are considered in the model. Potential non-linear effects are studied as well. In addition to GDP growth, the effect of debt on capital growth, TFP growth and private consumption growth is modeled in an effort to examine potential channels through which debt is likely to affect growth.",
+    "_titulo": "Government, Household and Corporate Debt - The Effect on Growth",
+    "evento_normalizado": "outro",
+    "ajustes_codigo": [],
+    "trecho_verificado": true,
+    "usar_como_evidencia": true,
+    "indicadores": [],
+    "_trechos": 2,
+    "_trechos_ok": 2
+   },
+   "modelo": "crowllm:laguna-xs-2.1:free",
+   "provedor": "crowllm",
+   "provedores_evitados": [
+    "flm",
+    "mistral"
+   ],
+   "erros": [
+    "crowllm:nemotron-3-ultra-550b-a55b:free resposta invalida: sem JSON",
+    "crowllm:nemotron-3.5-super-vl-120b-a12b:free resposta invalida: falta trata_do_tema"
+   ]
   }
  }
 }
