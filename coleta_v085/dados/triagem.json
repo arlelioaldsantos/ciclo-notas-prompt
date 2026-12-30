@@ -1,0 +1,1154 @@
+{
+ "N0390": {
+  "T1": {
+   "pertinente": true,
+   "horizonte_longo": true,
+   "evento": "preco_de_ativo_ou_imovel",
+   "motivo": "O estudo modela a antecipação de correções em preços de imóveis (busts) até três anos antes com base na expansão do crédito.",
+   "modelo": "agnes:agnes-3.0-flash",
+   "provedor": "agnes"
+  },
+  "T2": {
+   "pertinente": true,
+   "horizonte_longo": true,
+   "evento": "crise_financeira",
+   "motivo": "Estudo analisa a relação entre expansão de crédito, ciclos imobiliários e riscos financeiros, identificando booms e busts de preços de imóveis com antecedência de até 3 anos, usando evidências transve",
+   "modelo": "crowllm:laguna-xs-2.1:free",
+   "provedor": "crowllm"
+  }
+ },
+ "N0459": {
+  "T1": {
+   "pertinente": true,
+   "horizonte_longo": false,
+   "evento": "crise_financeira",
+   "motivo": "Aborda a acumulação de dívida e vulnerabilidades que antecedem crises macrofinanceiras, mas sem foco explícito em horizonte de 24 a 48 meses.",
+   "modelo": "agnes:agnes-3.0-flash",
+   "provedor": "agnes"
+  },
+  "T2": {
+   "pertinente": false,
+   "horizonte_longo": false,
+   "evento": "crise_financeira",
+   "motivo": "Aborda aumento de endividamento e riscos sistêmicos, mas não apresenta previsão ou antecedência de crises com horizonte de 24-48 meses.",
+   "modelo": "crowllm:laguna-xs-2.1:free",
+   "provedor": "crowllm"
+  }
+ },
+ "N0534": {
+  "T1": {
+   "pertinente": true,
+   "horizonte_longo": false,
+   "evento": "crise_bancaria",
+   "motivo": "Investiga os determinantes antecedentes de crises bancárias em relação aos booms de crédito e desigualdade, sem horizonte plurianual explícito.",
+   "modelo": "agnes:agnes-3.0-flash",
+   "provedor": "agnes"
+  },
+  "T2": {
+   "pertinente": false,
+   "horizonte_longo": false,
+   "evento": "crise_financeira",
+   "motivo": "Discute relação entre desigualdade, crédito e crises, mas conclui que fatores como juros baixos e expansões econômicas são determinantes, sem foco em antecedência temporal de 2-4 anos.",
+   "modelo": "crowllm:laguna-xs-2.1:free",
+   "provedor": "crowllm"
+  }
+ },
+ "N0539": {
+  "T1": {
+   "pertinente": true,
+   "horizonte_longo": false,
+   "evento": "recessao",
+   "motivo": "Analisa a capacidade da curva de juros prever recessões com até 2 anos de antecedência, o que é inferior ao intervalo de 24 a 48 meses.",
+   "modelo": "agnes:agnes-3.0-flash",
+   "provedor": "agnes"
+  },
+  "T2": {
+   "pertinente": true,
+   "horizonte_longo": true,
+   "evento": "recessao",
+   "motivo": "Estudo empírico sobre previsão de recessões usando a curva de juros, com antecedência de até 24 meses em oito países, incluindo Brasil comparável.",
+   "modelo": "crowllm:laguna-xs-2.1:free",
+   "provedor": "crowllm"
+  }
+ },
+ "N0744": {
+  "T1": {
+   "pertinente": true,
+   "horizonte_longo": false,
+   "evento": "outro",
+   "motivo": "Estuda os determinantes do crescimento econômico de médio prazo em relação a variáveis financeiras, focando em riscos de crescimento e não especificamente em recessões ou crises.",
+   "modelo": "agnes:agnes-3.0-flash",
+   "provedor": "agnes"
+  },
+  "T2": {
+   "pertinente": true,
+   "horizonte_longo": true,
+   "evento": "recessao",
+   "motivo": "Analisa riscos de crescimento futuro na ECCU com foco em expansão de crédito bancário, usando framework de Growth at Risk para prever recessões em prazo médio (2-4 anos).",
+   "modelo": "crowllm:laguna-xs-2.1:free",
+   "provedor": "crowllm"
+  }
+ },
+ "N0762": {
+  "T1": {
+   "pertinente": true,
+   "horizonte_longo": true,
+   "evento": "outro",
+   "motivo": "Examina como desequilíbrios financeiros afetam os riscos de crescimento macroeconômico no médio prazo, utilizando indicadores para prever vulnerabilidades.",
+   "modelo": "agnes:agnes-3.0-flash",
+   "provedor": "agnes"
+  },
+  "T2": {
+   "pertinente": true,
+   "horizonte_longo": true,
+   "evento": "recessao",
+   "motivo": "Estudo sobre desequilíbrios financeiros e riscos de crescimento no Noruega, com previsão de recessões em horizonte médio (2-4 anos) usando indicadores de crédito e regime cambial.",
+   "modelo": "crowllm:laguna-xs-2.1:free",
+   "provedor": "crowllm"
+  }
+ },
+ "N0852": {
+  "T1": {
+   "pertinente": true,
+   "horizonte_longo": true,
+   "evento": "outro",
+   "motivo": "Documenta a acumulação de vulnerabilidades de médio prazo e riscos à estabilidade financeira global, antecipando potenciais choques macrofinanceiros.",
+   "modelo": "agnes:agnes-3.0-flash",
+   "provedor": "agnes"
+  },
+  "T2": {
+   "pertinente": false,
+   "horizonte_longo": false,
+   "evento": "crise_financeira",
+   "motivo": "Relatório sobre vulnerabilidades financeiras globais, mas não apresenta análise quantitativa de antecedência de crises com horizonte de 24-48 meses.",
+   "modelo": "crowllm:laguna-xs-2.1:free",
+   "provedor": "crowllm"
+  }
+ },
+ "N0862": {
+  "T1": {
+   "pertinente": true,
+   "horizonte_longo": false,
+   "evento": "crise_financeira",
+   "motivo": "Desenvolve um modelo que identifica os componentes de produtividade que antecedem a ocorrência de crises financeiras durante booms de crédito.",
+   "modelo": "agnes:agnes-3.0-flash",
+   "provedor": "agnes"
+  },
+  "T2": {
+   "pertinente": true,
+   "horizonte_longo": true,
+   "evento": "crise_financeira",
+   "motivo": "Discute booms de crédito e sua relação com crises, identificando padrões de produtividade que antecedem crises financeiras em horizonte médio (2-4 anos).",
+   "modelo": "crowllm:laguna-xs-2.1:free",
+   "provedor": "crowllm"
+  }
+ },
+ "N1476": {
+  "T1": {
+   "pertinente": false,
+   "horizonte_longo": false,
+   "evento": "outro",
+   "motivo": "Análise conjuntural e de inflação do Banco Central, sem foco em indicadores antecedentes de recessão ou crise macrofinanceira.",
+   "modelo": "bazaarlink:qwen/qwen3.7-flash:free",
+   "provedor": "bazaarlink"
+  },
+  "T2": {
+   "pertinente": false,
+   "horizonte_longo": false,
+   "evento": "outro",
+   "motivo": "O resumo não trata de antecedentes de recessões ou crises macroeconômicas.",
+   "modelo": "flopmesh:qwen/qwen2.5-14b-instruct",
+   "provedor": "flopmesh"
+  }
+ },
+ "N1532": {
+  "T1": {
+   "pertinente": true,
+   "horizonte_longo": true,
+   "evento": "crise_bancaria",
+   "motivo": "Desenvolvimento de um sistema de alerta precoce (EWS) para risco bancário sistêmico com especificações de previsão de médio prazo para antecipar estresse financeiro.",
+   "modelo": "bazaarlink:qwen/qwen3.7-flash:free",
+   "provedor": "bazaarlink"
+  },
+  "T2": {
+   "pertinente": true,
+   "horizonte_longo": false,
+   "evento": "crise_bancaria",
+   "motivo": "O estudo desenvolve um sistema de alerta precoce para riscos sistêmicos bancários.",
+   "modelo": "flopmesh:qwen/qwen2.5-14b-instruct",
+   "provedor": "flopmesh"
+  }
+ },
+ "N1559": {
+  "T1": {
+   "pertinente": true,
+   "horizonte_longo": false,
+   "evento": "crise_bancaria",
+   "motivo": "Identificação de variáveis antecedentes (como déficits da conta corrente e endividamento público) que sinalizam a probabilidade de crises bancárias após expansões de crédito e imobiliárias.",
+   "modelo": "bazaarlink:qwen/qwen3.7-flash:free",
+   "provedor": "bazaarlink"
+  },
+  "T2": {
+   "pertinente": true,
+   "horizonte_longo": true,
+   "evento": "crise_financeira",
+   "motivo": "O estudo analisa sinais de boom no mercado imobiliário e crédito como indicadores de tensões financeiras futuras.",
+   "modelo": "flopmesh:qwen/qwen2.5-14b-instruct",
+   "provedor": "flopmesh"
+  }
+ },
+ "N1568": {
+  "T1": {
+   "pertinente": false,
+   "horizonte_longo": false,
+   "evento": "outro",
+   "motivo": "Projeto de recuperação pós-desastre natural (enchentes/seca), não relacionado a previsões de crises macroeconômicas ou financeiras.",
+   "modelo": "bazaarlink:qwen/qwen3.7-flash:free",
+   "provedor": "bazaarlink"
+  },
+  "T2": {
+   "pertinente": false,
+   "horizonte_longo": false,
+   "evento": "outro",
+   "motivo": "O resumo trata de um projeto de recuperação de crises, não abordando antecedentes de recessões ou crises.",
+   "modelo": "flopmesh:qwen/qwen2.5-14b-instruct",
+   "provedor": "flopmesh"
+  }
+ },
+ "N1623": {
+  "T1": {
+   "pertinente": false,
+   "horizonte_longo": false,
+   "evento": "crise_financeira",
+   "motivo": "Análise setorial de sustentabilidade corporativa frente à crise de 2008, focada em índices de liquidez empresarial e não na antecipação macroeconômica da crise.",
+   "modelo": "bazaarlink:qwen/qwen3.7-flash:free",
+   "provedor": "bazaarlink"
+  },
+  "T2": {
+   "pertinente": false,
+   "horizonte_longo": false,
+   "evento": "outro",
+   "motivo": "O resumo discute impactos da Crise de 2008, mas não se concentra em antecedentes.",
+   "modelo": "flopmesh:qwen/qwen2.5-14b-instruct",
+   "provedor": "flopmesh"
+  }
+ },
+ "N1667": {
+  "T1": {
+   "pertinente": false,
+   "horizonte_longo": false,
+   "evento": "crise_bancaria",
+   "motivo": "Estudo sobre as consequências das crises bancárias para a dívida pública, não sobre indicadores antecedentes ou previsão dessas crises.",
+   "modelo": "bazaarlink:qwen/qwen3.7-flash:free",
+   "provedor": "bazaarlink"
+  },
+  "T2": {
+   "pertinente": true,
+   "horizonte_longo": false,
+   "evento": "crise_bancaria",
+   "motivo": "O estudo analisa os efeitos das crises bancárias na dívida pública.",
+   "modelo": "flopmesh:qwen/qwen2.5-14b-instruct",
+   "provedor": "flopmesh"
+  }
+ },
+ "N1706": {
+  "T1": {
+   "pertinente": false,
+   "horizonte_longo": false,
+   "evento": "outro",
+   "motivo": "Avaliação da capacidade preditiva do gap do produto para inflação e crescimento no euro, sem foco específico em antecedência de crises macrofinanceiras de longo prazo.",
+   "modelo": "bazaarlink:qwen/qwen3.7-flash:free",
+   "provedor": "bazaarlink"
+  },
+  "T2": {
+   "pertinente": true,
+   "horizonte_longo": true,
+   "evento": "recessao",
+   "motivo": "O estudo examina a utilidade do gap de produção como indicador líder para a inflação e o crescimento.",
+   "modelo": "flopmesh:qwen/qwen2.5-14b-instruct",
+   "provedor": "flopmesh"
+  }
+ },
+ "N1762": {
+  "T1": {
+   "pertinente": false,
+   "horizonte_longo": false,
+   "evento": "outro",
+   "motivo": "Investigação do poder preditivo de variáveis financeiras para o PIB nos EUA e zona do euro, encontrando poder preditivo limitado e horizontes curtos/médios, não focado em antecipação de crises de 24-4",
+   "modelo": "bazaarlink:qwen/qwen3.7-flash:free",
+   "provedor": "bazaarlink"
+  },
+  "T2": {
+   "pertinente": true,
+   "horizonte_longo": false,
+   "evento": "recessao",
+   "motivo": "O estudo investiga a capacidade das variáveis financeiras de prever a atividade econômica.",
+   "modelo": "flopmesh:qwen/qwen2.5-14b-instruct",
+   "provedor": "flopmesh"
+  }
+ },
+ "N0873": {
+  "T1": {
+   "pertinente": true,
+   "horizonte_longo": false,
+   "evento": "crise_bancaria",
+   "motivo": "Estuda se surtos de entrada de capital predizem booms de crédito e crises financeiras sistêmicas, sendo relevante para antecipação de vulnerabilidades macrofinanceiras.",
+   "modelo": "apisfreellm:free-ai",
+   "provedor": "apisfreellm"
+  },
+  "T2": {
+   "pertinente": true,
+   "horizonte_longo": true,
+   "evento": "crise_financeira",
+   "motivo": "Analisa se surpresas em entradas de capital privado levam a expansões de crédito e crises financeiras, com horizonte de predicao relevante para o ciclo financeiro medio-prazo.",
+   "modelo": "flm:auto",
+   "provedor": "flm"
+  }
+ },
+ "N0883": {
+  "T1": {
+   "pertinente": true,
+   "horizonte_longo": false,
+   "evento": "crise_bancaria",
+   "motivo": "Analisa como a política monetária e taxas de juros baixas aumentam o risco de crédito e a tomada de risco pelos bancos, indicando vulnerabilidades antecedentes a crises bancárias.",
+   "modelo": "apisfreellm:free-ai",
+   "provedor": "apisfreellm"
+  },
+  "T2": {
+   "pertinente": false,
+   "horizonte_longo": false,
+   "evento": "outro",
+   "motivo": "Foca em risco de credito de emprestimos bancarios e efeitos da politica monetaria, sem ligacao explicitante a antecedencia de recessao ou crise macroeconomica de 2-4 anos.",
+   "modelo": "flm:auto",
+   "provedor": "flm"
+  }
+ },
+ "N0932": {
+  "T1": {
+   "pertinente": false,
+   "horizonte_longo": false,
+   "evento": "crise_soberana",
+   "motivo": "Foca no impacto (custo) das crises de dívida sobre o PIB, não na previsão ou antecedência das crises.",
+   "modelo": "apisfreellm:free-ai",
+   "provedor": "apisfreellm"
+  },
+  "T2": {
+   "pertinente": true,
+   "horizonte_longo": true,
+   "evento": "crise_soberana",
+   "motivo": "Avalia o impacto de crises de dívida no PIB a medio prazo (8 anos), atendendo ao critério de horizonte longo e relevancia a crises macroeconomicas.",
+   "modelo": "flm:auto",
+   "provedor": "flm"
+  }
+ },
+ "N0937": {
+  "T1": {
+   "pertinente": true,
+   "horizonte_longo": false,
+   "evento": "recessao",
+   "motivo": "Avalia a confiabilidade de modelos de previsão de recessões, tratando diretamente da antecipação do evento.",
+   "modelo": "apisfreellm:free-ai",
+   "provedor": "apisfreellm"
+  },
+  "T2": {
+   "pertinente": true,
+   "horizonte_longo": false,
+   "evento": "recessao",
+   "motivo": "Analisa a confiabilidade de modelos de previsao de recessao, mas nao especifica horizonte de 24-48 meses ou foco em economias comparaveis ao Brasil.",
+   "modelo": "flm:auto",
+   "provedor": "flm"
+  }
+ },
+ "N1393": {
+  "T1": {
+   "pertinente": true,
+   "horizonte_longo": true,
+   "evento": "recessao",
+   "motivo": "Compara ciclos financeiros e spread de taxas como preditores de recessão, com poder de previsão significativo para um horizonte de três anos (dentro de 24-48 meses).",
+   "modelo": "apisfreellm:free-ai",
+   "provedor": "apisfreellm"
+  },
+  "T2": {
+   "pertinente": true,
+   "horizonte_longo": true,
+   "evento": "recessao",
+   "motivo": "Encontra que medidas do ciclo financeiro tem poder de previsao significativo para recessoes ate o horizonte de tres anos, atendendo ao requisito de antecedencia de 24-48 meses.",
+   "modelo": "flm:auto",
+   "provedor": "flm"
+  }
+ },
+ "N1466": {
+  "T1": {
+   "pertinente": true,
+   "horizonte_longo": true,
+   "evento": "recessao",
+   "motivo": "Reavalia o poder preditivo do spread de taxas e condições financeiras para previsões de recessão em horizontes mais longos.",
+   "modelo": "apisfreellm:free-ai",
+   "provedor": "apisfreellm"
+  },
+  "T2": {
+   "pertinente": true,
+   "horizonte_longo": true,
+   "evento": "recessao",
+   "motivo": "Avalia o poder preditivo do spread da curva de rendimento para recessoes nos EUA ate horizons mais longos, relevante para o criterio de horizonte medio-prazo.",
+   "modelo": "flm:auto",
+   "provedor": "flm"
+  }
+ },
+ "N1473": {
+  "T1": {
+   "pertinente": false,
+   "horizonte_longo": false,
+   "evento": "recessao",
+   "motivo": "Foca nos custos cumulativos de perda de renda para trabalhadores deslocados durante recessões, não na previsão ou antecedência da recessão em si.",
+   "modelo": "apisfreellm:free-ai",
+   "provedor": "apisfreellm"
+  },
+  "T2": {
+   "pertinente": false,
+   "horizonte_longo": false,
+   "evento": "outro",
+   "motivo": "Foca em perdas de renda associadas a perda de emprego durante recessoes, sem analise de indicadores antecedentes de 2-4 anos para crises macroeconomicas.",
+   "modelo": "flm:auto",
+   "provedor": "flm"
+  }
+ },
+ "N1474": {
+  "T1": {
+   "pertinente": false,
+   "horizonte_longo": false,
+   "evento": "recessao",
+   "motivo": "Similar ao N1473, analisa os custos de perda de emprego e renda, não a antecipação da recessão.",
+   "modelo": "apisfreellm:free-ai",
+   "provedor": "apisfreellm"
+  },
+  "T2": {
+   "pertinente": false,
+   "horizonte_longo": false,
+   "evento": "outro",
+   "motivo": "Similar a N1473, foca em custos de perda de emprego e nao em indicadores antecedentes de recessao ou crise macrofinanceira com horizonte de 24-48 meses.",
+   "modelo": "flm:auto",
+   "provedor": "flm"
+  }
+ },
+ "N0089": {
+  "T1": {
+   "pertinente": true,
+   "horizonte_longo": true,
+   "evento": "crise_financeira",
+   "motivo": "Desenvolve sistema de alerta precoce para crises em mercados emergentes com horizontes de até 12 trimestres (3 anos).",
+   "modelo": "clod:clod/gemma-4-31b-it",
+   "provedor": "clod"
+  },
+  "T2": {
+   "pertinente": true,
+   "horizonte_longo": true,
+   "evento": "crise_financeira",
+   "motivo": "Desenvolve sistema de alerta antecipado com ML para crises cambial, bancaria e soberana em economias emergentes, com previsoes de 4 a 12 trimestres (1 a 3 anos) e acumulacao plurianual de vulnerabilid",
+   "modelo": "freeai:auto",
+   "provedor": "freeai"
+  }
+ },
+ "N0147": {
+  "T1": {
+   "pertinente": true,
+   "horizonte_longo": true,
+   "evento": "crise_soberana",
+   "motivo": "Avalia sustentabilidade da dívida e vulnerabilidades no médio prazo para prevenir crises de dívida em mercados emergentes.",
+   "modelo": "clod:clod/gemma-4-31b-it",
+   "provedor": "clod"
+  },
+  "T2": {
+   "pertinente": true,
+   "horizonte_longo": true,
+   "evento": "crise_soberana",
+   "motivo": "Avalia sustentabilidade da divida publica e externa em economias emergentes com simulacoes estocasticas no medio prazo, abordando risco de crise da divida e parada subita de capitais.",
+   "modelo": "freeai:auto",
+   "provedor": "freeai"
+  }
+ },
+ "N0148": {
+  "T1": {
+   "pertinente": true,
+   "horizonte_longo": true,
+   "evento": "crise_cambial",
+   "motivo": "Avalia a performance de modelos de alerta precoce de longo horizonte para crises cambiais.",
+   "modelo": "clod:clod/gemma-4-31b-it",
+   "provedor": "clod"
+  },
+  "T2": {
+   "pertinente": true,
+   "horizonte_longo": true,
+   "evento": "crise_cambial",
+   "motivo": "Avalia sistemas de alerta antecipado de crises cambiais do FMI, incluindo modelos de longo horizonte que superam previsoes sem modelo.",
+   "modelo": "freeai:auto",
+   "provedor": "freeai"
+  }
+ },
+ "N0212": {
+  "T1": {
+   "pertinente": true,
+   "horizonte_longo": true,
+   "evento": "recessao",
+   "motivo": "Compara indicadores de ciclo financeiro e term spread para prever recessões em economias emergentes e avançadas com horizonte de 3 anos.",
+   "modelo": "clod:clod/gemma-4-31b-it",
+   "provedor": "clod"
+  },
+  "T2": {
+   "pertinente": true,
+   "horizonte_longo": true,
+   "evento": "recessao",
+   "motivo": "Compara poder preditivo de ciclos financeiros e spread de juros para recessoes em avancadas e emergentes, com horizonte de tres anos (36 meses).",
+   "modelo": "freeai:auto",
+   "provedor": "freeai"
+  }
+ },
+ "N0225": {
+  "T1": {
+   "pertinente": true,
+   "horizonte_longo": false,
+   "evento": "crise_bancaria",
+   "motivo": "Estuda a relação entre booms de crédito e crises bancárias/recessões via modelo DSGE, mas não especifica horizonte de previsão.",
+   "modelo": "clod:clod/gemma-4-31b-it",
+   "provedor": "clod"
+  },
+  "T2": {
+   "pertinente": false,
+   "horizonte_longo": false,
+   "evento": "crise_bancaria",
+   "motivo": "Modelo teorico DSGE que explica recessoes apos booms de credito, mas nao propoe indicadores antecedentes nem avaliacao empirica de previsao.",
+   "modelo": "freeai:auto",
+   "provedor": "freeai"
+  }
+ },
+ "N0247": {
+  "T1": {
+   "pertinente": true,
+   "horizonte_longo": true,
+   "evento": "crise_financeira",
+   "motivo": "Propõe novo método de credit gap para sinalizar crises financeiras em economias emergentes, destacando performance em horizontes longos.",
+   "modelo": "clod:clod/gemma-4-31b-it",
+   "provedor": "clod"
+  },
+  "T2": {
+   "pertinente": true,
+   "horizonte_longo": true,
+   "evento": "crise_financeira",
+   "motivo": "Propoe gap de credito multivariado que detecta pontos de inflexao mais cedo e supera gaps tradicionais em sinalizar crises financeiras, especialmente em horizontes longos, para 31 avancadas e emergent",
+   "modelo": "freeai:auto",
+   "provedor": "freeai"
+  }
+ },
+ "N0248": {
+  "T1": {
+   "pertinente": false,
+   "horizonte_longo": false,
+   "evento": "outro",
+   "motivo": "Trata de padrões regulatórios de capital bancário (Basileia), sem foco em previsão de crises ou recessões.",
+   "modelo": "clod:clod/gemma-4-31b-it",
+   "provedor": "clod"
+  },
+  "T2": {
+   "pertinente": false,
+   "horizonte_longo": false,
+   "evento": "outro",
+   "motivo": "Discute questoes regulatorias de capital bancario (Basel II) em emergentes, sem propor indicadores antecedentes de recessao ou crise macrofinanceira.",
+   "modelo": "freeai:auto",
+   "provedor": "freeai"
+  }
+ },
+ "N0385": {
+  "T1": {
+   "pertinente": true,
+   "horizonte_longo": false,
+   "evento": "crise_bancaria",
+   "motivo": "Analisa booms de crédito como preditores de crises bancárias em exportadores de commodities.",
+   "modelo": "clod:clod/gemma-4-31b-it",
+   "provedor": "clod"
+  },
+  "T2": {
+   "pertinente": true,
+   "horizonte_longo": false,
+   "evento": "crise_bancaria",
+   "motivo": "Identifica que booms de credito em exportadores de commodities tem maior probabilidade de terminar em crise bancaria, com inflacoes netas de capital e crescimento do credito como principais preditores",
+   "modelo": "freeai:auto",
+   "provedor": "freeai"
+  }
+ },
+ "N1804": {
+  "T1": {
+   "pertinente": true,
+   "horizonte_longo": false,
+   "evento": "crise_financeira",
+   "motivo": "Analisa indicadores de crédito para prever crises financeiras, mas não especifica horizonte de 24 a 48 meses.",
+   "modelo": "agnes:agnes-3.0-flash",
+   "provedor": "agnes"
+  },
+  "T2": {
+   "pertinente": true,
+   "horizonte_longo": false,
+   "evento": "crise_financeira",
+   "motivo": "Estuda ciclos de credito e modelos Logit para crises financeiras, mas nao especifica horizonte de 24-48 meses.",
+   "modelo": "crowllm:nemotron-3-ultra-550b-a55b:free",
+   "provedor": "crowllm"
+  }
+ },
+ "N1849": {
+  "T1": {
+   "pertinente": true,
+   "horizonte_longo": true,
+   "evento": "crise_cambial",
+   "motivo": "Desenvolve sistema de alerta precoce para vulnerabilidade macroeconômica no Brasil e América Latina, com antecipação de 2 anos para crises.",
+   "modelo": "agnes:agnes-3.0-flash",
+   "provedor": "agnes"
+  },
+  "T2": {
+   "pertinente": true,
+   "horizonte_longo": true,
+   "evento": "crise_cambial",
+   "motivo": "Sistema de alerta precoce para vulnerabilidade macroeconomica em paises latinos, com antecipacao de dois anos (24 meses) para ataques especulativos.",
+   "modelo": "crowllm:nemotron-3-ultra-550b-a55b:free",
+   "provedor": "crowllm"
+  }
+ },
+ "N1878": {
+  "T1": {
+   "pertinente": false,
+   "horizonte_longo": false,
+   "evento": "recessao",
+   "motivo": "Caracteriza empiricamente o que acontece durante recessões, sem focar em antecipação ou predição de 24-48 meses.",
+   "modelo": "agnes:agnes-3.0-flash",
+   "provedor": "agnes"
+  },
+  "T2": {
+   "pertinente": false,
+   "horizonte_longo": false,
+   "evento": "recessao",
+   "motivo": "Caracteriza empiricamente recessoes, crunches e busts, sem foco em antecipacao ou previsao.",
+   "modelo": "crowllm:nemotron-3-ultra-550b-a55b:free",
+   "provedor": "crowllm"
+  }
+ },
+ "N1888": {
+  "T1": {
+   "pertinente": false,
+   "horizonte_longo": false,
+   "evento": "recessao",
+   "motivo": "Propõe indicador para prever desemprego em 2 anos, focado em vulnerabilidade ao endividamento, mas não diretamente em recessão macrofinanceira no horizonte solicitado.",
+   "modelo": "agnes:agnes-3.0-flash",
+   "provedor": "agnes"
+  },
+  "T2": {
+   "pertinente": true,
+   "horizonte_longo": true,
+   "evento": "recessao",
+   "motivo": "Indicador Debt-Employment Divergence prevê aumento de desemprego em horizonte de dois anos (t+2) em 74 paises.",
+   "modelo": "crowllm:nemotron-3-ultra-550b-a55b:free",
+   "provedor": "crowllm"
+  }
+ },
+ "N0034": {
+  "T1": {
+   "pertinente": false,
+   "horizonte_longo": false,
+   "evento": "outro",
+   "motivo": "Foca na previsão de taxas de juros no longo prazo, sem ligação direta com recessão ou crise macrofinanceira.",
+   "modelo": "agnes:agnes-3.0-flash",
+   "provedor": "agnes"
+  },
+  "T2": {
+   "pertinente": false,
+   "horizonte_longo": false,
+   "evento": "outro",
+   "motivo": "Compara previsoes da estrutura a termo em longos horizontes, sem ligacao explicita com previsao de recessao ou crise macrofinanceira.",
+   "modelo": "crowllm:nemotron-3-ultra-550b-a55b:free",
+   "provedor": "crowllm"
+  }
+ },
+ "N0058": {
+  "T1": {
+   "pertinente": true,
+   "horizonte_longo": false,
+   "evento": "crise_financeira",
+   "motivo": "Desenvolve sistema de alerta precoce para crises financeiras na UE com 7-12 trimestres de antecedência, fora da faixa de 24-48 meses.",
+   "modelo": "agnes:agnes-3.0-flash",
+   "provedor": "agnes"
+  },
+  "T2": {
+   "pertinente": true,
+   "horizonte_longo": true,
+   "evento": "crise_financeira",
+   "motivo": "Sistema de alerta precoce tres-estados para UE com antecedencia de 7 a 12 trimestres (21-36 meses) em testes fora da amostra.",
+   "modelo": "crowllm:nemotron-3-ultra-550b-a55b:free",
+   "provedor": "crowllm"
+  }
+ },
+ "N0084": {
+  "T1": {
+   "pertinente": true,
+   "horizonte_longo": false,
+   "evento": "crise_financeira",
+   "motivo": "Analisa bolhas de crédito como determinantes antecedentes de crises em economias emergentes, mas sem especificar horizonte de 24-48 meses.",
+   "modelo": "agnes:agnes-3.0-flash",
+   "provedor": "agnes"
+  },
+  "T2": {
+   "pertinente": true,
+   "horizonte_longo": false,
+   "evento": "crise_financeira",
+   "motivo": "Anatomia de booms de credito e sua associacao com crises financeiras, mas nao avalia horizonte de antecipacao de 24-48 meses.",
+   "modelo": "crowllm:nemotron-3-ultra-550b-a55b:free",
+   "provedor": "crowllm"
+  }
+ },
+ "N0098": {
+  "T1": {
+   "pertinente": false,
+   "horizonte_longo": false,
+   "evento": "outro",
+   "motivo": "Foca em alerta financeiro para empresas individuais (falência), não em crises macroeconômicas.",
+   "modelo": "agnes:agnes-3.0-flash",
+   "provedor": "agnes"
+  },
+  "T2": {
+   "pertinente": false,
+   "horizonte_longo": false,
+   "evento": "outro",
+   "motivo": "Modelo de alerta precoce para crise financeira de empresas industriais individuais, nao macroeconomico.",
+   "modelo": "crowllm:nemotron-3-ultra-550b-a55b:free",
+   "provedor": "crowllm"
+  }
+ },
+ "N0391": {
+  "T1": {
+   "pertinente": true,
+   "horizonte_longo": false,
+   "evento": "crise_financeira",
+   "motivo": "Analisa booms de crédito como determinantes de estabilidade financeira em economias convergentes.",
+   "modelo": "clod:clod/gemma-4-31b-it",
+   "provedor": "clod"
+  },
+  "T2": {
+   "pertinente": false,
+   "horizonte_longo": false,
+   "evento": "outro",
+   "motivo": "Estudo sobre setor bancário checo sem foco em antecedentes de recessão ou crise macrofinanceira.",
+   "modelo": "flm:auto",
+   "provedor": "flm"
+  }
+ },
+ "N0393": {
+  "T1": {
+   "pertinente": false,
+   "horizonte_longo": false,
+   "evento": "outro",
+   "motivo": "Trata de horizontes de crédito de empreendedores e taxas de juros, sem foco em previsão de crises macro.",
+   "modelo": "clod:clod/gemma-4-31b-it",
+   "provedor": "clod"
+  },
+  "T2": {
+   "pertinente": false,
+   "horizonte_longo": false,
+   "evento": "outro",
+   "motivo": "Modelo de crédito focado em horizontes de investimento, sem relação com antecedentes de recessão ou crise macro.",
+   "modelo": "flm:auto",
+   "provedor": "flm"
+  }
+ },
+ "N0451": {
+  "T1": {
+   "pertinente": true,
+   "horizonte_longo": true,
+   "evento": "crise_soberana",
+   "motivo": "Avalia a dinâmica de dívida e déficit no médio e longo prazo como risco para a estabilidade macroeconômica.",
+   "modelo": "clod:clod/gemma-4-31b-it",
+   "provedor": "clod"
+  },
+  "T2": {
+   "pertinente": false,
+   "horizonte_longo": false,
+   "evento": "outro",
+   "motivo": "Análise de dinâmica dívida-défice na Índia sem foco em antecedentes de recessão ou crise macrofinanceira.",
+   "modelo": "flm:auto",
+   "provedor": "flm"
+  }
+ },
+ "N0475": {
+  "T1": {
+   "pertinente": false,
+   "horizonte_longo": false,
+   "evento": "outro",
+   "motivo": "Trata de crise financeira de empresas específicas (EPS) de saúde, sem ligação macrofinanceira sistêmica.",
+   "modelo": "clod:clod/gemma-4-31b-it",
+   "provedor": "clod"
+  },
+  "T2": {
+   "pertinente": false,
+   "horizonte_longo": false,
+   "evento": "outro",
+   "motivo": "Estudo sobre desempenho financeiro de EPS em Colombia sem relação com antecedentes de recessão ou crise macro.",
+   "modelo": "flm:auto",
+   "provedor": "flm"
+  }
+ },
+ "N0569": {
+  "T1": {
+   "pertinente": true,
+   "horizonte_longo": true,
+   "evento": "crise_bancaria",
+   "motivo": "Estuda o credit-to-GDP gap e ciclos longos como sinais de alerta precoce para crises bancárias sistêmicas.",
+   "modelo": "clod:clod/gemma-4-31b-it",
+   "provedor": "clod"
+  },
+  "T2": {
+   "pertinente": true,
+   "horizonte_longo": true,
+   "evento": "crise_bancaria",
+   "motivo": "Estudo sobre performance de gaps credit-to-GDP para antecipação de crises bancárias usando dados europeus e húngaros.",
+   "modelo": "flm:auto",
+   "provedor": "flm"
+  }
+ },
+ "N0600": {
+  "T1": {
+   "pertinente": false,
+   "horizonte_longo": false,
+   "evento": "recessao",
+   "motivo": "Analisa a recuperação do mercado de trabalho após a crise, não a antecipação da mesma.",
+   "modelo": "clod:clod/gemma-4-31b-it",
+   "provedor": "clod"
+  },
+  "T2": {
+   "pertinente": false,
+   "horizonte_longo": false,
+   "evento": "outro",
+   "motivo": "Desempenho econômico e mercado de trabalho na Suécia pós-crise, sem foco em antecedentes.",
+   "modelo": "flm:auto",
+   "provedor": "flm"
+  }
+ },
+ "N0605": {
+  "T1": {
+   "pertinente": true,
+   "horizonte_longo": false,
+   "evento": "recessao",
+   "motivo": "Desenvolve modelos de previsão de recessão e índices de estresse financeiro para mercados emergentes, incluindo Brasil.",
+   "modelo": "clod:clod/gemma-4-31b-it",
+   "provedor": "clod"
+  },
+  "T2": {
+   "pertinente": true,
+   "horizonte_longo": true,
+   "evento": "recessao",
+   "motivo": "Análise de causas, mecanismos de transmissão e frameworks de recuperação de recessões, incluindo modelos de previsão.",
+   "modelo": "flm:auto",
+   "provedor": "flm"
+  }
+ },
+ "N0609": {
+  "T1": {
+   "pertinente": false,
+   "horizonte_longo": false,
+   "evento": "outro",
+   "motivo": "Documento administrativo de empréstimo do Banco Mundial para resposta pós-crise.",
+   "modelo": "clod:clod/gemma-4-31b-it",
+   "provedor": "clod"
+  },
+  "T2": {
+   "pertinente": false,
+   "horizonte_longo": false,
+   "evento": "outro",
+   "motivo": "Loan do World Bank para Ecuador em contexto de crise COVID-19, sem foco em antecedentes de recessão/crise.",
+   "modelo": "flm:auto",
+   "provedor": "flm"
+  }
+ },
+ "N0311": {
+  "T1": {
+   "pertinente": false,
+   "horizonte_longo": false,
+   "evento": "preco_de_ativo_ou_imovel",
+   "motivo": "Estudo focado na previsão de preços da commodity açúcar, sem ligação com recessão ou crise macrofinanceira.",
+   "modelo": "bazaarlink:qwen/qwen3.7-flash:free",
+   "provedor": "bazaarlink"
+  },
+  "T2": {
+   "pertinente": false,
+   "horizonte_longo": false,
+   "evento": "preco_de_ativo_ou_imovel",
+   "motivo": "O estudo trata de previsao de ciclos de precos de commodities, nao de recessoes ou crises macrofinanceiras.",
+   "modelo": "flopmesh:qwen/qwen3-14b",
+   "provedor": "flopmesh"
+  }
+ },
+ "N0320": {
+  "T1": {
+   "pertinente": false,
+   "horizonte_longo": true,
+   "evento": "outro",
+   "motivo": "",
+   "modelo": "bazaarlink:qwen/qwen3.7-flash:free",
+   "provedor": "bazaarlink"
+  },
+  "T2": {
+   "pertinente": false,
+   "horizonte_longo": false,
+   "evento": "outro",
+   "motivo": "O estudo discute previsao com cointegracao, mas nao se refere a crises macroeconomicas ou recessoes.",
+   "modelo": "flopmesh:qwen/qwen3-14b",
+   "provedor": "flopmesh"
+  }
+ },
+ "N0342": {
+  "T1": {
+   "pertinente": false,
+   "horizonte_longo": false,
+   "evento": "outro",
+   "motivo": "Tema educacional sobre astronomia, totalmente fora do escopo econômico.",
+   "modelo": "bazaarlink:qwen/qwen3.7-flash:free",
+   "provedor": "bazaarlink"
+  },
+  "T2": {
+   "pertinente": false,
+   "horizonte_longo": false,
+   "evento": "outro",
+   "motivo": "O estudo trata de concepcoes pedagogicas sobre astronomia, nao de antecipacao de crises macroeconomicas.",
+   "modelo": "flopmesh:qwen/qwen3-14b",
+   "provedor": "flopmesh"
+  }
+ },
+ "N0361": {
+  "T1": {
+   "pertinente": false,
+   "horizonte_longo": false,
+   "evento": "crise_bancaria",
+   "motivo": "Foca na gestão e resolução de dívidas após a crise, não na antecipação ou antecedência da mesma.",
+   "modelo": "bazaarlink:qwen/qwen3.7-flash:free",
+   "provedor": "bazaarlink"
+  },
+  "T2": {
+   "pertinente": false,
+   "horizonte_longo": false,
+   "evento": "crise_bancaria",
+   "motivo": "O estudo trata de resolucao de crises de endividamento em Latvia, mas nao se refere a antecipacao de crises.",
+   "modelo": "flopmesh:qwen/qwen3-14b",
+   "provedor": "flopmesh"
+  }
+ },
+ "N0380": {
+  "T1": {
+   "pertinente": true,
+   "horizonte_longo": false,
+   "evento": "crise_soberana",
+   "motivo": "Identifica sincronização de ciclos financeiros e de crédito como determinante para risco soberano, indicando vulnerabilidade antecedente.",
+   "modelo": "bazaarlink:qwen/qwen3.7-flash:free",
+   "provedor": "bazaarlink"
+  },
+  "T2": {
+   "pertinente": true,
+   "horizonte_longo": true,
+   "evento": "crise_financeira",
+   "motivo": "O estudo analisa fatores que afetam o risco soberano, incluindo sincronizacao de ciclos financeiros e crediticios, com horizonte de medio prazo.",
+   "modelo": "flopmesh:qwen/qwen3-14b",
+   "provedor": "flopmesh"
+  }
+ },
+ "N0382": {
+  "T1": {
+   "pertinente": true,
+   "horizonte_longo": false,
+   "evento": "crise_bancaria",
+   "motivo": "Demonstra que o crescimento do crédito privado é um forte preditor de crise bancária, especialmente combinado com déficit em conta corrente.",
+   "modelo": "bazaarlink:qwen/qwen3.7-flash:free",
+   "provedor": "bazaarlink"
+  },
+  "T2": {
+   "pertinente": true,
+   "horizonte_longo": true,
+   "evento": "crise_bancaria",
+   "motivo": "O estudo investiga se o crescimento do credito antecipa crises bancarias, com foco em relacao com o deficit corrente, indicando horizonte medio a longo prazo.",
+   "modelo": "flopmesh:qwen/qwen3-14b",
+   "provedor": "flopmesh"
+  }
+ },
+ "N0384": {
+  "T1": {
+   "pertinente": true,
+   "horizonte_longo": true,
+   "evento": "crise_financeira",
+   "motivo": "Evidencia que o crescimento do crédito é um poderoso preditor de crises financeiras em dados de longo prazo (1870-2008).",
+   "modelo": "bazaarlink:qwen/qwen3.7-flash:free",
+   "provedor": "bazaarlink"
+  },
+  "T2": {
+   "pertinente": true,
+   "horizonte_longo": true,
+   "evento": "crise_financeira",
+   "motivo": "O estudo analisa o comportamento de credito e crises financeiras ao longo do tempo, destacando o papel do crescimento do credito como indicador antecedente, com horizonte de medio a longo prazo.",
+   "modelo": "flopmesh:qwen/qwen3-14b",
+   "provedor": "flopmesh"
+  }
+ },
+ "N0386": {
+  "T1": {
+   "pertinente": true,
+   "horizonte_longo": false,
+   "evento": "crise_financeira",
+   "motivo": "Alerta sobre riscos de ajuste disruptivo e crise associados ao boom de crédito na China, identificando vulnerabilidades antecedentes.",
+   "modelo": "bazaarlink:qwen/qwen3.7-flash:free",
+   "provedor": "bazaarlink"
+  },
+  "T2": {
+   "pertinente": true,
+   "horizonte_longo": true,
+   "evento": "crise_financeira",
+   "motivo": "O estudo analisa o risco de ajuste de um boom de credito na China, com possivel impacto macroeconomico, indicando horizonte de medio a longo prazo.",
+   "modelo": "flopmesh:qwen/qwen3-14b",
+   "provedor": "flopmesh"
+  }
+ },
+ "N0141": {
+  "T1": {
+   "pertinente": false,
+   "horizonte_longo": false,
+   "evento": "outro",
+   "motivo": "Estudo sobre condições de trabalho do assistente social, sem relação com previsão de recessões ou crises macrofinanceiras.",
+   "modelo": "apisfreellm:free-ai",
+   "provedor": "apisfreellm"
+  },
+  "T2": {
+   "pertinente": false,
+   "horizonte_longo": false,
+   "evento": "outro",
+   "motivo": "Trata das condições de trabalho do assistente social na política de assistência social, sem relação com recessões ou crises macrofinanceiras.",
+   "modelo": "freeai:auto",
+   "provedor": "freeai"
+  }
+ },
+ "N0153": {
+  "T1": {
+   "pertinente": true,
+   "horizonte_longo": false,
+   "evento": "crise_financeira",
+   "motivo": "Avalia o crescimento excessivo do crédito como indicador de vulnerabilidade que antecedeu a crise financeira de 2008-2009 em países do Leste Europeu.",
+   "modelo": "apisfreellm:free-ai",
+   "provedor": "apisfreellm"
+  },
+  "T2": {
+   "pertinente": true,
+   "horizonte_longo": true,
+   "evento": "crise_financeira",
+   "motivo": "Avalia a excessividade do crescimento de crédito como antecedente da crise financeira de 2008-2009 em países da Europa Central e Oriental, usando indicadores de desvio de tendência e fundamentos.",
+   "modelo": "freeai:auto",
+   "provedor": "freeai"
+  }
+ },
+ "N0181": {
+  "T1": {
+   "pertinente": true,
+   "horizonte_longo": true,
+   "evento": "recessao",
+   "motivo": "Analisa como expansões de crédito aumentam o risco de recessão em um horizonte de três anos, identificando um efeito boom-bust de médio prazo.",
+   "modelo": "apisfreellm:free-ai",
+   "provedor": "apisfreellm"
+  },
+  "T2": {
+   "pertinente": true,
+   "horizonte_longo": true,
+   "evento": "recessao",
+   "motivo": "Documenta que expansões de crédito bancário reduzem o risco de recessão em um ano mas o elevam em três anos, com horizonte de 24-48 meses, em 25 economias emergentes e avançadas.",
+   "modelo": "freeai:auto",
+   "provedor": "freeai"
+  }
+ },
+ "N0196": {
+  "T1": {
+   "pertinente": true,
+   "horizonte_longo": false,
+   "evento": "crise_bancaria",
+   "motivo": "Utiliza modelos de previsão de falência bancária para identificar bancos que faliriam dois anos antes do evento, servindo como sistema de alerta precoce.",
+   "modelo": "apisfreellm:free-ai",
+   "provedor": "apisfreellm"
+  },
+  "T2": {
+   "pertinente": true,
+   "horizonte_longo": true,
+   "evento": "crise_bancaria",
+   "motivo": "Prevê falência de bancos comerciais turcos dois anos antes usando regressão logística com ratios financeiros, funcionando como sistema de alerta antecipado no contexto da crise financeira turca de 199",
+   "modelo": "freeai:auto",
+   "provedor": "freeai"
+  }
+ },
+ "N0209": {
+  "T1": {
+   "pertinente": false,
+   "horizonte_longo": false,
+   "evento": "outro",
+   "motivo": "Estudo metodológico sobre vieses em regressões preditivas de longo horizonte, sem aplicação direta à previsão de crises macroeconômicas.",
+   "modelo": "apisfreellm:free-ai",
+   "provedor": "apisfreellm"
+  },
+  "T2": {
+   "pertinente": false,
+   "horizonte_longo": false,
+   "evento": "outro",
+   "motivo": "Trata de vieses em regressões preditivas de longa duração (método econométrico), sem aplicação a recessões ou crises macrofinanceiras.",
+   "modelo": "freeai:auto",
+   "provedor": "freeai"
+  }
+ },
+ "N0261": {
+  "T1": {
+   "pertinente": true,
+   "horizonte_longo": false,
+   "evento": "crise_financeira",
+   "motivo": "Analisa como fluxos de capital, dívida das famílias e crédito imobiliário criaram um ciclo boom-bust que antecedeu a recessão severa na Estônia.",
+   "modelo": "apisfreellm:free-ai",
+   "provedor": "apisfreellm"
+  },
+  "T2": {
+   "pertinente": true,
+   "horizonte_longo": false,
+   "evento": "recessao",
+   "motivo": "Descreve o ciclo boom-bust na Estônia com entrada de capitais, crédito e endividamento das famílias como antecedentes da recessão severa, mas o foco é diagnóstico do ciclo já em curso, não antecipação",
+   "modelo": "freeai:auto",
+   "provedor": "freeai"
+  }
+ },
+ "N0301": {
+  "T1": {
+   "pertinente": true,
+   "horizonte_longo": true,
+   "evento": "crise_financeira",
+   "motivo": "Caracteriza o ciclo financeiro (crédito e preços de imóveis) como de médio prazo, associando seus picos a crises financeiras e recessões mais profundas.",
+   "modelo": "apisfreellm:free-ai",
+   "provedor": "apisfreellm"
+  },
+  "T2": {
+   "pertinente": true,
+   "horizonte_longo": true,
+   "evento": "crise_financeira",
+   "motivo": "Caracteriza o ciclo financeiro de médio prazo com base em crédito e preços de imóveis, demonstrando que picos do ciclo financeiro antecedem crises financeiras e que recessões são mais profundas quando",
+   "modelo": "freeai:auto",
+   "provedor": "freeai"
+  }
+ },
+ "N0310": {
+  "T1": {
+   "pertinente": false,
+   "horizonte_longo": false,
+   "evento": "preco_de_ativo_ou_imovel",
+   "motivo": "Identifica ciclos de longo prazo no mercado de ações brasileiro, mas foca em estratégias de alocação de ativos e retornos, não na previsão de recessão ou crise macrofinanceira.",
+   "modelo": "apisfreellm:free-ai",
+   "provedor": "apisfreellm"
+  },
+  "T2": {
+   "pertinente": false,
+   "horizonte_longo": false,
+   "evento": "preco_de_ativo_ou_imovel",
+   "motivo": "Identifica ciclos de longo prazo na bolsa brasileira e estratégias de alocação, sem relação com antecipação de recessões ou crises macrofinanceiras.",
+   "modelo": "freeai:auto",
+   "provedor": "freeai"
+  }
+ }
+}
