@@ -21301,8 +21301,8 @@
   "motivo": "melhor_da_causa:credito_bancos",
   "falhas": {
    "sealion": 3,
-   "nvidia": 4,
-   "crowllm": 3
+   "nvidia": 5,
+   "crowllm": 4
   }
  },
  "N1229": {
@@ -21981,6 +21981,133 @@
      "_anot_trechos_ok": 6
     },
     "modelo": "tokenharbor:deepseek-v4.1-flash:free",
+    "nivel": "resumo"
+   },
+   "crowllm": {
+    "dados": {
+     "trata_do_tema": true,
+     "pais_amostra": {
+      "valor": "Brasil",
+      "trecho": "uma nova medida de incerteza macroeconômica para o Brasil",
+      "local": "Resumo",
+      "trecho_verificado": true,
+      "usar_como_evidencia": true
+     },
+     "periodo_amostra": null,
+     "evento": {
+      "valor": "recessao",
+      "trecho": "precede as duas últimas recessões no Brasil",
+      "local": "Resumo",
+      "trecho_verificado": true,
+      "usar_como_evidencia": true
+     },
+     "definicao_evento": null,
+     "indicadores": [
+      {
+       "nome": "índice de incerteza macroeconômica",
+       "antecedencia_meses": null,
+       "horizonte_classe": "HX",
+       "trecho": "o aumento no nível de incerteza precede as duas últimas recessões no Brasil",
+       "local": "Resumo",
+       "trecho_verificado": true,
+       "usar_como_evidencia": true
+      }
+     ],
+     "metodo": {
+      "valor": "Metodologia de Jurado et al. (2015) adaptada para o Brasil",
+      "trecho": "O índice foi construído com base na metodologia de Jurado et al. (2015) utilizada na construção do índice para a economia americana",
+      "local": "Resumo",
+      "trecho_verificado": true,
+      "usar_como_evidencia": true
+     },
+     "desempenho": null,
+     "fora_da_amostra": null,
+     "serve_24_48m": "nao_informado",
+     "justificativa_horizonte": {
+      "valor": "O texto não informa o horizonte de antecedência em meses, apenas que o aumento de incerteza precede as recessões.",
+      "trecho": "Mostramos que o aumento no nível de incerteza precede as duas últimas recessões no Brasil",
+      "local": "Resumo",
+      "trecho_verificado": true,
+      "usar_como_evidencia": true
+     },
+     "causas_da_crise": [
+      "politica_instituicoes"
+     ],
+     "anotacoes": [
+      {
+       "tipo": "mecanismo",
+       "texto": "O estudo sugere que a mudança de política macroeconômica em 2010-2011 elevou a incerteza, que por sua vez antecedeu as recessões seguintes.",
+       "especulacao": true,
+       "trecho": "a mudança na política macroeconômica ocorrida em 2010-2011, elevou de forma substancial o nível de incerteza na economia brasileira.",
+       "local": "Resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "analogia",
+       "texto": "A metodologia segue a de Jurado et al. (2015) para os EUA, indicando analogia na construção de índices de incerteza entre economias avançadas e emergentes.",
+       "especulacao": false,
+       "trecho": "O índice foi construído com base na metodologia de Jurado et al. (2015) utilizada na construção do índice para a economia americana.",
+       "local": "Resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "brasil",
+       "texto": "O índice é específico para o Brasil e mostrou antecedência às duas últimas recessões nacionais, sugerindo utilidade para monitoramento local.",
+       "especulacao": false,
+       "trecho": "Mostramos que o aumento no nível de incerteza precede as duas últimas recessões no Brasil",
+       "local": "Resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "ideia_indicador",
+       "texto": "A medida de incerteza macroeconômica poderia ser testada como indicador antecedente para outras crises macrofinanceiras além de recessões.",
+       "especulacao": true,
+       "trecho": "",
+       "local": "Resumo",
+       "trecho_verificado": null
+      },
+      {
+       "tipo": "pergunta_aberta",
+       "texto": "Não fica claro qual horizonte exato de antecedência em meses o índice oferece, nem como ele se compara a outros indicadores antecedentes.",
+       "especulacao": true,
+       "trecho": "",
+       "local": "Resumo",
+       "trecho_verificado": null
+      },
+      {
+       "tipo": "se_verdade_entao",
+       "texto": "Se a incerteza macroeconômica de fato precede recessões com antecedência útil, então sua monitoração contínua poderia melhorar a formulação de políticas contracíclicas.",
+       "especulacao": true,
+       "trecho": "",
+       "local": "Resumo",
+       "trecho_verificado": null
+      },
+      {
+       "tipo": "sinal_cotidiano",
+       "texto": "A menção a mudança de política macroeconômica em 2010-2011 como elevadora de incerteza lembra que anúncios de regime novo costumam aumentar a volatilidade de expectativas.",
+       "especulacao": true,
+       "trecho": "a mudança na política macroeconômica ocorrida em 2010-2011, elevou de forma substancial o nível de incerteza na economia brasileira.",
+       "local": "Resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "surpresa",
+       "texto": "É notável que um índice de incerteza construído com metodologia americana consiga capturar as recessões brasileiras recentes, dado as diferenças estruturais.",
+       "especulacao": true,
+       "trecho": "O índice foi construído com base na metodologia de Jurado et al. (2015) utilizada na construção do índice para a economia americana.",
+       "local": "Resumo",
+       "trecho_verificado": true
+      }
+     ],
+     "_titulo": "Measuring Macroeconomic Uncertainty to Brasil",
+     "evento_normalizado": "recessao",
+     "ajustes_codigo": [],
+     "_trechos": 5,
+     "_trechos_ok": 5,
+     "_anot_trechos": 5,
+     "_anot_trechos_ok": 5
+    },
+    "modelo": "crowllm:nemotron-3-ultra-550b-a55b:free",
     "nivel": "resumo"
    }
   },
@@ -25287,7 +25414,8 @@
   "motivo": "melhor_da_causa:energia_clima_pandemia",
   "falhas": {
    "sealion": 1,
-   "nvidia": 3
+   "nvidia": 4,
+   "crowllm": 1
   }
  },
  "S0849": {
@@ -25504,7 +25632,8 @@
   "motivo": "melhor_da_causa:energia_clima_pandemia",
   "falhas": {
    "sealion": 1,
-   "nvidia": 3
+   "nvidia": 4,
+   "crowllm": 1
   }
  },
  "N0999": {
@@ -25788,6 +25917,143 @@
      "_anot_trechos_ok": 5
     },
     "modelo": "nvidia:nvidia/nemotron-3-ultra-550b-a55b",
+    "nivel": "resumo"
+   },
+   "crowllm": {
+    "dados": {
+     "trata_do_tema": false,
+     "pais_amostra": null,
+     "periodo_amostra": {
+      "valor": "2003-2017",
+      "trecho": "between the years 2003–2017",
+      "local": "Resumo",
+      "trecho_verificado": true,
+      "usar_como_evidencia": true
+     },
+     "evento": {
+      "valor": "outro",
+      "trecho": "different phases of the economic cycle",
+      "local": "Resumo",
+      "trecho_verificado": true,
+      "usar_como_evidencia": true
+     },
+     "definicao_evento": {
+      "valor": "Fases do ciclo econômico (crescimento e recessão) identificadas por períodos de tempo correspondentes",
+      "trecho": "time periods that correspond to the different phases of the economic cycle",
+      "local": "Resumo",
+      "trecho_verificado": true,
+      "usar_como_evidencia": true
+     },
+     "indicadores": [
+      {
+       "nome": "business cycle survey indicator",
+       "antecedencia_meses": null,
+       "horizonte_classe": "HX",
+       "trecho": "selected business cycle surveys indicator",
+       "local": "Resumo",
+       "trecho_verificado": true,
+       "usar_como_evidencia": true
+      }
+     ],
+     "metodo": {
+      "valor": "Avaliação de consenso do indicador e desempenho da indústria de engenharia mecânica, testado com ANOVA não paramétrica",
+      "trecho": "tested with nonparametric ANOVA",
+      "local": "Resumo",
+      "trecho_verificado": true,
+      "usar_como_evidencia": true
+     },
+     "desempenho": {
+      "valor": "Indicador mais confiável em períodos de crescimento e menos confiável em quedas",
+      "trecho": "The results show that the selected indicator was more reliable in periods of growth and less reliable in downturns",
+      "local": "Resumo",
+      "trecho_verificado": true,
+      "usar_como_evidencia": true
+     },
+     "fora_da_amostra": null,
+     "serve_24_48m": "nao",
+     "justificativa_horizonte": {
+      "valor": "O estudo não testa horizonte de previsão de 24-48 meses; avalia confiabilidade de indicadores de pesquisa ao longo das fases do ciclo econômico",
+      "trecho": "The aim of the article is to find out whether selected business cycle surveys indicators are equally reliable across the economic cycle",
+      "local": "Resumo",
+      "trecho_verificado": true,
+      "usar_como_evidencia": true
+     },
+     "causas_da_crise": [],
+     "anotacoes": [
+      {
+       "tipo": "surpresa",
+       "texto": "O estudo descobre que indicadores de pesquisa de ciclo econômico são menos confiáveis durante quedas, o que é contra-intuitivo pois espera-se que sejam mais úteis quando a economia vira.",
+       "especulacao": false,
+       "trecho": "The results show that the selected indicator was more reliable in periods of growth and less reliable in downturns",
+       "local": "Resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "mecanismo",
+       "texto": "A variação na confiabilidade pode decorrer de maior incerteza e ruído nas respostas das pesquisas durante recessões.",
+       "especulacao": true,
+       "trecho": "The reliability of economic trend indicators varies according to economic trends.",
+       "local": "Resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "pergunta_aberta",
+       "texto": "O estudo não identifica qual indicador específico de pesquisa foi usado, deixando em aberto se outros indicadores se comportam de forma semelhante.",
+       "especulacao": false,
+       "trecho": "selected business cycle surveys indicator",
+       "local": "Resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "ideia_indicador",
+       "texto": "Avaliações de desenvolvimento futuro provenientes de pesquisas poderiam ser usadas como indicador antecedente para decisões de investimento de PMEs.",
+       "especulacao": false,
+       "trecho": "The use of future development assessments provides important information for businesses that make investment decisions",
+       "local": "Resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "brasil",
+       "texto": "Para PMEs brasileiras, monitorar a confiabilidade de indicadores de pesquisa ao longo das fases do ciclo poderia melhorar o timing de inovação.",
+       "especulacao": true,
+       "trecho": "which is a signal for SMEs as to how to interpret the business cycle surveys",
+       "local": "Resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "sinal_cotidiano",
+       "texto": "Gestores podem notar que previsões baseadas em pesquisas tornam-se mais voláteis durante recessões, sinalizando cautela.",
+       "especulacao": true,
+       "trecho": "less reliable in downturns",
+       "local": "Resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "analogia",
+       "texto": "Semelhante a como índices de confiança do consumidor perdem poder preditivo durante crises, pesquisas empresariais também podem se degradar.",
+       "especulacao": true,
+       "trecho": "The reliability of economic trend indicators varies according to economic trends.",
+       "local": "Resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "se_verdade_entao",
+       "texto": "Se indicadores de pesquisa são menos confiáveis em quedas, PMEs devem complementá-los com dados duros para decisões de financiamento de inovação.",
+       "especulacao": true,
+       "trecho": "help them think over funding for innovation",
+       "local": "Resumo",
+       "trecho_verificado": true
+      }
+     ],
+     "_titulo": "Innovation Strategy in Small and Medium Sized Enterprises (SMEs) in the Context of Growth and Recession Indicators",
+     "evento_normalizado": "outro",
+     "ajustes_codigo": [],
+     "_trechos": 7,
+     "_trechos_ok": 7,
+     "_anot_trechos": 8,
+     "_anot_trechos_ok": 8
+    },
+    "modelo": "crowllm:nemotron-3-ultra-550b-a55b:free",
     "nivel": "resumo"
    }
   },
