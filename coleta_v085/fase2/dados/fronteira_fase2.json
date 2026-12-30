@@ -3645,12 +3645,216 @@
     },
     "modelo": "zai:glm-4.7-flash",
     "nivel": "resumo"
+   },
+   "tokenharbor": {
+    "dados": {
+     "trata_do_tema": true,
+     "pais_amostra": {
+      "valor": "painel de 18 países, categorizados em centros financeiros avançados, exportadores de commodities, polos manufatureiros globais e mercados emergentes endividados",
+      "trecho": "a customized Financial Stress Index (FSI) applied across an 18-country panel, strategically categorized into advanced financial centers, commodity exporters, global manufacturing hubs, and debt-distressed emerging markets",
+      "local": "Resumo",
+      "trecho_verificado": true,
+      "usar_como_evidencia": true
+     },
+     "periodo_amostra": null,
+     "evento": {
+      "valor": "recessao",
+      "trecho": "Predictive Risk Assessment Modeling for Recession Forecasting with Machine Learning (Random Forest), Markov-Switching VAR (MS-VAR), and Dynamic Probit models",
+      "local": "Resumo",
+      "trecho_verificado": true,
+      "usar_como_evidencia": true
+     },
+     "definicao_evento": {
+      "valor": "recessão prevista por modelos preditivos (Random Forest, MS-VAR, Dynamic Probit); probabilidades de recessão de 30-49% acionam testes macrofinanceiros",
+      "trecho": "When recession probabilities hit 30-49% triggered by inverted yield curves and rising credit spreads enhanced macro-financial testing is activated",
+      "local": "Resumo",
+      "trecho_verificado": true,
+      "usar_como_evidencia": true
+     },
+     "indicadores": [
+      {
+       "nome": "curva de juros invertida (inverted yield curve)",
+       "antecedencia_meses": null,
+       "horizonte_classe": "HX",
+       "trecho": "When recession probabilities hit 30-49% triggered by inverted yield curves and rising credit spreads enhanced macro-financial testing is activated",
+       "local": "Resumo",
+       "trecho_verificado": true,
+       "usar_como_evidencia": true
+      },
+      {
+       "nome": "spreads de crédito em alta (rising credit spreads)",
+       "antecedencia_meses": null,
+       "horizonte_classe": "HX",
+       "trecho": "When recession probabilities hit 30-49% triggered by inverted yield curves and rising credit spreads enhanced macro-financial testing is activated",
+       "local": "Resumo",
+       "trecho_verificado": true,
+       "usar_como_evidencia": true
+      },
+      {
+       "nome": "preço do petróleo abaixo de US$ 40/barril",
+       "antecedencia_meses": null,
+       "horizonte_classe": "HX",
+       "trecho": "Monte Carlo simulations indicate an 82% recession risk if oil prices drop below $40/bbl amid high global interest rates",
+       "local": "Resumo",
+       "trecho_verificado": true,
+       "usar_como_evidencia": true
+      },
+      {
+       "nome": "Financial Stress Index (FSI)",
+       "antecedencia_meses": null,
+       "horizonte_classe": "HX",
+       "trecho": "the study constructs a customized Financial Stress Index (FSI) applied across an 18-country panel",
+       "local": "Resumo",
+       "trecho_verificado": true,
+       "usar_como_evidencia": true
+      }
+     ],
+     "metodo": {
+      "valor": "síntese de frameworks estruturais: Agent-Based Modeling (ABM), Computable General Equilibrium (CGE), Monte Carlo, stress testing macrofinanceiro, Random Forest, Markov-Switching VAR (MS-VAR) e Dynamic Probit; construção de FSI customizado",
+      "trecho": "Simulation Frameworks namely Agent-Based Modeling (ABM) for Behavioral Contagion, Computable General Equilibrium (CGE) for Sectorial Dynamics, Monte Carlo Stochastic Simulation, Macro-Financial Stress Testing for Credit Channel Resilience",
+      "local": "Resumo",
+      "trecho_verificado": true,
+      "usar_como_evidencia": true
+     },
+     "desempenho": {
+      "valor": "FSI picos: exportadores de commodities +3.8 a +4.1; mercados diversificados +3.3 a +3.6; economias endividadas/dolarizadas +4.3 a +5.5; falências bancárias sistêmicas FSI +5.2; risco de recessão 82% se petróleo < US$40; armadilha estagflacionária 88% sem defesa cambial; recuperação 36 a mais de 40 meses",
+      "trecho": "commodity exporters (Brazil, Russia, Nigeria) experience FSI peaks between +3.8 and +4.1 during price crashes, driven by exchange rate volatility and reserve depletion rather than interbank illiquidity",
+      "local": "Resumo",
+      "trecho_verificado": true,
+      "usar_como_evidencia": true
+     },
+     "fora_da_amostra": null,
+     "serve_24_48m": "nao_informado",
+     "justificativa_horizonte": {
+      "valor": "o texto não informa a distância entre a disponibilidade do indicador e o início da recessão; menciona apenas probabilidades de recessão (30-49%) e prazos de recuperação (36 a mais de 40 meses), que não são horizonte de previsão",
+      "trecho": "Recovery timelines are extensive, ranging from 36 months for commodity-led shocks to over 40 months for debt-distressed nations requiring IMF structural adjustments and capital controls",
+      "local": "Resumo",
+      "trecho_verificado": true,
+      "usar_como_evidencia": true
+     },
+     "causas_da_crise": [
+      "externa_commodities",
+      "cambio",
+      "credito_bancos",
+      "juros_inflacao",
+      "fiscal_divida",
+      "choques_contagio"
+     ],
+     "anotacoes": [
+      {
+       "tipo": "surpresa",
+       "texto": "O estudo afirma que exportadores de commodities como Brasil, Rússia e Nigéria sofrem picos de estresse financeiro por volatilidade cambial e esgotamento de reservas, e não por iliquidez interbancária — o oposto do mecanismo clássico de crise bancária.",
+       "especulacao": false,
+       "trecho": "commodity exporters (Brazil, Russia, Nigeria) experience FSI peaks between +3.8 and +4.1 during price crashes, driven by exchange rate volatility and reserve depletion rather than interbank illiquidity",
+       "local": "Resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "contradicao",
+       "texto": "O texto critica a dependência tradicional de indicadores macroeconômicos defasados e intervenções genéricas, sugerindo que abordagens uniformes de política são fundamentalmente falhas.",
+       "especulacao": false,
+       "trecho": "Challenging the traditional reliance on lagging macroeconomic indicators and generic policy interventions",
+       "local": "Resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "mecanismo",
+       "texto": "A cadeia descrita para economias dependentes de recursos é: queda de preços de commodities → volatilidade cambial e esgotamento de reservas → inflação importada e desvalorização cambial.",
+       "especulacao": false,
+       "trecho": "resource-dependent states face imported inflation and currency devaluation, while regional panics in developing economies can trigger systemic bank failures (FSI +5.2)",
+       "local": "Resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "mecanismo",
+       "texto": "O estudo sugere que diversificação estrutural (agricultura +18% e manufatura/MSMEs +12%) absorve mão de obra deslocada e elimina gargalos de oferta, preservando a viabilidade econômica mesmo em instabilidade extrema do petróleo.",
+       "especulacao": false,
+       "trecho": "a CGE model of structural diversification demonstrates agricultural resilience which grows by 18%, absorbing displaced labor and a Manufacturing/MSMEs resilience which increase by 12%, eliminating supply bottlenecks",
+       "local": "Resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "brasil",
+       "texto": "O Brasil é citado nominalmente como exportador de commodities que atinge pico de FSI entre +3.8 e +4.1 em crashes de preços, com estresse vindo do câmbio e das reservas, não dos bancos.",
+       "especulacao": false,
+       "trecho": "commodity exporters (Brazil, Russia, Nigeria) experience FSI peaks between +3.8 and +4.1 during price crashes",
+       "local": "Resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "agro",
+       "texto": "Se a diversificação agrícola realmente cresce 18% e absorve mão de obra deslocada em choques de petróleo, o agronegócio funcionaria como amortecedor macroeconômico — implicação direta para crédito rural e custo de insumos.",
+       "especulacao": true,
+       "trecho": "a CGE model of structural diversification demonstrates agricultural resilience which grows by 18%, absorbing displaced labor",
+       "local": "Resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "ideia_indicador",
+       "texto": "O texto sugere um gatilho operacional: quando a probabilidade de recessão atinge 30-49%, aciona-se stress testing macrofinanceiro aprimorado. Isso poderia ser testado como regra de política.",
+       "especulacao": true,
+       "trecho": "When recession probabilities hit 30-49% triggered by inverted yield curves and rising credit spreads enhanced macro-financial testing is activated",
+       "local": "Resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "pergunta_aberta",
+       "texto": "O texto não informa o horizonte de previsão dos modelos (Random Forest, MS-VAR, Dynamic Probit) nem o período amostral, deixando em aberto se as probabilidades de recessão se referem a 12, 24 ou 48 meses à frente.",
+       "especulacao": false,
+       "trecho": "Predictive Risk Assessment Modeling for Recession Forecasting with Machine Learning (Random Forest), Markov-Switching VAR (MS-VAR), and Dynamic Probit models",
+       "local": "Resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "se_verdade_entao",
+       "texto": "Se a probabilidade de armadilha estagflacionária chega a 88% sem defesa cambial ativa, então países com reservas baixas e câmbio vulnerável precisariam de buffers preventivos antes de qualquer choque de petróleo.",
+       "especulacao": true,
+       "trecho": "Without active currency defense, the probability of a long-term stagflationary trap reaches 88%",
+       "local": "Resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "analogia",
+       "texto": "O texto compara economias dolarizadas e endividadas (Argentina, Egito) aos níveis mais extremos de estresse (+4.3 a +5.5), sugerindo analogia com crises soberanas clássicas.",
+       "especulacao": false,
+       "trecho": "debt-distressed and dollarized economies (Argentina, Egypt) register the most extreme stress levels, peaking at +4.3 to +5.5",
+       "local": "Resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "sinal_cotidiano",
+       "texto": "Um observador notaria sinais como curva de juros invertida, spreads de crédito subindo e petróleo abaixo de US$40 como gatilhos visíveis de alerta de recessão segundo o estudo.",
+       "especulacao": true,
+       "trecho": "triggered by inverted yield curves and rising credit spreads",
+       "local": "Resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "surpresa",
+       "texto": "O texto menciona que intervenções não estruturadas levam a colapso total durante choques de demanda, enquanto modelos CGE de diversificação preservam a viabilidade — contraste forte entre improviso e planejamento.",
+       "especulacao": false,
+       "trecho": "While unstructured interventions lead to total collapse during demand shocks, a CGE model of structural diversification demonstrates agricultural resilience",
+       "local": "Resumo",
+       "trecho_verificado": true
+      }
+     ],
+     "_titulo": "ECONOMIC RECESSIONS: TRIGGERS, TRANSMISSION MECHANISMS, AND STRATEGY FRAMEWORKS OF RESILIENT RECOVERY",
+     "evento_normalizado": "recessao",
+     "ajustes_codigo": [],
+     "_trechos": 10,
+     "_trechos_ok": 10,
+     "_anot_trechos": 12,
+     "_anot_trechos_ok": 12
+    },
+    "modelo": "tokenharbor:deepseek-v4.1-flash:free",
+    "nivel": "resumo"
    }
   },
   "motivo": "evidencia_24_48m",
   "falhas": {
    "sealion": 1,
-   "crowllm": 1
+   "crowllm": 1,
+   "nvidia": 1
   }
  },
  "N1712": {
@@ -5218,6 +5422,168 @@
     },
     "modelo": "tokenharbor:deepseek-v4.1-flash:free",
     "nivel": "resumo"
+   },
+   "crowllm": {
+    "dados": {
+     "trata_do_tema": true,
+     "pais_amostra": {
+      "valor": "euro area",
+      "trecho": "real economic activity in the euro area",
+      "local": "resumo",
+      "trecho_verificado": true,
+      "usar_como_evidencia": true
+     },
+     "periodo_amostra": null,
+     "evento": {
+      "valor": "recessao",
+      "trecho": "probability of a recession occurring",
+      "local": "resumo",
+      "trecho_verificado": true,
+      "usar_como_evidencia": true
+     },
+     "definicao_evento": null,
+     "indicadores": [
+      {
+       "nome": "Corporate bond spreads (general)",
+       "antecedencia_meses": null,
+       "horizonte_classe": "HX",
+       "trecho": "Corporate bond spreads turn out to be valuable predictors for real activity",
+       "local": "resumo",
+       "trecho_verificado": true,
+       "usar_como_evidencia": true
+      },
+      {
+       "nome": "Medium risk bond spreads (5-10 year maturity)",
+       "antecedencia_meses": null,
+       "horizonte_classe": "HX",
+       "trecho": "Medium risk bond spreads with maturities between 5 and 10 years appear particularly rich in content",
+       "local": "resumo",
+       "trecho_verificado": true,
+       "usar_como_evidencia": true
+      }
+     ],
+     "metodo": {
+      "valor": "Least Angle Regression (LAR) and standard time series forecast models, recursive multivariate model building",
+      "trecho": "Least Angle Regression (LAR) technique is used to build multivariate models recursively",
+      "local": "resumo",
+      "trecho_verificado": true,
+      "usar_como_evidencia": true
+     },
+     "desempenho": {
+      "valor": "Corporate bond spreads are valuable predictors for real activity, especially at horizons beyond one year; medium risk spreads (5-10 years) are particularly informative; spreads implied highest recession probability pre-crisis",
+      "trecho": "Corporate bond spreads turn out to be valuable predictors for real activity, in particular at forecast horizons beyond one year; Medium risk bond spreads with maturities between 5 and 10 years appear particularly rich in content. The spreads also belong to the group of indicators that implied the highest probability of a recession occurring from a pre-crisis perspective",
+      "local": "resumo",
+      "trecho_verificado": true,
+      "usar_como_evidencia": true
+     },
+     "fora_da_amostra": {
+      "valor": "sim",
+      "trecho": "In- and out-of-sample predictive content of corporate bond spreads are examined",
+      "local": "resumo",
+      "trecho_verificado": true,
+      "usar_como_evidencia": true
+     },
+     "serve_24_48m": "parcial",
+     "justificativa_horizonte": {
+      "valor": "O estudo examina horizontes de previsão além de um ano ('beyond one year') e perspectiva pré-crise, o que inclui o intervalo de 24-48 meses, mas não testa explicitamente apenas esse intervalo.",
+      "trecho": "forecast horizons beyond one year; Medium risk bond spreads with maturities between 5 and 10 years appear particularly rich in content. The spreads also belong to the group of indicators that implied the highest probability of a recession occurring from a pre-crisis perspective",
+      "local": "resumo",
+      "trecho_verificado": true,
+      "usar_como_evidencia": true
+     },
+     "causas_da_crise": [],
+     "anotacoes": [
+      {
+       "tipo": "surpresa",
+       "texto": "O estudo destaca que spreads de títulos de risco médio com vencimento de 5 a 10 anos são especialmente informativos, o que contraria a ênfase usual em spreads de curto prazo ou de alto risco.",
+       "especulacao": false,
+       "trecho": "Medium risk bond spreads with maturities between 5 and 10 years appear particularly rich in content",
+       "local": "resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "mecanismo",
+       "texto": "A regressão por ângulo mínimo (LAR) permite construir modelos multivariados recursivos e analisar como a composição e o número de variáveis relevantes evoluem no tempo.",
+       "especulacao": false,
+       "trecho": "Models built via LAR can be used to produce forecasts and allow one to analyze how the composition and the number of relevant model variables evolve over time",
+       "local": "resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "ideia_indicador",
+       "texto": "Poderia-se construir um sistema de alerta antecipado para recessões na zona do euro monitorando spreads corporativos segmentados por qualidade de crédito e prazo de vencimento.",
+       "especulacao": true,
+       "trecho": "",
+       "local": "resumo",
+       "trecho_verificado": null
+      },
+      {
+       "tipo": "pergunta_aberta",
+       "texto": "Não fica claro como esses spreads se comportam em períodos de expansão econômica ou se geram falsos alarmes frequentes fora de contextos pré-crise.",
+       "especulacao": true,
+       "trecho": "",
+       "local": "resumo",
+       "trecho_verificado": null
+      },
+      {
+       "tipo": "analogia",
+       "texto": "O uso de spreads de títulos corporativos como indicadores antecedentes lembra a literatura sobre spreads de termo (term spreads) e spreads de crédito como preditores de atividade real em outras economias.",
+       "especulacao": true,
+       "trecho": "",
+       "local": "resumo",
+       "trecho_verificado": null
+      },
+      {
+       "tipo": "brasil",
+       "texto": "Para o Brasil, onde o mercado de títulos corporativos de longo prazo é menos líquido, a aplicabilidade direta pode ser limitada, mas a lógica de monitorar spreads por risco e vencimento permanece relevante.",
+       "especulacao": true,
+       "trecho": "",
+       "local": "resumo",
+       "trecho_verificado": null
+      },
+      {
+       "tipo": "sinal_cotidiano",
+       "texto": "Um observador atento notaria que o alargamento dos spreads de títulos corporativos de risco médio com vencimento de 5 a 10 anos pode sinalizar desaceleração econômica futura.",
+       "especulacao": true,
+       "trecho": "Medium risk bond spreads with maturities between 5 and 10 years appear particularly rich in content",
+       "local": "resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "se_verdade_entao",
+       "texto": "Se spreads de risco médio de 5 a 10 anos são os melhores preditores, então a segmentação do mercado de crédito corporativo por rating e prazo torna-se crucial para vigilância macroprudencial.",
+       "especulacao": true,
+       "trecho": "",
+       "local": "resumo",
+       "trecho_verificado": null
+      },
+      {
+       "tipo": "contradicao",
+       "texto": "O achado de que spreads corporativos preveem melhor a atividade real em horizontes além de um ano contradiz a visão comum de que indicadores financeiros têm poder preditivo principalmente no curto prazo.",
+       "especulacao": true,
+       "trecho": "Corporate bond spreads turn out to be valuable predictors for real activity, in particular at forecast horizons beyond one year",
+       "local": "resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "mecanismo",
+       "texto": "A inclusão de numerosos indicadores alternativos macroeconômicos e financeiros no modelo LAR permite capturar condições financeiras amplas e sua evolução.",
+       "especulacao": false,
+       "trecho": "Numerous alternative leading indicators capturing macroeconomic and financial conditions are included in the analysis",
+       "local": "resumo",
+       "trecho_verificado": true
+      }
+     ],
+     "_titulo": "Corporate bond spreads and real activity in the euro area - Least Angle Regression forecasting and the probability of the recession",
+     "evento_normalizado": "recessao",
+     "ajustes_codigo": [],
+     "_trechos": 8,
+     "_trechos_ok": 8,
+     "_anot_trechos": 5,
+     "_anot_trechos_ok": 5
+    },
+    "modelo": "crowllm:nemotron-3-ultra-550b-a55b:free",
+    "nivel": "resumo"
    }
   },
   "motivo": "evidencia_24_48m"
@@ -5422,6 +5788,149 @@
     },
     "modelo": "tokenharbor:deepseek-v4.1-flash:free",
     "nivel": "resumo"
+   },
+   "crowllm": {
+    "dados": {
+     "trata_do_tema": true,
+     "pais_amostra": {
+      "valor": "108 advanced and emerging economies",
+      "trecho": "quarterly panel of 108 advanced and emerging economies over 1995-2017",
+      "local": "Resumo",
+      "trecho_verificado": true,
+      "usar_como_evidencia": true
+     },
+     "periodo_amostra": {
+      "valor": "1995-2017",
+      "trecho": "quarterly panel of 108 advanced and emerging economies over 1995-2017",
+      "local": "Resumo",
+      "trecho_verificado": true,
+      "usar_como_evidencia": true
+     },
+     "evento": {
+      "valor": "crise_financeira",
+      "trecho": "a good predictor of future financial crises",
+      "local": "Resumo",
+      "trecho_verificado": true,
+      "usar_como_evidencia": true
+     },
+     "definicao_evento": {
+      "valor": "entering a crisis within the next three years",
+      "trecho": "the probability of entering a crisis within the next three years",
+      "local": "Resumo",
+      "trecho_verificado": true,
+      "usar_como_evidencia": true
+     },
+     "indicadores": [
+      {
+       "nome": "composite indicator of asset price growth and volatility",
+       "antecedencia_meses": 36,
+       "horizonte_classe": "H2",
+       "trecho": "composite indicator which summarizes signals from a range of asset price growth and asset price volatility indicators",
+       "local": "Resumo",
+       "trecho_verificado": true,
+       "usar_como_evidencia": true
+      }
+     ],
+     "metodo": {
+      "valor": "early warning properties of a composite indicator",
+      "trecho": "We explore the early warning properties of a composite indicator",
+      "local": "Resumo",
+      "trecho_verificado": true,
+      "usar_como_evidencia": true
+     },
+     "desempenho": {
+      "valor": "outperforms credit-based early warning metrics",
+      "trecho": "The indicator outperforms credit-based early warning metrics",
+      "local": "Resumo",
+      "trecho_verificado": true,
+      "usar_como_evidencia": true
+     },
+     "fora_da_amostra": null,
+     "serve_24_48m": "sim",
+     "justificativa_horizonte": {
+      "valor": "estudo testa horizonte de 3 anos (36 meses) para crises financeiras",
+      "trecho": "probability of entering a crisis within the next three years",
+      "local": "Resumo",
+      "trecho_verificado": true,
+      "usar_como_evidencia": true
+     },
+     "causas_da_crise": [],
+     "anotacoes": [
+      {
+       "tipo": "surpresa",
+       "texto": "O indicador composto supera métricas baseadas em crédito, que são tradicionalmente usadas em sistemas de alerta antecipado.",
+       "especulacao": false,
+       "trecho": "The indicator outperforms credit-based early warning metrics",
+       "local": "Resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "mecanismo",
+       "texto": "A combinação de rápido crescimento de preços de ativos e baixa volatilidade captura subprecificação de risco, sinalizando crises futuras.",
+       "especulacao": false,
+       "trecho": "the combination of rapid asset price growth and low asset price volatility is a good predictor",
+       "local": "Resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "analogia",
+       "texto": "Lembra o período pré-2008, quando preços de ativos subiam enquanto a volatilidade permanecia baixa, criando falsa sensação de segurança.",
+       "especulacao": true,
+       "trecho": "",
+       "local": "Resumo",
+       "trecho_verificado": null
+      },
+      {
+       "tipo": "pergunta_aberta",
+       "texto": "O estudo não detalha se o indicador funciona igualmente para crises bancárias, cambiais, soberanas ou apenas para crises financeiras sistêmicas.",
+       "especulacao": true,
+       "trecho": "",
+       "local": "Resumo",
+       "trecho_verificado": null
+      },
+      {
+       "tipo": "ideia_indicador",
+       "texto": "Poderia-se decompor o composto em sinais separados de crescimento e volatilidade para dar aos formuladores de política alertas mais granulares.",
+       "especulacao": true,
+       "trecho": "",
+       "local": "Resumo",
+       "trecho_verificado": null
+      },
+      {
+       "tipo": "brasil",
+       "texto": "Para o Brasil, monitorar crescimento e volatilidade de preços de imóveis e ações pode oferecer alerta antecipado de estresse financeiro.",
+       "especulacao": true,
+       "trecho": "",
+       "local": "Resumo",
+       "trecho_verificado": null
+      },
+      {
+       "tipo": "agro",
+       "texto": "Booms de preços de commodities com volatilidade baixa podem sinalizar acúmulo de risco no crédito rural e no balanço do agronegócio.",
+       "especulacao": true,
+       "trecho": "",
+       "local": "Resumo",
+       "trecho_verificado": null
+      },
+      {
+       "tipo": "sinal_cotidiano",
+       "texto": "Um observador atento notaria que bolsas e imóveis sobem continuamente enquanto notícias de 'mercado calmo' dominam, um sinal de alerta.",
+       "especulacao": true,
+       "trecho": "",
+       "local": "Resumo",
+       "trecho_verificado": null
+      }
+     ],
+     "_titulo": "Predicting Financial Crises: The Role of Asset Prices",
+     "evento_normalizado": "crise_financeira",
+     "ajustes_codigo": [],
+     "_trechos": 8,
+     "_trechos_ok": 8,
+     "_anot_trechos": 2,
+     "_anot_trechos_ok": 2
+    },
+    "modelo": "crowllm:nemotron-3-ultra-550b-a55b:free",
+    "nivel": "resumo"
    }
   },
   "motivo": "evidencia_24_48m"
@@ -5603,6 +6112,153 @@
      "_anot_trechos_ok": 12
     },
     "modelo": "tokenharbor:deepseek-v4.1-flash:free",
+    "nivel": "resumo"
+   },
+   "crowllm": {
+    "dados": {
+     "trata_do_tema": true,
+     "pais_amostra": {
+      "valor": "71 countries",
+      "trecho": "over a group of 71 countries",
+      "local": "Resumo",
+      "trecho_verificado": true,
+      "usar_como_evidencia": true
+     },
+     "periodo_amostra": {
+      "valor": "1975q1-2010q4",
+      "trecho": "for the period 1975q1-2010q4 to investigate whether",
+      "local": "Resumo",
+      "trecho_verificado": true,
+      "usar_como_evidencia": true
+     },
+     "evento": {
+      "valor": "crise_bancaria",
+      "trecho": "credit boom episodes that are followed by systemic banking crisis",
+      "local": "Resumo",
+      "trecho_verificado": true,
+      "usar_como_evidencia": true
+     },
+     "definicao_evento": null,
+     "indicadores": [
+      {
+       "nome": "credit boom duration",
+       "antecedencia_meses": null,
+       "horizonte_classe": "HX",
+       "trecho": "increasing positive duration dependence is observed in booms that last less than eight to ten quarters",
+       "local": "Resumo",
+       "trecho_verificado": true,
+       "usar_como_evidencia": true
+      }
+     ],
+     "metodo": {
+      "valor": "continuous-time Weibull duration model",
+      "trecho": "A continuous-time Weibull duration model is employed",
+      "local": "Resumo",
+      "trecho_verificado": true,
+      "usar_como_evidencia": true
+     },
+     "desempenho": {
+      "valor": "likelihood of credit booms ending increases over duration; change-point at 8-10 quarters where duration dependence peaks then declines",
+      "trecho": "The findings show that the likelihood of credit booms ending increases over their duration and that these events have become longer over the past decades",
+      "local": "Resumo",
+      "trecho_verificado": true,
+      "usar_como_evidencia": true
+     },
+     "fora_da_amostra": null,
+     "serve_24_48m": "nao",
+     "justificativa_horizonte": {
+      "valor": "The study analyzes duration dependence of credit booms, not prediction of crises at a 24-48 month horizon; the 8-10 quarter change-point refers to boom duration, not forecast lead time.",
+      "trecho": "increasing positive duration dependence is observed in booms that last less than eight to ten quarters",
+      "local": "Resumo",
+      "trecho_verificado": true,
+      "usar_como_evidencia": true
+     },
+     "causas_da_crise": [
+      "credito_bancos"
+     ],
+     "anotacoes": [
+      {
+       "tipo": "surpresa",
+       "texto": "O achado de que a dependência de duração inverte a direção após 8-10 trimestres é surpreendente; esperava-se que o risco de término continuasse subindo.",
+       "especulacao": false,
+       "trecho": "increasing positive duration dependence is observed in booms that last less than eight to ten quarters, but it becomes decreasing or even irrelevant for longer events",
+       "local": "Resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "mecanismo",
+       "texto": "O artigo sugere um mecanismo onde booms de crédito se tornam mais frágeis conforme envelhecem até um ponto, mas booms muito longos podem ser diferentes, talvez mais sustentáveis.",
+       "especulacao": true,
+       "trecho": "increasing positive duration dependence is observed in booms that last less than eight to ten quarters, but it becomes decreasing or even irrelevant for longer events",
+       "local": "Resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "analogia",
+       "texto": "O resultado de que booms ruins (seguidos por crise bancária sistêmica) mostram padrões análogos de dependência de duração indica dinâmicas semelhantes.",
+       "especulacao": false,
+       "trecho": "Analogous results are found for those credit boom episodes that are followed by systemic banking crisis (bad credit booms)",
+       "local": "Resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "pergunta_aberta",
+       "texto": "Por que a dependência de duração diminui após 8-10 trimestres? O estudo não explica as razões econômicas por trás dessa inversão.",
+       "especulacao": false,
+       "trecho": "it becomes decreasing or even irrelevant for longer events",
+       "local": "Resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "ideia_indicador",
+       "texto": "O ponto de mudança em 8-10 trimestres poderia servir como indicador de limiar: se um boom de crédito ultrapassa 10 trimestres, o risco de término iminente pode não aumentar mais.",
+       "especulacao": true,
+       "trecho": "increasing positive duration dependence is observed in booms that last less than eight to ten quarters",
+       "local": "Resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "brasil",
+       "texto": "Para o Brasil, monitorar a duração de booms de crédito pode ajudar a antecipar estresse bancário, especialmente se os booms estiverem na faixa de 2 a 2,5 anos.",
+       "especulacao": true,
+       "trecho": "credit booms are, on average, longer in industrial than in developing countries",
+       "local": "Resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "sinal_cotidiano",
+       "texto": "Um boom de crédito com cerca de 2 anos de duração pode sinalizar probabilidade crescente de virada, observável em dados de crescimento do crédito.",
+       "especulacao": true,
+       "trecho": "increasing positive duration dependence is observed in booms that last less than eight to ten quarters",
+       "local": "Resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "contradicao",
+       "texto": "O achado de que booms muito longos têm dependência de duração decrescente contradiz a intuição de que booms mais longos são sempre mais propensos a estourar.",
+       "especulacao": false,
+       "trecho": "but it becomes decreasing or even irrelevant for longer events",
+       "local": "Resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "se_verdade_entao",
+       "texto": "Se a dependência de duração de fato atinge o pico em 8-10 trimestres, políticas macroprudenciais seriam mais eficazes se apertadas por volta dessa idade do boom.",
+       "especulacao": true,
+       "trecho": "increasing positive duration dependence is observed in booms that last less than eight to ten quarters",
+       "local": "Resumo",
+       "trecho_verificado": true
+      }
+     ],
+     "_titulo": "Duration dependence and change-points in the likelihood of credit booms ending",
+     "evento_normalizado": "crise_bancaria",
+     "ajustes_codigo": [],
+     "_trechos": 7,
+     "_trechos_ok": 7,
+     "_anot_trechos": 9,
+     "_anot_trechos_ok": 9
+    },
+    "modelo": "crowllm:nemotron-3-ultra-550b-a55b:free",
     "nivel": "resumo"
    }
   },
@@ -5802,9 +6458,170 @@
     },
     "modelo": "tokenharbor:deepseek-v4.1-flash:free",
     "nivel": "resumo"
+   },
+   "nvidia": {
+    "dados": {
+     "trata_do_tema": true,
+     "pais_amostra": {
+      "valor": "40 EU and OECD countries",
+      "trecho": "panel of 40 EU and OECD countries",
+      "local": "Resumo",
+      "trecho_verificado": true,
+      "usar_como_evidencia": true
+     },
+     "periodo_amostra": {
+      "valor": "1970-2010",
+      "trecho": "period 1970-2010",
+      "local": "Resumo",
+      "trecho_verificado": false,
+      "usar_como_evidencia": false
+     },
+     "evento": {
+      "valor": "outro",
+      "trecho": "various types of economic crises",
+      "local": "Resumo",
+      "trecho_verificado": true,
+      "usar_como_evidencia": true
+     },
+     "definicao_evento": {
+      "valor": "database of various types of economic crises called CDEC 40-40",
+      "trecho": "collect an extensive database of various types of economic crises called CDEC 40-40",
+      "local": "Resumo",
+      "trecho_verificado": true,
+      "usar_como_evidencia": true
+     },
+     "indicadores": [
+      {
+       "nome": "global variables",
+       "antecedencia_meses": null,
+       "horizonte_classe": "HX",
+       "trecho": "global variables are among the most useful early warning indicators",
+       "local": "Resumo",
+       "trecho_verificado": true,
+       "usar_como_evidencia": true
+      },
+      {
+       "nome": "housing prices",
+       "antecedencia_meses": null,
+       "horizonte_classe": "HX",
+       "trecho": "housing prices emerge consistently as an important source of risk",
+       "local": "Resumo",
+       "trecho_verificado": true,
+       "usar_como_evidencia": true
+      }
+     ],
+     "metodo": {
+      "valor": "discrete and continuous models; panel VAR for optimal lead; Bayesian model averaging for indicator selection; system GMM re-estimation; random coefficients estimator; country clustering",
+      "trecho": "discrete and a continuous model... panel vector autoregression... Bayesian model averaging... system GMM... random coefficients estimator... divide countries into clusters",
+      "local": "Resumo",
+      "trecho_verificado": false,
+      "usar_como_evidencia": false
+     },
+     "desempenho": {
+      "valor": "simulate past effectiveness of several policy instruments; central bank tools (e.g., reserves) could mitigate crisis incidence",
+      "trecho": "simulate the past effectiveness of several policy instruments and conclude that some central bank tools (for example, reserves) could be useful in mitigating crisis incidence",
+      "local": "Resumo",
+      "trecho_verificado": true,
+      "usar_como_evidencia": true
+     },
+     "fora_da_amostra": {
+      "valor": "nao_informado",
+      "trecho": "",
+      "local": ""
+     },
+     "serve_24_48m": "nao_informado",
+     "justificativa_horizonte": {
+      "valor": "optimal lead determined via panel VAR for each indicator, but specific horizon not reported in abstract",
+      "trecho": "determine the optimal lead employing panel vector autoregression for each potential indicator",
+      "local": "Resumo",
+      "trecho_verificado": true,
+      "usar_como_evidencia": true
+     },
+     "causas_da_crise": [
+      "credito_bancos"
+     ],
+     "anotacoes": [
+      {
+       "tipo": "surpresa",
+       "texto": "O estudo encontra que variáveis globais estão entre os melhores indicadores antecedentes, sugerindo que fatores internacionais dominam sinais domésticos em países desenvolvidos.",
+       "especulacao": true,
+       "trecho": "global variables are among the most useful early warning indicators",
+       "local": "Resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "mecanismo",
+       "texto": "Preços de imóveis aparecem consistentemente como fonte de risco, indicando que bolhas imobiliárias precedem crises macrofinanceiras.",
+       "especulacao": false,
+       "trecho": "housing prices emerge consistently as an important source of risk",
+       "local": "Resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "ideia_indicador",
+       "texto": "Testar reservas internacionais como indicador antecedente, já que o estudo simula sua eficácia como ferramenta de política.",
+       "especulacao": true,
+       "trecho": "some central bank tools (for example, reserves) could be useful in mitigating crisis incidence",
+       "local": "Resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "pergunta_aberta",
+       "texto": "Qual o horizonte ótimo de antecedência para cada indicador? O estudo usa VAR em painel para determinar o lead ótimo, mas o resumo não revela os valores.",
+       "especulacao": false,
+       "trecho": "determine the optimal lead employing panel vector autoregression for each potential indicator",
+       "local": "Resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "brasil",
+       "texto": "Para o Brasil, monitorar variáveis globais (commodities, juros externos) e preços de imóveis pode ser crucial para alerta precoce.",
+       "especulacao": true,
+       "trecho": "",
+       "local": "",
+       "trecho_verificado": null
+      },
+      {
+       "tipo": "analogia",
+       "texto": "A abordagem de combinar modelo discreto (crises datadas) e contínuo (índice de incidência) lembra sistemas de alerta do FMI e BIS.",
+       "especulacao": true,
+       "trecho": "discrete and a continuous model... index of real crisis incidence",
+       "local": "Resumo",
+       "trecho_verificado": false
+      },
+      {
+       "tipo": "sinal_cotidiano",
+       "texto": "Aumento rápido de preços de imóveis em notícias e anúncios de crédito fácil pode ser sinal visível de risco crescente.",
+       "especulacao": true,
+       "trecho": "housing prices emerge consistently as an important source of risk",
+       "local": "Resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "se_verdade_entao",
+       "texto": "Se variáveis globais são os melhores indicadores, então choques externos (ex.: alta de juros nos EUA) deveriam preceder crises em países desenvolvidos com 2-4 anos de antecedência.",
+       "especulacao": true,
+       "trecho": "global variables are among the most useful early warning indicators",
+       "local": "Resumo",
+       "trecho_verificado": true
+      }
+     ],
+     "_titulo": "Early Warning Indicators of Economic Crises: Evidence from a Panel of 40 Developed Countries",
+     "evento_normalizado": "outro",
+     "ajustes_codigo": [],
+     "_trechos": 9,
+     "_trechos_ok": 7,
+     "_anot_trechos": 7,
+     "_anot_trechos_ok": 6
+    },
+    "modelo": "nvidia:nvidia/nemotron-3-ultra-550b-a55b",
+    "nivel": "resumo"
    }
   },
-  "motivo": "evidencia_24_48m"
+  "motivo": "evidencia_24_48m",
+  "falhas": {
+   "crowllm": 1
+  }
  },
  "N0907": {
   "leituras": {
@@ -6006,7 +6823,11 @@
     "nivel": "resumo"
    }
   },
-  "motivo": "evidencia_24_48m"
+  "motivo": "evidencia_24_48m",
+  "falhas": {
+   "crowllm": 1,
+   "nvidia": 1
+  }
  },
  "N1528": {
   "leituras": {
@@ -6543,7 +7364,9 @@
   },
   "motivo": "evidencia_24_48m",
   "falhas": {
-   "sealion": 1
+   "sealion": 1,
+   "crowllm": 1,
+   "nvidia": 1
   }
  },
  "N0055": {
@@ -7579,6 +8402,141 @@
     },
     "modelo": "tokenharbor:deepseek-v4.1-flash:free",
     "nivel": "resumo"
+   },
+   "crowllm": {
+    "dados": {
+     "trata_do_tema": false,
+     "pais_amostra": {
+      "valor": "Brasil",
+      "trecho": "The present study evaluates the sustainability of Brazilian debt in the medium term",
+      "local": "Resumo",
+      "trecho_verificado": true,
+      "usar_como_evidencia": true
+     },
+     "periodo_amostra": null,
+     "evento": {
+      "valor": "outro",
+      "trecho": "the probability that in 2021 the gross debt ratio will be higher than its 2016 level is 87.6%, and the probability that it exceeds 100 percent of GDP is 15%",
+      "local": "Resumo",
+      "trecho_verificado": true,
+      "usar_como_evidencia": true
+     },
+     "definicao_evento": {
+      "valor": "probabilidade de a razão da dívida bruta exceder o nível de 2016 ou 100% do PIB em 2021",
+      "trecho": "the probability that in 2021 the gross debt ratio will be higher than its 2016 level is 87.6%, and the probability that it exceeds 100 percent of GDP is 15%",
+      "local": "Resumo",
+      "trecho_verificado": true,
+      "usar_como_evidencia": true
+     },
+     "indicadores": [],
+     "metodo": {
+      "valor": "projeções estocásticas para as principais variáveis que afetam a dinâmica da dívida",
+      "trecho": "stochastic projections for the main variables that affect the debt dynamics",
+      "local": "Resumo",
+      "trecho_verificado": true,
+      "usar_como_evidencia": true
+     },
+     "desempenho": {
+      "valor": "probabilidade de dívida bruta > nível 2016 em 2021: 87,6%; probabilidade > 100% PIB: 15%; com choques permanentes em juros reais: 86,4% e 30,8%",
+      "trecho": "the probability that in 2021 the gross debt ratio will be higher than its 2016 level is 87.6%, and the probability that it exceeds 100 percent of GDP is 15%",
+      "local": "Resumo",
+      "trecho_verificado": true,
+      "usar_como_evidencia": true
+     },
+     "fora_da_amostra": {
+      "valor": "nao_informado",
+      "trecho": "The methodology also has its limitations, being the main one the fact it does not take into account a fiscal reaction function",
+      "local": "Resumo",
+      "trecho_verificado": true,
+      "usar_como_evidencia": true
+     },
+     "serve_24_48m": "nao",
+     "justificativa_horizonte": {
+      "valor": "O estudo projeta a sustentabilidade da dívida bruta brasileira no médio prazo (até 2021) via simulações estocásticas, não testando indicadores antecedentes de recessão ou crise macrofinanceira.",
+      "trecho": "The present study evaluates the sustainability of Brazilian debt in the medium term, based on stochastic projections for the main variables that affect the debt dynamics",
+      "local": "Resumo",
+      "trecho_verificado": true,
+      "usar_como_evidencia": true
+     },
+     "causas_da_crise": [
+      "fiscal_divida"
+     ],
+     "anotacoes": [
+      {
+       "tipo": "surpresa",
+       "texto": "Mesmo com ajuste fiscal e recuperação gradual, a probabilidade de a dívida bruta superar o nível de 2016 em 2021 é de 87,6%, indicando forte inércia da dívida.",
+       "especulacao": false,
+       "trecho": "even in the face of a fiscal adjustment and a gradual recovery of the economy, the probability that in 2021 the gross debt ratio will be higher than its 2016 level is 87.6%",
+       "local": "Resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "mecanismo",
+       "texto": "Choques permanentes na taxa de juros real elevam a probabilidade de a dívida ultrapassar 100% do PIB para 30,8%, mostrando sensibilidade da dinâmica da dívida aos juros.",
+       "especulacao": false,
+       "trecho": "Under the hypothesis of permanent shocks in real interest rate, the probability of a debt ratio above its current level is still high, 86.4%, whereas the likelihood that it exceeds 100 percent of GDP reaches 30.8%",
+       "local": "Resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "brasil",
+       "texto": "O estudo foca na dívida bruta, não na líquida, por ser mais comparável internacionalmente e capturar melhor mudanças em ativos e passivos do setor público.",
+       "especulacao": false,
+       "trecho": "gross debt is the most common sustainability indicator for the purposes of international comparison",
+       "local": "Resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "pergunta_aberta",
+       "texto": "Como a ausência de uma função de reação fiscal no modelo afeta a utilidade das projeções para desenho de políticas de estabilização?",
+       "especulacao": true,
+       "trecho": "",
+       "local": "Resumo",
+       "trecho_verificado": null
+      },
+      {
+       "tipo": "ideia_indicador",
+       "texto": "A probabilidade projetada de a dívida bruta exceder 100% do PIB poderia servir como indicador antecedente de risco fiscal agudo, se calibrada para horizontes de 2 a 4 anos.",
+       "especulacao": true,
+       "trecho": "",
+       "local": "Resumo",
+       "trecho_verificado": null
+      },
+      {
+       "tipo": "analogia",
+       "texto": "A dinâmica de dívida brasileira com alta probabilidade de trajetória insustentável lembra episódios de crises de dívida soberana em economias emergentes nos anos 1980 e 2000.",
+       "especulacao": true,
+       "trecho": "",
+       "local": "Resumo",
+       "trecho_verificado": null
+      },
+      {
+       "tipo": "agro",
+       "texto": "Se a dívida pública pressionar juros reais, o custo de crédito rural e o câmbio podem afetar a competitividade do agronegócio exportador.",
+       "especulacao": true,
+       "trecho": "",
+       "local": "Resumo",
+       "trecho_verificado": null
+      },
+      {
+       "tipo": "se_verdade_entao",
+       "texto": "Se a probabilidade de dívida acima de 100% do PIB é de 30,8% sob choques de juros, então a sustentabilidade fiscal depende criticamente de ancoragem das expectativas de inflação e juros.",
+       "especulacao": true,
+       "trecho": "",
+       "local": "Resumo",
+       "trecho_verificado": null
+      }
+     ],
+     "_titulo": "Uma análise de sustentabilidade da dívida pública brasileira",
+     "evento_normalizado": "outro",
+     "ajustes_codigo": [],
+     "_trechos": 7,
+     "_trechos_ok": 7,
+     "_anot_trechos": 3,
+     "_anot_trechos_ok": 3
+    },
+    "modelo": "crowllm:nemotron-3-ultra-550b-a55b:free",
+    "nivel": "resumo"
    }
   },
   "motivo": "evidencia_24_48m",
@@ -7928,6 +8886,172 @@
     },
     "modelo": "crowllm:nemotron-3-ultra-550b-a55b:free",
     "nivel": "resumo"
+   },
+   "nvidia": {
+    "dados": {
+     "trata_do_tema": true,
+     "pais_amostra": {
+      "valor": "Chile",
+      "trecho": "Chile sufrió la peor crisis financiera de su historia reciente",
+      "local": "Resumo",
+      "trecho_verificado": true,
+      "usar_como_evidencia": true
+     },
+     "periodo_amostra": {
+      "valor": "1974-1999 (com foco em 1981-1986 e 1998-1999)",
+      "trecho": "Liberalización financiera, crisis y reforma del sistema bancario chileno: 1974-1999",
+      "local": "Título",
+      "trecho_verificado": false,
+      "usar_como_evidencia": false
+     },
+     "evento": {
+      "valor": "crise_financeira",
+      "trecho": "Precedieron a esa crisis anormales tasas de crecimiento del crédito bancario, y de elevadas tasas de interés y de rentabilidad",
+      "local": "Resumo",
+      "trecho_verificado": true,
+      "usar_como_evidencia": true
+     },
+     "definicao_evento": {
+      "valor": "Crise financeira sistêmica agravada por reversão de fluxos de capital externo e recessão profunda 1982-1983",
+      "trecho": "la peor crisis financiera de su historia reciente, la que fue agravada por una reversión en los flujos de capital externo y una profunda recesión económica entre 1982 y 1983",
+      "local": "Resumo",
+      "trecho_verificado": true,
+      "usar_como_evidencia": true
+     },
+     "indicadores": [
+      {
+       "nome": "crecimiento del crédito bancario",
+       "antecedencia_meses": null,
+       "horizonte_classe": "HX",
+       "trecho": "anormales tasas de crecimiento del crédito bancario",
+       "local": "Resumo",
+       "trecho_verificado": true,
+       "usar_como_evidencia": true
+      },
+      {
+       "nome": "tasas de interés elevadas",
+       "antecedencia_meses": null,
+       "horizonte_classe": "HX",
+       "trecho": "elevadas tasas de interés",
+       "local": "Resumo",
+       "trecho_verificado": true,
+       "usar_como_evidencia": true
+      },
+      {
+       "nome": "rentabilidad elevada",
+       "antecedencia_meses": null,
+       "horizonte_classe": "HX",
+       "trecho": "elevadas tasas de interés y de rentabilidad",
+       "local": "Resumo",
+       "trecho_verificado": true,
+       "usar_como_evidencia": true
+      }
+     ],
+     "metodo": {
+      "valor": "Análise histórica narrativa das fases de liberalização, crise, medidas de contenção e reformas regulatórias",
+      "trecho": "analizar los factores involucrados en la crisis financiera de inicios de los ochenta, y en el buen desempeño del sistema bancario en la presente coyuntura",
+      "local": "Resumo",
+      "trecho_verificado": true,
+      "usar_como_evidencia": true
+     },
+     "desempenho": {
+      "valor": "Não apresenta métricas quantitativas de desempenho preditivo; foco em análise qualitativa de fatores e reformas",
+      "trecho": "Los principales propósitos de este trabajo son analizar los factores involucrados en la crisis financiera de inicios de los ochenta, y en el buen desempeño del sistema bancario en la presente coyuntura",
+      "local": "Resumo",
+      "trecho_verificado": true,
+      "usar_como_evidencia": true
+     },
+     "fora_da_amostra": null,
+     "serve_24_48m": "nao_informado",
+     "justificativa_horizonte": {
+      "valor": "O estudo não testa explicitamente horizonte de previsão; apenas relata que indicadores anômalos precederam a crise de 1981-1986 sem quantificar antecedência em meses.",
+      "trecho": "Precedieron a esa crisis anormales tasas de crecimiento del crédito bancario, y de elevadas tasas de interés y de rentabilidad",
+      "local": "Resumo",
+      "trecho_verificado": true,
+      "usar_como_evidencia": true
+     },
+     "causas_da_crise": [
+      "credito_bancos",
+      "politica_instituicoes",
+      "cambio",
+      "choques_contagio"
+     ],
+     "anotacoes": [
+      {
+       "tipo": "mecanismo",
+       "texto": "O texto descreve que a liberalização financeira combinada com falhas severas de regulação e supervisão permitiu expansão anômala do crédito e juros altos, criando as condições para a crise sistêmica.",
+       "especulacao": false,
+       "trecho": "liberalización del sistema financiero en el contexto de severas fallas en la regulación y supervisión",
+       "local": "Resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "analogia",
+       "texto": "O autor contrasta a crise dos anos 80 com o ajuste recessivo de 1998-1999, notando que o sistema bancário não repetiu os sinais de alerta anteriores, sugerindo que as reformas pós-crise alteraram a dinâmica.",
+       "especulacao": false,
+       "trecho": "el sistema bancario no ha evidenciado ninguno de los comportamientos que en la pasada experiencia antecedieron a la eclosión de la crisis",
+       "local": "Resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "pergunta_aberta",
+       "texto": "Por que o sistema bancário chileno não exibiu os mesmos comportamentos precursores na crise de 1998-1999, apesar do choque externo da crise asiática?",
+       "especulacao": true,
+       "trecho": "el sistema bancario no ha evidenciado ninguno de los comportamientos que en la pasada experiencia antecedieron a la eclosión de la crisis",
+       "local": "Resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "ideia_indicador",
+       "texto": "Monitorar a qualidade da regulação e supervisão bancária conjuntamente com o crescimento do crédito poderia melhorar sistemas de alerta precoce.",
+       "especulacao": true,
+       "trecho": "liberalización del sistema financiero en el contexto de severas fallas en la regulación y supervisión",
+       "local": "Resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "brasil",
+       "texto": "O caso chileno sugere que reformas regulatórias pós-crise podem conferir resiliência; o Brasil poderia avaliar se suas reformas recentes têm efeito similar.",
+       "especulacao": true,
+       "trecho": "reformas dirigidas a fortalecer el régimen de regulación y supervisión",
+       "local": "Resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "sinal_cotidiano",
+       "texto": "Crescimento acelerado do crédito bancário acompanhado de juros altos e rentabilidade elevada costuma sinalizar superaquecimento financeiro.",
+       "especulacao": false,
+       "trecho": "anormales tasas de crecimiento del crédito bancario, y de elevadas tasas de interés y de rentabilidad",
+       "local": "Resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "contradicao",
+       "texto": "Apesar do contágio da crise asiática, os bancos chilenos permaneceram resilientes, contradizendo a expectativa de vulnerabilidade semelhante à dos anos 80.",
+       "especulacao": false,
+       "trecho": "como consecuencia de la secuela de la crisis financiera asiática y de otros factores, la economía chilena ha experimentado nuevamente un importante ajuste recesivo. Sin embargo, el sistema bancario no ha evidenciado ninguno de los comportamientos que en la pasada experiencia antecedieron a la eclosión de la crisis",
+       "local": "Resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "se_verdade_entao",
+       "texto": "Se as reformas de regulação e supervisão explicam a resiliência de 1998-1999, então países em liberalização financeira deveriam priorizar o fortalecimento supervisório antes de abrir mercados.",
+       "especulacao": true,
+       "trecho": "reformas dirigidas a fortalecer el régimen de regulación y supervisión",
+       "local": "Resumo",
+       "trecho_verificado": true
+      }
+     ],
+     "_titulo": "Liberalización financiera, crisis y reforma del sistema bancario chileno: 1974-1999",
+     "evento_normalizado": "crise_financeira",
+     "ajustes_codigo": [],
+     "_trechos": 10,
+     "_trechos_ok": 9,
+     "_anot_trechos": 8,
+     "_anot_trechos_ok": 8
+    },
+    "modelo": "nvidia:nvidia/nemotron-3-ultra-550b-a55b",
+    "nivel": "resumo"
    }
   },
   "motivo": "evidencia_24_48m",
@@ -8063,6 +9187,133 @@
      "_anot_trechos_ok": 6
     },
     "modelo": "crowllm:nemotron-3-ultra-550b-a55b:free",
+    "nivel": "resumo"
+   },
+   "nvidia": {
+    "dados": {
+     "trata_do_tema": true,
+     "pais_amostra": {
+      "valor": "diferentes regiões do mundo",
+      "trecho": "currency, banking, and sovereign debt crises in the different regions of the world",
+      "local": "resumo",
+      "trecho_verificado": true,
+      "usar_como_evidencia": true
+     },
+     "periodo_amostra": null,
+     "evento": {
+      "valor": "crise_financeira",
+      "trecho": "currency, banking, and sovereign debt crises",
+      "local": "resumo",
+      "trecho_verificado": true,
+      "usar_como_evidencia": true
+     },
+     "definicao_evento": null,
+     "indicadores": [],
+     "metodo": {
+      "valor": "técnica de previsão dinâmico-recursiva, modelos pooled, logit, abordagem de extração dinâmica de sinais",
+      "trecho": "a more accurate (dynamic-recursive) forecasting technique is developed to generate better out-of-sample warning signals",
+      "local": "resumo",
+      "trecho_verificado": true,
+      "usar_como_evidencia": true
+     },
+     "desempenho": {
+      "valor": "Modelos pooled melhoram desempenho preditivo; técnica dinâmico-recursiva melhora previsões fora da amostra para logit",
+      "trecho": "predictive performance of the EWS is significantly improved when using simple pooled models",
+      "local": "resumo",
+      "trecho_verificado": true,
+      "usar_como_evidencia": true
+     },
+     "fora_da_amostra": {
+      "valor": "sim",
+      "trecho": "better out-of-sample warning signals for currency, banking, and sovereign debt crises",
+      "local": "resumo",
+      "trecho_verificado": true,
+      "usar_como_evidencia": true
+     },
+     "serve_24_48m": "nao_informado",
+     "justificativa_horizonte": {
+      "valor": "Texto menciona lead time para ações preventivas mas não especifica horizonte de 24-48 meses",
+      "trecho": "provide policy makers with some lead time to take pre-emptive actions",
+      "local": "resumo",
+      "trecho_verificado": true,
+      "usar_como_evidencia": true
+     },
+     "causas_da_crise": [],
+     "anotacoes": [
+      {
+       "tipo": "surpresa",
+       "texto": "O estudo descobre que incluir todo o período de crise na amostra supera a prática comum de descartar períodos pós-início da crise.",
+       "especulacao": false,
+       "trecho": "including the entire crisis period in the sample outperforms the more common practice of dropping post-crisis-onset periods",
+       "local": "resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "mecanismo",
+       "texto": "A técnica dinâmico-recursiva fornece previsões fora da amostra mais acuradas para modelos logit.",
+       "especulacao": false,
+       "trecho": "dynamic-recursive technique provides more accurate out-of-sample forecasts for logit models",
+       "local": "resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "ideia_indicador",
+       "texto": "Modelos pooled simples que consideram heterogeneidade de indicadores entre regiões melhoram o desempenho preditivo.",
+       "especulacao": false,
+       "trecho": "simple pooled models that account for the heterogeneity of the signalling indicators across the different regions",
+       "local": "resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "pergunta_aberta",
+       "texto": "Quais indicadores específicos de sinalização impulsionam a heterogeneidade entre regiões?",
+       "especulacao": true,
+       "trecho": "heterogeneity of the signalling indicators across the different regions",
+       "local": "resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "analogia",
+       "texto": "A escolha entre extração dinâmica de sinais e logit binomial depende da preferência do formulador de política entre evitar crises a todo custo ou tolerar falsos alarmes.",
+       "especulacao": false,
+       "trecho": "dynamic signal extraction approach is recommended for policy makers who value avoiding financial crises at all costs, while the binomial logit model is more suitable for less conservative policy makers",
+       "local": "resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "brasil",
+       "texto": "Para o Brasil, monitorar indicadores específicos por região poderia melhorar alertas antecipados para crises cambiais e de dívida soberana.",
+       "especulacao": true,
+       "trecho": "currency, banking, and sovereign debt crises in the different regions of the world",
+       "local": "resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "sinal_cotidiano",
+       "texto": "Formuladores de política enfrentam trade-off entre agir em falsos alarmes e perder crises, similar a decidir evacuar antes de uma tempestade.",
+       "especulacao": true,
+       "trecho": "policy makers who value avoiding financial crises at all costs, while the binomial logit model is more suitable for less conservative policy makers",
+       "local": "resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "contradicao",
+       "texto": "A prática comum de descartar períodos pós-crises é superada pela inclusão de todo o período de crise na amostra.",
+       "especulacao": false,
+       "trecho": "including the entire crisis period in the sample outperforms the more common practice of dropping post-crisis-onset periods",
+       "local": "resumo",
+       "trecho_verificado": true
+      }
+     ],
+     "_titulo": "The challenge of predicting financial crises : modelling and evaluating early warning systems",
+     "evento_normalizado": "crise_financeira",
+     "ajustes_codigo": [],
+     "_trechos": 6,
+     "_trechos_ok": 6,
+     "_anot_trechos": 8,
+     "_anot_trechos_ok": 8
+    },
+    "modelo": "nvidia:nvidia/nemotron-3-ultra-550b-a55b",
     "nivel": "resumo"
    }
   },
@@ -8249,11 +9500,212 @@
     },
     "modelo": "crowllm:nemotron-3-ultra-550b-a55b:free",
     "nivel": "resumo"
+   },
+   "tokenharbor": {
+    "dados": {
+     "trata_do_tema": true,
+     "pais_amostra": {
+      "valor": "EEUU e 18 crises financieras em países industrializados",
+      "trecho": "con 18 crisis financieras en países industrializados durante la temprana posguerra",
+      "local": "Resumo",
+      "trecho_verificado": true,
+      "usar_como_evidencia": true
+     },
+     "periodo_amostra": {
+      "valor": "temprana posguerra (crises históricas) e crise 2007-2008",
+      "trecho": "la crisis financiera 2007-2008 de las hipotecas sub-prime en EEUU",
+      "local": "Resumo",
+      "trecho_verificado": true,
+      "usar_como_evidencia": true
+     },
+     "evento": {
+      "valor": "crise_financeira",
+      "trecho": "18 crisis financieras en países industrializados durante la temprana posguerra",
+      "local": "Resumo",
+      "trecho_verificado": true,
+      "usar_como_evidencia": true
+     },
+     "definicao_evento": {
+      "valor": "crises financeiras em países industrializados, comparadas à crise sub-prime de 2007-2008 nos EUA",
+      "trecho": "¿Es verdaderamente la crisis financiera 2007-2008 de las hipotecas sub-prime en EEUU, un fenómeno nuevo y diferente?",
+      "local": "Resumo",
+      "trecho_verificado": true,
+      "usar_como_evidencia": true
+     },
+     "indicadores": [
+      {
+       "nome": "aceleração dos preços das ações e das moradias",
+       "antecedencia_meses": null,
+       "horizonte_classe": "HX",
+       "trecho": "la aceleración de los precios de las acciones y de las viviendas en EEUU",
+       "local": "Resumo",
+       "trecho_verificado": true,
+       "usar_como_evidencia": true
+      },
+      {
+       "nome": "curva de crescimento da produção em V invertida",
+       "antecedencia_meses": null,
+       "horizonte_classe": "HX",
+       "trecho": "la forma en V invertida adoptada por la curva de crecimiento de la producción en Estados Unidos",
+       "local": "Resumo",
+       "trecho_verificado": true,
+       "usar_como_evidencia": true
+      },
+      {
+       "nome": "aceleração da dívida pública",
+       "antecedencia_meses": null,
+       "horizonte_classe": "HX",
+       "trecho": "la aceleración de la deuda pública estadounidense está algo por debajo del promedio de otros episodios",
+       "local": "Resumo",
+       "trecho_verificado": true,
+       "usar_como_evidencia": true
+      },
+      {
+       "nome": "inflação pré-crise",
+       "antecedencia_meses": null,
+       "horizonte_classe": "HX",
+       "trecho": "la inflación pre-crisis también está en un nivel inferior",
+       "local": "Resumo",
+       "trecho_verificado": true,
+       "usar_como_evidencia": true
+      },
+      {
+       "nome": "déficit em conta corrente",
+       "antecedencia_meses": null,
+       "horizonte_classe": "HX",
+       "trecho": "la trayectoria de su déficit en cuenta corriente es peor que el promedio",
+       "local": "Resumo",
+       "trecho_verificado": true,
+       "usar_como_evidencia": true
+      }
+     ],
+     "metodo": {
+      "valor": "comparação histórica internacional entre a crise sub-prime e 18 crises financeiras em países industrializados",
+      "trecho": "Nuestro examen de los registros históricos más extensos encuentra asombrosas similitudes, tanto cuantitativas como cualitativas",
+      "local": "Resumo",
+      "trecho_verificado": true,
+      "usar_como_evidencia": true
+     },
+     "desempenho": null,
+     "fora_da_amostra": null,
+     "serve_24_48m": "nao_informado",
+     "justificativa_horizonte": {
+      "valor": "o texto não informa horizonte de previsão em meses entre indicador e início da crise",
+      "trecho": "la literatura sobre crisis financieras destaca como el mejor indicador líder para países que experimentan grandes entradas de capitales",
+      "local": "Resumo",
+      "trecho_verificado": true,
+      "usar_como_evidencia": true
+     },
+     "causas_da_crise": [
+      "credito_bancos",
+      "choques_contagio"
+     ],
+     "anotacoes": [
+      {
+       "tipo": "surpresa",
+       "texto": "O estudo sugere que a crise sub-prime não é tão nova assim: encontra semelhanças quantitativas e qualitativas com 18 crises anteriores em países industrializados.",
+       "especulacao": false,
+       "trecho": "encuentra asombrosas similitudes, tanto cuantitativas como cualitativas, con 18 crisis financieras en países industrializados",
+       "local": "Resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "contradicao",
+       "texto": "A dívida pública e a inflação dos EUA estavam abaixo do padrão histórico de crises, o que contraria a narrativa de que ambos seriam os grandes vilões do episódio.",
+       "especulacao": false,
+       "trecho": "la aceleración de la deuda pública estadounidense está algo por debajo del promedio de otros episodios; la inflación pre-crisis también está en un nivel inferior",
+       "local": "Resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "mecanismo",
+       "texto": "O texto sugere que a aceleração de preços de ações e imóveis funciona como indicador líder em países que recebem grandes entradas de capital.",
+       "especulacao": false,
+       "trecho": "la literatura sobre crisis financieras destaca como el mejor indicador líder para países que experimentan grandes entradas de capitales",
+       "local": "Resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "analogia",
+       "texto": "A curva de crescimento da produção em V invertida nos EUA é comparada ao padrão observado nas primeiras crises históricas, sugerindo um resfriamento típico antes do evento.",
+       "especulacao": false,
+       "trecho": "la forma en V invertida adoptada por la curva de crecimiento de la producción en Estados Unidos, a medida que la economía se enfriaba en vísperas de la crisis",
+       "local": "Resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "pergunta_aberta",
+       "texto": "O estudo deixa em aberto se a crise americana será severa, com queda prolongada do crescimento, ou leve, com recuperação rápida.",
+       "especulacao": false,
+       "trecho": "¿O resultará ser similar a los episodios más leves, en los que la recuperación fue relativamente rápida?",
+       "local": "Resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "se_verdade_entao",
+       "texto": "Se a semelhança histórica se confirmar, então a severidade dependeria sobretudo do tamanho do choque ao sistema financeiro e, em menor grau, da eficácia das políticas adotadas.",
+       "especulacao": false,
+       "trecho": "Mucho dependerá de cuán grande resulte el shock sobre el sistema financiero y, en menor medida, en la eficacia de la subsiguientes medidas de política económica",
+       "local": "Resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "ideia_indicador",
+       "texto": "Um leitor curioso poderia propor medir a aceleração conjunta de ações e imóveis como índice composto de alerta para economias com forte influxo de capitais.",
+       "especulacao": true,
+       "trecho": "",
+       "local": "Resumo",
+       "trecho_verificado": null
+      },
+      {
+       "tipo": "brasil",
+       "texto": "Para o Brasil, a menção a países que experimentam grandes entradas de capitales sugere que a aceleração de ações e imóveis poderia ser monitorada em ciclos de influxo externo.",
+       "especulacao": true,
+       "trecho": "",
+       "local": "Resumo",
+       "trecho_verificado": null
+      },
+      {
+       "tipo": "agro",
+       "texto": "Se a aceleração de preços de imóveis e ativos é sinal de alerta, o crédito rural e o preço da terra poderiam ser observados como parte desse mesmo fenômeno em ciclos de entrada de capital.",
+       "especulacao": true,
+       "trecho": "",
+       "local": "Resumo",
+       "trecho_verificado": null
+      },
+      {
+       "tipo": "sinal_cotidiano",
+       "texto": "Um observador atento notaria euforia simultânea em bolsa e imóveis como possível sinal antecedente, conforme o texto destaca a aceleração desses preços.",
+       "especulacao": true,
+       "trecho": "la aceleración de los precios de las acciones y de las viviendas en EEUU",
+       "local": "Resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "surpresa",
+       "texto": "O déficit em conta corrente dos EUA é apontado como pior que a média histórica, sendo o único indicador claramente desfavorável na comparação.",
+       "especulacao": false,
+       "trecho": "la trayectoria de su déficit en cuenta corriente es peor que el promedio",
+       "local": "Resumo",
+       "trecho_verificado": true
+      }
+     ],
+     "_titulo": "¿Es tan diferente la crisis financiera de sub-prime en EEUU? Una comparacion historica internacional",
+     "evento_normalizado": "crise_financeira",
+     "ajustes_codigo": [],
+     "_trechos": 11,
+     "_trechos_ok": 11,
+     "_anot_trechos": 8,
+     "_anot_trechos_ok": 8
+    },
+    "modelo": "tokenharbor:deepseek-v4.1-flash:free",
+    "nivel": "resumo"
    }
   },
   "motivo": "evidencia_24_48m",
   "falhas": {
-   "zai": 1
+   "zai": 1,
+   "sealion": 1
   }
  },
  "N1041": {
@@ -8395,9 +9847,151 @@
     },
     "modelo": "crowllm:nemotron-3-ultra-550b-a55b:free",
     "nivel": "resumo"
+   },
+   "nvidia": {
+    "dados": {
+     "trata_do_tema": true,
+     "pais_amostra": {
+      "valor": "Latin American countries (Brazil, Chile, Mexico, Argentina, Costa Rica, Peru)",
+      "trecho": "Latin American portfolio inflows show a strong tendency to revert to a natural level, KF*, over medium-run horizons.",
+      "local": "Resumo",
+      "trecho_verificado": true,
+      "usar_como_evidencia": true
+     },
+     "periodo_amostra": null,
+     "evento": {
+      "valor": "parada_subita",
+      "trecho": "Deviations of actual flows from KF* provide policymakers with a realtime predictor of future flows, sudden stops and vulnerability to global shocks.",
+      "local": "Resumo",
+      "trecho_verificado": true,
+      "usar_como_evidencia": true
+     },
+     "definicao_evento": null,
+     "indicadores": [
+      {
+       "nome": "Deviations of portfolio inflows from KF*",
+       "antecedencia_meses": null,
+       "horizonte_classe": "HX",
+       "trecho": "Deviations of actual flows from KF* provide policymakers with a realtime predictor of future flows, sudden stops and vulnerability to global shocks.",
+       "local": "Resumo",
+       "trecho_verificado": true,
+       "usar_como_evidencia": true
+      }
+     ],
+     "metodo": null,
+     "desempenho": null,
+     "fora_da_amostra": null,
+     "serve_24_48m": "nao_informado",
+     "justificativa_horizonte": {
+      "valor": "The abstract mentions 'medium-run horizons' for reversion of flows to KF*, but does not specify the forecast horizon for predicting sudden stops; it only says deviations provide a 'realtime predictor'.",
+      "trecho": "Latin American portfolio inflows show a strong tendency to revert to a natural level, KF*, over medium-run horizons. Deviations of actual flows from KF* provide policymakers with a realtime predictor of future flows, sudden stops and vulnerability to global shocks.",
+      "local": "Resumo",
+      "trecho_verificado": true,
+      "usar_como_evidencia": true
+     },
+     "causas_da_crise": [
+      "externa_commodities",
+      "choques_contagio"
+     ],
+     "anotacoes": [
+      {
+       "tipo": "surpresa",
+       "texto": "O estudo encontra que fluxos de portfólio para América Latina tendem a reverter para um nível natural KF* no médio prazo, sugerindo uma âncora de equilíbrio para fluxos voláteis.",
+       "especulacao": false,
+       "trecho": "Latin American portfolio inflows show a strong tendency to revert to a natural level, KF*, over medium-run horizons.",
+       "local": "Resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "mecanismo",
+       "texto": "Desvios dos fluxos reais em relação ao KF* funcionam como preditor em tempo real de paradas súbitas e vulnerabilidade a choques globais.",
+       "especulacao": false,
+       "trecho": "Deviations of actual flows from KF* provide policymakers with a realtime predictor of future flows, sudden stops and vulnerability to global shocks.",
+       "local": "Resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "pergunta_aberta",
+       "texto": "O que determina exatamente o nível natural KF* e como ele varia entre países e ao longo do tempo?",
+       "especulacao": true,
+       "trecho": "Latin American portfolio inflows show a strong tendency to revert to a natural level, KF*, over medium-run horizons.",
+       "local": "Resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "brasil",
+       "texto": "Para o Brasil, Chile e México, os preços de commodities são os principais drivers dos desvios de curto prazo em relação ao KF*.",
+       "especulacao": false,
+       "trecho": "commodity prices for Brazil, Chile, and Mexico; risk tolerance for Argentina, Costa Rica, and Peru.",
+       "local": "Resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "analogia",
+       "texto": "O conceito de KF* lembra a taxa de câmbio de equilíbrio ou o produto potencial: uma âncora não observada para a qual a variável observada gravita.",
+       "especulacao": true,
+       "trecho": "Latin American portfolio inflows show a strong tendency to revert to a natural level, KF*, over medium-run horizons.",
+       "local": "Resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "ideia_indicador",
+       "texto": "O monitoramento em tempo real dos desvios em relação ao KF* poderia servir como sistema de alerta antecipado para paradas súbitas.",
+       "especulacao": false,
+       "trecho": "Deviations of actual flows from KF* provide policymakers with a realtime predictor of future flows, sudden stops and vulnerability to global shocks.",
+       "local": "Resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "sinal_cotidiano",
+       "texto": "Formuladores de política podem acompanhar desvios de fluxos de portfólio como sinal de vulnerabilidade iminente a choques globais.",
+       "especulacao": true,
+       "trecho": "Deviations of actual flows from KF* provide policymakers with a realtime predictor of future flows, sudden stops and vulnerability to global shocks.",
+       "local": "Resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "contradicao",
+       "texto": "O estudo revela drivers heterogêneos entre países, contradizendo a visão de que fluxos de portfólio respondem uniformemente a fatores globais.",
+       "especulacao": false,
+       "trecho": "Analysis of shortrun deviations of flows from KF* reveals heterogeneous drivers: commodity prices for Brazil, Chile, and Mexico; risk tolerance for Argentina, Costa Rica, and Peru.",
+       "local": "Resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "se_verdade_entao",
+       "texto": "Se desvios do KF* predizem paradas súbitas, então países com grandes desvios persistentes deveriam ser mais vulneráveis a choques globais.",
+       "especulacao": true,
+       "trecho": "Deviations of actual flows from KF* provide policymakers with a realtime predictor of future flows, sudden stops and vulnerability to global shocks.",
+       "local": "Resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "agro",
+       "texto": "A influência dos preços de commodities nos desvios de fluxo para Brasil, Chile e México sugere que ciclos do agronegócio afetam risco de parada súbita.",
+       "especulacao": true,
+       "trecho": "commodity prices for Brazil, Chile, and Mexico; risk tolerance for Argentina, Costa Rica, and Peru.",
+       "local": "Resumo",
+       "trecho_verificado": true
+      }
+     ],
+     "_titulo": "KFstar and Portfolio Inflows: A Focus on Latin America",
+     "evento_normalizado": "parada_subita",
+     "ajustes_codigo": [],
+     "_trechos": 4,
+     "_trechos_ok": 4,
+     "_anot_trechos": 10,
+     "_anot_trechos_ok": 10
+    },
+    "modelo": "nvidia:nvidia/nemotron-3-ultra-550b-a55b",
+    "nivel": "resumo"
    }
   },
-  "motivo": "evidencia_24_48m"
+  "motivo": "evidencia_24_48m",
+  "falhas": {
+   "sealion": 1,
+   "tokenharbor": 1
+  }
  },
  "N1240": {
   "leituras": {
@@ -8512,9 +10106,134 @@
     },
     "modelo": "crowllm:nemotron-3-ultra-550b-a55b:free",
     "nivel": "resumo"
+   },
+   "tokenharbor": {
+    "dados": {
+     "trata_do_tema": false,
+     "pais_amostra": {
+      "valor": "Brasil (com foco em América Latina)",
+      "trecho": "In Brazil, several important activities for earning foreign exchange (FX) are dependent on nature",
+      "local": "Resumo",
+      "trecho_verificado": true,
+      "usar_como_evidencia": true
+     },
+     "periodo_amostra": null,
+     "evento": {
+      "valor": "outro",
+      "trecho": "Pressure on ecosystem services can reduce and destabilise export earnings, raise import costs and dependence, and tighten external financing through higher risk premia.",
+      "local": "Resumo",
+      "trecho_verificado": true,
+      "usar_como_evidencia": true
+     },
+     "definicao_evento": null,
+     "indicadores": [],
+     "metodo": null,
+     "desempenho": null,
+     "fora_da_amostra": null,
+     "serve_24_48m": "nao",
+     "justificativa_horizonte": null,
+     "causas_da_crise": [
+      "externa_commodities",
+      "cambio"
+     ],
+     "anotacoes": [
+      {
+       "tipo": "mecanismo",
+       "texto": "O texto descreve uma cadeia em que a pressão sobre serviços ecossistêmicos reduz e desestabiliza receitas de exportação, o que por sua vez encarece importações e aperta o financiamento externo via prêmios de risco maiores.",
+       "especulacao": false,
+       "trecho": "Pressure on ecosystem services can reduce and destabilise export earnings, raise import costs and dependence, and tighten external financing through higher risk premia.",
+       "local": "Resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "mecanismo",
+       "texto": "O estudo sugere um ciclo de retroalimentação entre estresse ecológico, condições de financiamento e volatilidade cambial, ou seja, a degradação ambiental pode se amplificar via canal financeiro.",
+       "especulacao": false,
+       "trecho": "creating scope for feedback between ecological stress, financing conditions and currency volatility",
+       "local": "Resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "surpresa",
+       "texto": "É surpreendente que um texto sobre vulnerabilidade externa e balanço de pagamentos coloque a natureza como variável macroeconômica central, e não apenas como tema ambiental.",
+       "especulacao": true,
+       "trecho": "providing new insights into the impact of nature degradation on the balance of payments (BoP) and exchange-rate dynamics",
+       "local": "Resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "ideia_indicador",
+       "texto": "Um leitor curioso poderia propor um indicador de dependência de natureza nas exportações (participação de setores dependentes de ecossistemas nas receitas de FX) como candidato a anteceder estresse externo.",
+       "especulacao": true,
+       "trecho": "several important activities for earning foreign exchange (FX) are dependent on nature",
+       "local": "Resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "brasil",
+       "texto": "Para o Brasil, o texto implica que a dependência de natureza em atividades geradoras de divisas conecta degradação ambiental a risco cambial e de financiamento externo.",
+       "especulacao": false,
+       "trecho": "In Brazil, several important activities for earning foreign exchange (FX) are dependent on nature",
+       "local": "Resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "agro",
+       "texto": "Como o agronegócio é grande gerador de divisas e depende de serviços ecossistêmicos, o canal descrito sugere risco para receitas de exportação agropecuárias e para o câmbio.",
+       "especulacao": true,
+       "trecho": "Pressure on ecosystem services can reduce and destabilise export earnings, raise import costs and dependence",
+       "local": "Resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "pergunta_aberta",
+       "texto": "O resumo não informa quais indicadores, horizontes ou métodos seriam usados para medir esses canais, deixando em aberto como operacionalizar a previsão.",
+       "especulacao": false,
+       "trecho": "This new brief from the Land and Ocean series explores these critical channels for understanding macroeconomic risks in Latin America and further afield",
+       "local": "Resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "se_verdade_entao",
+       "texto": "Se a cadeia descrita estiver correta, então choques climáticos e de ecossistemas deveriam anteceder deterioração do balanço de pagamentos e prêmios de risco mais altos em países dependentes de commodities.",
+       "especulacao": true,
+       "trecho": "tighten external financing through higher risk premia",
+       "local": "Resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "sinal_cotidiano",
+       "texto": "Um observador notaria sinais como aumento de prêmios de risco soberanos, volatilidade cambial e custos de importação em momentos de estresse ambiental em regiões exportadoras.",
+       "especulacao": true,
+       "trecho": "raise import costs and dependence, and tighten external financing through higher risk premia",
+       "local": "Resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "contradicao",
+       "texto": "O texto contradiz a visão comum de que risco externo em economias emergentes é determinado apenas por fatores fiscais e monetários, ao destacar a natureza como fator de vulnerabilidade externa.",
+       "especulacao": true,
+       "trecho": "explores these critical channels for understanding macroeconomic risks in Latin America and further afield",
+       "local": "Resumo",
+       "trecho_verificado": true
+      }
+     ],
+     "_titulo": "Nature loss and external vulnerability in Latin America: insights from Brazil’s balance of payments and exchange-rate risks",
+     "evento_normalizado": "outro",
+     "ajustes_codigo": [],
+     "_trechos": 2,
+     "_trechos_ok": 2,
+     "_anot_trechos": 10,
+     "_anot_trechos_ok": 10
+    },
+    "modelo": "tokenharbor:deepseek-v4.1-flash:free",
+    "nivel": "resumo"
    }
   },
-  "motivo": "evidencia_24_48m"
+  "motivo": "evidencia_24_48m",
+  "falhas": {
+   "sealion": 1
+  }
  },
  "N1230": {
   "leituras": {
@@ -8681,9 +10400,179 @@
     },
     "modelo": "crowllm:nemotron-3-ultra-550b-a55b:free",
     "nivel": "resumo"
+   },
+   "tokenharbor": {
+    "dados": {
+     "trata_do_tema": true,
+     "pais_amostra": {
+      "valor": "Estados Unidos",
+      "trecho": "El objetivo de esta tesis es investigar y mejorar la posibilidad de predecir las recesiones en Estados Unidos utilizando indicadores adelantados.",
+      "local": "Resumo",
+      "trecho_verificado": true,
+      "usar_como_evidencia": true
+     },
+     "periodo_amostra": null,
+     "evento": {
+      "valor": "recessao",
+      "trecho": "El objetivo de esta tesis es investigar y mejorar la posibilidad de predecir las recesiones en Estados Unidos utilizando indicadores adelantados.",
+      "local": "Resumo",
+      "trecho_verificado": true,
+      "usar_como_evidencia": true
+     },
+     "definicao_evento": null,
+     "indicadores": [
+      {
+       "nome": "diferencial de crédito 10Y-3M (yield spread)",
+       "antecedencia_meses": null,
+       "horizonte_classe": "HX",
+       "trecho": "El diferencial de crédito resulta ser el mejor indicador adelantado como serie de datos individual, lo que confirma los resultados de investigaciones anteriores.",
+       "local": "Resumo",
+       "trecho_verificado": true,
+       "usar_como_evidencia": true
+      },
+      {
+       "nome": "S&P 500 combinado con su media móvil simple de 10 meses",
+       "antecedencia_meses": null,
+       "horizonte_classe": "HX",
+       "trecho": "Los resultados sugieren que se pueden optimizar otros indicadores combinándolos con el diferencial de crédito 10Y-3M y el S&P 500 (en combinación con su media móvil simple de 10 meses).",
+       "local": "Resumo",
+       "trecho_verificado": true,
+       "usar_como_evidencia": true
+      },
+      {
+       "nome": "Leading Economic Index del Conference Board combinado con S&P 500 y diferencial de crédito",
+       "antecedencia_meses": null,
+       "horizonte_classe": "HX",
+       "trecho": "El indicador más fiable en este trabajo es el Leading Economic Index del Conference Board combinado con el S&P 500 y el diferencial de crédito.",
+       "local": "Resumo",
+       "trecho_verificado": true,
+       "usar_como_evidencia": true
+      }
+     ],
+     "metodo": {
+      "valor": "Revisión de indicadores adelantados existentes del mercado financiero y laboral, combinados en nuevos modelos; criterios de maximizar precisión predictiva y fiabilidad temporal; pruebas retrospectivas simplificadas.",
+      "trecho": "Para ello, se revisan varios indicadores adelantados existentes del mercado financiero y laboral y se combinan en nuevos modelos para mejorar su poder predictivo.",
+      "local": "Resumo",
+      "trecho_verificado": true,
+      "usar_como_evidencia": true
+     },
+     "desempenho": {
+      "valor": "Alta probabilidad de predecir recesiones; el diferencial de crédito es el mejor indicador individual; el LEI combinado con S&P 500 y diferencial de crédito es el más fiable; pruebas retrospectivas simplificadas muestran resultados prometedores.",
+      "trecho": "Los resultados sugieren la capacidad de predecir las recesiones en la economía estadounidense con una alta probabilidad.",
+      "local": "Resumo",
+      "trecho_verificado": true,
+      "usar_como_evidencia": true
+     },
+     "fora_da_amostra": null,
+     "serve_24_48m": "nao_informado",
+     "justificativa_horizonte": null,
+     "causas_da_crise": [],
+     "anotacoes": [
+      {
+       "tipo": "surpresa",
+       "texto": "O estudo admite que prever recessões com alta probabilidade não equivale a fazer market timing eficaz no longo prazo, uma distinção importante que muitos indicadores 'milagrosos' ignoram.",
+       "especulacao": false,
+       "trecho": "Esto no equivale a la capacidad de realizar el market timing de forma eficaz a largo plazo, aunque las pruebas retrospectivas simplificadas muestran resultados prometedores.",
+       "local": "Resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "contradicao",
+       "texto": "O texto afirma que o diferencial de crédito confirma resultados de pesquisas anteriores, ou seja, não é uma descoberta nova, mas o trabalho se propõe a melhorar o poder preditivo combinando indicadores.",
+       "especulacao": false,
+       "trecho": "El diferencial de crédito resulta ser el mejor indicador adelantado como serie de datos individual, lo que confirma los resultados de investigaciones anteriores.",
+       "local": "Resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "mecanismo",
+       "texto": "A lógica sugerida é que indicadores financeiros (spread de crédito, S&P 500) e do mercado de trabalho, combinados, capturam dimensões complementares do ciclo, melhorando a previsão.",
+       "especulacao": true,
+       "trecho": "se revisan varios indicadores adelantados existentes del mercado financiero y laboral y se combinan en nuevos modelos para mejorar su poder predictivo.",
+       "local": "Resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "ideia_indicador",
+       "texto": "O uso do S&P 500 combinado com sua média móvel simples de 10 meses sugere que o sinal relevante não é o nível do índice, mas o desvio em relação à tendência de longo prazo.",
+       "especulacao": true,
+       "trecho": "el S&P 500 (en combinación con su media móvil simple de 10 meses)",
+       "local": "Resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "pergunta_aberta",
+       "texto": "O resumo não informa o horizonte de antecedência testado nem o período amostral, deixando em aberto se os modelos funcionam com 24 a 48 meses de antecedência.",
+       "especulacao": false,
+       "trecho": "El objetivo de esta tesis es investigar y mejorar la posibilidad de predecir las recesiones en Estados Unidos utilizando indicadores adelantados.",
+       "local": "Resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "se_verdade_entao",
+       "texto": "Se o LEI combinado com S&P 500 e spread de crédito realmente prevê recessões com alta probabilidade, então seria preciso que essas combinações mantenham desempenho fora da amostra e em diferentes ciclos, o que o resumo não detalha.",
+       "especulacao": true,
+       "trecho": "El indicador más fiable en este trabajo es el Leading Economic Index del Conference Board combinado con el S&P 500 y el diferencial de crédito.",
+       "local": "Resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "brasil",
+       "texto": "Para o Brasil, a ideia de combinar spread de crédito, bolsa e indicadores de emprego em modelos de alerta de recessão é adaptável, mas dependeria de séries locais comparáveis e de histórico de recessões suficiente.",
+       "especulacao": true,
+       "trecho": "",
+       "local": "Resumo",
+       "trecho_verificado": null
+      },
+      {
+       "tipo": "agro",
+       "texto": "Um alerta antecipado de recessão nos EUA poderia orientar decisões de crédito rural e hedge de commodities no Brasil, já que recessões americanas costumam afetar demanda global e câmbio.",
+       "especulacao": true,
+       "trecho": "",
+       "local": "Resumo",
+       "trecho_verificado": null
+      },
+      {
+       "tipo": "sinal_cotidiano",
+       "texto": "Um observador curioso notaria que o spread entre títulos de 10 anos e 3 meses é publicado diariamente e amplamente acompanhado pela imprensa financeira, funcionando como sinal cotidiano de alerta.",
+       "especulacao": true,
+       "trecho": "El diferencial de crédito resulta ser el mejor indicador adelantado como serie de datos individual",
+       "local": "Resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "analogia",
+       "texto": "A ênfase em sinais 'claros e sem ambiguidade' lembra sistemas de semáforo usados em políticas de risco, em contraste com indicadores probabilísticos contínuos.",
+       "especulacao": true,
+       "trecho": "el objetivo es generar señales claras de recesión que ofrezcan una indicación sin ambigüedades y que puedan ser comprobadas en retrospectiva.",
+       "local": "Resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "surpresa",
+       "texto": "O resumo menciona consequências psicológicas graves das recessões como motivação, um ângulo incomum em estudos de indicadores antecedentes, que costumam focar apenas em perdas financeiras.",
+       "especulacao": false,
+       "trecho": "Las recesiones son periodos difíciles que provocan un aumento del desempleo, una caída de los beneficios corporativos, pérdidas sufridas por los inversores e incluso graves consecuencias psicológicas.",
+       "local": "Resumo",
+       "trecho_verificado": true
+      }
+     ],
+     "_titulo": "Monitorización del Ciclo Económico y Aplicación de Reglas Heurísticas de Market Timing al Mercado de Renta Variable en EE. UU.",
+     "evento_normalizado": "recessao",
+     "ajustes_codigo": [],
+     "_trechos": 7,
+     "_trechos_ok": 7,
+     "_anot_trechos": 9,
+     "_anot_trechos_ok": 9
+    },
+    "modelo": "tokenharbor:deepseek-v4.1-flash:free",
+    "nivel": "resumo"
    }
   },
-  "motivo": "evidencia_24_48m"
+  "motivo": "evidencia_24_48m",
+  "falhas": {
+   "sealion": 1
+  }
  },
  "N0021": {
   "leituras": {
@@ -8829,9 +10718,157 @@
     },
     "modelo": "crowllm:nemotron-3-ultra-550b-a55b:free",
     "nivel": "resumo"
+   },
+   "nvidia": {
+    "dados": {
+     "trata_do_tema": true,
+     "pais_amostra": {
+      "valor": "Estados Unidos (US)",
+      "trecho": "The model is applied to US data over the forecasting period 1971-2002",
+      "local": "Resumo",
+      "trecho_verificado": true,
+      "usar_como_evidencia": true
+     },
+     "periodo_amostra": {
+      "valor": "1971-2002",
+      "trecho": "applied to US data over the forecasting period 1971-2002",
+      "local": "Resumo",
+      "trecho_verificado": true,
+      "usar_como_evidencia": true
+     },
+     "evento": {
+      "valor": "recessao",
+      "trecho": "anticipation of a recessions is in general satisfied",
+      "local": "Resumo",
+      "trecho_verificado": true,
+      "usar_como_evidencia": true
+     },
+     "definicao_evento": null,
+     "indicadores": [
+      {
+       "nome": "Previsão do ciclo de negócios (business cycle forecast)",
+       "antecedencia_meses": null,
+       "horizonte_classe": "HX",
+       "trecho": "based on a business cycle forecast over the credit horizon",
+       "local": "Resumo",
+       "trecho_verificado": true,
+       "usar_como_evidencia": true
+      }
+     ],
+     "metodo": {
+      "valor": "Modelo prospectivo para requisitos de capital variáveis no tempo, baseado em previsão do ciclo de negócios para modelar probabilidades de default.",
+      "trecho": "proposes a forward-looking model for time-varying capital requirements",
+      "local": "Resumo",
+      "trecho_verificado": true,
+      "usar_como_evidencia": true
+     },
+     "desempenho": {
+      "valor": "Falha na previsão da recessão dos anos 1990, mas objetivo de elevar requisitos de capital antecipadamente é geralmente satisfeito.",
+      "trecho": "despite a failure in predicting the early nineties recession the objective of raising the capital requirements in anticipation of a recessions is in general satisfied",
+      "local": "Resumo",
+      "trecho_verificado": true,
+      "usar_como_evidencia": true
+     },
+     "fora_da_amostra": null,
+     "serve_24_48m": "nao_informado",
+     "justificativa_horizonte": {
+      "valor": "O estudo não especifica o horizonte de previsão em meses; menciona apenas 'business cycle forecast over the credit horizon'.",
+      "trecho": "business cycle forecast over the credit horizon",
+      "local": "Resumo",
+      "trecho_verificado": true,
+      "usar_como_evidencia": true
+     },
+     "causas_da_crise": [],
+     "anotacoes": [
+      {
+       "tipo": "surpresa",
+       "texto": "O modelo falhou ao prever a recessão do início dos anos 1990, apesar de usar previsões do ciclo de negócios.",
+       "especulacao": false,
+       "trecho": "despite a failure in predicting the early nineties recession",
+       "local": "Resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "mecanismo",
+       "texto": "O modelo vincula probabilidades de default às fases do ciclo de negócios por meio de uma previsão sobre o horizonte de crédito.",
+       "especulacao": false,
+       "trecho": "model rests on the relationship existing between default rates and the business cycle phases",
+       "local": "Resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "pergunta_aberta",
+       "texto": "Qual é a duração exata do 'horizonte de crédito' utilizado para a previsão do ciclo de negócios?",
+       "especulacao": true,
+       "trecho": "",
+       "local": "Resumo",
+       "trecho_verificado": null
+      },
+      {
+       "tipo": "ideia_indicador",
+       "texto": "Previsões do ciclo de negócios poderiam ser usadas como indicadores antecedentes para outras ferramentas macroprudenciais além dos requisitos de capital.",
+       "especulacao": true,
+       "trecho": "",
+       "local": "Resumo",
+       "trecho_verificado": null
+      },
+      {
+       "tipo": "brasil",
+       "texto": "Para o Brasil, a adoção de requisitos de capital prospectivos baseados em previsões do ciclo de negócios poderia ajudar a mitigar a prociclicidade nos ciclos de crédito.",
+       "especulacao": true,
+       "trecho": "",
+       "local": "Resumo",
+       "trecho_verificado": null
+      },
+      {
+       "tipo": "analogia",
+       "texto": "A abordagem se assemelha a buffers de capital contracíclicos que usam gaps de crédito-PIB, mas substitui a métrica de crédito por previsões do ciclo de negócios.",
+       "especulacao": true,
+       "trecho": "",
+       "local": "Resumo",
+       "trecho_verificado": null
+      },
+      {
+       "tipo": "contradicao",
+       "texto": "O modelo busca conciliar requisitos de capital sensíveis ao risco com a evitação de efeitos procíclicos, objetivos frequentemente vistos como conflitantes.",
+       "especulacao": false,
+       "trecho": "reconciling two somewhat contrasting objectives of the NBCA proposal: introducing risk-sensitive capital requirements and avoiding at the same time procyclical effects",
+       "local": "Resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "se_verdade_entao",
+       "texto": "Se o modelo geralmente consegue elevar os requisitos de capital antes das recessões, reguladores poderiam confiar nessas previsões para ativar buffers tempestivamente.",
+       "especulacao": true,
+       "trecho": "",
+       "local": "Resumo",
+       "trecho_verificado": null
+      },
+      {
+       "tipo": "sinal_cotidiano",
+       "texto": "Um aumento nas probabilidades de default previstas por modelos de ciclo de negócios poderia sinalizar um aperto futuro nos requisitos de capital dos bancos.",
+       "especulacao": true,
+       "trecho": "",
+       "local": "Resumo",
+       "trecho_verificado": null
+      }
+     ],
+     "_titulo": "A forward-looking model for time-varying capital requirements and the New Basel Capital Accord",
+     "evento_normalizado": "recessao",
+     "ajustes_codigo": [],
+     "_trechos": 7,
+     "_trechos_ok": 7,
+     "_anot_trechos": 3,
+     "_anot_trechos_ok": 3
+    },
+    "modelo": "nvidia:nvidia/nemotron-3-ultra-550b-a55b",
+    "nivel": "resumo"
    }
   },
-  "motivo": "evidencia_24_48m"
+  "motivo": "evidencia_24_48m",
+  "falhas": {
+   "sealion": 1
+  }
  },
  "N0074": {
   "leituras": {
@@ -8968,9 +11005,143 @@
     },
     "modelo": "crowllm:nemotron-3-ultra-550b-a55b:free",
     "nivel": "resumo"
+   },
+   "nvidia": {
+    "dados": {
+     "trata_do_tema": true,
+     "pais_amostra": null,
+     "periodo_amostra": {
+      "valor": "1920s onward (historical periods)",
+      "trecho": "extending the measurement of the DSR back to the 1920s – a novel contribution in this paper – we demonstrate its EWI effectiveness across different historical periods",
+      "local": "Resumo",
+      "trecho_verificado": true,
+      "usar_como_evidencia": true
+     },
+     "evento": {
+      "valor": "crise_financeira",
+      "trecho": "early warning signals for crises and future economic slowdowns",
+      "local": "Resumo",
+      "trecho_verificado": true,
+      "usar_como_evidencia": true
+     },
+     "definicao_evento": null,
+     "indicadores": [
+      {
+       "nome": "debt service ratio (DSR)",
+       "antecedencia_meses": null,
+       "horizonte_classe": "HX",
+       "trecho": "debt service ratio (DSR) as a theoretically well-grounded indicator of systemic risk",
+       "local": "Resumo",
+       "trecho_verificado": true,
+       "usar_como_evidencia": true
+      }
+     ],
+     "metodo": {
+      "valor": "Literature review and historical extension of DSR measurement back to the 1920s",
+      "trecho": "review of the literature shows that the DSR provides highly accurate early warning signals for crises and future economic slowdowns, outperforming traditional credit-based indicators. By extending the measurement of the DSR back to the 1920s",
+      "local": "Resumo",
+      "trecho_verificado": true,
+      "usar_como_evidencia": true
+     },
+     "desempenho": {
+      "valor": "Highly accurate early warning signals for crises and future economic slowdowns, outperforming traditional credit-based indicators",
+      "trecho": "highly accurate early warning signals for crises and future economic slowdowns, outperforming traditional credit-based indicators",
+      "local": "Resumo",
+      "trecho_verificado": true,
+      "usar_como_evidencia": true
+     },
+     "fora_da_amostra": null,
+     "serve_24_48m": "nao_informado",
+     "justificativa_horizonte": {
+      "valor": "O resumo não especifica o horizonte de previsão testado; menciona apenas 'early warning signals' sem detalhar antecedência em meses ou anos.",
+      "trecho": "early warning signals for crises and future economic slowdowns",
+      "local": "Resumo",
+      "trecho_verificado": true,
+      "usar_como_evidencia": true
+     },
+     "causas_da_crise": [],
+     "anotacoes": [
+      {
+       "tipo": "surpresa",
+       "texto": "O DSR flutua em torno de um nível estável, o que torna seus sinais de alerta fáceis de entender e comunicar, diferentemente de indicadores baseados em crédito que precisam de desestatização.",
+       "especulacao": false,
+       "trecho": "The DSR has the desirable feature that it fluctuates around a stable level which makes its early warning signals easy to understand and communicate",
+       "local": "Resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "contradicao",
+       "texto": "Indicadores atuais baseados em desenvolvimentos de crédito carecem de interpretação econômica clara e exigem desestatização estatística, o que pode reduzir sua precisão e utilidade para formuladores de política macroprudencial.",
+       "especulacao": false,
+       "trecho": "current early warning indicators (EWIs) based on credit-developments lack clear economic interpretations and require statistical detrending, which can reduce their accuracy and usefulness for macroprudential policymakers",
+       "local": "Resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "mecanismo",
+       "texto": "O DSR atua como um limite superior para o aprofundamento financeiro benigno, sugerindo que níveis elevados de serviço da dívida restringem a expansão saudável do crédito.",
+       "especulacao": true,
+       "trecho": "show that the DSR acts as an upper limit on benign financial deepening",
+       "local": "Resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "analogia",
+       "texto": "A extensão da medição do DSR até a década de 1920 permite testar sua eficácia como indicador de alerta antecipado em diferentes períodos históricos, incluindo a Grande Depressão.",
+       "especulacao": true,
+       "trecho": "By extending the measurement of the DSR back to the 1920s – a novel contribution in this paper – we demonstrate its EWI effectiveness across different historical periods",
+       "local": "Resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "pergunta_aberta",
+       "texto": "O artigo menciona questões para pesquisas futuras, mas não as especifica no resumo, deixando em aberto quais lacunas permanecem sobre o DSR.",
+       "especulacao": false,
+       "trecho": "The paper also outlines questions for future research",
+       "local": "Resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "ideia_indicador",
+       "texto": "O DSR surge como um indicador de alerta antecipado que não requer desestatização e tem interpretação econômica direta, podendo substituir ou complementar indicadores baseados em crédito.",
+       "especulacao": true,
+       "trecho": "The DSR has the desirable feature that it fluctuates around a stable level which makes its early warning signals easy to understand and communicate",
+       "local": "Resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "brasil",
+       "texto": "Para o Brasil, monitorar o DSR agregado poderia oferecer um sinal claro de risco sistêmico sem a necessidade de métodos estatísticos complexos de desestatização.",
+       "especulacao": true,
+       "trecho": "The DSR has the desirable feature that it fluctuates around a stable level which makes its early warning signals easy to understand and communicate",
+       "local": "Resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "se_verdade_entao",
+       "texto": "Se o DSR realmente atua como limite superior para o aprofundamento financeiro benigno, então políticas que mantenham o DSR em níveis moderados poderiam evitar crises financeiras sem sufocar o crédito produtivo.",
+       "especulacao": true,
+       "trecho": "show that the DSR acts as an upper limit on benign financial deepening",
+       "local": "Resumo",
+       "trecho_verificado": true
+      }
+     ],
+     "_titulo": "Aggregate Debt Servicing and the Limit on Private Credit",
+     "evento_normalizado": "crise_financeira",
+     "ajustes_codigo": [],
+     "_trechos": 6,
+     "_trechos_ok": 6,
+     "_anot_trechos": 8,
+     "_anot_trechos_ok": 8
+    },
+    "modelo": "nvidia:nvidia/nemotron-3-ultra-550b-a55b",
+    "nivel": "resumo"
    }
   },
-  "motivo": "evidencia_24_48m"
+  "motivo": "evidencia_24_48m",
+  "falhas": {
+   "sealion": 1
+  }
  },
  "N1018": {
   "leituras": {
@@ -9082,9 +11253,141 @@
     },
     "modelo": "crowllm:nemotron-3-ultra-550b-a55b:free",
     "nivel": "resumo"
+   },
+   "tokenharbor": {
+    "dados": {
+     "trata_do_tema": true,
+     "pais_amostra": null,
+     "periodo_amostra": null,
+     "evento": {
+      "valor": "crise_bancaria",
+      "trecho": "Early Warning System (EWS) of Banking Crises",
+      "local": "Resumo",
+      "trecho_verificado": true,
+      "usar_como_evidencia": true
+     },
+     "definicao_evento": null,
+     "indicadores": [
+      {
+       "nome": "Gap entre a razão de crédito privado observada e seu nível estrutural de longo prazo",
+       "antecedencia_meses": null,
+       "horizonte_classe": "HX",
+       "trecho": "a new estimated indicator of the gap between the observed private credit ratio and its long-term structural level",
+       "local": "Resumo",
+       "trecho_verificado": true,
+       "usar_como_evidencia": true
+      }
+     ],
+     "metodo": {
+      "valor": "Desenvolvimento de um novo sistema de alerta antecipado de crises bancárias baseado em um novo indicador estimado.",
+      "trecho": "In this paper we develop a new Early Warning System (EWS) of Banking Crises based on a new estimated indicator",
+      "local": "Resumo",
+      "trecho_verificado": true,
+      "usar_como_evidencia": true
+     },
+     "desempenho": null,
+     "fora_da_amostra": null,
+     "serve_24_48m": "nao_informado",
+     "justificativa_horizonte": null,
+     "causas_da_crise": [],
+     "anotacoes": [
+      {
+       "tipo": "surpresa",
+       "texto": "O resumo anuncia um sistema de alerta para crises bancárias baseado apenas em um indicador de desvio do crédito privado, sem citar outras variáveis ou validação empírica.",
+       "especulacao": true,
+       "trecho": "In this paper we develop a new Early Warning System (EWS) of Banking Crises based on a new estimated indicator of the gap between the observed private credit ratio and its long-term structural level.",
+       "local": "Resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "mecanismo",
+       "texto": "O mecanismo sugerido é que a distância entre o crédito privado observado e seu nível estrutural de longo prazo carregue informação sobre a formação de crises bancárias.",
+       "especulacao": true,
+       "trecho": "In this paper we develop a new Early Warning System (EWS) of Banking Crises based on a new estimated indicator of the gap between the observed private credit ratio and its long-term structural level.",
+       "local": "Resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "pergunta_aberta",
+       "texto": "O indicador consegue antecipar crises bancárias com 24 a 48 meses de antecedência, ou o resumo apenas não informa essa defasagem?",
+       "especulacao": true,
+       "trecho": "In this paper we develop a new Early Warning System (EWS) of Banking Crises based on a new estimated indicator of the gap between the observed private credit ratio and its long-term structural level.",
+       "local": "Resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "ideia_indicador",
+       "texto": "Testar o desvio do crédito privado para crises cambiais, soberanas e paradas súbitas, além das crises bancárias, ajudaria a saber se o sinal é específico.",
+       "especulacao": true,
+       "trecho": "",
+       "local": "Resumo",
+       "trecho_verificado": null
+      },
+      {
+       "tipo": "brasil",
+       "texto": "Para o Brasil, o indicador inspiraria acompanhar o crédito privado contra um nível estrutural de longo prazo, e não apenas a velocidade recente de expansão.",
+       "especulacao": true,
+       "trecho": "",
+       "local": "Resumo",
+       "trecho_verificado": null
+      },
+      {
+       "tipo": "agro",
+       "texto": "No agronegócio, uma leitura análoga seria monitorar o crédito rural e o financiamento de insumos frente a um padrão estrutural, como alerta para vulnerabilidade bancária.",
+       "especulacao": true,
+       "trecho": "",
+       "local": "Resumo",
+       "trecho_verificado": null
+      },
+      {
+       "tipo": "se_verdade_entao",
+       "texto": "Se o desvio do crédito privado realmente antecipar crises bancárias, então a estimação do nível estrutural de longo prazo precisa ser estável e replicável.",
+       "especulacao": true,
+       "trecho": "based on a new estimated indicator of the gap between the observed private credit ratio and its long-term structural level",
+       "local": "Resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "sinal_cotidiano",
+       "texto": "Um observador atento poderia notar expansão acelerada do crédito privado e maior apetite por empréstimos como possíveis sinais cotidianos do desvio descrito.",
+       "especulacao": true,
+       "trecho": "",
+       "local": "Resumo",
+       "trecho_verificado": null
+      },
+      {
+       "tipo": "analogia",
+       "texto": "O indicador funciona como uma espécie de termômetro do crédito privado em relação ao seu patamar estrutural, ainda que o resumo não detalhe o cálculo.",
+       "especulacao": true,
+       "trecho": "a new estimated indicator of the gap between the observed private credit ratio and its long-term structural level",
+       "local": "Resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "contradicao",
+       "texto": "Embora o título fale em crises bancárias, o resumo não define o evento nem informa como ele é datado, o que dificulta comparar o alerta com outros estudos.",
+       "especulacao": true,
+       "trecho": "Introducing a New Early Warning System Indicator (EWSI) of banking crises",
+       "local": "Titulo",
+       "trecho_verificado": false
+      }
+     ],
+     "_titulo": "Introducing a New Early Warning System Indicator (EWSI) of banking crises",
+     "evento_normalizado": "crise_bancaria",
+     "ajustes_codigo": [],
+     "_trechos": 3,
+     "_trechos_ok": 3,
+     "_anot_trechos": 6,
+     "_anot_trechos_ok": 5
+    },
+    "modelo": "tokenharbor:deepseek-v4.1-flash:free",
+    "nivel": "resumo"
    }
   },
-  "motivo": "evidencia_24_48m"
+  "motivo": "evidencia_24_48m",
+  "falhas": {
+   "sealion": 1
+  }
  },
  "N1692": {
   "leituras": {
@@ -9396,9 +11699,190 @@
     },
     "modelo": "crowllm:nemotron-3-ultra-550b-a55b:free",
     "nivel": "resumo"
+   },
+   "nvidia": {
+    "dados": {
+     "trata_do_tema": true,
+     "pais_amostra": {
+      "valor": "Turquia",
+      "trecho": "In the last fifteen years four crisis episodes occurred in the Turkish economy",
+      "local": "Resumo",
+      "trecho_verificado": true,
+      "usar_como_evidencia": true
+     },
+     "periodo_amostra": {
+      "valor": "Janeiro 1990 - Dezembro 2008",
+      "trecho": "a sample that covers the period January 1990-December 2008",
+      "local": "Resumo",
+      "trecho_verificado": true,
+      "usar_como_evidencia": true
+     },
+     "evento": {
+      "valor": "crise_cambial",
+      "trecho": "Early Warning Signals Approach for Currency Crises",
+      "local": "Titulo",
+      "trecho_verificado": false,
+      "usar_como_evidencia": false
+     },
+     "definicao_evento": {
+      "valor": "Quatro episódios de crise cambial na Turquia em abril 1994, fevereiro 2001, maio 2006 e outubro 2008, definidos como crises locais com efeitos menores em outros países mas graves consequências domésticas.",
+      "trecho": "In the last fifteen years four crisis episodes occurred in the Turkish economy in April 1994, February 2001, May 2006 and October 2008.",
+      "local": "Resumo",
+      "trecho_verificado": true,
+      "usar_como_evidencia": true
+     },
+     "indicadores": [
+      {
+       "nome": "Déficit orçamentário excessivo",
+       "antecedencia_meses": null,
+       "horizonte_classe": "HX",
+       "trecho": "The paper finds that the Turkish crises are mainly due to excessive budget deficits, high money supply growths, sharp rises in short-term external debt, growing riskiness of the banking system (in particular currency and liquidity mismatches), and external adverse shocks.",
+       "local": "Resumo",
+       "trecho_verificado": true,
+       "usar_como_evidencia": true
+      },
+      {
+       "nome": "Crescimento elevado da oferta monetária",
+       "antecedencia_meses": null,
+       "horizonte_classe": "HX",
+       "trecho": "The paper finds that the Turkish crises are mainly due to excessive budget deficits, high money supply growths, sharp rises in short-term external debt, growing riskiness of the banking system (in particular currency and liquidity mismatches), and external adverse shocks.",
+       "local": "Resumo",
+       "trecho_verificado": true,
+       "usar_como_evidencia": true
+      },
+      {
+       "nome": "Aumento acentuado da dívida externa de curto prazo",
+       "antecedencia_meses": null,
+       "horizonte_classe": "HX",
+       "trecho": "The paper finds that the Turkish crises are mainly due to excessive budget deficits, high money supply growths, sharp rises in short-term external debt, growing riskiness of the banking system (in particular currency and liquidity mismatches), and external adverse shocks.",
+       "local": "Resumo",
+       "trecho_verificado": true,
+       "usar_como_evidencia": true
+      },
+      {
+       "nome": "Crescente risco do sistema bancário (descasamento cambial e de liquidez)",
+       "antecedencia_meses": null,
+       "horizonte_classe": "HX",
+       "trecho": "The paper finds that the Turkish crises are mainly due to excessive budget deficits, high money supply growths, sharp rises in short-term external debt, growing riskiness of the banking system (in particular currency and liquidity mismatches), and external adverse shocks.",
+       "local": "Resumo",
+       "trecho_verificado": true,
+       "usar_como_evidencia": true
+      },
+      {
+       "nome": "Choques externos adversos",
+       "antecedencia_meses": null,
+       "horizonte_classe": "HX",
+       "trecho": "The paper finds that the Turkish crises are mainly due to excessive budget deficits, high money supply growths, sharp rises in short-term external debt, growing riskiness of the banking system (in particular currency and liquidity mismatches), and external adverse shocks.",
+       "local": "Resumo",
+       "trecho_verificado": true,
+       "usar_como_evidencia": true
+      }
+     ],
+     "metodo": {
+      "valor": "Modelo logit binário e multivariado para estimar capacidade preditiva de 16 indicadores econômicos e financeiros",
+      "trecho": "developing a binary and multivariate logit model which estimates the predictive ability of sixteen economic and financial indicators",
+      "local": "Resumo",
+      "trecho_verificado": true,
+      "usar_como_evidencia": true
+     },
+     "desempenho": null,
+     "fora_da_amostra": null,
+     "serve_24_48m": "nao_informado",
+     "justificativa_horizonte": {
+      "valor": "O texto não informa o horizonte de previsão testado entre indicadores e início da crise cambial; apenas menciona a estimação de capacidade preditiva sem especificar antecedência em meses ou anos.",
+      "trecho": "estimates the predictive ability of sixteen economic and financial indicators in a sample that covers the period January 1990-December 2008",
+      "local": "Resumo",
+      "trecho_verificado": true,
+      "usar_como_evidencia": true
+     },
+     "causas_da_crise": [
+      "fiscal_divida",
+      "credito_bancos",
+      "cambio",
+      "choques_contagio"
+     ],
+     "anotacoes": [
+      {
+       "tipo": "mecanismo",
+       "texto": "O estudo sugere que déficits orçamentários excessivos, crescimento da oferta monetária, aumento da dívida externa de curto prazo, fragilidade bancária e choques externos são os principais determinantes das crises cambiais turcas.",
+       "especulacao": false,
+       "trecho": "The paper finds that the Turkish crises are mainly due to excessive budget deficits, high money supply growths, sharp rises in short-term external debt, growing riskiness of the banking system (in particular currency and liquidity mismatches), and external adverse shocks.",
+       "local": "Resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "pergunta_aberta",
+       "texto": "Não fica claro qual horizonte de antecedência o modelo logit testa para cada indicador, nem se há diferença de poder preditivo entre os 16 indicadores analisados.",
+       "especulacao": true,
+       "trecho": "",
+       "local": "Resumo",
+       "trecho_verificado": null
+      },
+      {
+       "tipo": "ideia_indicador",
+       "texto": "A menção a 'currency and liquidity mismatches' no sistema bancário sugere que indicadores de descasamento de moeda e prazo poderiam ser testados separadamente como sinais de alerta.",
+       "especulacao": true,
+       "trecho": "",
+       "local": "Resumo",
+       "trecho_verificado": null
+      },
+      {
+       "tipo": "brasil",
+       "texto": "Para o Brasil, a combinação de déficits fiscais, expansão monetária e dívida externa de curto prazo ressoa com vulnerabilidades históricas, sugerindo monitoramento semelhante.",
+       "especulacao": true,
+       "trecho": "",
+       "local": "Resumo",
+       "trecho_verificado": null
+      },
+      {
+       "tipo": "analogia",
+       "texto": "As quatro crises turcas (1994, 2001, 2006, 2008) mostram padrão recorrente de crises cambiais a cada poucos anos, semelhante a ciclos observados em outras economias emergentes.",
+       "especulacao": true,
+       "trecho": "",
+       "local": "Resumo",
+       "trecho_verificado": null
+      },
+      {
+       "tipo": "sinal_cotidiano",
+       "texto": "Aumento rápido da dívida externa de curto prazo e crescimento da base monetária são sinais observáveis em dados mensais que poderiam alertar para risco de crise cambial.",
+       "especulacao": true,
+       "trecho": "",
+       "local": "Resumo",
+       "trecho_verificado": null
+      },
+      {
+       "tipo": "contradicao",
+       "texto": "O estudo classifica as crises como 'local crises with minor effects on other countries', mas admite consequências severas internamente, o que contrasta com a ideia de que crises locais são menos relevantes.",
+       "especulacao": false,
+       "trecho": "These local crises with minor effects on other countries led nevertheless to severe economic and social consequences",
+       "local": "Resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "se_verdade_entao",
+       "texto": "Se o modelo logit binário e multivariado realmente captura esses determinantes, então a inclusão de variáveis de expectativas de mercado poderia melhorar a antecedência dos sinais.",
+       "especulacao": true,
+       "trecho": "",
+       "local": "Resumo",
+       "trecho_verificado": null
+      }
+     ],
+     "_titulo": "An Early Warning Signals Approach for Currency Crises: The Turkish Case",
+     "evento_normalizado": "crise_cambial",
+     "ajustes_codigo": [],
+     "_trechos": 11,
+     "_trechos_ok": 10,
+     "_anot_trechos": 2,
+     "_anot_trechos_ok": 2
+    },
+    "modelo": "nvidia:nvidia/nemotron-3-ultra-550b-a55b",
+    "nivel": "resumo"
    }
   },
-  "motivo": "evidencia_24_48m"
+  "motivo": "evidencia_24_48m",
+  "falhas": {
+   "tokenharbor": 1
+  }
  },
  "N0200": {
   "leituras": {
@@ -9489,6 +11973,127 @@
      "_anot_trechos_ok": 1
     },
     "modelo": "sealion:aisingapore/Nemotron-SEA-LION-v4.8-120B-A12B",
+    "nivel": "resumo"
+   },
+   "tokenharbor": {
+    "dados": {
+     "trata_do_tema": false,
+     "pais_amostra": {
+      "valor": "América Latina",
+      "trecho": "Bases para una respuesta de América Latina a la crisis económica internacional",
+      "local": "Título",
+      "trecho_verificado": false,
+      "usar_como_evidencia": false
+     },
+     "periodo_amostra": null,
+     "evento": {
+      "valor": "crise_soberana",
+      "trecho": "la accion internacional de la region ante la crisis del endeudamiento externo",
+      "local": "Resumen",
+      "trecho_verificado": true,
+      "usar_como_evidencia": true
+     },
+     "definicao_evento": null,
+     "indicadores": [],
+     "metodo": null,
+     "desempenho": null,
+     "fora_da_amostra": null,
+     "serve_24_48m": "nao_informado",
+     "justificativa_horizonte": null,
+     "causas_da_crise": [
+      "fiscal_divida"
+     ],
+     "anotacoes": [
+      {
+       "tipo": "surpresa",
+       "texto": "O resumo trata a crise também como espaço de integração e concertação regional, e não apenas como choque econômico a ser absorvido.",
+       "especulacao": true,
+       "trecho": "la evolucion reciente de los procesos de integracion y cooperacion regionales; y la concertacion regional ante los problemas de comercio internacional",
+       "local": "Resumen",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "mecanismo",
+       "texto": "O texto sugere que a assimetria do ajuste em curso exige um enfoque alternativo, ligando ajuste desigual à busca de resposta regional.",
+       "especulacao": false,
+       "trecho": "la asimetria del proceso de ajuste en curso y la necesidad de un enfoque alternativo",
+       "local": "Resumen",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "pergunta_aberta",
+       "texto": "Fica em aberto quais indicadores antecedentes permitiriam antecipar a crise do endividamento externo na região.",
+       "especulacao": true,
+       "trecho": "la accion internacional de la region ante la crisis del endeudamiento externo",
+       "local": "Resumen",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "ideia_indicador",
+       "texto": "Uma ideia derivada seria acompanhar a assimetria do ajuste entre países como possível sinal de vulnerabilidade regional, embora o resumo não proponha indicador.",
+       "especulacao": true,
+       "trecho": "la asimetria del proceso de ajuste en curso y la necesidad de un enfoque alternativo",
+       "local": "Resumen",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "brasil",
+       "texto": "Para o Brasil, o resumo implica olhar coordenação regional e endividamento externo como temas de política econômica, sem oferecer prazo de alerta.",
+       "especulacao": true,
+       "trecho": "Bases para una respuesta de América Latina a la crisis económica internacional",
+       "local": "Título",
+       "trecho_verificado": false
+      },
+      {
+       "tipo": "agro",
+       "texto": "No agronegócio, a concertação regional em comércio internacional poderia afetar acesso a mercados e custos de insumos, mas o texto não menciona agro.",
+       "especulacao": true,
+       "trecho": "la concertacion regional ante los problemas de comercio internacional",
+       "local": "Resumen",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "se_verdade_entao",
+       "texto": "Se a concertação regional for necessária, então a fragmentação comercial entre países latino-americanos tenderia a ampliar a vulnerabilidade a crises externas.",
+       "especulacao": true,
+       "trecho": "la concertacion regional ante los problemas de comercio internacional",
+       "local": "Resumen",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "sinal_cotidiano",
+       "texto": "Um observador notaria discussões sobre dívida externa, ajuste assimétrico e coordenação comercial como sinais de alerta, mas o resumo não os converte em regra quantitativa.",
+       "especulacao": true,
+       "trecho": "la accion internacional de la region ante la crisis del endeudamiento externo",
+       "local": "Resumen",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "analogia",
+       "texto": "A ênfase em endividamento externo e ajuste assimétrico lembra episódios de crise soberana na região, sem que o resumo cite episódios específicos.",
+       "especulacao": true,
+       "trecho": "la accion internacional de la region ante la crisis del endeudamiento externo",
+       "local": "Resumen",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "contradicao",
+       "texto": "O resumo desloca o foco para cooperação e comércio, o que contrasta com a busca por indicadores antecedentes de recessão.",
+       "especulacao": true,
+       "trecho": "y la concertacion regional ante los problemas de comercio internacional",
+       "local": "Resumen",
+       "trecho_verificado": true
+      }
+     ],
+     "_titulo": "Bases para una respuesta de América Latina a la crisis económica internacional",
+     "evento_normalizado": "crise_soberana",
+     "ajustes_codigo": [],
+     "_trechos": 2,
+     "_trechos_ok": 1,
+     "_anot_trechos": 10,
+     "_anot_trechos_ok": 9
+    },
+    "modelo": "tokenharbor:deepseek-v4.1-flash:free",
     "nivel": "resumo"
    }
   },
@@ -9615,6 +12220,199 @@
      "_anot_trechos_ok": 7
     },
     "modelo": "nvidia:nvidia/nemotron-3-ultra-550b-a55b",
+    "nivel": "resumo"
+   },
+   "tokenharbor": {
+    "dados": {
+     "trata_do_tema": true,
+     "pais_amostra": {
+      "valor": "África do Sul",
+      "trecho": "South Africa, the economic powerhouse of Africa, is an interesting case to examine.",
+      "local": "Resumo",
+      "trecho_verificado": true,
+      "usar_como_evidencia": true
+     },
+     "periodo_amostra": {
+      "valor": "1993/02 a 2017/03",
+      "trecho": "extending the sample period under observation from 1993/02 to 2017/03 to fully capture the probability of the global financial crisis of 2007/2008",
+      "local": "Resumo",
+      "trecho_verificado": true,
+      "usar_como_evidencia": true
+     },
+     "evento": {
+      "valor": "crise_cambial",
+      "trecho": "Detection of early warning signs of currency crises in South Africa",
+      "local": "Título",
+      "trecho_verificado": false,
+      "usar_como_evidencia": false
+     },
+     "definicao_evento": {
+      "valor": "Crises cambiais observadas na África do Sul em 1996, 1998, 2001 e 2008; o estudo separa a amostra para tratar as crises de julho de 1998, dezembro de 2001 e outubro de 2008",
+      "trecho": "currency crises observed in 1996, 1998, 2001 and 2008",
+      "local": "Resumo",
+      "trecho_verificado": true,
+      "usar_como_evidencia": true
+     },
+     "indicadores": [
+      {
+       "nome": "Modelo de sinais (Signals approach)",
+       "antecedencia_meses": null,
+       "horizonte_classe": "HX",
+       "trecho": "the study tested two standard and commonly used EWS models, namely the Signals and probit models",
+       "local": "Resumo",
+       "trecho_verificado": true,
+       "usar_como_evidencia": true
+      },
+      {
+       "nome": "Modelo probit",
+       "antecedencia_meses": null,
+       "horizonte_classe": "HX",
+       "trecho": "the study tested two standard and commonly used EWS models, namely the Signals and probit models",
+       "local": "Resumo",
+       "trecho_verificado": true,
+       "usar_como_evidencia": true
+      },
+      {
+       "nome": "Modelo Markov regime switching",
+       "antecedencia_meses": null,
+       "horizonte_classe": "HX",
+       "trecho": "two newer EWS models, namely the Markov regime switching model and the artificial neural networks model were tested",
+       "local": "Resumo",
+       "trecho_verificado": true,
+       "usar_como_evidencia": true
+      },
+      {
+       "nome": "Redes neurais artificiais (artificial neural networks)",
+       "antecedencia_meses": null,
+       "horizonte_classe": "HX",
+       "trecho": "employing the non-parametric approach of artificial neural networks, which has not yet been applied in the South African context for the probability prediction of currency crises",
+       "local": "Resumo",
+       "trecho_verificado": true,
+       "usar_como_evidencia": true
+      }
+     ],
+     "metodo": {
+      "valor": "Comparação de quatro modelos EWS: sinais, probit, Markov regime switching e redes neurais artificiais; amostra dividida em dois períodos (1993/02–2004/12 e 2005/01–2017/03)",
+      "trecho": "This study separated the sample period into two parts, a first period (1993/02 – 2004/12) catering for the July 1998 and December 2001 crises and a second period (2005/01 – 2017/03) catering for the October 2008 crisis",
+      "local": "Resumo",
+      "trecho_verificado": true,
+      "usar_como_evidencia": true
+     },
+     "desempenho": null,
+     "fora_da_amostra": null,
+     "serve_24_48m": "nao_informado",
+     "justificativa_horizonte": null,
+     "causas_da_crise": [
+      "cambio",
+      "choques_contagio"
+     ],
+     "anotacoes": [
+      {
+       "tipo": "surpresa",
+       "texto": "O estudo parte da premissa de que câmbio flutuante deveria tornar o país menos suscetível a crises cambiais, mas a África do Sul, que adota câmbio flutuante, teve crises recorrentes em 1996, 1998, 2001 e 2008. A teoria citada não se confirmou na prática do caso estudado.",
+       "especulacao": false,
+       "trecho": "It has a floating exchange rate and should thus be more resistant to currency crises due to market adjustment expectations that limit the build-up of pressure in its foreign exchange markets.",
+       "local": "Resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "contradicao",
+       "texto": "A teoria econômica internacional citada defende que países deveriam preferir câmbio flutuante a fixo para ter menos suscetibilidade a crises cambiais, o que contrasta com a experiência sul-africana de crises repetidas sob flutuação.",
+       "especulacao": false,
+       "trecho": "international economic theory stipulates that countries rather maintain a floating exchange rate system than a fixed exchange rate system in order to have less susceptibility to currency crises",
+       "local": "Resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "mecanismo",
+       "texto": "O texto sugere que expectativas de ajuste de mercado limitam o acúmulo de pressão no mercado de câmbio, sendo esse o canal pelo qual o câmbio flutuante reduziria a probabilidade de crises cambiais.",
+       "especulacao": false,
+       "trecho": "market adjustment expectations that limit the build-up of pressure in its foreign exchange markets",
+       "local": "Resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "analogia",
+       "texto": "A crise global de 2007/2008 é comparada à Grande Depressão dos anos 1930 como a pior experiência mundial desde então, e o estudo trata a crise de outubro de 2008 separadamente por seu caráter global.",
+       "especulacao": false,
+       "trecho": "the 2007/2008 global financial crisis was the worst the world had experienced since the Great Depression of the 1930s",
+       "local": "Resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "pergunta_aberta",
+       "texto": "O resumo não informa qual dos quatro modelos teve melhor desempenho preditivo nem qual horizonte de antecedência foi testado, deixando em aberto a resposta à pergunta central da tese.",
+       "especulacao": false,
+       "trecho": "The purpose of this thesis was to examine and make use of Early Warning System (EWS) models to ascertain which one best identifies potential early warning signs of a currency crisis in South Africa.",
+       "local": "Resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "ideia_indicador",
+       "texto": "O estudo propõe aplicar redes neurais artificiais, abordagem não paramétrica de inteligência artificial, pela primeira vez no contexto sul-africano para prever probabilidade de crises cambiais, comparando-a com modelos tradicionais.",
+       "especulacao": false,
+       "trecho": "By exploring the potential of artificial intelligence by employing the non-parametric approach of artificial neural networks, which has not yet been applied in the South African context for the probability prediction of currency crises",
+       "local": "Resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "surpresa",
+       "texto": "Até a data do estudo, apenas dois trabalhos sobre modelos EWS para crises cambiais haviam sido feitos na África do Sul, ambos recomendando pesquisa adicional — o que mostra a escassez de literatura sobre o tema no país.",
+       "especulacao": false,
+       "trecho": "To date only two studies on EWS models for currency crises have been conducted in South Africa.",
+       "local": "Resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "brasil",
+       "texto": "O Brasil, como a África do Sul, adota câmbio flutuante e já sofreu crises cambiais; se a premissa teórica do estudo falha no caso sul-africano, um leitor curioso perguntaria se o mesmo ocorreria no Brasil.",
+       "especulacao": true,
+       "trecho": "",
+       "local": "Resumo",
+       "trecho_verificado": null
+      },
+      {
+       "tipo": "agro",
+       "texto": "Crises cambiais afetam diretamente o agronegócio via câmbio e custo de insumos importados; um sistema de alerta precoce de crises cambiais teria valor prático para produtores e traders de commodities.",
+       "especulacao": true,
+       "trecho": "",
+       "local": "Resumo",
+       "trecho_verificado": null
+      },
+      {
+       "tipo": "se_verdade_entao",
+       "texto": "Se redes neurais superarem modelos tradicionais na previsão de crises cambiais, então outros países emergentes com câmbio flutuante precisariam testar a mesma abordagem antes de adotá-la como ferramenta de política.",
+       "especulacao": true,
+       "trecho": "",
+       "local": "Resumo",
+       "trecho_verificado": null
+      },
+      {
+       "tipo": "sinal_cotidiano",
+       "texto": "Um observador atento notaria sinais de pressão cambial no dia a dia, como volatilidade do câmbio, fuga de capitais e turbulência recorrente no mercado de câmbio, que o texto descreve como característica do mercado sul-africano.",
+       "especulacao": true,
+       "trecho": "South Africa’s foreign exchange market is characterised as volatile with recurring turbulent periods",
+       "local": "Resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "mecanismo",
+       "texto": "O estudo separa a amostra em dois períodos para observar isoladamente como os modelos detectaram sinais da crise de outubro de 2008, sugerindo que crises de natureza global podem ter dinâmica distinta das crises domésticas de 1998 e 2001.",
+       "especulacao": false,
+       "trecho": "This was done to separately observe how well the models detected early warning signs of the October 2008 crisis due to its global nature.",
+       "local": "Resumo",
+       "trecho_verificado": true
+      }
+     ],
+     "_titulo": "Detection of early warning signs of currency crises in South Africa",
+     "evento_normalizado": "crise_cambial",
+     "ajustes_codigo": [],
+     "_trechos": 9,
+     "_trechos_ok": 8,
+     "_anot_trechos": 9,
+     "_anot_trechos_ok": 9
+    },
+    "modelo": "tokenharbor:deepseek-v4.1-flash:free",
     "nivel": "resumo"
    }
   },
@@ -9777,6 +12575,159 @@
     },
     "modelo": "nvidia:nvidia/nemotron-3-ultra-550b-a55b",
     "nivel": "resumo"
+   },
+   "tokenharbor": {
+    "dados": {
+     "trata_do_tema": true,
+     "pais_amostra": {
+      "valor": "20 OECD countries",
+      "trecho": "The same algorithms are applied to 20 OECD countries with an emphasis on out-of-sample testing using a rolling origin, including a window for the Global Financial Crisis.",
+      "local": "Resumo",
+      "trecho_verificado": true,
+      "usar_como_evidencia": true
+     },
+     "periodo_amostra": null,
+     "evento": {
+      "valor": "recessao",
+      "trecho": "An extensive literature explains recession risks using a variety of financial and business cycle variables.",
+      "local": "Resumo",
+      "trecho_verificado": true,
+      "usar_como_evidencia": true
+     },
+     "definicao_evento": null,
+     "indicadores": [
+      {
+       "nome": "financial and business cycle variables",
+       "antecedencia_meses": null,
+       "horizonte_classe": "HX",
+       "trecho": "An extensive literature explains recession risks using a variety of financial and business cycle variables.",
+       "local": "Resumo",
+       "trecho_verificado": true,
+       "usar_como_evidencia": true
+      }
+     ],
+     "metodo": {
+      "valor": "Compara modelos selecionados por métodos convencionais de machine learning com o algoritmo customizado ‘Doombot’, que usa ‘brute force’ para testar combinações de variáveis e impõe restrições para previsões consistentes com narrativa econômica coerente.",
+      "trecho": "The current paper compares models selected by conventional machine-learning methods with a customised algorithm, ‘Doombot’, which uses ‘brute force’ to test combinations of variables and imposes restrictions so that predictions are consistent with a coherent economic narrative.",
+      "local": "Resumo",
+      "trecho_verificado": true,
+      "usar_como_evidencia": true
+     },
+     "desempenho": {
+      "valor": "Doombot é o algoritmo com melhor desempenho; restrições julgamentais tendem a melhorar, não prejudicar, o desempenho fora da amostra.",
+      "trecho": "Despite the imposition of additional restrictions, Doombot is found to the best performing algorithm. Further testing confirms the imposition of judgmental constraints tends to improve rather than hinder out-of-sample performance.",
+      "local": "Resumo",
+      "trecho_verificado": true,
+      "usar_como_evidencia": true
+     },
+     "fora_da_amostra": {
+      "valor": "sim",
+      "trecho": "The same algorithms are applied to 20 OECD countries with an emphasis on out-of-sample testing using a rolling origin, including a window for the Global Financial Crisis.",
+      "local": "Resumo",
+      "trecho_verificado": true,
+      "usar_como_evidencia": true
+     },
+     "serve_24_48m": "nao_informado",
+     "justificativa_horizonte": {
+      "valor": "O texto menciona ‘prediction horizons’, mas não informa duração nem se o horizonte testado fica entre 24 e 48 meses; o evento é risco de recessão.",
+      "trecho": "The problem of selecting a parsimonious set of explanatory variables, which can differ between countries and prediction horizons, is naturally suited to machine-learning methods.",
+      "local": "Resumo",
+      "trecho_verificado": true,
+      "usar_como_evidencia": true
+     },
+     "causas_da_crise": [],
+     "anotacoes": [
+      {
+       "tipo": "surpresa",
+       "texto": "O achado surpreendente é que impor restrições julgamentais ao algoritmo tende a melhorar, e não piorar, o desempenho fora da amostra.",
+       "especulacao": false,
+       "trecho": "Further testing confirms the imposition of judgmental constraints tends to improve rather than hinder out-of-sample performance.",
+       "local": "Resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "contradicao",
+       "texto": "Isso contraria a crítica comum de que métodos de machine learning seriam caixas-pretas pouco narrativos; o texto diz que as restrições dão narrativa econômica mais coerente.",
+       "especulacao": false,
+       "trecho": "Moreover, these constraints provide a more coherent economic narrative and so mitigate the common ‘black box’ criticism of machine-learning methods.",
+       "local": "Resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "mecanismo",
+       "texto": "O mecanismo declarado combina teste exaustivo de combinações de variáveis com restrições que alinham as previsões a uma narrativa econômica coerente.",
+       "especulacao": false,
+       "trecho": "The current paper compares models selected by conventional machine-learning methods with a customised algorithm, ‘Doombot’, which uses ‘brute force’ to test combinations of variables and imposes restrictions so that predictions are consistent with a coherent economic narrative.",
+       "local": "Resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "pergunta_aberta",
+       "texto": "Fica em aberto se o desempenho superior do Doombot se mantém em horizontes de 24 a 48 meses, pois o resumo não especifica a duração dos horizontes.",
+       "especulacao": true,
+       "trecho": "The problem of selecting a parsimonious set of explanatory variables, which can differ between countries and prediction horizons, is naturally suited to machine-learning methods.",
+       "local": "Resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "ideia_indicador",
+       "texto": "Seria útil testar um indicador que combine variáveis financeiras e de ciclo econômico em um conjunto parcimonioso por país e horizonte, como sugere o texto.",
+       "especulacao": true,
+       "trecho": "An extensive literature explains recession risks using a variety of financial and business cycle variables.",
+       "local": "Resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "brasil",
+       "texto": "Para o Brasil, a ideia de permitir conjuntos de variáveis diferentes por país e horizonte pode ser relevante, mas o estudo não traz evidência brasileira.",
+       "especulacao": true,
+       "trecho": "The problem of selecting a parsimonious set of explanatory variables, which can differ between countries and prediction horizons, is naturally suited to machine-learning methods.",
+       "local": "Resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "agro",
+       "texto": "No agronegócio, um alerta de recessão em países da OCDE poderia afetar demanda e preços, mas isso é extrapolação não testada no texto.",
+       "especulacao": true,
+       "trecho": "",
+       "local": "Resumo",
+       "trecho_verificado": null
+      },
+      {
+       "tipo": "se_verdade_entao",
+       "texto": "Se restrições julgamentais realmente melhoram a previsão fora da amostra, então modelos simples e narrativos podem superar combinações puramente estatísticas em crises.",
+       "especulacao": true,
+       "trecho": "Further testing confirms the imposition of judgmental constraints tends to improve rather than hinder out-of-sample performance.",
+       "local": "Resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "sinal_cotidiano",
+       "texto": "Um observador curioso poderia acompanhar manchetes sobre risco de recessão em países da OCDE e a narrativa usada por analistas, mas o texto não indica sinais cotidianos específicos.",
+       "especulacao": true,
+       "trecho": "",
+       "local": "Resumo",
+       "trecho_verificado": null
+      },
+      {
+       "tipo": "analogia",
+       "texto": "A comparação entre métodos convencionais e o Doombot é análoga a testar muitos modelos e depois impor coerência econômica, como um filtro de bom senso sobre caixas-pretas.",
+       "especulacao": true,
+       "trecho": "The current paper compares models selected by conventional machine-learning methods with a customised algorithm, ‘Doombot’, which uses ‘brute force’ to test combinations of variables and imposes restrictions so that predictions are consistent with a coherent economic narrative.",
+       "local": "Resumo",
+       "trecho_verificado": true
+      }
+     ],
+     "_titulo": "Doombot versus other machine-learning methods for evaluating recession risks in OECD countries",
+     "evento_normalizado": "recessao",
+     "ajustes_codigo": [],
+     "_trechos": 7,
+     "_trechos_ok": 7,
+     "_anot_trechos": 8,
+     "_anot_trechos_ok": 8
+    },
+    "modelo": "tokenharbor:deepseek-v4.1-flash:free",
+    "nivel": "resumo"
    }
   },
   "motivo": "evidencia_24_48m",
@@ -9898,6 +12849,221 @@
      "_anot_trechos_ok": 8
     },
     "modelo": "nvidia:nvidia/nemotron-3-ultra-550b-a55b",
+    "nivel": "texto_completo_recortado"
+   },
+   "tokenharbor": {
+    "dados": {
+     "trata_do_tema": false,
+     "pais_amostra": {
+      "valor": "México",
+      "trecho": "Implicaciones de la política macroeconómica, los choques externos y los sistemas de protección social en la pobreza, la desigualdad y la vulnerabilidad en América Latina y el Caribe. México",
+      "local": "p.1",
+      "trecho_verificado": true,
+      "usar_como_evidencia": true
+     },
+     "periodo_amostra": {
+      "valor": "1990-2009 (dados históricos) e simulações 2010-2015",
+      "trecho": "De 1990 a 2009 se pueden identificar seis períodos en el desempeño económico en México",
+      "local": "p.14",
+      "trecho_verificado": true,
+      "usar_como_evidencia": true
+     },
+     "evento": {
+      "valor": "outro",
+      "trecho": "El segundo período, que abarca los años 1994-1996, se caracterizó por una reducción significativa del producto por habitante como resultado de la crisis de 1995.",
+      "local": "p.14",
+      "trecho_verificado": true,
+      "usar_como_evidencia": true
+     },
+     "definicao_evento": {
+      "valor": "O estudo descreve crises econômicas históricas (1995, 2008-2009) e choques externos simulados (remessas, preços de alimentos), mas não define um evento-alvo de previsão nem um horizonte de antecedência; o foco é o impacto na pobreza, desigualdade e vulnerabilidade.",
+      "trecho": "El sexto período se inaugura a partir de la crisis financiera global de 2008, la cual tiene su origen en la crisis hipotecaria y financiera en los países industrializados",
+      "local": "p.14",
+      "trecho_verificado": true,
+      "usar_como_evidencia": true
+     },
+     "indicadores": [
+      {
+       "nome": "Tasa de Desempleo Abierto (TDA) urbana",
+       "antecedencia_meses": null,
+       "horizonte_classe": "HX",
+       "trecho": "Durante el segundo período, la Tasa de Desempleo Abierto (TDA) en el área urbana pasó de 3,2% en enero de 1994 a 7,6% en agosto de 1995",
+       "local": "p.18",
+       "trecho_verificado": true,
+       "usar_como_evidencia": true
+      },
+      {
+       "nome": "Remesas",
+       "antecedencia_meses": null,
+       "horizonte_classe": "HX",
+       "trecho": "Las remesas, la Inversión Extranjera Directa (IED) y los términos de intercambio son tres de las principales variables que se ven afectadas por los choques externos",
+       "local": "p.18",
+       "trecho_verificado": true,
+       "usar_como_evidencia": true
+      },
+      {
+       "nome": "Gasto social y deuda externa",
+       "antecedencia_meses": null,
+       "horizonte_classe": "HX",
+       "trecho": "el gasto social y la deuda externa muestran que la volatilidad y la crisis económica de 1994 coinciden con las contracciones del primero y los aumentos del segundo",
+       "local": "p.18",
+       "trecho_verificado": true,
+       "usar_como_evidencia": true
+      },
+      {
+       "nome": "Tasas de desocupación",
+       "antecedencia_meses": null,
+       "horizonte_classe": "HX",
+       "trecho": "La medición de los niveles de desempleo también constituye un buen indicador para observar los efectos de los impactos económicos en el mercado laboral.",
+       "local": "p.32",
+       "trecho_verificado": true,
+       "usar_como_evidencia": true
+      }
+     ],
+     "metodo": {
+      "valor": "Análise histórica descritiva (1990-2009) combinada com modelo de equilíbrio geral computável (MACEPES) calibrado com matriz de contabilidade social e microsimulações aritméticas para simular choques externos e políticas de proteção social (2010-2015).",
+      "trecho": "Una vez adaptada la MCS para calibrar el MACEPES, se completó el resto de la base de datos del modelo siguiendo el manual del usuario de Cicowiez y Sánchez (2009a).",
+      "local": "p.59",
+      "trecho_verificado": true,
+      "usar_como_evidencia": true
+     },
+     "desempenho": null,
+     "fora_da_amostra": {
+      "valor": "nao_informado",
+      "trecho": "El valor sobre las proyecciones del crecimiento económico provinieron del estudio World Economic Outlook Database del Fondo Monetario Internacional a octubre de 2009",
+      "local": "p.59",
+      "trecho_verificado": true,
+      "usar_como_evidencia": true
+     },
+     "serve_24_48m": "nao",
+     "justificativa_horizonte": {
+      "valor": "O estudo não testa horizontes de antecedência de indicadores para prever recessão ou crise macrofinanceira; as simulações cobrem 2010-2015 (impactos de choques e políticas), não a distância entre indicador e início de evento.",
+      "trecho": "El choque externo representado por las remesas se plantea como una reducción anual de éstas en 50% entre 2010 y 2012.",
+      "local": "p.73",
+      "trecho_verificado": true,
+      "usar_como_evidencia": true
+     },
+     "causas_da_crise": [
+      "cambio",
+      "externa_commodities",
+      "choques_contagio",
+      "fiscal_divida"
+     ],
+     "anotacoes": [
+      {
+       "tipo": "surpresa",
+       "texto": "O estudo relata que a desigualdade de renda melhorou durante a crise de 1995, porque o deterioro foi generalizado e atingiu mais as zonas urbanas. Ou seja, o Gini caiu em plena recessão.",
+       "especulacao": false,
+       "trecho": "la desigualdad de ingresos, medida a través del Coeficiente de Gini, mejoró en el período de crisis, debido al deterioro generalizado de las condiciones de vida de la población",
+       "local": "p.18",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "contradicao",
+       "texto": "O texto afirma que a transição para a informalidade não é uma estratégia de resposta a choques externos, contrariando a intuição comum de que trabalhadores migram ao setor informal em crises.",
+       "especulacao": false,
+       "trecho": "Esto implica que la transición hacia la informalidad no es producto de una estrategia ante los choques externos sino una decisión de otra índole.",
+       "local": "p.60",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "mecanismo",
+       "texto": "A queda das remessas deprecia o câmbio real, o que estimula exportações e emprego urbano, mas reduz a renda não laboral das famílias rurais dependentes de remessas, elevando a pobreza extrema rural.",
+       "especulacao": false,
+       "trecho": "la baja de remesas afecta el tipo de cambio real en beneficio de las exportaciones, que tiene ramas de actividad que favorecen los niveles de empleo e ingreso para las familias de las zonas urbanas",
+       "local": "p.73",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "mecanismo",
+       "texto": "O estudo descreve a crise de 1995 como originada por câmbio fixo sobrevalorizado, déficit em conta corrente de 7% do PIB e saída de capitais, agravada por eventos políticos como o assassinato de Colosio.",
+       "especulacao": false,
+       "trecho": "Esta crisis tuvo su origen en una reducción en las reservas internacionales provocada principalmente por una política de tipo de cambio fijo",
+       "local": "p.14",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "analogia",
+       "texto": "O texto compara a crise de 2008 com a de 1995 e conclui que o choque de 2008 teve efeitos menores sobre a desigualdade, mas ainda significativos para os mais pobres.",
+       "especulacao": false,
+       "trecho": "Aunque el choque económico de 2008 tuvo efectos menores a los de 1995, éstos continúan siendo significativos y afectando a la población más pobre del país",
+       "local": "p.40",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "surpresa",
+       "texto": "O gasto social mexicano foi pró-cíclico na crise de 1995, mas depois passou a ser anticíclico, em parte porque a Lei Geral de Desenvolvimento Social de 2004 proíbe redução real do gasto social.",
+       "especulacao": false,
+       "trecho": "el gasto social se comportó de manera procíclica durante la crisis de 1995 pero ha seguido una tendencia al alza a partir de esa fecha y hasta 2009",
+       "local": "p.18",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "ideia_indicador",
+       "texto": "O governo mexicano comprou coberturas petroleras em 2008 para fixar o preço do barril e blindar o orçamento de 2009. Um observador curioso poderia tratar o uso de hedges soberanos como sinal de antecipação de estresse fiscal.",
+       "especulacao": true,
+       "trecho": "el gobierno mexicano contrató, en el año 2008, una cobertura financiera con lo cual fijo el precio de los barriles de petróleo a pesar de su fluctuación a nivel mundial",
+       "local": "p.18",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "pergunta_aberta",
+       "texto": "O texto não explica por que a informalidade não aumenta em crises, apenas afirma que não é estratégia de resposta. Fica aberta a pergunta sobre o que determina a mobilidade formal-informal.",
+       "especulacao": false,
+       "trecho": "diversos estudios han mostrado la amplia movilidad que existe entre el sector formal e informal de la economía mexicana",
+       "local": "p.60",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "brasil",
+       "texto": "A dependência de remessas e de preços de alimentos como canais de transmissão de crises externas para a pobreza é um alerta para o Brasil, onde programas de transferência e câmbio também afetam a pobreza rural.",
+       "especulacao": true,
+       "trecho": "Las remesas forman parte importante del ingreso familiar, sobre todo para las familias de menores ingresos",
+       "local": "p.73",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "agro",
+       "texto": "O estudo mostra que a maioria dos ocupados em pobreza alimentar trabalha em atividades agropecuárias, e que choques de preços de alimentos e remessas afetam desproporcionalmente o meio rural.",
+       "especulacao": false,
+       "trecho": "la mayoría de las personas ocupadas en pobreza alimentaria se desempeñan en actividades agropecuarias",
+       "local": "p.32",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "se_verdade_entao",
+       "texto": "Se a informalidade não é resposta a choques, então políticas de proteção social que dependem do setor formal (como redução de contribuições patronais) podem ter alcance limitado sobre os informais em crises.",
+       "especulacao": true,
+       "trecho": "la reducción de las cuotas patronales en 50% aunado a la fijación del gasto en salud es la política que mayores impactos tiene en la pobreza",
+       "local": "p.92",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "sinal_cotidiano",
+       "texto": "Um observador notaria a queda de 11% nas remessas no segundo semestre de 2009 e a redução de 645 mil segurados do IMSS desde outubro de 2008 como sinais visíveis de deterioro no mercado de trabalho.",
+       "especulacao": false,
+       "trecho": "los asegurados del IMSS disminuyeron en 645.000 a partir de octubre de 2008",
+       "local": "p.18",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "surpresa",
+       "texto": "O texto destaca que a maior parte dos desocupados tem educação secundária ou mais, o que contraria a ideia de que o desemprego atinge principalmente os menos escolarizados.",
+       "especulacao": false,
+       "trecho": "es de llamar la atención que la mayor parte de las personas desocupadas cuenten con educación secundaria en adelante",
+       "local": "p.32",
+       "trecho_verificado": true
+      }
+     ],
+     "_titulo": "Implicaciones de la política macroeconómica, los choques externos y los sistemas de protección social en la pobreza, la desigualdad y la vulnerabilidad en América Latina y el Caribe: México",
+     "evento_normalizado": "outro",
+     "ajustes_codigo": [],
+     "_trechos": 11,
+     "_trechos_ok": 11,
+     "_anot_trechos": 13,
+     "_anot_trechos_ok": 13
+    },
+    "modelo": "tokenharbor:deepseek-v4.1-flash:free",
     "nivel": "texto_completo_recortado"
    }
   },
@@ -10280,7 +13446,7 @@
   },
   "motivo": "melhor_da_causa:fiscal_divida",
   "falhas": {
-   "sealion": 1
+   "sealion": 2
   }
  },
  "N1576": {
@@ -10407,7 +13573,7 @@
   },
   "motivo": "melhor_da_causa:fiscal_divida",
   "falhas": {
-   "sealion": 1
+   "sealion": 2
   }
  },
  "S0696": {
@@ -10614,7 +13780,7 @@
   },
   "motivo": "melhor_da_causa:credito_bancos",
   "falhas": {
-   "sealion": 1,
+   "sealion": 2,
    "nvidia": 1,
    "crowllm": 1
   }
@@ -10865,7 +14031,7 @@
   },
   "motivo": "melhor_da_causa:credito_bancos",
   "falhas": {
-   "sealion": 1,
+   "sealion": 2,
    "nvidia": 1,
    "crowllm": 1
   }
@@ -11056,7 +14222,7 @@
   },
   "motivo": "melhor_da_causa:politica_instituicoes",
   "falhas": {
-   "sealion": 1
+   "sealion": 2
   }
  },
  "N1174": {
