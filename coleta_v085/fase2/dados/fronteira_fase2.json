@@ -1373,7 +1373,7 @@
   "motivo": "evidencia_24_48m",
   "falhas": {
    "nvidia": 1,
-   "sealion": 9,
+   "sealion": 10,
    "crowllm": 2,
    "zai": 4
   },
@@ -2005,7 +2005,7 @@
   },
   "motivo": "evidencia_24_48m",
   "falhas": {
-   "sealion": 8,
+   "sealion": 9,
    "zai": 1
   },
   "agregado": {
@@ -2521,7 +2521,7 @@
   "motivo": "evidencia_24_48m",
   "falhas": {
    "zai": 2,
-   "sealion": 6
+   "sealion": 7
   },
   "agregado": {
    "n_leitores": 3,
@@ -3031,7 +3031,7 @@
   "motivo": "evidencia_24_48m",
   "falhas": {
    "zai": 2,
-   "sealion": 6
+   "sealion": 7
   },
   "agregado": {
    "n_leitores": 3,
@@ -3617,7 +3617,7 @@
   "motivo": "evidencia_24_48m",
   "falhas": {
    "zai": 2,
-   "sealion": 6
+   "sealion": 7
   },
   "agregado": {
    "n_leitores": 3,
@@ -4105,7 +4105,7 @@
   "motivo": "evidencia_24_48m",
   "falhas": {
    "zai": 2,
-   "sealion": 6,
+   "sealion": 7,
    "crowllm": 1
   },
   "agregado": {
@@ -4603,7 +4603,7 @@
   "motivo": "evidencia_24_48m",
   "falhas": {
    "zai": 2,
-   "sealion": 6
+   "sealion": 7
   },
   "agregado": {
    "n_leitores": 3,
@@ -5222,9 +5222,9 @@
   },
   "motivo": "evidencia_24_48m",
   "falhas": {
-   "sealion": 6,
+   "sealion": 7,
    "crowllm": 2,
-   "nvidia": 6
+   "nvidia": 7
   },
   "agregado": {
    "n_leitores": 3,
@@ -6013,7 +6013,7 @@
    "zai": 1,
    "nvidia": 1,
    "crowllm": 1,
-   "sealion": 6
+   "sealion": 7
   },
   "agregado": {
    "n_leitores": 3,
@@ -6623,7 +6623,7 @@
   },
   "motivo": "evidencia_24_48m",
   "falhas": {
-   "sealion": 4,
+   "sealion": 5,
    "zai": 1
   },
   "agregado": {
@@ -11342,6 +11342,219 @@
     },
     "modelo": "nvidia:nvidia/nemotron-3-ultra-550b-a55b",
     "nivel": "resumo"
+   },
+   "crowllm": {
+    "dados": {
+     "trata_do_tema": true,
+     "pais_amostra": {
+      "valor": "OECD countries",
+      "trecho": "looking at OECD countries",
+      "local": "resumo",
+      "trecho_verificado": true,
+      "usar_como_evidencia": true
+     },
+     "periodo_amostra": {
+      "valor": "30 year period",
+      "trecho": "over a 30 year period",
+      "local": "resumo",
+      "trecho_verificado": true,
+      "usar_como_evidencia": true
+     },
+     "evento": {
+      "valor": "crise_financeira",
+      "trecho": "predicting near-crises as a pre-cursor to full-fledged crises",
+      "local": "resumo",
+      "trecho_verificado": true,
+      "usar_como_evidencia": true
+     },
+     "definicao_evento": {
+      "valor": "near-crises as a pre-cursor to full-fledged crises",
+      "trecho": "predicting near-crises as a pre-cursor to full-fledged crises",
+      "local": "resumo",
+      "trecho_verificado": true,
+      "usar_como_evidencia": true
+     },
+     "indicadores": [
+      {
+       "nome": "growth in pension assets",
+       "antecedencia_meses": null,
+       "horizonte_classe": "HX",
+       "trecho": "growth in pension assets as an indicator for the development of liquidity bubbles",
+       "local": "resumo",
+       "trecho_verificado": true,
+       "usar_como_evidencia": true
+      },
+      {
+       "nome": "equity market dividend yields",
+       "antecedencia_meses": null,
+       "horizonte_classe": "HX",
+       "trecho": "equity market dividend yields as a proxy for corporate balance sheet health",
+       "local": "resumo",
+       "trecho_verificado": true,
+       "usar_como_evidencia": true
+      },
+      {
+       "nome": "banking sector assets growth and relative size to GDP",
+       "antecedencia_meses": null,
+       "horizonte_classe": "HX",
+       "trecho": "banking sector assets growth and relative size to GDP",
+       "local": "resumo",
+       "trecho_verificado": true,
+       "usar_como_evidencia": true
+      },
+      {
+       "nome": "equity markets indicator",
+       "antecedencia_meses": null,
+       "horizonte_classe": "HX",
+       "trecho": "development of asset price bubbles through an equity markets indicator",
+       "local": "resumo",
+       "trecho_verificado": true,
+       "usar_como_evidencia": true
+      },
+      {
+       "nome": "house price indicator",
+       "antecedencia_meses": null,
+       "horizonte_classe": "HX",
+       "trecho": "development of asset price bubbles through ... a house price indicator",
+       "local": "resumo",
+       "trecho_verificado": false,
+       "usar_como_evidencia": false
+      },
+      {
+       "nome": "banking sector funding stability indicator",
+       "antecedencia_meses": null,
+       "horizonte_classe": "HX",
+       "trecho": "banking sector funding stability indicator and liquidity indicator on a micro-level",
+       "local": "resumo",
+       "trecho_verificado": true,
+       "usar_como_evidencia": true
+      }
+     ],
+     "metodo": {
+      "valor": "signal extraction framework with dynamic research design",
+      "trecho": "Using a signal extraction framework ... Simultaneously, a dynamic research design improves on previous static set-ups",
+      "local": "resumo",
+      "trecho_verificado": false,
+      "usar_como_evidencia": false
+     },
+     "desempenho": {
+      "valor": "out-of-sample noise-to-signal ratios better than in-sample, significant improvement over earlier work",
+      "trecho": "out-of-sample performance better than in-sample in terms of overall noise to signal ratios, showing a significant improvement compared to earlier work",
+      "local": "resumo",
+      "trecho_verificado": true,
+      "usar_como_evidencia": true
+     },
+     "fora_da_amostra": {
+      "valor": "sim",
+      "trecho": "out-of-sample performance better than in-sample in terms of overall noise to signal ratios",
+      "local": "resumo",
+      "trecho_verificado": true,
+      "usar_como_evidencia": true
+     },
+     "serve_24_48m": "nao_informado",
+     "justificativa_horizonte": {
+      "valor": "O resumo nao especifica o horizonte de previsao testado; menciona apenas que sinais claros apareceram em 2004 para vulnerabilidades que antecederam a crise de 2008, sugerindo antecedencia de cerca de 4 anos, mas sem detalhar a janela de previsao sistematica.",
+      "trecho": "as early as 2004, clear signals were being given for a number of countries that vulnerabilities were building up",
+      "local": "resumo",
+      "trecho_verificado": true,
+      "usar_como_evidencia": true
+     },
+     "causas_da_crise": [
+      "credito_bancos",
+      "empresas_familias"
+     ],
+     "anotacoes": [
+      {
+       "tipo": "surpresa",
+       "texto": "O desempenho fora da amostra superar o dentro da amostra em razoes ruido-sinal e incomum, pois modelos de alerta precoce tendem a overfitting.",
+       "especulacao": false,
+       "trecho": "out-of-sample performance better than in-sample in terms of overall noise to signal ratios",
+       "local": "resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "mecanismo",
+       "texto": "O estudo sugere que o crescimento de ativos de fundos de pensao alimenta bolhas de liquidez, indicando um canal de transmissao via investidores institucionais.",
+       "especulacao": true,
+       "trecho": "growth in pension assets as an indicator for the development of liquidity bubbles",
+       "local": "resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "ideia_indicador",
+       "texto": "O uso do dividend yield do mercado acionario como proxy para saude do balanco corporativo e um indicador inovador e pouco explorado.",
+       "especulacao": false,
+       "trecho": "equity market dividend yields as a proxy for corporate balance sheet health",
+       "local": "resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "pergunta_aberta",
+       "texto": "O horizonte exato de previsao testado nao e informado no resumo, ficando em aberto qual a antecedencia sistematica dos sinais.",
+       "especulacao": false,
+       "trecho": "as early as 2004, clear signals were being given for a number of countries that vulnerabilities were building up",
+       "local": "resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "analogia",
+       "texto": "A transicao de desenhos estaticos para dinamicos no modelo ecoa a evolucao de modelos de risco estaticos para dinamicos em outras areas.",
+       "especulacao": true,
+       "trecho": "a dynamic research design improves on previous static set-ups and enhances the model predictive power",
+       "local": "resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "brasil",
+       "texto": "Para o Brasil, monitorar o crescimento de ativos de fundos de pensao e ativos bancarios em relacao ao PIB poderia antecipar fragilidade sistemica.",
+       "especulacao": true,
+       "trecho": "growth in pension assets as an indicator for the development of liquidity bubbles, equity market dividend yields as a proxy for corporate balance sheet health, banking sector assets growth and relative size to GDP",
+       "local": "resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "sinal_cotidiano",
+       "texto": "A expansao rapida de ativos de fundos de pensao e dividend yields baixos no mercado acionario sao sinais observaveis de bolhas de liquidez em formacao.",
+       "especulacao": true,
+       "trecho": "growth in pension assets as an indicator for the development of liquidity bubbles, equity market dividend yields as a proxy for corporate balance sheet health",
+       "local": "resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "contradicao",
+       "texto": "A afirmacao de que o desempenho fora da amostra supera o dentro da amostra contradiz a expectativa usual de overfitting em modelos de alerta precoce.",
+       "especulacao": true,
+       "trecho": "out-of-sample performance better than in-sample in terms of overall noise to signal ratios",
+       "local": "resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "se_verdade_entao",
+       "texto": "Se o crescimento de ativos de pensao sinaliza bolhas de liquidez de forma confiavel, a regulacao de fluxos de investidores institucionais deveria ser intensificada antes de crises.",
+       "especulacao": true,
+       "trecho": "growth in pension assets as an indicator for the development of liquidity bubbles",
+       "local": "resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "agro",
+       "texto": "Em paises exportadores de commodities, ciclos de precos podem interagir com alocacoes de fundos de pensao, afetando a formacao de bolhas.",
+       "especulacao": true,
+       "trecho": "",
+       "local": "resumo",
+       "trecho_verificado": null
+      }
+     ],
+     "_titulo": "Towards a new model for early warning signals for systemic financial fragility and near crises: an application to OECD countries",
+     "evento_normalizado": "crise_financeira",
+     "ajustes_codigo": [],
+     "_trechos": 14,
+     "_trechos_ok": 12,
+     "_anot_trechos": 9,
+     "_anot_trechos_ok": 9
+    },
+    "modelo": "crowllm:nemotron-3-ultra-550b-a55b:free",
+    "nivel": "resumo"
    }
   },
   "motivo": "evidencia_24_48m",
@@ -13646,7 +13859,7 @@
    "sealion": 1,
    "zai": 1,
    "crowllm": 5,
-   "nvidia": 6
+   "nvidia": 7
   },
   "agregado": {
    "n_leitores": 2,
@@ -23203,6 +23416,177 @@
     },
     "modelo": "nvidia:nvidia/nemotron-3-ultra-550b-a55b",
     "nivel": "texto_completo"
+   },
+   "crowllm": {
+    "dados": {
+     "trata_do_tema": true,
+     "pais_amostra": {
+      "valor": "Estados Unidos",
+      "trecho": "The U.S. entered a recession in December 2007",
+      "local": "Resumo",
+      "trecho_verificado": true,
+      "usar_como_evidencia": true
+     },
+     "periodo_amostra": {
+      "valor": "Pós-Segunda Guerra Mundial e recessão 2007-2009",
+      "trecho": "every post-world war II recession",
+      "local": "Resumo",
+      "trecho_verificado": true,
+      "usar_como_evidencia": true
+     },
+     "evento": {
+      "valor": "recessao",
+      "trecho": "sharp slowing in money growth in place portending recession",
+      "local": "Resumo",
+      "trecho_verificado": true,
+      "usar_como_evidencia": true
+     },
+     "definicao_evento": {
+      "valor": "Recessão datada em dezembro de 2007 nos EUA",
+      "trecho": "The U.S. entered a recession in December 2007",
+      "local": "Resumo",
+      "trecho_verificado": true,
+      "usar_como_evidencia": true
+     },
+     "indicadores": [
+      {
+       "nome": "Desaceleração do crescimento da moeda (política monetária)",
+       "antecedencia_meses": 12,
+       "horizonte_classe": "H1",
+       "trecho": "In late 2006 there already were signs of a sharp slowing in money growth in place portending recession",
+       "local": "Resumo",
+       "trecho_verificado": true,
+       "usar_como_evidencia": true
+      },
+      {
+       "nome": "Choque de preço do petróleo (alta 2007-08)",
+       "antecedencia_meses": null,
+       "horizonte_classe": "HX",
+       "trecho": "sharp increase in oil prices in 2007-08 that raised the relative price of energy",
+       "local": "Resumo",
+       "trecho_verificado": true,
+       "usar_como_evidencia": true
+      }
+     ],
+     "metodo": {
+      "valor": "Análise narrativa com referência a estudo prévio (Tatom 2006) e visão de especialistas (Friedman)",
+      "trecho": "In late 2006 there already were signs of a sharp slowing in money growth in place portending recession; see Tatom (2006)",
+      "local": "Resumo",
+      "trecho_verificado": true,
+      "usar_como_evidencia": true
+     },
+     "desempenho": null,
+     "fora_da_amostra": {
+      "valor": "nao_informado",
+      "trecho": "",
+      "local": "Resumo"
+     },
+     "serve_24_48m": "nao",
+     "justificativa_horizonte": {
+      "valor": "O horizonte efetivamente mencionado é de cerca de 12 meses (final de 2006 para recessão em dezembro de 2007), inferior a 24 meses",
+      "trecho": "In late 2006 there already were signs of a sharp slowing in money growth in place portending recession",
+      "local": "Resumo",
+      "trecho_verificado": true,
+      "usar_como_evidencia": true
+     },
+     "causas_da_crise": [
+      "juros_inflacao",
+      "energia_clima_pandemia",
+      "credito_bancos",
+      "politica_instituicoes"
+     ],
+     "anotacoes": [
+      {
+       "tipo": "surpresa",
+       "texto": "O autor afirma que os piores aspectos da crise financeira só começaram em setembro de 2008, bem depois do início da recessão em dezembro de 2007, invertendo a narrativa causal comum.",
+       "especulacao": false,
+       "trecho": "The worst aspects of the financial crisis that attract attention today did not begin until September 2008 well after the recession began",
+       "local": "Resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "contradicao",
+       "texto": "Contradiz a visão predominante de que a crise financeira causou a recessão, atribuindo-a principalmente à política monetária do Fed e ao choque do petróleo.",
+       "especulacao": false,
+       "trecho": "there is a tendency for analysts to attribute the recession to the financial crisis. A leading candidate for the cause of the current recession is the Federal Reserve (Fed)",
+       "local": "Resumo",
+       "trecho_verificado": false
+      },
+      {
+       "tipo": "mecanismo",
+       "texto": "Descreve cadeia causal: desaceleração monetária a partir de final de 2006 prenuncia recessão; choque do petróleo agrava e alonga; reversão rápida do petróleo sugere recuperação iminente.",
+       "especulacao": false,
+       "trecho": "This slowing lasted until September 2008. The recent recession has also been influenced by sharp increase in oil prices in 2007-08 that raised the relative price of energy",
+       "local": "Resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "analogia",
+       "texto": "Compara o choque do petróleo de 2007-08 com o da Guerra do Golfo 1990-91, onde alta rápida e reversão rápida levaram a recessão seguida de recuperação veloz.",
+       "especulacao": false,
+       "trecho": "This is similar to the oil price shock related to the first Kuwait-Iraq war in 1990-91 when a larger and faster run-up in oil prices created a recession followed by a quick reversal",
+       "local": "Resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "pergunta_aberta",
+       "texto": "Deixa em aberto se a recessão terminará rapidamente no primeiro ou segundo trimestre de 2009, condicionado à ausência de outros fatores.",
+       "especulacao": false,
+       "trecho": "If the Fed caused the current recession and energy prices made it worse and longer, and if there were no other factors influencing it, then a quick end could be in sight",
+       "local": "Resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "ideia_indicador",
+       "texto": "Sugere que a desaceleração do crescimento da moeda (referenciando Tatom 2006) serve como indicador antecedente de recessão com cerca de 12 meses de antecedência.",
+       "especulacao": false,
+       "trecho": "In late 2006 there already were signs of a sharp slowing in money growth in place portending recession; see Tatom (2006)",
+       "local": "Resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "brasil",
+       "texto": "Para o Brasil, monitorar agregados monetários e choques de commodities (petróleo) pode oferecer sinais antecedentes de recessão, embora a transmissão difira.",
+       "especulacao": true,
+       "trecho": "",
+       "local": "Resumo",
+       "trecho_verificado": null
+      },
+      {
+       "tipo": "agro",
+       "texto": "Choques de petróleo afetam custos de insumos e frete no agronegócio; a reversão rápida dos preços pode aliviar margens e sinalizar recuperação da demanda.",
+       "especulacao": true,
+       "trecho": "",
+       "local": "Resumo",
+       "trecho_verificado": null
+      },
+      {
+       "tipo": "se_verdade_entao",
+       "texto": "Se o Fed causou todas as recessões pós-guerra via desaceleração monetária, então todo ciclo de aperto seguido de desaceleração da moeda deveria prenunciar recessão.",
+       "especulacao": true,
+       "trecho": "The Fed has caused every post-world war II recession, according to most experts, especially Milton Friedman",
+       "local": "Resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "sinal_cotidiano",
+       "texto": "A queda acelerada do petróleo após o pico de julho de 2008 seria um sinal visível de que o choque adverso está se dissipando, possivelmente antecipando fim da recessão.",
+       "especulacao": false,
+       "trecho": "Oil prices are falling faster in the current recession from their peak in July 2008",
+       "local": "Resumo",
+       "trecho_verificado": true
+      }
+     ],
+     "_titulo": "Is the financial crisis causing a recession?",
+     "evento_normalizado": "recessao",
+     "ajustes_codigo": [],
+     "_trechos": 8,
+     "_trechos_ok": 8,
+     "_anot_trechos": 8,
+     "_anot_trechos_ok": 7
+    },
+    "modelo": "crowllm:nemotron-3-ultra-550b-a55b:free",
+    "nivel": "resumo"
    }
   },
   "motivo": "melhor_da_causa:credito_bancos",
