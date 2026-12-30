@@ -632,7 +632,7 @@
   "falhas": {
    "sealion": 5,
    "tokenharbor": 3,
-   "zai": 2
+   "zai": 3
   },
   "agregado": {
    "n_leitores": 4,
@@ -1375,7 +1375,7 @@
    "nvidia": 1,
    "sealion": 9,
    "crowllm": 2,
-   "zai": 3
+   "zai": 4
   },
   "agregado": {
    "n_leitores": 3,
@@ -2520,7 +2520,7 @@
   },
   "motivo": "evidencia_24_48m",
   "falhas": {
-   "zai": 1,
+   "zai": 2,
    "sealion": 6
   },
   "agregado": {
@@ -3030,7 +3030,7 @@
   },
   "motivo": "evidencia_24_48m",
   "falhas": {
-   "zai": 1,
+   "zai": 2,
    "sealion": 6
   },
   "agregado": {
@@ -3616,7 +3616,7 @@
   },
   "motivo": "evidencia_24_48m",
   "falhas": {
-   "zai": 1,
+   "zai": 2,
    "sealion": 6
   },
   "agregado": {
@@ -4104,7 +4104,7 @@
   },
   "motivo": "evidencia_24_48m",
   "falhas": {
-   "zai": 1,
+   "zai": 2,
    "sealion": 6,
    "crowllm": 1
   },
@@ -4602,7 +4602,7 @@
   },
   "motivo": "evidencia_24_48m",
   "falhas": {
-   "zai": 1,
+   "zai": 2,
    "sealion": 6
   },
   "agregado": {
@@ -5224,7 +5224,7 @@
   "falhas": {
    "sealion": 6,
    "crowllm": 2,
-   "nvidia": 5
+   "nvidia": 6
   },
   "agregado": {
    "n_leitores": 3,
@@ -5843,6 +5843,169 @@
     },
     "modelo": "nvidia:nvidia/nemotron-3-ultra-550b-a55b",
     "nivel": "resumo"
+   },
+   "zai": {
+    "dados": {
+     "trata_do_tema": true,
+     "pais_amostra": {
+      "valor": "paises desenvolvidos (especificamente mencionados: paises que viram o desenvolvimento de novas tecnologias de rede com potencial comercial)",
+      "trecho": "impacto on financial markets and the economy was particularly evident in countries that saw the development of new network technologies with commercial potential",
+      "local": "Resumo",
+      "trecho_verificado": false,
+      "usar_como_evidencia": false
+     },
+     "periodo_amostra": {
+      "valor": "expansao da decada de 1920 e a recessao da Grande Depressao (anos 1930)",
+      "trecho": "The experience of the 1990s renewed economists’ interest in the role of credit in macroeconomic fluctuations. The locus classicus of the credit-boom view of economic cycles is the expansion of the 1920s and the Great Depression.",
+      "local": "Resumo",
+      "trecho_verificado": true,
+      "usar_como_evidencia": true
+     },
+     "evento": {
+      "valor": "recessao",
+      "trecho": "The locus classicus of the credit-boom view of economic cycles is the expansion of the 1920s and the Great Depression.",
+      "local": "Resumo",
+      "trecho_verificado": true,
+      "usar_como_evidencia": true
+     },
+     "definicao_evento": {
+      "valor": "Grande Depressao, definida como a recessao que sucedeu a expansao da decada de 1920",
+      "trecho": "The locus classicus of the credit-boom view of economic cycles is the expansion of the 1920s and the Great Depression.",
+      "local": "Resumo",
+      "trecho_verificado": true,
+      "usar_como_evidencia": true
+     },
+     "indicadores": [
+      {
+       "nome": "medidas quantitativas do fenomeno de boom de credito",
+       "antecedencia_meses": null,
+       "horizonte_classe": "HX",
+       "trecho": "We ask how well quantitative measures of the credit boom phenomenon can explain the uneven expansion of the 1920s and the slump of the 1930s.",
+       "local": "Resumo",
+       "trecho_verificado": true,
+       "usar_como_evidencia": true
+      },
+      {
+       "nome": "estrutura do setor financeiro e interacao entre finance e inovacao",
+       "antecedencia_meses": null,
+       "horizonte_classe": "HX",
+       "trecho": "In particular, it directs attention to the role played by the structure of the financial sector and the interaction of finance and innovation.",
+       "local": "Resumo",
+       "trecho_verificado": true,
+       "usar_como_evidencia": true
+      },
+      {
+       "nome": "componente cambial das reservas internacionais globais",
+       "antecedencia_meses": null,
+       "horizonte_classe": "HX",
+       "trecho": "The procyclical character of the foreign exchange component of global international reserves and the failure of domestic monetary authorities to use stable policy rules to guide the more discretionary approach to monetary management",
+       "local": "Resumo",
+       "trecho_verificado": true,
+       "usar_como_evidencia": true
+      }
+     ],
+     "metodo": {
+      "valor": "analise macroeconomica e tres estudos setoriais (mercado imobiliario, bens duraveis de consumo e setores de alta tecnologia)",
+      "trecho": "We complement this macroeconomic analysis with three sectoral studies that shed further light on the explanatory power of the credit boom interpretation: the property market, consumer durables industries, and high-tech sectors.",
+      "local": "Resumo",
+      "trecho_verificado": true,
+      "usar_como_evidencia": true
+     },
+     "desempenho": {
+      "valor": "a visao de boom de credito fornece uma perspectiva util para explicar tanto o boom dos anos 1920 quanto a recessao subsequente",
+      "trecho": "We conclude that the credit boom view provides a useful perspective on both the boom of the 1920s and the subsequent slump.",
+      "local": "Resumo",
+      "trecho_verificado": true,
+      "usar_como_evidencia": true
+     },
+     "fora_da_amostra": {
+      "valor": "nao_informado",
+      "trecho": "",
+      "local": ""
+     },
+     "serve_24_48m": "nao_informado",
+     "justificativa_horizonte": null,
+     "causas_da_crise": [
+      "credito_bancos",
+      "juros_inflacao",
+      "politica_instituicoes"
+     ],
+     "anotacoes": [
+      {
+       "tipo": "mecanismo",
+       "texto": "O estudo sugere que a Grande Depressao nao foi apenas uma consequencia, mas o resultado de uma expansao de credito agressiva que se tornou insustentavel.",
+       "especulacao": false,
+       "trecho": "The credit boom and its ultimate impact were especially pronounced where the organization and history of the financial sector led intermediaries to compete aggressively in providing credit.",
+       "local": "Resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "surpresa",
+       "texto": "A Grande Depressao e frequentemente vista como um evento unico e catastrófico, mas este estudo a coloca como o culminar de um ciclo de credito que se desenrolou ao longo de uma decade.",
+       "especulacao": false,
+       "trecho": "The locus classicus of the credit-boom view of economic cycles is the expansion of the 1920s and the Great Depression.",
+       "local": "Resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "outro",
+       "texto": "A analise e estendida para tres setores especificos: imoveis, bens duraveis e tecnologia, mostrando que o boom de credito afetou diferentes partes da economia de formas distintas.",
+       "especulacao": false,
+       "trecho": "We complement this macroeconomic analysis with three sectoral studies that shed further light on the explanatory power of the credit boom interpretation: the property market, consumer durables industries, and high-tech sectors.",
+       "local": "Resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "brasil",
+       "texto": "Para o Brasil, a licao e que a estrutura do setor financeiro e a regulaçao monetaria sao cruciais para evitar que um ciclo de credito se transforme em uma crise sistêmica.",
+       "especulacao": true,
+       "trecho": "The procyclical character of the foreign exchange component of global international reserves and the failure of domestic monetary authorities to use stable policy rules to guide the more discretionary approach to monetary management",
+       "local": "Resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "ideia_indicador",
+       "texto": "Um indicador de risco poderia ser a intensidade da competencia entre intermediarios financeiros por novos emprestimos, especialmente em setores de tecnologia e inovacao.",
+       "especulacao": true,
+       "trecho": "The credit boom and its ultimate impact were especially pronounced where the organization and history of the financial sector led intermediaries to compete aggressively in providing credit.",
+       "local": "Resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "contradicao",
+       "texto": "Embora a Grande Depressao tenha ocorrido no contexto de um padrao-ouro rígido, o estudo destaca que a falha na aplicacao de regras de politica monetaria e a abordagem mais discrecional foram fundamentais.",
+       "especulacao": false,
+       "trecho": "The procyclical character of the foreign exchange component of global international reserves and the failure of domestic monetary authorities to use stable policy rules to guide the more discretionary approach to monetary management that replaced the more rigid rules-based gold standard of the earlier era are key for explaining the developments in credit markets",
+       "local": "Resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "agro",
+       "texto": "O impacto da tecnologia de rede na economia sugere que o agronegocio, ao se digitalizar e integrar a novas cadeias de valor globais, pode estar sujeito a ciclos de boom e bust de credito semelhantes.",
+       "especulacao": true,
+       "trecho": "impacto on financial markets and the economy was particularly evident in countries that saw the development of new network technologies with commercial potential",
+       "local": "Resumo",
+       "trecho_verificado": false
+      },
+      {
+       "tipo": "pergunta_aberta",
+       "texto": "Como a interacao entre inovacao tecnológica e estrutura financeira pode ser gerenciada para maximizar os benefícios do progresso tecnológico sem criar riscos sistêmicos?",
+       "especulacao": true,
+       "trecho": "In particular, it directs attention to the role played by the structure of the financial sector and the interaction of finance and innovation.",
+       "local": "Resumo",
+       "trecho_verificado": true
+      }
+     ],
+     "_titulo": "THE GREAT DEPRESSION AS A CREDIT BOOM GONE WRONG",
+     "evento_normalizado": "recessao",
+     "ajustes_codigo": [],
+     "_trechos": 9,
+     "_trechos_ok": 8,
+     "_anot_trechos": 8,
+     "_anot_trechos_ok": 7
+    },
+    "modelo": "zai:glm-4.7-flash",
+    "nivel": "resumo"
    }
   },
   "motivo": "evidencia_24_48m",
@@ -6460,7 +6623,8 @@
   },
   "motivo": "evidencia_24_48m",
   "falhas": {
-   "sealion": 4
+   "sealion": 4,
+   "zai": 1
   },
   "agregado": {
    "n_leitores": 3,
@@ -11183,7 +11347,7 @@
   "motivo": "evidencia_24_48m",
   "falhas": {
    "sealion": 1,
-   "crowllm": 6,
+   "crowllm": 7,
    "nvidia": 1
   },
   "agregado": {
@@ -13482,7 +13646,7 @@
    "sealion": 1,
    "zai": 1,
    "crowllm": 5,
-   "nvidia": 5
+   "nvidia": 6
   },
   "agregado": {
    "n_leitores": 2,
@@ -23045,7 +23209,7 @@
   "falhas": {
    "sealion": 3,
    "nvidia": 1,
-   "crowllm": 6
+   "crowllm": 7
   },
   "agregado": {
    "n_leitores": 2,
@@ -28297,6 +28461,135 @@
     },
     "modelo": "nvidia:nvidia/nemotron-3-ultra-550b-a55b",
     "nivel": "resumo"
+   },
+   "crowllm": {
+    "dados": {
+     "trata_do_tema": true,
+     "pais_amostra": null,
+     "periodo_amostra": null,
+     "evento": {
+      "valor": "recessao",
+      "trecho": "economic recessions occur more often in the years around and after solar maximums",
+      "local": "Resumo",
+      "trecho_verificado": true,
+      "usar_como_evidencia": true
+     },
+     "definicao_evento": null,
+     "indicadores": [
+      {
+       "nome": "solar maximums",
+       "antecedencia_meses": null,
+       "horizonte_classe": "HX",
+       "trecho": "solar maximums and recessions",
+       "local": "Resumo",
+       "trecho_verificado": true,
+       "usar_como_evidencia": true
+      }
+     ],
+     "metodo": null,
+     "desempenho": null,
+     "fora_da_amostra": null,
+     "serve_24_48m": "nao_informado",
+     "justificativa_horizonte": {
+      "valor": "O resumo não especifica o horizonte de previsão testado, apenas menciona 'anos em torno e após máximos solares'.",
+      "trecho": "years around and after solar maximums",
+      "local": "Resumo",
+      "trecho_verificado": true,
+      "usar_como_evidencia": true
+     },
+     "causas_da_crise": [],
+     "anotacoes": [
+      {
+       "tipo": "surpresa",
+       "texto": "Os autores destacam que, surpreendentemente, a hipótese que liga máximos solares a recessões não pode ser facilmente rejeitada.",
+       "especulacao": false,
+       "trecho": "Quite surprisingly, our results suggest that the hypothesis linking solar maximums and recessions is well anchored in data",
+       "local": "Resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "contradicao",
+       "texto": "A ideia de que atividade solar influencia a economia contradiz o consenso macroeconômico mainstream que ignora variáveis astronômicas.",
+       "especulacao": true,
+       "trecho": "solar activity influence on the economy",
+       "local": "Resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "mecanismo",
+       "texto": "O estudo examina se recessões ocorrem mais frequentemente nos anos em torno e após máximos solares, sugerindo uma janela de tempo ampla.",
+       "especulacao": true,
+       "trecho": "We examine whether economic recessions occur more often in the years around and after solar maximums",
+       "local": "Resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "analogia",
+       "texto": "A pesquisa remete a William Stanley Jevons, que no século XIX já associava crises comerciais à periodicidade do ciclo solar.",
+       "especulacao": false,
+       "trecho": "British economist William Stanley Jevons, who claimed that “commercial crises” occur with periodicity matching solar cycle length",
+       "local": "Resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "pergunta_aberta",
+       "texto": "Não fica claro qual canal de transmissão ligaria manchas solares a ciclos de negócios, deixando aberta a questão do mecanismo causal.",
+       "especulacao": true,
+       "trecho": "solar activity influence on the economy",
+       "local": "Resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "ideia_indicador",
+       "texto": "O número de manchas solares (sunspot) aparece como palavra-chave, podendo ser testado como indicador antecedente de recessões.",
+       "especulacao": true,
+       "trecho": "Keywords: business cycle—recession—solar cycle—unemployment—sunspot",
+       "local": "Resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "brasil",
+       "texto": "Se ciclos solares afetam recessões globais, o Brasil, como economia emergente exposta a choques externos, poderia incorporar esse monitoramento.",
+       "especulacao": true,
+       "trecho": "economic recessions occur more often in the years around and after solar maximums",
+       "local": "Resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "agro",
+       "texto": "A atividade solar influencia o clima e, por conseguinte, a produção agropecuária, o que pode ser um canal para impactar a economia.",
+       "especulacao": true,
+       "trecho": "solar activity influence on the economy",
+       "local": "Resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "se_verdade_entao",
+       "texto": "Se a hipótese estiver correta, monitorar o ciclo solar permitiria antecipar recessões com anos de antecedência, mudando a previsão macroeconômica.",
+       "especulacao": true,
+       "trecho": "hypothesis linking solar maximums and recessions is well anchored in data",
+       "local": "Resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "sinal_cotidiano",
+       "texto": "Dados de manchas solares são públicos e atualizados regularmente, podendo servir como sinal de alerta acessível a qualquer analista.",
+       "especulacao": true,
+       "trecho": "Keywords: business cycle—recession—solar cycle—unemployment—sunspot",
+       "local": "Resumo",
+       "trecho_verificado": true
+      }
+     ],
+     "_titulo": "Can solar activity influence the occurrence of economic recessions",
+     "evento_normalizado": "recessao",
+     "ajustes_codigo": [],
+     "_trechos": 3,
+     "_trechos_ok": 3,
+     "_anot_trechos": 10,
+     "_anot_trechos_ok": 10
+    },
+    "modelo": "crowllm:nemotron-3-ultra-550b-a55b:free",
+    "nivel": "resumo"
    }
   },
   "motivo": "melhor_da_causa:energia_clima_pandemia",
@@ -28698,6 +28991,142 @@
      "_anot_trechos_ok": 7
     },
     "modelo": "nvidia:nvidia/nemotron-3-ultra-550b-a55b",
+    "nivel": "resumo"
+   },
+   "crowllm": {
+    "dados": {
+     "trata_do_tema": true,
+     "pais_amostra": {
+      "valor": "G7",
+      "trecho": "business cycle asymmetries in the G7",
+      "local": "Resumo",
+      "trecho_verificado": true,
+      "usar_como_evidencia": true
+     },
+     "periodo_amostra": null,
+     "evento": {
+      "valor": "recessao",
+      "trecho": "account for 1973-75, 1980, partially 1990-1991 recessions",
+      "local": "Resumo",
+      "trecho_verificado": true,
+      "usar_como_evidencia": true
+     },
+     "definicao_evento": null,
+     "indicadores": [
+      {
+       "nome": "Hamilton’s 3 year net oil price increases",
+       "antecedencia_meses": null,
+       "horizonte_classe": "HX",
+       "trecho": "Hamilton’s 3 year net oil price increases account for 1973-75, 1980, partially 1990-1991 recessions",
+       "local": "Resumo",
+       "trecho_verificado": true,
+       "usar_como_evidencia": true
+      },
+      {
+       "nome": "LNR oil price increases",
+       "antecedencia_meses": null,
+       "horizonte_classe": "HX",
+       "trecho": "LNR oil price increases account for 1973-75, 1980, partially 1960, partially 1970, partially 1990-1991 recessions",
+       "local": "Resumo",
+       "trecho_verificado": true,
+       "usar_como_evidencia": true
+      }
+     ],
+     "metodo": {
+      "valor": "Friedman’s Plucking Markov Switching Model",
+      "trecho": "adopts the Friedman’s Plucking Markov Switching Model to decompose",
+      "local": "Resumo",
+      "trecho_verificado": true,
+      "usar_como_evidencia": true
+     },
+     "desempenho": null,
+     "fora_da_amostra": null,
+     "serve_24_48m": "nao_informado",
+     "justificativa_horizonte": {
+      "valor": "O texto não especifica horizonte de previsão, apenas que aumentos de preço do petróleo explicam recessões passadas",
+      "trecho": "These results indicate that oil price shocks have not been a principal determinant of common recessions",
+      "local": "Resumo",
+      "trecho_verificado": true,
+      "usar_como_evidencia": true
+     },
+     "causas_da_crise": [
+      "externa_commodities"
+     ],
+     "anotacoes": [
+      {
+       "tipo": "surpresa",
+       "texto": "O estudo conclui que choques de petróleo não são determinantes principais das recessões comuns do G7, exceto dois choques da OPEP.",
+       "especulacao": false,
+       "trecho": "oil price shocks have not been a principal determinant of common recessions in the G7 except two major OPEC oil price increases",
+       "local": "Resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "mecanismo",
+       "texto": "O modelo de Friedman com Markov Switching decompõe o PIB em componentes permanentes, transitórios e choques negativos infrequentes.",
+       "especulacao": false,
+       "trecho": "adopts the Friedman’s Plucking Markov Switching Model to decompose G7 real GDPs into common permanent components",
+       "local": "Resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "pergunta_aberta",
+       "texto": "Fica em aberto se outras medidas de preço do petróleo ou horizontes diferentes alterariam a conclusão sobre a relevância dos choques.",
+       "especulacao": true,
+       "trecho": "Hamilton’s 3 year net oil price increases account for ... LNR oil price increases account for ...",
+       "local": "Resumo",
+       "trecho_verificado": false
+      },
+      {
+       "tipo": "analogia",
+       "texto": "Os dois grandes choques da OPEP (1973-74 e 1979-80) funcionam como analogias históricas de choques de oferta que de fato causaram recessões sincronizadas.",
+       "especulacao": false,
+       "trecho": "except two major OPEC oil price increases in 1973-1974, 1979-1980",
+       "local": "Resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "ideia_indicador",
+       "texto": "Sugere testar indicadores de preço do petróleo com diferentes janelas de acumulação (ex: 1 ano, 5 anos) para ver se a antecedência melhora.",
+       "especulacao": true,
+       "trecho": "Hamilton’s 3 year net oil price increases",
+       "local": "Resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "brasil",
+       "texto": "Para o Brasil, exportador líquido de petróleo, a relação entre choques de petróleo e recessão pode ser diferente da observada no G7.",
+       "especulacao": true,
+       "trecho": "oil price shocks have not been a principal determinant of common recessions in the G7",
+       "local": "Resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "se_verdade_entao",
+       "texto": "Se choques de petróleo não são a causa principal, então outros fatores como política monetária ou ciclos financeiros devem explicar a maior parte das recessões do G7.",
+       "especulacao": true,
+       "trecho": "These results indicate that oil price shocks have not been a principal determinant of common recessions",
+       "local": "Resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "sinal_cotidiano",
+       "texto": "Observar manchetes sobre alta do petróleo não necessariamente sinaliza recessão iminente nas economias do G7, dado o baixo poder preditivo geral.",
+       "especulacao": true,
+       "trecho": "oil price shocks have not been a principal determinant of common recessions",
+       "local": "Resumo",
+       "trecho_verificado": true
+      }
+     ],
+     "_titulo": "Oil and the G7 business cycle : Friedman's Plucking Markov Switching Approach",
+     "evento_normalizado": "recessao",
+     "ajustes_codigo": [],
+     "_trechos": 6,
+     "_trechos_ok": 6,
+     "_anot_trechos": 8,
+     "_anot_trechos_ok": 7
+    },
+    "modelo": "crowllm:nemotron-3-ultra-550b-a55b:free",
     "nivel": "resumo"
    }
   },
@@ -30110,6 +30539,117 @@
      "_anot_trechos_ok": 9
     },
     "modelo": "nvidia:nvidia/nemotron-3-ultra-550b-a55b",
+    "nivel": "resumo"
+   },
+   "crowllm": {
+    "dados": {
+     "trata_do_tema": false,
+     "pais_amostra": {
+      "valor": "United States",
+      "trecho": "household debt and housing cycles in the United States",
+      "local": "Resumo",
+      "trecho_verificado": true,
+      "usar_como_evidencia": true
+     },
+     "periodo_amostra": null,
+     "evento": {
+      "valor": "outro",
+      "trecho": "role of debt for macroeconomic fluctuations and financial stability",
+      "local": "Resumo",
+      "trecho_verificado": true,
+      "usar_como_evidencia": true
+     },
+     "definicao_evento": null,
+     "indicadores": [],
+     "metodo": null,
+     "desempenho": null,
+     "fora_da_amostra": null,
+     "serve_24_48m": "nao_informado",
+     "justificativa_horizonte": null,
+     "causas_da_crise": [],
+     "anotacoes": [
+      {
+       "tipo": "mecanismo",
+       "texto": "O estudo sugere que a dívida das famílias influencia a transmissão da política monetária.",
+       "especulacao": false,
+       "trecho": "importance of household debt to the effectiveness of monetary policy",
+       "local": "Resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "surpresa",
+       "texto": "A heterogeneidade regional substancial nos EUA é destacada como fator chave.",
+       "especulacao": false,
+       "trecho": "substantial regional heterogeneity within the United States",
+       "local": "Resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "analogia",
+       "texto": "A menor elasticidade de oferta na recuperação atual lembra rigidezes de mercados superaquecidos.",
+       "especulacao": true,
+       "trecho": "housing supply elasticities appear to be lower in the current housing recovery",
+       "local": "Resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "pergunta_aberta",
+       "texto": "O estudo não especifica horizontes de previsão para recessões ou crises financeiras.",
+       "especulacao": true,
+       "trecho": "",
+       "local": "",
+       "trecho_verificado": null
+      },
+      {
+       "tipo": "ideia_indicador",
+       "texto": "Indicadores de endividamento familiar regional poderiam ser testados para antecedência de crises.",
+       "especulacao": true,
+       "trecho": "",
+       "local": "",
+       "trecho_verificado": null
+      },
+      {
+       "tipo": "brasil",
+       "texto": "A heterogeneidade regional no Brasil sugere cautela ao usar agregados nacionais para política monetária.",
+       "especulacao": true,
+       "trecho": "",
+       "local": "",
+       "trecho_verificado": null
+      },
+      {
+       "tipo": "agro",
+       "texto": "Ciclos de crédito rural e preços de terras podem seguir dinâmicas distintas do setor imobiliário urbano.",
+       "especulacao": true,
+       "trecho": "",
+       "local": "",
+       "trecho_verificado": null
+      },
+      {
+       "tipo": "se_verdade_entao",
+       "texto": "Se a dívida das famílias altera a eficácia da política monetária, então choques de juros têm efeitos assimétricos.",
+       "especulacao": true,
+       "trecho": "",
+       "local": "",
+       "trecho_verificado": null
+      },
+      {
+       "tipo": "sinal_cotidiano",
+       "texto": "Aumento de inadimplência em cartões e cheque especial pode sinalizar estresse nos balanços das famílias.",
+       "especulacao": true,
+       "trecho": "",
+       "local": "",
+       "trecho_verificado": null
+      }
+     ],
+     "_titulo": "Household debt, housing cycles, and interactions with monetary policy",
+     "evento_normalizado": "outro",
+     "ajustes_codigo": [],
+     "_trechos": 2,
+     "_trechos_ok": 2,
+     "_anot_trechos": 3,
+     "_anot_trechos_ok": 3
+    },
+    "modelo": "crowllm:nemotron-3-ultra-550b-a55b:free",
     "nivel": "resumo"
    }
   },
