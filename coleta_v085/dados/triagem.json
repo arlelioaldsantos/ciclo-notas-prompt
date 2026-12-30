@@ -2217,10 +2217,18 @@
   "T2": {
    "pertinente": true,
    "horizonte_longo": true,
-   "evento": "recessao",
-   "motivo": "Analisa relação entre dívidas pública e privada e crescimento econômico, com foco em impactos de longo prazo.",
-   "modelo": "synap:qwen3-coder-30b",
-   "provedor": "synap"
+   "evento": "crise_financeira",
+   "motivo": "Analisa acumulação de dívida pública e privada e sua relação com crescimento e instabilidade financeira em painel de 20 economias avançadas, incluindo efeitos de longo prazo.",
+   "modelo": "kado:kado",
+   "provedor": "kado"
+  },
+  "T1": {
+   "pertinente": true,
+   "horizonte_longo": true,
+   "evento": "crise_financeira",
+   "motivo": "Analisa a acumulação de dívida como determinante antecedente de instabilidade financeira e recessões em economia avançada.",
+   "modelo": "agnes:agnes-3.0-flash",
+   "provedor": "agnes"
   }
  },
  "N0967": {
@@ -10076,9 +10084,17 @@
    "pertinente": false,
    "horizonte_longo": false,
    "evento": "outro",
-   "motivo": "Documento administrativo sobre evento institucional, sem análise de indicadores antecedentes de crises.",
-   "modelo": "xkiro:qwen/qwen3.8-max:free",
-   "provedor": "xkiro"
+   "motivo": "Trecho administrativo sobre evento da CEPAL, sem conteúdo analítico sobre previsão ou antecedência de crises.",
+   "modelo": "kado:kado",
+   "provedor": "kado"
+  },
+  "T1": {
+   "pertinente": false,
+   "horizonte_longo": false,
+   "evento": "outro",
+   "motivo": "Fragmento administrativo de evento sobre reformas institucionais sem análise de indicadores macrofinanceiros.",
+   "modelo": "agnes:agnes-3.0-flash",
+   "provedor": "agnes"
   }
  },
  "N0426": {
@@ -10122,9 +10138,17 @@
    "pertinente": false,
    "horizonte_longo": false,
    "evento": "outro",
-   "motivo": "Estudo de caso clínico de enfermagem sobre tuberculose e pneumonia, sem relação com economia.",
-   "modelo": "xkiro:qwen/qwen3.8-max:free",
-   "provedor": "xkiro"
+   "motivo": "Estudo de caso clínico de enfermagem sobre tuberculose e pneumonia, sem relação com macroeconomia ou crises.",
+   "modelo": "kado:kado",
+   "provedor": "kado"
+  },
+  "T1": {
+   "pertinente": false,
+   "horizonte_longo": false,
+   "evento": "outro",
+   "motivo": "Estudo clínico de enfermagem em paciente com tuberculose, sem relação com economia.",
+   "modelo": "agnes:agnes-3.0-flash",
+   "provedor": "agnes"
   }
  },
  "N0431": {
@@ -10132,9 +10156,17 @@
    "pertinente": false,
    "horizonte_longo": false,
    "evento": "outro",
-   "motivo": "Estudo de caso clínico de enfermagem sobre doença pulmonar obstrutiva crônica, sem relação com economia.",
-   "modelo": "xkiro:qwen/qwen3.8-max:free",
-   "provedor": "xkiro"
+   "motivo": "Estudo de caso clínico de enfermagem sobre DPOC, sem relação com previsão de recessões ou crises macrofinanceiras.",
+   "modelo": "kado:kado",
+   "provedor": "kado"
+  },
+  "T1": {
+   "pertinente": false,
+   "horizonte_longo": false,
+   "evento": "outro",
+   "motivo": "Estudo clínico de enfermagem em paciente com doença pulmonar, sem relação com economia.",
+   "modelo": "agnes:agnes-3.0-flash",
+   "provedor": "agnes"
   }
  },
  "N0433": {
@@ -11633,12 +11665,20 @@
  },
  "N0551": {
   "T2": {
+   "pertinente": true,
+   "horizonte_longo": false,
+   "evento": "crise_financeira",
+   "motivo": "Investiga transbordamentos e interconexões entre ativos DeFi, commodities e mercados islâmicos durante crises, mas sem horizonte de 24 a 48 meses.",
+   "modelo": "kado:kado",
+   "provedor": "kado"
+  },
+  "T1": {
    "pertinente": false,
    "horizonte_longo": false,
-   "evento": "outro",
-   "motivo": "Analisa spillovers de volatilidade entre ativos durante crises, sem foco em indicadores antecedentes ou previsao de recessoes macrofinanceiras.",
-   "modelo": "xkiro:qwen/qwen3.8-max:free",
-   "provedor": "xkiro"
+   "evento": "preco_de_ativo_ou_imovel",
+   "motivo": "Foca em dinâmicas de volatilidade e precificação de ativos específicos durante crises, sem abordar antecedência macro.",
+   "modelo": "agnes:agnes-3.0-flash",
+   "provedor": "agnes"
   }
  },
  "N0553": {
@@ -12060,9 +12100,17 @@
    "pertinente": false,
    "horizonte_longo": false,
    "evento": "outro",
-   "motivo": "Estudo sobre predição de genes, sem relação com macroeconomia.",
-   "modelo": "apisfreellm:free-ai",
-   "provedor": "apisfreellm"
+   "motivo": "Papel sobre bioinformática e predição de genes, totalmente fora da área de economia.",
+   "modelo": "agnes:agnes-3.0-flash",
+   "provedor": "agnes"
+  },
+  "T2": {
+   "pertinente": false,
+   "horizonte_longo": false,
+   "evento": "outro",
+   "motivo": "Trata de programa de predição de genes, tema biológico sem relação com crises macroeconômicas.",
+   "modelo": "kado:kado",
+   "provedor": "kado"
   }
  },
  "N0835": {
@@ -12070,9 +12118,17 @@
    "pertinente": false,
    "horizonte_longo": false,
    "evento": "outro",
-   "motivo": "Estudo sobre seleção de genes para classificação de câncer, sem relação com macroeconomia.",
-   "modelo": "apisfreellm:free-ai",
-   "provedor": "apisfreellm"
+   "motivo": "Estudo de seleção de genes e classificação em microarrays de câncer, sem relação com macroeconomia.",
+   "modelo": "agnes:agnes-3.0-flash",
+   "provedor": "agnes"
+  },
+  "T2": {
+   "pertinente": false,
+   "horizonte_longo": false,
+   "evento": "outro",
+   "motivo": "Seleção de genes e classificação de câncer via aprendizado de máquina, sem relação com previsão de recessões ou crises.",
+   "modelo": "kado:kado",
+   "provedor": "kado"
   }
  },
  "N0836": {
@@ -12080,9 +12136,17 @@
    "pertinente": false,
    "horizonte_longo": false,
    "evento": "outro",
-   "motivo": "Estudo sobre predição de traços discretos em gado, sem relação com macroeconomia.",
-   "modelo": "apisfreellm:free-ai",
-   "provedor": "apisfreellm"
+   "motivo": "Papel sobre seleção genômica em animais para traços discretos, fora do escopo econômico.",
+   "modelo": "agnes:agnes-3.0-flash",
+   "provedor": "agnes"
+  },
+  "T2": {
+   "pertinente": false,
+   "horizonte_longo": false,
+   "evento": "outro",
+   "motivo": "Predição genômica de traços discretos em pecuária, sem relação com crises macrofinanceiras.",
+   "modelo": "kado:kado",
+   "provedor": "kado"
   }
  },
  "N0837": {
@@ -12109,6 +12173,14 @@
    "horizonte_longo": false,
    "evento": "outro",
    "motivo": "Análise geoespacial de enchentes, sem relação com recessão ou crise macrofinanceira.",
+   "modelo": "apisfreellm:free-ai",
+   "provedor": "apisfreellm"
+  },
+  "T2": {
+   "pertinente": false,
+   "horizonte_longo": false,
+   "evento": "outro",
+   "motivo": "Estudo sobre inundações locais no Bihar usando dados satelitais, sem ligação com recessão ou crise macrofinanceira.",
    "modelo": "apisfreellm:free-ai",
    "provedor": "apisfreellm"
   }
@@ -12607,6 +12679,14 @@
    "motivo": "Atualizacao de previsao de curto prazo para 2009, sem analise de indicadores antecedentes de longo horizonte.",
    "modelo": "inferall:nvidia/nemotron-3.5-super-vl-120b-a12b",
    "provedor": "inferall"
+  },
+  "T2": {
+   "pertinente": true,
+   "horizonte_longo": false,
+   "evento": "recessao",
+   "motivo": "Atualização de projeções do PIB global e contração econômica em 2009, indicando recessão iminente/ativa.",
+   "modelo": "apisfreellm:free-ai",
+   "provedor": "apisfreellm"
   }
  },
  "N0847": {
@@ -12617,6 +12697,14 @@
    "motivo": "Versao bilingue do mesmo relatorio de previsao de curto prazo, sem foco em antecedencia de 24-48 meses.",
    "modelo": "inferall:nvidia/nemotron-3.5-super-vl-120b-a12b",
    "provedor": "inferall"
+  },
+  "T2": {
+   "pertinente": true,
+   "horizonte_longo": false,
+   "evento": "recessao",
+   "motivo": "Atualização de projeções do PIB global e contração econômica em 2009, indicando recessão iminente/ativa.",
+   "modelo": "apisfreellm:free-ai",
+   "provedor": "apisfreellm"
   }
  },
  "N0850": {
@@ -12663,6 +12751,14 @@
    "motivo": "Analisa indicadores de liquidez e spreads, sem vinculo direto com previsao de recessoes ou crises macrofinanceiras.",
    "modelo": "inferall:nvidia/nemotron-3.5-super-vl-120b-a12b",
    "provedor": "inferall"
+  },
+  "T2": {
+   "pertinente": true,
+   "horizonte_longo": false,
+   "evento": "crise_financeira",
+   "motivo": "Análise de indicadores de liquidez e prêmios de risco como determinantes de spreads e oportunidades de crescimento, relevantes para vulnerabilidades macrofinanceiras.",
+   "modelo": "apisfreellm:free-ai",
+   "provedor": "apisfreellm"
   }
  },
  "N0856": {
@@ -13159,6 +13255,14 @@
    "motivo": "Estudo sobre sistema de informacao de saude com tecnologias moveis, sem relacao com previsao de recessoes ou crises macrofinanceiras.",
    "modelo": "nvidia:nvidia/nemotron-3-ultra-550b-a55b",
    "provedor": "nvidia"
+  },
+  "T2": {
+   "pertinente": false,
+   "horizonte_longo": false,
+   "evento": "outro",
+   "motivo": "Implementação de sistema de gestão de saúde com tecnologias móveis, tema não econômico e sem relação com antecipação de crises.",
+   "modelo": "apisfreellm:free-ai",
+   "provedor": "apisfreellm"
   }
  },
  "N0958": {
@@ -14159,6 +14263,14 @@
    "motivo": "Previsão de curto prazo de velocidade do vento para energia eólica, sem relação com recessão ou crise macrofinanceira.",
    "modelo": "tokenharbor:deepseek-v4.1-flash:free",
    "provedor": "tokenharbor"
+  },
+  "T2": {
+   "pertinente": false,
+   "horizonte_longo": false,
+   "evento": "outro",
+   "motivo": "Modelo de previsão de curto prazo de velocidade do vento para energia eólica, sem ligação com recessão ou crise macrofinanceira.",
+   "modelo": "apisfreellm:free-ai",
+   "provedor": "apisfreellm"
   }
  },
  "N1210": {
@@ -14187,6 +14299,14 @@
    "motivo": "Sistema de alerta precoce para ondas de calor e mortalidade, tema não econômico.",
    "modelo": "tokenharbor:deepseek-v4.1-flash:free",
    "provedor": "tokenharbor"
+  },
+  "T2": {
+   "pertinente": false,
+   "horizonte_longo": false,
+   "evento": "outro",
+   "motivo": "Sistema de alerta precoce para ondas de calor mortais em áreas urbanas, foco em saúde pública e mortalidade, não em crise macroeconômica.",
+   "modelo": "apisfreellm:free-ai",
+   "provedor": "apisfreellm"
   }
  },
  "N1219": {
@@ -14233,6 +14353,14 @@
    "motivo": "Trata de dívida pública elevada e risco de duração em intermediários financeiros alavancados, vulnerabilidade macrofinanceira, sem horizonte plurianual.",
    "modelo": "tokenharbor:deepseek-v4.1-flash:free",
    "provedor": "tokenharbor"
+  },
+  "T2": {
+   "pertinente": true,
+   "horizonte_longo": false,
+   "evento": "crise_soberana",
+   "motivo": "Discussão sobre o papel do balanço do banco central em um mundo de alta dívida pública, relacionando risco de inadimplência e restrições de alavancagem de intermediários financeiros.",
+   "modelo": "apisfreellm:free-ai",
+   "provedor": "apisfreellm"
   }
  },
  "N1224": {
@@ -14258,9 +14386,17 @@
    "pertinente": false,
    "horizonte_longo": false,
    "evento": "outro",
-   "motivo": "Avaliação do setor financeiro de Marrocos com foco em estabilidade e desenvolvimento, documento de avaliação sem foco em antecipação de crises.",
-   "modelo": "tokenharbor:deepseek-v4.1-flash:free",
-   "provedor": "tokenharbor"
+   "motivo": "Avaliacao setorial do sistema financeiro do Marrocos, sem foco em indicadores antecedentes de crises ou recessoes.",
+   "modelo": "crowllm:nemotron-3-ultra-550b-a55b:free",
+   "provedor": "crowllm"
+  },
+  "T2": {
+   "pertinente": false,
+   "horizonte_longo": false,
+   "evento": "outro",
+   "motivo": "Avaliacao setorial do sistema financeiro de Marrocos (documento administrativo), sem foco em indicadores antecedentes de recessoes ou crises macrofinanceiras.",
+   "modelo": "nvidia:nvidia/nemotron-3-ultra-550b-a55b",
+   "provedor": "nvidia"
   }
  },
  "N0891": {
@@ -17435,8 +17571,16 @@
   "T2": {
    "pertinente": false,
    "horizonte_longo": false,
+   "evento": "outro",
+   "motivo": "Estudo sobre liberalizacao financeira e volatilidade de retornos de acoes em mercados emergentes, sem ligacao com previsao de recessoes ou crises macrofinanceiras.",
+   "modelo": "nvidia:nvidia/nemotron-3-ultra-550b-a55b",
+   "provedor": "nvidia"
+  },
+  "T1": {
+   "pertinente": false,
+   "horizonte_longo": false,
    "evento": "preco_de_ativo_ou_imovel",
-   "motivo": "Estudo sobre efeito da liberalizacao financeira na volatilidade de retornos de acoes, sem ligacao com previsao de recessao ou crise macrofinanceira.",
+   "motivo": "Estudo sobre liberalizacao financeira e volatilidade de retornos de acoes, sem ligacao com previsao de recessoes ou crises macrofinanceiras.",
    "modelo": "crowllm:nemotron-3-ultra-550b-a55b:free",
    "provedor": "crowllm"
   }
@@ -17464,7 +17608,15 @@
    "pertinente": false,
    "horizonte_longo": false,
    "evento": "outro",
-   "motivo": "Relatorio de perspectivas economicas globais e pos-conflito, sem analise de indicadores antecedentes de crises.",
+   "motivo": "Relatorio sobre reconstrucao pos-conflito no MENA e perspectivas macroeconomicas globais, sem analise de indicadores antecedentes de crises.",
+   "modelo": "nvidia:nvidia/nemotron-3-ultra-550b-a55b",
+   "provedor": "nvidia"
+  },
+  "T1": {
+   "pertinente": false,
+   "horizonte_longo": false,
+   "evento": "outro",
+   "motivo": "Relatorio macroeconomico sobre reconstrucao pos-conflito e perspectivas de crescimento, nao trata de indicadores antecedentes.",
    "modelo": "crowllm:nemotron-3-ultra-550b-a55b:free",
    "provedor": "crowllm"
   }
@@ -17491,8 +17643,16 @@
   "T2": {
    "pertinente": false,
    "horizonte_longo": false,
+   "evento": "outro",
+   "motivo": "Analise microeconomica do efeito do Debt Service Ratio na aprovacao de credito imobiliario na Indonesia, sem vinculo com crises macrofinanceiras.",
+   "modelo": "nvidia:nvidia/nemotron-3-ultra-550b-a55b",
+   "provedor": "nvidia"
+  },
+  "T1": {
+   "pertinente": false,
+   "horizonte_longo": false,
    "evento": "preco_de_ativo_ou_imovel",
-   "motivo": "Estudo microeconomico sobre efeito do DSR na aprovacao de financiamento imobiliario na Indonesia, sem ligacao macrofinanceira.",
+   "motivo": "Analise microeconomica do efeito do DSR na aprovacao de credito imobiliario na Indonesia, sem dimensao macrofinanceira.",
    "modelo": "crowllm:nemotron-3-ultra-550b-a55b:free",
    "provedor": "crowllm"
   }
@@ -17502,7 +17662,15 @@
    "pertinente": false,
    "horizonte_longo": false,
    "evento": "outro",
-   "motivo": "Analise do efeito da politica monetaria nao convencional do BCE no desempenho de firmas gregas durante a crise, nao sobre indicadores antecedentes.",
+   "motivo": "Estudo sobre impacto da politica monetaria nao convencional do BCE no desempenho de firmas gregas durante a crise, nao sobre indicadores antecedentes.",
+   "modelo": "nvidia:nvidia/nemotron-3-ultra-550b-a55b",
+   "provedor": "nvidia"
+  },
+  "T1": {
+   "pertinente": false,
+   "horizonte_longo": false,
+   "evento": "crise_financeira",
+   "motivo": "Examina impacto da politica monetaria do BCE no desempenho de firmas durante a crise, nao indicadores antecedentes.",
    "modelo": "crowllm:nemotron-3-ultra-550b-a55b:free",
    "provedor": "crowllm"
   }
@@ -19564,9 +19732,17 @@
    "pertinente": false,
    "horizonte_longo": false,
    "evento": "outro",
-   "motivo": "Trata de liderança organizacional e retenção de funcionários, sem relação com recessões ou crises macrofinanceiras.",
-   "modelo": "flopmesh:qwen/qwen2.5-14b-instruct",
-   "provedor": "flopmesh"
+   "motivo": "Estudo de comportamento organizacional em salao de beleza, fora do escopo economico.",
+   "modelo": "crowllm:nemotron-3-ultra-550b-a55b:free",
+   "provedor": "crowllm"
+  },
+  "T2": {
+   "pertinente": false,
+   "horizonte_longo": false,
+   "evento": "outro",
+   "motivo": "Pesquisa em gestao de pessoas (lideranca servidora e rotatividade) em salao de beleza, tema nao economico.",
+   "modelo": "nvidia:nvidia/nemotron-3-ultra-550b-a55b",
+   "provedor": "nvidia"
   }
  },
  "N0057": {
@@ -19844,9 +20020,17 @@
    "pertinente": false,
    "horizonte_longo": false,
    "evento": "outro",
-   "motivo": "Tema sobre artes plásticas e política, sem relação com economia ou crises macrofinanceiras.",
-   "modelo": "xkiro:qwen/qwen3.8-max:free",
-   "provedor": "xkiro"
+   "motivo": "Tese sobre artes plasticas e participacao politica no Brasil, tema nao economico.",
+   "modelo": "crowllm:nemotron-3-ultra-550b-a55b:free",
+   "provedor": "crowllm"
+  },
+  "T2": {
+   "pertinente": false,
+   "horizonte_longo": false,
+   "evento": "outro",
+   "motivo": "Trabalho sobre artes plasticas e participacao politica no Brasil nos anos 60/70, tema nao economico.",
+   "modelo": "nvidia:nvidia/nemotron-3-ultra-550b-a55b",
+   "provedor": "nvidia"
   }
  },
  "N0140": {
@@ -19854,9 +20038,17 @@
    "pertinente": false,
    "horizonte_longo": false,
    "evento": "outro",
-   "motivo": "Trata de alerta precoce para desastres de inundação, não de crises macroeconômicas ou financeiras.",
-   "modelo": "xkiro:qwen/qwen3.8-max:free",
-   "provedor": "xkiro"
+   "motivo": "Sistema de alerta antecipado de desastres naturais (enchentes) baseado em IA, nao crises macrofinanceiras.",
+   "modelo": "crowllm:nemotron-3-ultra-550b-a55b:free",
+   "provedor": "crowllm"
+  },
+  "T2": {
+   "pertinente": false,
+   "horizonte_longo": false,
+   "evento": "outro",
+   "motivo": "Estudo sobre sistemas de alerta precoce de desastres naturais (enchentes) usando inteligencia artificial, tema nao economico.",
+   "modelo": "nvidia:nvidia/nemotron-3-ultra-550b-a55b",
+   "provedor": "nvidia"
   }
  },
  "N0144": {
@@ -19864,9 +20056,17 @@
    "pertinente": false,
    "horizonte_longo": false,
    "evento": "outro",
-   "motivo": "Discussão histórica sobre atuação estatal e política fiscal no Brasil, sem foco em previsão ou antecipação de recessões ou crises.",
-   "modelo": "xkiro:qwen/qwen3.8-max:free",
-   "provedor": "xkiro"
+   "motivo": "Estudo sobre atuação estatal e política fiscal sem foco em antecipacao de recessao ou crise macrofinanceira.",
+   "modelo": "flm:auto",
+   "provedor": "flm"
+  },
+  "T2": {
+   "pertinente": false,
+   "horizonte_longo": false,
+   "evento": "outro",
+   "motivo": "Trata da atuação estatal e da política fiscal entre FHC e Dilma, sem previsão, antecipação ou datação de recessões ou crises macrofinanceiras.",
+   "modelo": "kilo:upstage/solar-mini-4-5-free",
+   "provedor": "kilo"
   }
  },
  "N0149": {
@@ -19928,9 +20128,17 @@
    "pertinente": false,
    "horizonte_longo": false,
    "evento": "outro",
-   "motivo": "Texto institucional descritivo sobre centro de estudos monetários e bancários, sem análise de previsão ou antecipação de crises.",
-   "modelo": "xkiro:qwen/qwen3.8-max:free",
-   "provedor": "xkiro"
+   "motivo": "Descricao institucional do Centro de Estudos; nao contem analise de indicadores antecedentes de crise.",
+   "modelo": "flm:auto",
+   "provedor": "flm"
+  },
+  "T2": {
+   "pertinente": false,
+   "horizonte_longo": false,
+   "evento": "outro",
+   "motivo": "É uma descrição institucional do ICMB e de sua série de publicações, sem conteúdo sobre antecedência de crises ou vulnerabilidades macrofinanceiras.",
+   "modelo": "kilo:upstage/solar-mini-4-5-free",
+   "provedor": "kilo"
   }
  },
  "N0162": {
@@ -24130,11 +24338,19 @@
  "N0954": {
   "T2": {
    "pertinente": true,
-   "horizonte_longo": true,
+   "horizonte_longo": false,
    "evento": "outro",
-   "motivo": "Analisa o ciclo econômico em longo prazo e indicadores macroeconômicos, mas não especifica previsão ou datação de recessões/crises em 24-48 meses.",
+   "motivo": "Examina políticas monetárias não convencionais e o ciclo econômico, incluindo fases e indicadores macroeconômicos, sem indicar explicitamente previsão ou antecipação de recessões/crises em 24 a 48 mes",
    "modelo": "kilo:upstage/solar-mini-4-5-free",
    "provedor": "kilo"
+  },
+  "T1": {
+   "pertinente": true,
+   "horizonte_longo": true,
+   "evento": "crise_financeira",
+   "motivo": "Examina efeito de politica monetaria no convencional no ciclo economico, com correlacao com indicadores macroeconomicos chave.",
+   "modelo": "flm:auto",
+   "provedor": "flm"
   }
  },
  "N0956": {
@@ -24160,9 +24376,17 @@
    "pertinente": false,
    "horizonte_longo": false,
    "evento": "preco_de_ativo_ou_imovel",
-   "motivo": "Trata de implementação de modelos de precificação de opções com retornos previsíveis, sem ligação com previsão de recessões ou crises macrofinanceiras.",
+   "motivo": "Trata da implementação de modelos de precificação de opções com retornos previsíveis, sem ligação com previsão de recessões ou crises macrofinanceiras.",
    "modelo": "kilo:upstage/solar-mini-4-5-free",
    "provedor": "kilo"
+  },
+  "T1": {
+   "pertinente": false,
+   "horizonte_longo": false,
+   "evento": "outro",
+   "motivo": "Foco em implementacao de modelos de precificacao de opcoes; nao liga recessao ou crise macro.",
+   "modelo": "flm:auto",
+   "provedor": "flm"
   }
  },
  "N0960": {
@@ -24170,9 +24394,17 @@
    "pertinente": true,
    "horizonte_longo": false,
    "evento": "crise_financeira",
-   "motivo": "O título indica indicadores de alerta para crise financeira e modelos de preço do ouro, mas não há resumo para avaliar horizonte ou antecedência.",
+   "motivo": "O título indica indicadores de alerta para crise financeira e modelos dinâmicos de preço do ouro, associando-se a vulnerabilidades/antecedentes de crise, embora não haja resumo para confirmar horizont",
    "modelo": "kilo:upstage/solar-mini-4-5-free",
    "provedor": "kilo"
+  },
+  "T1": {
+   "pertinente": true,
+   "horizonte_longo": false,
+   "evento": "crise_financeira",
+   "motivo": "Indicadores de alerta precoce para crise financeira e mudanca dinamica de modelos de precificacao de ouro, embora sem resumo detalhado.",
+   "modelo": "flm:auto",
+   "provedor": "flm"
   }
  },
  "N0961": {
@@ -24180,9 +24412,17 @@
    "pertinente": true,
    "horizonte_longo": false,
    "evento": "outro",
-   "motivo": "O título trata de sinais de alerta precoces, provavelmente relacionados a crises, mas sem resumo para confirmar escopo ou horizonte.",
+   "motivo": "O título trata de sinais de alerta precoces, temas diretamente relacionados à antecipação de crises, mas sem resumo para confirmar escopo ou horizonte de 24 a 48 meses.",
    "modelo": "kilo:upstage/solar-mini-4-5-free",
    "provedor": "kilo"
+  },
+  "T1": {
+   "pertinente": true,
+   "horizonte_longo": false,
+   "evento": "crise_financeira",
+   "motivo": "Tema sobre sinais de alerta precoce para crises, alinhado com o objetivo da revisao.",
+   "modelo": "flm:auto",
+   "provedor": "flm"
   }
  },
  "N0964": {
@@ -24514,9 +24754,17 @@
    "pertinente": true,
    "horizonte_longo": false,
    "evento": "crise_financeira",
-   "motivo": "Modela fricções financeiras e política monetária não convencional em economias emergentes, identificando vulnerabilidades no setor bancário e empréstimos externos que podem preceder crises.",
-   "modelo": "apisfreellm:free-ai",
-   "provedor": "apisfreellm"
+   "motivo": "Analisa fricções financeiras e política monetária em economias emergentes, abordando vulnerabilidades e dinâmica financeira, mas sem indicar avaliação de antecedência de 24 a 48 meses.",
+   "modelo": "kilo:upstage/solar-mini-4-5-free",
+   "provedor": "kilo"
+  },
+  "T1": {
+   "pertinente": true,
+   "horizonte_longo": true,
+   "evento": "crise_financeira",
+   "motivo": "Analisa friccoes financeiras e politica monetaria em economias emergentes, relevante para indicadores antecedentes de crise.",
+   "modelo": "flm:auto",
+   "provedor": "flm"
   }
  },
  "N1015": {
@@ -28626,11 +28874,19 @@
  "N1391": {
   "T2": {
    "pertinente": true,
+   "horizonte_longo": true,
+   "evento": "outro",
+   "motivo": "O título indica previsão de crescimento real e probabilidade de recessão na zona do euro usando a curva de juros, o que se alinha a antecedência de recessão, possivelmente em horizonte de 2 a 4 anos.",
+   "modelo": "kilo:upstage/solar-mini-4-5-free",
+   "provedor": "kilo"
+  },
+  "T1": {
+   "pertinente": true,
    "horizonte_longo": false,
    "evento": "recessao",
-   "motivo": "Título indica previsão de crescimento real e probabilidade de recessão na área do euro via yield spread, sem resumo para confirmar horizonte longo.",
-   "modelo": "kado:kado",
-   "provedor": "kado"
+   "motivo": "Usa spread de rendas para prever crescimento real e probabilidade de recessao na area do Euro.",
+   "modelo": "flm:auto",
+   "provedor": "flm"
   }
  },
  "N1400": {
@@ -28638,19 +28894,35 @@
    "pertinente": false,
    "horizonte_longo": false,
    "evento": "preco_de_ativo_ou_imovel",
-   "motivo": "Trata de previsibilidade de retornos de ações sem ligação com recessão ou crise macrofinanceira.",
-   "modelo": "kado:kado",
-   "provedor": "kado"
+   "motivo": "Foco em previsão de retornos de ações em curto/médio prazo, sem relação direta com recessão ou crise macrofinanceira.",
+   "modelo": "mistral:ministral-14b-latest",
+   "provedor": "mistral"
+  },
+  "T1": {
+   "pertinente": false,
+   "horizonte_longo": false,
+   "evento": "preco_de_ativo_ou_imovel",
+   "motivo": "Foca em previsao de retornos de acoes por indicadores como yield spread e dividend yield, sem ligar a previsao a recessoes ou crises macrofinanceiras.",
+   "modelo": "inferway:qwen/qwen4-35b-a3b-uncensored",
+   "provedor": "inferway"
   }
  },
  "N1407": {
   "T2": {
    "pertinente": false,
    "horizonte_longo": false,
-   "evento": "outro",
-   "motivo": "Revisão sobre previsão de volatilidade de ativos, sem relação com antecipação de recessões ou crises macrofinanceiras.",
-   "modelo": "kado:kado",
-   "provedor": "kado"
+   "evento": "preco_de_ativo_ou_imovel",
+   "motivo": "Estudo sobre previsão de volatilidade de ativos financeiros, sem análise de antecedentes de recessões ou crises macroeconômicas.",
+   "modelo": "mistral:ministral-14b-latest",
+   "provedor": "mistral"
+  },
+  "T1": {
+   "pertinente": false,
+   "horizonte_longo": false,
+   "evento": "preco_de_ativo_ou_imovel",
+   "motivo": "Revisao sobre metodos de IA/ML para prever volatilidade realizada e implícita, sem vinculo com antecedencia de recessoes ou crises macrofinanceiras.",
+   "modelo": "inferway:qwen/qwen4-35b-a3b-uncensored",
+   "provedor": "inferway"
   }
  },
  "N1409": {
@@ -28658,9 +28930,17 @@
    "pertinente": false,
    "horizonte_longo": false,
    "evento": "outro",
-   "motivo": "Previsão de empresas zumbis individuais no setor de turismo, sem ligação com crises macrofinanceiras agregadas.",
-   "modelo": "kado:kado",
-   "provedor": "kado"
+   "motivo": "Análise de falência de empresas individuais (zombies) no setor turístico, sem ligação com crises macrofinanceiras ou recessões.",
+   "modelo": "mistral:ministral-14b-latest",
+   "provedor": "mistral"
+  },
+  "T1": {
+   "pertinente": false,
+   "horizonte_longo": false,
+   "evento": "outro",
+   "motivo": "Trata de predicao de empresas-zumbi em PYMEs do setor de turismo espanhol, sem conexao macrofinanceira com recessoes ou crises.",
+   "modelo": "inferway:qwen/qwen4-35b-a3b-uncensored",
+   "provedor": "inferway"
   }
  },
  "N1626": {
@@ -30396,9 +30676,17 @@
    "pertinente": false,
    "horizonte_longo": false,
    "evento": "outro",
-   "motivo": "Analisa a Iniciativa Cinturão e Rota na América Latina sem relação com previsão ou antecipação de recessões ou crises macrofinanceiras.",
-   "modelo": "xkiro:qwen/qwen3.8-max-preview:free",
-   "provedor": "xkiro"
+   "motivo": "Analisa a Iniciativa do Cinturao e Rota na America Latina e previsoes de cooperacao em infraestrutura, sem foco em recessoes ou crises macroeconomicas.",
+   "modelo": "inferway:qwen/qwen4-35b-a3b-uncensored",
+   "provedor": "inferway"
+  },
+  "T2": {
+   "pertinente": false,
+   "horizonte_longo": false,
+   "evento": "outro",
+   "motivo": "Discussão sobre cooperação infraestrutural China-Latinoamérica, sem análise de indicadores antecedentes de crises ou recessões.",
+   "modelo": "mistral:ministral-14b-latest",
+   "provedor": "mistral"
   }
  },
  "N1666": {
