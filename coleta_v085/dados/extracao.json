@@ -72111,6 +72111,42 @@
     "zai:glm-4.7-flash HTTP 429: {\"error\":{\"code\":\"1305\",\"message\":\"The service may be temporarily overloaded, pl"
    ],
    "nivel": "resumo"
+  },
+  "B": {
+   "dados": {
+    "trata_do_tema": false,
+    "pais_amostra": null,
+    "periodo_amostra": null,
+    "evento": {
+     "valor": "outro",
+     "trecho": "We analyze conventional and unconventional monetary policies in a dynamic small open-economy model with financial frictions.",
+     "local": "Resumo",
+     "trecho_verificado": true,
+     "usar_como_evidencia": true
+    },
+    "definicao_evento": null,
+    "indicadores": [],
+    "metodo": {
+     "valor": "modelo dinamico de pequena economia aberta com fricoes financeiras",
+     "trecho": "We analyze conventional and unconventional monetary policies in a dynamic small open-economy model with financial frictions.",
+     "local": "Resumo",
+     "trecho_verificado": true,
+     "usar_como_evidencia": true
+    },
+    "desempenho": null,
+    "fora_da_amostra": null,
+    "serve_24_48m": "nao",
+    "justificativa_horizonte": null,
+    "_titulo": "Financial Frictions and Unconventional Monetary Policy in Emerging Economies",
+    "evento_normalizado": "outro",
+    "ajustes_codigo": [],
+    "_trechos": 2,
+    "_trechos_ok": 2
+   },
+   "modelo": "kado:kado",
+   "provedor": "kado",
+   "erros": [],
+   "nivel": "resumo"
   }
  },
  "N0954": {
@@ -72154,6 +72190,57 @@
    "modelo": "plugsky:plugsky-lite",
    "provedor": "plugsky",
    "erros": [],
+   "nivel": "resumo"
+  },
+  "B": {
+   "dados": {
+    "trata_do_tema": true,
+    "pais_amostra": null,
+    "periodo_amostra": null,
+    "evento": {
+     "valor": "recessao",
+     "trecho": "El primer análisis estadístico evalúa la relación entre las recesiones económicas y la curva de tipos de interés de una economía",
+     "local": "[p.1]",
+     "trecho_verificado": true,
+     "usar_como_evidencia": true
+    },
+    "definicao_evento": null,
+    "indicadores": [
+     {
+      "nome": "curva de tipos de interés",
+      "antecedencia_meses": null,
+      "horizonte_classe": "HX",
+      "trecho": "La capacidad predictiva de recesión según la curva de tipos nos indica que las acciones de los bancos centrales les da poder para influir en el ciclo de corto plazo.",
+      "local": "[p.1]",
+      "trecho_verificado": true,
+      "usar_como_evidencia": true
+     },
+     {
+      "nome": "bonos",
+      "antecedencia_meses": null,
+      "horizonte_classe": "HX",
+      "trecho": "es por ello que hacemos referencia a los bonos como un indicador de saturación de la economía.",
+      "local": "[p.1]",
+      "trecho_verificado": true,
+      "usar_como_evidencia": true
+     }
+    ],
+    "metodo": null,
+    "desempenho": null,
+    "fora_da_amostra": null,
+    "serve_24_48m": "nao_informado",
+    "justificativa_horizonte": null,
+    "_titulo": "Impacto de la política monetaria no convencional sobre el ciclo económico",
+    "evento_normalizado": "recessao",
+    "ajustes_codigo": [],
+    "_trechos": 3,
+    "_trechos_ok": 3
+   },
+   "modelo": "apisfreellm:free-ai",
+   "provedor": "apisfreellm",
+   "erros": [
+    "inferway:qwen/qwen4-35b-a3b-uncensored resposta invalida: falta trata_do_tema"
+   ],
    "nivel": "resumo"
   }
  },
@@ -72258,6 +72345,106 @@
    },
    "modelo": "tokenharbor:deepseek-v4.1-flash:free",
    "provedor": "tokenharbor",
+   "erros": [],
+   "nivel": "texto_completo_recortado"
+  },
+  "B": {
+   "dados": {
+    "trata_do_tema": true,
+    "pais_amostra": {
+     "valor": "Euro area (aggregate data for the Euro area)",
+     "trecho": "Using aggregate data for the Euro area over the period 1970:1 - 2000:4",
+     "local": "[p.2] ABSTRACT",
+     "trecho_verificado": true,
+     "usar_como_evidencia": true
+    },
+    "periodo_amostra": {
+     "valor": "1970:1 - 2000:4",
+     "trecho": "Using aggregate data for the Euro area over the period 1970:1 - 2000:4",
+     "local": "[p.2] ABSTRACT",
+     "trecho_verificado": true,
+     "usar_como_evidencia": true
+    },
+    "evento": {
+     "valor": "recessao",
+     "trecho": "Furthermore probit models that use the EMU and US yield spreads are successful in predicting EMU recessions.",
+     "local": "[p.2] ABSTRACT",
+     "trecho_verificado": true,
+     "usar_como_evidencia": true
+    },
+    "definicao_evento": {
+     "valor": "quarter t is in recession when it has negative growth and there are at least two consecutive quarters of negative growth in the window from t to t +4",
+     "trecho": "quarter t is in recession when it has negative growth and there are at least two consecutive quarters of negative growth in the window from t to t +4",
+     "local": "[p.14] Dating recessions",
+     "trecho_verificado": true,
+     "usar_como_evidencia": true
+    },
+    "indicadores": [
+     {
+      "nome": "term spread (EMU yield spread)",
+      "antecedencia_meses": null,
+      "horizonte_classe": "HX",
+      "trecho": "The best estimates were obtained with three lags on the EMU spread, twelve on the US spread and four lags on the lagged dependent variable.",
+      "local": "[p.14] 3.1 Probit specification",
+      "trecho_verificado": true,
+      "usar_como_evidencia": true
+     },
+     {
+      "nome": "US yield spread",
+      "antecedencia_meses": null,
+      "horizonte_classe": "HX",
+      "trecho": "The best estimates were obtained with three lags on the EMU spread, twelve on the US spread and four lags on the lagged dependent variable.",
+      "local": "[p.14] 3.1 Probit specification",
+      "trecho_verificado": true,
+      "usar_como_evidencia": true
+     },
+     {
+      "nome": "lagged dependent variable",
+      "antecedencia_meses": null,
+      "horizonte_classe": "HX",
+      "trecho": "The best estimates were obtained with three lags on the EMU spread, twelve on the US spread and four lags on the lagged dependent variable.",
+      "local": "[p.14] 3.1 Probit specification",
+      "trecho_verificado": true,
+      "usar_como_evidencia": true
+     }
+    ],
+    "metodo": {
+     "valor": "probit models using the EMU and US yield spreads",
+     "trecho": "Furthermore probit models that use the EMU and US yield spreads are successful in predicting EMU recessions.",
+     "local": "[p.2] ABSTRACT",
+     "trecho_verificado": true,
+     "usar_como_evidencia": true
+    },
+    "desempenho": {
+     "valor": "The models predict three quarters ahead major recessions during the sample period.",
+     "trecho": "The models predict three quarters ahead major recessions during the sample period.",
+     "local": "[p.15] 3.2 Empirical results",
+     "trecho_verificado": true,
+     "usar_como_evidencia": true
+    },
+    "fora_da_amostra": {
+     "valor": "sim",
+     "trecho": "We have also examined the “out-of-sample” prediction of future recessions and check whether the recession of 1992, when the EMS was disintegrated, could be predicted.",
+     "local": "[p.15] 3.2 Empirical results",
+     "trecho_verificado": false,
+     "usar_como_evidencia": false
+    },
+    "serve_24_48m": "nao",
+    "justificativa_horizonte": {
+     "valor": "The models predict three quarters ahead major recessions during the sample period.",
+     "trecho": "The models predict three quarters ahead major recessions during the sample period.",
+     "local": "[p.15] 3.2 Empirical results",
+     "trecho_verificado": true,
+     "usar_como_evidencia": true
+    },
+    "_titulo": "Predicting real growth and the probability of recession in the Euro area using the yield spread",
+    "evento_normalizado": "recessao",
+    "ajustes_codigo": [],
+    "_trechos": 11,
+    "_trechos_ok": 10
+   },
+   "modelo": "kilo:upstage/solar-mini-4-5-free",
+   "provedor": "kilo",
    "erros": [],
    "nivel": "texto_completo_recortado"
   }
@@ -72401,6 +72588,131 @@
     "sealion:aisingapore/Qwen-SEA-LION-v5-27B watchdog 60s exceeded",
     "sealion:aisingapore/Qwen-SEA-LION-v5-397B-A17B-Plus-NVFP4 watchdog 60s exceeded"
    ],
+   "nivel": "texto_completo_recortado"
+  },
+  "B": {
+   "dados": {
+    "trata_do_tema": true,
+    "pais_amostra": {
+     "valor": "20 economias avançadas (Australia, Bélgica, Canadá, Alemanha, Dinamarca, Espanha, Finlândia, França, Reino Unido, Grécia, Itália, Japão, Coreia do Sul, Países Baixos, Noruega, Portugal, Suécia, Singapura, Turquia e Estados Unidos)",
+     "trecho": "Using panel data on 20 advanced economies between the years 1980-2014, this essay investigates the relationship between public (government) and private (household and corporate) debt growth and economic growth.",
+     "local": "[p.2]",
+     "trecho_verificado": true,
+     "usar_como_evidencia": true
+    },
+    "periodo_amostra": {
+     "valor": "1980-2014",
+     "trecho": "Using panel data on 20 advanced economies between the years 1980-2014",
+     "local": "[p.2]",
+     "trecho_verificado": true,
+     "usar_como_evidencia": true
+    },
+    "evento": {
+     "valor": "crise_bancaria",
+     "trecho": "Increased debt can induce financial instability and crises through higher risk-taking and macroeconomic volatility (Arcand et al. 2015, Schularick and Taylor, 2012; and Rajan, 2005). Borrower’s ability to repay becomes progressively more sensitive to changes in income, sales and interest rates as debt levels increase.",
+     "local": "[p.9]",
+     "trecho_verificado": false,
+     "usar_como_evidencia": false
+    },
+    "definicao_evento": {
+     "valor": "Crise macrofinanceira definida como episódios de instabilidade financeira associados a alta volatilidade macroeconômica e risco de inadimplência, incluindo crises bancárias, cambiais, de dívida e inflação.",
+     "trecho": "The link between credit booms and financial instability can be explained by the failure of regulating the financial system (Schularick and Taylor, 2012). Lax regulation encourages higher risk-taking among actors (Rajan, 2005), and the quality of lending deteriorate as credit tend to go to weak public and private enterprises and the real estate market, feeding bubbles (Zagha and Nankani, 2005). This was seen both in the United States and in many European countries in connection to the financial crisis and the Eurozone crisis.",
+     "local": "[p.35]",
+     "trecho_verificado": true,
+     "usar_como_evidencia": true
+    },
+    "indicadores": [
+     {
+      "nome": "Crescimento da dívida pública (government debt growth)",
+      "antecedencia_meses": null,
+      "horizonte_classe": "HX",
+      "trecho": "The main finding is that public debt growth seems to pose a larger problem for economic growth in the short-term, while there should be a greater concern regarding household debt growth in the longer run.",
+      "local": "[p.2]",
+      "trecho_verificado": true,
+      "usar_como_evidencia": true
+     },
+     {
+      "nome": "Crescimento da dívida privada (private debt growth)",
+      "antecedencia_meses": null,
+      "horizonte_classe": "HX",
+      "trecho": "The main finding is that public debt growth seems to pose a larger problem for economic growth in the short-term, while there should be a greater concern regarding household debt growth in the longer run.",
+      "local": "[p.2]",
+      "trecho_verificado": true,
+      "usar_como_evidencia": true
+     },
+     {
+      "nome": "Crescimento da dívida de famílias (household debt growth)",
+      "antecedencia_meses": null,
+      "horizonte_classe": "HX",
+      "trecho": "Hence, also in the longer run, support is given to the theoretical channels pointing to a negative effect on growth. The positive effect from public debt on consumption growth confirms the third channel of impact – that higher public debt crowds out private investments in the longer run. This crowding-out effect is likely captured in the stronger negative effect on growth from private debt. Hence, higher private consumption crowds out private savings, which reduces resources available for the corporate sector, in turn reducing investments and affecting capital accumulation negatively (as shown corporate debt affects growth negatively mainly through the capital channel).",
+      "local": "[p.30]",
+      "trecho_verificado": true,
+      "usar_como_evidencia": true
+     },
+     {
+      "nome": "Crescimento da dívida corporativa (corporate debt growth)",
+      "antecedencia_meses": null,
+      "horizonte_classe": "HX",
+      "trecho": "Similar, corporate debt affects growth negatively, mainly through the capital channel, however few robust results are found.",
+      "local": "[p.30]",
+      "trecho_verificado": true,
+      "usar_como_evidencia": true
+     },
+     {
+      "nome": "Crédito para setor privado não financeiro (credit to private non-financial sector)",
+      "antecedencia_meses": null,
+      "horizonte_classe": "HX",
+      "trecho": "The main explanatory variables of interest are public and private debt measured as total debt (both public and private debt), credit to private non-financial sector (total private debt), gross general government debt (total public debt), credit to households and credit to non-financial corporations.",
+      "local": "[p.11]",
+      "trecho_verificado": true,
+      "usar_como_evidencia": true
+     },
+     {
+      "nome": "Índice de crises (crisis index)",
+      "antecedencia_meses": null,
+      "horizonte_classe": "HX",
+      "trecho": "In reflection to the finding that debt accumulation relates to crises, which in turn relates to lower growth, this thesis controls for economic crises by including an index consisting of data on banking, currency, debt (domestic and external), and inflation crises developed by Reinhart and Rogoff (2009).",
+      "local": "[p.13]",
+      "trecho_verificado": false,
+      "usar_como_evidencia": false
+     }
+    ],
+    "metodo": {
+     "valor": "Modelo de dados em painel dinâmico com efeitos fixos de país e tempo, estimado por System GMM (SGMM) e OLS corrigido por viés (BOLS).",
+     "trecho": "In order to measure the effect of debt on growth, a dynamic panel data model with both fixed country and time effects is included. Accounting for dynamic processes, i.e. that the dependent variable rely on its past realizations, is suitable in growth models since the economic performance in a specific year should rely on the performance in previous year. The baseline model measures annual growth rates, capturing the short-term effect of debt on growth. As outlined in the theoretical part, the effect on growth can differ in the short- and long-term. Therefore, a long-term analysis is added by supplementing yearly data with seven non-overlapping five-year periods, in line with previous research (Checherita-Westphal and Rother, 2012).",
+     "local": "[p.12]",
+     "trecho_verificado": false,
+     "usar_como_evidencia": false
+    },
+    "desempenho": {
+     "valor": "Resultados significativos em curto prazo para dívida pública e em longo prazo para dívida de famílias, com impacto negativo no crescimento do PIB, capital e TFP. R² entre 30-60% em curto prazo e 30-50% em longo prazo.",
+     "trecho": "In conclusion, the results on the long-term are similar to the short-term analysis, even though some interesting differences stand out. Important to highlight is that there are fewer significant and robust results regarding long-term effects. [...] Considering public debt growth, there are still negative nonlinear effects on GDP, capital and TFP growth in the long run, however smaller and non-significant. Contrary to the short-term analysis, higher public debt growth is associated with higher household consumption growth. Once again, few significant and robust results are found for private debt growth. Notable is that household debt growth pose a larger problem for growth in the longer run compared to the short run. [...] Hence, in the short run, growth of public debt seems to be a bigger problem for growth, while on the longer run, a larger focus should be put on the effects from household debt growth.",
+     "local": "[p.30]",
+     "trecho_verificado": false,
+     "usar_como_evidencia": false
+    },
+    "fora_da_amostra": {
+     "valor": "nao_informado",
+     "trecho": null,
+     "local": null
+    },
+    "serve_24_48m": "parcial",
+    "justificativa_horizonte": {
+     "valor": "O estudo testa efeitos de curto prazo (anual) e longo prazo (médias de 5 anos não sobrepostas), mas não especifica explicitamente um horizonte de 24 a 48 meses. O longo prazo inclui janelas que abrangem esse intervalo.",
+     "trecho": "Therefore, a long-term analysis is added by supplementing yearly data with seven non-overlapping five-year periods, in line with previous research (Checherita-Westphal and Rother, 2012).",
+     "local": "[p.12]",
+     "trecho_verificado": false,
+     "usar_como_evidencia": false
+    },
+    "_titulo": "Government, Household and Corporate Debt - The Effect on Growth",
+    "evento_normalizado": "crise_bancaria",
+    "ajustes_codigo": [],
+    "_trechos": 13,
+    "_trechos_ok": 8
+   },
+   "modelo": "mistral:ministral-14b-latest",
+   "provedor": "mistral",
+   "erros": [],
    "nivel": "texto_completo_recortado"
   }
  }
