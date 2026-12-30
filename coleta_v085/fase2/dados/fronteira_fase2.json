@@ -1372,7 +1372,7 @@
   "motivo": "evidencia_24_48m",
   "falhas": {
    "nvidia": 1,
-   "sealion": 7,
+   "sealion": 8,
    "crowllm": 2,
    "zai": 3
   },
@@ -2004,7 +2004,7 @@
   },
   "motivo": "evidencia_24_48m",
   "falhas": {
-   "sealion": 6,
+   "sealion": 7,
    "zai": 1
   },
   "agregado": {
@@ -2519,7 +2519,7 @@
   "motivo": "evidencia_24_48m",
   "falhas": {
    "zai": 1,
-   "sealion": 4
+   "sealion": 5
   }
  },
  "N0539": {
@@ -2992,7 +2992,7 @@
   "motivo": "evidencia_24_48m",
   "falhas": {
    "zai": 1,
-   "sealion": 4
+   "sealion": 5
   }
  },
  "N0181": {
@@ -3542,7 +3542,7 @@
   "motivo": "evidencia_24_48m",
   "falhas": {
    "zai": 1,
-   "sealion": 4
+   "sealion": 5
   }
  },
  "N1532": {
@@ -3992,7 +3992,7 @@
   "motivo": "evidencia_24_48m",
   "falhas": {
    "zai": 1,
-   "sealion": 4,
+   "sealion": 5,
    "crowllm": 1
   }
  },
@@ -4452,7 +4452,7 @@
   "motivo": "evidencia_24_48m",
   "falhas": {
    "zai": 1,
-   "sealion": 4
+   "sealion": 5
   }
  },
  "N0605": {
@@ -5038,9 +5038,9 @@
   },
   "motivo": "evidencia_24_48m",
   "falhas": {
-   "sealion": 4,
+   "sealion": 5,
    "crowllm": 2,
-   "nvidia": 3
+   "nvidia": 4
   }
  },
  "N1712": {
@@ -5627,7 +5627,7 @@
    "zai": 1,
    "nvidia": 1,
    "crowllm": 1,
-   "sealion": 4
+   "sealion": 5
   }
  },
  "N1812": {
@@ -6197,7 +6197,7 @@
   },
   "motivo": "evidencia_24_48m",
   "falhas": {
-   "sealion": 2
+   "sealion": 3
   }
  },
  "N0301": {
@@ -9520,6 +9520,172 @@
     },
     "modelo": "crowllm:nemotron-3-ultra-550b-a55b:free",
     "nivel": "resumo"
+   },
+   "nvidia": {
+    "dados": {
+     "trata_do_tema": true,
+     "pais_amostra": {
+      "valor": "30 países",
+      "trecho": "panel of 30 countries from 1960 to 2012",
+      "local": "Resumo",
+      "trecho_verificado": true,
+      "usar_como_evidencia": true
+     },
+     "periodo_amostra": {
+      "valor": "1960-2012",
+      "trecho": "from 1960 to 2012",
+      "local": "Resumo",
+      "trecho_verificado": true,
+      "usar_como_evidencia": true
+     },
+     "evento": {
+      "valor": "outro",
+      "trecho": "predicts lower subsequent GDP growth, higher unemployment, and negative growth forecasting errors",
+      "local": "Resumo",
+      "trecho_verificado": true,
+      "usar_como_evidencia": true
+     },
+     "definicao_evento": {
+      "valor": "O estudo não define explicitamente recessão ou crise; prevê menor crescimento do PIB subsequente, maior desemprego e erros de previsão de crescimento negativos",
+      "trecho": "predicts lower subsequent GDP growth, higher unemployment, and negative growth forecasting errors",
+      "local": "Resumo",
+      "trecho_verificado": true,
+      "usar_como_evidencia": true
+     },
+     "indicadores": [
+      {
+       "nome": "household debt to GDP ratio",
+       "antecedencia_meses": null,
+       "horizonte_classe": "HX",
+       "trecho": "increase in the household debt to GDP ratio in the medium run predicts lower subsequent GDP growth",
+       "local": "Resumo",
+       "trecho_verificado": true,
+       "usar_como_evidencia": true
+      },
+      {
+       "nome": "low mortgage spreads",
+       "antecedencia_meses": null,
+       "horizonte_classe": "HX",
+       "trecho": "low mortgage spreads predict an increase in the household debt to GDP ratio and a decline in subsequent GDP growth",
+       "local": "Resumo",
+       "trecho_verificado": true,
+       "usar_como_evidencia": true
+      },
+      {
+       "nome": "global household debt cycle",
+       "antecedencia_meses": null,
+       "horizonte_classe": "HX",
+       "trecho": "global household debt cycle that partly predicts the severity of the global growth slowdown after 2007",
+       "local": "Resumo",
+       "trecho_verificado": true,
+       "usar_como_evidencia": true
+      }
+     ],
+     "metodo": {
+      "valor": "Painel de 30 países (1960-2012), variáveis instrumentais (spreads hipotecários) para testar hipótese de oferta de crédito",
+      "trecho": "panel of 30 countries from 1960 to 2012. Consistent with the 'credit supply hypothesis,' we show that low mortgage spreads predict an increase in the household debt to GDP ratio and a decline in subsequent GDP growth when used as an instrument",
+      "local": "Resumo",
+      "trecho_verificado": true,
+      "usar_como_evidencia": true
+     },
+     "desempenho": {
+      "valor": "Aumento da dívida das famílias/PIB prevê menor crescimento do PIB, maior desemprego, erros de previsão negativos; relação mais forte com restrições de política monetária; ciclo global de dívida prevê severidade da desaceleração pós-2007",
+      "trecho": "predicts lower subsequent GDP growth, higher unemployment, and negative growth forecasting errors. The negative relation between the change in household debt to GDP and subsequent output growth is stronger for countries that face stricter monetary policy constraints... global household debt cycle that partly predicts the severity of the global growth slowdown after 2007",
+      "local": "Resumo",
+      "trecho_verificado": false,
+      "usar_como_evidencia": false
+     },
+     "fora_da_amostra": null,
+     "serve_24_48m": "nao",
+     "justificativa_horizonte": {
+      "valor": "O estudo prevê menor crescimento do PIB no 'médio prazo' (não quantificado) e não testa explicitamente horizonte de 24-48 meses para recessão ou crise macrofinanceira; o evento previsto é desaceleração do crescimento, não recessão ou crise definida",
+      "trecho": "in the medium run predicts lower subsequent GDP growth",
+      "local": "Resumo",
+      "trecho_verificado": true,
+      "usar_como_evidencia": true
+     },
+     "causas_da_crise": [
+      "credito_bancos",
+      "juros_inflacao",
+      "cambio",
+      "empresas_familias"
+     ],
+     "anotacoes": [
+      {
+       "tipo": "surpresa",
+       "texto": "Surpreende que o ciclo global de dívida das famílias explique parte da severidade da desaceleração global pós-2007, sugerindo sincronização internacional além de fatores domésticos.",
+       "especulacao": true,
+       "trecho": "global household debt cycle that partly predicts the severity of the global growth slowdown after 2007",
+       "local": "Resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "mecanismo",
+       "texto": "O estudo descreve mecanismo onde aumento da dívida das famílias impulsiona boom de consumo seguido de reversão do déficit comercial quando importações colapsam.",
+       "especulacao": false,
+       "trecho": "A rise in the household debt to GDP ratio is contemporaneously associated with a consumption boom followed by a reversal in the trade deficit as imports collapse",
+       "local": "Resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "analogia",
+       "texto": "A hipótese de oferta de crédito (spreads hipotecários baixos) como instrumento lembra a crise de 2008, onde crédito fácil alimentou bolha imobiliária.",
+       "especulacao": true,
+       "trecho": "Consistent with the 'credit supply hypothesis,' we show that low mortgage spreads predict an increase in the household debt to GDP ratio",
+       "local": "Resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "pergunta_aberta",
+       "texto": "Não fica claro qual o horizonte exato do 'médio prazo' para a previsão de menor crescimento do PIB, nem se os resultados valem para prever recessões formais.",
+       "especulacao": true,
+       "trecho": "in the medium run predicts lower subsequent GDP growth",
+       "local": "Resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "ideia_indicador",
+       "texto": "A correlação do ciclo de dívida doméstico com o ciclo global poderia ser um indicador de vulnerabilidade sistêmica para monitoramento em tempo real.",
+       "especulacao": true,
+       "trecho": "Countries with a household debt cycle more correlated with the global household debt cycle experience a sharper decline in growth",
+       "local": "Resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "brasil",
+       "texto": "Para o Brasil, regime de câmbio menos flexível e endividamento externo amplificariam o efeito negativo da dívida das famílias no crescimento, conforme restrições de política monetária.",
+       "especulacao": true,
+       "trecho": "stronger for countries that face stricter monetary policy constraints as measured by a less flexible exchange rate regime, proximity to the zero lower bound, or more external borrowing",
+       "local": "Resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "se_verdade_entao",
+       "texto": "Se a dívida das famílias antecipa desacelerações mesmo sem crise bancária, políticas macroprudenciais deveriam focar no endividamento das famílias independentemente da saúde dos bancos.",
+       "especulacao": true,
+       "trecho": "The negative relation between the change in household debt to GDP and subsequent output growth is stronger for countries that face stricter monetary policy constraints",
+       "local": "Resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "sinal_cotidiano",
+       "texto": "Observar boom de consumo financiado por dívida e posterior queda nas importações pode sinalizar reversão do ciclo de endividamento das famílias.",
+       "especulacao": true,
+       "trecho": "consumption boom followed by a reversal in the trade deficit as imports collapse",
+       "local": "Resumo",
+       "trecho_verificado": true
+      }
+     ],
+     "_titulo": "Household Debt and Business Cycles Worldwide",
+     "evento_normalizado": "outro",
+     "ajustes_codigo": [],
+     "_trechos": 10,
+     "_trechos_ok": 9,
+     "_anot_trechos": 8,
+     "_anot_trechos_ok": 8
+    },
+    "modelo": "nvidia:nvidia/nemotron-3-ultra-550b-a55b",
+    "nivel": "resumo"
    }
   },
   "motivo": "evidencia_24_48m",
@@ -10427,7 +10593,7 @@
   "motivo": "evidencia_24_48m",
   "falhas": {
    "sealion": 1,
-   "crowllm": 4,
+   "crowllm": 5,
    "nvidia": 1
   }
  },
@@ -11556,6 +11722,174 @@
     },
     "modelo": "nvidia:nvidia/nemotron-3-ultra-550b-a55b",
     "nivel": "resumo"
+   },
+   "tokenharbor": {
+    "dados": {
+     "trata_do_tema": true,
+     "pais_amostra": {
+      "valor": "20 países",
+      "trecho": "This paper examines 102 financial crises in 20 countries",
+      "local": "Resumo",
+      "trecho_verificado": true,
+      "usar_como_evidencia": true
+     },
+     "periodo_amostra": null,
+     "evento": {
+      "valor": "crise_financeira",
+      "trecho": "This paper examines 102 financial crises in 20 countries and concludes that the Asian crises are not of a new variety.",
+      "local": "Resumo",
+      "trecho_verificado": true,
+      "usar_como_evidencia": true
+     },
+     "definicao_evento": {
+      "valor": "Crises financeiras cambiais e bancárias em economias em distress; o resumo não fornece definição operacional nem datação.",
+      "trecho": "Currency and Banking Crisis: The Early Warnings of Distress",
+      "local": "Título",
+      "trecho_verificado": false,
+      "usar_como_evidencia": false
+     },
+     "indicadores": [
+      {
+       "nome": "grau de fragilidade da economia",
+       "antecedencia_meses": null,
+       "horizonte_classe": "HX",
+       "trecho": "making the degree of fragility of the economy a useful indicator of future crises",
+       "local": "Resumo",
+       "trecho_verificado": true,
+       "usar_como_evidencia": true
+      },
+      {
+       "nome": "indicadores compostos antecedentes de crises",
+       "antecedencia_meses": null,
+       "horizonte_classe": "HX",
+       "trecho": "the paper proposes different composite leading indicators of crises, which are evaluated in terms of accuracy both in-sample and out-of-sample",
+       "local": "Resumo",
+       "trecho_verificado": true,
+       "usar_como_evidencia": true
+      }
+     ],
+     "metodo": {
+      "valor": "Propõe indicadores compostos antecedentes de crises, avaliados quanto à acurácia in-sample e out-of-sample.",
+      "trecho": "Based on this idea, the paper proposes different composite leading indicators of crises, which are evaluated in terms of accuracy both in-sample and out-of-sample.",
+      "local": "Resumo",
+      "trecho_verificado": true,
+      "usar_como_evidencia": true
+     },
+     "desempenho": {
+      "valor": "Avaliação de acurácia in-sample e out-of-sample; o resumo não informa métricas nem resultados.",
+      "trecho": "which are evaluated in terms of accuracy both in-sample and out-of-sample",
+      "local": "Resumo",
+      "trecho_verificado": true,
+      "usar_como_evidencia": true
+     },
+     "fora_da_amostra": {
+      "valor": "sim",
+      "trecho": "which are evaluated in terms of accuracy both in-sample and out-of-sample",
+      "local": "Resumo",
+      "trecho_verificado": true,
+      "usar_como_evidencia": true
+     },
+     "serve_24_48m": "nao_informado",
+     "justificativa_horizonte": {
+      "valor": "O texto não informa a distância entre o indicador e a crise; menciona apenas 'future crises'.",
+      "trecho": "making the degree of fragility of the economy a useful indicator of future crises",
+      "local": "Resumo",
+      "trecho_verificado": true,
+      "usar_como_evidencia": true
+     },
+     "causas_da_crise": [],
+     "anotacoes": [
+      {
+       "tipo": "surpresa",
+       "texto": "O resumo afirma que as crises asiáticas de 1997 não são de uma variedade nova, contrariando a alegação de que seriam imprevisíveis.",
+       "especulacao": false,
+       "trecho": "The abruptness and virulence of the 1997 Asian crises have led many to claim that these crises are of a new breed and thus they were unforecastable.",
+       "local": "Resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "contradicao",
+       "texto": "O estudo nega a ideia de que as crises asiáticas seriam um fenômeno inteiramente novo e, portanto, impossível de prever.",
+       "especulacao": false,
+       "trecho": "concludes that the Asian crises are not of a new variety",
+       "local": "Resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "mecanismo",
+       "texto": "O resumo sugere uma cadeia em que economias em distress elevam a fragilidade, e essa fragilidade funciona como indicador de crises futuras.",
+       "especulacao": false,
+       "trecho": "Overall, the 1997 Asian crises, as well as previous crises in other regions, occur when the economies are in distress, making the degree of fragility of the economy a useful indicator of future crises.",
+       "local": "Resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "analogia",
+       "texto": "Se crises em regiões diferentes ocorrem em condições de distress, isso permite tratar episódios asiáticos e anteriores como comparáveis para calibrar alertas.",
+       "especulacao": true,
+       "trecho": "the 1997 Asian crises, as well as previous crises in other regions, occur when the economies are in distress",
+       "local": "Resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "pergunta_aberta",
+       "texto": "O resumo não informa quais componentes entram nos indicadores compostos nem como a fragilidade é medida.",
+       "especulacao": false,
+       "trecho": "the paper proposes different composite leading indicators of crises, which are evaluated in terms of accuracy both in-sample and out-of-sample",
+       "local": "Resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "ideia_indicador",
+       "texto": "Seria útil testar um índice de fragilidade construído a partir de sinais de distress econômico e verificar se ele antecipa crises com defasagens longas.",
+       "especulacao": true,
+       "trecho": "making the degree of fragility of the economy a useful indicator of future crises",
+       "local": "Resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "brasil",
+       "texto": "Para o Brasil, a ideia sugere monitorar fragilidade macroeconômica como alerta de crises cambiais ou bancárias, sem que o resumo ofereça horizonte ou validação local.",
+       "especulacao": true,
+       "trecho": "Currency and Banking Crisis: The Early Warnings of Distress",
+       "local": "Título",
+       "trecho_verificado": false
+      },
+      {
+       "tipo": "agro",
+       "texto": "No agronegócio, crises cambiais ou bancárias poderiam afetar crédito rural, câmbio e custos de insumos, mas o resumo não trata desses canais.",
+       "especulacao": true,
+       "trecho": "",
+       "local": "Resumo",
+       "trecho_verificado": null
+      },
+      {
+       "tipo": "se_verdade_entao",
+       "texto": "Se a fragilidade econômica é indicador útil de crises futuras, então medir distress de forma comparável entre países precisa ser viável e antecipar o evento antes que ele ocorra.",
+       "especulacao": true,
+       "trecho": "making the degree of fragility of the economy a useful indicator of future crises",
+       "local": "Resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "sinal_cotidiano",
+       "texto": "Um observador atento poderia procurar sinais cotidianos de distress, como deterioração de condições econômicas relatadas no noticiário, mas o resumo não lista tais sinais.",
+       "especulacao": true,
+       "trecho": "",
+       "local": "Resumo",
+       "trecho_verificado": null
+      }
+     ],
+     "_titulo": "Currency and Banking Crisis: The Early Warnings of Distress",
+     "evento_normalizado": "crise_financeira",
+     "ajustes_codigo": [],
+     "_trechos": 9,
+     "_trechos_ok": 8,
+     "_anot_trechos": 8,
+     "_anot_trechos_ok": 7
+    },
+    "modelo": "tokenharbor:deepseek-v4.1-flash:free",
+    "nivel": "resumo"
    }
   },
   "motivo": "evidencia_24_48m",
@@ -12191,6 +12525,197 @@
      "_anot_trechos_ok": 8
     },
     "modelo": "tokenharbor:deepseek-v4.1-flash:free",
+    "nivel": "resumo"
+   },
+   "crowllm": {
+    "dados": {
+     "trata_do_tema": true,
+     "pais_amostra": {
+      "valor": "European economy",
+      "trecho": "economic performance of the European economy",
+      "local": "Resumo",
+      "trecho_verificado": true,
+      "usar_como_evidencia": true
+     },
+     "periodo_amostra": {
+      "valor": "2000-2013",
+      "trecho": "mortgages originated between 2000 and 2013",
+      "local": "Resumo",
+      "trecho_verificado": true,
+      "usar_como_evidencia": true
+     },
+     "evento": {
+      "valor": "recessao",
+      "trecho": "double-dip recession of 2008-2013",
+      "local": "Resumo",
+      "trecho_verificado": true,
+      "usar_como_evidencia": true
+     },
+     "definicao_evento": {
+      "valor": "double-dip recession of 2008-2013, measured as decline in output and employment after 2008",
+      "trecho": "decline in output and employment after 2008",
+      "local": "Resumo",
+      "trecho_verificado": true,
+      "usar_como_evidencia": true
+     },
+     "indicadores": [
+      {
+       "nome": "Household leverage increase",
+       "antecedencia_meses": null,
+       "horizonte_classe": "HX",
+       "trecho": "household leverage increased more rapidly during the 2002-2007 period",
+       "local": "Resumo",
+       "trecho_verificado": true,
+       "usar_como_evidencia": true
+      },
+      {
+       "nome": "Credit shock (interest rate mispricing)",
+       "antecedencia_meses": null,
+       "horizonte_classe": "HX",
+       "trecho": "measure of interest rate mispricing during the housing boom",
+       "local": "Resumo",
+       "trecho_verificado": true,
+       "usar_como_evidencia": true
+      },
+      {
+       "nome": "High-income household leverage",
+       "antecedencia_meses": null,
+       "horizonte_classe": "HX",
+       "trecho": "leverage of the high-income households represents a more powerful predictor",
+       "local": "Resumo",
+       "trecho_verificado": true,
+       "usar_como_evidencia": true
+      },
+      {
+       "nome": "Low-income and middle-income household leverage",
+       "antecedencia_meses": null,
+       "horizonte_classe": "HX",
+       "trecho": "credit shock had the largest effect on increasing leverage for the low-income and the middle-income households",
+       "local": "Resumo",
+       "trecho_verificado": true,
+       "usar_como_evidencia": true
+      },
+      {
+       "nome": "Regional household debt indicators",
+       "antecedencia_meses": null,
+       "horizonte_classe": "HX",
+       "trecho": "calculate regional indicators of household debt and property prices",
+       "local": "Resumo",
+       "trecho_verificado": true,
+       "usar_como_evidencia": true
+      },
+      {
+       "nome": "Property prices",
+       "antecedencia_meses": null,
+       "horizonte_classe": "HX",
+       "trecho": "calculate regional indicators of household debt and property prices",
+       "local": "Resumo",
+       "trecho_verificado": true,
+       "usar_como_evidencia": true
+      }
+     ],
+     "metodo": {
+      "valor": "Loan-level data of millions of residential mortgages used to calculate regional household debt and property price indicators; measure of interest rate mispricing constructed to identify credit shock effects on household debt.",
+      "trecho": "We use a loan-level data set of millions of residential mortgages originated between 2000 and 2013 to calculate regional indicators of household debt and property prices. The granular information allows us to construct a measure of interest rate mispricing during the housing boom that we use to identify the effect of a credit shock on household debt.",
+      "local": "Resumo",
+      "trecho_verificado": true,
+      "usar_como_evidencia": true
+     },
+     "desempenho": {
+      "valor": "Regions with faster household leverage growth (2002-2007) suffered more severe output and employment declines after 2008. Credit shock was negative in 2004-2006 indicating relaxed credit. Credit shock increased leverage most for low/middle-income households, but high-income leverage was a stronger predictor of economic decline.",
+      "trecho": "regions in which household leverage increased more rapidly during the 2002-2007 period experienced a more severe decline in output and employment after 2008. These results are consistent with the view that an aggregate credit supply expansion in Europe boosted household leverage and house prices. Third, we find that the credit shock had the largest effect on increasing leverage for the low-income and the middle-income households, although the leverage of the high-income households represents a more powerful predictor of the decline in economic activity.",
+      "local": "Resumo",
+      "trecho_verificado": true,
+      "usar_como_evidencia": true
+     },
+     "fora_da_amostra": null,
+     "serve_24_48m": "nao_informado",
+     "justificativa_horizonte": {
+      "valor": "The study examines household leverage buildup during 2002-2007 and its association with output and employment decline after 2008, but does not explicitly define or test a forecasting horizon of 24-48 months.",
+      "trecho": "household leverage increased more rapidly during the 2002-2007 period experienced a more severe decline in output and employment after 2008",
+      "local": "Resumo",
+      "trecho_verificado": true,
+      "usar_como_evidencia": true
+     },
+     "causas_da_crise": [
+      "credito_bancos",
+      "empresas_familias"
+     ],
+     "anotacoes": [
+      {
+       "tipo": "surpresa",
+       "texto": "Surpreende que a alavancagem das famílias de alta renda seja preditora mais poderosa da queda da atividade do que a das famílias de baixa e média renda, embora o choque de crédito afete mais estas últimas.",
+       "especulacao": false,
+       "trecho": "leverage of the high-income households represents a more powerful predictor of the decline in economic activity",
+       "local": "Resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "mecanismo",
+       "texto": "O estudo descreve uma cadeia: expansão da oferta de crédito -> condições de crédito relaxadas (choque negativo) -> aumento da alavancagem e preços de imóveis -> queda severa de produto e emprego.",
+       "especulacao": false,
+       "trecho": "aggregate credit supply expansion in Europe boosted household leverage and house prices",
+       "local": "Resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "analogia",
+       "texto": "O episódio europeu de duplo mergulho (2008-2013) lembra a crise americana pré-2008, onde o acúmulo de dívida das famílias antecedeu a recessão.",
+       "especulacao": true,
+       "trecho": "the double-dip recession of 2008-2013",
+       "local": "Resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "pergunta_aberta",
+       "texto": "Por que a alavancagem de alta renda prevê melhor a queda? Seria pelo volume absoluto de dívida ou sensibilidade a preços de ativos?",
+       "especulacao": true,
+       "trecho": "the leverage of the high-income households represents a more powerful predictor of the decline in economic activity",
+       "local": "Resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "ideia_indicador",
+       "texto": "O uso regional de 'mispricing' de taxas de juros durante o boom imobiliário pode servir como indicador antecipado de choques de crédito.",
+       "especulacao": true,
+       "trecho": "construct a measure of interest rate mispricing during the housing boom that we use to identify the effect of a credit shock",
+       "local": "Resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "brasil",
+       "texto": "Para o Brasil, monitorar a alavancagem familiar por faixas de renda e o 'mispricing' regional de crédito imobiliário poderia sinalizar vulnerabilidades macrofinanceiras.",
+       "especulacao": true,
+       "trecho": "regional indicators of household debt and property prices",
+       "local": "Resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "se_verdade_entao",
+       "texto": "Se a alavancagem de alta renda é o melhor preditor, políticas macroprudenciais deveriam focar também no endividamento das famílias mais ricas, não apenas nas de menor renda.",
+       "especulacao": true,
+       "trecho": "leverage of the high-income households represents a more powerful predictor of the decline in economic activity",
+       "local": "Resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "sinal_cotidiano",
+       "texto": "O crescimento acelerado da dívida das famílias em certas regiões, especialmente entre os mais ricos, pode ser um sinal visível de recessão vindoura.",
+       "especulacao": true,
+       "trecho": "household leverage increased more rapidly during the 2002-2007 period experienced a more severe decline",
+       "local": "Resumo",
+       "trecho_verificado": true
+      }
+     ],
+     "_titulo": "Household Debt and Economic Growth in Europe",
+     "evento_normalizado": "recessao",
+     "ajustes_codigo": [],
+     "_trechos": 13,
+     "_trechos_ok": 13,
+     "_anot_trechos": 8,
+     "_anot_trechos_ok": 8
+    },
+    "modelo": "crowllm:nemotron-3-ultra-550b-a55b:free",
     "nivel": "resumo"
    }
   },
@@ -21051,7 +21576,7 @@
   "falhas": {
    "sealion": 3,
    "nvidia": 1,
-   "crowllm": 4
+   "crowllm": 5
   }
  },
  "N1219": {
@@ -21295,6 +21820,134 @@
      "_anot_trechos_ok": 6
     },
     "modelo": "tokenharbor:deepseek-v4.1-flash:free",
+    "nivel": "texto_completo_recortado"
+   },
+   "crowllm": {
+    "dados": {
+     "trata_do_tema": false,
+     "pais_amostra": null,
+     "periodo_amostra": null,
+     "evento": {
+      "valor": "outro",
+      "trecho": "The boom phase is associated with strong output, employment, consumption and investment, while there is substantial economic weakness (in one case, the biggest recorded recession in US history) in the bust phase.",
+      "local": "p.8",
+      "verificacao": "ok_sem_espacos",
+      "trecho_verificado": true,
+      "usar_como_evidencia": true
+     },
+     "definicao_evento": null,
+     "indicadores": [],
+     "metodo": {
+      "valor": "DSGE model simulation with news shocks, sticky wages, and inflation-targeting Taylor rule",
+      "trecho": "We study models that have been useful in the analysis of US and Euro Area business cycles. We adopt the fundamentals perspective on boom-busts suggested by the work of Beaudry and Portier",
+      "local": "p.8",
+      "verificacao": "ok_sem_espacos",
+      "trecho_verificado": true,
+      "usar_como_evidencia": true
+     },
+     "desempenho": null,
+     "fora_da_amostra": null,
+     "serve_24_48m": "nao",
+     "justificativa_horizonte": {
+      "valor": "The model simulates a signal shock 12 quarters (36 months) before the bust, but the event is an asset price boom-bust cycle, not a recession or macrofinancial crisis.",
+      "trecho": "we considered an example in which there is a period of 3 years from the date of the signal to the bust",
+      "local": "p.13",
+      "verificacao": "ok_sem_espacos",
+      "trecho_verificado": true,
+      "usar_como_evidencia": true
+     },
+     "causas_da_crise": [],
+     "anotacoes": [
+      {
+       "tipo": "mecanismo",
+       "texto": "O artigo descreve um mecanismo onde salários rígidos combinados com metas de inflação fazem o banco central mirar o salário real, gerando super-reação a choques de notícias e ciclos boom-bust.",
+       "especulacao": false,
+       "trecho": "That sticky wages and inflation targeting are uneasy bedfellows is easy to see. When wages are sticky, an inflation targeting central bank in effect targets the real wage.",
+       "local": "p.10",
+       "trecho_verificado": false
+      },
+      {
+       "tipo": "surpresa",
+       "texto": "O modelo de ciclos reais de negócios não consegue gerar alta simultânea no preço do capital e no investimento após um sinal de produtividade futura, contrariamente ao observado nos dados.",
+       "especulacao": false,
+       "trecho": "our real business cycle model cannot simultaneously generate a rise in the price of capital and a rise in investment, in response to a signal about future productivity.",
+       "local": "p.13",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "analogia",
+       "texto": "O modelo replica o padrão dos anos 1920: crédito cresceu rapidamente enquanto M2 mostrou crescimento fraco, sugerindo que agregados monetários e crédito podem divergir em booms.",
+       "especulacao": false,
+       "trecho": "credit grew very rapidly during the 1920s, but M2 showed weak and declining growth. Interestingly, when we feed the signal shock to the model of Christiano, Motto and Rostagno (2006) we find that credit rises strongly during the boom",
+       "local": "p.15",
+       "trecho_verificado": false
+      },
+      {
+       "tipo": "ideia_indicador",
+       "texto": "O forte crescimento do crédito durante booms sugere que uma regra de política que inclua crédito ('lean against the wind') poderia mitigar ciclos boom-bust.",
+       "especulacao": false,
+       "trecho": "boom-bust episodes are correlated with strong credit growth. So, a policy which not only targets inflation, but also ‘leans against the wind’ by tightening monetary policy when credit growth is strong",
+       "local": "p.10",
+       "trecho_verificado": false
+      },
+      {
+       "tipo": "pergunta_aberta",
+       "texto": "O estudo não avalia os benefícios do regime de metas de inflação para ancorar expectativas, deixando em aberto o trade-off entre estabilidade de preços e ciclos financeiros.",
+       "especulacao": false,
+       "trecho": "We have not addressed the factors that make inflation targeting attractive. These are principally the advantages that inflation targeting has for anchoring inflation expectations.",
+       "local": "p.50",
+       "trecho_verificado": false
+      },
+      {
+       "tipo": "contradicao",
+       "texto": "Embora metas de inflação sejam consideradas desejáveis, o modelo mostra que com salários rígidos elas podem gerar resultados subótimos ao tornar o salário real excessivamente rígido.",
+       "especulacao": false,
+       "trecho": "It is known that with sticky wages, a policy of targeting inflation can lead to suboptimal results by making the real wage overly rigid.",
+       "local": "p.50",
+       "trecho_verificado": false
+      },
+      {
+       "tipo": "se_verdade_entao",
+       "texto": "Se o crescimento do crédito é um sinal confiável de ciclos boom-bust, então monitorar agregados de crédito em tempo real poderia melhorar a política macroprudencial.",
+       "especulacao": true,
+       "trecho": "",
+       "local": "",
+       "trecho_verificado": null
+      },
+      {
+       "tipo": "sinal_cotidiano",
+       "texto": "Expansão rápida de crédito durante altas de preços de ativos pode ser um sinal visível de que um bust se aproxima, observável em dados bancários e de mercado.",
+       "especulacao": false,
+       "trecho": "boom-bust episodes are correlated with strong credit growth.",
+       "local": "p.10",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "brasil",
+       "texto": "Para o Brasil, onde ciclos de crédito são pronunciados, incorporar crescimento do crédito na regra de política monetária poderia atenuar volatilidade excessiva.",
+       "especulacao": true,
+       "trecho": "",
+       "local": "",
+       "trecho_verificado": null
+      },
+      {
+       "tipo": "agro",
+       "texto": "Em economias agrárias, choques de commodities podem interagir com ciclos de crédito rural, amplificando boom-busts no setor de terra e insumos.",
+       "especulacao": true,
+       "trecho": "",
+       "local": "",
+       "trecho_verificado": null
+      }
+     ],
+     "_titulo": "Monetary policy and stock market boom-bust cycles",
+     "evento_normalizado": "outro",
+     "ajustes_codigo": [],
+     "_trechos": 3,
+     "_trechos_ok": 3,
+     "_anot_trechos": 7,
+     "_anot_trechos_ok": 2
+    },
+    "modelo": "crowllm:nemotron-3-ultra-550b-a55b:free",
     "nivel": "texto_completo_recortado"
    }
   },
@@ -21698,6 +22351,170 @@
      "_anot_trechos_ok": 10
     },
     "modelo": "tokenharbor:deepseek-v4.1-flash:free",
+    "nivel": "resumo"
+   },
+   "crowllm": {
+    "dados": {
+     "trata_do_tema": true,
+     "pais_amostra": {
+      "valor": "Estados Unidos",
+      "trecho": "Monitorización del Ciclo Económico en EEUU",
+      "local": "resumo",
+      "trecho_verificado": false,
+      "usar_como_evidencia": false
+     },
+     "periodo_amostra": {
+      "valor": "1970 em diante",
+      "trecho": "recesiones definidas por el NBER desde el año 1970",
+      "local": "resumo",
+      "trecho_verificado": true,
+      "usar_como_evidencia": true
+     },
+     "evento": {
+      "valor": "recessao",
+      "trecho": "recesiones definidas por el NBER",
+      "local": "resumo",
+      "trecho_verificado": true,
+      "usar_como_evidencia": true
+     },
+     "definicao_evento": {
+      "valor": "Recessões datadas pelo NBER (National Bureau of Economic Research)",
+      "trecho": "recesiones definidas por el NBER",
+      "local": "resumo",
+      "trecho_verificado": true,
+      "usar_como_evidencia": true
+     },
+     "indicadores": [
+      {
+       "nome": "Índice LEI (Leading Economic Indicators)",
+       "antecedencia_meses": null,
+       "horizonte_classe": "HX",
+       "trecho": "el mejor indicador predictivo es el índice LEI (indicadores económicos adelantados)",
+       "local": "resumo",
+       "trecho_verificado": true,
+       "usar_como_evidencia": true
+      },
+      {
+       "nome": "Rendimento do Tesouro a curto prazo",
+       "antecedencia_meses": null,
+       "horizonte_classe": "HX",
+       "trecho": "seguido por el rendimiento del Tesoro a corto plazo",
+       "local": "resumo",
+       "trecho_verificado": true,
+       "usar_como_evidencia": true
+      },
+      {
+       "nome": "Rendas/lucros empresariais",
+       "antecedencia_meses": null,
+       "horizonte_classe": "HX",
+       "trecho": "y las rentas empresariales",
+       "local": "resumo",
+       "trecho_verificado": true,
+       "usar_como_evidencia": true
+      }
+     ],
+     "metodo": {
+      "valor": "Análise individual de seis indicadores com dados históricos do Bloomberg, avaliando capacidade de prever recessões NBER desde 1970",
+      "trecho": "seis indicadores, que posteriormente se analizaron individualmente a partir de datos históricos extraídos del programa informático de análisis financiero y económico Bloomberg. Se evaluó la capacidad de cada indicador para predecir una serie de recesiones definidas por el NBER desde el año 1970",
+      "local": "resumo",
+      "trecho_verificado": true,
+      "usar_como_evidencia": true
+     },
+     "desempenho": {
+      "valor": "LEI não falhou na previsão de nenhuma recessão desde 1970, exceto a de Covid-19 em 2020; indicadores em conjunto oferecem importante capacidade preditiva",
+      "trecho": "El LEI no falló en la predicción de ninguna recesión desde 1970, salvo la pandemia de Covid-19 en 2020. Estos indicadores parecen ofrecer una importante capacidad de predicción cuando se utilizan conjuntamente",
+      "local": "resumo",
+      "trecho_verificado": false,
+      "usar_como_evidencia": false
+     },
+     "fora_da_amostra": null,
+     "serve_24_48m": "nao_informado",
+     "justificativa_horizonte": {
+      "valor": "O texto não especifica horizonte de antecedência (24-48 meses); apenas menciona capacidade de previsão de recessões NBER sem detalhar lead time",
+      "trecho": "Se evaluó la capacidad de cada indicador para predecir una serie de recesiones definidas por el NBER desde el año 1970",
+      "local": "resumo",
+      "trecho_verificado": true,
+      "usar_como_evidencia": true
+     },
+     "causas_da_crise": [
+      "juros_inflacao",
+      "energia_clima_pandemia"
+     ],
+     "anotacoes": [
+      {
+       "tipo": "surpresa",
+       "texto": "O LEI acertou todas as recessões desde 1970, falhando apenas na pandemia de 2020, o que sugere robustez excepcional para choques não pandêmicos.",
+       "especulacao": false,
+       "trecho": "El LEI no falló en la predicción de ninguna recesión desde 1970, salvo la pandemia de Covid-19 en 2020",
+       "local": "resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "mecanismo",
+       "texto": "O estudo descreve um loop de feedback: margens de lucro caem -> cortes de mão de obra -> confiança cai -> perdas de carteira -> aversão a risco -> capital escasso -> efeito dominó.",
+       "especulacao": false,
+       "trecho": "A damaging feedback loop begins as decreasing company profit margins force cuts in the corporate labor force, and declining economic confidence leads to significant portfolio losses. Subsequently, capital allocators become more risk averse, and capital is less readily available, leading to a widespread domino effect across the economy",
+       "local": "resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "contradicao",
+       "texto": "A política monetária historicamente falha em prevenir recessões, sendo implementada tarde demais, o que contraria a visão de que o Fed consegue gerenciar ciclos com antecedência.",
+       "especulacao": false,
+       "trecho": "Monetary policy has historically failed to prevent recessions, often being implemented too late",
+       "local": "resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "pergunta_aberta",
+       "texto": "O estudo deixa em aberto a viabilidade do market timing de longo prazo, indicando necessidade de mais pesquisa para validar uso prático por investidores.",
+       "especulacao": false,
+       "trecho": "No obstante, se necesita más investigación para respaldar la viabilidad del “market timing” a largo plazo",
+       "local": "resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "ideia_indicador",
+       "texto": "A combinação conjunta de LEI, yield curto e lucros empresariais parece superior ao uso isolado, sugerindo índice composto como ferramenta operacional.",
+       "especulacao": true,
+       "trecho": "Estes indicadores parecem oferecer uma importante capacidade de predicção quando se utilizam conjuntamente",
+       "local": "resumo",
+       "trecho_verificado": false
+      },
+      {
+       "tipo": "brasil",
+       "texto": "Para o Brasil, monitorar equivalente ao LEI (IBC-Br antecedentes), taxa de juros curta (DI1) e lucros corporativos (IBOV lucros) pode replicar a abordagem.",
+       "especulacao": true,
+       "trecho": "",
+       "local": "resumo",
+       "trecho_verificado": null
+      },
+      {
+       "tipo": "sinal_cotidiano",
+       "texto": "Quase todas as recessões analisadas foram precedidas por altas de juros do Fed; observar ciclo de aperto do BCB pode servir como alerta precoce local.",
+       "especulacao": false,
+       "trecho": "recesiones analizadas estuvieron casi todas precedidas por subidas de los tipos de interés de la Reserva Federal",
+       "local": "resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "se_verdade_entao",
+       "texto": "Se o LEI é o melhor preditor isolado, então a construção de um LEI brasileiro com componentes setoriais (indústria, serviços, agro) deveria ser prioridade para formuladores de política.",
+       "especulacao": true,
+       "trecho": "el mejor indicador predictivo es el índice LEI (indicadores económicos adelantados)",
+       "local": "resumo",
+       "trecho_verificado": true
+      }
+     ],
+     "_titulo": "Monitorización del Ciclo Económico en EEUU de acuerdo con los criterios de la NBER (National Bureau of Economic Research) y aplicación de Reglas Heurísticas (Market Timing Rules) al mercado de renta variable norteamericano",
+     "evento_normalizado": "recessao",
+     "ajustes_codigo": [],
+     "_trechos": 10,
+     "_trechos_ok": 8,
+     "_anot_trechos": 7,
+     "_anot_trechos_ok": 6
+    },
+    "modelo": "crowllm:nemotron-3-ultra-550b-a55b:free",
     "nivel": "resumo"
    }
   },
@@ -25414,8 +26231,8 @@
   "motivo": "melhor_da_causa:energia_clima_pandemia",
   "falhas": {
    "sealion": 1,
-   "nvidia": 4,
-   "crowllm": 1
+   "nvidia": 5,
+   "crowllm": 2
   }
  },
  "S0849": {
@@ -25632,8 +26449,8 @@
   "motivo": "melhor_da_causa:energia_clima_pandemia",
   "falhas": {
    "sealion": 1,
-   "nvidia": 4,
-   "crowllm": 1
+   "nvidia": 5,
+   "crowllm": 2
   }
  },
  "N0999": {
@@ -26387,6 +27204,162 @@
     },
     "modelo": "tokenharbor:deepseek-v4.1-flash:free",
     "nivel": "resumo"
+   },
+   "crowllm": {
+    "dados": {
+     "trata_do_tema": false,
+     "pais_amostra": null,
+     "periodo_amostra": null,
+     "evento": {
+      "valor": "outro",
+      "trecho": "previsão e/ou antecipação de tendência dos ciclos econômicos",
+      "local": "Resumo",
+      "trecho_verificado": true,
+      "usar_como_evidencia": true
+     },
+     "definicao_evento": null,
+     "indicadores": [
+      {
+       "nome": "Índice de Sentimento do Consumidor (ISC)",
+       "antecedencia_meses": null,
+       "horizonte_classe": "HX",
+       "trecho": "Índices de Sentimento do Consumidor (ISC) e Índice de Sentimento do Investidor (ISI) são importantes na previsão",
+       "local": "Resumo",
+       "trecho_verificado": true,
+       "usar_como_evidencia": true
+      },
+      {
+       "nome": "Índice de Sentimento do Investidor (ISI)",
+       "antecedencia_meses": null,
+       "horizonte_classe": "HX",
+       "trecho": "Índices de Sentimento do Consumidor (ISC) e Índice de Sentimento do Investidor (ISI) são importantes na previsão",
+       "local": "Resumo",
+       "trecho_verificado": true,
+       "usar_como_evidencia": true
+      },
+      {
+       "nome": "Índice de Capacidade de Inovação (ICI)",
+       "antecedencia_meses": null,
+       "horizonte_classe": "HX",
+       "trecho": "criação do Índice de Capacidade de Inovação (ICI) permitiu saber o potencial de inovação da nação",
+       "local": "Resumo",
+       "trecho_verificado": false,
+       "usar_como_evidencia": false
+      },
+      {
+       "nome": "Índice Síntese do Mercado de Trabalho (ISMT)",
+       "antecedencia_meses": null,
+       "horizonte_classe": "HX",
+       "trecho": "Índice Síntese do Mercado de Trabalho (ISMT) mostrou-se capaz de comunicar através de uma nota o estado",
+       "local": "Resumo",
+       "trecho_verificado": true,
+       "usar_como_evidencia": true
+      }
+     ],
+     "metodo": null,
+     "desempenho": null,
+     "fora_da_amostra": null,
+     "serve_24_48m": "nao_informado",
+     "justificativa_horizonte": {
+      "valor": "O texto menciona previsão de tendência dos ciclos econômicos mas não especifica horizonte de antecedência nem define o evento como recessão ou crise macrofinanceira",
+      "trecho": "previsão e/ou antecipação de tendência dos ciclos econômicos",
+      "local": "Resumo",
+      "trecho_verificado": true,
+      "usar_como_evidencia": true
+     },
+     "causas_da_crise": [],
+     "anotacoes": [
+      {
+       "tipo": "pergunta_aberta",
+       "texto": "O estudo não clarifica se os índices de confiança antecipam especificamente recessões ou apenas flutuações cíclicas genéricas.",
+       "especulacao": true,
+       "trecho": "",
+       "local": "Resumo",
+       "trecho_verificado": null
+      },
+      {
+       "tipo": "ideia_indicador",
+       "texto": "A combinação de ISC e ISI com o índice de inovação (ICI) e mercado de trabalho (ISMT) poderia formar um sistema composto de alerta antecipado.",
+       "especulacao": true,
+       "trecho": "",
+       "local": "Resumo",
+       "trecho_verificado": null
+      },
+      {
+       "tipo": "brasil",
+       "texto": "O uso de dados da PNAD Contínua para o ISMT mostra potencial para monitoramento regionalizado do mercado de trabalho brasileiro.",
+       "especulacao": false,
+       "trecho": "além de possibilitar um olhar por estado, respeitando as suas particularidades",
+       "local": "Resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "mecanismo",
+       "texto": "A inovação é modelada como resultado de seis dimensões (científica, educação, infraestrutura, ambiente econômico, investimentos, políticas públicas), sugerindo cadeia causal multifatorial.",
+       "especulacao": false,
+       "trecho": "a inovação é resultado de um conjunto de dimensões (Desempenho Científico e Tecnológico, Educação, Infraestrutura, Ambiente Econômico, Investimentos e Políticas Públicas)",
+       "local": "Resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "analogia",
+       "texto": "A abordagem de índices de sentimento ecoa a literatura de indicadores antecedentes como o índice de confiança do consumidor do Conference Board.",
+       "especulacao": true,
+       "trecho": "",
+       "local": "Resumo",
+       "trecho_verificado": null
+      },
+      {
+       "tipo": "sinal_cotidiano",
+       "texto": "Pesquisas de sentimento capturam expectativas subjetivas que podem sinalizar viradas de ciclo antes de dados objetivos.",
+       "especulacao": true,
+       "trecho": "",
+       "local": "Resumo",
+       "trecho_verificado": null
+      },
+      {
+       "tipo": "contradicao",
+       "texto": "O estudo trata inovação e mercado de trabalho como temas separados, mas a literatura sugere forte interação entre inovação tecnológica e estrutura do emprego.",
+       "especulacao": true,
+       "trecho": "",
+       "local": "Resumo",
+       "trecho_verificado": null
+      },
+      {
+       "tipo": "se_verdade_entao",
+       "texto": "Se o ISC e ISI antecipam ciclos econômicos, seria necessário testar sua performance específica em recessões profundas versus desacelerações brandas.",
+       "especulacao": true,
+       "trecho": "",
+       "local": "Resumo",
+       "trecho_verificado": null
+      },
+      {
+       "tipo": "surpresa",
+       "texto": "O resumo não menciona validação fora da amostra nem comparação com benchmarks de previsão de recessão.",
+       "especulacao": true,
+       "trecho": "",
+       "local": "Resumo",
+       "trecho_verificado": null
+      },
+      {
+       "tipo": "agro",
+       "texto": "O índice de inovação (ICI) inclui dimensões como infraestrutura e ambiente econômico, relevantes para competitividade do agronegócio exportador.",
+       "especulacao": true,
+       "trecho": "",
+       "local": "Resumo",
+       "trecho_verificado": null
+      }
+     ],
+     "_titulo": "Índices econômicos sob a perspectiva de análises antecedentes, inovação e mercado de trabalho",
+     "evento_normalizado": "outro",
+     "ajustes_codigo": [],
+     "_trechos": 6,
+     "_trechos_ok": 5,
+     "_anot_trechos": 2,
+     "_anot_trechos_ok": 2
+    },
+    "modelo": "crowllm:nemotron-3-ultra-550b-a55b:free",
+    "nivel": "resumo"
    }
   },
   "motivo": "melhor_da_causa:produtividade_estrutura",
@@ -26637,7 +27610,8 @@
   "motivo": "melhor_da_causa:produtividade_estrutura",
   "falhas": {
    "sealion": 2,
-   "nvidia": 4
+   "nvidia": 5,
+   "crowllm": 1
   }
  }
 }
