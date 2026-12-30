@@ -5224,7 +5224,7 @@
   "falhas": {
    "sealion": 7,
    "crowllm": 2,
-   "nvidia": 9
+   "nvidia": 10
   },
   "agregado": {
    "n_leitores": 3,
@@ -13851,6 +13851,164 @@
      "_anot_trechos_ok": 8
     },
     "modelo": "crowllm:nemotron-3-ultra-550b-a55b:free",
+    "nivel": "resumo"
+   },
+   "nvidia": {
+    "dados": {
+     "trata_do_tema": true,
+     "pais_amostra": {
+      "valor": "European economy",
+      "trecho": "the economic performance of the European economy during the double-dip recession of 2008-2013",
+      "local": "resumo",
+      "trecho_verificado": true,
+      "usar_como_evidencia": true
+     },
+     "periodo_amostra": {
+      "valor": "2000-2013",
+      "trecho": "mortgages originated between 2000 and 2013",
+      "local": "resumo",
+      "trecho_verificado": true,
+      "usar_como_evidencia": true
+     },
+     "evento": {
+      "valor": "recessao",
+      "trecho": "double-dip recession of 2008-2013",
+      "local": "resumo",
+      "trecho_verificado": true,
+      "usar_como_evidencia": true
+     },
+     "definicao_evento": {
+      "valor": "double-dip recession of 2008-2013 with decline in output and employment after 2008",
+      "trecho": "decline in output and employment after 2008",
+      "local": "resumo",
+      "trecho_verificado": true,
+      "usar_como_evidencia": true
+     },
+     "indicadores": [
+      {
+       "nome": "household leverage increase (2002-2007)",
+       "antecedencia_meses": null,
+       "horizonte_classe": "HX",
+       "trecho": "regions in which household leverage increased more rapidly during the 2002-2007 period experienced a more severe decline in output and employment after 2008",
+       "local": "resumo",
+       "trecho_verificado": true,
+       "usar_como_evidencia": true
+      },
+      {
+       "nome": "credit shock measure (interest rate mispricing)",
+       "antecedencia_meses": null,
+       "horizonte_classe": "HX",
+       "trecho": "measure of credit shock was negative in most European regions which indicates that credit conditions were significantly relaxed relative to earlier years",
+       "local": "resumo",
+       "trecho_verificado": true,
+       "usar_como_evidencia": true
+      },
+      {
+       "nome": "high-income household leverage",
+       "antecedencia_meses": null,
+       "horizonte_classe": "HX",
+       "trecho": "leverage of the high-income households represents a more powerful predictor of the decline in economic activity",
+       "local": "resumo",
+       "trecho_verificado": true,
+       "usar_como_evidencia": true
+      }
+     ],
+     "metodo": {
+      "valor": "loan-level data of millions of residential mortgages originated 2000-2013 used to calculate regional household debt and property price indicators; measure of interest rate mispricing constructed to identify credit shock effect on household debt",
+      "trecho": "We use a loan-level data set of millions of residential mortgages originated between 2000 and 2013 to calculate regional indicators of household debt and property prices. The granular information allows us to construct a measure of interest rate mispricing during the housing boom that we use to identify the effect of a credit shock on household debt.",
+      "local": "resumo",
+      "trecho_verificado": true,
+      "usar_como_evidencia": true
+     },
+     "desempenho": null,
+     "fora_da_amostra": null,
+     "serve_24_48m": "nao",
+     "justificativa_horizonte": {
+      "valor": "The study examines household leverage growth during 2002-2007 and its association with output and employment decline after 2008; the lead time from the end of the indicator period (2007) to event start (2008) is less than 12 months, and no explicit 24-48 month forecasting horizon is tested.",
+      "trecho": "regions in which household leverage increased more rapidly during the 2002-2007 period experienced a more severe decline in output and employment after 2008",
+      "local": "resumo",
+      "trecho_verificado": true,
+      "usar_como_evidencia": true
+     },
+     "causas_da_crise": [
+      "credito_bancos",
+      "empresas_familias"
+     ],
+     "anotacoes": [
+      {
+       "tipo": "surpresa",
+       "texto": "High-income household leverage predicts economic decline better than low-income leverage, contrary to intuition that vulnerable groups drive crises.",
+       "especulacao": true,
+       "trecho": "leverage of the high-income households represents a more powerful predictor of the decline in economic activity",
+       "local": "resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "mecanismo",
+       "texto": "Credit supply expansion relaxes lending standards (negative credit shock measure), boosting household leverage and house prices, which later amplifies output and employment declines.",
+       "especulacao": false,
+       "trecho": "measure of credit shock was negative in most European regions which indicates that credit conditions were significantly relaxed relative to earlier years. These results are consistent with the view that an aggregate credit supply expansion in Europe boosted household leverage and house prices.",
+       "local": "resumo",
+       "trecho_verificado": false
+      },
+      {
+       "tipo": "analogia",
+       "texto": "The European double-dip recession 2008-2013 mirrors the US subprime crisis where household debt buildup preceded severe downturn.",
+       "especulacao": true,
+       "trecho": "double-dip recession of 2008-2013",
+       "local": "resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "pergunta_aberta",
+       "texto": "Why does high-income leverage predict downturns more powerfully? Is it due to larger absolute debt, investment exposure, or signaling of broader credit excess?",
+       "especulacao": true,
+       "trecho": "leverage of the high-income households represents a more powerful predictor of the decline in economic activity",
+       "local": "resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "ideia_indicador",
+       "texto": "Regional interest rate mispricing during housing booms could serve as early warning indicator for credit-fueled leverage cycles.",
+       "especulacao": true,
+       "trecho": "construct a measure of interest rate mispricing during the housing boom that we use to identify the effect of a credit shock on household debt",
+       "local": "resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "brasil",
+       "texto": "Brazil's recent household credit expansion and rising leverage, especially among middle-income families, may warrant monitoring similar regional leverage indicators.",
+       "especulacao": true,
+       "trecho": "household leverage increased more rapidly during the 2002-2007 period experienced a more severe decline in output and employment after 2008",
+       "local": "resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "se_verdade_entao",
+       "texto": "If high-income leverage is a superior predictor, then policy focus on macroprudential limits for high-income borrowers might be more effective than broad-based measures.",
+       "especulacao": true,
+       "trecho": "leverage of the high-income households represents a more powerful predictor of the decline in economic activity",
+       "local": "resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "sinal_cotidiano",
+       "texto": "Rapidly rising household debt in specific regions, coupled with falling lending standards, signals potential future economic slowdown even before national aggregates deteriorate.",
+       "especulacao": true,
+       "trecho": "regions in which household leverage increased more rapidly during the 2002-2007 period experienced a more severe decline in output and employment after 2008",
+       "local": "resumo",
+       "trecho_verificado": true
+      }
+     ],
+     "_titulo": "Household Debt and Economic Growth in Europe",
+     "evento_normalizado": "recessao",
+     "ajustes_codigo": [],
+     "_trechos": 9,
+     "_trechos_ok": 9,
+     "_anot_trechos": 8,
+     "_anot_trechos_ok": 7
+    },
+    "modelo": "nvidia:nvidia/nemotron-3-ultra-550b-a55b",
     "nivel": "resumo"
    }
   },
