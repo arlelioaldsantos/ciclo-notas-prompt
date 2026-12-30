@@ -1373,7 +1373,7 @@
   "motivo": "evidencia_24_48m",
   "falhas": {
    "nvidia": 1,
-   "sealion": 8,
+   "sealion": 9,
    "crowllm": 2,
    "zai": 3
   },
@@ -2005,7 +2005,7 @@
   },
   "motivo": "evidencia_24_48m",
   "falhas": {
-   "sealion": 7,
+   "sealion": 8,
    "zai": 1
   },
   "agregado": {
@@ -2521,7 +2521,7 @@
   "motivo": "evidencia_24_48m",
   "falhas": {
    "zai": 1,
-   "sealion": 5
+   "sealion": 6
   },
   "agregado": {
    "n_leitores": 3,
@@ -3031,7 +3031,7 @@
   "motivo": "evidencia_24_48m",
   "falhas": {
    "zai": 1,
-   "sealion": 5
+   "sealion": 6
   },
   "agregado": {
    "n_leitores": 3,
@@ -3617,7 +3617,7 @@
   "motivo": "evidencia_24_48m",
   "falhas": {
    "zai": 1,
-   "sealion": 5
+   "sealion": 6
   },
   "agregado": {
    "n_leitores": 3,
@@ -4105,7 +4105,7 @@
   "motivo": "evidencia_24_48m",
   "falhas": {
    "zai": 1,
-   "sealion": 5,
+   "sealion": 6,
    "crowllm": 1
   },
   "agregado": {
@@ -4603,7 +4603,7 @@
   "motivo": "evidencia_24_48m",
   "falhas": {
    "zai": 1,
-   "sealion": 5
+   "sealion": 6
   },
   "agregado": {
    "n_leitores": 3,
@@ -5222,9 +5222,9 @@
   },
   "motivo": "evidencia_24_48m",
   "falhas": {
-   "sealion": 5,
+   "sealion": 6,
    "crowllm": 2,
-   "nvidia": 4
+   "nvidia": 5
   },
   "agregado": {
    "n_leitores": 3,
@@ -5850,7 +5850,7 @@
    "zai": 1,
    "nvidia": 1,
    "crowllm": 1,
-   "sealion": 5
+   "sealion": 6
   },
   "agregado": {
    "n_leitores": 3,
@@ -6460,7 +6460,7 @@
   },
   "motivo": "evidencia_24_48m",
   "falhas": {
-   "sealion": 3
+   "sealion": 4
   },
   "agregado": {
    "n_leitores": 3,
@@ -11183,7 +11183,7 @@
   "motivo": "evidencia_24_48m",
   "falhas": {
    "sealion": 1,
-   "crowllm": 5,
+   "crowllm": 6,
    "nvidia": 1
   },
   "agregado": {
@@ -13482,7 +13482,7 @@
    "sealion": 1,
    "zai": 1,
    "crowllm": 5,
-   "nvidia": 4
+   "nvidia": 5
   },
   "agregado": {
    "n_leitores": 2,
@@ -23045,7 +23045,7 @@
   "falhas": {
    "sealion": 3,
    "nvidia": 1,
-   "crowllm": 5
+   "crowllm": 6
   },
   "agregado": {
    "n_leitores": 2,
@@ -23453,6 +23453,125 @@
     },
     "modelo": "crowllm:nemotron-3-ultra-550b-a55b:free",
     "nivel": "texto_completo_recortado"
+   },
+   "nvidia": {
+    "dados": {
+     "trata_do_tema": false,
+     "pais_amostra": null,
+     "periodo_amostra": null,
+     "evento": {
+      "valor": "outro",
+      "trecho": "boom-bust cycle (a period in which stock prices, consumption, investment and employment all rise and then crash)",
+      "local": "Resumo",
+      "trecho_verificado": true,
+      "usar_como_evidencia": true
+     },
+     "definicao_evento": null,
+     "indicadores": [
+      {
+       "nome": "credit growth",
+       "antecedencia_meses": null,
+       "horizonte_classe": "HX",
+       "trecho": "integrating credit growth into monetary policy may result in improved performance",
+       "local": "Resumo",
+       "trecho_verificado": true,
+       "usar_como_evidencia": true
+      }
+     ],
+     "metodo": {
+      "valor": "DSGE model with news shocks, sticky wages, Taylor rule monetary policy",
+      "trecho": "a monetized version of the model which stresses sticky wages and a Taylorrule based monetary policy",
+      "local": "Resumo",
+      "trecho_verificado": true,
+      "usar_como_evidencia": true
+     },
+     "desempenho": null,
+     "fora_da_amostra": null,
+     "serve_24_48m": "nao",
+     "justificativa_horizonte": {
+      "valor": "The study does not test predictive horizons for recession or macrofinancial crisis; it models theoretical boom-bust cycles in response to news shocks.",
+      "trecho": "We explore the dynamic effects of news about a future technology improvement which turns out ex post to be overoptimistic",
+      "local": "Resumo",
+      "trecho_verificado": true,
+      "usar_como_evidencia": true
+     },
+     "causas_da_crise": [],
+     "anotacoes": [
+      {
+       "tipo": "mecanismo",
+       "texto": "O modelo mostra que choques de notícias sobre tecnologia futura, quando excessivamente otimistas, geram ciclos de boom-bust apenas com salários rígidos e regra de Taylor.",
+       "especulacao": false,
+       "trecho": "a monetized version of the model which stresses sticky wages and a Taylorrule based monetary policy naturally generates a welfare-reducing boom-bust cycle",
+       "local": "Resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "surpresa",
+       "texto": "Surpreende que o modelo padrão de ciclo real de negócios não consiga gerar boom-bust com choques de notícias, exigindo fricções monetárias.",
+       "especulacao": false,
+       "trecho": "it is difficult to generate a boom-bust cycle in a standard real business cycle model",
+       "local": "Resumo",
+       "trecho_verificado": false
+      },
+      {
+       "tipo": "ideia_indicador",
+       "texto": "A inclusão do crescimento do crédito na regra de política monetária é sugerida como forma de melhorar o desempenho, mas não testada como indicador antecedente.",
+       "especulacao": true,
+       "trecho": "integrating credit growth into monetary policy may result in improved performance",
+       "local": "Resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "pergunta_aberta",
+       "texto": "Fica em aberto se a robustez do resultado se mantém com diferentes especificações do mercado de trabalho sem distorções nas relações firma/trabalhador.",
+       "especulacao": false,
+       "trecho": "We discuss the robustness of our analysis to alternative specifications of the labor market, in which wage-setting frictions do not distort on going firm/worker relations",
+       "local": "Resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "analogia",
+       "texto": "O ciclo de boom-bust descrito lembra episódios de bolhas de ativos seguidas de recessão, embora o modelo foque em choques de notícias tecnológicas.",
+       "especulacao": true,
+       "trecho": "boom-bust cycle (a period in which stock prices, consumption, investment and employment all rise and then crash)",
+       "local": "Resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "se_verdade_entao",
+       "texto": "Se choques de notícias otimistas geram ciclos prejudiciais apenas com rigidez salarial e regra de Taylor, então políticas que ancoram expectativas poderiam mitigar bolhas.",
+       "especulacao": true,
+       "trecho": "a monetized version of the model which stresses sticky wages and a Taylorrule based monetary policy naturally generates a welfare-reducing boom-bust cycle",
+       "local": "Resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "sinal_cotidiano",
+       "texto": "Notícias excessivamente otimistas sobre tecnologia futura podem sinalizar risco de ciclo de boom-bust se a política monetária seguir regra de Taylor com salários rígidos.",
+       "especulacao": true,
+       "trecho": "news about a future technology improvement which turns out ex post to be overoptimistic",
+       "local": "Resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "contradicao",
+       "texto": "O estudo contradiz a ideia de que choques de notícias por si só geram ciclos reais, mostrando que fricções monetárias são essenciais para o boom-bust.",
+       "especulacao": false,
+       "trecho": "However, a monetized version of the model which stresses sticky wages and a Taylorrule based monetary policy naturally generates a welfare-reducing boom-bust cycle",
+       "local": "Resumo",
+       "trecho_verificado": true
+      }
+     ],
+     "_titulo": "Monetary policy and stock market boom-bust cycles",
+     "evento_normalizado": "outro",
+     "ajustes_codigo": [],
+     "_trechos": 4,
+     "_trechos_ok": 4,
+     "_anot_trechos": 8,
+     "_anot_trechos_ok": 7
+    },
+    "modelo": "nvidia:nvidia/nemotron-3-ultra-550b-a55b",
+    "nivel": "resumo"
    }
   },
   "motivo": "melhor_da_causa:credito_bancos",
@@ -28057,6 +28176,127 @@
     },
     "modelo": "tokenharbor:deepseek-v4.1-flash:free",
     "nivel": "texto_completo_recortado"
+   },
+   "nvidia": {
+    "dados": {
+     "trata_do_tema": true,
+     "pais_amostra": null,
+     "periodo_amostra": null,
+     "evento": {
+      "valor": "recessao",
+      "trecho": "economic recessions occur more often in the years around and after solar maximums",
+      "local": "abstract",
+      "trecho_verificado": true,
+      "usar_como_evidencia": true
+     },
+     "definicao_evento": null,
+     "indicadores": [
+      {
+       "nome": "solar maximums / sunspot activity",
+       "antecedencia_meses": null,
+       "horizonte_classe": "HX",
+       "trecho": "solar maximums and recessions is well anchored in data",
+       "local": "abstract",
+       "trecho_verificado": true,
+       "usar_como_evidencia": true
+      }
+     ],
+     "metodo": null,
+     "desempenho": null,
+     "fora_da_amostra": null,
+     "serve_24_48m": "nao_informado",
+     "justificativa_horizonte": {
+      "valor": "The abstract mentions 'years around and after solar maximums' but does not specify a forecast horizon of 24-48 months.",
+      "trecho": "years around and after solar maximums",
+      "local": "abstract",
+      "trecho_verificado": true,
+      "usar_como_evidencia": true
+     },
+     "causas_da_crise": [],
+     "anotacoes": [
+      {
+       "tipo": "surpresa",
+       "texto": "O resultado de que a hipótese ligando máximos solares e recessões está bem ancorada nos dados e não pode ser facilmente rejeitada é surpreendente.",
+       "especulacao": false,
+       "trecho": "hypothesis linking solar maximums and recessions is well anchored in data and cannot be easily rejected",
+       "local": "abstract",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "contradicao",
+       "texto": "A ideia de que a atividade solar influencia a economia contradiz o senso comum de que variáveis macroeconômicas são determinadas por fatores terrenos.",
+       "especulacao": false,
+       "trecho": "solar activity influence on the economy",
+       "local": "abstract",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "analogia",
+       "texto": "O estudo remete a William Stanley Jevons, que no século XIX já associava crises comerciais à periodicidade do ciclo solar.",
+       "especulacao": false,
+       "trecho": "British economist William Stanley Jevons, who claimed that “commercial crises” occur with periodicity matching solar cycle length",
+       "local": "abstract",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "pergunta_aberta",
+       "texto": "Não fica claro qual é a antecedência exata em meses entre o máximo solar e o início da recessão.",
+       "especulacao": false,
+       "trecho": "years around and after solar maximums",
+       "local": "abstract",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "ideia_indicador",
+       "texto": "O número de manchas solares (sunspot) poderia ser testado como indicador antecedente de recessões em modelos de previsão.",
+       "especulacao": true,
+       "trecho": "",
+       "local": "abstract",
+       "trecho_verificado": null
+      },
+      {
+       "tipo": "brasil",
+       "texto": "Se a atividade solar afeta ciclos econômicos globais, o Brasil, como exportador de commodities agrícolas, pode ser sensível a variações na radiação solar que impactam safras.",
+       "especulacao": true,
+       "trecho": "",
+       "local": "abstract",
+       "trecho_verificado": null
+      },
+      {
+       "tipo": "agro",
+       "texto": "Máximos solares podem alterar padrões climáticos e produtividade agrícola, transmitindo choques ao crédito rural e ao câmbio no agronegócio.",
+       "especulacao": true,
+       "trecho": "",
+       "local": "abstract",
+       "trecho_verificado": null
+      },
+      {
+       "tipo": "se_verdade_entao",
+       "texto": "Se o ciclo solar antecipa recessões, monitorar manchas solares adicionaria uma variável exógena de longo prazo aos modelos de alerta precoce.",
+       "especulacao": true,
+       "trecho": "",
+       "local": "abstract",
+       "trecho_verificado": null
+      },
+      {
+       "tipo": "sinal_cotidiano",
+       "texto": "O número de manchas solares é divulgado diariamente por agências espaciais; um observador atento poderia acompanhar esse sinal sem depender de dados econômicos defasados.",
+       "especulacao": true,
+       "trecho": "",
+       "local": "abstract",
+       "trecho_verificado": null
+      }
+     ],
+     "_titulo": "Can solar activity influence the occurrence of economic recessions",
+     "evento_normalizado": "recessao",
+     "ajustes_codigo": [],
+     "_trechos": 3,
+     "_trechos_ok": 3,
+     "_anot_trechos": 4,
+     "_anot_trechos_ok": 4
+    },
+    "modelo": "nvidia:nvidia/nemotron-3-ultra-550b-a55b",
+    "nivel": "resumo"
    }
   },
   "motivo": "melhor_da_causa:energia_clima_pandemia",
@@ -28307,6 +28547,158 @@
     },
     "modelo": "tokenharbor:deepseek-v4.1-flash:free",
     "nivel": "texto_completo"
+   },
+   "nvidia": {
+    "dados": {
+     "trata_do_tema": true,
+     "pais_amostra": {
+      "valor": "G7",
+      "trecho": "G7 real GDPs",
+      "local": "abstract",
+      "trecho_verificado": false,
+      "usar_como_evidencia": false
+     },
+     "periodo_amostra": null,
+     "evento": {
+      "valor": "recessao",
+      "trecho": "recessions",
+      "local": "abstract",
+      "trecho_verificado": false,
+      "usar_como_evidencia": false
+     },
+     "definicao_evento": null,
+     "indicadores": [
+      {
+       "nome": "Hamilton’s 3 year net oil price increases",
+       "antecedencia_meses": null,
+       "horizonte_classe": "HX",
+       "trecho": "Hamilton’s 3 year net oil price increases account for 1973-75, 1980, partially 1990-1991 recessions",
+       "local": "abstract",
+       "trecho_verificado": true,
+       "usar_como_evidencia": true
+      },
+      {
+       "nome": "LNR oil price increases",
+       "antecedencia_meses": null,
+       "horizonte_classe": "HX",
+       "trecho": "LNR oil price increases account for 1973-75, 1980, partially 1960, partially 1970, partially 1990-1991 recessions",
+       "local": "abstract",
+       "trecho_verificado": true,
+       "usar_como_evidencia": true
+      }
+     ],
+     "metodo": {
+      "valor": "Friedman’s Plucking Markov Switching Model",
+      "trecho": "Friedman’s Plucking Markov Switching Model",
+      "local": "abstract",
+      "trecho_verificado": true,
+      "usar_como_evidencia": true
+     },
+     "desempenho": null,
+     "fora_da_amostra": null,
+     "serve_24_48m": "nao_informado",
+     "justificativa_horizonte": {
+      "valor": "The study uses 3-year accumulated oil price increases as explanatory variables for historical recessions but does not explicitly test a 24-48 month forecasting horizon.",
+      "trecho": "Hamilton’s 3 year net oil price increases account for 1973-75, 1980, partially 1990-1991 recessions",
+      "local": "abstract",
+      "trecho_verificado": true,
+      "usar_como_evidencia": true
+     },
+     "causas_da_crise": [
+      "externa_commodities"
+     ],
+     "anotacoes": [
+      {
+       "tipo": "surpresa",
+       "texto": "O estudo encontra que choques de preço do petróleo não foram determinantes principais das recessões comuns no G7, exceto nos dois grandes choques da OPEP em 1973-74 e 1979-80.",
+       "especulacao": false,
+       "trecho": "oil price shocks have not been a principal determinant of common recessions in the G7 except two major OPEC oil price increases",
+       "local": "abstract",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "mecanismo",
+       "texto": "Duas medidas de aumento do preço do petróleo (Hamilton 3 anos e LNR) explicam recessões específicas, sugerindo que a forma de medir o choque altera quais recessões são atribuídas ao petróleo.",
+       "especulacao": false,
+       "trecho": "Hamilton’s 3 year net oil price increases account for 1973-75, 1980, partially 1990-1991 recessions and LNR oil price increases account for 1973-75, 1980, partially 1960, partially 1970, partially 1990-1991 recessions",
+       "local": "abstract",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "pergunta_aberta",
+       "texto": "Por que a medida LNR captura parcialmente as recessões de 1960 e 1970, enquanto a medida de Hamilton não as menciona?",
+       "especulacao": false,
+       "trecho": "partially 1960, partially 1970",
+       "local": "abstract",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "ideia_indicador",
+       "texto": "Comparar diferentes métricas de choque de petróleo (variação líquida em 3 anos vs. LNR) pode melhorar a sinalização antecedente de recessões.",
+       "especulacao": true,
+       "trecho": "Hamilton’s 3 year net oil price increases ... LNR oil price increases",
+       "local": "abstract",
+       "trecho_verificado": false
+      },
+      {
+       "tipo": "brasil",
+       "texto": "Se o Brasil tem exposição distinta ao petróleo (exportador líquido recente), a relação entre choques de petróleo e recessão pode diferir do G7.",
+       "especulacao": true,
+       "trecho": "",
+       "local": "",
+       "trecho_verificado": null
+      },
+      {
+       "tipo": "agro",
+       "texto": "Choques de petróleo afetam custos de insumos agrícolas (diesel, fertilizantes) e câmbio, podendo transmitir-se ao agronegócio brasileiro.",
+       "especulacao": true,
+       "trecho": "",
+       "local": "",
+       "trecho_verificado": null
+      },
+      {
+       "tipo": "se_verdade_entao",
+       "texto": "Se choques de petróleo só importam nos grandes episódios da OPEP, então outras recessões do G7 devem ser explicadas por fatores monetários, financeiros ou fiscais.",
+       "especulacao": true,
+       "trecho": "oil price shocks have not been a principal determinant of common recessions in the G7 except two major OPEC oil price increases",
+       "local": "abstract",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "analogia",
+       "texto": "A recessão de 1990-91 é apenas parcialmente explicada por ambas as medidas de petróleo, assemelhando-se aos episódios de 1973-75 e 1980.",
+       "especulacao": false,
+       "trecho": "partially 1990-1991 recessions",
+       "local": "abstract",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "contradicao",
+       "texto": "O resultado contradiz a visão comum de que altas do petróleo são causa central de toda recessão sincronizada nos países desenvolvidos.",
+       "especulacao": false,
+       "trecho": "oil price shocks have not been a principal determinant of common recessions in the G7",
+       "local": "abstract",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "sinal_cotidiano",
+       "texto": "Acompanhar aumentos sustentados do petróleo por 3 anos (métrica Hamilton) pode servir como sinal de alerta para recessão, embora o estudo não teste previsão formal.",
+       "especulacao": true,
+       "trecho": "Hamilton’s 3 year net oil price increases",
+       "local": "abstract",
+       "trecho_verificado": true
+      }
+     ],
+     "_titulo": "Oil and the G7 business cycle : Friedman's Plucking Markov Switching Approach",
+     "evento_normalizado": "recessao",
+     "ajustes_codigo": [],
+     "_trechos": 6,
+     "_trechos_ok": 4,
+     "_anot_trechos": 8,
+     "_anot_trechos_ok": 7
+    },
+    "modelo": "nvidia:nvidia/nemotron-3-ultra-550b-a55b",
+    "nivel": "resumo"
    }
   },
   "motivo": "melhor_da_causa:energia_clima_pandemia",
@@ -29567,6 +29959,158 @@
     },
     "modelo": "tokenharbor:deepseek-v4.1-flash:free",
     "nivel": "texto_completo_recortado"
+   },
+   "nvidia": {
+    "dados": {
+     "trata_do_tema": true,
+     "pais_amostra": {
+      "valor": "United States",
+      "trecho": "household debt and housing cycles in the United States",
+      "local": "Resumo",
+      "trecho_verificado": true,
+      "usar_como_evidencia": true
+     },
+     "periodo_amostra": null,
+     "evento": {
+      "valor": "outro",
+      "trecho": "role of debt for macroeconomic fluctuations and financial stability",
+      "local": "Resumo",
+      "trecho_verificado": true,
+      "usar_como_evidencia": true
+     },
+     "definicao_evento": null,
+     "indicadores": [
+      {
+       "nome": "household debt",
+       "antecedencia_meses": null,
+       "horizonte_classe": "HX",
+       "trecho": "household debt and housing cycles in the United States",
+       "local": "Resumo",
+       "trecho_verificado": true,
+       "usar_como_evidencia": true
+      },
+      {
+       "nome": "housing cycles",
+       "antecedencia_meses": null,
+       "horizonte_classe": "HX",
+       "trecho": "housing cycles in the United States, and their interaction",
+       "local": "Resumo",
+       "trecho_verificado": true,
+       "usar_como_evidencia": true
+      },
+      {
+       "nome": "housing supply elasticities",
+       "antecedencia_meses": null,
+       "horizonte_classe": "HX",
+       "trecho": "housing supply elasticities appear to be lower in the current housing recovery",
+       "local": "Resumo",
+       "trecho_verificado": true,
+       "usar_como_evidencia": true
+      }
+     ],
+     "metodo": null,
+     "desempenho": null,
+     "fora_da_amostra": null,
+     "serve_24_48m": "nao_informado",
+     "justificativa_horizonte": null,
+     "causas_da_crise": [
+      "credito_bancos",
+      "empresas_familias",
+      "politica_instituicoes",
+      "produtividade_estrutura"
+     ],
+     "anotacoes": [
+      {
+       "tipo": "mecanismo",
+       "texto": "O estudo sugere que o endividamento das famílias afeta a eficácia da política monetária através de heterogeneidade regional.",
+       "especulacao": true,
+       "trecho": "importance of household debt to the effectiveness of monetary policy, particularly by stressing the substantial regional heterogeneity",
+       "local": "Resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "pergunta_aberta",
+       "texto": "Como a menor elasticidade da oferta de imóveis na recuperação atual altera a dinâmica de crises futuras?",
+       "especulacao": true,
+       "trecho": "housing supply elasticities appear to be lower in the current housing recovery",
+       "local": "Resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "ideia_indicador",
+       "texto": "A elasticidade da oferta de habitação poderia ser um indicador antecedente de vulnerabilidade imobiliária.",
+       "especulacao": true,
+       "trecho": "housing supply elasticities appear to be lower in the current housing recovery",
+       "local": "Resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "brasil",
+       "texto": "No Brasil, a heterogeneidade regional do crédito imobiliário pode influenciar a transmissão da política monetária.",
+       "especulacao": true,
+       "trecho": "substantial regional heterogeneity within the United States",
+       "local": "Resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "agro",
+       "texto": "Ciclos imobiliários rurais e crédito agrícola podem ter dinâmicas semelhantes às descritas para o setor residencial.",
+       "especulacao": true,
+       "trecho": "housing cycles in the United States",
+       "local": "Resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "sinal_cotidiano",
+       "texto": "Observar se a oferta de novos imóveis responde lentamente a aumentos de preço pode sinalizar fragilidade.",
+       "especulacao": true,
+       "trecho": "housing supply elasticities appear to be lower in the current housing recovery",
+       "local": "Resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "se_verdade_entao",
+       "texto": "Se a dívida das famílias realmente determina a potência da política monetária, então choques de juros afetam mais regiões endividadas.",
+       "especulacao": true,
+       "trecho": "importance of household debt to the effectiveness of monetary policy",
+       "local": "Resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "contradicao",
+       "texto": "O estudo foca em heterogeneidade regional, o que contrasta com modelos agregados que ignoram diferenças locais.",
+       "especulacao": true,
+       "trecho": "stressing the substantial regional heterogeneity within the United States",
+       "local": "Resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "analogia",
+       "texto": "A recuperação imobiliária com oferta inelástica lembra bolhas anteriores onde a construção não acompanhou a demanda.",
+       "especulacao": true,
+       "trecho": "current housing recovery",
+       "local": "Resumo",
+       "trecho_verificado": false
+      },
+      {
+       "tipo": "surpresa",
+       "texto": "A dissertação trata de quatro capítulos distintos, mas interligados, sobre dívida, habitação e política monetária.",
+       "especulacao": false,
+       "trecho": "This dissertation is a collection of four chapters on household debt and housing cycles",
+       "local": "Resumo",
+       "trecho_verificado": true
+      }
+     ],
+     "_titulo": "Household debt, housing cycles, and interactions with monetary policy",
+     "evento_normalizado": "outro",
+     "ajustes_codigo": [],
+     "_trechos": 5,
+     "_trechos_ok": 5,
+     "_anot_trechos": 10,
+     "_anot_trechos_ok": 9
+    },
+    "modelo": "nvidia:nvidia/nemotron-3-ultra-550b-a55b",
+    "nivel": "resumo"
    }
   },
   "motivo": "melhor_da_causa:produtividade_estrutura",
