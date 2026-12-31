@@ -25605,6 +25605,125 @@
     },
     "modelo": "nvidia:nvidia/nemotron-3-ultra-550b-a55b",
     "nivel": "resumo"
+   },
+   "cloudflare": {
+    "dados": {
+     "trata_do_tema": false,
+     "pais_amostra": {
+      "valor": "América Latina",
+      "trecho": "Bases para una respuesta de América Latina a la crisis económica internacional",
+      "local": "Título",
+      "trecho_verificado": false,
+      "usar_como_evidencia": false
+     },
+     "periodo_amostra": null,
+     "evento": {
+      "valor": "outro",
+      "trecho": "Analiza la naturaleza y alcance de la crisis economica de America Latina; la asimetria del proceso de ajuste en curso y la necesidad de un enfoque alternativo",
+      "local": "Resumo",
+      "trecho_verificado": true,
+      "usar_como_evidencia": true
+     },
+     "definicao_evento": null,
+     "indicadores": [],
+     "metodo": null,
+     "desempenho": null,
+     "fora_da_amostra": null,
+     "serve_24_48m": "nao_informado",
+     "justificativa_horizonte": null,
+     "causas_da_crise": [],
+     "anotacoes": [
+      {
+       "tipo": "surpresa",
+       "texto": "É surpreendente que o estudo foque na resposta regional sem mencionar indicadores econômicos específicos.",
+       "especulacao": true,
+       "trecho": "Analiza la naturaleza y alcance de la crisis economica de America Latina; la asimetria del proceso de ajuste en curso y la necesidad de un enfoque alternativo",
+       "local": "Resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "contradicao",
+       "texto": "Embora a crise seja descrita como internacional, o título sugere uma resposta exclusivamente latino‑americana, o que pode contradizer a abrangência do problema.",
+       "especulacao": true,
+       "trecho": "Bases para una respuesta de América Latina a la crisis económica internacional",
+       "local": "Título",
+       "trecho_verificado": false
+      },
+      {
+       "tipo": "mecanismo",
+       "texto": "O texto menciona a assimetria do processo de ajuste como mecanismo que agrava a crise.",
+       "especulacao": false,
+       "trecho": "la asimetria del proceso de ajuste en curso",
+       "local": "Resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "analogia",
+       "texto": "A referência à crise do endividamento externo lembra a crise da dívida latino‑americana dos anos 80.",
+       "especulacao": true,
+       "trecho": "crisis del endeudamiento externo",
+       "local": "Resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "pergunta_aberta",
+       "texto": "Quais seriam os indicadores capazes de antecipar essa crise com horizonte de 2 a 4 anos?",
+       "especulacao": true,
+       "trecho": "",
+       "local": "Resumo",
+       "trecho_verificado": null
+      },
+      {
+       "tipo": "ideia_indicador",
+       "texto": "Sugere‑se desenvolver um indicador de integração regional para monitorar vulnerabilidades antes de crises.",
+       "especulacao": true,
+       "trecho": "",
+       "local": "Resumo",
+       "trecho_verificado": null
+      },
+      {
+       "tipo": "brasil",
+       "texto": "Embora o estudo trate da América Latina, não há menção específica ao Brasil, levantando dúvidas sobre sua aplicabilidade local.",
+       "especulacao": true,
+       "trecho": "",
+       "local": "Título",
+       "trecho_verificado": null
+      },
+      {
+       "tipo": "agro",
+       "texto": "A crise do endividamento externo pode impactar o financiamento ao agronegócio, mas o texto não discute esse aspecto.",
+       "especulacao": true,
+       "trecho": "",
+       "local": "Resumo",
+       "trecho_verificado": null
+      },
+      {
+       "tipo": "se_verdade_entao",
+       "texto": "Se a assimetria do ajuste realmente impulsiona a crise, então políticas de coordenação fiscal seriam essenciais.",
+       "especulacao": true,
+       "trecho": "la asimetria del proceso de ajuste en curso",
+       "local": "Resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "sinal_cotidiano",
+       "texto": "Observadores poderiam notar aumento de protestos por ajustes econômicos como sinal precoce da crise.",
+       "especulacao": true,
+       "trecho": "",
+       "local": "Resumo",
+       "trecho_verificado": null
+      }
+     ],
+     "_titulo": "Bases para una respuesta de América Latina a la crisis económica internacional",
+     "evento_normalizado": "outro",
+     "ajustes_codigo": [],
+     "_trechos": 2,
+     "_trechos_ok": 1,
+     "_anot_trechos": 5,
+     "_anot_trechos_ok": 4
+    },
+    "modelo": "cloudflare:@cf/openai/gpt-oss-120b",
+    "nivel": "resumo"
    }
   },
   "motivo": "evidencia_24_48m",
@@ -25652,6 +25771,10 @@
     "credito_bancos": 1
    },
    "anotacoes": 33
+  },
+  "falhas": {
+   "kenari": 1,
+   "groq": 1
   }
  },
  "N0481": {
@@ -26088,11 +26211,136 @@
     },
     "modelo": "crowllm:nemotron-3-ultra-550b-a55b:free",
     "nivel": "resumo"
+   },
+   "cloudflare": {
+    "dados": {
+     "trata_do_tema": true,
+     "pais_amostra": {
+      "valor": "South Africa",
+      "trecho": "South Africa, the economic powerhouse of Africa, is an interesting case to examine.",
+      "local": "Título",
+      "trecho_verificado": true,
+      "usar_como_evidencia": true
+     },
+     "periodo_amostra": {
+      "valor": "1993/02 to 2017/03",
+      "trecho": "this thesis built on these studies by extending the sample period under observation from 1993/02 to 2017/03",
+      "local": "Resumo",
+      "trecho_verificado": true,
+      "usar_como_evidencia": true
+     },
+     "evento": {
+      "valor": "crise_cambial",
+      "trecho": "currency crises observed in 1996, 1998, 2001 and 2008",
+      "local": "Resumo",
+      "trecho_verificado": true,
+      "usar_como_evidencia": true
+     },
+     "definicao_evento": null,
+     "indicadores": [],
+     "metodo": {
+      "valor": "Early Warning System (EWS) models: Signals, probit, Markov regime switching and artificial neural networks",
+      "trecho": "the study tested two standard and commonly used EWS models, namely the Signals and probit models. Added to these approaches, two newer EWS models, namely the Markov regime switching model and the artificial neural networks model were tested.",
+      "local": "Resumo",
+      "trecho_verificado": true,
+      "usar_como_evidencia": true
+     },
+     "desempenho": null,
+     "fora_da_amostra": null,
+     "serve_24_48m": "nao_informado",
+     "justificativa_horizonte": null,
+     "causas_da_crise": [],
+     "anotacoes": [
+      {
+       "tipo": "surpresa",
+       "texto": "É surpreendente que, apesar de ter um regime de câmbio flutuante, a África do Sul ainda experimente crises cambiais recorrentes.",
+       "especulacao": false,
+       "trecho": "South Africa’s foreign exchange market is characterised as volatile with recurring turbulent periods with currency crises observed in 1996, 1998, 2001 and 2008",
+       "local": "Resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "contradicao",
+       "texto": "A teoria econômica internacional sugere que câmbios flutuantes reduzem a vulnerabilidade a crises, mas o caso sul-africano contradiz essa ideia.",
+       "especulacao": false,
+       "trecho": "international economic theory stipulates that countries rather maintain a floating exchange rate system than a fixed exchange rate system in order to have less susceptibility to currency crises",
+       "local": "Resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "mecanismo",
+       "texto": "O estudo indica que expectativas de ajuste de mercado limitam o acúmulo de pressão nos mercados de câmbio.",
+       "especulacao": false,
+       "trecho": "floating exchange rate ... market adjustment expectations that limit the build-up of pressure in its foreign exchange markets",
+       "local": "Resumo",
+       "trecho_verificado": false
+      },
+      {
+       "tipo": "analogia",
+       "texto": "A crise de 2007/2008 foi comparada à Grande Depressão, destacando a magnitude histórica.",
+       "especulacao": false,
+       "trecho": "the 2007/2008 global financial crisis was the worst the world had experienced since the Great Depression of the 1930s",
+       "local": "Resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "pergunta_aberta",
+       "texto": "Quais novos indicadores poderiam melhorar a detecção precoce de crises cambiais na África do Sul?",
+       "especulacao": true,
+       "trecho": "further research was needed",
+       "local": "Resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "ideia_indicador",
+       "texto": "A aplicação de redes neurais artificiais como abordagem não paramétrica pode servir de novo indicador de probabilidade de crise.",
+       "especulacao": false,
+       "trecho": "employing the non-parametric approach of artificial neural networks, which has not yet been applied in the South African context for the probability prediction of currency crises",
+       "local": "Resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "brasil",
+       "texto": "Se o câmbio flutuante não protege a África do Sul, pode também ser insuficiente para o Brasil.",
+       "especulacao": true,
+       "trecho": "",
+       "local": "",
+       "trecho_verificado": null
+      },
+      {
+       "tipo": "se_verdade_entao",
+       "texto": "Se a teoria de que câmbios flutuantes reduzem crises está errada, então políticas macroprudenciais adicionais são necessárias.",
+       "especulacao": true,
+       "trecho": "",
+       "local": "",
+       "trecho_verificado": null
+      },
+      {
+       "tipo": "sinal_cotidiano",
+       "texto": "A volatilidade recorrente do mercado cambial pode ser percebida pelos investidores como sinais de alerta.",
+       "especulacao": false,
+       "trecho": "volatile with recurring turbulent periods",
+       "local": "Resumo",
+       "trecho_verificado": true
+      }
+     ],
+     "_titulo": "Detection of early warning signs of currency crises in South Africa",
+     "evento_normalizado": "crise_cambial",
+     "ajustes_codigo": [],
+     "_trechos": 4,
+     "_trechos_ok": 4,
+     "_anot_trechos": 7,
+     "_anot_trechos_ok": 6
+    },
+    "modelo": "cloudflare:@cf/openai/gpt-oss-120b",
+    "nivel": "resumo"
    }
   },
   "motivo": "evidencia_24_48m",
   "falhas": {
-   "sealion": 1
+   "sealion": 1,
+   "kenari": 1,
+   "groq": 1
   },
   "agregado": {
    "n_leitores": 3,
@@ -26551,12 +26799,146 @@
     },
     "modelo": "crowllm:nemotron-3-ultra-550b-a55b:free",
     "nivel": "resumo"
+   },
+   "cloudflare": {
+    "dados": {
+     "trata_do_tema": true,
+     "pais_amostra": {
+      "valor": "20 OECD countries",
+      "trecho": "The same algorithms are applied to 20 OECD countries",
+      "local": "Resumo",
+      "trecho_verificado": true,
+      "usar_como_evidencia": true
+     },
+     "periodo_amostra": null,
+     "evento": {
+      "valor": "recessao",
+      "trecho": "for evaluating recession risks in OECD countries",
+      "local": "Titulo",
+      "trecho_verificado": false,
+      "usar_como_evidencia": false
+     },
+     "definicao_evento": null,
+     "indicadores": [],
+     "metodo": {
+      "valor": "Doombot algorithm (brute‑force machine‑learning)",
+      "trecho": "customised algorithm, ‘Doombot’, which uses ‘brute force’ to test combinations of variables and imposes restrictions so that predictions are consistent with a coherent economic narrative",
+      "local": "Resumo",
+      "trecho_verificado": true,
+      "usar_como_evidencia": true
+     },
+     "desempenho": {
+      "valor": "Doombot best performing algorithm",
+      "trecho": "Doombot is found to the best performing algorithm",
+      "local": "Resumo",
+      "trecho_verificado": true,
+      "usar_como_evidencia": true
+     },
+     "fora_da_amostra": null,
+     "serve_24_48m": "nao_informado",
+     "justificativa_horizonte": null,
+     "causas_da_crise": [],
+     "anotacoes": [
+      {
+       "tipo": "surpresa",
+       "texto": "Doombot, despite additional restrictions, outperforms other machine‑learning methods.",
+       "especulacao": false,
+       "trecho": "Despite the imposition of additional restrictions, Doombot is found to the best performing algorithm",
+       "local": "Resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "contradicao",
+       "texto": "Imposing judgmental constraints improves out‑of‑sample performance, contrary to the usual ‘black box’ criticism.",
+       "especulacao": false,
+       "trecho": "these constraints provide a more coherent economic narrative and so mitigate the common ‘black box’ criticism",
+       "local": "Resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "mecanismo",
+       "texto": "Doombot uses a brute‑force search over variable combinations and forces predictions to follow a coherent economic story.",
+       "especulacao": false,
+       "trecho": "customised algorithm, ‘Doombot’, which uses ‘brute force’ to test combinations of variables and imposes restrictions so that predictions are consistent with a coherent economic narrative",
+       "local": "Resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "analogia",
+       "texto": "A restrição de narrativa econômica no Doombot lembra a prática de economistas que evitam modelos “caixa‑preta”.",
+       "especulacao": true,
+       "trecho": "",
+       "local": "",
+       "trecho_verificado": null
+      },
+      {
+       "tipo": "pergunta_aberta",
+       "texto": "Como o Doombot se comportaria ao prever recessões em economias fora da OCDE?",
+       "especulacao": true,
+       "trecho": "",
+       "local": "",
+       "trecho_verificado": null
+      },
+      {
+       "tipo": "ideia_indicador",
+       "texto": "Seria interessante criar um indicador que combine crescimento de crédito bancário e volatilidade de preços de commodities.",
+       "especulacao": true,
+       "trecho": "",
+       "local": "",
+       "trecho_verificado": null
+      },
+      {
+       "tipo": "brasil",
+       "texto": "Se o Doombot fosse aplicado ao Brasil, poderia revelar vulnerabilidades específicas do mercado de crédito local.",
+       "especulacao": true,
+       "trecho": "",
+       "local": "",
+       "trecho_verificado": null
+      },
+      {
+       "tipo": "agro",
+       "texto": "Um indicador que una crédito rural e variações cambiais poderia melhorar a detecção precoce de crises no agronegócio.",
+       "especulacao": true,
+       "trecho": "",
+       "local": "",
+       "trecho_verificado": null
+      },
+      {
+       "tipo": "se_verdade_entao",
+       "texto": "Se a restrição narrativa realmente melhora a performance, então outras técnicas de “explainable AI” podem ser igualmente úteis.",
+       "especulacao": true,
+       "trecho": "",
+       "local": "",
+       "trecho_verificado": null
+      },
+      {
+       "tipo": "sinal_cotidiano",
+       "texto": "Um aumento repentino nas notícias de inadimplência bancária pode ser um sinal cotidiano de que o modelo Doombot detectaria como risco de recessão.",
+       "especulacao": true,
+       "trecho": "",
+       "local": "",
+       "trecho_verificado": null
+      }
+     ],
+     "_titulo": "Doombot versus other machine-learning methods for evaluating recession risks in OECD countries",
+     "evento_normalizado": "recessao",
+     "ajustes_codigo": [],
+     "_trechos": 4,
+     "_trechos_ok": 3,
+     "_anot_trechos": 3,
+     "_anot_trechos_ok": 3
+    },
+    "modelo": "cloudflare:@cf/openai/gpt-oss-120b",
+    "nivel": "resumo"
    }
   },
   "motivo": "evidencia_24_48m",
   "falhas": {
    "sealion": 1,
-   "crowllm": 1
+   "crowllm": 1,
+   "kenari": 1,
+   "grexlabs": 1,
+   "orcarouter": 1
   },
   "agregado": {
    "n_leitores": 3,
@@ -27033,11 +27415,147 @@
     },
     "modelo": "crowllm:nemotron-3-ultra-550b-a55b:free",
     "nivel": "texto_completo_recortado"
+   },
+   "cloudflare": {
+    "dados": {
+     "trata_do_tema": false,
+     "pais_amostra": {
+      "valor": "México",
+      "trecho": "Titulo: Implicaciones de la política macroeconómica, los choques externos y los sistemas de protección social en la pobreza, la desigualdad y la vulnerabilidad en América Latina y el Caribe: México",
+      "local": "Título",
+      "trecho_verificado": false,
+      "usar_como_evidencia": false
+     },
+     "periodo_amostra": {
+      "valor": "1990‑presente",
+      "trecho": "Desde 1990 la economía de México se ha caracterizado por tener períodos de estabilidad financiera, disminución de la pobreza y la deuda externa, e incrementos en el gasto social.",
+      "local": "Resumen",
+      "trecho_verificado": true,
+      "usar_como_evidencia": true
+     },
+     "evento": {
+      "valor": "recessao",
+      "trecho": "crisis económicas (1995 y 2009) que han representado puntos de inflexión a la baja en los indicadores socioeconómicos más importantes",
+      "local": "Resumen",
+      "trecho_verificado": true,
+      "usar_como_evidencia": true
+     },
+     "definicao_evento": null,
+     "indicadores": [],
+     "metodo": {
+      "valor": "simulaciones de choques externos y análisis de políticas públicas",
+      "trecho": "se realizaron simulaciones de los principales choques externos",
+      "local": "Resumen",
+      "trecho_verificado": true,
+      "usar_como_evidencia": true
+     },
+     "desempenho": null,
+     "fora_da_amostra": null,
+     "serve_24_48m": "nao",
+     "justificativa_horizonte": null,
+     "causas_da_crise": [
+      "externa_commodities"
+     ],
+     "anotacoes": [
+      {
+       "tipo": "surpresa",
+       "texto": "Apesar da crise de 2009, indicadores como inflação e taxa de juros permaneceram estáveis.",
+       "especulacao": false,
+       "trecho": "Durante la crisis de 2009, a diferencia de la de 1995, indicadores como la inflación, la tasa de interés, el tipo de cambio y la deuda externa mostraron un comportamiento relativamente estable.",
+       "local": "Resumen",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "contradicao",
+       "texto": "A estabilidade de indicadores macroeconômicos durante a crise contradiz a ideia de que eles sempre sinalizam recessão.",
+       "especulacao": true,
+       "trecho": "Durante la crisis de 2009, a diferencia de la de 1995, indicadores como la inflación, la tasa de interés, el tipo de cambio y la deuda externa mostraron un comportamiento relativamente estable.",
+       "local": "Resumen",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "mecanismo",
+       "texto": "A queda nos preços mundiais das exportações reduz a renda nacional, afetando emprego e pobreza.",
+       "especulacao": false,
+       "trecho": "una reducción en el precio mundial de los principales bienes de exportación, un incremento del precio mundial de los alimentos y una caída en los ingresos por remesas, ocasionarían los mayores estragos en los principales agregados macroeconómicos, el mercado laboral y la pobreza.",
+       "local": "Resumen",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "analogia",
+       "texto": "A crise de 1995 lembra a crise da Ásia em 1997, onde choques externos também foram decisivos.",
+       "especulacao": true,
+       "trecho": "",
+       "local": "",
+       "trecho_verificado": null
+      },
+      {
+       "tipo": "pergunta_aberta",
+       "texto": "Quais seriam os efeitos de um choque simultâneo nos preços de alimentos e nas remessas?",
+       "especulacao": true,
+       "trecho": "",
+       "local": "",
+       "trecho_verificado": null
+      },
+      {
+       "tipo": "ideia_indicador",
+       "texto": "Um indicador que combine variações de preços de commodities exportadas e fluxos de remessas poderia antecipar crises.",
+       "especulacao": true,
+       "trecho": "",
+       "local": "",
+       "trecho_verificado": null
+      },
+      {
+       "tipo": "brasil",
+       "texto": "Embora o estudo foque no México, os resultados sugerem que políticas de redução de contribuições patronais podem ser relevantes para o Brasil.",
+       "especulacao": true,
+       "trecho": "",
+       "local": "",
+       "trecho_verificado": null
+      },
+      {
+       "tipo": "agro",
+       "texto": "A alta nos preços globais de alimentos pode impactar a inflação alimentar no setor agropecuário latino‑americano.",
+       "especulacao": true,
+       "trecho": "",
+       "local": "",
+       "trecho_verificado": null
+      },
+      {
+       "tipo": "se_verdade_entao",
+       "texto": "Se a estabilidade de inflação e juros realmente não antecede recessões, então novos indicadores são necessários.",
+       "especulacao": true,
+       "trecho": "",
+       "local": "",
+       "trecho_verificado": null
+      },
+      {
+       "tipo": "sinal_cotidiano",
+       "texto": "Aumento nas filas de bancos pode sinalizar preocupação com a estabilidade econômica antes de uma crise.",
+       "especulacao": true,
+       "trecho": "",
+       "local": "",
+       "trecho_verificado": null
+      }
+     ],
+     "_titulo": "Implicaciones de la política macroeconómica, los choques externos y los sistemas de protección social en la pobreza, la desigualdad y la vulnerabilidad en América Latina y el Caribe: México",
+     "evento_normalizado": "recessao",
+     "ajustes_codigo": [],
+     "_trechos": 4,
+     "_trechos_ok": 3,
+     "_anot_trechos": 3,
+     "_anot_trechos_ok": 3
+    },
+    "modelo": "cloudflare:@cf/openai/gpt-oss-120b",
+    "nivel": "resumo"
    }
   },
   "motivo": "melhor_da_causa:externa_commodities",
   "falhas": {
-   "sealion": 1
+   "sealion": 1,
+   "kenari": 1,
+   "grexlabs": 1,
+   "orcarouter": 1
   },
   "agregado": {
    "n_leitores": 3,
@@ -27434,11 +27952,131 @@
     },
     "modelo": "tokenharbor:deepseek-v4.1-flash:free",
     "nivel": "resumo"
+   },
+   "xkiro": {
+    "dados": {
+     "trata_do_tema": false,
+     "pais_amostra": {
+      "valor": "Brasil",
+      "trecho": "indicadores de vulnerabilidade externa para o Brasil",
+      "local": "Resumo",
+      "trecho_verificado": true,
+      "usar_como_evidencia": true
+     },
+     "periodo_amostra": null,
+     "evento": {
+      "valor": "outro",
+      "trecho": "analisar a questão da vulnerabilidade externa com base nas duas vertentes de análise",
+      "local": "Resumo",
+      "trecho_verificado": true,
+      "usar_como_evidencia": true
+     },
+     "definicao_evento": null,
+     "indicadores": [],
+     "metodo": {
+      "valor": "compilação de indicadores e exercícios de simulação de trajetórias",
+      "trecho": "exercícios de simulação da trajetória do saldo em transações correntes e do passivo externo líquido nos próximos 15 anos",
+      "local": "Resumo",
+      "trecho_verificado": true,
+      "usar_como_evidencia": true
+     },
+     "desempenho": null,
+     "fora_da_amostra": null,
+     "serve_24_48m": "nao",
+     "justificativa_horizonte": {
+      "valor": "O texto resume simulações de trajetórias de variáveis externas para os próximos 15 anos, sem testar horizonte de previsão de recessão ou crise macrofinanceira entre 24 e 48 meses.",
+      "trecho": "simulação da trajetória do saldo em transações correntes e do passivo externo líquido nos próximos 15 anos",
+      "local": "Resumo",
+      "trecho_verificado": true,
+      "usar_como_evidencia": true
+     },
+     "causas_da_crise": [
+      "cambio"
+     ],
+     "anotacoes": [
+      {
+       "tipo": "pergunta_aberta",
+       "texto": "O resumo não detalha quais indicadores específicos de vulnerabilidade externa foram compilados por Ribeiro (2016a), deixando uma lacuna sobre quais métricas exatas o Ipea considerou mais relevantes para o Brasil.",
+       "especulacao": false,
+       "trecho": "compilar e analisar indicadores de vulnerabilidade externa para o Brasil",
+       "local": "Resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "mecanismo",
+       "texto": "O estudo sugere que o crescimento real do PIB e das exportações de bens são as duas variáveis cruciais que determinam a trajetória futura do saldo em transações correntes e do passivo externo líquido.",
+       "especulacao": false,
+       "trecho": "enfatizando a relação entre duas das variáveis cruciais para determinar essas trajetórias: o crescimento real do PIB e das exportações de bens",
+       "local": "Resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "brasil",
+       "texto": "A vulnerabilidade externa é tratada como um tema central para a economia brasileira pelo Ipea, indicando que desequilíbrios no setor externo continuam sendo uma preocupação estrutural de política econômica no país.",
+       "especulacao": true,
+       "trecho": "Reavaliando a vulnerabilidade externa da economia brasileira : indicadores e simulações",
+       "local": "Titulo",
+       "trecho_verificado": false
+      },
+      {
+       "tipo": "agro",
+       "texto": "Como as exportações de bens são apontadas como variável crucial para a trajetória externa, o desempenho do agronegócio brasileiro, principal motor de exportações, torna-se determinante direto para a sustentabilidade das contas externas.",
+       "especulacao": true,
+       "trecho": "variáveis cruciais para determinar essas trajetórias: o crescimento real do PIB e das exportações de bens",
+       "local": "Resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "surpresa",
+       "texto": "É notável que o resumo mencione projeções de 15 anos para variáveis macroeconômicas brasileiras, um horizonte incomumente longo para simulações de transações correntes e passivo externo, dada a volatilidade histórica do país.",
+       "especulacao": true,
+       "trecho": "exercícios de simulação da trajetória do saldo em transações correntes e do passivo externo líquido nos próximos 15 anos",
+       "local": "Resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "ideia_indicador",
+       "texto": "Seria possível construir um indicador antecedente de crise cambial combinando a razão entre crescimento projetado das exportações de bens e o crescimento projetado do PIB, monitorando divergências ao longo do tempo.",
+       "especulacao": true,
+       "trecho": "relação entre duas das variáveis cruciais para determinar essas trajetórias: o crescimento real do PIB e das exportações de bens",
+       "local": "Resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "se_verdade_entao",
+       "texto": "Se o crescimento das exportações de bens é de fato crucial para evitar a deterioração do passivo externo líquido, então choques negativos prolongados nos preços de commodities deveriam preceder sistematicamente crises de balanço de pagamentos no Brasil.",
+       "especulacao": true,
+       "trecho": "variáveis cruciais para determinar essas trajetórias: o crescimento real do PIB e das exportações de bens",
+       "local": "Resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "contradicao",
+       "texto": "Focar em vulnerabilidade externa pode parecer contraditório em períodos onde o Brasil acumulou grandes reservas internacionais, mas o texto indica que o Ipea mantém o alerta sobre o passivo externo líquido.",
+       "especulacao": true,
+       "trecho": "analisar a questão da vulnerabilidade externa com base nas duas vertentes de análise",
+       "local": "Resumo",
+       "trecho_verificado": true
+      }
+     ],
+     "_titulo": "Reavaliando a vulnerabilidade externa da economia brasileira : indicadores e simulações",
+     "evento_normalizado": "outro",
+     "ajustes_codigo": [],
+     "_trechos": 4,
+     "_trechos_ok": 4,
+     "_anot_trechos": 8,
+     "_anot_trechos_ok": 7
+    },
+    "modelo": "xkiro:qwen/qwen3.8-max:free",
+    "nivel": "resumo"
    }
   },
   "motivo": "melhor_da_causa:externa_commodities",
   "falhas": {
-   "sealion": 1
+   "sealion": 1,
+   "kenari": 1,
+   "grexlabs": 1,
+   "orcarouter": 1
   },
   "agregado": {
    "n_leitores": 3,
@@ -27855,6 +28493,115 @@
     },
     "modelo": "crowllm:nemotron-3-ultra-550b-a55b:free",
     "nivel": "texto_completo_recortado"
+   },
+   "kenari": {
+    "dados": {
+     "trata_do_tema": false,
+     "pais_amostra": null,
+     "periodo_amostra": null,
+     "evento": {
+      "valor": "outro",
+      "trecho": "the relation between private indebtedness and macroeconomic activity",
+      "local": "Resumo",
+      "trecho_verificado": true,
+      "usar_como_evidencia": true
+     },
+     "definicao_evento": null,
+     "indicadores": [],
+     "metodo": {
+      "valor": "quatro ensaios sobre determinantes da divida privada e relacao com atividade macroeconomica",
+      "trecho": "This thesis presents four essays that study the determinants of private household debt and the relation between private indebtedness and macroeconomic activity.",
+      "local": "Resumo",
+      "trecho_verificado": true,
+      "usar_como_evidencia": true
+     },
+     "desempenho": null,
+     "fora_da_amostra": null,
+     "serve_24_48m": "nao",
+     "justificativa_horizonte": {
+      "valor": "o texto nao testa horizonte de 24 a 48 meses para recessao ou crise macrofinanceira; menciona apenas movimentos curtos de credito",
+      "trecho": "interpersonal comparison is an important driver of short-run credit movements",
+      "local": "Resumo",
+      "trecho_verificado": true,
+      "usar_como_evidencia": true
+     },
+     "causas_da_crise": [],
+     "anotacoes": [
+      {
+       "tipo": "surpresa",
+       "texto": "O estudo aborda divida familiar e macroeconomia, mas nao nomeia recessao ou crise macrofinanceira como evento previsto.",
+       "especulacao": false,
+       "trecho": "the relation between private indebtedness and macroeconomic activity",
+       "local": "Resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "mecanismo",
+       "texto": "A comparacao interpersonal e descrita como um importante motor dos movimentos de credito no curto prazo.",
+       "especulacao": false,
+       "trecho": "interpersonal comparison is an important driver of short-run credit movements",
+       "local": "Resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "ideia_indicador",
+       "texto": "Seria relevante testar se o endividamento familiar antecede grandes recessoes em 24 a 48 meses.",
+       "especulacao": true,
+       "trecho": "",
+       "local": "",
+       "trecho_verificado": null
+      },
+      {
+       "tipo": "brasil",
+       "texto": "Para o Brasil, o nivel de endividamento das familias poderia ser observado como alerta de vulnerabilidade macroeconomica.",
+       "especulacao": true,
+       "trecho": "",
+       "local": "",
+       "trecho_verificado": null
+      },
+      {
+       "tipo": "pergunta_aberta",
+       "texto": "Nao fica claro se consolidacoes fiscais em contexto de alto endividamento privado antecedem crises macrofinanceiras.",
+       "especulacao": true,
+       "trecho": "the effects of fiscal consolidations crucially depend on the level of private indebtedness",
+       "local": "Resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "sinal_cotidiano",
+       "texto": "No dia a dia, comparacoes de consumo entre vizinhos e compras a credito poderiam sinalizar movimento de credito curto.",
+       "especulacao": true,
+       "trecho": "",
+       "local": "",
+       "trecho_verificado": null
+      },
+      {
+       "tipo": "se_verdade_entao",
+       "texto": "Se divida familiar e desigualdade compartilham tendencia comum, mudar a desigualdade poderia alterar o caminho do endividamento.",
+       "especulacao": true,
+       "trecho": "inequality and household debt are cointegrated of order one and therefore share a common trending relation",
+       "local": "Resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "analogia",
+       "texto": "O tema lembra crises passadas em que endividamento elevado precedeu problemas macroeconomicos, embora o texto nao estabeleca essa ligacao.",
+       "especulacao": true,
+       "trecho": "",
+       "local": "",
+       "trecho_verificado": null
+      }
+     ],
+     "_titulo": "Household debt and the macroeconomy",
+     "evento_normalizado": "outro",
+     "ajustes_codigo": [],
+     "_trechos": 3,
+     "_trechos_ok": 3,
+     "_anot_trechos": 4,
+     "_anot_trechos_ok": 4
+    },
+    "modelo": "kenari:nemotron-3-5-super-vl:free",
+    "nivel": "resumo"
    }
   },
   "motivo": "melhor_da_causa:fiscal_divida",
@@ -28376,12 +29123,160 @@
     },
     "modelo": "crowllm:nemotron-3-ultra-550b-a55b:free",
     "nivel": "resumo"
+   },
+   "xkiro": {
+    "dados": {
+     "trata_do_tema": false,
+     "pais_amostra": {
+      "valor": "Eurozone",
+      "trecho": "sovereign debt spreads during the Eurozone debt crisis of the 2010s",
+      "local": "Resumo",
+      "trecho_verificado": true,
+      "usar_como_evidencia": true
+     },
+     "periodo_amostra": {
+      "valor": "2010s",
+      "trecho": "sovereign debt spreads during the Eurozone debt crisis of the 2010s",
+      "local": "Resumo",
+      "trecho_verificado": true,
+      "usar_como_evidencia": true
+     },
+     "evento": {
+      "valor": "outro",
+      "trecho": "negative, nonlinear relationship between these estimates and sovereign debt spreads",
+      "local": "Resumo",
+      "trecho_verificado": true,
+      "usar_como_evidencia": true
+     },
+     "definicao_evento": null,
+     "indicadores": [
+      {
+       "nome": "real-time estimates of long-run output growth rates",
+       "antecedencia_meses": null,
+       "horizonte_classe": "HX",
+       "trecho": "systematic patterns in real-time estimates of long-run output growth rates",
+       "local": "Resumo",
+       "trecho_verificado": true,
+       "usar_como_evidencia": true
+      }
+     ],
+     "metodo": {
+      "valor": "sovereign default model with agents inferring trend growth from aggregate output and noisy signals",
+      "trecho": "we develop a sovereign default model in which agents infer trend growth from aggregate output",
+      "local": "Resumo",
+      "trecho_verificado": true,
+      "usar_como_evidencia": true
+     },
+     "desempenho": {
+      "valor": "O modelo reproduz os padrões empíricos nas estimativas de crescimento de tendência e sua relação negativa e não linear com os spreads, ao contrário de um modelo de informação completa comparável.",
+      "trecho": "The model reproduces these empirical patterns in the trend growth estimates and their negative and nonlinear relationship with spreads",
+      "local": "Resumo",
+      "trecho_verificado": true,
+      "usar_como_evidencia": true
+     },
+     "fora_da_amostra": {
+      "valor": "nao_informado",
+      "trecho": "The model reproduces these empirical patterns in the trend growth estimates",
+      "local": "Resumo",
+      "trecho_verificado": true,
+      "usar_como_evidencia": true
+     },
+     "serve_24_48m": "nao",
+     "justificativa_horizonte": {
+      "valor": "O estudo analisa a relação entre estimativas de crescimento de longo prazo e spreads de dívida soberana durante a crise da Eurozona, sem testar explicitamente um horizonte de previsão de 24 a 48 meses para o início de uma recessão ou crise macrofinanceira. O evento previsto é spread de dívida (preço de ativo), classificado como outro.",
+      "trecho": "reveals a negative, nonlinear relationship between these estimates and sovereign debt spreads during the Eurozone debt crisis",
+      "local": "Resumo",
+      "trecho_verificado": true,
+      "usar_como_evidencia": true
+     },
+     "causas_da_crise": [
+      "fiscal_divida"
+     ],
+     "anotacoes": [
+      {
+       "tipo": "mecanismo",
+       "texto": "O otimismo excessivo sobre o crescimento de tendência durante expansões econômicas incentiva o endividamento excessivo, o que leva a spreads persistentemente elevados posteriormente. É uma cadeia clara de causa e efeito comportamental ligada à dívida soberana.",
+       "especulacao": false,
+       "trecho": "Overoptimism about trend growth during booms encourages excessive borrowing, leading to persistently elevated spreads thereafter",
+       "local": "Resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "surpresa",
+       "texto": "A relação entre as estimativas de crescimento de longo prazo e os spreads de dívida soberana é não linear. Isso sugere que pequenas revisões para baixo nas expectativas de crescimento podem causar saltos desproporcionais no custo da dívida em momentos de estresse.",
+       "especulacao": true,
+       "trecho": "reveals a negative, nonlinear relationship between these estimates and sovereign debt spreads",
+       "local": "Resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "contradicao",
+       "texto": "Um modelo de informação completa falha em reproduzir os padrões empíricos observados na crise da Eurozona. Isso contradiz a premissa de que mercados com informação perfeita precificariam corretamente o risco soberano, destacando o papel crucial do ruído e da inferência imperfeita.",
+       "especulacao": false,
+       "trecho": "unlike a comparable full-information model",
+       "local": "Resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "ideia_indicador",
+       "texto": "Poderia ser criado um indicador de alerta precoce baseado no desvio entre as estimativas em tempo real do crescimento de longo prazo feitas pelo mercado e o crescimento tendencial estimado por modelos estatísticos mais robustos. Um desvio positivo persistente sinalizaria acúmulo de risco de endividamento excessivo.",
+       "especulacao": true,
+       "trecho": "",
+       "local": "",
+       "trecho_verificado": null
+      },
+      {
+       "tipo": "brasil",
+       "texto": "O Brasil, como emissor frequente de dívida soberana e sujeito a revisões constantes de expectativa de crescimento de longo prazo, poderia ver seus spreads externos dispararem de forma não linear caso o mercado perceba que o crescimento potencial foi superestimado durante um ciclo de alta.",
+       "especulacao": true,
+       "trecho": "",
+       "local": "",
+       "trecho_verificado": null
+      },
+      {
+       "tipo": "pergunta_aberta",
+       "texto": "Quais são exatamente os sinais ruidosos sobre a tendência de crescimento que os agentes utilizam na prática para atualizar suas crenças? O resumo não detalha se são dados de produtividade, demografia ou variáveis financeiras.",
+       "especulacao": false,
+       "trecho": "agents infer trend growth from aggregate output and from noisy signals about the trend",
+       "local": "Resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "se_verdade_entao",
+       "texto": "Se o otimismo excessivo sobre o crescimento de longo prazo causa endividamento excessivo, então políticas fiscais baseadas em projeções otimistas de PIB potencial durante expansões são estruturalmente perigosas e deveriam exigir margens de segurança maiores.",
+       "especulacao": true,
+       "trecho": "",
+       "local": "",
+       "trecho_verificado": null
+      },
+      {
+       "tipo": "sinal_cotidiano",
+       "texto": "Quando governos e analistas começam a falar repetidamente que o país encontrou um novo patamar de crescimento permanente, isso pode ser o sinal cotidiano de que o excesso de otimismo descrito no modelo está ocorrendo, precedendo um aumento futuro nos custos de rolagem da dívida.",
+       "especulacao": true,
+       "trecho": "",
+       "local": "",
+       "trecho_verificado": null
+      }
+     ],
+     "_titulo": "Sovereign Debt Pricing with Shifting Long-Run Growth Expectations",
+     "evento_normalizado": "outro",
+     "ajustes_codigo": [],
+     "_trechos": 8,
+     "_trechos_ok": 8,
+     "_anot_trechos": 4,
+     "_anot_trechos_ok": 4
+    },
+    "modelo": "xkiro:qwen/qwen3.8-max:free",
+    "nivel": "resumo"
    }
   },
   "motivo": "melhor_da_causa:fiscal_divida",
   "falhas": {
    "sealion": 2,
-   "crowllm": 1
+   "crowllm": 1,
+   "kenari": 1,
+   "grexlabs": 1,
+   "orcarouter": 1
   },
   "agregado": {
    "n_leitores": 3,
@@ -28821,11 +29716,156 @@
     },
     "modelo": "tokenharbor:deepseek-v4.1-flash:free",
     "nivel": "resumo"
+   },
+   "xkiro": {
+    "dados": {
+     "trata_do_tema": true,
+     "pais_amostra": {
+      "valor": "wide global sample including Africa and the Middle East, Latin America, Asia, Europe, and globally",
+      "trecho": "a wide global sample of the main geographical world zones, such as Africa and the Middle East, Latin America, Asia, Europe, and globally",
+      "local": "Resumo",
+      "trecho_verificado": true,
+      "usar_como_evidencia": true
+     },
+     "periodo_amostra": null,
+     "evento": {
+      "valor": "crise_soberana",
+      "trecho": "prediction of sovereign debt and currency crises due to their extreme importance in international economic activity",
+      "local": "Resumo",
+      "trecho_verificado": true,
+      "usar_como_evidencia": true
+     },
+     "definicao_evento": null,
+     "indicadores": [
+      {
+       "nome": "Indicadores macroeconomicos (nao especificados)",
+       "antecedencia_meses": null,
+       "horizonte_classe": "HX",
+       "trecho": "presents new models for the prediction of sovereign debt and currency crises, using various computational techniques",
+       "local": "Resumo",
+       "trecho_verificado": true,
+       "usar_como_evidencia": true
+      }
+     ],
+     "metodo": {
+      "valor": "fuzzy decision trees, AdaBoost, extreme gradient boosting, deep learning neural decision trees, random forests, deep belief network",
+      "trecho": "fuzzy decision trees, AdaBoost, extreme gradient boosting, and deep learning neural decision trees, and for forecasting the currency crisis: deep learning neural decision trees",
+      "local": "Resumo",
+      "trecho_verificado": true,
+      "usar_como_evidencia": true
+     },
+     "desempenho": {
+      "valor": "demonstram superioridade das tecnicas computacionais sobre estatisticas em precisao",
+      "trecho": "Our models demonstrate the superiority of computational techniques concerning statistics in terms of the level of precision",
+      "local": "Resumo",
+      "trecho_verificado": true,
+      "usar_como_evidencia": true
+     },
+     "fora_da_amostra": {
+      "valor": "nao_informado",
+      "trecho": "Our models demonstrate the superiority of computational techniques concerning statistics in terms of the level of precision",
+      "local": "Resumo",
+      "trecho_verificado": true,
+      "usar_como_evidencia": true
+     },
+     "serve_24_48m": "nao_informado",
+     "justificativa_horizonte": null,
+     "causas_da_crise": [
+      "fiscal_divida",
+      "cambio"
+     ],
+     "anotacoes": [
+      {
+       "tipo": "surpresa",
+       "texto": "O estudo afirma que a literatura carece de diversidade geografica nas amostras, mas inclui regioes como Africa e Oriente Medio, areas frequentemente negligenciadas em modelos de previsao de crises.",
+       "especulacao": false,
+       "trecho": "lacks geographic diversity in the samples used. This article presents new models for the prediction of sovereign debt and currency crises",
+       "local": "Resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "contradicao",
+       "texto": "A superioridade declarada de arvores de decisao fuzzy e redes neurais profundas sobre metodos estatisticos tradicionais contradiz parte da literatura que aponta o risco de overfitting desses modelos complexos em dados macroeconomicos escassos.",
+       "especulacao": true,
+       "trecho": "Our models demonstrate the superiority of computational techniques concerning statistics in terms of the level of precision",
+       "local": "Resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "mecanismo",
+       "texto": "O texto sugere que a necessidade de financiamento e o estabelecimento de relacoes internacionais tornam a divida soberana e as moedas fatores centrais para o desenvolvimento e vulnerabilidade a crises.",
+       "especulacao": false,
+       "trecho": "Sovereign debt and currencies play an increasingly influential role in the development of any country, given the need to obtain financing",
+       "local": "Resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "pergunta_aberta",
+       "texto": "O resumo nao informa qual horizonte temporal os modelos utilizam para prever as crises, deixando em aberto se sao alertas de curto ou medio prazo.",
+       "especulacao": false,
+       "trecho": "presents new models for the prediction of sovereign debt and currency crises, using various computational techniques, which increase their precision",
+       "local": "Resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "brasil",
+       "texto": "Como a America Latina esta explicitamente na amostra, os modelos propostos poderiam ser aplicados para monitorar riscos de crise cambial e de divida no Brasil, especialmente em periodos de estresse fiscal.",
+       "especulacao": true,
+       "trecho": "such as Africa and the Middle East, Latin America, Asia, Europe, and globally",
+       "local": "Resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "agro",
+       "texto": "Crises cambiais previstas por esses modelos afetariam diretamente o agronegocio brasileiro, pois alteram custos de insumos importados e a receita de exportacao de commodities.",
+       "especulacao": true,
+       "trecho": "and for forecasting the currency crisis: deep learning neural decision trees, extreme gradient boosting, random forests",
+       "local": "Resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "ideia_indicador",
+       "texto": "Seria possivel criar um indicador agregado de alerta antecipado combinando as saidas dos diferentes algoritmos mencionados (ensemble de ensembles) para reduzir falsos positivos.",
+       "especulacao": true,
+       "trecho": "fuzzy decision trees, AdaBoost, extreme gradient boosting, and deep learning neural decision trees",
+       "local": "Resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "se_verdade_entao",
+       "texto": "Se tecnicas computacionais sao realmente superiores a estatisticas na previsao de crises, entao bancos centrais e ministerios da fazenda precisariam reformular completamente suas equipes de modelagem macroeconomica.",
+       "especulacao": true,
+       "trecho": "Our models demonstrate the superiority of computational techniques concerning statistics in terms of the level of precision",
+       "local": "Resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "sinal_cotidiano",
+       "texto": "A mencao ao impacto na adequacao de politicas macroeconomicas sugere que governos poderiam usar esses modelos para ajustar gastos ou juros antes que a crise chegue aos precos do supermercado.",
+       "especulacao": true,
+       "trecho": "impact on the macroeconomic policy adequacy of the countries against the risks arising from financial crises",
+       "local": "Resumo",
+       "trecho_verificado": true
+      }
+     ],
+     "_titulo": "Sovereign Debt and Currency Crises Prediction Models Using Machine Learning Techniques",
+     "evento_normalizado": "crise_soberana",
+     "ajustes_codigo": [],
+     "_trechos": 6,
+     "_trechos_ok": 6,
+     "_anot_trechos": 9,
+     "_anot_trechos_ok": 9
+    },
+    "modelo": "xkiro:qwen/qwen3.8-max:free",
+    "nivel": "resumo"
    }
   },
   "motivo": "melhor_da_causa:fiscal_divida",
   "falhas": {
-   "sealion": 3
+   "sealion": 3,
+   "kenari": 1,
+   "grexlabs": 1,
+   "orcarouter": 1
   },
   "agregado": {
    "n_leitores": 3,
@@ -29418,7 +30458,8 @@
    "nvidia": 1,
    "crowllm": 7,
    "grexlabs": 1,
-   "orcarouter": 1
+   "orcarouter": 1,
+   "kenari": 1
   },
   "agregado": {
    "n_leitores": 3,
@@ -29953,7 +30994,8 @@
   "falhas": {
    "sealion": 3,
    "nvidia": 5,
-   "crowllm": 4
+   "crowllm": 4,
+   "orcarouter": 1
   },
   "agregado": {
    "n_leitores": 3,
@@ -30554,7 +31596,8 @@
   "motivo": "melhor_da_causa:politica_instituicoes",
   "falhas": {
    "sealion": 3,
-   "crowllm": 2
+   "crowllm": 2,
+   "orcarouter": 1
   },
   "agregado": {
    "n_leitores": 3,
@@ -31000,7 +32043,8 @@
   "motivo": "melhor_da_causa:politica_instituicoes",
   "falhas": {
    "sealion": 2,
-   "crowllm": 1
+   "crowllm": 1,
+   "orcarouter": 1
   },
   "agregado": {
    "n_leitores": 3,
@@ -31495,7 +32539,8 @@
   },
   "motivo": "melhor_da_causa:politica_instituicoes",
   "falhas": {
-   "sealion": 2
+   "sealion": 2,
+   "orcarouter": 1
   },
   "agregado": {
    "n_leitores": 3,
@@ -32150,11 +33195,208 @@
     },
     "modelo": "crowllm:nemotron-3-ultra-550b-a55b:free",
     "nivel": "resumo"
+   },
+   "xkiro": {
+    "dados": {
+     "trata_do_tema": true,
+     "pais_amostra": {
+      "valor": "Iran",
+      "trecho": "In this study, the factors affecting the business cycles in Iran were investigated",
+      "local": "Resumo",
+      "trecho_verificado": true,
+      "usar_como_evidencia": true
+     },
+     "periodo_amostra": {
+      "valor": "1360-1400 (calendário persa)",
+      "trecho": "with the quantile regression approach for the period 1360-1400 and the results showed",
+      "local": "Resumo",
+      "trecho_verificado": true,
+      "usar_como_evidencia": true
+     },
+     "evento": {
+      "valor": "recessao",
+      "trecho": "leads to periods of recession in business cycles with wider effects on economic performance",
+      "local": "Resumo",
+      "trecho_verificado": true,
+      "usar_como_evidencia": true
+     },
+     "definicao_evento": null,
+     "indicadores": [
+      {
+       "nome": "labor productivity",
+       "antecedencia_meses": null,
+       "horizonte_classe": "HX",
+       "trecho": "show the negative effect of labor productivity variables, employment rate and foreign trade",
+       "local": "Resumo",
+       "trecho_verificado": true,
+       "usar_como_evidencia": true
+      },
+      {
+       "nome": "employment rate",
+       "antecedencia_meses": null,
+       "horizonte_classe": "HX",
+       "trecho": "negative effect of labor productivity variables, employment rate and foreign trade on business cycles",
+       "local": "Resumo",
+       "trecho_verificado": true,
+       "usar_como_evidencia": true
+      },
+      {
+       "nome": "foreign trade",
+       "antecedencia_meses": null,
+       "horizonte_classe": "HX",
+       "trecho": "effect of labor productivity variables, employment rate and foreign trade on business cycles",
+       "local": "Resumo",
+       "trecho_verificado": true,
+       "usar_como_evidencia": true
+      },
+      {
+       "nome": "final consumption expenditures",
+       "antecedencia_meses": null,
+       "horizonte_classe": "HX",
+       "trecho": "the positive effect of final consumption expenditures, oil revenues and sanctions on business cycles",
+       "local": "Resumo",
+       "trecho_verificado": true,
+       "usar_como_evidencia": true
+      },
+      {
+       "nome": "oil revenues",
+       "antecedencia_meses": null,
+       "horizonte_classe": "HX",
+       "trecho": "positive effect of final consumption expenditures, oil revenues and sanctions on business cycles",
+       "local": "Resumo",
+       "trecho_verificado": true,
+       "usar_como_evidencia": true
+      },
+      {
+       "nome": "sanctions",
+       "antecedencia_meses": null,
+       "horizonte_classe": "HX",
+       "trecho": "expenditures, oil revenues and sanctions on business cycles (leading to the aggravation of recession",
+       "local": "Resumo",
+       "trecho_verificado": true,
+       "usar_como_evidencia": true
+      }
+     ],
+     "metodo": {
+      "valor": "quantile regression e ARDL",
+      "trecho": "investigated with the quantile regression approach for the period 1360-1400",
+      "local": "Resumo",
+      "trecho_verificado": true,
+      "usar_como_evidencia": true
+     },
+     "desempenho": null,
+     "fora_da_amostra": {
+      "valor": "nao_informado",
+      "trecho": "And in general, the effects of these variables on business cycles have been symmetrical.",
+      "local": "Resumo",
+      "trecho_verificado": true,
+      "usar_como_evidencia": true
+     },
+     "serve_24_48m": "nao_informado",
+     "justificativa_horizonte": null,
+     "causas_da_crise": [
+      "externa_commodities",
+      "politica_instituicoes",
+      "energia_clima_pandemia"
+     ],
+     "anotacoes": [
+      {
+       "tipo": "surpresa",
+       "texto": "O estudo afirma que a produtividade do trabalho tem efeito negativo sobre os ciclos de negócios. Isso é contraintuitivo, pois normalmente se espera que maior produtividade estabilize ou estimule o crescimento econômico.",
+       "especulacao": false,
+       "trecho": "show the negative effect of labor productivity variables, employment rate and foreign trade",
+       "local": "Resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "contradicao",
+       "texto": "A taxa de emprego apresenta efeito negativo nos ciclos de negócios segundo este modelo. A literatura convencional geralmente associa maior emprego à expansão econômica, não ao agravamento de recessões.",
+       "especulacao": false,
+       "trecho": "negative effect of labor productivity variables, employment rate and foreign trade on business cycles",
+       "local": "Resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "mecanismo",
+       "texto": "As sanções e a saída dos EUA do acordo nuclear (JCPOA) são descritas como fatores que tornaram os períodos de estagnação mais profundos e rápidos na economia iraniana entre 2018 e 2020.",
+       "especulacao": false,
+       "trecho": "intensification and application of new sanctions and the withdrawal of the United States from the JCPOA",
+       "local": "Resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "brasil",
+       "texto": "O Irã depende fortemente de receitas de petróleo, assim como o Brasil depende de commodities. Choques externos e sanções comerciais afetam ciclos econômicos de forma simétrica em países dependentes de exportações primárias.",
+       "especulacao": true,
+       "trecho": "positive effect of final consumption expenditures, oil revenues and sanctions on business cycles",
+       "local": "Resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "agro",
+       "texto": "Sanções internacionais e volatilidade nas receitas de exportação de commodities afetam diretamente o câmbio e o custo de insumos importados, impactando setores como o agronegócio em economias emergentes.",
+       "especulacao": true,
+       "trecho": "withdrawal of the United States from the JCPOA (Comprehensive Program) joint action)",
+       "local": "Resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "pergunta_aberta",
+       "texto": "O texto menciona efeitos simétricos das variáveis, mas não detalha se essa simetria se mantém em diferentes quantis da distribuição durante crises severas versus expansões moderadas.",
+       "especulacao": true,
+       "trecho": "in general, the effects of these variables on business cycles have been symmetrical.",
+       "local": "Resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "ideia_indicador",
+       "texto": "Poderia ser criado um índice de intensidade de sanções geopolíticas para testar sua capacidade preditiva de recessões com 24 a 48 meses de antecedência em economias sob embargo.",
+       "especulacao": true,
+       "trecho": "",
+       "local": "",
+       "trecho_verificado": null
+      },
+      {
+       "tipo": "se_verdade_entao",
+       "texto": "Se as sanções agravam recessões de forma simétrica e previsível, então modelos de alerta antecipado para economias sancionadas devem incorporar índices de tensão geopolítica como variável central.",
+       "especulacao": true,
+       "trecho": "positive effect of final consumption expenditures, oil revenues and sanctions on business cycles",
+       "local": "Resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "sinal_cotidiano",
+       "texto": "Em economias sob forte impacto de sanções, observadores notariam escassez de produtos importados, filas por bens essenciais e flutuações bruscas no mercado paralelo de câmbio antes de uma recessão oficial.",
+       "especulacao": true,
+       "trecho": "",
+       "local": "",
+       "trecho_verificado": null
+      },
+      {
+       "tipo": "analogia",
+       "texto": "O agravamento rápido e profundo das recessões iranianas após choques externos lembra o comportamento de economias latino-americanas durante a crise da dívida nos anos 1980, onde fatores externos ditavam o ciclo.",
+       "especulacao": true,
+       "trecho": "especially from 2018 to 2020, have become deeper and faster.",
+       "local": "Resumo",
+       "trecho_verificado": true
+      }
+     ],
+     "_titulo": "Identifying factors affecting business cycles in Iran's economy: quantile regression approach",
+     "evento_normalizado": "recessao",
+     "ajustes_codigo": [],
+     "_trechos": 11,
+     "_trechos_ok": 11,
+     "_anot_trechos": 8,
+     "_anot_trechos_ok": 8
+    },
+    "modelo": "xkiro:qwen/qwen3.8-max:free",
+    "nivel": "resumo"
    }
   },
   "motivo": "melhor_da_causa:politica_instituicoes",
   "falhas": {
-   "sealion": 2
+   "sealion": 2,
+   "orcarouter": 1
   },
   "agregado": {
    "n_leitores": 3,
@@ -32655,6 +33897,127 @@
     },
     "modelo": "nvidia:nvidia/nemotron-3-ultra-550b-a55b",
     "nivel": "resumo"
+   },
+   "xkiro": {
+    "dados": {
+     "trata_do_tema": false,
+     "pais_amostra": null,
+     "periodo_amostra": null,
+     "evento": {
+      "valor": "outro",
+      "trecho": "housing bubble bursts",
+      "local": "Resumo",
+      "trecho_verificado": false,
+      "usar_como_evidencia": false
+     },
+     "definicao_evento": null,
+     "indicadores": [],
+     "metodo": {
+      "valor": "machine learning features (nonlinearities, regularization, cross-validation, alternative loss function)",
+      "trecho": "We distinguish four so‐called features (nonlinearities, regularization, cross‐validation, and alternative loss function) and study their behavior",
+      "local": "Resumo",
+      "trecho_verificado": true,
+      "usar_como_evidencia": true
+     },
+     "desempenho": {
+      "valor": "nonlinearity is the true game changer for macroeconomic prediction; standard factor model remains best regularization; K-fold cross-validation is best practice",
+      "trecho": "We conclude that (i) nonlinearity is the true game changer for macroeconomic prediction, (ii) the standard factor model remains the best regularization",
+      "local": "Resumo",
+      "trecho_verificado": true,
+      "usar_como_evidencia": true
+     },
+     "fora_da_amostra": {
+      "valor": "nao_informado",
+      "trecho": "in both the data‐rich and data‐poor environments",
+      "local": "Resumo",
+      "trecho_verificado": true,
+      "usar_como_evidencia": true
+     },
+     "serve_24_48m": "nao",
+     "justificativa_horizonte": {
+      "valor": "O estudo foca em features de machine learning para previsão macroeconômica geral e menciona estouro de bolha imobiliária, que não é recessão nem crise macrofinanceira sob a definição estrita. Nenhum horizonte de 24 a 48 meses é testado explicitamente.",
+      "trecho": "The forecasting gains of nonlinear techniques are associated with high macroeconomic uncertainty, financial stress and housing bubble bursts",
+      "local": "Resumo",
+      "trecho_verificado": true,
+      "usar_como_evidencia": true
+     },
+     "causas_da_crise": [],
+     "anotacoes": [
+      {
+       "tipo": "surpresa",
+       "texto": "A não linearidade é apontada como o verdadeiro divisor de águas para previsão macroeconômica, superando técnicas complexas de regularização ou funções de perda alternativas.",
+       "especulacao": false,
+       "trecho": "nonlinearity is the true game changer for macroeconomic prediction",
+       "local": "Resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "contradicao",
+       "texto": "Apesar do foco da literatura recente em algoritmos sofisticados, o modelo de fatores padrão continua sendo a melhor forma de regularização segundo os autores.",
+       "especulacao": false,
+       "trecho": "the standard factor model remains the best regularization",
+       "local": "Resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "mecanismo",
+       "texto": "Os ganhos de previsão das técnicas não lineares estão associados a momentos de alta incerteza macroeconômica, estresse financeiro e estouros de bolhas imobiliárias, sugerindo que modelos lineares falham exatamente quando mais se precisa deles.",
+       "especulacao": false,
+       "trecho": "forecasting gains of nonlinear techniques are associated with high macroeconomic uncertainty, financial stress and housing bubble bursts",
+       "local": "Resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "pergunta_aberta",
+       "texto": "O resumo não define o que seria um ambiente 'data-poor' na prática, deixando em aberto como a superioridade da não linearidade se sustenta com poucas observações.",
+       "especulacao": true,
+       "trecho": "study their behavior in both the data‐rich and data‐poor environments",
+       "local": "Resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "brasil",
+       "texto": "Se a não linearidade é o fator decisivo durante estresse financeiro, modelos tradicionais usados pelo Banco Central do Brasil podem subestimar riscos de crise em períodos de alta volatilidade.",
+       "especulacao": true,
+       "trecho": "forecasting gains of nonlinear techniques are associated with high macroeconomic uncertainty, financial stress",
+       "local": "Resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "ideia_indicador",
+       "texto": "Poderia-se criar um indicador de alerta precoce baseado no diferencial de erro entre um modelo linear e um não linear; quando esse diferencial dispara, o risco sistêmico estaria aumentando.",
+       "especulacao": true,
+       "trecho": "nonlinearity is the true game changer for macroeconomic prediction",
+       "local": "Resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "se_verdade_entao",
+       "texto": "Se a validação cruzada K-fold é realmente a melhor prática, então estudos anteriores de previsão macroeconômica que usaram outras divisões de amostra podem ter resultados enviesados ou superestimados.",
+       "especulacao": true,
+       "trecho": "K‐fold cross‐validation is the best practice",
+       "local": "Resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "agro",
+       "texto": "Choques de commodities geram alta incerteza macroeconômica. Se modelos não lineares performam melhor nesses cenários, projeções de safra e preços agrícolas poderiam ser aprimoradas com machine learning.",
+       "especulacao": true,
+       "trecho": "forecasting gains of nonlinear techniques are associated with high macroeconomic uncertainty",
+       "local": "Resumo",
+       "trecho_verificado": true
+      }
+     ],
+     "_titulo": "How is machine learning useful for macroeconomic forecasting?",
+     "evento_normalizado": "outro",
+     "ajustes_codigo": [],
+     "_trechos": 5,
+     "_trechos_ok": 4,
+     "_anot_trechos": 8,
+     "_anot_trechos_ok": 8
+    },
+    "modelo": "xkiro:qwen/qwen3.8-max:free",
+    "nivel": "resumo"
    }
   },
   "motivo": "melhor_da_causa:politica_instituicoes",
@@ -32692,6 +34055,9 @@
    },
    "causas_por_votos": {},
    "anotacoes": 36
+  },
+  "falhas": {
+   "orcarouter": 1
   }
  },
  "N0872": {
@@ -33233,7 +34599,8 @@
   },
   "motivo": "melhor_da_causa:politica_instituicoes",
   "falhas": {
-   "nvidia": 1
+   "nvidia": 1,
+   "orcarouter": 1
   },
   "agregado": {
    "n_leitores": 4,
@@ -33825,6 +35192,9 @@
     "politica_instituicoes": 1
    },
    "anotacoes": 34
+  },
+  "falhas": {
+   "orcarouter": 1
   }
  },
  "N0617": {
@@ -34269,7 +35639,8 @@
   "motivo": "melhor_da_causa:politica_instituicoes",
   "falhas": {
    "sealion": 1,
-   "nvidia": 2
+   "nvidia": 2,
+   "orcarouter": 1
   },
   "agregado": {
    "n_leitores": 3,
@@ -34808,7 +36179,8 @@
   "falhas": {
    "sealion": 1,
    "nvidia": 5,
-   "crowllm": 2
+   "crowllm": 2,
+   "orcarouter": 1
   },
   "agregado": {
    "n_leitores": 3,
