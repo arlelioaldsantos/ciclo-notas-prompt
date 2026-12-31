@@ -940,38 +940,40 @@
    "orcarouter": 1
   },
   "agregado": {
-   "n_leitores": 4,
+   "n_leitores": 6,
    "provedores": [
     "crowllm",
+    "gemini",
     "nvidia",
     "sealion",
-    "tokenharbor"
+    "tokenharbor",
+    "vaaya"
    ],
    "serve_24_48m": {
     "maioria": "sim",
     "votos": {
-     "sim": 4
+     "sim": 6
     },
     "dissenso": {}
    },
    "trata_do_tema": {
     "maioria": "True",
     "votos": {
-     "True": 4
+     "True": 6
     },
     "dissenso": {}
    },
    "evento_normalizado": {
     "maioria": "recessao",
     "votos": {
-     "recessao": 4
+     "recessao": 6
     },
     "dissenso": {}
    },
    "causas_por_votos": {
-    "credito_bancos": 1
+    "credito_bancos": 2
    },
-   "anotacoes": 37
+   "anotacoes": 55
   }
  },
  "N0089": {
@@ -2235,42 +2237,51 @@
    "orcarouter": 1
   },
   "agregado": {
-   "n_leitores": 3,
+   "n_leitores": 6,
    "provedores": [
     "crowllm",
+    "gemini",
     "nvidia",
-    "tokenharbor"
+    "regolo",
+    "tokenharbor",
+    "vaaya"
    ],
    "serve_24_48m": {
     "maioria": "sim",
     "votos": {
-     "sim": 3
+     "sim": 5,
+     "parcial": 1
     },
-    "dissenso": {}
+    "dissenso": {
+     "vaaya": "parcial"
+    }
    },
    "trata_do_tema": {
     "maioria": "True",
     "votos": {
-     "True": 3
+     "True": 6
     },
     "dissenso": {}
    },
    "evento_normalizado": {
     "maioria": "crise_financeira",
     "votos": {
-     "crise_financeira": 3
+     "crise_financeira": 5,
+     "crise_cambial": 1
     },
-    "dissenso": {}
+    "dissenso": {
+     "vaaya": "crise_cambial"
+    }
    },
    "causas_por_votos": {
-    "credito_bancos": 3,
-    "cambio": 3,
-    "fiscal_divida": 3,
-    "choques_contagio": 3,
+    "credito_bancos": 6,
+    "cambio": 6,
+    "fiscal_divida": 5,
+    "choques_contagio": 6,
     "juros_inflacao": 3,
     "externa_commodities": 2
    },
-   "anotacoes": 36
+   "anotacoes": 67
   }
  },
  "N0058": {
@@ -3158,38 +3169,41 @@
    "orcarouter": 1
   },
   "agregado": {
-   "n_leitores": 4,
+   "n_leitores": 6,
    "provedores": [
     "crowllm",
+    "gemini",
     "nvidia",
     "tokenharbor",
+    "vaaya",
     "zai"
    ],
    "serve_24_48m": {
     "maioria": "parcial",
     "votos": {
-     "parcial": 4
+     "parcial": 6
     },
     "dissenso": {}
    },
    "trata_do_tema": {
     "maioria": "True",
     "votos": {
-     "True": 4
+     "True": 6
     },
     "dissenso": {}
    },
    "evento_normalizado": {
     "maioria": "crise_financeira",
     "votos": {
-     "crise_financeira": 4
+     "crise_financeira": 6
     },
     "dissenso": {}
    },
    "causas_por_votos": {
-    "choques_contagio": 1
+    "choques_contagio": 2,
+    "credito_bancos": 1
    },
-   "anotacoes": 38
+   "anotacoes": 57
   }
  },
  "N1849": {
@@ -4136,41 +4150,46 @@
    "orcarouter": 1
   },
   "agregado": {
-   "n_leitores": 3,
+   "n_leitores": 6,
    "provedores": [
     "crowllm",
+    "gemini",
     "nvidia",
-    "tokenharbor"
+    "regolo",
+    "tokenharbor",
+    "vaaya"
    ],
    "serve_24_48m": {
     "maioria": "sim",
     "votos": {
-     "sim": 2,
-     "nao_informado": 1
+     "sim": 4,
+     "nao_informado": 1,
+     "parcial": 1
     },
     "dissenso": {
-     "tokenharbor": "nao_informado"
+     "tokenharbor": "nao_informado",
+     "vaaya": "parcial"
     }
    },
    "trata_do_tema": {
     "maioria": "True",
     "votos": {
-     "True": 3
+     "True": 6
     },
     "dissenso": {}
    },
    "evento_normalizado": {
     "maioria": "crise_cambial",
     "votos": {
-     "crise_cambial": 3
+     "crise_cambial": 6
     },
     "dissenso": {}
    },
    "causas_por_votos": {
-    "cambio": 1,
-    "choques_contagio": 1
+    "cambio": 3,
+    "choques_contagio": 2
    },
-   "anotacoes": 29
+   "anotacoes": 58
   }
  },
  "N0539": {
@@ -5098,40 +5117,46 @@
    "orcarouter": 1
   },
   "agregado": {
-   "n_leitores": 3,
+   "n_leitores": 6,
    "provedores": [
     "crowllm",
+    "gemini",
     "nvidia",
-    "tokenharbor"
+    "regolo",
+    "tokenharbor",
+    "vaaya"
    ],
    "serve_24_48m": {
-    "maioria": "nao",
+    "maioria": "parcial",
     "votos": {
      "nao": 1,
-     "sim": 1,
-     "parcial": 1
+     "sim": 2,
+     "parcial": 3
     },
     "dissenso": {
+     "nvidia": "nao",
      "crowllm": "sim",
-     "tokenharbor": "parcial"
+     "regolo": "sim"
     }
    },
    "trata_do_tema": {
     "maioria": "True",
     "votos": {
-     "True": 3
+     "True": 6
     },
     "dissenso": {}
    },
    "evento_normalizado": {
     "maioria": "recessao",
     "votos": {
-     "recessao": 3
+     "recessao": 6
     },
     "dissenso": {}
    },
-   "causas_por_votos": {},
-   "anotacoes": 29
+   "causas_por_votos": {
+    "juros_inflacao": 2
+   },
+   "anotacoes": 56
   }
  },
  "N0181": {
@@ -6244,42 +6269,47 @@
    "orcarouter": 1
   },
   "agregado": {
-   "n_leitores": 3,
+   "n_leitores": 6,
    "provedores": [
     "crowllm",
+    "gemini",
     "nvidia",
-    "tokenharbor"
+    "regolo",
+    "tokenharbor",
+    "vaaya"
    ],
    "serve_24_48m": {
     "maioria": "sim",
     "votos": {
-     "sim": 2,
-     "parcial": 1
+     "sim": 4,
+     "parcial": 2
     },
     "dissenso": {
-     "tokenharbor": "parcial"
+     "tokenharbor": "parcial",
+     "vaaya": "parcial"
     }
    },
    "trata_do_tema": {
     "maioria": "True",
     "votos": {
-     "True": 3
+     "True": 6
     },
     "dissenso": {}
    },
    "evento_normalizado": {
     "maioria": "recessao",
     "votos": {
-     "recessao": 3
+     "recessao": 6
     },
     "dissenso": {}
    },
    "causas_por_votos": {
-    "credito_bancos": 3,
-    "empresas_familias": 2,
-    "produtividade_estrutura": 3
+    "credito_bancos": 6,
+    "empresas_familias": 3,
+    "produtividade_estrutura": 6,
+    "juros_inflacao": 1
    },
-   "anotacoes": 31
+   "anotacoes": 65
   }
  },
  "N1532": {
@@ -7184,42 +7214,50 @@
    "orcarouter": 1
   },
   "agregado": {
-   "n_leitores": 3,
+   "n_leitores": 6,
    "provedores": [
     "crowllm",
+    "gemini",
     "nvidia",
-    "tokenharbor"
+    "regolo",
+    "tokenharbor",
+    "vaaya"
    ],
    "serve_24_48m": {
     "maioria": "parcial",
     "votos": {
-     "parcial": 3
+     "parcial": 5,
+     "nao_informado": 1
     },
-    "dissenso": {}
+    "dissenso": {
+     "regolo": "nao_informado"
+    }
    },
    "trata_do_tema": {
     "maioria": "True",
     "votos": {
-     "True": 3
+     "True": 6
     },
     "dissenso": {}
    },
    "evento_normalizado": {
     "maioria": "crise_bancaria",
     "votos": {
-     "crise_bancaria": 2,
-     "crise_financeira": 1
+     "crise_bancaria": 3,
+     "crise_financeira": 3
     },
     "dissenso": {
-     "tokenharbor": "crise_financeira"
+     "tokenharbor": "crise_financeira",
+     "gemini": "crise_financeira",
+     "vaaya": "crise_financeira"
     }
    },
    "causas_por_votos": {
-    "credito_bancos": 3,
+    "credito_bancos": 5,
     "choques_contagio": 1,
-    "produtividade_estrutura": 1
+    "produtividade_estrutura": 2
    },
-   "anotacoes": 28
+   "anotacoes": 54
   }
  },
  "N0247": {
@@ -8154,37 +8192,43 @@
    "orcarouter": 1
   },
   "agregado": {
-   "n_leitores": 3,
+   "n_leitores": 6,
    "provedores": [
     "crowllm",
     "nvidia",
-    "tokenharbor"
+    "regolo",
+    "tokenharbor",
+    "vaaya",
+    "xkiro"
    ],
    "serve_24_48m": {
     "maioria": "nao_informado",
     "votos": {
-     "nao_informado": 3
+     "nao_informado": 5,
+     "parcial": 1
     },
-    "dissenso": {}
+    "dissenso": {
+     "vaaya": "parcial"
+    }
    },
    "trata_do_tema": {
     "maioria": "True",
     "votos": {
-     "True": 3
+     "True": 6
     },
     "dissenso": {}
    },
    "evento_normalizado": {
     "maioria": "crise_financeira",
     "votos": {
-     "crise_financeira": 3
+     "crise_financeira": 6
     },
     "dissenso": {}
    },
    "causas_por_votos": {
-    "credito_bancos": 2
+    "credito_bancos": 4
    },
-   "anotacoes": 28
+   "anotacoes": 60
   }
  },
  "N0605": {
@@ -9374,44 +9418,49 @@
    "orcarouter": 1
   },
   "agregado": {
-   "n_leitores": 4,
+   "n_leitores": 6,
    "provedores": [
     "crowllm",
     "nvidia",
+    "regolo",
     "tokenharbor",
+    "vaaya",
     "zai"
    ],
    "serve_24_48m": {
     "maioria": "nao_informado",
     "votos": {
-     "nao_informado": 4
+     "nao_informado": 6
     },
     "dissenso": {}
    },
    "trata_do_tema": {
     "maioria": "True",
     "votos": {
-     "True": 4
+     "True": 5,
+     "False": 1
     },
-    "dissenso": {}
+    "dissenso": {
+     "regolo": "False"
+    }
    },
    "evento_normalizado": {
     "maioria": "recessao",
     "votos": {
-     "recessao": 4
+     "recessao": 6
     },
     "dissenso": {}
    },
    "causas_por_votos": {
-    "externa_commodities": 4,
-    "cambio": 4,
-    "juros_inflacao": 4,
+    "externa_commodities": 6,
+    "cambio": 6,
+    "juros_inflacao": 6,
     "politica_instituicoes": 1,
-    "choques_contagio": 4,
-    "credito_bancos": 2,
-    "fiscal_divida": 3
+    "choques_contagio": 5,
+    "credito_bancos": 4,
+    "fiscal_divida": 4
    },
-   "anotacoes": 39
+   "anotacoes": 62
   }
  },
  "N1712": {
@@ -10552,46 +10601,49 @@
    "orcarouter": 1
   },
   "agregado": {
-   "n_leitores": 4,
+   "n_leitores": 6,
    "provedores": [
     "crowllm",
+    "gemini",
     "nvidia",
     "tokenharbor",
+    "vaaya",
     "zai"
    ],
    "serve_24_48m": {
     "maioria": "nao_informado",
     "votos": {
-     "nao_informado": 4
+     "nao_informado": 6
     },
     "dissenso": {}
    },
    "trata_do_tema": {
     "maioria": "True",
     "votos": {
-     "True": 4
+     "True": 6
     },
     "dissenso": {}
    },
    "evento_normalizado": {
     "maioria": "recessao",
     "votos": {
-     "outro": 1,
-     "recessao": 3
+     "outro": 2,
+     "recessao": 4
     },
     "dissenso": {
-     "tokenharbor": "outro"
+     "tokenharbor": "outro",
+     "vaaya": "outro"
     }
    },
    "causas_por_votos": {
-    "credito_bancos": 4,
-    "cambio": 2,
-    "politica_instituicoes": 4,
+    "credito_bancos": 6,
+    "cambio": 4,
+    "politica_instituicoes": 6,
     "empresas_familias": 1,
-    "produtividade_estrutura": 1,
+    "produtividade_estrutura": 3,
     "juros_inflacao": 1
    },
-   "anotacoes": 36
+   "anotacoes": 54
   }
  },
  "N1812": {
@@ -11704,23 +11756,31 @@
    "orcarouter": 1
   },
   "agregado": {
-   "n_leitores": 3,
+   "n_leitores": 6,
    "provedores": [
     "crowllm",
     "nvidia",
-    "tokenharbor"
+    "regolo",
+    "tokenharbor",
+    "vaaya",
+    "zai"
    ],
    "serve_24_48m": {
     "maioria": "nao",
     "votos": {
-     "nao": 3
+     "nao": 4,
+     "sim": 1,
+     "parcial": 1
     },
-    "dissenso": {}
+    "dissenso": {
+     "regolo": "sim",
+     "zai": "parcial"
+    }
    },
    "trata_do_tema": {
     "maioria": "True",
     "votos": {
-     "True": 2,
+     "True": 5,
      "False": 1
     },
     "dissenso": {
@@ -11730,16 +11790,22 @@
    "evento_normalizado": {
     "maioria": "outro",
     "votos": {
-     "outro": 3
+     "outro": 4,
+     "crise_soberana": 2
     },
-    "dissenso": {}
+    "dissenso": {
+     "regolo": "crise_soberana",
+     "zai": "crise_soberana"
+    }
    },
    "causas_por_votos": {
-    "credito_bancos": 3,
+    "credito_bancos": 5,
     "cambio": 2,
-    "choques_contagio": 3
+    "choques_contagio": 4,
+    "politica_instituicoes": 1,
+    "fiscal_divida": 1
    },
-   "anotacoes": 28
+   "anotacoes": 59
   }
  },
  "N0301": {
@@ -12659,42 +12725,49 @@
    "orcarouter": 1
   },
   "agregado": {
-   "n_leitores": 3,
+   "n_leitores": 6,
    "provedores": [
     "crowllm",
     "nvidia",
-    "tokenharbor"
+    "regolo",
+    "tokenharbor",
+    "xkiro",
+    "zai"
    ],
    "serve_24_48m": {
     "maioria": "nao_informado",
     "votos": {
-     "parcial": 1,
-     "nao_informado": 2
+     "parcial": 2,
+     "nao_informado": 4
     },
     "dissenso": {
-     "crowllm": "parcial"
+     "crowllm": "parcial",
+     "xkiro": "parcial"
     }
    },
    "trata_do_tema": {
     "maioria": "True",
     "votos": {
-     "True": 3
+     "True": 5,
+     "False": 1
     },
-    "dissenso": {}
+    "dissenso": {
+     "regolo": "False"
+    }
    },
    "evento_normalizado": {
     "maioria": "crise_financeira",
     "votos": {
-     "crise_financeira": 3
+     "crise_financeira": 6
     },
     "dissenso": {}
    },
    "causas_por_votos": {
-    "politica_instituicoes": 3,
-    "credito_bancos": 3,
+    "politica_instituicoes": 6,
+    "credito_bancos": 5,
     "juros_inflacao": 1
    },
-   "anotacoes": 30
+   "anotacoes": 59
   }
  },
  "N1393": {
@@ -13650,37 +13723,43 @@
    "orcarouter": 1
   },
   "agregado": {
-   "n_leitores": 3,
+   "n_leitores": 6,
    "provedores": [
     "crowllm",
+    "groq",
     "nvidia",
-    "tokenharbor"
+    "regolo",
+    "tokenharbor",
+    "zai"
    ],
    "serve_24_48m": {
     "maioria": "sim",
     "votos": {
-     "sim": 3
+     "sim": 5,
+     "parcial": 1
     },
-    "dissenso": {}
+    "dissenso": {
+     "zai": "parcial"
+    }
    },
    "trata_do_tema": {
     "maioria": "True",
     "votos": {
-     "True": 3
+     "True": 6
     },
     "dissenso": {}
    },
    "evento_normalizado": {
     "maioria": "recessao",
     "votos": {
-     "recessao": 3
+     "recessao": 6
     },
     "dissenso": {}
    },
    "causas_por_votos": {
     "credito_bancos": 1
    },
-   "anotacoes": 29
+   "anotacoes": 57
   }
  },
  "N0362": {
@@ -14675,37 +14754,40 @@
    "kenari": 1
   },
   "agregado": {
-   "n_leitores": 3,
+   "n_leitores": 6,
    "provedores": [
+    "cloudflare",
     "crowllm",
     "nvidia",
-    "tokenharbor"
+    "tokenharbor",
+    "xkiro",
+    "zai"
    ],
    "serve_24_48m": {
     "maioria": "parcial",
     "votos": {
-     "parcial": 3
+     "parcial": 6
     },
     "dissenso": {}
    },
    "trata_do_tema": {
     "maioria": "True",
     "votos": {
-     "True": 3
+     "True": 6
     },
     "dissenso": {}
    },
    "evento_normalizado": {
     "maioria": "recessao",
     "votos": {
-     "recessao": 3
+     "recessao": 6
     },
     "dissenso": {}
    },
    "causas_por_votos": {
     "credito_bancos": 1
    },
-   "anotacoes": 31
+   "anotacoes": 60
   }
  },
  "N1383": {
@@ -15648,40 +15730,46 @@
    "orcarouter": 1
   },
   "agregado": {
-   "n_leitores": 3,
+   "n_leitores": 6,
    "provedores": [
     "crowllm",
     "nvidia",
-    "tokenharbor"
+    "regolo",
+    "tokenharbor",
+    "xkiro",
+    "zai"
    ],
    "serve_24_48m": {
-    "maioria": "sim",
+    "maioria": "parcial",
     "votos": {
-     "parcial": 1,
-     "sim": 2
+     "parcial": 3,
+     "sim": 3
     },
     "dissenso": {
-     "tokenharbor": "parcial"
+     "crowllm": "sim",
+     "nvidia": "sim",
+     "regolo": "sim"
     }
    },
    "trata_do_tema": {
     "maioria": "True",
     "votos": {
-     "True": 3
+     "True": 6
     },
     "dissenso": {}
    },
    "evento_normalizado": {
     "maioria": "crise_financeira",
     "votos": {
-     "crise_financeira": 3
+     "crise_financeira": 6
     },
     "dissenso": {}
    },
    "causas_por_votos": {
-    "credito_bancos": 1
+    "credito_bancos": 2,
+    "juros_inflacao": 1
    },
-   "anotacoes": 28
+   "anotacoes": 55
   }
  },
  "N0546": {
@@ -16614,24 +16702,32 @@
    "kenari": 1
   },
   "agregado": {
-   "n_leitores": 3,
+   "n_leitores": 6,
    "provedores": [
+    "cloudflare",
     "crowllm",
     "nvidia",
-    "tokenharbor"
+    "regolo",
+    "tokenharbor",
+    "xkiro"
    ],
    "serve_24_48m": {
     "maioria": "nao",
     "votos": {
-     "nao": 3
+     "nao": 3,
+     "nao_informado": 3
     },
-    "dissenso": {}
+    "dissenso": {
+     "xkiro": "nao_informado",
+     "regolo": "nao_informado",
+     "cloudflare": "nao_informado"
+    }
    },
    "trata_do_tema": {
     "maioria": "True",
     "votos": {
      "False": 1,
-     "True": 2
+     "True": 5
     },
     "dissenso": {
      "tokenharbor": "False"
@@ -16641,16 +16737,16 @@
     "maioria": "crise_bancaria",
     "votos": {
      "outro": 1,
-     "crise_bancaria": 2
+     "crise_bancaria": 5
     },
     "dissenso": {
      "tokenharbor": "outro"
     }
    },
    "causas_por_votos": {
-    "credito_bancos": 3
+    "credito_bancos": 6
    },
-   "anotacoes": 30
+   "anotacoes": 60
   }
  },
  "N0563": {
@@ -17595,16 +17691,19 @@
    "kenari": 1
   },
   "agregado": {
-   "n_leitores": 3,
+   "n_leitores": 6,
    "provedores": [
     "crowllm",
     "nvidia",
-    "tokenharbor"
+    "regolo",
+    "tokenharbor",
+    "vaaya",
+    "xkiro"
    ],
    "serve_24_48m": {
     "maioria": "nao_informado",
     "votos": {
-     "nao_informado": 2,
+     "nao_informado": 5,
      "nao": 1
     },
     "dissenso": {
@@ -17614,25 +17713,29 @@
    "trata_do_tema": {
     "maioria": "True",
     "votos": {
-     "True": 3
+     "True": 6
     },
     "dissenso": {}
    },
    "evento_normalizado": {
-    "maioria": "outro",
+    "maioria": "crise_financeira",
     "votos": {
-     "crise_financeira": 1,
-     "outro": 2
+     "crise_financeira": 3,
+     "outro": 3
     },
     "dissenso": {
-     "tokenharbor": "crise_financeira"
+     "nvidia": "outro",
+     "crowllm": "outro",
+     "vaaya": "outro"
     }
    },
    "causas_por_votos": {
     "credito_bancos": 3,
-    "choques_contagio": 2
+    "choques_contagio": 2,
+    "externa_commodities": 1,
+    "empresas_familias": 1
    },
-   "anotacoes": 28
+   "anotacoes": 54
   }
  },
  "N0907": {
@@ -18689,40 +18792,52 @@
    "orcarouter": 1
   },
   "agregado": {
-   "n_leitores": 3,
+   "n_leitores": 6,
    "provedores": [
     "crowllm",
     "nvidia",
-    "tokenharbor"
+    "regolo",
+    "tokenharbor",
+    "vaaya",
+    "zai"
    ],
    "serve_24_48m": {
     "maioria": "nao",
     "votos": {
-     "nao": 3
+     "nao": 3,
+     "nao_informado": 3
     },
-    "dissenso": {}
+    "dissenso": {
+     "vaaya": "nao_informado",
+     "zai": "nao_informado",
+     "regolo": "nao_informado"
+    }
    },
    "trata_do_tema": {
     "maioria": "True",
     "votos": {
-     "True": 3
+     "True": 6
     },
     "dissenso": {}
    },
    "evento_normalizado": {
     "maioria": "outro",
     "votos": {
-     "outro": 3
+     "outro": 5,
+     "recessao": 1
     },
-    "dissenso": {}
+    "dissenso": {
+     "zai": "recessao"
+    }
    },
    "causas_por_votos": {
-    "credito_bancos": 3,
-    "juros_inflacao": 3,
-    "cambio": 3,
-    "empresas_familias": 2
+    "credito_bancos": 5,
+    "juros_inflacao": 4,
+    "cambio": 5,
+    "empresas_familias": 2,
+    "politica_instituicoes": 1
    },
-   "anotacoes": 27
+   "anotacoes": 56
   }
  },
  "N1528": {
@@ -19643,38 +19758,41 @@
    "kenari": 1
   },
   "agregado": {
-   "n_leitores": 3,
+   "n_leitores": 6,
    "provedores": [
     "crowllm",
     "nvidia",
-    "tokenharbor"
+    "regolo",
+    "tokenharbor",
+    "vaaya",
+    "xkiro"
    ],
    "serve_24_48m": {
     "maioria": "nao_informado",
     "votos": {
-     "nao_informado": 3
+     "nao_informado": 6
     },
     "dissenso": {}
    },
    "trata_do_tema": {
     "maioria": "True",
     "votos": {
-     "True": 3
+     "True": 6
     },
     "dissenso": {}
    },
    "evento_normalizado": {
     "maioria": "crise_cambial",
     "votos": {
-     "crise_cambial": 3
+     "crise_cambial": 6
     },
     "dissenso": {}
    },
    "causas_por_votos": {
-    "cambio": 3,
-    "choques_contagio": 3
+    "cambio": 4,
+    "choques_contagio": 5
    },
-   "anotacoes": 29
+   "anotacoes": 60
   }
  },
  "N1803": {
@@ -20945,16 +21063,19 @@
    "kenari": 1
   },
   "agregado": {
-   "n_leitores": 3,
+   "n_leitores": 6,
    "provedores": [
+    "cloudflare",
     "crowllm",
     "nvidia",
-    "tokenharbor"
+    "tokenharbor",
+    "vaaya",
+    "xkiro"
    ],
    "serve_24_48m": {
     "maioria": "nao_informado",
     "votos": {
-     "nao_informado": 2,
+     "nao_informado": 5,
      "nao": 1
     },
     "dissenso": {
@@ -20964,14 +21085,14 @@
    "trata_do_tema": {
     "maioria": "True",
     "votos": {
-     "True": 3
+     "True": 6
     },
     "dissenso": {}
    },
    "evento_normalizado": {
     "maioria": "crise_financeira",
     "votos": {
-     "crise_financeira": 2,
+     "crise_financeira": 5,
      "outro": 1
     },
     "dissenso": {
@@ -20979,10 +21100,11 @@
     }
    },
    "causas_por_votos": {
-    "credito_bancos": 3,
-    "empresas_familias": 2
+    "credito_bancos": 5,
+    "empresas_familias": 3,
+    "juros_inflacao": 1
    },
-   "anotacoes": 32
+   "anotacoes": 61
   }
  },
  "N0055": {
@@ -21857,37 +21979,44 @@
    "kenari": 1
   },
   "agregado": {
-   "n_leitores": 3,
+   "n_leitores": 6,
    "provedores": [
     "crowllm",
+    "grexlabs",
     "nvidia",
-    "tokenharbor"
+    "regolo",
+    "tokenharbor",
+    "vaaya"
    ],
    "serve_24_48m": {
     "maioria": "nao_informado",
     "votos": {
-     "nao_informado": 3
+     "nao_informado": 5,
+     "parcial": 1
     },
-    "dissenso": {}
+    "dissenso": {
+     "grexlabs": "parcial"
+    }
    },
    "trata_do_tema": {
     "maioria": "True",
     "votos": {
-     "True": 3
+     "True": 6
     },
     "dissenso": {}
    },
    "evento_normalizado": {
     "maioria": "crise_cambial",
     "votos": {
-     "crise_cambial": 3
+     "crise_cambial": 6
     },
     "dissenso": {}
    },
    "causas_por_votos": {
-    "cambio": 1
+    "cambio": 1,
+    "externa_commodities": 1
    },
-   "anotacoes": 28
+   "anotacoes": 51
   }
  },
  "N1669": {
@@ -22629,35 +22758,40 @@
    "kenari": 2
   },
   "agregado": {
-   "n_leitores": 3,
+   "n_leitores": 6,
    "provedores": [
     "crowllm",
+    "inferall",
     "nvidia",
-    "tokenharbor"
+    "regolo",
+    "tokenharbor",
+    "vaaya"
    ],
    "serve_24_48m": {
     "maioria": "nao_informado",
     "votos": {
-     "nao_informado": 3
+     "nao_informado": 6
     },
     "dissenso": {}
    },
    "trata_do_tema": {
     "maioria": "True",
     "votos": {
-     "True": 3
+     "True": 6
     },
     "dissenso": {}
    },
    "evento_normalizado": {
     "maioria": "crise_bancaria",
     "votos": {
-     "crise_bancaria": 3
+     "crise_bancaria": 6
     },
     "dissenso": {}
    },
-   "causas_por_votos": {},
-   "anotacoes": 26
+   "causas_por_votos": {
+    "credito_bancos": 1
+   },
+   "anotacoes": 51
   }
  },
  "N0433": {
@@ -23519,35 +23653,38 @@
    "sealion": 1
   },
   "agregado": {
-   "n_leitores": 3,
+   "n_leitores": 6,
    "provedores": [
     "crowllm",
     "nvidia",
-    "tokenharbor"
+    "orcarouter",
+    "regolo",
+    "tokenharbor",
+    "vaaya"
    ],
    "serve_24_48m": {
     "maioria": "nao_informado",
     "votos": {
-     "nao_informado": 3
+     "nao_informado": 6
     },
     "dissenso": {}
    },
    "trata_do_tema": {
     "maioria": "True",
     "votos": {
-     "True": 3
+     "True": 6
     },
     "dissenso": {}
    },
    "evento_normalizado": {
     "maioria": "crise_financeira",
     "votos": {
-     "crise_financeira": 3
+     "crise_financeira": 6
     },
     "dissenso": {}
    },
    "causas_por_votos": {},
-   "anotacoes": 27
+   "anotacoes": 56
   }
  },
  "N1827": {
@@ -24430,38 +24567,41 @@
    "kenari": 2
   },
   "agregado": {
-   "n_leitores": 3,
+   "n_leitores": 6,
    "provedores": [
     "crowllm",
+    "inferall",
     "nvidia",
-    "tokenharbor"
+    "regolo",
+    "tokenharbor",
+    "vaaya"
    ],
    "serve_24_48m": {
     "maioria": "nao",
     "votos": {
-     "nao": 3
+     "nao": 6
     },
     "dissenso": {}
    },
    "trata_do_tema": {
     "maioria": "False",
     "votos": {
-     "False": 3
+     "False": 6
     },
     "dissenso": {}
    },
    "evento_normalizado": {
     "maioria": "outro",
     "votos": {
-     "outro": 3
+     "outro": 6
     },
     "dissenso": {}
    },
    "causas_por_votos": {
-    "fiscal_divida": 3,
-    "juros_inflacao": 1
+    "fiscal_divida": 4,
+    "juros_inflacao": 2
    },
-   "anotacoes": 28
+   "anotacoes": 54
   }
  },
  "N0908": {
@@ -25554,27 +25694,31 @@
    "kenari": 2
   },
   "agregado": {
-   "n_leitores": 3,
+   "n_leitores": 6,
    "provedores": [
     "crowllm",
+    "inferall",
     "nvidia",
-    "tokenharbor"
+    "regolo",
+    "tokenharbor",
+    "vaaya"
    ],
    "serve_24_48m": {
     "maioria": "nao_informado",
     "votos": {
-     "nao_informado": 2,
-     "nao": 1
+     "nao_informado": 4,
+     "nao": 2
     },
     "dissenso": {
-     "nvidia": "nao"
+     "nvidia": "nao",
+     "vaaya": "nao"
     }
    },
    "trata_do_tema": {
     "maioria": "True",
     "votos": {
      "False": 1,
-     "True": 2
+     "True": 5
     },
     "dissenso": {
      "tokenharbor": "False"
@@ -25583,15 +25727,16 @@
    "evento_normalizado": {
     "maioria": "recessao",
     "votos": {
-     "recessao": 3
+     "recessao": 6
     },
     "dissenso": {}
    },
    "causas_por_votos": {
-    "credito_bancos": 3,
-    "empresas_familias": 3
+    "credito_bancos": 6,
+    "empresas_familias": 4,
+    "juros_inflacao": 1
    },
-   "anotacoes": 26
+   "anotacoes": 55
   }
  },
  "N1111": {
@@ -26595,41 +26740,47 @@
    "kenari": 2
   },
   "agregado": {
-   "n_leitores": 3,
+   "n_leitores": 6,
    "provedores": [
     "crowllm",
+    "gemini",
+    "inferall",
     "nvidia",
-    "tokenharbor"
+    "tokenharbor",
+    "vaaya"
    ],
    "serve_24_48m": {
     "maioria": "nao_informado",
     "votos": {
-     "nao_informado": 3
+     "nao_informado": 6
     },
     "dissenso": {}
    },
    "trata_do_tema": {
     "maioria": "True",
     "votos": {
-     "True": 3
+     "True": 6
     },
     "dissenso": {}
    },
    "evento_normalizado": {
     "maioria": "crise_financeira",
     "votos": {
-     "crise_financeira": 3
+     "crise_financeira": 5,
+     "crise_bancaria": 1
     },
-    "dissenso": {}
+    "dissenso": {
+     "inferall": "crise_bancaria"
+    }
    },
    "causas_por_votos": {
-    "credito_bancos": 3,
-    "politica_instituicoes": 3,
-    "choques_contagio": 3,
-    "cambio": 1,
+    "credito_bancos": 6,
+    "politica_instituicoes": 5,
+    "choques_contagio": 5,
+    "cambio": 3,
     "juros_inflacao": 1
    },
-   "anotacoes": 27
+   "anotacoes": 56
   }
  },
  "N1663": {
@@ -27435,35 +27586,38 @@
    "orcarouter": 1
   },
   "agregado": {
-   "n_leitores": 3,
+   "n_leitores": 6,
    "provedores": [
+    "cloudflare",
     "crowllm",
+    "gemini",
+    "inferall",
     "nvidia",
     "tokenharbor"
    ],
    "serve_24_48m": {
     "maioria": "nao_informado",
     "votos": {
-     "nao_informado": 3
+     "nao_informado": 6
     },
     "dissenso": {}
    },
    "trata_do_tema": {
     "maioria": "True",
     "votos": {
-     "True": 3
+     "True": 6
     },
     "dissenso": {}
    },
    "evento_normalizado": {
     "maioria": "crise_financeira",
     "votos": {
-     "crise_financeira": 3
+     "crise_financeira": 6
     },
     "dissenso": {}
    },
    "causas_por_votos": {},
-   "anotacoes": 27
+   "anotacoes": 54
   }
  },
  "N0662": {
@@ -28623,42 +28777,46 @@
    "orcarouter": 1
   },
   "agregado": {
-   "n_leitores": 3,
+   "n_leitores": 6,
    "provedores": [
     "crowllm",
+    "gemini",
+    "inferall",
     "nvidia",
-    "tokenharbor"
+    "tokenharbor",
+    "xkiro"
    ],
    "serve_24_48m": {
     "maioria": "nao_informado",
     "votos": {
-     "nao_informado": 3
+     "nao_informado": 6
     },
     "dissenso": {}
    },
    "trata_do_tema": {
     "maioria": "True",
     "votos": {
-     "True": 3
+     "True": 6
     },
     "dissenso": {}
    },
    "evento_normalizado": {
     "maioria": "crise_financeira",
     "votos": {
-     "crise_financeira": 3
+     "crise_financeira": 6
     },
     "dissenso": {}
    },
    "causas_por_votos": {
-    "fiscal_divida": 2,
-    "cambio": 2,
-    "credito_bancos": 2,
-    "juros_inflacao": 1,
-    "empresas_familias": 2,
-    "choques_contagio": 1
+    "fiscal_divida": 4,
+    "cambio": 5,
+    "credito_bancos": 5,
+    "juros_inflacao": 2,
+    "empresas_familias": 4,
+    "choques_contagio": 1,
+    "politica_instituicoes": 1
    },
-   "anotacoes": 27
+   "anotacoes": 55
   }
  },
  "N1041": {
@@ -29563,16 +29721,19 @@
    "gemini": 1
   },
   "agregado": {
-   "n_leitores": 3,
+   "n_leitores": 6,
    "provedores": [
     "crowllm",
+    "inferall",
     "nvidia",
-    "tokenharbor"
+    "regolo",
+    "tokenharbor",
+    "xkiro"
    ],
    "serve_24_48m": {
     "maioria": "parcial",
     "votos": {
-     "parcial": 2,
+     "parcial": 5,
      "nao_informado": 1
     },
     "dissenso": {
@@ -29582,22 +29743,23 @@
    "trata_do_tema": {
     "maioria": "True",
     "votos": {
-     "True": 3
+     "True": 6
     },
     "dissenso": {}
    },
    "evento_normalizado": {
     "maioria": "parada_subita",
     "votos": {
-     "parada_subita": 3
+     "parada_subita": 6
     },
     "dissenso": {}
    },
    "causas_por_votos": {
-    "externa_commodities": 3,
-    "choques_contagio": 3
+    "externa_commodities": 6,
+    "choques_contagio": 5,
+    "credito_bancos": 1
    },
-   "anotacoes": 31
+   "anotacoes": 62
   }
  },
  "N1240": {
@@ -30416,40 +30578,47 @@
    "groq": 1
   },
   "agregado": {
-   "n_leitores": 3,
+   "n_leitores": 6,
    "provedores": [
+    "cloudflare",
     "crowllm",
     "nvidia",
-    "tokenharbor"
+    "sealion",
+    "tokenharbor",
+    "vaaya"
    ],
    "serve_24_48m": {
     "maioria": "nao",
     "votos": {
-     "nao": 3
+     "nao": 5,
+     "nao_informado": 1
     },
-    "dissenso": {}
+    "dissenso": {
+     "cloudflare": "nao_informado"
+    }
    },
    "trata_do_tema": {
     "maioria": "False",
     "votos": {
-     "False": 3
+     "False": 6
     },
     "dissenso": {}
    },
    "evento_normalizado": {
     "maioria": "outro",
     "votos": {
-     "outro": 3
+     "outro": 6
     },
     "dissenso": {}
    },
    "causas_por_votos": {
-    "energia_clima_pandemia": 1,
-    "externa_commodities": 3,
-    "cambio": 2,
-    "produtividade_estrutura": 1
+    "energia_clima_pandemia": 2,
+    "externa_commodities": 5,
+    "cambio": 4,
+    "produtividade_estrutura": 1,
+    "credito_bancos": 1
    },
-   "anotacoes": 27
+   "anotacoes": 55
   }
  },
  "N1230": {
@@ -31464,35 +31633,42 @@
    "groq": 1
   },
   "agregado": {
-   "n_leitores": 3,
+   "n_leitores": 6,
    "provedores": [
+    "cloudflare",
     "crowllm",
+    "inferall",
     "nvidia",
-    "tokenharbor"
+    "tokenharbor",
+    "xkiro"
    ],
    "serve_24_48m": {
     "maioria": "nao_informado",
     "votos": {
-     "nao_informado": 3
+     "nao_informado": 6
     },
     "dissenso": {}
    },
    "trata_do_tema": {
     "maioria": "True",
     "votos": {
-     "True": 3
+     "True": 6
     },
     "dissenso": {}
    },
    "evento_normalizado": {
     "maioria": "recessao",
     "votos": {
-     "recessao": 3
+     "recessao": 6
     },
     "dissenso": {}
    },
-   "causas_por_votos": {},
-   "anotacoes": 27
+   "causas_por_votos": {
+    "credito_bancos": 1,
+    "juros_inflacao": 2,
+    "empresas_familias": 1
+   },
+   "anotacoes": 56
   }
  },
  "N0021": {
@@ -32437,23 +32613,26 @@
    "groq": 1
   },
   "agregado": {
-   "n_leitores": 3,
+   "n_leitores": 6,
    "provedores": [
+    "cloudflare",
     "crowllm",
+    "inferall",
     "nvidia",
-    "tokenharbor"
+    "tokenharbor",
+    "vaaya"
    ],
    "serve_24_48m": {
     "maioria": "nao_informado",
     "votos": {
-     "nao_informado": 3
+     "nao_informado": 6
     },
     "dissenso": {}
    },
    "trata_do_tema": {
     "maioria": "True",
     "votos": {
-     "True": 2,
+     "True": 5,
      "False": 1
     },
     "dissenso": {
@@ -32463,14 +32642,14 @@
    "evento_normalizado": {
     "maioria": "recessao",
     "votos": {
-     "recessao": 3
+     "recessao": 6
     },
     "dissenso": {}
    },
    "causas_por_votos": {
-    "credito_bancos": 1
+    "credito_bancos": 2
    },
-   "anotacoes": 28
+   "anotacoes": 56
   }
  },
  "N0074": {
@@ -33368,38 +33547,41 @@
    "groq": 1
   },
   "agregado": {
-   "n_leitores": 3,
+   "n_leitores": 6,
    "provedores": [
+    "cloudflare",
     "crowllm",
+    "inferall",
     "nvidia",
-    "tokenharbor"
+    "tokenharbor",
+    "vaaya"
    ],
    "serve_24_48m": {
     "maioria": "nao_informado",
     "votos": {
-     "nao_informado": 3
+     "nao_informado": 6
     },
     "dissenso": {}
    },
    "trata_do_tema": {
     "maioria": "True",
     "votos": {
-     "True": 3
+     "True": 6
     },
     "dissenso": {}
    },
    "evento_normalizado": {
     "maioria": "crise_financeira",
     "votos": {
-     "crise_financeira": 3
+     "crise_financeira": 6
     },
     "dissenso": {}
    },
    "causas_por_votos": {
-    "credito_bancos": 2,
+    "credito_bancos": 4,
     "juros_inflacao": 1
    },
-   "anotacoes": 27
+   "anotacoes": 59
   }
  },
  "N1018": {
@@ -34099,37 +34281,41 @@
    "groq": 1
   },
   "agregado": {
-   "n_leitores": 3,
+   "n_leitores": 6,
    "provedores": [
+    "cloudflare",
     "crowllm",
+    "inferall",
     "nvidia",
-    "tokenharbor"
+    "tokenharbor",
+    "vaaya"
    ],
    "serve_24_48m": {
     "maioria": "nao_informado",
     "votos": {
-     "nao_informado": 3
+     "nao_informado": 6
     },
     "dissenso": {}
    },
    "trata_do_tema": {
     "maioria": "True",
     "votos": {
-     "True": 3
+     "True": 6
     },
     "dissenso": {}
    },
    "evento_normalizado": {
     "maioria": "crise_bancaria",
     "votos": {
-     "crise_bancaria": 3
+     "crise_bancaria": 6
     },
     "dissenso": {}
    },
    "causas_por_votos": {
-    "credito_bancos": 2
+    "credito_bancos": 4,
+    "empresas_familias": 1
    },
-   "anotacoes": 26
+   "anotacoes": 51
   }
  },
  "N1692": {
@@ -34829,38 +35015,42 @@
    "sealion": 2
   },
   "agregado": {
-   "n_leitores": 3,
+   "n_leitores": 6,
    "provedores": [
+    "cloudflare",
     "crowllm",
+    "inferall",
+    "kenari",
     "nvidia",
     "tokenharbor"
    ],
    "serve_24_48m": {
     "maioria": "nao_informado",
     "votos": {
-     "nao_informado": 3
+     "nao_informado": 6
     },
     "dissenso": {}
    },
    "trata_do_tema": {
     "maioria": "True",
     "votos": {
-     "True": 3
+     "True": 6
     },
     "dissenso": {}
    },
    "evento_normalizado": {
     "maioria": "crise_financeira",
     "votos": {
-     "crise_financeira": 2,
-     "crise_bancaria": 1
+     "crise_financeira": 4,
+     "crise_bancaria": 2
     },
     "dissenso": {
-     "crowllm": "crise_bancaria"
+     "crowllm": "crise_bancaria",
+     "cloudflare": "crise_bancaria"
     }
    },
    "causas_por_votos": {},
-   "anotacoes": 28
+   "anotacoes": 52
   }
  },
  "N0085": {
@@ -35946,41 +36136,45 @@
    "sealion": 1
   },
   "agregado": {
-   "n_leitores": 3,
+   "n_leitores": 6,
    "provedores": [
+    "cloudflare",
     "crowllm",
+    "inferall",
     "nvidia",
-    "tokenharbor"
+    "tokenharbor",
+    "vaaya"
    ],
    "serve_24_48m": {
     "maioria": "nao_informado",
     "votos": {
-     "nao_informado": 3
+     "nao_informado": 6
     },
     "dissenso": {}
    },
    "trata_do_tema": {
     "maioria": "True",
     "votos": {
-     "True": 3
+     "True": 6
     },
     "dissenso": {}
    },
    "evento_normalizado": {
     "maioria": "crise_cambial",
     "votos": {
-     "crise_cambial": 3
+     "crise_cambial": 6
     },
     "dissenso": {}
    },
    "causas_por_votos": {
-    "fiscal_divida": 3,
-    "juros_inflacao": 2,
-    "cambio": 2,
-    "credito_bancos": 3,
-    "choques_contagio": 3
+    "fiscal_divida": 6,
+    "juros_inflacao": 3,
+    "cambio": 3,
+    "credito_bancos": 6,
+    "choques_contagio": 5,
+    "externa_commodities": 1
    },
-   "anotacoes": 27
+   "anotacoes": 56
   }
  },
  "N0200": {
@@ -36653,9 +36847,11 @@
   },
   "motivo": "evidencia_24_48m",
   "agregado": {
-   "n_leitores": 4,
+   "n_leitores": 6,
    "provedores": [
+    "cloudflare",
     "crowllm",
+    "inferall",
     "nvidia",
     "sealion",
     "tokenharbor"
@@ -36663,25 +36859,26 @@
    "serve_24_48m": {
     "maioria": "nao",
     "votos": {
-     "nao": 2,
-     "nao_informado": 2
+     "nao": 3,
+     "nao_informado": 3
     },
     "dissenso": {
      "tokenharbor": "nao_informado",
-     "crowllm": "nao_informado"
+     "crowllm": "nao_informado",
+     "cloudflare": "nao_informado"
     }
    },
    "trata_do_tema": {
     "maioria": "False",
     "votos": {
-     "False": 4
+     "False": 6
     },
     "dissenso": {}
    },
    "evento_normalizado": {
     "maioria": "outro",
     "votos": {
-     "outro": 2,
+     "outro": 4,
      "crise_soberana": 2
     },
     "dissenso": {
@@ -36690,12 +36887,13 @@
     }
    },
    "causas_por_votos": {
-    "fiscal_divida": 3,
+    "fiscal_divida": 4,
     "externa_commodities": 1,
-    "cambio": 1,
-    "credito_bancos": 1
+    "cambio": 2,
+    "credito_bancos": 1,
+    "politica_instituicoes": 1
    },
-   "anotacoes": 33
+   "anotacoes": 53
   },
   "falhas": {
    "kenari": 2,
@@ -37637,38 +37835,41 @@
    "groq": 1
   },
   "agregado": {
-   "n_leitores": 3,
+   "n_leitores": 6,
    "provedores": [
+    "cloudflare",
     "crowllm",
     "nvidia",
-    "tokenharbor"
+    "sealion",
+    "tokenharbor",
+    "vaaya"
    ],
    "serve_24_48m": {
     "maioria": "nao_informado",
     "votos": {
-     "nao_informado": 3
+     "nao_informado": 6
     },
     "dissenso": {}
    },
    "trata_do_tema": {
     "maioria": "True",
     "votos": {
-     "True": 3
+     "True": 6
     },
     "dissenso": {}
    },
    "evento_normalizado": {
     "maioria": "crise_cambial",
     "votos": {
-     "crise_cambial": 3
+     "crise_cambial": 6
     },
     "dissenso": {}
    },
    "causas_por_votos": {
-    "cambio": 1,
-    "choques_contagio": 1
+    "cambio": 2,
+    "choques_contagio": 2
    },
-   "anotacoes": 27
+   "anotacoes": 56
   }
  },
  "N0545": {
@@ -38547,35 +38748,38 @@
    "inferall": 1
   },
   "agregado": {
-   "n_leitores": 3,
+   "n_leitores": 6,
    "provedores": [
+    "cloudflare",
     "crowllm",
     "nvidia",
-    "tokenharbor"
+    "tokenharbor",
+    "vaaya",
+    "xkiro"
    ],
    "serve_24_48m": {
     "maioria": "nao_informado",
     "votos": {
-     "nao_informado": 3
+     "nao_informado": 6
     },
     "dissenso": {}
    },
    "trata_do_tema": {
     "maioria": "True",
     "votos": {
-     "True": 3
+     "True": 6
     },
     "dissenso": {}
    },
    "evento_normalizado": {
     "maioria": "recessao",
     "votos": {
-     "recessao": 3
+     "recessao": 6
     },
     "dissenso": {}
    },
    "causas_por_votos": {},
-   "anotacoes": 28
+   "anotacoes": 60
   }
  },
  "S0626": {
@@ -39551,48 +39755,58 @@
    "orcarouter": 1
   },
   "agregado": {
-   "n_leitores": 3,
+   "n_leitores": 6,
    "provedores": [
+    "cloudflare",
     "crowllm",
     "nvidia",
-    "tokenharbor"
+    "tokenharbor",
+    "xkiro",
+    "zai"
    ],
    "serve_24_48m": {
     "maioria": "nao",
     "votos": {
-     "nao_informado": 1,
-     "nao": 2
+     "nao_informado": 2,
+     "nao": 4
     },
     "dissenso": {
-     "nvidia": "nao_informado"
+     "nvidia": "nao_informado",
+     "zai": "nao_informado"
     }
    },
    "trata_do_tema": {
     "maioria": "False",
     "votos": {
-     "False": 3
+     "False": 5,
+     "True": 1
     },
-    "dissenso": {}
+    "dissenso": {
+     "zai": "True"
+    }
    },
    "evento_normalizado": {
     "maioria": "outro",
     "votos": {
-     "outro": 2,
-     "recessao": 1
+     "outro": 3,
+     "recessao": 2,
+     "crise_financeira": 1
     },
     "dissenso": {
-     "crowllm": "recessao"
+     "crowllm": "recessao",
+     "cloudflare": "recessao",
+     "zai": "crise_financeira"
     }
    },
    "causas_por_votos": {
-    "externa_commodities": 2,
+    "externa_commodities": 7,
     "cambio": 3,
     "choques_contagio": 3,
     "politica_instituicoes": 1,
     "fiscal_divida": 1,
     "credito_bancos": 1
    },
-   "anotacoes": 29
+   "anotacoes": 59
   }
  },
  "N1468": {
@@ -40298,38 +40512,44 @@
    "inferall": 1
   },
   "agregado": {
-   "n_leitores": 3,
+   "n_leitores": 6,
    "provedores": [
     "crowllm",
     "nvidia",
-    "tokenharbor"
+    "regolo",
+    "sealion",
+    "tokenharbor",
+    "xkiro"
    ],
    "serve_24_48m": {
     "maioria": "nao",
     "votos": {
-     "nao_informado": 1,
-     "nao": 2
+     "nao_informado": 2,
+     "nao": 4
     },
     "dissenso": {
-     "nvidia": "nao_informado"
+     "nvidia": "nao_informado",
+     "regolo": "nao_informado"
     }
    },
    "trata_do_tema": {
     "maioria": "False",
     "votos": {
-     "False": 3
+     "False": 6
     },
     "dissenso": {}
    },
    "evento_normalizado": {
     "maioria": "outro",
     "votos": {
-     "outro": 3
+     "outro": 6
     },
     "dissenso": {}
    },
-   "causas_por_votos": {},
-   "anotacoes": 26
+   "causas_por_votos": {
+    "cambio": 1
+   },
+   "anotacoes": 49
   }
  },
  "N0915": {
@@ -41031,35 +41251,41 @@
    "crowllm": 2
   },
   "agregado": {
-   "n_leitores": 3,
+   "n_leitores": 6,
    "provedores": [
+    "cloudflare",
     "crowllm",
+    "kenari",
     "nvidia",
+    "sealion",
     "tokenharbor"
    ],
    "serve_24_48m": {
     "maioria": "nao",
     "votos": {
-     "nao": 3
+     "nao": 6
     },
     "dissenso": {}
    },
    "trata_do_tema": {
     "maioria": "False",
     "votos": {
-     "False": 3
+     "False": 5,
+     "True": 1
     },
-    "dissenso": {}
+    "dissenso": {
+     "cloudflare": "True"
+    }
    },
    "evento_normalizado": {
     "maioria": "outro",
     "votos": {
-     "outro": 3
+     "outro": 6
     },
     "dissenso": {}
    },
    "causas_por_votos": {},
-   "anotacoes": 26
+   "anotacoes": 49
   }
  },
  "N1583": {
@@ -41977,45 +42203,53 @@
    "orcarouter": 1
   },
   "agregado": {
-   "n_leitores": 3,
+   "n_leitores": 6,
    "provedores": [
+    "cloudflare",
     "crowllm",
     "nvidia",
-    "tokenharbor"
+    "tokenharbor",
+    "xkiro",
+    "zai"
    ],
    "serve_24_48m": {
     "maioria": "nao_informado",
     "votos": {
-     "nao_informado": 2,
-     "nao": 1
+     "nao_informado": 4,
+     "nao": 2
     },
     "dissenso": {
-     "tokenharbor": "nao"
+     "tokenharbor": "nao",
+     "xkiro": "nao"
     }
    },
    "trata_do_tema": {
     "maioria": "True",
     "votos": {
-     "True": 2,
-     "False": 1
+     "True": 4,
+     "False": 2
     },
     "dissenso": {
-     "tokenharbor": "False"
+     "tokenharbor": "False",
+     "xkiro": "False"
     }
    },
    "evento_normalizado": {
     "maioria": "crise_soberana",
     "votos": {
-     "crise_soberana": 3
+     "crise_soberana": 5,
+     "outro": 1
     },
-    "dissenso": {}
+    "dissenso": {
+     "xkiro": "outro"
+    }
    },
    "causas_por_votos": {
-    "fiscal_divida": 3,
+    "fiscal_divida": 5,
     "produtividade_estrutura": 2,
-    "credito_bancos": 2
+    "credito_bancos": 3
    },
-   "anotacoes": 27
+   "anotacoes": 52
   }
  },
  "N1576": {
@@ -42813,35 +43047,41 @@
    "zai": 1
   },
   "agregado": {
-   "n_leitores": 3,
+   "n_leitores": 6,
    "provedores": [
+    "cloudflare",
     "crowllm",
+    "inferall",
     "nvidia",
-    "tokenharbor"
+    "tokenharbor",
+    "xkiro"
    ],
    "serve_24_48m": {
     "maioria": "nao_informado",
     "votos": {
-     "nao_informado": 3
+     "nao_informado": 6
     },
     "dissenso": {}
    },
    "trata_do_tema": {
     "maioria": "True",
     "votos": {
-     "True": 3
+     "True": 6
     },
     "dissenso": {}
    },
    "evento_normalizado": {
     "maioria": "crise_soberana",
     "votos": {
-     "crise_soberana": 3
+     "crise_soberana": 6
     },
     "dissenso": {}
    },
-   "causas_por_votos": {},
-   "anotacoes": 29
+   "causas_por_votos": {
+    "fiscal_divida": 1,
+    "cambio": 1
+   },
+   "anotacoes": 56
   }
  },
  "S0696": {
@@ -43895,41 +44135,50 @@
    "inferall": 1
   },
   "agregado": {
-   "n_leitores": 3,
+   "n_leitores": 6,
    "provedores": [
+    "cloudflare",
     "crowllm",
+    "gemini",
     "nvidia",
-    "tokenharbor"
+    "tokenharbor",
+    "xkiro"
    ],
    "serve_24_48m": {
     "maioria": "nao",
     "votos": {
-     "nao": 3
+     "nao": 5,
+     "nao_informado": 1
     },
-    "dissenso": {}
+    "dissenso": {
+     "xkiro": "nao_informado"
+    }
    },
    "trata_do_tema": {
     "maioria": "True",
     "votos": {
-     "True": 3
+     "True": 5,
+     "False": 1
     },
-    "dissenso": {}
+    "dissenso": {
+     "cloudflare": "False"
+    }
    },
    "evento_normalizado": {
     "maioria": "recessao",
     "votos": {
-     "recessao": 3
+     "recessao": 6
     },
     "dissenso": {}
    },
    "causas_por_votos": {
-    "juros_inflacao": 3,
-    "energia_clima_pandemia": 2,
-    "credito_bancos": 2,
+    "juros_inflacao": 5,
+    "energia_clima_pandemia": 5,
+    "credito_bancos": 3,
     "externa_commodities": 1,
-    "politica_instituicoes": 1
+    "politica_instituicoes": 2
    },
-   "anotacoes": 33
+   "anotacoes": 61
   }
  },
  "N1219": {
@@ -44827,39 +45076,49 @@
    "kenari": 1
   },
   "agregado": {
-   "n_leitores": 3,
+   "n_leitores": 6,
    "provedores": [
+    "cloudflare",
     "crowllm",
+    "gemini",
     "nvidia",
-    "tokenharbor"
+    "tokenharbor",
+    "xkiro"
    ],
    "serve_24_48m": {
     "maioria": "nao",
     "votos": {
-     "nao": 3
+     "nao": 5,
+     "nao_informado": 1
     },
-    "dissenso": {}
+    "dissenso": {
+     "gemini": "nao_informado"
+    }
    },
    "trata_do_tema": {
     "maioria": "False",
     "votos": {
-     "False": 3
+     "False": 5,
+     "True": 1
     },
-    "dissenso": {}
+    "dissenso": {
+     "gemini": "True"
+    }
    },
    "evento_normalizado": {
     "maioria": "outro",
     "votos": {
-     "outro": 3
+     "outro": 6
     },
     "dissenso": {}
    },
    "causas_por_votos": {
-    "credito_bancos": 1,
+    "credito_bancos": 3,
     "juros_inflacao": 1,
-    "politica_instituicoes": 1
+    "politica_instituicoes": 2,
+    "produtividade_estrutura": 2
    },
-   "anotacoes": 32
+   "anotacoes": 57
   }
  },
  "N1229": {
@@ -45976,40 +46235,44 @@
    "gemini": 1
   },
   "agregado": {
-   "n_leitores": 3,
+   "n_leitores": 6,
    "provedores": [
+    "cloudflare",
     "crowllm",
     "nvidia",
-    "tokenharbor"
+    "tokenharbor",
+    "vaaya",
+    "xkiro"
    ],
    "serve_24_48m": {
     "maioria": "nao_informado",
     "votos": {
-     "nao_informado": 3
+     "nao_informado": 6
     },
     "dissenso": {}
    },
    "trata_do_tema": {
     "maioria": "True",
     "votos": {
-     "True": 3
+     "True": 6
     },
     "dissenso": {}
    },
    "evento_normalizado": {
     "maioria": "recessao",
     "votos": {
-     "recessao": 3
+     "recessao": 6
     },
     "dissenso": {}
    },
    "causas_por_votos": {
-    "juros_inflacao": 3,
-    "empresas_familias": 2,
+    "juros_inflacao": 6,
+    "empresas_familias": 4,
     "energia_clima_pandemia": 2,
-    "credito_bancos": 1
+    "credito_bancos": 2,
+    "politica_instituicoes": 1
    },
-   "anotacoes": 30
+   "anotacoes": 59
   }
  },
  "N1174": {
@@ -46851,37 +47114,40 @@
    "kenari": 1
   },
   "agregado": {
-   "n_leitores": 3,
+   "n_leitores": 6,
    "provedores": [
+    "cloudflare",
     "crowllm",
     "nvidia",
-    "tokenharbor"
+    "tokenharbor",
+    "vaaya",
+    "xkiro"
    ],
    "serve_24_48m": {
     "maioria": "nao_informado",
     "votos": {
-     "nao_informado": 3
+     "nao_informado": 6
     },
     "dissenso": {}
    },
    "trata_do_tema": {
     "maioria": "True",
     "votos": {
-     "True": 3
+     "True": 6
     },
     "dissenso": {}
    },
    "evento_normalizado": {
     "maioria": "recessao",
     "votos": {
-     "recessao": 3
+     "recessao": 6
     },
     "dissenso": {}
    },
    "causas_por_votos": {
-    "politica_instituicoes": 2
+    "politica_instituicoes": 4
    },
-   "anotacoes": 26
+   "anotacoes": 56
   }
  },
  "N1023": {
@@ -47836,45 +48102,52 @@
    "orcarouter": 1
   },
   "agregado": {
-   "n_leitores": 3,
+   "n_leitores": 6,
    "provedores": [
+    "cloudflare",
     "crowllm",
+    "kenari",
     "nvidia",
-    "tokenharbor"
+    "tokenharbor",
+    "xkiro"
    ],
    "serve_24_48m": {
     "maioria": "nao",
     "votos": {
-     "nao": 2,
-     "nao_informado": 1
+     "nao": 4,
+     "nao_informado": 2
     },
     "dissenso": {
-     "nvidia": "nao_informado"
+     "nvidia": "nao_informado",
+     "cloudflare": "nao_informado"
     }
    },
    "trata_do_tema": {
     "maioria": "False",
     "votos": {
-     "True": 1,
-     "False": 2
+     "True": 2,
+     "False": 4
     },
     "dissenso": {
-     "crowllm": "True"
+     "crowllm": "True",
+     "xkiro": "True"
     }
    },
    "evento_normalizado": {
     "maioria": "outro",
     "votos": {
-     "outro": 3
+     "outro": 6
     },
     "dissenso": {}
    },
    "causas_por_votos": {
-    "politica_instituicoes": 1,
-    "energia_clima_pandemia": 1,
-    "cambio": 1
+    "politica_instituicoes": 2,
+    "energia_clima_pandemia": 2,
+    "cambio": 1,
+    "externa_commodities": 1,
+    "choques_contagio": 1
    },
-   "anotacoes": 30
+   "anotacoes": 60
   }
  },
  "N0947": {
@@ -49076,45 +49349,49 @@
    "orcarouter": 1
   },
   "agregado": {
-   "n_leitores": 3,
+   "n_leitores": 6,
    "provedores": [
+    "cloudflare",
     "crowllm",
     "nvidia",
-    "tokenharbor"
+    "regolo",
+    "tokenharbor",
+    "xkiro"
    ],
    "serve_24_48m": {
     "maioria": "nao_informado",
     "votos": {
-     "nao_informado": 3
+     "nao_informado": 6
     },
     "dissenso": {}
    },
    "trata_do_tema": {
     "maioria": "True",
     "votos": {
-     "True": 2,
-     "False": 1
+     "True": 4,
+     "False": 2
     },
     "dissenso": {
-     "crowllm": "False"
+     "crowllm": "False",
+     "regolo": "False"
     }
    },
    "evento_normalizado": {
     "maioria": "recessao",
     "votos": {
-     "recessao": 3
+     "recessao": 6
     },
     "dissenso": {}
    },
    "causas_por_votos": {
-    "politica_instituicoes": 3,
-    "choques_contagio": 1,
-    "energia_clima_pandemia": 2,
-    "externa_commodities": 3,
+    "politica_instituicoes": 6,
+    "choques_contagio": 2,
+    "energia_clima_pandemia": 4,
+    "externa_commodities": 4,
     "empresas_familias": 1,
     "produtividade_estrutura": 1
    },
-   "anotacoes": 29
+   "anotacoes": 59
   }
  },
  "N0935": {
@@ -49802,39 +50079,44 @@
   },
   "motivo": "melhor_da_causa:politica_instituicoes",
   "agregado": {
-   "n_leitores": 4,
+   "n_leitores": 6,
    "provedores": [
+    "cloudflare",
     "crowllm",
     "nvidia",
     "sealion",
-    "tokenharbor"
+    "tokenharbor",
+    "xkiro"
    ],
    "serve_24_48m": {
     "maioria": "nao",
     "votos": {
-     "nao": 3,
-     "nao_informado": 1
+     "nao": 4,
+     "nao_informado": 2
     },
     "dissenso": {
-     "nvidia": "nao_informado"
+     "nvidia": "nao_informado",
+     "cloudflare": "nao_informado"
     }
    },
    "trata_do_tema": {
     "maioria": "False",
     "votos": {
-     "False": 4
+     "False": 6
     },
     "dissenso": {}
    },
    "evento_normalizado": {
     "maioria": "outro",
     "votos": {
-     "outro": 4
+     "outro": 6
     },
     "dissenso": {}
    },
-   "causas_por_votos": {},
-   "anotacoes": 36
+   "causas_por_votos": {
+    "credito_bancos": 1
+   },
+   "anotacoes": 51
   },
   "falhas": {
    "orcarouter": 1
@@ -50693,36 +50975,45 @@
    "kenari": 1
   },
   "agregado": {
-   "n_leitores": 4,
+   "n_leitores": 6,
    "provedores": [
     "crowllm",
+    "gemini",
     "nvidia",
     "sealion",
-    "tokenharbor"
+    "tokenharbor",
+    "xkiro"
    ],
    "serve_24_48m": {
     "maioria": "nao",
     "votos": {
-     "nao": 4
+     "nao": 6
     },
     "dissenso": {}
    },
    "trata_do_tema": {
     "maioria": "False",
     "votos": {
-     "False": 4
+     "False": 5,
+     "True": 1
     },
-    "dissenso": {}
+    "dissenso": {
+     "gemini": "True"
+    }
    },
    "evento_normalizado": {
     "maioria": "outro",
     "votos": {
-     "outro": 4
+     "outro": 6
     },
     "dissenso": {}
    },
-   "causas_por_votos": {},
-   "anotacoes": 39
+   "causas_por_votos": {
+    "cambio": 2,
+    "politica_instituicoes": 2,
+    "produtividade_estrutura": 1
+   },
+   "anotacoes": 56
   }
  },
  "N0633": {
@@ -51467,9 +51758,11 @@
   },
   "motivo": "melhor_da_causa:politica_instituicoes",
   "agregado": {
-   "n_leitores": 4,
+   "n_leitores": 6,
    "provedores": [
     "crowllm",
+    "gemini",
+    "kenari",
     "nvidia",
     "sealion",
     "tokenharbor"
@@ -51477,24 +51770,28 @@
    "serve_24_48m": {
     "maioria": "nao",
     "votos": {
-     "nao_informado": 1,
-     "nao": 3
+     "nao_informado": 2,
+     "nao": 4
     },
     "dissenso": {
-     "tokenharbor": "nao_informado"
+     "tokenharbor": "nao_informado",
+     "gemini": "nao_informado"
     }
    },
    "trata_do_tema": {
     "maioria": "False",
     "votos": {
-     "False": 4
+     "False": 5,
+     "True": 1
     },
-    "dissenso": {}
+    "dissenso": {
+     "gemini": "True"
+    }
    },
    "evento_normalizado": {
     "maioria": "crise_bancaria",
     "votos": {
-     "crise_bancaria": 3,
+     "crise_bancaria": 5,
      "outro": 1
     },
     "dissenso": {
@@ -51502,10 +51799,10 @@
     }
    },
    "causas_por_votos": {
-    "credito_bancos": 2,
+    "credito_bancos": 3,
     "politica_instituicoes": 1
    },
-   "anotacoes": 34
+   "anotacoes": 49
   },
   "falhas": {
    "orcarouter": 1
@@ -52394,38 +52691,44 @@
    "gemini": 1
   },
   "agregado": {
-   "n_leitores": 3,
+   "n_leitores": 6,
    "provedores": [
+    "cloudflare",
     "crowllm",
     "nvidia",
-    "tokenharbor"
+    "regolo",
+    "tokenharbor",
+    "xkiro"
    ],
    "serve_24_48m": {
     "maioria": "nao",
     "votos": {
-     "nao": 3
+     "nao": 5,
+     "nao_informado": 1
     },
-    "dissenso": {}
+    "dissenso": {
+     "cloudflare": "nao_informado"
+    }
    },
    "trata_do_tema": {
     "maioria": "False",
     "votos": {
-     "False": 3
+     "False": 6
     },
     "dissenso": {}
    },
    "evento_normalizado": {
     "maioria": "outro",
     "votos": {
-     "outro": 3
+     "outro": 6
     },
     "dissenso": {}
    },
    "causas_por_votos": {
-    "politica_instituicoes": 2,
-    "choques_contagio": 1
+    "politica_instituicoes": 5,
+    "choques_contagio": 3
    },
-   "anotacoes": 29
+   "anotacoes": 56
   }
  },
  "S0154": {
@@ -53277,17 +53580,20 @@
    "orcarouter": 1
   },
   "agregado": {
-   "n_leitores": 3,
+   "n_leitores": 6,
    "provedores": [
+    "cloudflare",
     "crowllm",
+    "kenari",
     "nvidia",
+    "regolo",
     "tokenharbor"
    ],
    "serve_24_48m": {
     "maioria": "nao_informado",
     "votos": {
      "parcial": 1,
-     "nao_informado": 2
+     "nao_informado": 5
     },
     "dissenso": {
      "tokenharbor": "parcial"
@@ -53296,22 +53602,22 @@
    "trata_do_tema": {
     "maioria": "True",
     "votos": {
-     "True": 3
+     "True": 6
     },
     "dissenso": {}
    },
    "evento_normalizado": {
     "maioria": "recessao",
     "votos": {
-     "recessao": 3
+     "recessao": 6
     },
     "dissenso": {}
    },
    "causas_por_votos": {
-    "energia_clima_pandemia": 1,
+    "energia_clima_pandemia": 2,
     "politica_instituicoes": 1
    },
-   "anotacoes": 33
+   "anotacoes": 58
   }
  },
  "S0849": {
@@ -54280,40 +54586,48 @@
    "zai": 1
   },
   "agregado": {
-   "n_leitores": 3,
+   "n_leitores": 6,
    "provedores": [
+    "cloudflare",
     "crowllm",
     "nvidia",
-    "tokenharbor"
+    "regolo",
+    "tokenharbor",
+    "xkiro"
    ],
    "serve_24_48m": {
     "maioria": "nao_informado",
     "votos": {
      "nao": 1,
-     "nao_informado": 2
+     "nao_informado": 3,
+     "parcial": 1,
+     "sim": 1
     },
     "dissenso": {
-     "tokenharbor": "nao"
+     "tokenharbor": "nao",
+     "regolo": "parcial",
+     "cloudflare": "sim"
     }
    },
    "trata_do_tema": {
     "maioria": "True",
     "votos": {
-     "True": 3
+     "True": 6
     },
     "dissenso": {}
    },
    "evento_normalizado": {
     "maioria": "recessao",
     "votos": {
-     "recessao": 3
+     "recessao": 6
     },
     "dissenso": {}
    },
    "causas_por_votos": {
-    "externa_commodities": 3
+    "externa_commodities": 6,
+    "energia_clima_pandemia": 1
    },
-   "anotacoes": 32
+   "anotacoes": 62
   }
  },
  "N0999": {
@@ -55127,35 +55441,50 @@
    "kenari": 1
   },
   "agregado": {
-   "n_leitores": 3,
+   "n_leitores": 6,
    "provedores": [
+    "cloudflare",
     "crowllm",
     "nvidia",
-    "tokenharbor"
+    "regolo",
+    "tokenharbor",
+    "zai"
    ],
    "serve_24_48m": {
     "maioria": "nao",
     "votos": {
-     "nao": 3
+     "nao": 3,
+     "nao_informado": 3
     },
-    "dissenso": {}
+    "dissenso": {
+     "zai": "nao_informado",
+     "regolo": "nao_informado",
+     "cloudflare": "nao_informado"
+    }
    },
    "trata_do_tema": {
     "maioria": "False",
     "votos": {
-     "False": 3
+     "False": 5,
+     "True": 1
     },
-    "dissenso": {}
+    "dissenso": {
+     "zai": "True"
+    }
    },
    "evento_normalizado": {
     "maioria": "outro",
     "votos": {
-     "outro": 3
+     "outro": 4,
+     "recessao": 2
     },
-    "dissenso": {}
+    "dissenso": {
+     "zai": "recessao",
+     "regolo": "recessao"
+    }
    },
    "causas_por_votos": {},
-   "anotacoes": 26
+   "anotacoes": 49
   }
  },
  "N0978": {
@@ -56121,27 +56450,31 @@
    "zai": 1
   },
   "agregado": {
-   "n_leitores": 3,
+   "n_leitores": 6,
    "provedores": [
+    "cloudflare",
     "crowllm",
     "nvidia",
-    "tokenharbor"
+    "regolo",
+    "tokenharbor",
+    "xkiro"
    ],
    "serve_24_48m": {
     "maioria": "nao",
     "votos": {
-     "nao": 2,
-     "nao_informado": 1
+     "nao": 4,
+     "nao_informado": 2
     },
     "dissenso": {
-     "crowllm": "nao_informado"
+     "crowllm": "nao_informado",
+     "cloudflare": "nao_informado"
     }
    },
    "trata_do_tema": {
     "maioria": "False",
     "votos": {
      "True": 1,
-     "False": 2
+     "False": 5
     },
     "dissenso": {
      "nvidia": "True"
@@ -56150,12 +56483,12 @@
    "evento_normalizado": {
     "maioria": "outro",
     "votos": {
-     "outro": 3
+     "outro": 6
     },
     "dissenso": {}
    },
    "causas_por_votos": {},
-   "anotacoes": 30
+   "anotacoes": 56
   }
  },
  "N0918": {
@@ -57042,36 +57375,41 @@
    "orcarouter": 1
   },
   "agregado": {
-   "n_leitores": 3,
+   "n_leitores": 6,
    "provedores": [
+    "cloudflare",
     "crowllm",
+    "kenari",
     "nvidia",
+    "regolo",
     "tokenharbor"
    ],
    "serve_24_48m": {
     "maioria": "nao_informado",
     "votos": {
-     "nao": 1,
-     "nao_informado": 2
+     "nao": 2,
+     "nao_informado": 4
     },
     "dissenso": {
-     "tokenharbor": "nao"
+     "tokenharbor": "nao",
+     "kenari": "nao"
     }
    },
    "trata_do_tema": {
     "maioria": "False",
     "votos": {
-     "False": 2,
-     "True": 1
+     "False": 4,
+     "True": 2
     },
     "dissenso": {
-     "nvidia": "True"
+     "nvidia": "True",
+     "kenari": "True"
     }
    },
    "evento_normalizado": {
     "maioria": "outro",
     "votos": {
-     "outro": 3
+     "outro": 6
     },
     "dissenso": {}
    },
@@ -57082,7 +57420,7 @@
     "empresas_familias": 1,
     "produtividade_estrutura": 1
    },
-   "anotacoes": 33
+   "anotacoes": 58
   }
  }
 }
