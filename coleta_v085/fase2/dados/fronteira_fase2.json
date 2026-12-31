@@ -38607,12 +38607,154 @@
     },
     "modelo": "crowllm:nemotron-3-ultra-550b-a55b:free",
     "nivel": "resumo"
+   },
+   "zai": {
+    "dados": {
+     "trata_do_tema": true,
+     "pais_amostra": {
+      "valor": "SMEs e industria de mecanica",
+      "trecho": "The author deals with the relationship between selected business cycle survey indicators and time periods that correspond to the different phases of the economic cycle between the years 2003–2017.",
+      "local": "Resumo",
+      "trecho_verificado": true,
+      "usar_como_evidencia": true
+     },
+     "periodo_amostra": {
+      "valor": "2003–2017",
+      "trecho": "between the years 2003–2017",
+      "local": "Resumo",
+      "trecho_verificado": true,
+      "usar_como_evidencia": true
+     },
+     "evento": {
+      "valor": "recessao",
+      "trecho": "The reliability of economic trend indicators varies according to economic trends.",
+      "local": "Resumo",
+      "trecho_verificado": true,
+      "usar_como_evidencia": true
+     },
+     "definicao_evento": {
+      "valor": "fases de declinio do ciclo economico (downturns)",
+      "trecho": "The reliability of economic trend indicators varies according to economic trends.",
+      "local": "Resumo",
+      "trecho_verificado": true,
+      "usar_como_evidencia": true
+     },
+     "indicadores": [
+      {
+       "nome": "business cycle surveys indicator",
+       "antecedencia_meses": null,
+       "horizonte_classe": "HX",
+       "trecho": "The reliability of economic trend indicators varies according to economic trends.",
+       "local": "Resumo",
+       "trecho_verificado": true,
+       "usar_como_evidencia": true
+      }
+     ],
+     "metodo": {
+      "valor": "avaliacao de consenso e teste com ANOVA nao parametrico",
+      "trecho": "first, the consensus of a selected business cycle surveys indicator and the performance of the mechanical engineering industry were evaluated, and then, the results were put into the context of the time period and tested with nonparametric ANOVA.",
+      "local": "Resumo",
+      "trecho_verificado": true,
+      "usar_como_evidencia": true
+     },
+     "desempenho": {
+      "valor": "indicador mais confiavel em crescimento e menos confiavel em recessao",
+      "trecho": "The results show that the selected indicator was more reliable in periods of growth and less reliable in downturns",
+      "local": "Resumo",
+      "trecho_verificado": true,
+      "usar_como_evidencia": true
+     },
+     "fora_da_amostra": {
+      "valor": "nao_informado",
+      "trecho": "",
+      "local": ""
+     },
+     "serve_24_48m": "nao_informado",
+     "justificativa_horizonte": null,
+     "causas_da_crise": [],
+     "anotacoes": [
+      {
+       "tipo": "contradicao",
+       "texto": "O estudo contradiz a ideia de que indicadores economicos sao estaveis e genericos, mostrando que a confiabilidade deles muda drasticamente dependendo da fase do ciclo.",
+       "especulacao": false,
+       "trecho": "The reliability of economic trend indicators varies according to economic trends.",
+       "local": "Resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "mecanismo",
+       "texto": "A confiabilidade do indicador cai durante recessoes, sugerindo que o comportamento das empresas muda (menos previsibilidade) quando a economia entra em declinio.",
+       "especulacao": false,
+       "trecho": "The results show that the selected indicator was more reliable in periods of growth and less reliable in downturns",
+       "local": "Resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "brasil",
+       "texto": "Para o Brasil, que vive ciclos volateis, a licao e que nao se pode confiar cegamente em sondagens de negocios para tomadas de decisao de investimento.",
+       "especulacao": false,
+       "trecho": "The results show that the selected indicator was more reliable in periods of growth and less reliable in downturns",
+       "local": "Resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "sinal_cotidiano",
+       "texto": "Um empresario que perceber que as respostas de uma pesquisa de clima empresarial estao ficando mais vagas e contraditorias pode estar vendo o inicio de uma recessao.",
+       "especulacao": false,
+       "trecho": "The results show that the selected indicator was more reliable in periods of growth and less reliable in downturns",
+       "local": "Resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "ideia_indicador",
+       "texto": "Uma nova metrica poderia ser criada baseada na 'volatilidade' das respostas das empresas em uma sondagem, sendo um sinal de alerta melhor que a media.",
+       "especulacao": true,
+       "trecho": "",
+       "local": "",
+       "trecho_verificado": null
+      },
+      {
+       "tipo": "surpresa",
+       "texto": "A industria de mecanica foi usada como proxy para o comportamento das PMEs, o que e uma escolha interessante e nao a padrao.",
+       "especulacao": false,
+       "trecho": "first, the consensus of a selected business cycle surveys indicator and the performance of the mechanical engineering industry were evaluated",
+       "local": "Resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "pergunta_aberta",
+       "texto": "Por que exatamente a mecanica representa bem o comportamento das PMEs em recessoes, e se isso vale para outros setores como servicos ou tecnologia?",
+       "especulacao": true,
+       "trecho": "",
+       "local": "",
+       "trecho_verificado": null
+      },
+      {
+       "tipo": "agro",
+       "texto": "Em setores como o agronegocio, que sao muito dependentes de investimentos de longo prazo, essa falta de confiabilidade dos indicadores pode ser fatal.",
+       "especulacao": false,
+       "trecho": "The use of future development assessments provides important information for businesses that make investment decisions",
+       "local": "Resumo",
+       "trecho_verificado": true
+      }
+     ],
+     "_titulo": "Innovation Strategy in Small and Medium Sized Enterprises (SMEs) in the Context of Growth and Recession Indicators",
+     "evento_normalizado": "recessao",
+     "ajustes_codigo": [],
+     "_trechos": 7,
+     "_trechos_ok": 7,
+     "_anot_trechos": 6,
+     "_anot_trechos_ok": 6
+    },
+    "modelo": "zai:glm-4.7-flash",
+    "nivel": "resumo"
    }
   },
   "motivo": "melhor_da_causa:produtividade_estrutura",
   "falhas": {
    "sealion": 2,
-   "orcarouter": 1
+   "orcarouter": 1,
+   "kenari": 1
   },
   "agregado": {
    "n_leitores": 3,
@@ -39127,12 +39269,160 @@
     },
     "modelo": "crowllm:nemotron-3-ultra-550b-a55b:free",
     "nivel": "resumo"
+   },
+   "regolo": {
+    "dados": {
+     "trata_do_tema": false,
+     "pais_amostra": null,
+     "periodo_amostra": {
+      "valor": "2010 a 2017",
+      "trecho": "no período de 2010 a 2017",
+      "local": "secao",
+      "trecho_verificado": true,
+      "usar_como_evidencia": true
+     },
+     "evento": {
+      "valor": "outro",
+      "trecho": "previsão e/ou antecipação de tendência dos ciclos econômicos",
+      "local": "Resumo",
+      "trecho_verificado": true,
+      "usar_como_evidencia": true
+     },
+     "definicao_evento": null,
+     "indicadores": [
+      {
+       "nome": "Índice de Sentimento do Consumidor (ISC)",
+       "antecedencia_meses": null,
+       "horizonte_classe": "HX",
+       "trecho": "Índices de Sentimento do Consumidor (ISC)",
+       "local": "Resumo",
+       "trecho_verificado": true,
+       "usar_como_evidencia": true
+      },
+      {
+       "nome": "Índice de Sentimento do Investidor (ISI)",
+       "antecedencia_meses": null,
+       "horizonte_classe": "HX",
+       "trecho": "Índice de Sentimento do Investidor (ISI)",
+       "local": "Resumo",
+       "trecho_verificado": true,
+       "usar_como_evidencia": true
+      },
+      {
+       "nome": "Índice de Capacidade de Inovação (ICI)",
+       "antecedencia_meses": null,
+       "horizonte_classe": "HX",
+       "trecho": "Índice de Capacidade de Inovação (ICI)",
+       "local": "Resumo",
+       "trecho_verificado": true,
+       "usar_como_evidencia": true
+      },
+      {
+       "nome": "Índice Síntese do Mercado de Trabalho (ISMT)",
+       "antecedencia_meses": null,
+       "horizonte_classe": "HX",
+       "trecho": "Índice Síntese do Mercado de Trabalho (ISMT)",
+       "local": "Resumo",
+       "trecho_verificado": true,
+       "usar_como_evidencia": true
+      }
+     ],
+     "metodo": {
+      "valor": "Análise Fatorial",
+      "trecho": "faz uso da metodologia da Análise Fatorial",
+      "local": "Resumo",
+      "trecho_verificado": true,
+      "usar_como_evidencia": true
+     },
+     "desempenho": null,
+     "fora_da_amostra": null,
+     "serve_24_48m": "nao",
+     "justificativa_horizonte": null,
+     "causas_da_crise": [],
+     "anotacoes": [
+      {
+       "tipo": "surpresa",
+       "texto": "Os índices de sentimento do consumidor e do investidor são apontados como capazes de antecipar ciclos econômicos.",
+       "especulacao": false,
+       "trecho": "Conclui que os Índices de Sentimento do Consumidor (ISC) e Índice de Sentimento do Investidor (ISI) são importantes na previsão e/ou antecipação de tendência dos ciclos econômicos",
+       "local": "Resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "contradicao",
+       "texto": "Apesar de afirmar que esses índices antecipam ciclos, o estudo não vincula explicitamente a recessão ou crise financeira.",
+       "especulacao": false,
+       "trecho": "Conclui que os Índices de Sentimento do Consumidor (ISC) e Índice de Sentimento do Investidor (ISI) são importantes na previsão e/ou antecipação de tendência dos ciclos econômicos",
+       "local": "Resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "mecanismo",
+       "texto": "A inovação é vista como resultado de dimensões como desempenho científico, educação e políticas públicas, formando um índice composto.",
+       "especulacao": false,
+       "trecho": "a inovação é resultado de um conjunto de dimensões (Desempenho Científico e Tecnológico, Educação, Infraestrutura, Ambiente Econômico, Investimentos e Políticas Públicas)",
+       "local": "Resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "analogia",
+       "texto": "O Índice Síntese do Mercado de Trabalho funciona como um termômetro que indica a saúde do mercado ao longo do tempo, similar a indicadores de saúde pública.",
+       "especulacao": true,
+       "trecho": "O Índice Síntese do Mercado de Trabalho (ISMT) mostrou-se capaz de comunicar através de uma nota o estado do mercado de trabalho, permitindo o seu acompanhamento ao longo do tempo",
+       "local": "Resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "pergunta_aberta",
+       "texto": "Como os indicadores de sentimento se comportariam em uma crise bancária súbita?",
+       "especulacao": true,
+       "trecho": "",
+       "local": "Resumo",
+       "trecho_verificado": null
+      },
+      {
+       "tipo": "ideia_indicador",
+       "texto": "Seria interessante combinar o ISC e o ICI em um indicador composto de confiança e capacidade de inovação para prever recessões.",
+       "especulacao": true,
+       "trecho": "",
+       "local": "Resumo",
+       "trecho_verificado": null
+      },
+      {
+       "tipo": "brasil",
+       "texto": "O uso de dados da PNAD Contínua indica foco no Brasil, mas o estudo não discute implicações específicas para a economia brasileira.",
+       "especulacao": false,
+       "trecho": "usa os dados da PNAD Contínua, Pesquisa Nacional por Amostra de Domicílios, do 1º. Trimestre de 2012 ao 4º. Trimestre de 2018",
+       "local": "Resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "sinal_cotidiano",
+       "texto": "A queda na confiança do consumidor costuma refletir em menor gasto em supermercados e menos filas em lojas de varejo.",
+       "especulacao": true,
+       "trecho": "",
+       "local": "Resumo",
+       "trecho_verificado": null
+      }
+     ],
+     "_titulo": "Índices econômicos sob a perspectiva de análises antecedentes, inovação e mercado de trabalho",
+     "evento_normalizado": "outro",
+     "ajustes_codigo": [],
+     "_trechos": 7,
+     "_trechos_ok": 7,
+     "_anot_trechos": 5,
+     "_anot_trechos_ok": 5
+    },
+    "modelo": "regolo:gpt-oss-120b",
+    "nivel": "resumo"
    }
   },
   "motivo": "melhor_da_causa:produtividade_estrutura",
   "falhas": {
    "sealion": 2,
-   "orcarouter": 1
+   "orcarouter": 1,
+   "kenari": 1,
+   "zai": 1
   },
   "agregado": {
    "n_leitores": 3,
@@ -39672,6 +39962,109 @@
      "_anot_trechos_ok": 3
     },
     "modelo": "crowllm:nemotron-3-ultra-550b-a55b:free",
+    "nivel": "resumo"
+   },
+   "kenari": {
+    "dados": {
+     "trata_do_tema": true,
+     "pais_amostra": {
+      "valor": "United States",
+      "trecho": "household debt and housing cycles in the United States",
+      "local": "Resumo",
+      "trecho_verificado": true,
+      "usar_como_evidencia": true
+     },
+     "periodo_amostra": null,
+     "evento": {
+      "valor": "outro",
+      "trecho": "housing cycles in the United States",
+      "local": "Resumo",
+      "trecho_verificado": true,
+      "usar_como_evidencia": true
+     },
+     "definicao_evento": null,
+     "indicadores": [],
+     "metodo": null,
+     "desempenho": null,
+     "fora_da_amostra": null,
+     "serve_24_48m": "nao",
+     "justificativa_horizonte": null,
+     "causas_da_crise": [],
+     "anotacoes": [
+      {
+       "tipo": "mecanismo",
+       "texto": "O estudo sugere que a dívida das famílias influencia flutuações macroeconômicas e estabilidade financeira, e que a política monetária interage com esse endividamento.",
+       "especulacao": false,
+       "trecho": "role of debt for macroeconomic fluctuations and financial stability",
+       "local": "Resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "ideia_indicador",
+       "texto": "A elasticidade da oferta de habitação poderia ser usada como indicador estrutural de vulnerabilidade do mercado imobiliário.",
+       "especulacao": true,
+       "trecho": "housing supply elasticities appear to be lower in the current housing recovery",
+       "local": "Resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "brasil",
+       "texto": "Para o Brasil, a heterogeneidade regional dos EUA indica que os efeitos da dívida familiar e da política monetária podem variar entre regiões.",
+       "especulacao": true,
+       "trecho": "substantial regional heterogeneity within the United States",
+       "local": "Resumo",
+       "trecho_verificado": true
+      },
+      {
+       "tipo": "agro",
+       "texto": "O texto não menciona agronegócio, mas ciclos imobiliários e crédito podem afetar indiretamente terras e insumos.",
+       "especulacao": true,
+       "trecho": "",
+       "local": "",
+       "trecho_verificado": null
+      },
+      {
+       "tipo": "pergunta_aberta",
+       "texto": "O estudo não informa se a dívida familiar antecipa recessões ou crises macrofinanceiras com 24 a 48 meses de antecedência.",
+       "especulacao": true,
+       "trecho": "",
+       "local": "",
+       "trecho_verificado": null
+      },
+      {
+       "tipo": "surpresa",
+       "texto": "É surpreendente que uma dissertação sobre dívida e ciclos imobiliários não especifique horizontes de previsão de crises.",
+       "especulacao": true,
+       "trecho": "",
+       "local": "",
+       "trecho_verificado": null
+      },
+      {
+       "tipo": "sinal_cotidiano",
+       "texto": "Um observador veria notícias sobre endividamento familiar, preços de imóveis e juros, sem sinal claro de crise macrofinanceira iminente.",
+       "especulacao": true,
+       "trecho": "",
+       "local": "",
+       "trecho_verificado": null
+      },
+      {
+       "tipo": "analogia",
+       "texto": "A interação entre crédito imobiliário e política monetária lembra episódios de bolhas imobiliárias seguidas de ajustes monetários.",
+       "especulacao": true,
+       "trecho": "",
+       "local": "",
+       "trecho_verificado": null
+      }
+     ],
+     "_titulo": "Household debt, housing cycles, and interactions with monetary policy",
+     "evento_normalizado": "outro",
+     "ajustes_codigo": [],
+     "_trechos": 2,
+     "_trechos_ok": 2,
+     "_anot_trechos": 3,
+     "_anot_trechos_ok": 3
+    },
+    "modelo": "kenari:nemotron-3-5-super-vl:free",
     "nivel": "resumo"
    }
   },
